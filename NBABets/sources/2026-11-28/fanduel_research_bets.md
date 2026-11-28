@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-28 18:08 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-28 18:38 ET -->
 
 
 ---
@@ -34,9 +34,9 @@ _Please note: lines and projections are subject to change throughout the day aft
 Magic at Wizards — 5:00 p.m. ET
 Desmond Bane - Made Threes
 Desmond Bane Over
-O 1.5
-+172
-[More odds in Sportsbook](https://sportsbook.fanduel.com)
+O 0.5
++104
+Nov 28 10:11pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/orlando-magic-@-washington-wizards-36361509)
 Odds/lines subject to change
 [Desmond Bane](https://sportsbook.fanduel.com/teams/nba/roster/desmond-bane-2930) has become one of the NBA’s most productive perimeter threats for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster). 
 He is averaging 4.2 made threes per game this season and has reached four triples in seven of his last 10 appearances. Over that 10-game stretch, Bane averaged 4.6 makes, including seven against Brooklyn on November 20 and five against Philadelphia on November 18. 
@@ -45,9 +45,9 @@ He has attempted at least seven triples in each of his last five games, giving h
 Nets at Hornets — 6:00 p.m. ET
 Brandon Miller - Points
 Brandon Miller Under
-U 21.5
--113
-[More odds in Sportsbook](https://sportsbook.fanduel.com)
+U 17.5
+-122
+Nov 28 11:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-charlotte-hornets-36361510)
 Odds/lines subject to change
 [Brandon Miller](https://sportsbook.fanduel.com/teams/nba/roster/brandon-miller-3190) enters this matchup averaging 20.9 points for the [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster), but his shooting efficiency has been a concern. He’s got a 37.2% field-goal percentage for the season, and Miller has exceeded 21.5 points in only three of his last 10 games. 
 His 35-point performance against Chicago on Wednesday was an exception to a recent stretch in which he posted 20, 19, 28 and five points in the four preceding games. T
@@ -57,8 +57,8 @@ he [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/roster
 Alperen Sengun - Points
 Alperen Sengun Under
 U 19.5
-+100
-[More odds in Sportsbook](https://sportsbook.fanduel.com)
++102
+Nov 29 1:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-houston-rockets-36361508)
 Odds/lines subject to change
 [Alperen Şengün](https://sportsbook.fanduel.com/teams/nba/roster/alperen-engn-2977) has averaged 22.0 points and 7.2 assists per game for the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) this season, but his recent scoring has been uneven. He has scored 20 or fewer points in six of his past 10 games, including totals of 20, seven, 19, 19, 20 and 15. 
 He has also contributed at least seven assists in five of his last nine games, illustrating how Houston can run offense through its center without relying on him solely as a scorer. 
@@ -99,25 +99,25 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+17m
+Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 9h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Hornets vs. Nets Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
-Find Hornets vs. Nets predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -135,7 +135,7 @@ START YOUR OWN WINNING STREAK
 # Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fca5c940bfddafb65ff7992955c4d6208f8cfc275-2048x1365.jpg%3Frect%3D0%2C177%2C2048%2C1013%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bucks vs. Thunder Game Info
@@ -187,25 +187,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+17m
+Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 9h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Hornets vs. Nets Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
-Find Hornets vs. Nets predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -223,7 +223,7 @@ START YOUR OWN WINNING STREAK
 # Hornets vs. Nets Prediction, Odds, Picks, Best Bets for Nov. 28
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Hornets vs. Nets Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0d3c67c1be9b15d7c12852306605457d8e57deb5-4518x3013.jpg%3Frect%3D0%2C389%2C4518%2C2236%26w%3D964%26h%3D477&w=1920&q=100)
 ## Hornets vs. Nets Game Info
@@ -275,25 +275,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+17m
+Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 9h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Hornets vs. Nets Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
-Find Hornets vs. Nets predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -311,7 +311,7 @@ START YOUR OWN WINNING STREAK
 # Bulls vs. Pacers Prediction, Odds, Picks, Best Bets for Nov. 28
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Bulls vs. Pacers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc5038f9810d8e7d7c6032c2528be18918032d294-4515x3010.jpg%3Frect%3D0%2C388%2C4515%2C2234%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bulls vs. Pacers Game Info
@@ -363,25 +363,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+18m
+Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 9h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Hornets vs. Nets Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
-Find Hornets vs. Nets predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -399,7 +399,7 @@ START YOUR OWN WINNING STREAK
 # Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbc2c1d86820479dca2bbea8bf086b7ac7a7569f9-3600x2400.jpg%3Frect%3D0%2C310%2C3600%2C1781%26w%3D964%26h%3D477&w=1920&q=100)
 ## Rockets vs. 76ers Game Info
@@ -451,25 +451,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+18m
+Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 9h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Hornets vs. Nets Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
-Find Hornets vs. Nets predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -487,7 +487,7 @@ START YOUR OWN WINNING STREAK
 # Wizards vs. Magic Prediction, Odds, Picks, Best Bets for Nov. 28
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Wizards vs. Magic Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fee16d01665d469b8919222226733b44b12ecebef-3000x2000.jpg%3Frect%3D0%2C258%2C3000%2C1484%26w%3D964%26h%3D477&w=1920&q=100)
 ## Wizards vs. Magic Game Info
@@ -539,23 +539,23 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+18m
+Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 9h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
+16h
 Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
 [](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Hornets vs. Nets Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-15h
-Find Hornets vs. Nets predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/hornets-vs-nets-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
