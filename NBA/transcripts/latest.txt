@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-11-28 | updated 2026-11-28 18:06 ET
+# NBA transcripts | 2026-11-28 | updated 2026-11-28 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 9 files in NBA/transcripts/2026-11-28:
 NBA/transcripts/2026-11-28/I8V_-x5Mays_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_11_28_26.txt
@@ -17,11 +17,11 @@ NONE    channel SGPN: nothing new in the date window (or everything already save
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-11-28/I8V_-x5Mays_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_11_28_26.txt  (10,863 words, via Groq)
+NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-11-28/b-7_mpkK-hQ_Stokastic_NBA_DFS_Live_Before_Lock_Saturday_11_28_26_DraftKings_FanDuel_NBA_Line.txt  (8,583 words)
+NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
 NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
