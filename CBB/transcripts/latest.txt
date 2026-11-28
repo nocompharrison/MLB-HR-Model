@@ -1,4 +1,4 @@
-# CBB transcripts | 2026-11-28 | updated 2026-11-28 11:22 ET
+# CBB transcripts | 2026-11-28 | updated 2026-11-28 17:02 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 15 files in CBB/transcripts/2026-11-28:
 CBB/transcripts/2026-11-28/-Jxsj5UaiD0_FieldOf68_EXCLUSIVE_Seth_Trimble_on_Louisville_s_win_over_Tennessee_and_Players.txt
@@ -16,34 +16,19 @@ CBB/transcripts/2026-11-28/O_VOvVZvRak_FieldOf68_Louisville_is_headed_to_the_Pla
 CBB/transcripts/2026-11-28/PLeegcudoR8_TCE_College_Basketball_PICKS_ONLY_Saturday_November_28th_TCE_Trims.txt
 CBB/transcripts/2026-11-28/VglZdulVYdM_FieldOf68_KENTUCKY_STUNNED_IN_OT_What_went_wrong_in_Lexington_Plus_Feast_Week_RE.txt
 CBB/transcripts/2026-11-28/iiibGm0hQlA_FieldOf68_GOODMAN_Will_Mark_Pope_SURVIVE_the_Season_Potential_Candidates_to_Repl.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-11-27
 
 # this run:
-NEW     CBB/transcripts/2026-11-27/YbEmI86pTdk_LockedOnCBB_THANKSGIVING_CHAOS_Louisville_Survives_COLLAPSE_BLOWN_CALL_Big_Ten_in.txt  (5,595 words)
-NEW     CBB/transcripts/2026-11-27/18owRw-6wxU_CBSCollegeBB_Oakland_Vs_No_1_Houston_College_Basketball_Highlights_Condensed_Game.txt  (1,569 words)
-NEW     CBB/transcripts/2026-11-28/iiibGm0hQlA_FieldOf68_GOODMAN_Will_Mark_Pope_SURVIVE_the_Season_Potential_Candidates_to_Repl.txt  (2,739 words)
-NEW     CBB/transcripts/2026-11-28/VglZdulVYdM_FieldOf68_KENTUCKY_STUNNED_IN_OT_What_went_wrong_in_Lexington_Plus_Feast_Week_RE.txt  (19,445 words)
-NEW     CBB/transcripts/2026-11-28/6lu1X71mL5U_FieldOf68_This_is_the_beginning_of_the_end_for_Mark_Pope_Kentucky_s_MELTDOWN_ag.txt  (1,861 words)
-NEW     CBB/transcripts/2026-11-28/B59K_jnIS-I_FieldOf68_Memphis_isn_t_a_fluke_they_re_just_GOOD_Penny_s_BIG_turnaround_is_WOR.txt  (1,040 words)
-NEW     CBB/transcripts/2026-11-28/1Ew936-RV0s_FieldOf68_Kansas_HANDLES_Villanova_When_fully_healthy_this_is_a_LEGIT_title_cont.txt  (1,230 words)
-NEW     CBB/transcripts/2026-11-28/-Jxsj5UaiD0_FieldOf68_EXCLUSIVE_Seth_Trimble_on_Louisville_s_win_over_Tennessee_and_Players.txt  (1,347 words)
-NEW     CBB/transcripts/2026-11-28/0KllHXRLS2A_FieldOf68_St_John_s_BOUNCES_BACK_after_quick_turnaround_in_Vegas_This_is_STILL_a.txt  (1,366 words)
-NEW     CBB/transcripts/2026-11-28/LOHZaf7G_Hk_FieldOf68_Does_Mark_Pope_even_survive_the_SEASON_That_was_coaching_MALPRACTICE.txt  (1,625 words)
-NEW     CBB/transcripts/2026-11-28/41J31D0EmhY_FieldOf68_WHAT_JUST_HAPPENED_Kentucky_STUNNED_in_OT_after_MAJOR_GAFFES_AFTER_DA.txt  (2,390 words)
-NEW     CBB/transcripts/2026-11-28/O_VOvVZvRak_FieldOf68_Louisville_is_headed_to_the_Players_Era_TITLE_WHAT_A_WEEK_for_Pat_Kels.txt  (2,001 words)
+NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
+NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
+NONE    channel FieldOf68: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-11-28/CC1OhCB8J3M_TCE_College_Basketball_Best_Bets_For_November_28th_Spread_Moneyline_Bettin.txt  (866 words)
-NEW     CBB/transcripts/2026-11-28/PLeegcudoR8_TCE_College_Basketball_PICKS_ONLY_Saturday_November_28th_TCE_Trims.txt  (17,785 words)
-NEW     CBB/transcripts/2026-11-28/A-GmzVxAXik_TCE_College_Basketball_Picks_For_November_28th_NCAA_Basketball_Banter_Best.txt  (27,884 words)
 UPCOMING TCE 15ScmB_rNTE College Basketball Picks For November 29th - NCAA Basketball  (not aired yet - scheduled for 11/28/26 11:45PM)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-11-27/_rdENorsIEY_WagerTalk_College_Basketball_Picks_Today_Black_Friday_Best_Bets_Feast_Week_Full.txt  (11,533 words)
-NEW     CBB/transcripts/2026-11-27/6o5CCQn92X4_WagerTalk_College_Basketball_Picks_Today_Black_Friday_Best_Bets_Feast_Week_Full.txt  (11,549 words)
+NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-11-28/IhmWErmOGCs_PickDawgz_College_Basketball_Picks_for_Today_11_28_26_Saturday_Best_College_Bask.txt  (2,518 words)
-NEW     CBB/transcripts/2026-11-28/4uJFOJpaNL0_PickDawgz_College_Basketball_Picks_Predictions_Today_11_28_26_Ron_s_Bank_Shot_Br.txt  (1,507 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -51,4 +36,3 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
