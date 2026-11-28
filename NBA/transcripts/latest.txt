@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-11-28 | updated 2026-11-28 18:36 ET
+# NBA transcripts | 2026-11-28 | updated 2026-11-28 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 9 files in NBA/transcripts/2026-11-28:
 NBA/transcripts/2026-11-28/I8V_-x5Mays_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_11_28_26.txt
