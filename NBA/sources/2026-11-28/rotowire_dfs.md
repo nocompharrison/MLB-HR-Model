@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 18:35 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Nov. 27
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and three-pointers, plus odds from top sportsbooks for Saturday's five-game Nov. 28 slate.
@@ -43,6 +43,11 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![New York Mets](https://assets.rotowire.com/images/teamlogo/baseball/100NYM.png?v=8)
+[Carson Benge](https://www.rotowire.com/baseball/player/carson-benge-19509)
+Lands eight-year extension
+MLB
+New York Mets
   * ![New England Patriots](https://assets.rotowire.com/images/teamlogo/football/NE.svg?v=12)
 [A.J. Brown](https://www.rotowire.com/football/player/aj-brown-13432)
 Placed on injured reserve
@@ -63,14 +68,14 @@ Carolina Panthers
 Won't return for Week 13
 NFL
 Los Angeles Rams
-  * ![Tampa Bay Lightning](https://assets.rotowire.com/images/teamlogo/hockey/100TBL.png?v=5)
-[Brandon Hagel](https://www.rotowire.com/hockey/player/brandon-hagel-5896)
-Won't play Saturday
-NHL
-Tampa Bay Lightning
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
+  * ![New York Mets](https://assets.rotowire.com/images/teamlogo/baseball/100NYM.png?v=8)
+[Carson Benge](https://www.rotowire.com/baseball/player/carson-benge-19509)
+Lands eight-year extension
+MLB
+New York Mets
   * ![Toronto Blue Jays](https://assets.rotowire.com/images/teamlogo/baseball/100TOR.png?v=8)
 [Adrian Morejon](https://www.rotowire.com/baseball/player/adrian-morejon-14068)
 Inks five-year deal with TOR
@@ -91,11 +96,6 @@ New York Mets
 Joining Cardinals
 MLB
 St. Louis Cardinals
-  * ![Chicago White Sox](https://assets.rotowire.com/images/teamlogo/baseball/100CWS.png?v=8)
-[Nick Martinez](https://www.rotowire.com/baseball/player/nick-martinez-12932)
-Signs with South Siders
-MLB
-Chicago White Sox
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
@@ -104,26 +104,26 @@ Chicago White Sox
 Won't play Saturday
 NBA
 Washington Wizards
+  * ![Memphis Grizzlies](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Zach Edey](https://www.rotowire.com/basketball/player/zach-edey-6263)
+Doubtful to play Sunday
+NBA
+Memphis Grizzlies
   * ![Charlotte Hornets](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Grayson Allen](https://www.rotowire.com/basketball/player/grayson-allen-4454)
-Returning Saturday
+[Ryan Kalkbrenner](https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567)
+Starting in place of Diabate Saturday
 NBA
 Charlotte Hornets
-  * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)
-Starting Saturday
+  * ![Charlotte Hornets](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Moussa Diabate](https://www.rotowire.com/basketball/player/moussa-diabate-5708)
+Now questionable Saturday
 NBA
-Washington Wizards
-  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)
-Won't play Saturday
+Charlotte Hornets
+  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Josh Hart](https://www.rotowire.com/basketball/player/josh-hart-4136)
+Questionable for Sunday
 NBA
-Orlando Magic
-  * ![Milwaukee Bucks](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Tyler Herro](https://www.rotowire.com/basketball/player/tyler-herro-4780)
-Won't play against OKC
-NBA
-Milwaukee Bucks
+New York Knicks
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)

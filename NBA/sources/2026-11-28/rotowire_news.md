@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-28 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-28 18:35 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,83 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Jalen Smith](https://www.rotowire.com/basketball/player/jalen-smith-5169)[Returning Saturday](https://www.rotowire.com/basketball/headlines/jalen-smith-news-returning-saturday-541381)
+**C** Chicago Bulls
+November 28, 2026
+Smith is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf) for Saturday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Noa Essengue](https://www.rotowire.com/basketball/player/noa-essengue-6586)[Available Saturday](https://www.rotowire.com/basketball/headlines/noa-essengue-news-available-saturday-541380)
+**F** Chicago Bulls
+November 28, 2026
+Essengue (thumb) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf) for Saturday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)[Ruled out Saturday](https://www.rotowire.com/basketball/headlines/josh-giddey-injury-ruled-out-saturday-541379)
+**G** Chicago Bulls
+Ankle
+November 28, 2026
+Giddey (ankle) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf) in Saturday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Isaiah Stewart](https://www.rotowire.com/basketball/player/isaiah-stewart-5137)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/isaiah-stewart-injury-questionable-for-sunday-541378)
+**C** Memphis Grizzlies
+Hip
+November 28, 2026
+Stewart (hip) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf) for Sunday's game against the Lakers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Keldon Johnson](https://www.rotowire.com/basketball/player/keldon-johnson-4782)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/keldon-johnson-injury-questionable-for-sunday-541377)
+**F** San Antonio Spurs
+Knee
+November 28, 2026
+Johnson (knee) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_00PM.pdf) to play in Sunday's game against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Mitchell Robinson](https://www.rotowire.com/basketball/player/mitchell-robinson-4426)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/mitchell-robinson-injury-questionable-for-sunday-541376)
+**C** Boston Celtics
+Illness
+November 28, 2026
+Robinson (illness) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_00PM.pdf) for Sunday's game against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Zach Edey](https://www.rotowire.com/basketball/player/zach-edey-6263)[Doubtful to play Sunday](https://www.rotowire.com/basketball/headlines/zach-edey-injury-doubtful-to-play-sunday-541375)
+**C** Memphis Grizzlies
+Ankle
+November 28, 2026
+Edey is [doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_00PM.pdf) for Sunday's game against the Lakers due to left ankle soreness.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Ryan Kalkbrenner](https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567)[Starting in place of Diabate Saturday](https://www.rotowire.com/basketball/headlines/ryan-kalkbrenner-news-starting-in-place-of-diabate-saturday-541374)
+**C** Charlotte Hornets
+November 28, 2026
+Kalkbrenner is listed in the starting lineup for Saturday's game against the Nets, [Sam Perley of the Hornets' official site](https://x.com/sam_perley/status/2126813606981333277?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Moussa Diabate](https://www.rotowire.com/basketball/player/moussa-diabate-5708)[Now questionable Saturday](https://www.rotowire.com/basketball/headlines/moussa-diabate-injury-now-questionable-saturday-541373)
+**C** Charlotte Hornets
+Illness
+November 28, 2026
+Diabate (illness) is [questionable](https://x.com/HornetsPR/status/2126810250367955069?s=20) to play Saturday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Andre Drummond](https://www.rotowire.com/basketball/player/andre-drummond-3300)[Missing second straight game Sunday](https://www.rotowire.com/basketball/headlines/andre-drummond-injury-missing-second-straight-game-sunday-541372)
+**C** New York Knicks
+Concussion
+November 28, 2026
+Drummond (concussion) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_45PM.pdf) for Sunday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
 [Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-questionable-for-sunday-541371)
 **G** New York Knicks
@@ -126,84 +203,6 @@ Herro (foot) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/I
 Foot
 November 28, 2026
 Kuzma has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_30PM.pdf)for Saturday's game against the Thunder due to left foot soreness.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Dean Wade](https://www.rotowire.com/basketball/player/dean-wade-4893)[Out again Saturday](https://www.rotowire.com/basketball/headlines/dean-wade-injury-out-again-saturday-541350)
-**F** Philadelphia 76ers
-Hamstring
-November 28, 2026
-Wade (hamstring) has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_00PM.pdf)for Saturday's game against Houston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)[Questionable due to hand sprain](https://www.rotowire.com/basketball/headlines/kentavious-caldwell-pope-injury-questionable-due-to-hand-sprain-541349)
-**G** Philadelphia 76ers
-Hand
-November 28, 2026
-Caldwell-Pope (hand) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_00PM.pdf) for Saturday's game against the Rockets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)[Won't play Saturday](https://www.rotowire.com/basketball/headlines/dominick-barlow-injury-wont-play-saturday-541347)
-**C** Philadelphia 76ers
-Back
-November 28, 2026
-Barlow is [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_00PM.pdf)for Saturday's game against the Rockets due to lower-back injury management.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Quenton Jackson](https://www.rotowire.com/basketball/player/quenton-jackson-5755)[Out Saturday](https://www.rotowire.com/basketball/headlines/quenton-jackson-injury-out-saturday-541346)
-**G** Indiana Pacers
-Personal
-November 28, 2026
-Jackson has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_00PM.pdf)for Saturday's game against the Bulls due to personal reasons.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[T.J. McConnell](https://www.rotowire.com/basketball/player/tj-mcconnell-3760)[Questionable for Saturday](https://www.rotowire.com/basketball/headlines/tj-mcconnell-injury-questionable-for-saturday-541345)
-**G** Indiana Pacers
-Hamstring
-November 28, 2026
-McConnell (hamstring) is listed as [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_00PM.pdf)for Saturday's game against Chicago.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)[Iffy to play Saturday](https://www.rotowire.com/basketball/headlines/josh-giddey-injury-iffy-to-play-saturday-541338)
-**G** Chicago Bulls
-Ankle
-November 28, 2026
-Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, [Joel Lorenzi of The Athletic](https://x.com/JoelXLorenzi/status/2126742352014217475) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Grayson Allen](https://www.rotowire.com/basketball/player/grayson-allen-4454)[Expected to play](https://www.rotowire.com/basketball/headlines/grayson-allen-injury-expected-to-play-541336)
-**G** Charlotte Hornets
-Concussion
-November 28, 2026
-Allen (concussion) has been [upgraded ](https://x.com/HornetsPR/status/2126737427557650566?s=20)to probable for Saturday's game against the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Moritz Wagner](https://www.rotowire.com/basketball/player/moritz-wagner-4389)[Remaining out Saturday](https://www.rotowire.com/basketball/headlines/moritz-wagner-injury-remaining-out-saturday-541335)
-**C** Brooklyn Nets
-Knee
-November 28, 2026
-Wagner (knee) won't play against the Hornets on Saturday, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2126736271330750779?a=cAVN54PlAZ-AbOVuWMk&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Ryan Kalkbrenner](https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567)[Good to go Saturday](https://www.rotowire.com/basketball/headlines/ryan-kalkbrenner-news-good-to-go-saturday-541334)
-**C** Charlotte Hornets
-November 28, 2026
-Kalkbrenner (hip) is [available](https://x.com/HornetsPR/status/2126737427557650566?a=QTokJ_bGwJIJyRprCcI&s=20) for Saturday's game against the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Ivica Zubac](https://www.rotowire.com/basketball/player/ivica-zubac-3888)[Hauls in 16 boards despite poor shooting](https://www.rotowire.com/basketball/headlines/ivica-zubac-news-hauls-in-16-boards-despite-poor-shooting-541331)
-**C** Indiana Pacers
-November 28, 2026
-Zubac finished Friday's 111-87 loss to the 76ers with five points (2-7 FG, 1-4 FT), 16 rebounds and two assists across 24 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

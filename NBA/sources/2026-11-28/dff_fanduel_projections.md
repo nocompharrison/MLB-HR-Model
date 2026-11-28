@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-11-28 18:04 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-11-28 18:35 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sat, Nov 28, 2026, 6:00 PM ET
+_Updated At:_ Sat, Nov 28, 2026, 6:25 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 3 GAME SLATE:
 SAT 8:00PM ET · After Hours
@@ -25,7 +25,7 @@ After Hours · 3 Game Slate · 8:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) K. Durant  SF · $7200 FPTS 35.3 VALUE 4.9x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) Kevin Durant   |  $7.2k  | EXP.  | HOU  | PHI  | 13  |  35.3  | 4.91  |   | 33.5  | 35.4  | 35.3  | 220.5  | 117  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) I. Hartenstein  C/PF · $6600 FPTS 33.7 VALUE 5.1x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Isaiah Hartenstein   |  $6.6k  | EXP.  | OKC  | MIL  | 28  |  33.7  | 5.11  |   | 31.6  | 33.1  | 29.8  | 222.5  | 117.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) VJ Edgecombe  PG · $6800 FPTS 33.7 VALUE 5.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) VJ Edgecombe   |  $6.8k  | EXP.  | PHI  | HOU  | 10  |  33.7  | 4.95  |   | 36.7  | 35.2  | 32.7  | 220.5  | 103.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) A. Nembhard  PG/PG · $6200 FPTS 33.3 VALUE 5.4x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) Andrew Nembhard   |  $6.2k  | EXP.  | IND  | CHI  | 27  |  33.3  | 5.37  |   | 25.7  | 28.4  | 29.4  | 231.5  | 116.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) A. Nembhard  PG/PG · $6200 FPTS 32.7 VALUE 5.3x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) Andrew Nembhard   |  $6.2k  | EXP.  | IND  | CHI  | 27  |  32.7  | 5.28  |   | 25.7  | 28.4  | 29.4  | 231.5  | 116.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) Amen Thompson  PG/PG · $6900 FPTS 32.0 VALUE 4.6x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) Amen Thompson   |  $6.9k  | EXP.  | HOU  | PHI  | 4  |  32.0  | 4.64  |   | 37.5  | 34.3  | 33.3  | 220.5  | 117  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Ryan Rollins  PG · $4700 FPTS 31.8 VALUE 6.8x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Ryan Rollins   |  $4.7k  | EXP.  | MIL  | OKC  | 13  |  31.8  | 6.77  |   | 24.0  | 22.6  | 23.6  | 222.5  | 105  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Ajay Mitchell  PG/PG · $5900 FPTS 31.8 VALUE 5.4x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Ajay Mitchell   |  $5.9k  | EXP.  | OKC  | MIL  | 26  |  31.8  | 5.39  |   | 26.4  | 28.4  | 29.7  | 222.5  | 117.5  |  
