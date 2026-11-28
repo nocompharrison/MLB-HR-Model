@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-28 15:43 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-28 16:35 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)[Won't play Saturday](https://www.rotowire.com/basketball/headlines/anthony-davis-injury-wont-play-saturday-541362)
+**C** Washington Wizards
+Illness
+November 28, 2026
+Davis (illness) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf) for Saturday's game against Orlando.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
 [Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)[Won't play Saturday](https://www.rotowire.com/basketball/headlines/anthony-black-injury-wont-play-saturday-541361)
 **G** Orlando Magic
@@ -194,13 +202,6 @@ Maxey contributed 14 points (3-13 FG, 0-5 3Pt, 8-8 FT), one rebound and six assi
 **G** Philadelphia 76ers
 November 28, 2026
 Simons totaled 19 points (7-14 FG, 5-12 3Pt), two rebounds, three assists and one steal across 25 minutes during Friday's 111-87 win over the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Jay Huff](https://www.rotowire.com/basketball/player/jay-huff-5339)[Scores 18 points in expanded role](https://www.rotowire.com/basketball/headlines/jay-huff-news-scores-18-points-in-expanded-role-541319)
-**C** Indiana Pacers
-November 28, 2026
-Huff provided 18 points (8-12 FG, 2-6 3Pt, 0-2 FT) and one rebound in 22 minutes during Friday's 111-87 loss to the 76ers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

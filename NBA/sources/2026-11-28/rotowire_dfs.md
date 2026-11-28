@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 16:35 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Nov. 27
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and three-pointers, plus odds from top sportsbooks for Saturday's five-game Nov. 28 slate.
@@ -43,9 +43,14 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![New England Patriots](https://assets.rotowire.com/images/teamlogo/football/NE.svg?v=12)
+[A.J. Brown](https://www.rotowire.com/football/player/aj-brown-13432)
+Placed on injured reserve
+NFL
+New England Patriots
   * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)
-Battling illness, iffy for Saturday
+Won't play Saturday
 NBA
 Washington Wizards
   * ![Carolina Panthers](https://assets.rotowire.com/images/teamlogo/football/CAR.svg?v=12)
@@ -58,14 +63,9 @@ Carolina Panthers
 Won't return for Week 13
 NFL
 Los Angeles Rams
-  * ![Vegas Golden Knights](https://assets.rotowire.com/images/teamlogo/hockey/100VGK.png?v=5)
-[Mark Stone](https://www.rotowire.com/hockey/player/mark-stone-3566)
-Unavailable Saturday
-NHL
-Vegas Golden Knights
   * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
-[Nathan MacKinnon](https://www.rotowire.com/hockey/player/nathan-mackinnon-4075)
-Shifts to IR
+[Martin Necas](https://www.rotowire.com/hockey/player/martin-necas-5412)
+Not expected to play Saturday
 NHL
 Colorado Avalanche
 
@@ -76,6 +76,16 @@ Colorado Avalanche
 Back with Atlanta
 MLB
 Atlanta Braves
+  * ![St. Louis Cardinals](https://assets.rotowire.com/images/teamlogo/baseball/100STL.png?v=8)
+[Griffin Canning](https://www.rotowire.com/baseball/player/griffin-canning-14783)
+Joining Cardinals
+MLB
+St. Louis Cardinals
+  * ![Chicago White Sox](https://assets.rotowire.com/images/teamlogo/baseball/100CWS.png?v=8)
+[Nick Martinez](https://www.rotowire.com/baseball/player/nick-martinez-12932)
+Signs with South Siders
+MLB
+Chicago White Sox
   * ![Atlanta Braves](https://assets.rotowire.com/images/teamlogo/baseball/100ATL.png?v=8)
 [Mauricio Dubon](https://www.rotowire.com/baseball/player/mauricio-dubon-13519)
 Staying in Atlanta
@@ -86,22 +96,12 @@ Atlanta Braves
 Designated for assignment
 MLB
 Baltimore Orioles
-  * ![Chicago Cubs](https://assets.rotowire.com/images/teamlogo/baseball/100CHC.png?v=8)
-[Ryan Yarbrough](https://www.rotowire.com/baseball/player/ryan-yarbrough-13471)
-Lands with Cubs
-MLB
-Chicago Cubs
-  * ![Chicago Cubs](https://assets.rotowire.com/images/teamlogo/baseball/100CHC.png?v=8)
-[Hiromi Itoh](https://www.rotowire.com/baseball/player/hiromi-itoh-18560)
-Signs with Cubs
-MLB
-Chicago Cubs
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
   * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)
-Battling illness, iffy for Saturday
+Won't play Saturday
 NBA
 Washington Wizards
   * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
@@ -127,6 +127,11 @@ Denver Nuggets
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![New England Patriots](https://assets.rotowire.com/images/teamlogo/football/NE.svg?v=12)
+[A.J. Brown](https://www.rotowire.com/football/player/aj-brown-13432)
+Placed on injured reserve
+NFL
+New England Patriots
   * ![Carolina Panthers](https://assets.rotowire.com/images/teamlogo/football/CAR.svg?v=12)
 [Tetairoa McMillan](https://www.rotowire.com/football/player/tetairoa-mcmillan-18547)
 Will play Monday night
@@ -146,14 +151,14 @@ NFL
 Avoids IR for now
 NFL
 Chicago Bears
-  * ![Los Angeles Rams](https://assets.rotowire.com/images/teamlogo/football/LAR.svg?v=12)
-[Tyler Higbee](https://www.rotowire.com/football/player/tyler-higbee-10854)
-Diagnosed with pulmonary contusion
-NFL
-Los Angeles Rams
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
+[Martin Necas](https://www.rotowire.com/hockey/player/martin-necas-5412)
+Not expected to play Saturday
+NHL
+Colorado Avalanche
   * ![Vegas Golden Knights](https://assets.rotowire.com/images/teamlogo/hockey/100VGK.png?v=5)
 [Mark Stone](https://www.rotowire.com/hockey/player/mark-stone-3566)
 Unavailable Saturday
@@ -174,11 +179,6 @@ Seattle Kraken
 Deemed day-to-day
 NHL
 Boston Bruins
-  * ![Florida Panthers](https://assets.rotowire.com/images/teamlogo/hockey/100FLA.png?v=5)
-[Akira Schmid](https://www.rotowire.com/hockey/player/akira-schmid-6440)
-Expected to guard home goal
-NHL
-Florida Panthers
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

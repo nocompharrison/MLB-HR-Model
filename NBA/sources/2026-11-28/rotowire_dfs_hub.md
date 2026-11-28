@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-28 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-28 16:35 ET -->
 
 # NBA DFS Picks Today
 November 28, 2026
@@ -23,6 +23,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, November 28 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (10) All NBA news Brooklyn Nets (BKN @ CHA) Charlotte Hornets (BKN @ CHA) Chicago Bulls (IND @ CHI) Houston Rockets (PHI @ HOU) Indiana Pacers (IND @ CHI) Milwaukee Bucks (OKC @ MIL) Oklahoma City Thunder (OKC @ MIL) Orlando Magic (ORL @ WSH) Philadelphia 76ers (PHI @ HOU) Washington Wizards (ORL @ WSH)
+Washington WizardsORL @ WSH - 5:00 PM ET
+**[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)** _C_ OUT _Top_ 4:09 PM ET
+#### Won't play Saturday
+Davis (illness) has been ruled out for Saturday's game against Orlando.
+Analysis
+Davis will miss just his third game of the season due to an illness. He was listed as questionable earlier Saturday, but he'll take the night off to recover. Davis's next opportunity to suit up will come against the Hornets on Monday. Deandre Ayton and Khris Middleton should see a major boost in playing time.
 Orlando MagicORL @ WSH - 5:00 PM ET
 **[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)** _G_ OUT _Top_ 3:31 PM ET
 #### Won't play Saturday
@@ -30,7 +36,7 @@ Black (back soreness) has been ruled out for Saturday's game at Washington, Jaso
 Analysis
 Black will miss the first game of the Magic's back-to-back set while managing a back injury, and his next chance to play is Sunday against the Pistons. Tristan da Silva could enter the Magic's starting lineup in Black's stead, and Jevon Carter and Jamal Cain are both candidates for more playing time.
 Washington WizardsORL @ WSH - 5:00 PM ET
-**[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)** _C_ Q _Top_ 3:19 PM ET
+**[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)** _C_ OUT _Top_ 3:19 PM ET
 #### Battling illness, iffy for Saturday
 Davis (illness) is listed as questionable for Saturday's game against the Magic.
 Analysis
@@ -47,13 +53,7 @@ Milwaukee BucksOKC @ MIL - 8:00 PM ET
 Jaquez has been ruled out for Saturday's game against Oklahoma City due to a right ankle impingement.
 Analysis
 Jaquez has put up at least 15 points in each of Milwaukee's last two games, but the Bucks will be without his services during the final leg of this back-to-back set. With Kasparas Jakucionis (ankle) also out, Nate Ament, Caris LeVert, Gary Trent and Pete Nance will be candidates to take on expanded roles Saturday.
-Milwaukee BucksOKC @ MIL - 8:00 PM ET
-**[Tyler Herro](https://www.rotowire.com/basketball/player/tyler-herro-4780)** _G_ OUT _Top_ 2:37 PM ET
-#### Won't play against OKC
-Herro (foot) has been ruled out for Saturday's game against the Thunder.
-Analysis
-Herro will be sidelined for the second leg of the Bucks' back-to-back set due to right foot soreness/inflammation, and his next opportunity to play is Monday against the Spurs. Brayden Burries, AJ Green and Nate Ament are all in line for more minutes in Herro's absence.
-Show 5 more (23 remaining)
+Show 5 more (24 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,25 +63,25 @@ DraftKings FanDuel
 Nov 29 - Main Slate - 4 games - 6:00 PM (lineups pending) Main Slate - 5 games - 5:00 PM Nov 29 - Main Slate - 3 games - 3:30 PM (lineups pending) Main Slate - 3 games - 8:00 PM Nov 29 - Main Slate - 2 games - 8:30 PM (lineups pending) Nov 29 - Showdown - MIN @ SAC - 10:00 PM (lineups pending) Showdown - PHI @ HOU - 9:30 PM Showdown - BKN @ CHA - 6:00 PM Nov 29 - Showdown - BOS @ SAS - 4:00 PM (lineups pending) Nov 29 - Showdown - MIN @ SAC - 9:00 PM (lineups pending) Nov 29 - Showdown - ORL @ DET - 6:00 PM (lineups pending) Showdown - ORL @ WSH - 5:00 PM Showdown - PHI @ HOU - 8:30 PM Nov 29 - Showdown - PHX @ UTA - 5:00 PM (lineups pending) Nov 29 - Main Slate - 4 games - 6:00 PM (lineups pending) Main Slate - 5 games - 5:00 PM All games (5) ORL @ WSH - 5:00 PM ET BKN @ CHA - 6:00 PM ET IND @ CHI - 8:00 PM ET OKC @ MIL - 8:00 PM ET PHI @ HOU - 8:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **ORL @ WSH**
-O/U 217.55:00 PM ET
+O/U 219.55:00 PM ET
 MagicExpectedAway
-_Implied_**111.5** _Spread_**-5.5**  
+_Implied_**113.0** _Spread_**-6.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Wendell Carter  | $5,800  | 25.9  |  
-| PF  | Franz Wagner  | $9,300  | 46.7  |  
-| PG  | Jalen Suggs  | $5,700  | 27.8  |  
-| SF  | Tristan da Silva  | -  | 22.0  |  
-| SG  | Desmond Bane  | $6,500  | 32.3  |  
+| C  | Wendell Carter  | $5,800  | 26.3  |  
+| PF  | Franz Wagner  | $9,300  | 48.3  |  
+| PG  | Jalen Suggs  | $5,700  | 28.7  |  
+| SF  | Tristan da Silva  | -  | 25.6  |  
+| SG  | Desmond Bane  | $6,500  | 33.3  |  
 WizardsExpectedHome
-_Implied_**106.0** _Spread_**+5.5**  
+_Implied_**106.5** _Spread_**+6.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Alex Sarr  | -  | 22.9  |  
-| PF  | Anthony DavisQ  | $9,100  | 43.2  |  
-| PG  | Trae Young  | $7,200  | 35.2  |  
-| SF  | AJ Dybantsa  | $6,800  | 31.6  |  
-| SG  | Kyshawn George  | $6,600  | 34.4  |  
+| C  | Alex Sarr  | -  | 24.6  |  
+| PF  | Anthony DavisOUT  | $9,100  | 0.0  |  
+| PG  | Trae Young  | $7,200  | 38.1  |  
+| SF  | AJ Dybantsa  | $6,800  | 34.5  |  
+| SG  | Kyshawn George  | $6,600  | 37.1  |  
 **BKN @ CHA**
 O/U 212.56:00 PM ET
 NetsExpectedAway
@@ -89,7 +89,7 @@ _Implied_**103.0** _Spread_**+6.5**
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Day'Ron Sharpe  | $5,900  | 29.3  |  
-| PF  | Julius Randle  | $7,800  | 36.0  |  
+| PF  | Julius Randle  | $7,800  | 36.1  |  
 | PG  | Mikel Brown  | $5,400  | 22.0  |  
 | SF  | Danny Wolf  | $4,900  | 20.7  |  
 | SG  | Michael Porter  | $7,400  | 31.4  |  
@@ -98,10 +98,10 @@ _Implied_**109.5** _Spread_**-6.5**
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $6,300  | 30.6  |  
-| PF  | Naz Reid  | $8,200  | 37.0  |  
+| PF  | Naz Reid  | $8,200  | 36.9  |  
 | PG  | Coby White  | $6,200  | 30.4  |  
 | SF  | Brandon Miller  | $7,700  | 36.0  |  
-| SG  | Grayson AllenP  | $6,400  | 18.2  |  
+| SG  | Grayson AllenP  | $6,400  | 18.1  |  
 **IND @ CHI**
 O/U 231.58:00 PM ET
 PacersExpectedAway
@@ -128,20 +128,20 @@ ThunderExpectedAway
 _Implied_**117.5** _Spread_**-12.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Isaiah Hartenstein  | $6,700  | 33.9  |  
-| PF  | Micah Peavy  | $3,800  | 11.4  |  
-| PG  | Shai Gilgeous-Alexander  | $10,500  | 53.2  |  
-| SF  | Ajay Mitchell  | $6,600  | 32.3  |  
-| SG  | Bennett Stirtz  | $4,200  | 14.1  |  
+| C  | Isaiah Hartenstein  | $6,700  | 33.8  |  
+| PF  | Micah Peavy  | $3,800  | 11.3  |  
+| PG  | Shai Gilgeous-Alexander  | $10,500  | 53.1  |  
+| SF  | Ajay Mitchell  | $6,600  | 32.2  |  
+| SG  | Bennett Stirtz  | $4,200  | 14.0  |  
 BucksExpectedHome
 _Implied_**105.0** _Spread_**+12.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Myles Turner  | $5,200  | 27.7  |  
-| PF  | Kel'el Ware  | $5,000  | 34.1  |  
-| PG  | Ryan Rollins  | $5,100  | 27.7  |  
-| SF  | Nate Ament  | $4,000  | 24.1  |  
-| SG  | Brayden Burries  | $5,800  | 31.0  |  
+| C  | Myles Turner  | $5,200  | 27.6  |  
+| PF  | Kel'el Ware  | $5,000  | 34.0  |  
+| PG  | Ryan Rollins  | $5,100  | 27.6  |  
+| SF  | Nate Ament  | $4,000  | 24.0  |  
+| SG  | Brayden Burries  | $5,800  | 30.9  |  
 **PHI @ HOU**
 O/U 219.58:30 PM ET
 76ersExpectedAway
@@ -158,7 +158,7 @@ _Implied_**116.5** _Spread_**-13.5**
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alperen Sengun  | $9,600  | 42.3  |  
-| PF  | Jabari Smith  | $6,400  | 26.7  |  
+| PF  | Jabari Smith  | $6,400  | 26.6  |  
 | PG  | Fred VanVleet  | $6,100  | 28.5  |  
 | SF  | Kevin Durant  | $7,600  | 35.7  |  
 | SG  | Amen Thompson  | $6,900  | 31.2  |  
@@ -175,14 +175,14 @@ AllGuardsForwardsCenters
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Jabari WalkerPHI - SF  | @ HOU  | $4,500  | 33  | 32.4  | **7.21**  |  
 | 2  |  Anfernee SimonsPHI - PG  | @ HOU  | $4,000  | 33  | 27.6  | **6.89**  |  
-| 3  |  Kel'el WareMIL - PF  | vs OKC  | $5,000  | 25  | 34.2  | **6.83**  |  
+| 3  |  Kel'el WareMIL - PF  | vs OKC  | $5,000  | 25  | 34.0  | **6.81**  |  
 | 4  |  Justin EdwardsPHI - SF  | @ HOU  | $3,000  | 25  | 19.7  | **6.56**  |  
-| 5  |  Nate AmentMIL - SF  | vs OKC  | $4,000  | 29  | 24.1  | **6.02**  |  
-| 6  |  Adem BonaPHI - PF  | @ HOU  | $3,500  | 25  | 20.7  | **5.90**  |  
-| 7  |  Ryan RollinsMIL - PG  | vs OKC  | $5,100  | 24  | 27.7  | **5.43**  |  
-| 8  |  Brayden BurriesMIL - PG  | vs OKC  | $5,800  | 26  | 31.0  | **5.35**  |  
-| 9  |  Myles TurnerMIL - C  | vs OKC  | $5,200  | 27  | 27.7  | **5.33**  |  
-| 10  |  Buddy HieldCHI - SG  | vs IND  | $5,200  | 27  | 27.5  | **5.30**  |  
+| 5  |  Nate AmentMIL - SF  | vs OKC  | $4,000  | 29  | 24.0  | **6.00**  |  
+| 6  |  Adem BonaPHI - PF  | @ HOU  | $3,500  | 25  | 20.7  | **5.91**  |  
+| 7  |  Kyshawn GeorgeWSH - SG  | vs ORL  | $6,600  | 36  | 37.1  | **5.63**  |  
+| 8  |  Ryan RollinsMIL - PG  | vs OKC  | $5,100  | 24  | 27.6  | **5.42**  |  
+| 9  |  Nikola VucevicORL - PF  | @ WSH  | $3,300  | 17  | 17.6  | **5.34**  |  
+| 10  |  Brayden BurriesMIL - PG  | vs OKC  | $5,800  | 26  | 30.9  | **5.33**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -191,7 +191,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 5:00 PM ET · 5 games — 117 players projected Night · Today · 8:00 PM ET · 3 games — 70 players projected Early · Sun 11/29 · 3:30 PM ET · 3 games — projections not yet available Main · Sun 11/29 · 6:00 PM ET · 4 games — 10 players projected Night · Sun 11/29 · 8:30 PM ET · 2 games — projections not yet available Today · 5:00 PM ET · ORL@WAS single game — 21 players projected Today · 6:00 PM ET · BKN@CHA single game — 26 players projected Today · 8:30 PM ET · PHI@HOU single game — 23 players projected Sun 11/29 · 4:00 PM ET · BOS@SAS single game — projections not yet available Sun 11/29 · 5:00 PM ET · PHX@UTA single game — projections not yet available Sun 11/29 · 6:00 PM ET · ORL@DET single game — 10 players projected Sun 11/29 · 9:00 PM ET · MIN@SAC single game — projections not yet available
+Slate Main · Today · 5:00 PM ET · 5 games — 117 players projected Night · Today · 8:00 PM ET · 3 games — 70 players projected Early · Sun 11/29 · 3:30 PM ET · 3 games — projections not yet available Main · Sun 11/29 · 6:00 PM ET · 4 games — 11 players projected Night · Sun 11/29 · 8:30 PM ET · 2 games — projections not yet available Today · 5:00 PM ET · ORL@WAS single game — 21 players projected Today · 6:00 PM ET · BKN@CHA single game — 26 players projected Today · 8:30 PM ET · PHI@HOU single game — 23 players projected Sun 11/29 · 4:00 PM ET · BOS@SAS single game — projections not yet available Sun 11/29 · 5:00 PM ET · PHX@UTA single game — projections not yet available Sun 11/29 · 6:00 PM ET · ORL@DET single game — 11 players projected Sun 11/29 · 9:00 PM ET · MIN@SAC single game — projections not yet available
 TeamAll BKN CHA CHI HOU IND MIL OKC ORL PHI WAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -200,27 +200,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K−100+10+20CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)RollinsNanceTurnerAmentWareOkoroBonaEasonWalker
+$3K$4K$5K$6K$7K$8K$9K$10K−100+10+20CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)RollinsNanceAmentSarrCoulibalyWareMiddletonBurries
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** BKN@CHA, IND@CHI, PHI@HOU, OKC@MIL, ORL@WAS  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Ryan RollinsMIL · PG/SG · OKC@MIL  | $5,100  | 12.3  | 27.7  | **51.3**  |   | +17.4  | +30  | 98  |  
-| 2  |  Pete NanceMIL · C · OKC@MIL  | $3,000  | 0.0  | 14.4  | **30.3**  |   | +9.7  | +71  | 95  |  
-| 3  |  Myles TurnerMIL · C · OKC@MIL  | $5,200  | 12.4  | 27.7  | **48.1**  |   | +13.6  | +19  | 90  |  
-| 4  |  Nate AmentMIL · SF/PF · OKC@MIL  | $4,000  | 9.7  | 24.1  | **41.2**  |   | +14.2  | +14  | 89  |  
-| 5  |  Kel'el WareMIL · PF/C · OKC@MIL  | $5,000  | 20.1  | 34.2  | **58.4**  |   | +25.1  | +11  | 88  |  
-| 6  |  Isaac OkoroCHI · SG/SF · IND@CHI  | $4,500  | 4.8  | 23.2  | **37.1**  |   | +6.9  | +20  | 87  |  
-| 7  |  Adem BonaPHI · PF/C · PHI@HOU  | $3,500  | 3.6  | 20.7  | **32.1**  |   | +8.4  | +14  | 87  |  
-| 8  |  Tari EasonHOU · SF/PF · PHI@HOU  | $4,700  | 3.6  | 21.9  | **36.1**  |   | +4.7  | +27  | 86  |  
-| 9  |  Jarace WalkerIND · SF · IND@CHI  | $3,800  | 0.3  | 17.4  | **29.1**  |   | +3.4  | +34  | 86  |  
-| 10  |  Jabari WalkerPHI · SF/PF · PHI@HOU  | $4,500  | 9.9  | 32.4  | **46.7**  |   | +16.5  | +10  | 85  |  
-| 11  |  Alex CarusoOKC · SG/SF · OKC@MIL  | $4,700  | 2.3  | 23.3  | **36.1**  |   | +4.7  | +26  | 85  |  
-| 12  |  Ajay MitchellOKC · PG/SF · OKC@MIL  | $6,600  | 11.6  | 32.3  | **49.6**  |   | +6.2  | +14  | 84  |  
-| 13  |  Brayden BurriesMIL · PG/SG · OKC@MIL  | $5,800  | 16.2  | 31.0  | **52.0**  |   | +13.6  | +10  | 83  |  
-| 14  |  Alex SarrWAS · C · ORL@WAS  | $5,200  | 3.7  | 22.9  | **37.7**  |   | +3.1  | +29  | 82  |  
-| 15  |  Josh GiddeyCHI · PG · IND@CHI  | $7,900  | 15.3  | 37.9  | **56.5**  |   | +4.8  | +13  | 81  |  
+| 1  |  Ryan RollinsMIL · PG/SG · OKC@MIL  | $5,100  | 10.8  | 27.6  | **49.3**  |   | +14.5  | +27  | 95  |  
+| 2  |  Pete NanceMIL · C · OKC@MIL  | $3,000  | 0.0  | 14.3  | **30.3**  |   | +8.5  | +69  | 94  |  
+| 3  |  Nate AmentMIL · SF/PF · OKC@MIL  | $4,000  | 9.7  | 24.0  | **43.2**  |   | +15.2  | +21  | 93  |  
+| 4  |  Alex SarrWAS · C · ORL@WAS  | $5,200  | 9.5  | 24.6  | **45.3**  |   | +9.9  | +28  | 92  |  
+| 5  |  Bilal CoulibalyWAS · SF · ORL@WAS  | $3,800  | 3.6  | 17.4  | **34.3**  |   | +7.5  | +43  | 92  |  
+| 6  |  Kel'el WareMIL · PF/C · OKC@MIL  | $5,000  | 16.8  | 34.0  | **57.3**  |   | +23.2  | +17  | 91  |  
+| 7  |  Khris MiddletonWAS · SF/PF · ORL@WAS  | $3,200  | 0.0  | 13.8  | **28.8**  |   | +5.7  | +64  | 89  |  
+| 8  |  Myles TurnerMIL · C · OKC@MIL  | $5,200  | 12.4  | 27.6  | **48.1**  |   | +12.7  | +17  | 89  |  
+| 9  |  Brayden BurriesMIL · PG/SG · OKC@MIL  | $5,800  | 16.2  | 30.9  | **53.5**  |   | +14.4  | +14  | 87  |  
+| 10  |  Jabari WalkerPHI · SF/PF · PHI@HOU  | $4,500  | 9.9  | 32.4  | **46.7**  |   | +15.6  | +9  | 85  |  
+| 11  |  Isaac OkoroCHI · SG/SF · IND@CHI  | $4,500  | 4.8  | 23.2  | **37.0**  |   | +6.0  | +19  | 84  |  
+| 12  |  Kyshawn GeorgeWAS · SG · ORL@WAS  | $6,600  | 15.3  | 37.1  | **55.0**  |   | +11.0  | +9  | 82  |  
+| 13  |  Tari EasonHOU · SF/PF · PHI@HOU  | $4,700  | 3.6  | 22.0  | **36.1**  |   | +3.8  | +25  | 82  |  
+| 14  |  Buddy HieldCHI · SG · IND@CHI  | $5,200  | 10.3  | 27.6  | **44.1**  |   | +8.7  | +10  | 81  |  
+| 15  |  Adem BonaPHI · PF/C · PHI@HOU  | $3,500  | 3.7  | 20.7  | **32.2**  |   | +7.2  | +12  | 81  |  
 Show all 86 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 5:00 PM ET · 5 games slate · 2026-11-28.
 ## **NBA Injury Report**
