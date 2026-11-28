@@ -1,8 +1,10 @@
-<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-11-28 11:17 ET -->
+<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-11-28 17:02 ET -->
 
 Title: COLLEGEBASKETBALL Injury Report and Status 2026-27
 
 URL Source: https://www.cbssports.com/college-basketball/injuries/
+
+Published Time: Thu, 08 May 2025 23:15:48 GMT
 
 Markdown Content:
 site: media | arena: collegebasketball | pageType: | section: | slug: | sport: collegebasketball | route: player_injuries_by_team | 6-keys: media/spln/collegebasketball/reg/free/injury 
@@ -664,9 +666,9 @@ Shows & Podcasts
     *   [![Image 204: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
     *   [![Image 205: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
-[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=767626)
+[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=682287)
 
-[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=767626&login=confirmed)
+[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=682287&login=confirmed)
 
 Fantasy & Games
 
@@ -714,5 +716,5 @@ The content on this site is for entertainment purposes only and CBS Sports makes
 
 Images by Getty Images and Imagn
 
-Your Privacy Choices![Image 209](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=c602310d-7a5f-441f-a8a2-8adb44ac063a&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=350bd946-8a7c-48e9-9d93-5a2a036950fa&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1795882557111-885829564&tw_session_start=1&twpid=tw.1795882557111.496805989238007968&txn_id=o0cq4&type=javascript&version=2.4.12)![Image 210](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=c602310d-7a5f-441f-a8a2-8adb44ac063a&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=350bd946-8a7c-48e9-9d93-5a2a036950fa&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1795882557111-885829564&tw_session_start=1&twpid=tw.1795882557111.496805989238007968&txn_id=o0cq4&type=javascript&version=2.4.12)![Image 211](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)
+Your Privacy Choices![Image 209](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)![Image 210](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=45cd2129-c9a4-452e-ba0a-aed02658410c&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e64c15b3-7690-440a-afc0-3f9487ad6994&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=4&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1795903255974-746761833&tw_session_start=1&twpid=tw.1795903255974.127409183603890476&txn_id=o0cq4&type=javascript&version=2.4.12)![Image 211](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=45cd2129-c9a4-452e-ba0a-aed02658410c&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e64c15b3-7690-440a-afc0-3f9487ad6994&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=4&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1795903255974-746761833&tw_session_start=1&twpid=tw.1795903255974.127409183603890476&txn_id=o0cq4&type=javascript&version=2.4.12)
 
