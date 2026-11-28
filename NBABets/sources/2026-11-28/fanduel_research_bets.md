@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-28 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-28 18:52 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28
 ![FanDuel Staff](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://www.fanduel.com/research/author/fanduel-staff)
-9h
+10h
 Link
 ![NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F575ee53e01ac4f1a14fb6af54d77f6262bca46b2-3936x2632.jpg%3Frect%3D0%2C13%2C3815%2C1888%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -32,10 +32,23 @@ _Please note: lines and projections are subject to change throughout the day aft
 ## NBA Prop Bets for Today: Best NBA Props
 ### [Desmond Bane Over 3.5 Made Threes (-102)](https://sportsbook.fanduel.com/basketball/nba/orlando-magic-@-washington-wizards-36361509)
 Magic at Wizards — 5:00 p.m. ET
-Desmond Bane - Made Threes
-Desmond Bane Over
-O 0.5
-+104
+Moneyline
+Total Points
+Spread
+[Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds)
+@
+* * *
+[Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/odds)
+-100000
+O 216.5
+-114
+-24.5
++102
++8000
+U 216.5
+-114
++24.5
+-136
 Nov 28 10:11pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/orlando-magic-@-washington-wizards-36361509)
 Odds/lines subject to change
 [Desmond Bane](https://sportsbook.fanduel.com/teams/nba/roster/desmond-bane-2930) has become one of the NBA’s most productive perimeter threats for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster). 
@@ -45,8 +58,8 @@ He has attempted at least seven triples in each of his last five games, giving h
 Nets at Hornets — 6:00 p.m. ET
 Brandon Miller - Points
 Brandon Miller Under
-U 17.5
--122
+U 15.5
+-138
 Nov 28 11:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-charlotte-hornets-36361510)
 Odds/lines subject to change
 [Brandon Miller](https://sportsbook.fanduel.com/teams/nba/roster/brandon-miller-3190) enters this matchup averaging 20.9 points for the [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster), but his shooting efficiency has been a concern. He’s got a 37.2% field-goal percentage for the season, and Miller has exceeded 21.5 points in only three of his last 10 games. 
@@ -99,25 +112,25 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Cavaliers vs. Heat Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+5m
+Find Cavaliers vs. Heat predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
+## [Spurs vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Spurs vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
-17m
+31m
 Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-9h
+10h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -145,7 +158,7 @@ Link
   * **Coverage:**
 
 
-The Milwaukee Bucks (2-18) are heavy underdogs (by 11.5 points) to break an eight-game home losing streak when they host the Oklahoma City Thunder (10-9) on Saturday, November 28, 2026 at 8 p.m. ET. The matchup has an over/under of 228.5.
+The Oklahoma City Thunder (10-9) will attempt to break a three-game win streak when they visit the Milwaukee Bucks (2-18) on Saturday, November 28, 2026 at Fiserv Forum as heavy, 12.5-point favorites. The matchup airs at 8 p.m. ET on Milwaukee Bucks. The matchup's over/under is set at 223.5.
 ## Bucks vs. Thunder Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -155,30 +168,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Thunder win (84.2%)
 ## Bucks vs. Thunder Betting Trends
-  * The Thunder have covered the spread in a game eight times this season (8-11-0).
-  * In the Bucks' 20 games this year, they have nine wins against the spread.
-  * Thunder games have finished with a final combined score above the over/under 10 times out of 20 chances this season.
+  * The Thunder are 8-11-0 against the spread this season.
+  * The Bucks are 9-11-0 against the spread this year.
+  * This season, 10 of the Thunder's games have gone over the point total out of 20 chances.
   * Bucks games this year have gone over the total in 10 of 20 opportunities (50%).
-  * When playing at home, Oklahoma City owns a better record against the spread (4-4-0) compared to its ATS record in away games (4-7-0).
-  * The Thunder have hit the over on the over/under in a lower percentage of home games (50%) than road tilts (54.5%).
-  * Milwaukee has been better against the spread on the road (6-4-0) than at home (3-7-0) this year.
-  * In terms of the over/under, Bucks games have finished over 50% of the time this year, both at home (five of 10) and away (five of 10).
+  * Against the spread, Oklahoma City has played better at home, covering four times in eight home games, and four times in 11 road games.
+  * The Thunder have exceeded the over/under less consistently when playing at home, hitting the over in four of eight home matchups (50%). In road games, they have hit the over in six of 11 games (54.5%).
+  * Against the spread, Milwaukee has had better results on the road (6-4-0) than at home (3-7-0).
+  * Bucks games have finished above the over/under 50% of the time both at home (five of 10) and on the road (five of 10) this season.
 
 
 ## Thunder Leaders
-  * Shai Gilgeous-Alexander averages 32.1 points, 4.1 rebounds and 4.7 assists, shooting 48% from the field and 36.1% from beyond the arc, with 2.4 made treys per game.
-  * Isaiah Hartenstein is averaging 8.4 points, 10.8 rebounds and 3.9 assists. At the other end, he averages 1 steal and 0.4 blocked shots.
-  * Ajay Mitchell averages 17.2 points, 3.6 rebounds and 3.5 assists, shooting 47.9% from the floor and 31.5% from beyond the arc, with 1 made 3-pointers per contest.
-  * Jared McCain is averaging 13.9 points, 1.6 assists and 3.3 boards.
-  * Kenrich Williams is averaging 8.5 points, 4 boards and 1.6 assists. At the other end, he averages 0.8 steals and 0.3 blocked shots.
+  * Shai Gilgeous-Alexander is averaging 32.1 points, 4.7 assists and 4.1 boards.
+  * Isaiah Hartenstein averages 8.4 points, 10.8 rebounds and 3.9 assists, shooting 54.0% from the field.
+  * Ajay Mitchell averages 17.2 points, 3.6 boards and 3.5 assists, shooting 47.9% from the floor and 31.5% from beyond the arc, with 1.0 made treys per contest.
+  * Jared McCain's numbers on the season are 13.9 points, 3.3 boards and 1.6 assists per contest, shooting 40.7% from the field and 32.1% from downtown, with an average of 2.2 made treys.
+  * Kenrich Williams' numbers on the season are 8.5 points, 4.0 rebounds and 1.6 assists per contest, shooting 48.0% from the field and 43.9% from beyond the arc, with an average of 1.5 made 3-pointers.
 
 
 ## Bucks Leaders
-  * Tyler Herro averages 22.2 points for the Bucks, plus 4.3 boards and 4.5 assists.
-  * The Bucks are receiving 14.5 points, 5.1 rebounds and 2.9 assists per game from Jaime Jaquez Jr.
-  * Per game, Brayden Burries gets the Bucks 11.6 points, 5.6 boards and 2.5 assists, plus 0.9 steals and 0.2 blocks.
-  * Kyle Kuzma averages 12.5 points, 5 boards and 2.4 assists. He is draining 44% of his shots from the floor and 33.7% from beyond the arc, with 1.8 triples per contest.
-  * Myles Turner averages 7.9 points, 6.6 rebounds and 2.6 assists. He is making 38.6% of his shots from the field and 32.1% from beyond the arc, with 1.4 triples per game.
+  * Tyler Herro averages 22.2 points, 4.3 rebounds and 4.5 assists. He is also draining 46.3% of his shots from the floor and 39.6% from beyond the arc, with 2.9 triples per game.
+  * Jaime Jaquez Jr. averages 14.5 points, 5.1 boards and 2.9 assists. He is also making 46.7% of his shots from the floor and 39.1% from beyond the arc, with 1.7 treys per game.
+  * Brayden Burries averages 11.6 points, 5.6 boards and 2.5 assists. He is draining 45.3% of his shots from the field and 30.3% from beyond the arc, with 1.2 triples per contest.
+  * The Bucks get 12.5 points per game from Kyle Kuzma, plus 5.0 rebounds and 2.4 assists.
+  * The Bucks get 7.9 points per game from Myles Turner, plus 6.6 rebounds and 2.6 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -187,25 +200,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Cavaliers vs. Heat Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+5m
+Find Cavaliers vs. Heat predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
+## [Spurs vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Spurs vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
-17m
+31m
 Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-9h
+10h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -233,7 +246,7 @@ Link
   * **Coverage:** WAXN, DAZN-CHA, YES, and DAZN-YES
 
 
-The Charlotte Hornets (4-13) are favored (-6.5) to break a six-game losing streak when they host the Brooklyn Nets (4-14) at 6 p.m. ET on Saturday, November 28, 2026 at Spectrum Center. The matchup airs on WAXN, DAZN-CHA, YES, and DAZN-YES. The matchup has an over/under of 212.5.
+The Charlotte Hornets (4-13) are 6.5-point underdogs as they attempt to break a six-game losing streak when they host the Brooklyn Nets (4-14) on Saturday, November 28, 2026 at Spectrum Center. The game airs at 6 p.m. ET on WAXN, DAZN-CHA, YES, and DAZN-YES. The over/under in the matchup is 212.5.
 ## Hornets vs. Nets Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -241,32 +254,32 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
  |  
 ## Hornets vs. Nets Prediction & Pick
 _All NBA win probability predictions and picks are according to numberFire._  
-**Prediction:** Hornets win (85.2%)
+**Prediction:**
 ## Hornets vs. Nets Betting Trends
-  * The Hornets are 6-11-0 against the spread this season.
-  * The Nets have played 18 games, with nine wins against the spread.
-  * Hornets games have gone over the total seven times out of 18 chances this season.
-  * Nets games this season have eclipsed the over/under 12 times in 18 opportunities (66.7%).
-  * Charlotte has done a better job covering the spread on the road (3-5-0) than it has in home games (3-6-0).
-  * The Hornets have exceeded the over/under in a higher percentage of games at home (44.4%) than road tilts (37.5%).
-  * This season, Brooklyn is 2-5-0 at home against the spread (.286 winning percentage). Away, it is 7-4-0 ATS (.636).
-  * Nets games have gone above the over/under more often at home (five times out of seven) than on the road (seven of 11) this year.
+  * The Hornets have registered a 6-11-0 record against the spread this season.
+  * Against the spread, the Nets are 9-9-0 this year.
+  * Hornets games have finished with a final combined score above the over/under seven times out of 18 chances this season.
+  * Nets games this year have hit the over on 12 of 18 set point totals (66.7%).
+  * Against the spread, Charlotte has fared worse at home, covering three times in nine home games, and three times in eight road games.
+  * In home games, the Hornets go over the total 44.4% of the time (four of nine games). They've hit the over in 37.5% of games on the road (three of eight contests).
+  * Against the spread, Brooklyn has had better results on the road (7-4-0) than at home (2-5-0).
+  * Nets games have gone above the over/under more often at home (five times out of seven) than away (seven of 11) this season.
 
 
 ## Hornets Leaders
-  * Naz Reid is averaging 17.7 points, 8.3 boards and 2.4 assists. Defensively, he averages 0.9 steals and 0.6 blocked shots.
-  * Brandon Miller averages 20.9 points, 4.5 rebounds and 2.6 assists, shooting 37.2% from the floor and 30.3% from downtown, with 3.1 made treys per game.
-  * Moussa Diabate is averaging 9.9 points, 10.8 rebounds and 2.1 assists. At the other end, he averages 1.2 steals and 1 block.
-  * Grayson Allen is averaging 14.9 points, 3.3 assists and 3.1 rebounds.
-  * Sion James is averaging 5.7 points, 3.9 boards and 3 assists.
+  * Naz Reid averages 17.7 points, 8.3 rebounds and 2.4 assists, shooting 38.2% from the field and 34.1% from downtown, with 2.5 made treys per game.
+  * Brandon Miller's numbers on the season are 20.9 points, 4.5 boards and 2.6 assists per contest, shooting 37.2% from the field and 30.3% from downtown, with an average of 3.1 made treys.
+  * Moussa Diabate's numbers on the season are 9.9 points, 10.8 boards and 2.1 assists per contest, shooting 63.2% from the field.
+  * Grayson Allen's numbers on the season are 14.9 points, 3.1 rebounds and 3.3 assists per game, shooting 44.8% from the field and 45.8% from beyond the arc (eighth in NBA), with an average of 3.4 made treys (fifth in NBA).
+  * Sion James is averaging 5.7 points, 3.0 assists and 3.9 boards.
 
 
 ## Nets Leaders
-  * Julius Randle averages 21.9 points, 6 rebounds and 4.6 assists. He is also sinking 48.7% of his shots from the floor and 32.9% from beyond the arc, with 1.6 triples per contest.
-  * Michael Porter Jr.'s numbers on the season are 19 points, 6.8 rebounds and 1.6 assists per game. He is sinking 44.5% of his shots from the field and 37% from beyond the arc, with an average of 2.9 triples.
-  * The Nets receive 8.8 points per game from Day'Ron Sharpe, plus 7.4 rebounds and 4 assists.
-  * Noah Clowney averages 7.4 points, 4.1 boards and 1.2 assists. He is making 43.8% of his shots from the field and 31.7% from 3-point range, with 1.1 treys per contest.
-  * The Nets are receiving 12.6 points, 2 boards and 3.5 assists per game from Mikel Brown Jr.
+  * Julius Randle averages 21.9 points, 6.0 rebounds and 4.6 assists. He is also draining 48.7% of his shots from the field and 32.9% from beyond the arc, with 1.6 triples per game.
+  * Per game, Michael Porter Jr. gets the Nets 19.0 points, 6.8 boards and 1.6 assists. He also averages 1.2 steals and 0.4 blocks.
+  * The Nets get 8.8 points per game from Day'Ron Sharpe, plus 7.4 rebounds and 4.0 assists.
+  * The Nets are getting 7.4 points, 4.1 boards and 1.2 assists per game from Noah Clowney.
+  * Per game, Mikel Brown Jr. gives the Nets 12.6 points, 2.0 rebounds and 3.5 assists, plus 0.7 steals and 0.1 blocks.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -275,25 +288,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Cavaliers vs. Heat Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Cavaliers vs. Heat predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
+## [Spurs vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Spurs vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
-17m
+32m
 Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-9h
+10h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -321,7 +334,7 @@ Link
   * **Coverage:** CHSN, CHSN App, and DAZN-IND
 
 
-The Indiana Pacers (6-13) are slightly favored (by 1.5 points) to break a four-game road losing streak when they visit the Chicago Bulls (6-12) on Saturday, November 28, 2026 at 8 p.m. ET. The point total for the matchup is 232.5.
+The Indiana Pacers (6-13) are slightly favored (by 1.5 points) to break a four-game road losing streak when they visit the Chicago Bulls (6-12) on Saturday, November 28, 2026 at 8 p.m. ET. The matchup has an over/under set at 231.5 points.
 ## Bulls vs. Pacers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -331,30 +344,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Bulls win (67.6%)
 ## Bulls vs. Pacers Betting Trends
-  * The Pacers have covered the spread 10 times in 19 games with a set spread.
-  * In the Bulls' 18 games this year, they have 11 wins against the spread.
-  * Pacers games have gone over the total eight times out of 18 chances this season.
-  * Bulls games this year have gone over the total in nine of 18 opportunities (50%).
-  * Indiana sports a worse record against the spread in home games (5-5-0) than it does on the road (5-4-0).
-  * The Pacers have hit the over on the total in one of 10 home games (10%). They've done better on the road, topping the total in seven of nine matchups (77.8%).
-  * In 2026-27 against the spread, Chicago has a better winning percentage at home (.750, 6-2-0 record) than on the road (.500, 5-5-0).
-  * Both at home (four of eight) and on the road (five of 10), the Bulls' games have gone over (in terms of the over/under) 50% of the time.
+  * The Pacers have put together a record of 10-9-0 against the spread this season.
+  * The Bulls are 11-7-0 against the spread this season.
+  * This season, eight of the Pacers' games have gone over the point total out of 18 chances.
+  * The Bulls have eclipsed the over/under 50% of the time this year (nine of 18 games with a set point total).
+  * Indiana has covered the spread in a lower percentage of its home games than away games. It has covered five times in 10 games at home, and it has covered five times in nine games on the road.
+  * The Pacers have gone over the total in one of 10 home games (10%). They've fared better in away games, going over the total in seven of nine matchups (77.8%).
+  * This season, Chicago is 6-2-0 at home against the spread (.750 winning percentage). Away, it is 5-5-0 ATS (.500).
+  * Both at home (four of eight) and away (five of 10), the Bulls' games have finished over (in terms of the over/under) 50% of the time.
 
 
 ## Pacers Leaders
-  * Pascal Siakam averages 22.3 points, 6 rebounds and 3.6 assists, shooting 49.3% from the field and 35.3% from beyond the arc, with 1.7 made treys per contest.
-  * Andrew Nembhard's numbers on the season are 16 points, 2.4 rebounds and 7.3 assists per game, shooting 43.3% from the floor and 41% from downtown, with an average of 2.3 made 3-pointers.
-  * Quenton Jackson averages 8.9 points, 3.4 boards and 2.7 assists, shooting 46.6% from the floor and 32.3% from downtown, with 1.1 made treys per contest.
+  * Pascal Siakam's numbers on the season are 22.3 points, 6.0 rebounds and 3.6 assists per contest, shooting 49.3% from the field and 35.3% from downtown, with an average of 1.7 made 3-pointers.
+  * Andrew Nembhard is averaging 16.0 points, 7.3 assists and 2.4 rebounds.
+  * Quenton Jackson averages 8.9 points, 3.4 rebounds and 2.7 assists.
   * Ivica Zubac is averaging 10.6 points, 1.8 assists and 9.6 boards.
-  * Kelly Oubre Jr. is averaging 12.1 points, 3.4 rebounds and 1.1 assists. Defensively, he averages 0.7 steals and 0.9 blocked shots.
+  * Kelly Oubre Jr.'s numbers on the season are 12.1 points, 3.4 boards and 1.1 assists per game, shooting 47.5% from the field and 28.6% from downtown, with an average of 1.2 made treys.
 
 
 ## Bulls Leaders
-  * Josh Giddey averages 10.4 points for the Bulls, plus 6.4 rebounds and 9.2 assists.
-  * The Bulls get 15.6 points per game from Matas Buzelis, plus 4.8 boards and 1.8 assists.
-  * The Bulls are getting 14.1 points, 7.5 rebounds and 2.2 assists per game from Jalen Smith.
-  * The Bulls get 11.1 points per game from Tre Jones, plus 2.3 boards and 4.2 assists.
-  * The Bulls are getting 10.3 points, 2.9 boards and 2 assists per game from Buddy Hield.
+  * Josh Giddey is averaging 10.4 points, 6.4 rebounds and 9.2 assists for the Bulls.
+  * Matas Buzelis' numbers on the season are 15.6 points, 4.8 boards and 1.8 assists per game. He is making 46.2% of his shots from the floor and 36.2% from beyond the arc, with an average of 2.1 treys.
+  * Jalen Smith averages 14.1 points, 7.5 rebounds and 2.2 assists. He is sinking 54.7% of his shots from the floor and 40.3% from beyond the arc, with 2.1 treys per contest.
+  * Per game, Tre Jones gets the Bulls 11.1 points, 2.3 boards and 4.2 assists, plus 1.1 steals and 0.2 blocks.
+  * Buddy Hield's numbers on the season are 10.3 points, 2.9 rebounds and 2.0 assists per contest. He is making 50.0% of his shots from the floor and 43.0% from beyond the arc, with an average of 2.3 triples.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -363,25 +376,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Cavaliers vs. Heat Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Cavaliers vs. Heat predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
+## [Spurs vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Spurs vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
-18m
+32m
 Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-9h
+10h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -409,7 +422,7 @@ Link
   * **Coverage:**
 
 
-The Philadelphia 76ers (16-4) visit the Houston Rockets (14-5) after winning four straight road games. The Rockets are double-digit favorites by 13.5 points in the contest, which begins at 8:30 p.m. ET on Saturday, November 28, 2026. The over/under in the matchup is set at 219.5.
+The Houston Rockets (14-5) host the Philadelphia 76ers (16-4) after winning five straight home games. The Rockets are double-digit favorites by 13.5 points in the contest, which tips at 8:30 p.m. ET on Saturday, November 28, 2026. The point total in the matchup is set at 219.5.
 ## Rockets vs. 76ers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -419,30 +432,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Rockets win (77.6%)
 ## Rockets vs. 76ers Betting Trends
-  * The Rockets have covered the spread 12 times in 19 games with a set spread.
-  * In the 76ers' 20 games this season, they have 11 wins against the spread.
-  * This season, Rockets games have hit the over 11 times out of 20 chances.
-  * 76ers games this year have gone over the total in 10 of 20 opportunities (50%).
-  * Houston has covered the spread in a higher percentage of its home games than away games. It has covered seven times in 10 opportunities when playing at home, and it has covered five times in nine opportunities on the road.
-  * Looking at point totals, the Rockets hit the over less consistently in home games, as they've eclipsed the total five times in 10 opportunities this season (50%). On the road, they have hit the over six times in nine opportunities (66.7%).
+  * The Rockets have compiled a 12-7-0 record against the spread this season.
+  * The 76ers are 11-9-0 against the spread this year.
+  * Rockets games have finished with a final combined score above the over/under 11 times out of 20 chances this season.
+  * 76ers games this year have hit the over on 10 of 20 set point totals (50%).
+  * Against the spread, Houston has performed better at home, covering seven times in 10 home games, and five times in nine road games.
+  * The Rockets have gone over the over/under in five of 10 home games (50%). They've fared better on the road, topping the total in six of nine matchups (66.7%).
   * Against the spread, Philadelphia has had better results on the road (6-3-0) than at home (5-6-0).
-  * 76ers games have finished above the over/under 54.5% of the time at home (six of 11), and 44.4% of the time on the road (four of nine).
+  * In 2026-27, a higher percentage of the 76ers' games have finished above the over/under at home (54.5%, six of 11) compared to on the road (44.4%, four of nine).
 
 
 ## Rockets Leaders
-  * Alperen Sengun is averaging 22 points, 9.3 boards and 7.2 assists. Defensively, he averages 0.9 steals and 0.9 blocked shots.
-  * Kevin Durant averages 21.5 points, 5.6 boards and 3.7 assists, shooting 50.8% from the floor and 39.7% from downtown, with 1.6 made 3-pointers per contest.
-  * Amen Thompson is averaging 16.4 points, 7.1 rebounds and 3.3 assists. At the other end, he averages 0.9 steals and 0.8 blocked shots.
-  * Jabari Smith Jr. is averaging 15.4 points, 6.1 rebounds and 2.1 assists.
-  * Fred VanVleet is averaging 13.8 points, 2.9 boards and 5.6 assists.
+  * Alperen Sengun's numbers on the season are 22.0 points, 9.3 boards and 7.2 assists per game, shooting 54.9% from the field and 51.4% from beyond the arc (third in NBA), with an average of 1.1 made treys.
+  * Kevin Durant averages 21.5 points, 5.6 rebounds and 3.7 assists, shooting 50.8% from the field and 39.7% from downtown, with 1.6 made treys per game.
+  * Amen Thompson averages 16.4 points, 7.1 boards and 3.3 assists, shooting 56.3% from the field (10th in NBA).
+  * Jabari Smith Jr. is averaging 15.4 points, 6.1 rebounds and 2.1 assists. At the other end, he averages 0.6 steals and 0.9 blocked shots.
+  * Fred VanVleet is averaging 13.8 points, 5.6 assists and 2.9 rebounds.
 
 
 ## 76ers Leaders
-  * Per game, Tyrese Maxey gets the 76ers 25.3 points, 3.2 boards and 5.7 assists. He also averages 1.1 steals and 0.5 blocks.
-  * LeBron James' numbers on the season are 17.4 points, 6.9 boards and 6.8 assists per game. He is making 49.3% of his shots from the field and 33.3% from beyond the arc, with an average of 1.3 treys.
-  * The 76ers get 13.6 points per game from VJ Edgecombe, plus 6.3 rebounds and 4.4 assists.
-  * The 76ers receive 21.4 points per game from Jaylen Brown, plus 6 boards and 3.4 assists.
-  * The 76ers are receiving 10.9 points, 1.8 boards and 1.3 assists per game from Anfernee Simons.
+  * Tyrese Maxey averages 25.3 points, 3.2 rebounds and 5.7 assists. He is also draining 48.6% of his shots from the field and 35.9% from 3-point range, with 2.4 triples per game.
+  * LeBron James averages 17.4 points, 6.9 boards and 6.8 assists. He is also draining 49.3% of his shots from the field and 33.3% from 3-point range, with 1.3 treys per contest.
+  * Per game, VJ Edgecombe provides the 76ers 13.6 points, 6.3 boards and 4.4 assists, plus 1.7 steals (10th in league) and 0.4 blocks.
+  * The 76ers get 21.4 points per game from Jaylen Brown, plus 6.0 boards and 3.4 assists.
+  * Anfernee Simons' numbers on the season are 10.9 points, 1.8 boards and 1.3 assists per game. He is sinking 44.8% of his shots from the field and 40.3% from 3-point range, with an average of 2.4 triples.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -451,25 +464,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Cavaliers vs. Heat Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Cavaliers vs. Heat predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
+## [Spurs vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Spurs vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
-18m
+32m
 Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-9h
+10h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
 
 
@@ -539,23 +552,23 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Cavaliers vs. Heat Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Cavaliers vs. Heat predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/cavaliers-vs-heat-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
+## [Spurs vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+6m
+Find Spurs vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 29 NBA matchup.
+[](https://www.fanduel.com/research/spurs-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-29-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - November 29](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
-18m
+32m
 Preview NBA games for Sunday, November 29, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-11-29-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-9h
+10h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Bucks vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Bucks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/bucks-vs-thunder-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Rockets vs. 76ers Prediction, Odds, Picks, Best Bets for Nov. 28](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
-16h
-Find Rockets vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Nov. 28 NBA matchup.
-[](https://www.fanduel.com/research/rockets-vs-76ers-prediction-nba-odds-spread-best-bets-for-11-28-2026)
 
