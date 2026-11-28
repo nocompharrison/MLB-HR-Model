@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-11-28 | updated 2026-11-28 16:35 ET
+# NBA transcripts | 2026-11-28 | updated 2026-11-28 17:08 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 7 files in NBA/transcripts/2026-11-28:
 NBA/transcripts/2026-11-28/NSsebz1whPY_PickDawgz_NBA_Alternate_Line_Prediction_11_28_26_The_Extendo_Clip.txt
@@ -15,11 +15,11 @@ NONE    channel SGPN: nothing new in the date window (or everything already save
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
-NOCAPS  RotoGrinders I8V_-x5Mays NBA DFS Picks & Strategy for #DraftKings & #FanDuel (11/28/2  (no captions; Groq: still live - audio not final yet)
+NOCAPS  RotoGrinders I8V_-x5Mays NBA DFS Picks & Strategy for #DraftKings & #FanDuel (11/28/2  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel Stokastic: nothing new in the date window (or everything already saved)
+NOCAPS  Stokastic b-7_mpkK-hQ NBA DFS Live Before Lock (Saturday 11/28/26) | DraftKings &   (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
 NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
