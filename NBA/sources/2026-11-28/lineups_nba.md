@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-11-28 17:08 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-11-28 18:04 ET -->
 
 
 ---
@@ -968,6 +968,16 @@ Let’s dive into three player props that catch our eye for Tuesday’s action. 
 
 ### **Paul George (Celtics vs. Wizards) Over Points + Rebounds**
 
+[](https://www.lineups.com/)
+
+![Image 32](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10189.png)Paul George
+
+[![Image 33: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/12681/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/12681/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/12681/kalshi_sc)
+
+[![Image 34: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/12681/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/12681/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/12681/kalshi_sc)
+
+[![Image 35](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/paul_george/player_12681 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 George is off the injury report for Tuesday’s game after getting Sunday’s loss to the Warriors off for rest. The veteran forward has quickly proven a good fit in Boston, where he’s averaging 19.9 points (on 40.7% three-point shooting), 5.6 rebounds, 3.8 assists and 2.2 steals per contest over 30.1 minutes per game. George is averaging 18.9 field-goal + free-throw attempts per game as well, so his usage remains very encouraging despite sharing the floor with Jayson Tatum.
 
 The Wizards are solid targets for the veteran forward, as Washington is allowing the sixth-most points per home game (118.8) and the third-most points + rebounds per game in that split as well (175.0). George has also been at his best on the road, where he’s putting up 27.2 points + rebounds on 46.2% shooting, including 40.6% three-point shooting, across 29.1 minutes per contest. He’s 7-5 to the Over on the 23.5 over his last 12 as well, and he finished on the hook with 23 in one other instance.
@@ -975,6 +985,14 @@ The Wizards are solid targets for the veteran forward, as Washington is allowing
 **Original Line Publish:** 23.5
 
 ### **Kyrie Irving (Mavericks vs. Nuggets) Over Points + Assists**
+
+[](https://www.lineups.com/)
+
+![Image 36](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10194.png)Kyrie Irving
+
+[![Image 37: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/12742/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/12742/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/12742/kalshi_sc)
+
+[![Image 38](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/kyrie_irving/player_12742 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Irving has looked good in his first 14 games back from his 2024-25 ACL tear, averaging 22.0 points, 4.6 assists, 3.6 rebounds and 1.2 steals per contest over 30.7 minutes per game. As the latter figure reflects, Irving is being handled with some caution, but he’s proven an effective complement to Cooper Flagg and is averaging a solid 20.5 field-goal + free-throw attempts per contest. The talented point guard now faces a Nuggets team that’s been more vulnerable defensively than in recent years and should ensure a competitive matchup where Irving should see plenty of minutes.
 
@@ -1010,27 +1028,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 32: Mason Rudolph](https://www.lineups.com/wp-content/uploads/2026/11/Rudolph-150x150.jpg)](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
+[![Image 39: Mason Rudolph](https://www.lineups.com/wp-content/uploads/2026/11/Rudolph-150x150.jpg)](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
 
 [](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
 #### [](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)[Broncos-Steelers DFS Picks: Best Value Plays, NFL Week 12](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
 
-[![Image 33: Jonah Coleman](https://www.lineups.com/wp-content/uploads/2026/11/JonahColeman-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
+[![Image 40: Jonah Coleman](https://www.lineups.com/wp-content/uploads/2026/11/JonahColeman-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
 
 [](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
 #### [](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)[Broncos-Steelers Picks, Predictions & Odds: Black Friday Game](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
 
-[![Image 34: Jaylen Warren](https://www.lineups.com/wp-content/uploads/2026/11/JaylenWarren-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
+[![Image 41: Jaylen Warren](https://www.lineups.com/wp-content/uploads/2026/11/JaylenWarren-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
 
 [](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
 #### [](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)[Broncos-Steelers Touchdown Picks: Jonah Coleman & Jaylen Warren Anytime TD Bets, NFL Week 12](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
 
-[![Image 35: Bo Nix, Broncos](https://www.lineups.com/wp-content/uploads/2026/11/Bo-Nix-Broncos-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
+[![Image 42: Bo Nix, Broncos](https://www.lineups.com/wp-content/uploads/2026/11/Bo-Nix-Broncos-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
 
 [](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
 #### [](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)[Broncos-Steelers Player Props: Michael Pittman, Bo Nix and Pat Freiermuth Best Bets, NFL Week 12](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 43: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
@@ -1041,7 +1059,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 37: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 38: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 44: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 45: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -1056,7 +1074,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 39: Mason Rudolph](https://www.lineups.com/wp-content/uploads/2026/11/Rudolph-390x230.jpg)](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
+[![Image 46: Mason Rudolph](https://www.lineups.com/wp-content/uploads/2026/11/Rudolph-390x230.jpg)](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1066,7 +1084,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)November 26, 2026
 
-[![Image 40: Jonah Coleman](https://www.lineups.com/wp-content/uploads/2026/11/JonahColeman-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
+[![Image 47: Jonah Coleman](https://www.lineups.com/wp-content/uploads/2026/11/JonahColeman-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1076,7 +1094,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)November 26, 2026
 
-[![Image 41: Jaylen Warren](https://www.lineups.com/wp-content/uploads/2026/11/JaylenWarren-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
+[![Image 48: Jaylen Warren](https://www.lineups.com/wp-content/uploads/2026/11/JaylenWarren-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1086,7 +1104,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)November 26, 2026
 
-[![Image 42: Bo Nix, Broncos](https://www.lineups.com/wp-content/uploads/2026/11/Bo-Nix-Broncos-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
+[![Image 49: Bo Nix, Broncos](https://www.lineups.com/wp-content/uploads/2026/11/Bo-Nix-Broncos-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1096,7 +1114,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)November 26, 2026
 
-[![Image 43: Patrick Mahomes](https://www.lineups.com/wp-content/uploads/2026/11/Mahomes-390x230.jpg)](https://www.lineups.com/articles/chiefs-bills-picks-predictions-odds-nfl-thanksgiving/)
+[![Image 50: Patrick Mahomes](https://www.lineups.com/wp-content/uploads/2026/11/Mahomes-390x230.jpg)](https://www.lineups.com/articles/chiefs-bills-picks-predictions-odds-nfl-thanksgiving/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1106,7 +1124,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)November 25, 2026
 
-[![Image 44: Saquon Barkley](https://www.lineups.com/wp-content/uploads/2026/11/Saquon-Barkley-390x230.jpg)](https://www.lineups.com/articles/eagles-cowboys-picks-predictions-odds-nfl-thanksgiving/)
+[![Image 51: Saquon Barkley](https://www.lineups.com/wp-content/uploads/2026/11/Saquon-Barkley-390x230.jpg)](https://www.lineups.com/articles/eagles-cowboys-picks-predictions-odds-nfl-thanksgiving/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1550,6 +1568,18 @@ Let’s dive into three player props that catch our eye for Monday’s action. B
 
 ### **Scottie Barnes (Raptors vs. Bucks) Over Points**
 
+[](https://www.lineups.com/)
+
+![Image 32](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10220.png)Scottie Barnes
+
+[![Image 33: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/147548/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/147548/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/147548/kalshi_sc)
+
+[![Image 34: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/147548/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/147548/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/147548/kalshi_sc)
+
+[![Image 35: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/147548/kalshi_sc)[To Win Defensive Player of the Year](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/147548/kalshi_sc)[5¢](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/147548/kalshi_sc)
+
+[![Image 36](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/scottie_barnes/player_147548 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 Barnes is putting together a career-best season that includes a career-best average of 24.3 points, a figure over four points a game better than his prior high-water mark of 19.9 points in the 2023-24 season. The highly versatile forward is shooting a crisp 49.5% as well, and Barnes boasts a massive, team-high 34.1% usage rate and average of 30.8 points per 36 minutes with RJ Barrett (hamstring), who’ll remain sidelined Monday, off the floor.
 
 Barnes has recorded at least 20 points in nine of 10 games this season, a sample where he’s shot 52.8%. The opposing Bucks have been highly targetable all season for Overs, and they’re surrendering an Eastern Conference-high 30.9 offensive efficiency rating to power forwards. Milwaukee is also conceding 51.4% shooting in the last three games, and the eighth-most made three-pointers per road game (15.0) on the season.
@@ -1560,6 +1590,18 @@ Given Barnes’ current usage and his track record against the 19.5, this prop i
 
 ### **James Harden (Cavaliers vs. Bulls) Over Points + Assists**
 
+[](https://www.lineups.com/)
+
+![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10192.png)James Harden
+
+[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_sc)
+
+[![Image 39: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_sc)
+
+[![Image 40: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/11801/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/11801/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/11801/kalshi_sc)
+
+[![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/james_harden/player_11801 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 Harden has admittedly been a tough player to figure out this season, with the most recent evidence of such coming with his vintage 51-point outburst over 40 minutes against the Pacers on Friday. Harden does have 20- and 32-point tallies in two other November games as well, however, and despite a forgettable 3-for-10 showing from the field in his first meeting with the Bulls three games ago, he still mustered 19 points + assists.
 
 Given Chicago’s pace of play and defensive struggles this season, not to mention some of Harden’s recent performances, banking on a slight improvement in the rematch isn’t the most outlandish bet to make. The Bulls are averaging an NBA-high 108.1 possessions per game and surrendering the third-highest offensive efficiency rating to point guards (32.4), along with 48.0% shooting, including 42.3% from three-point range. Chicago is also allowing a league-high 29.1 assists per game, and Harden is supplying 32.6 points + assists across the last four games.
@@ -1569,6 +1611,18 @@ Finally, it’s worth noting Cleveland’s slate-high 124.5-point implied team t
 **Original Line Publish**: 25.5
 
 ### **Fred VanVleet (Rockets vs. Clippers) Over Points + Assists**
+
+[](https://www.lineups.com/)
+
+![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10200.png)Fred VanVleet
+
+[![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661960/underdog_sc)[O/U Points Scored (vs. PHI)](https://lineups.go.metabet.io/bet/nba_game_player_points/661960/underdog_sc)[12.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661960/underdog_sc)
+
+[![Image 44: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661960/underdog_sc)[O/U Total Rebounds (vs. PHI)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661960/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661960/underdog_sc)
+
+[![Image 45: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661960/underdog_sc)[O/U Total Assists (vs. PHI)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661960/underdog_sc)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/661960/underdog_sc)
+
+[![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/fred_vanvleet/player_56167 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 VanVleet has been productive in his first 14 games back from a lost 2025-26 season due to an ACL tear, as the veteran guard is averaging 14.4 points, 5.7 assists, 2.9 rebounds and 1.1 steals per contest. VanVleet is also draining his 7.3 three-point attempts per game at a 39.2% clip, the second-highest figure of his career in that category. VanVleet is averaging 17.6 points + assists per home game, where he’s been even better from long range with a 40.0% success rate.
 
@@ -1606,27 +1660,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 32: Mason Rudolph](https://www.lineups.com/wp-content/uploads/2026/11/Rudolph-150x150.jpg)](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
+[![Image 47: Mason Rudolph](https://www.lineups.com/wp-content/uploads/2026/11/Rudolph-150x150.jpg)](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
 
 [](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
 #### [](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)[Broncos-Steelers DFS Picks: Best Value Plays, NFL Week 12](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
 
-[![Image 33: Jonah Coleman](https://www.lineups.com/wp-content/uploads/2026/11/JonahColeman-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
+[![Image 48: Jonah Coleman](https://www.lineups.com/wp-content/uploads/2026/11/JonahColeman-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
 
 [](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
 #### [](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)[Broncos-Steelers Picks, Predictions & Odds: Black Friday Game](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
 
-[![Image 34: Jaylen Warren](https://www.lineups.com/wp-content/uploads/2026/11/JaylenWarren-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
+[![Image 49: Jaylen Warren](https://www.lineups.com/wp-content/uploads/2026/11/JaylenWarren-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
 
 [](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
 #### [](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)[Broncos-Steelers Touchdown Picks: Jonah Coleman & Jaylen Warren Anytime TD Bets, NFL Week 12](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
 
-[![Image 35: Bo Nix, Broncos](https://www.lineups.com/wp-content/uploads/2026/11/Bo-Nix-Broncos-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
+[![Image 50: Bo Nix, Broncos](https://www.lineups.com/wp-content/uploads/2026/11/Bo-Nix-Broncos-150x150.jpg)](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
 
 [](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
 #### [](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)[Broncos-Steelers Player Props: Michael Pittman, Bo Nix and Pat Freiermuth Best Bets, NFL Week 12](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 51: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
@@ -1637,7 +1691,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 37: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 38: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 52: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 53: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -1652,7 +1706,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 39: Mason Rudolph](https://www.lineups.com/wp-content/uploads/2026/11/Rudolph-390x230.jpg)](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
+[![Image 54: Mason Rudolph](https://www.lineups.com/wp-content/uploads/2026/11/Rudolph-390x230.jpg)](https://www.lineups.com/articles/brocnos-steelers-dfs-picks-best-value-plays-nfl-week-12/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1662,7 +1716,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)November 26, 2026
 
-[![Image 40: Jonah Coleman](https://www.lineups.com/wp-content/uploads/2026/11/JonahColeman-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
+[![Image 55: Jonah Coleman](https://www.lineups.com/wp-content/uploads/2026/11/JonahColeman-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-picks-predictions-odds-black-friday-game/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1672,7 +1726,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)November 26, 2026
 
-[![Image 41: Jaylen Warren](https://www.lineups.com/wp-content/uploads/2026/11/JaylenWarren-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
+[![Image 56: Jaylen Warren](https://www.lineups.com/wp-content/uploads/2026/11/JaylenWarren-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-touchdown-picks-jonah-coleman-jaylen-warren-anytime-td-bets-nfl-week-12/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1682,7 +1736,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)November 26, 2026
 
-[![Image 42: Bo Nix, Broncos](https://www.lineups.com/wp-content/uploads/2026/11/Bo-Nix-Broncos-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
+[![Image 57: Bo Nix, Broncos](https://www.lineups.com/wp-content/uploads/2026/11/Bo-Nix-Broncos-390x230.jpg)](https://www.lineups.com/articles/broncos-steelers-player-props-michael-pittman-bo-nix-and-pat-freiermuth-best-bets-nfl-week-12/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1692,7 +1746,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)November 26, 2026
 
-[![Image 43: Patrick Mahomes](https://www.lineups.com/wp-content/uploads/2026/11/Mahomes-390x230.jpg)](https://www.lineups.com/articles/chiefs-bills-picks-predictions-odds-nfl-thanksgiving/)
+[![Image 58: Patrick Mahomes](https://www.lineups.com/wp-content/uploads/2026/11/Mahomes-390x230.jpg)](https://www.lineups.com/articles/chiefs-bills-picks-predictions-odds-nfl-thanksgiving/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1702,7 +1756,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)November 25, 2026
 
-[![Image 44: Saquon Barkley](https://www.lineups.com/wp-content/uploads/2026/11/Saquon-Barkley-390x230.jpg)](https://www.lineups.com/articles/eagles-cowboys-picks-predictions-odds-nfl-thanksgiving/)
+[![Image 59: Saquon Barkley](https://www.lineups.com/wp-content/uploads/2026/11/Saquon-Barkley-390x230.jpg)](https://www.lineups.com/articles/eagles-cowboys-picks-predictions-odds-nfl-thanksgiving/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 

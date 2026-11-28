@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 17:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 18:04 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Nov. 27
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and three-pointers, plus odds from top sportsbooks for Saturday's five-game Nov. 28 slate.
@@ -71,11 +71,21 @@ Tampa Bay Lightning
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
+  * ![Toronto Blue Jays](https://assets.rotowire.com/images/teamlogo/baseball/100TOR.png?v=8)
+[Adrian Morejon](https://www.rotowire.com/baseball/player/adrian-morejon-14068)
+Inks five-year deal with TOR
+MLB
+Toronto Blue Jays
   * ![Atlanta Braves](https://assets.rotowire.com/images/teamlogo/baseball/100ATL.png?v=8)
 [Tyler Mahle](https://www.rotowire.com/baseball/player/tyler-mahle-14058)
 Back with Atlanta
 MLB
 Atlanta Braves
+  * ![New York Mets](https://assets.rotowire.com/images/teamlogo/baseball/100NYM.png?v=8)
+[Alex Vesia](https://www.rotowire.com/baseball/player/alex-vesia-16615)
+Lands with Mets
+MLB
+New York Mets
   * ![St. Louis Cardinals](https://assets.rotowire.com/images/teamlogo/baseball/100STL.png?v=8)
 [Griffin Canning](https://www.rotowire.com/baseball/player/griffin-canning-14783)
 Joining Cardinals
@@ -86,16 +96,6 @@ St. Louis Cardinals
 Signs with South Siders
 MLB
 Chicago White Sox
-  * ![Atlanta Braves](https://assets.rotowire.com/images/teamlogo/baseball/100ATL.png?v=8)
-[Mauricio Dubon](https://www.rotowire.com/baseball/player/mauricio-dubon-13519)
-Staying in Atlanta
-MLB
-Atlanta Braves
-  * ![Baltimore Orioles](https://assets.rotowire.com/images/teamlogo/baseball/100BAL.png?v=8)
-[Braden Nett](https://www.rotowire.com/baseball/player/braden-nett-19244)
-Designated for assignment
-MLB
-Baltimore Orioles
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
@@ -104,6 +104,11 @@ Baltimore Orioles
 Won't play Saturday
 NBA
 Washington Wizards
+  * ![Charlotte Hornets](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Grayson Allen](https://www.rotowire.com/basketball/player/grayson-allen-4454)
+Returning Saturday
+NBA
+Charlotte Hornets
   * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)
 Starting Saturday
@@ -119,11 +124,6 @@ Orlando Magic
 Won't play against OKC
 NBA
 Milwaukee Bucks
-  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)
-Iffy to play Saturday
-NBA
-Chicago Bulls
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -142,15 +142,15 @@ Carolina Panthers
 Won't return for Week 13
 NFL
 Los Angeles Rams
+  * ![Denver Broncos](https://assets.rotowire.com/images/teamlogo/football/DEN.svg?v=12)
+[J.K. Dobbins](https://www.rotowire.com/football/player/jk-dobbins-14418)
+Has suspension lifted
+NFL
+Denver Broncos
   * ![](https://assets.rotowire.com/images/teamlogo/football/fa.svg?v=12)
 [Tua Tagovailoa](https://www.rotowire.com/football/player/tua-tagovailoa-14465)
 Cut loose by Atlanta
 NFL
-  * ![Chicago Bears](https://assets.rotowire.com/images/teamlogo/football/CHI.svg?v=12)
-[Colston Loveland](https://www.rotowire.com/football/player/colston-loveland-18460)
-Avoids IR for now
-NFL
-Chicago Bears
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-28 17:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-28 18:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,45 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-questionable-for-sunday-541371)
+**G** New York Knicks
+Foot
+November 28, 2026
+Clarkson (foot) is [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_45PM.pdf)for Sunday's game versus Atlanta.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Josh Hart](https://www.rotowire.com/basketball/player/josh-hart-4136)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/josh-hart-injury-questionable-for-sunday-541370)
+**F** New York Knicks
+Calf
+November 28, 2026
+Hart (calf) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_45PM.pdf) for Sunday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Miles McBride](https://www.rotowire.com/basketball/player/miles-mcbride-5402)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/miles-mcbride-injury-iffy-for-sunday-541369)
+**G** New York Knicks
+Groin
+November 28, 2026
+McBride (groin) is [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_45PM.pdf)for Sunday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)[Still out Saturday](https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-still-out-saturday-541367)
+**C** Oklahoma City Thunder
+Back
+November 28, 2026
+Williams (back) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_00PM.pdf) for Saturday's game against Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Grayson Allen](https://www.rotowire.com/basketball/player/grayson-allen-4454)[Returning Saturday](https://www.rotowire.com/basketball/headlines/grayson-allen-news-returning-saturday-541366)
+**G** Charlotte Hornets
+November 28, 2026
+Allen (concussion) is [available](https://x.com/HornetsPR/status/2126797546744156542) for Saturday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
 [Tristan da Silva](https://www.rotowire.com/basketball/player/tristan-da-silva-6267)[On bench Saturday](https://www.rotowire.com/basketball/headlines/tristan-da-silva-news-on-bench-saturday-541365)
 **F** Orlando Magic
@@ -165,43 +204,6 @@ Kalkbrenner (hip) is [available](https://x.com/HornetsPR/status/2126737427557650
 **C** Indiana Pacers
 November 28, 2026
 Zubac finished Friday's 111-87 loss to the 76ers with five points (2-7 FG, 1-4 FT), 16 rebounds and two assists across 24 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Pascal Siakam](https://www.rotowire.com/basketball/player/pascal-siakam-3922)[Struggles mightily in blowout loss](https://www.rotowire.com/basketball/headlines/pascal-siakam-news-struggles-mightily-in-blowout-loss-541330)
-**F** Indiana Pacers
-November 28, 2026
-Siakam contributed 11 points (3-14 FG, 0-4 3Pt, 5-6 FT), two rebounds, two assists and one steal over 25 minutes during Friday's 111-87 loss to Philadelphia.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Steven Adams](https://www.rotowire.com/basketball/player/steven-adams-3445)[Ruled out Saturday](https://www.rotowire.com/basketball/headlines/steven-adams-injury-ruled-out-saturday-541328)
-**C** Houston Rockets
-Knee
-November 28, 2026
-Adams (knee) has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_12_30PM.pdf)for Saturday's game against the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Kelly Oubre](https://www.rotowire.com/basketball/player/kelly-oubre-3721)[Struggles in limited minutes](https://www.rotowire.com/basketball/headlines/kelly-oubre-news-struggles-in-limited-minutes-541327)
-**F** Indiana Pacers
-November 28, 2026
-Oubre closed with eight points (1-6 FG, 0-2 3Pt, 6-9 FT), three rebounds, one block and two steals over 17 minutes during Friday's 111-87 loss to the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572)[Double-double in return from illness](https://www.rotowire.com/basketball/headlines/joel-embiid-injury-double-double-in-return-from-illness-541326)
-**C** Philadelphia 76ers
-Foot
-November 28, 2026
-Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)[Makes impact in spot start](https://www.rotowire.com/basketball/headlines/dominick-barlow-news-makes-impact-in-spot-start-541324)
-**C** Philadelphia 76ers
-November 28, 2026
-Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
