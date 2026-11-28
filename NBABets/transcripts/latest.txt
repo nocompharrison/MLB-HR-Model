@@ -1,7 +1,7 @@
-# NBABets transcripts | 2026-11-27 | updated 2026-11-27 18:52 ET
+# NBABets transcripts | 2026-11-28 | updated 2026-11-28 11:11 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 1 files in NBABets/transcripts/2026-11-27:
-NBABets/transcripts/2026-11-27/PaNWxqkbok4_ChrisBets_Nov_27th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
+# 0 files in NBABets/transcripts/2026-11-28:
+
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
