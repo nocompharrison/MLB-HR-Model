@@ -1,17 +1,11 @@
-# NBA transcripts | 2026-11-27 | updated 2026-11-27 18:50 ET
+# NBA transcripts | 2026-11-28 | updated 2026-11-28 11:08 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 11 files in NBA/transcripts/2026-11-27:
-NBA/transcripts/2026-11-27/06drKlRLM8M_PickDawgz_NBA_Picks_Friday_11_27_26_Jay_s_NBA_Jam_Session.txt
-NBA/transcripts/2026-11-27/AFZM_w1-Kww_CallingOurShot_Friday_s_NBA_Best_Picks_and_Predictions_for_November_27th.txt
-NBA/transcripts/2026-11-27/Q_m1e1DRF9M_LockedOnNBA_Trail_Blazers_EMERGE_as_True_NBA_Contenders_Pacers_Pelicans_TRADE_RUMO.txt
-NBA/transcripts/2026-11-27/QtguP6uVWpY_ShipItNation_NBA_DFS_Picks_Friday_11_27_NBA_DFS_Process_DraftKings_FanDuel.txt
-NBA/transcripts/2026-11-27/S9ndoGHNmXc_CallingOurShot_Denver_Broncos_vs_Pittsburgh_Steelers_Best_Picks_Predictions.txt
-NBA/transcripts/2026-11-27/TDWEk3oONtQ_ActionNetwork_Top_NBA_Sides_Totals_Player_Props_for_Friday_Buckets_Podcast.txt
-NBA/transcripts/2026-11-27/Wf3KPtmX2FM_FantasyAlarm_NBA_DFS_Picks_Today_11_27_DraftKings_Lineup_Strategy_Top_Values.txt
-NBA/transcripts/2026-11-27/YXXC6hPnBJo_PickDawgz_NBA_Picks_Today_11_27_26_Best_Friday_NBA_Bets_are_ON_DECK.txt
-NBA/transcripts/2026-11-27/eIDqkXxqldA_WagerTalk_FRIDAY_NBA_Picks_TODAY_Heat_vs_Knicks_Lakers_vs_Spurs_NBA_Betting_Prev.txt
-NBA/transcripts/2026-11-27/vjisui3_3oo_Stokastic_NBA_DFS_Strategy_Friday_11_27_26_DraftKings_FanDuel_NBA_Lineup_Picks.txt
-NBA/transcripts/2026-11-27/yssxRSebtiE_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_November_27th.txt
+# 4 files in NBA/transcripts/2026-11-28:
+NBA/transcripts/2026-11-28/NSsebz1whPY_PickDawgz_NBA_Alternate_Line_Prediction_11_28_26_The_Extendo_Clip.txt
+NBA/transcripts/2026-11-28/hM30jhi_N4Y_FantasyAces_Best_NBA_Picks_Bets_for_Satuday_11_28.txt
+NBA/transcripts/2026-11-28/oBtaDeIfY6E_PickDawgz_NBA_Picks_Today_11_28_26_Best_Saturday_NBA_Bets_are_ON_DECK.txt
+NBA/transcripts/2026-11-28/wddshpLmAkQ_CallingOurShot_Saturday_s_NBA_Best_Picks_and_Predictions_for_November_28th.txt
+# also filed this run under the slate their titles name: NBA/transcripts/2026-11-27
 
 # this run:
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
@@ -19,17 +13,17 @@ NONE    channel SGPN: nothing new in the date window (or everything already save
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
-UPCOMING RotoGrinders I8V_-x5Mays NBA DFS Picks & Strategy for #DraftKings & #FanDuel (11/28/2  (not aired yet - scheduled for 11/28/26 5:00PM)
-NOCAPS  RotoGrinders BPurnZfkLzI NBA DFS Picks & Strategy for #DraftKings & #FanDuel (11/27/2  (no captions; Groq: still live - audio not final yet)
+NEW     NBA/transcripts/2026-11-27/BPurnZfkLzI_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_11_27_26.txt  (14,598 words)
+UPCOMING RotoGrinders I8V_-x5Mays NBA DFS Picks & Strategy for #DraftKings & #FanDuel (11/28/2  (not aired yet - scheduled for 11/28/26 3:45PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  DFSArmy s_2ZqqXdnJc NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBA/transcripts/2026-11-27/s_2ZqqXdnJc_DFSArmy_NBA_Pre_Lock_Show_Top_DFS_Picks_and_Strategy_for_DraftKings_and_FanDue.txt  (8,775 words)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel Stokastic: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-11-27/So_MQPJocR0_Stokastic_NBA_DFS_Live_Before_Lock_Friday_11_27_26_DraftKings_FanDuel_NBA_Lineup.txt  (9,865 words)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
+NOCAPS  LockedOnNBA tMwnFdDLJpc GAME NIGHT: Battle of SUPREMACY IN THE WEST | THE HEAT BEAT   (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
-NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
-NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-11-27/uce6LaVr4J4_NBAGamblingPod_NBA_Friday_Picks_11_27_26_NBA_Bets_Player_Props_and_Predictions.txt  (9,935 words)
+NEW     NBA/transcripts/2026-11-28/wddshpLmAkQ_CallingOurShot_Saturday_s_NBA_Best_Picks_and_Predictions_for_November_28th.txt  (2,711 words)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
@@ -38,6 +32,8 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
-NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-11-28/hM30jhi_N4Y_FantasyAces_Best_NBA_Picks_Bets_for_Satuday_11_28.txt  (2,805 words)
+NEW     NBA/transcripts/2026-11-28/NSsebz1whPY_PickDawgz_NBA_Alternate_Line_Prediction_11_28_26_The_Extendo_Clip.txt  (1,042 words)
+NEW     NBA/transcripts/2026-11-28/oBtaDeIfY6E_PickDawgz_NBA_Picks_Today_11_28_26_Best_Saturday_NBA_Bets_are_ON_DECK.txt  (2,367 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
