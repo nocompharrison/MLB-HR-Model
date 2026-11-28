@@ -1,8 +1,8 @@
-# NBA betting sources | Sat 11/28/2026 | updated 2026-11-28 16:37 ET
+# NBA betting sources | Sat 11/28/2026 | updated 2026-11-28 17:11 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
 OK      NBABets/sources/2026-11-28/covers_top_picks.md       no changes since 2026-11-28 15:47  https://www.covers.com/nba/top-picks-nov-28-2026
 OK      NBABets/sources/2026-11-28/covers_ats_picks.md       no changes since 2026-11-28 15:47  https://www.covers.com/nba/against-the-spread-predictions-picks-nov-28-2026
-OK      NBABets/sources/2026-11-28/rotowire_bets.md          UPDATED (changed since 2026-11-28 16:07) 23,213 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834
-OK      NBABets/sources/2026-11-28/fanduel_research_bets.md  UPDATED (changed since 2026-11-28 16:07) 53,103 chars [6 of 6 articles combined] https://www.fanduel.com/research/nba
+OK      NBABets/sources/2026-11-28/rotowire_bets.md          UPDATED (changed since 2026-11-28 16:37) 23,217 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834
+OK      NBABets/sources/2026-11-28/fanduel_research_bets.md  UPDATED (changed since 2026-11-28 16:37) 53,103 chars [6 of 6 articles combined] https://www.fanduel.com/research/nba
 OK      NBABets/sources/2026-11-28/bettingpros_bets.md       no changes since 2026-11-28 15:47  https://www.bettingpros.com/articles/nba-picks-predictions-saturday-11-28/

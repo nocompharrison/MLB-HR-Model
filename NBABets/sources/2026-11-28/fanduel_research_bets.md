@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-28 16:37 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-28 17:11 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28
 ![FanDuel Staff](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://www.fanduel.com/research/author/fanduel-staff)
-7h
+8h
 Link
 ![NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F575ee53e01ac4f1a14fb6af54d77f6262bca46b2-3936x2632.jpg%3Frect%3D0%2C13%2C3815%2C1888%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -35,8 +35,8 @@ Magic at Wizards — 5:00 p.m. ET
 Desmond Bane - Made Threes
 Desmond Bane Over
 O 3.5
-+102
-Nov 28 10:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/orlando-magic-@-washington-wizards-36361509)
+-102
+Nov 28 10:12pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/orlando-magic-@-washington-wizards-36361509)
 Odds/lines subject to change
 [Desmond Bane](https://sportsbook.fanduel.com/teams/nba/roster/desmond-bane-2930) has become one of the NBA’s most productive perimeter threats for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster). 
 He is averaging 4.2 made threes per game this season and has reached four triples in seven of his last 10 appearances. Over that 10-game stretch, Bane averaged 4.6 makes, including seven against Brooklyn on November 20 and five against Philadelphia on November 18. 
@@ -46,7 +46,7 @@ Nets at Hornets — 6:00 p.m. ET
 Brandon Miller - Points
 Brandon Miller Under
 U 21.5
--125
+-122
 Nov 28 11:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-charlotte-hornets-36361510)
 Odds/lines subject to change
 [Brandon Miller](https://sportsbook.fanduel.com/teams/nba/roster/brandon-miller-3190) enters this matchup averaging 20.9 points for the [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster), but his shooting efficiency has been a concern. He’s got a 37.2% field-goal percentage for the season, and Miller has exceeded 21.5 points in only three of his last 10 games. 
@@ -100,7 +100,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-7h
+8h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
@@ -188,7 +188,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-7h
+8h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
@@ -276,7 +276,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-7h
+8h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
@@ -364,7 +364,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-7h
+8h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
@@ -452,7 +452,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-7h
+8h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
@@ -540,7 +540,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Nov. 28](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
-7h
+8h
 NBA prop bets and player props to target today.
 [](https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28)
 [NBA](https://www.fanduel.com/research/nba)
