@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-11-28 | updated 2026-11-28 15:47 ET
+# NBABets transcripts | 2026-11-28 | updated 2026-11-28 16:07 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2026-11-28:
 NBABets/transcripts/2026-11-28/kkKZbJ2eufU_ChrisBets_Nov_28th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
@@ -7,7 +7,7 @@ NBABets/transcripts/2026-11-28/kkKZbJ2eufU_ChrisBets_Nov_28th_NBA_Betting_Angles
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 UPCOMING JayMoney zAjFOv7PgSM Sunday NBA Talk With Jay Money Is Money  (not aired yet - scheduled for 11/29/26 1:00PM)
-NEW     NBABets/transcripts/2026-11-28/kkKZbJ2eufU_ChrisBets_Nov_28th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (2,432 words)
+NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
