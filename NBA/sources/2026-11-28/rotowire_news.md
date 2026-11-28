@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-28 16:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-28 17:08 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,27 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Tristan da Silva](https://www.rotowire.com/basketball/player/tristan-da-silva-6267)[On bench Saturday](https://www.rotowire.com/basketball/headlines/tristan-da-silva-news-on-bench-saturday-541365)
+**F** Orlando Magic
+November 28, 2026
+Da Silva [isn't starting](https://x.com/OrlandoMagic/status/2126790756106948990) Saturday's game against Washington.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Goga Bitadze](https://www.rotowire.com/basketball/player/goga-bitadze-4914)[Starting Saturday](https://www.rotowire.com/basketball/headlines/goga-bitadze-news-starting-saturday-541364)
+**C** Orlando Magic
+November 28, 2026
+Bitadze will [start ](https://x.com/OrlandoMagic/status/2126790756106948990)Saturday's game against the Wizards.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)[Starting Saturday](https://www.rotowire.com/basketball/headlines/bilal-coulibaly-news-starting-saturday-541363)
+**F** Washington Wizards
+November 28, 2026
+Coulibaly is [listed](https://x.com/WashWizards/status/2126790758887739694) in the starting lineup for Saturday's game against Orlando.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)[Won't play Saturday](https://www.rotowire.com/basketball/headlines/anthony-davis-injury-wont-play-saturday-541362)
 **C** Washington Wizards
@@ -181,27 +202,6 @@ Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, thre
 **C** Philadelphia 76ers
 November 28, 2026
 Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[VJ Edgecombe](https://www.rotowire.com/basketball/player/vj-edgecombe-6550)[Dishes seven assists in victory](https://www.rotowire.com/basketball/headlines/vj-edgecombe-news-dishes-seven-assists-in-victory-541323)
-**G** Philadelphia 76ers
-November 28, 2026
-Edgecombe contributed nine points (4-6 FG, 1-1 3Pt), five rebounds, seven assists, one block and one steal in 32 minutes during Friday's 111-87 victory over the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Tyrese Maxey](https://www.rotowire.com/basketball/player/tyrese-maxey-5158)[Struggles from field in win](https://www.rotowire.com/basketball/headlines/tyrese-maxey-news-struggles-from-field-in-win-541322)
-**G** Philadelphia 76ers
-November 28, 2026
-Maxey contributed 14 points (3-13 FG, 0-5 3Pt, 8-8 FT), one rebound and six assists over 29 minutes during Friday's 111-87 victory over the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Anfernee Simons](https://www.rotowire.com/basketball/player/anfernee-simons-4373)[Drains five triples in victory](https://www.rotowire.com/basketball/headlines/anfernee-simons-news-drains-five-triples-in-victory-541320)
-**G** Philadelphia 76ers
-November 28, 2026
-Simons totaled 19 points (7-14 FG, 5-12 3Pt), two rebounds, three assists and one steal across 25 minutes during Friday's 111-87 win over the Pacers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

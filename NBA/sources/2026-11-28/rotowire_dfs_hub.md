@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-28 16:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-28 17:08 ET -->
 
 # NBA DFS Picks Today
 November 28, 2026
@@ -23,6 +23,24 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, November 28 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (10) All NBA news Brooklyn Nets (BKN @ CHA) Charlotte Hornets (BKN @ CHA) Chicago Bulls (IND @ CHI) Houston Rockets (PHI @ HOU) Indiana Pacers (IND @ CHI) Milwaukee Bucks (OKC @ MIL) Oklahoma City Thunder (OKC @ MIL) Orlando Magic (ORL @ WSH) Philadelphia 76ers (PHI @ HOU) Washington Wizards (ORL @ WSH)
+Orlando MagicORL @ WSH - 5:00 PM ET
+**[Tristan da Silva](https://www.rotowire.com/basketball/player/tristan-da-silva-6267)** _F_ 4:45 PM ET
+#### On bench Saturday
+Da Silva isn't starting Saturday's game against Washington.
+Analysis
+Da Silva has scored at least 10 points in nine of the 10 games he's played this month and was a candidate to join the starting unit with Anthony Black (back) out, but da Silva will instead remain on the bench to begin Saturday's contest while Goga Bitadze picks up a start.
+Orlando MagicORL @ WSH - 5:00 PM ET
+**[Goga Bitadze](https://www.rotowire.com/basketball/player/goga-bitadze-4914)** _C_ 4:40 PM ET
+#### Starting Saturday
+Bitadze will start Saturday's game against the Wizards.
+Analysis
+Bitadze will make his first start of the season thanks to the absence of Anthony Black (back). Bitadze has been a capable rebounder off the bench but isn't likely to contribute much offensively after averaging just 5.0 points in 16.6 minutes over his last five appearances.
+Washington WizardsORL @ WSH - 5:00 PM ET
+**[Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)** _F_ _Top_ 4:40 PM ET
+#### Starting Saturday
+Coulibaly is listed in the starting lineup for Saturday's game against Orlando.
+Analysis
+With Anthony Davis ruled out due to an illness, Coulibaly will enter Washington's starting five for the sixth time in 2026-27. In his five games as a starter, he averaged 6.4 points, 4.4 rebounds, 1.4 steals and 0.6 blocks in 25.8 minutes. Khris Middleton and Deandre Ayton should see an uptick in minutes with Davis sidelined.
 Washington WizardsORL @ WSH - 5:00 PM ET
 **[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)** _C_ OUT _Top_ 4:09 PM ET
 #### Won't play Saturday
@@ -35,25 +53,7 @@ Orlando MagicORL @ WSH - 5:00 PM ET
 Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.
 Analysis
 Black will miss the first game of the Magic's back-to-back set while managing a back injury, and his next chance to play is Sunday against the Pistons. Tristan da Silva could enter the Magic's starting lineup in Black's stead, and Jevon Carter and Jamal Cain are both candidates for more playing time.
-Washington WizardsORL @ WSH - 5:00 PM ET
-**[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)** _C_ OUT _Top_ 3:19 PM ET
-#### Battling illness, iffy for Saturday
-Davis (illness) is listed as questionable for Saturday's game against the Magic.
-Analysis
-Davis' late addition to the injury report puts his availability for Saturday's game in jeopardy, and his status should be closely monitored until the 5:00 p.m. ET tipoff time. Deandre Ayton and Khris Middleton would be the top candidates to enter the Wizards' starting lineup if Davis cannot play.
-Milwaukee BucksOKC @ MIL - 8:00 PM ET
-**[Kasparas Jakucionis](https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557)** _G_ OUT2:45 PM ET
-#### Out again Saturday
-Jakucionis (ankle) is out for Saturday's game against the Thunder.
-Analysis
-Jakucionis will miss a second consecutive game due to ankle problems, keeping the door open for Ryan Rollins, Caris LeVert and AJ Green to receive elevated playing time.
-Milwaukee BucksOKC @ MIL - 8:00 PM ET
-**[Jaime Jaquez](https://www.rotowire.com/basketball/player/jaime-jaquez-5960)** _F_ OUT2:42 PM ET
-#### Marked out Saturday
-Jaquez has been ruled out for Saturday's game against Oklahoma City due to a right ankle impingement.
-Analysis
-Jaquez has put up at least 15 points in each of Milwaukee's last two games, but the Bucks will be without his services during the final leg of this back-to-back set. With Kasparas Jakucionis (ankle) also out, Nate Ament, Caris LeVert, Gary Trent and Pete Nance will be candidates to take on expanded roles Saturday.
-Show 5 more (24 remaining)
+Show 5 more (27 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,25 +63,23 @@ DraftKings FanDuel
 Nov 29 - Main Slate - 4 games - 6:00 PM (lineups pending) Main Slate - 5 games - 5:00 PM Nov 29 - Main Slate - 3 games - 3:30 PM (lineups pending) Main Slate - 3 games - 8:00 PM Nov 29 - Main Slate - 2 games - 8:30 PM (lineups pending) Nov 29 - Showdown - MIN @ SAC - 10:00 PM (lineups pending) Showdown - PHI @ HOU - 9:30 PM Showdown - BKN @ CHA - 6:00 PM Nov 29 - Showdown - BOS @ SAS - 4:00 PM (lineups pending) Nov 29 - Showdown - MIN @ SAC - 9:00 PM (lineups pending) Nov 29 - Showdown - ORL @ DET - 6:00 PM (lineups pending) Showdown - ORL @ WSH - 5:00 PM Showdown - PHI @ HOU - 8:30 PM Nov 29 - Showdown - PHX @ UTA - 5:00 PM (lineups pending) Nov 29 - Main Slate - 4 games - 6:00 PM (lineups pending) Main Slate - 5 games - 5:00 PM All games (5) ORL @ WSH - 5:00 PM ET BKN @ CHA - 6:00 PM ET IND @ CHI - 8:00 PM ET OKC @ MIL - 8:00 PM ET PHI @ HOU - 8:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **ORL @ WSH**
-O/U 219.55:00 PM ET
-MagicExpectedAway
-_Implied_**113.0** _Spread_**-6.5**  
+5:00 PM ET
+MagicConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Wendell Carter  | $5,800  | 26.3  |  
-| PF  | Franz Wagner  | $9,300  | 48.3  |  
+| C  | Goga Bitadze  | $3,400  | 16.4  |  
+| PF  | Wendell Carter  | $5,800  | 26.3  |  
 | PG  | Jalen Suggs  | $5,700  | 28.7  |  
-| SF  | Tristan da Silva  | -  | 25.6  |  
+| SF  | Franz Wagner  | $9,300  | 48.3  |  
 | SG  | Desmond Bane  | $6,500  | 33.3  |  
-WizardsExpectedHome
-_Implied_**106.5** _Spread_**+6.5**  
+WizardsConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 24.6  |  
-| PF  | Anthony DavisOUT  | $9,100  | 0.0  |  
+| PF  | Kyshawn George  | $6,600  | 37.1  |  
 | PG  | Trae Young  | $7,200  | 38.1  |  
-| SF  | AJ Dybantsa  | $6,800  | 34.5  |  
-| SG  | Kyshawn George  | $6,600  | 37.1  |  
+| SF  | Bilal Coulibaly  | $3,800  | 17.4  |  
+| SG  | AJ Dybantsa  | $6,800  | 34.5  |  
 **BKN @ CHA**
 O/U 212.56:00 PM ET
 NetsExpectedAway
@@ -101,7 +99,7 @@ _Implied_**109.5** _Spread_**-6.5**
 | PF  | Naz Reid  | $8,200  | 36.9  |  
 | PG  | Coby White  | $6,200  | 30.4  |  
 | SF  | Brandon Miller  | $7,700  | 36.0  |  
-| SG  | Grayson AllenP  | $6,400  | 18.1  |  
+| SG  | Grayson Allen  | $6,400  | 18.1  |  
 **IND @ CHI**
 O/U 231.58:00 PM ET
 PacersExpectedAway

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 16:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 17:08 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Nov. 27
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and three-pointers, plus odds from top sportsbooks for Saturday's five-game Nov. 28 slate.
@@ -63,11 +63,11 @@ Carolina Panthers
 Won't return for Week 13
 NFL
 Los Angeles Rams
-  * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
-[Martin Necas](https://www.rotowire.com/hockey/player/martin-necas-5412)
-Not expected to play Saturday
+  * ![Tampa Bay Lightning](https://assets.rotowire.com/images/teamlogo/hockey/100TBL.png?v=5)
+[Brandon Hagel](https://www.rotowire.com/hockey/player/brandon-hagel-5896)
+Won't play Saturday
 NHL
-Colorado Avalanche
+Tampa Bay Lightning
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -104,6 +104,11 @@ Baltimore Orioles
 Won't play Saturday
 NBA
 Washington Wizards
+  * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)
+Starting Saturday
+NBA
+Washington Wizards
   * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
 [Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)
 Won't play Saturday
@@ -119,11 +124,6 @@ Milwaukee Bucks
 Iffy to play Saturday
 NBA
 Chicago Bulls
-  * ![Denver Nuggets](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Nikola Jokic](https://www.rotowire.com/basketball/player/nikola-jokic-3612)
-Just misses triple-double in Utah
-NBA
-Denver Nuggets
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -154,6 +154,11 @@ Chicago Bears
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Tampa Bay Lightning](https://assets.rotowire.com/images/teamlogo/hockey/100TBL.png?v=5)
+[Brandon Hagel](https://www.rotowire.com/hockey/player/brandon-hagel-5896)
+Won't play Saturday
+NHL
+Tampa Bay Lightning
   * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
 [Martin Necas](https://www.rotowire.com/hockey/player/martin-necas-5412)
 Not expected to play Saturday
@@ -174,11 +179,6 @@ Colorado Avalanche
 Moves to IR
 NHL
 Seattle Kraken
-  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
-[David Pastrnak](https://www.rotowire.com/hockey/player/david-pastrnak-4405)
-Deemed day-to-day
-NHL
-Boston Bruins
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

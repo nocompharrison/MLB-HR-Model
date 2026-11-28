@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-28 16:35 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-28 17:08 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,90 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Cade Cunningham](https://images.fantasypros.com/images/players/nba/5315/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cade-cunningham.php)
+G - DET
+[» Rankings](https://www.fantasypros.com/nba/players/cade-cunningham.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/cade-cunningham.php)  
+[» More News](https://www.fantasypros.com/nba/news/cade-cunningham.php)
+[Cade Cunningham (knee) ruled out Sunday ](https://www.fantasypros.com/nba/news/623161/cade-cunningham-knee-ruled-out-sunday.php)  
+
+Sat, Nov 28th 5:01pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Cade Cunningham (knee) has been ruled out for Sunday’s matchup between the Detroit Pistons and Orlando Magic according to Hunter Patterson. (Source: [Hunter Patterson on Twitter ](https://x.com/hunterpatterson/status/2126795488972386563?a=g7OpOMp5jHkWmjKnUEQ&s=46))
+**_Fantasy Impact:_** Cunningham will sit for a third consecutive contest for head coach J.B. Bickerstaff, with Daniss Jenkins, Javonte Green, and Isaiah Joe to continues to see increased minutes in the Pistons lineup.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Christian Braun](https://images.fantasypros.com/images/players/nba/5464/headshot/100x100.png)](https://www.fantasypros.com/nba/players/christian-braun.php)
+G - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/christian-braun.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/christian-braun.php)  
+[» More News](https://www.fantasypros.com/nba/news/christian-braun.php)
+[Christian Braun posts near double-double Friday against Jazz](https://www.fantasypros.com/nba/news/623159/christian-braun-posts-near-double-double-friday-against-jazz.php)  
+
+Sat, Nov 28th 4:50pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Christian Braun posted a near double-double for the Nuggets Friday night, grabbing eight rebounds and scoring 20 points (8-13 FG, 2-4 3PT, 2-2 FT) while also recording one steal and dishing out three assists in a 120-107 win over the Jazz.
+**_Fantasy Impact:_** Braun continues a solid stretch on both ends of the floor, finishing with one or more steals, two or more rebounds, three or more assists, and 15 or more points in each of his last five contests. The guard offers head coach David Adelman another reliable option in the Denver starting five, averaging 14.2 points and 4.6 rebounds per game to go along with a usage rate of 15.8% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Nikola Jokic](https://images.fantasypros.com/images/players/nba/2918/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nikola-jokic.php)
+C - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/nikola-jokic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/nikola-jokic.php)  
+[» More News](https://www.fantasypros.com/nba/news/nikola-jokic.php)
+[Nikola Jokic flirts with triple-double in Friday's win over Jazz](https://www.fantasypros.com/nba/news/623158/nikola-jokic-flirts-with-triple-double-fridays-win-over-jazz.php)  
+
+Sat, Nov 28th 4:46pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Nikola Jokic flirted with a triple-double for the Nuggets Friday night, dishing out 15 assists, grabbing nine rebounds, and scoring 17 points (7-19 FG, 2-3 3PT, 1-2 FT) while also recording two steals in a 120-107 win over the Jazz.
+**_Fantasy Impact:_** Jokic continues a dynamic stretch on both ends of the floor, dishing out five or more assists, grabbing seven or more rebounds, and scoring 17 or more points in each of his last five games. The superstar center continues to reward fantasy managers with elite production while leading an athletic Denver starting five, averaging 24.2 points, 9.3 assists, and 10.8 rebounds per game while carrying a 26.6% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jamal Murray](https://images.fantasypros.com/images/players/nba/3171/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamal-murray.php)
+G - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/jamal-murray.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jamal-murray.php)  
+[» More News](https://www.fantasypros.com/nba/news/jamal-murray.php)
+[Jamal Murray leads offense Friday against Jazz](https://www.fantasypros.com/nba/news/623157/jamal-murray-leads-offense-friday-against-jazz.php)  
+
+Sat, Nov 28th 4:42pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jamal Murray led the Nuggets offense Friday night, scoring 36 points (12-20 FG, 3-6 3PT, 9-10 FT) while also recording three steals, dishing out one assist, and grabbing five rebounds in a 120-107 win over the Jazz.
+**_Fantasy Impact:_** Murray continues a solid stretch on both ends of the floor, dishing out one or more assists, grabbing two or more rebounds, and scoring 14 or more points in each of his last five games. The guard remains one of the more impactful options while leading the Denver backcourt for head coach David Adelman, averaging 26.4 points, 4.8 rebounds, and 5.4 assists per game while posting a usage rate of 25.7% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Victor Wembanyama](https://images.fantasypros.com/images/players/nba/5971/headshot/100x100.png)](https://www.fantasypros.com/nba/players/victor-wembanyama.php)
+C - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/victor-wembanyama.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/victor-wembanyama.php)  
+[» More News](https://www.fantasypros.com/nba/news/victor-wembanyama.php)
+[Victor Wembanyama posts double-double in Friday's win over Lakers](https://www.fantasypros.com/nba/news/623156/victor-wembanyama-posts-double-double-fridays-win-over-lakers.php)  
+
+Sat, Nov 28th 4:36pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Victor Wembanyama posted a double-double for the Spurs Friday night, grabbing 16 rebounds and scoring 25 points (10-25 FG, 2-5 3PT, 3-8 FT) while also dishing out two assists, recording four steals, and blocking two shots in a 99-96 win over the Lakers.
+**_Fantasy Impact:_** Wembanyama continues a dynamic stretch on both ends of the floor, grabbing 11 or more rebounds and scoring 25 or more points in each of his last five games. The superstar center remains an explosive option in all formats while leading a deep San Antonio lineup for head coach Mitch Johnson, averaging 30.4 points, 12.7 rebounds, and 3.7 blocks per game while carrying a usage rate of 36.1% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
+G - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/stephon-castle.php)  
+[» More News](https://www.fantasypros.com/nba/news/stephon-castle.php)
+[Stephon Castle fills stat sheet Friday against Lakers](https://www.fantasypros.com/nba/news/623155/stephon-castle-fills-stat-sheet-friday-against-lakers.php)  
+
+Sat, Nov 28th 4:32pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Stephon Castle filled the stat sheet for the Spurs Friday night, dishing out nine assists, recording two steals, grabbing four rebounds, blocking one shot, and scoring a team-high 26 points (10-15 FG, 4-7 3PT, 2-3 FT) in a 99-96 win over the Lakers.
+**_Fantasy Impact:_** Castle continues a productive stretch on both ends of the floor, grabbing three or more rebounds, dishing out six or more assists, and scoring 19 or more points in each of his last five games. The guard remains another impactful option all over the floor in a deep San Antonio lineup for head coach Mitch Johnson, averaging 17.2 points, 5.3 rebounds, and 6.5 assists per game while posting a 24.4% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Walker Kessler](https://images.fantasypros.com/images/players/nba/5537/headshot/100x100.png)](https://www.fantasypros.com/nba/players/walker-kessler.php)
 C - LAL
 [» Rankings](https://www.fantasypros.com/nba/players/walker-kessler.php)  
@@ -201,90 +285,6 @@ By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schomm
 Jaden McDaniels filled the stat sheet for the Timberwolves Friday night, dishing out two assists, recording two steals, grabbing eight rebounds, blocking two shots, and chipping in 13 points (5-12 FG, 1-4 3PT, 2-3 FT) in a 114-109 loss to the Grizzlies.
 **_Fantasy Impact:_** McDaniels continues a solid stretch on both ends of the floor, finishing with one or more steals, one or more assists, four or more rebounds, and 13 or more points in each of his last five contests. The forward remains one of many versatile options as part of a balanced Minnesota starting five in the absence of Anthony Edwards for head coach Chris Finch, averaging 18.9 points, 1.0 blocks, 1.3 steals, 3.7 assists, and 6.5 rebounds per game while posting a 20.1% usage rate so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Josh Giddey](https://images.fantasypros.com/images/players/nba/5360/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-giddey.php)
-G - CHI
-[» Rankings](https://www.fantasypros.com/nba/players/josh-giddey.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/josh-giddey.php)  
-[» More News](https://www.fantasypros.com/nba/news/josh-giddey.php)
-[Josh Giddey (ankle) listed questionable Saturday ](https://www.fantasypros.com/nba/news/623133/josh-giddey-ankle-listed-questionable-saturday.php)  
-
-Sat, Nov 28th 3:26pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Josh Giddey is listed as questionable for Saturday's game against the Pacers. 
-**_Fantasy Impact:_** Giddey is a late addition to the injury report. He will need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kentavious Caldwell-Pope](https://images.fantasypros.com/images/players/nba/2802/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kentavious-caldwell-pope.php)
-G - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/kentavious-caldwell-pope.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kentavious-caldwell-pope.php)  
-[» More News](https://www.fantasypros.com/nba/news/kentavious-caldwell-pope.php)
-[Kentavious Caldwell-Pope (hand) listed questionable Saturday ](https://www.fantasypros.com/nba/news/623132/kentavious-caldwell-pope-hand-listed-questionable-saturday.php)  
-
-Sat, Nov 28th 3:22pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Kentavious Caldwell-Pope is listed as questionable for Saturday's game against the Rockets. 
-**_Fantasy Impact:_** Caldwell-Pope is expected to be in line for more run if he is cleared. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Cedric Coward](https://images.fantasypros.com/images/players/nba/6346/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cedric-coward.php)
-G - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/cedric-coward.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/cedric-coward.php)  
-[» More News](https://www.fantasypros.com/nba/news/cedric-coward.php)
-[Cedric Coward fills stat sheet in Friday's win over Timberwolves](https://www.fantasypros.com/nba/news/623131/cedric-coward-fills-stat-sheet-fridays-win-over-timberwolves.php)  
-
-Sat, Nov 28th 3:22pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Cedric Coward filled the stat sheet for the Grizzlies Friday night, dishing out three assists, recording two steals, grabbing three rebounds, blocking two shots, and scoring 22 points (9-16 FG, 2-5 3PT, 2-2 FT) in a 114-109 win over the Timberwolves.
-**_Fantasy Impact:_** Coward continues a solid stretch on both ends of the floor, finishing with one or more steals, one or more assists, three or more rebounds, and 14 or more points in each of his last five contests. The guard remains one of the more impactful options as part of a versatile Memphis lineup to this point, averaging 15.6 points, 1.6 steals, 3.2 assists, and 7.9 rebounds per game to go along with a usage rate of 20.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![T.J. McConnell](https://images.fantasypros.com/images/players/nba/3083/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tj-mcconnell.php)
-G - IND
-[» Rankings](https://www.fantasypros.com/nba/players/tj-mcconnell.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tj-mcconnell.php)  
-[» More News](https://www.fantasypros.com/nba/news/tj-mcconnell.php)
-[T.J. McConnell (hamstring) listed questionable Saturday ](https://www.fantasypros.com/nba/news/623130/tj-mcconnell-hamstring-listed-questionable-saturday.php)  
-
-Sat, Nov 28th 3:21pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-T.J. McConnell is listed as questionable for Saturday's game against the Bulls. 
-**_Fantasy Impact:_** McConnell did not play in the first game of the back-to-back on Friday. His status is up in the air heading into Saturday. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Quenton Jackson](https://images.fantasypros.com/images/players/nba/5592/headshot/100x100.png)](https://www.fantasypros.com/nba/players/quenton-jackson.php)
-G - IND
-[» Rankings](https://www.fantasypros.com/nba/players/quenton-jackson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/quenton-jackson.php)  
-[» More News](https://www.fantasypros.com/nba/news/quenton-jackson.php)
-[Quenton Jackson (personal) ruled out Saturday ](https://www.fantasypros.com/nba/news/623129/quenton-jackson-personal-ruled-out-saturday.php)  
-
-Sat, Nov 28th 3:20pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Quenton Jackson has been ruled out for Saturday's game against the Bulls. 
-**_Fantasy Impact:_** Jackson will be sidelined on Saturday due to personal reasons. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dominick Barlow](https://images.fantasypros.com/images/players/nba/5470/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dominick-barlow.php)
-F - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/dominick-barlow.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dominick-barlow.php)  
-[» More News](https://www.fantasypros.com/nba/news/dominick-barlow.php)
-[Dominick Barlow (back) ruled out Saturday ](https://www.fantasypros.com/nba/news/623128/dominick-barlow-back-ruled-out-saturday.php)  
-
-Sat, Nov 28th 3:19pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Dominick Barlow has been ruled out for Saturday's game against the Rockets. 
-**_Fantasy Impact:_** Jabari Walker should see more run with Joel Embiid also sidelined. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
