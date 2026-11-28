@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-28 15:43 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-28 16:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,76 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jonathan Kuminga](https://images.fantasypros.com/images/players/nba/5267/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jonathan-kuminga.php)
+F - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/jonathan-kuminga.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jonathan-kuminga.php)  
+[» More News](https://www.fantasypros.com/nba/news/jonathan-kuminga.php)
+[Jonathan Kuminga posts near double-double in Friday's loss to Grizzlies](https://www.fantasypros.com/nba/news/623143/jonathan-kuminga-posts-near-double-double-fridays-loss-to-grizzlies.php)  
+
+Sat, Nov 28th 3:39pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jonathan Kuminga posted a near double-double for the Timberwolves Friday night, grabbing six rebounds and scoring 19 points (8-14 FG, 1-4 3PT, 2-4 FT) while also recording one steal and dishing out one assist in a 114-109 loss to the Grizzlies.
+**_Fantasy Impact:_** Kuminga continues a modest stretch on both ends of the floor, finishing with three or more rebounds and seven or more points in each of his last five contests. The forward has offered head coach Chris Finch another balanced option in the Timberwolves lineup to this point, averaging 13.3 points and 5.4 rebounds per game to go along with an 18.5% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Anthony Black](https://images.fantasypros.com/images/players/nba/5973/headshot/100x100.png)](https://www.fantasypros.com/nba/players/anthony-black.php)
+G - ORL
+[» Rankings](https://www.fantasypros.com/nba/players/anthony-black.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/anthony-black.php)  
+[» More News](https://www.fantasypros.com/nba/news/anthony-black.php)
+[Anthony Black (back) ruled out Saturday ](https://www.fantasypros.com/nba/news/623142/anthony-black-back-ruled-out-saturday.php)  
+
+Sat, Nov 28th 3:36pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Anthony Black has been ruled out for Saturday's game against the Wizards. 
+**_Fantasy Impact:_** Black will be sidelined after being listed as questionable. Jalen Suggs should see more run for Orlando. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Rudy Gobert](https://images.fantasypros.com/images/players/nba/2809/headshot/100x100.png)](https://www.fantasypros.com/nba/players/rudy-gobert.php)
+C - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/rudy-gobert.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/rudy-gobert.php)  
+[» More News](https://www.fantasypros.com/nba/news/rudy-gobert.php)
+[Rudy Gobert flirts with triple-double Friday against Grizzlies](https://www.fantasypros.com/nba/news/623141/rudy-gobert-flirts-with-triple-double-friday-against-grizzlies.php)  
+
+Sat, Nov 28th 3:36pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Rudy Gobert flirted with a triple-double for the Timberwolves Friday night, grabbing five rebounds, dishing out six assists, and chipping in 13 points (4-6 FG, 5-10 FT) while also recording one steal and blocking one shot in a 114-109 loss to the Grizzlies.
+**_Fantasy Impact:_** Gobert continues a modest stretch on both ends of the floor, finishing with one or more steals, five or more rebounds, and seven or more points in each of his last five contests. The center has offered low-floor results for much of the season, averaging 7.9 points and 10.1 rebounds per game to go along with a 13.0% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Anthony Davis](https://images.fantasypros.com/images/players/nba/2746/headshot/100x100.png)](https://www.fantasypros.com/nba/players/anthony-davis.php)
+F - WAS
+[» Rankings](https://www.fantasypros.com/nba/players/anthony-davis.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/anthony-davis.php)  
+[» More News](https://www.fantasypros.com/nba/news/anthony-davis.php)
+[Anthony Davis (illness) now questionable Saturday ](https://www.fantasypros.com/nba/news/623140/anthony-davis-illness-now-questionable-saturday.php)  
+
+Sat, Nov 28th 3:34pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Anthony Davis is now questionable for Saturday's game against the Magic. 
+**_Fantasy Impact:_** Davis is a late addition to the injury report. His status will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Ayo Dosunmu](https://images.fantasypros.com/images/players/nba/5189/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ayo-dosunmu.php)
+G - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/ayo-dosunmu.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/ayo-dosunmu.php)  
+[» More News](https://www.fantasypros.com/nba/news/ayo-dosunmu.php)
+[Ayo Dosunmu fills stat sheet in Friday's loss to Grizzlies](https://www.fantasypros.com/nba/news/623139/ayo-dosunmu-fills-stat-sheet-fridays-loss-to-grizzlies.php)  
+
+Sat, Nov 28th 3:32pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Ayo Dosunmu filled the stat sheet for the Timberwolves Friday night, dishing out eight assists, recording three steals, grabbing four rebounds, blocking one shot, and scoring a team-leading 27 points (10-17 FG, 4-6 3PT, 3-4 FT) in a 114-109 loss to the Grizzlies.
+**_Fantasy Impact:_** Dosunmu continues a modest stretch on both ends of the floor, finishing with two or more assists, two or more rebounds, and six or more points in each of his last five contests. The guard continues to offer head coach Chris Finch another versatile option in the Minnesota starting five in the absence of superstar Anthony Edwards, averaging 18.5 points, 1.4 steals, 3.8 assists, and 4.3 rebounds per game while posting a usage rate of 21.2% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Steven Adams](https://images.fantasypros.com/images/players/nba/2812/headshot/100x100.png)](https://www.fantasypros.com/nba/players/steven-adams.php)
 C - HOU
 [» Rankings](https://www.fantasypros.com/nba/players/steven-adams.php)  
@@ -215,76 +285,6 @@ By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schomm
 Kyle Kuzma (foot) has been ruled out for Saturday’s contest between the Milwaukee Bucks and Oklahoma City Thunder according to Brandon Rahbar. (Source: [Brandon Rahbar on Twitter ](https://x.com/brandonrahbar/status/2126769510153961563?a=PlxEHjD_8KfzzbyAfII&s=46))
 **_Fantasy Impact:_** Kuzma will sit out the second leg in a back-to-back, with Nate Ament and Pete Nance in line for increased minutes Saturday against the Thunder.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tyler Herro](https://images.fantasypros.com/images/players/nba/4496/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyler-herro.php)
-G - MIL
-[» Rankings](https://www.fantasypros.com/nba/players/tyler-herro.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tyler-herro.php)  
-[» More News](https://www.fantasypros.com/nba/news/tyler-herro.php)
-[Tyler Herro (foot) ruled out Saturday](https://www.fantasypros.com/nba/news/623123/tyler-herro-foot-ruled-out-saturday.php)  
-
-Sat, Nov 28th 3:10pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Tyler Herro (foot) has been ruled out for Saturday’s matchup between the Milwaukee Bucks and Oklahoma City Thunder according to Brandon Rahbar. (Source: [Brandon Rahbar on Twitter](https://x.com/brandonrahbar/status/2126769510153961563?a=PlxEHjD_8KfzzbyAfII&s=46))
-**_Fantasy Impact:_** Herro will receive the second leg of a back-to-back off for head coach Taylor Jenkins, with rookie Brayden Burries likely to slide into the starting backcourt against the Thunder Saturday.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Ryan Rollins](https://images.fantasypros.com/images/players/nba/5525/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ryan-rollins.php)
-G - MIL
-[» Rankings](https://www.fantasypros.com/nba/players/ryan-rollins.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/ryan-rollins.php)  
-[» More News](https://www.fantasypros.com/nba/news/ryan-rollins.php)
-[Ryan Rollins fills stat sheet in Friday's loss to Pistons](https://www.fantasypros.com/nba/news/623122/ryan-rollins-fills-stat-sheet-fridays-loss-to-pistons.php)  
-
-Sat, Nov 28th 3:02pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Ryan Rollins filled the stat sheet for the Bucks Friday night, dishing out six assists, grabbing four rebounds, recording six steals, and chipping in 12 points (5-13 FG, 2-7 3PT) in a 113-98 loss to the Pistons.
-**_Fantasy Impact:_** Rollins continues a modest stretch on both ends of the floor, finishing with one or more assists, one or more rebounds, and two or more points in each of his last five contests. The guard remains one of the more inconsistent options in the Milwaukee lineup for head coach Taylor Jenkins to this point, averaging 10.0 points, 1.2 steals, 3.9 assists, and 4.6 rebounds per game while posting a 22.3% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Brayden Burries](https://images.fantasypros.com/images/players/nba/6511/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brayden-burries.php)
-G - MIL
-[» Rankings](https://www.fantasypros.com/nba/players/brayden-burries.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/brayden-burries.php)  
-[» More News](https://www.fantasypros.com/nba/news/brayden-burries.php)
-[Brayden Burries leads second unit Friday against Pistons](https://www.fantasypros.com/nba/news/623120/brayden-burries-leads-second-unit-friday-against-pistons.php)  
-
-Sat, Nov 28th 2:58pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Brayden Burries led the second unit for the Bucks Friday night, scoring 23 points (9-17 FG, 2-7 3PT, 3-3 FT) while also dishing out one assist, grabbing six rebounds, and recording one steal in a 113-98 loss to the Pistons.
-**_Fantasy Impact:_** Burries continues a solid stretch on the offensive end of the floor, finishing with 14 or more points in four of his last five contests. The rookie continues to offer head coach Taylor Jenkins one of the more stable options in the Milwaukee lineup to this point, averaging 11.6 points and 5.6 rebounds per game to go along with a usage rate of 20.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Karl-Anthony Towns](https://images.fantasypros.com/images/players/nba/3012/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)
-C - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/karl-anthony-towns.php)  
-[» More News](https://www.fantasypros.com/nba/news/karl-anthony-towns.php)
-[Karl-Anthony Towns posts double-double Friday against Heat](https://www.fantasypros.com/nba/news/623118/karl-anthony-towns-posts-double-double-friday-against-heat.php)  
-
-Sat, Nov 28th 2:52pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Karl-Anthony Towns posted a double-double for the Knicks Friday night, grabbing 10 rebounds and chipping in 19 points (7-12 FG, 1-4 3PT, 4-6 FT) while also blocking one shot and dishing out four assists in a 108-105 loss to the Heat.
-**_Fantasy Impact:_** Towns continues a solid stretch on both ends of the floor, dishing out four or more assists, grabbing 10 or more rebounds, and scoring 12 or more points in each of his last five games. The center has rewarded head coach Mike Brown with an impactful option as part of a versatile frontcourt, averaging 21.1 points and 13.4 rebounds per game while posting a 24.6% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
-G - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
-[Jalen Brunson fills stat sheet in Friday's loss to Heat](https://www.fantasypros.com/nba/news/623117/jalen-brunson-fills-stat-sheet-fridays-loss-to-heat.php)  
-
-Sat, Nov 28th 2:48pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jalen Brunson filled the stat sheet for the Knicks Friday night, dishing out eight assists, recording three steals, grabbing three rebounds, and scoring 27 points (8-19 FG, 2-9 3PT, 9-10 FT) in a 108-105 loss to the Heat.
-**_Fantasy Impact:_** Brunson continues a steady stretch on both ends of the floor, grabbing three or more rebounds, dishing out five or more assists, and scoring 19 or more points in each of his last five games. The superstar guard continues to carry the New York starting five as the catalyst on offense for head coach Mike Brown to this point, averaging 26.2 points and 6.0 assists per game while carrying a 31.6% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)

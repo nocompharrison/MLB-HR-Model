@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28 | fetched: 2026-11-28 15:43 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-3-best-nba-player-prop-bets-for-saturday-nov-28 | fetched: 2026-11-28 16:04 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -42,7 +42,7 @@ Nets at Hornets — 6:00 p.m. ET
 Brandon Miller - Points
 Brandon Miller Under
 U 21.5
--125
+-128
 Nov 28 11:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-charlotte-hornets-36361510)
 Odds/lines subject to change
 [Brandon Miller](https://sportsbook.fanduel.com/teams/nba/roster/brandon-miller-3190) enters this matchup averaging 20.9 points for the [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster), but his shooting efficiency has been a concern. He’s got a 37.2% field-goal percentage for the season, and Miller has exceeded 21.5 points in only three of his last 10 games. 

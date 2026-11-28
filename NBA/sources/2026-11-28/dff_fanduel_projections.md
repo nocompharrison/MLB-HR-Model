@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-11-28 15:43 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-11-28 16:04 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sat, Nov 28, 2026, 3:24 PM ET
+_Updated At:_ Sat, Nov 28, 2026, 4:01 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 5 GAME SLATE:
 SAT 5:00PM ET · Main

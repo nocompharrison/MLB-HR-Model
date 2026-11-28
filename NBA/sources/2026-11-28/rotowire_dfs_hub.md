@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-28 15:43 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-28 16:04 ET -->
 
 # NBA DFS Picks Today
 November 28, 2026
@@ -63,9 +63,9 @@ DraftKings FanDuel
 Nov 29 - Main Slate - 4 games - 6:00 PM (lineups pending) Main Slate - 5 games - 5:00 PM Nov 29 - Main Slate - 3 games - 3:30 PM (lineups pending) Main Slate - 3 games - 8:00 PM Nov 29 - Main Slate - 2 games - 8:30 PM (lineups pending) Nov 29 - Showdown - MIN @ SAC - 10:00 PM (lineups pending) Showdown - PHI @ HOU - 9:30 PM Showdown - BKN @ CHA - 6:00 PM Nov 29 - Showdown - BOS @ SAS - 4:00 PM (lineups pending) Nov 29 - Showdown - MIN @ SAC - 9:00 PM (lineups pending) Nov 29 - Showdown - ORL @ DET - 6:00 PM (lineups pending) Showdown - ORL @ WSH - 5:00 PM Showdown - PHI @ HOU - 8:30 PM Nov 29 - Showdown - PHX @ UTA - 5:00 PM (lineups pending) Nov 29 - Main Slate - 4 games - 6:00 PM (lineups pending) Main Slate - 5 games - 5:00 PM All games (5) ORL @ WSH - 5:00 PM ET BKN @ CHA - 6:00 PM ET IND @ CHI - 8:00 PM ET OKC @ MIL - 8:00 PM ET PHI @ HOU - 8:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **ORL @ WSH**
-O/U 216.55:00 PM ET
+O/U 217.55:00 PM ET
 MagicExpectedAway
-_Implied_**111.0** _Spread_**-5.5**  
+_Implied_**111.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Wendell Carter  | $5,800  | 25.9  |  
@@ -74,7 +74,7 @@ _Implied_**111.0** _Spread_**-5.5**
 | SF  | Tristan da Silva  | -  | 22.0  |  
 | SG  | Desmond Bane  | $6,500  | 32.3  |  
 WizardsExpectedHome
-_Implied_**105.5** _Spread_**+5.5**  
+_Implied_**106.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 22.9  |  

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-11-28 15:43 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-11-28 16:04 ET -->
 
 
 ---
@@ -1076,7 +1076,7 @@ DEF
 [Chuba Hubbard](http://www.rotoballer.com/nfl/player/21691/Chuba+Hubbard) CAR
 17
 [View All Players](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-RotoBaller-small.png)](https://www.rotoballer.com/x)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/09/Fantasy-Genius-RotoBaller-small.png)](https://www.rotoballer.com/genius)
 [![](https://cdn.rotoballer.com/2024/08/RotoBaller-fantasy-football-rankings-accuracy-mariano-top-five-small.jpg)](https://www.rotoballer.com/nfl-fantasy-football-cheat-sheet-draft-kit)
 ######  RANKINGS  Roto Points Dynasty
 C
@@ -1136,23 +1136,23 @@ RP
   * [NHL](https://www.rotoballer.com/nba-prop-bet-picks-draftkings-king-of-the-court-11-17-26/1995742)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Anthony Davis15 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Anthony Davis36 min ago   
 Questionable on Saturday With Illness](https://www.rotoballer.com/player-news/anthony-davis-illness-questionable-for-tonight-vs-orlando/2007126)
-[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black15 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black36 min ago   
 Out vs. Wizards on Saturday](https://www.rotoballer.com/player-news/anthony-black-back-soreness-now-out-vs-wizards-tonight/2007123)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Tua Tagovailoa2 h ago   
 Falcons Release Tua Tagovailoa](https://www.rotoballer.com/player-news/falcons-release-tua-tagovailoa-andy-dalton-to-be-backup/2007003)
 [![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Colston Loveland2 h ago   
 Expected to Avoid Injured Reserve](https://www.rotoballer.com/player-news/colston-loveland-mcl-expected-to-avoid-injured-reserve-week-to-week/2006981)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Tetairoa McMillan2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Tetairoa McMillan3 h ago   
 Not on Final Injury Report](https://www.rotoballer.com/player-news/tetairoa-mcmillan-not-on-final-injury-report/2006956)
 [![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks3 h ago   
 Questionable for Week 12](https://www.rotoballer.com/player-news/johnathon-brooks-questionable-for-week-12/2006952)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Davante Adams3 h ago   
 Not Ready to Open Practice Window Yet](https://www.rotoballer.com/player-news/davante-adams-not-ready-to-open-practice-window-yet/2006915)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c4/Charlotte_Hornets_%282014%29.svg) Grayson Allen4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c4/Charlotte_Hornets_%282014%29.svg) Grayson Allen5 h ago   
 Questionable Against Nets](https://www.rotoballer.com/player-news/grayson-allen-questionable-against-nets/2006828)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith5 h ago   
 Expected to Play Saturday](https://www.rotoballer.com/player-news/jalen-smith-expected-to-play-saturday/2006808)
 [![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Aday Mara5 h ago   
 Ruled Out for Fourth Straight Game](https://www.rotoballer.com/player-news/aday-mara-ruled-out-for-fourth-straight-game/2006793)
@@ -1172,29 +1172,29 @@ Out Saturday Against Houston](https://www.rotoballer.com/player-news/lebron-jame
 Ruled Out Against Rockets](https://www.rotoballer.com/player-news/joel-embiid-ruled-out-against-rockets/2006742)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Matvei Michkov5 h ago   
 to Return to Flyers Lineup Saturday](https://www.rotoballer.com/player-news/matvei-michkov-to-return-to-flyers-lineup-saturday/2006740)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Philipp Grubauer5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Philipp Grubauer6 h ago   
 Hurt Versus Oilers](https://www.rotoballer.com/player-news/philipp-grubauer-hurt-versus-oilers/2006731)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman6 h ago   
 Exits Early in Friday's Loss](https://www.rotoballer.com/player-news/victor-hedman-exits-early-in-fridays-loss/2006691)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone6 h ago   
 Makes Early Exit Due to Injury Friday](https://www.rotoballer.com/player-news/mark-stone-makes-early-exit-due-to-injury-friday/2006685)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk6 h ago   
 Commanders Expect Brandon Aiyuk to Play this Season](https://www.rotoballer.com/player-news/commanders-expect-brandon-aiyuk-to-play-this-season/2006659)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Puka Nacua6 h ago   
 Rams Not Expecting Puka Nacua Back from MCL Surgery for the Playoffs](https://www.rotoballer.com/player-news/rams-not-expecting-puka-nacua-back-from-mcl-surgery-for-playoffs/2006652)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) Aaron Rodgers6 h ago   
 Unlikely to Play Again this Season After Clearing Waivers](https://www.rotoballer.com/player-news/aaron-rodgers-unlikely-to-play-again-this-season-after-clearing-waivers/2006637)
-[![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Jaylen Warren16 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Jaylen Warren17 h ago   
 Disappoints for the Third Week in a Row](https://www.rotoballer.com/player-news/jaylen-warren-disappoints-for-the-third-week-in-a-row/2006412)
 [![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) DK Metcalf17 h ago   
 Salvages Another Performance with a Touchdown](https://www.rotoballer.com/player-news/dk-metcalf-salvages-another-performance-with-a-touchdown/2006409)
 [![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Jonah Coleman17 h ago   
 Efficiency Takes a Hit Against Pittsburgh](https://www.rotoballer.com/player-news/jonah-colemans-efficiency-takes-a-hit-against-pittsburgh/2006406)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jaxson Hayes18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jaxson Hayes19 h ago   
 Upgraded to Available Friday](https://www.rotoballer.com/player-news/jaxson-hayes-upgraded-to-available-friday/2006374)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jusuf Nurkić18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jusuf Nurkić19 h ago   
 Jusuf Nurkic Set to Make Season Debut Friday](https://www.rotoballer.com/player-news/jusuf-nurkic-set-to-make-season-debut-friday/2006366)
-[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) Jazz Chisholm Jr.18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) Jazz Chisholm Jr.19 h ago   
 Blue Jays Agree on One-Year Deal](https://www.rotoballer.com/player-news/jazz-chisholm-jr-blue-jays-agree-on-one-year-deal/2006363)
 [![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Bennedict Mathurin19 h ago   
 Remains Out Friday](https://www.rotoballer.com/player-news/bennedict-mathurin-remains-out-friday-2/2006359)
@@ -1210,11 +1210,11 @@ Ruled Out for Three More Games](https://www.rotoballer.com/player-news/stephen-c
 Closing in on Return](https://www.rotoballer.com/player-news/tyrese-haliburton-expects-to-return-soon/2006318)
 [![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey19 h ago   
 Cleared to Play Friday](https://www.rotoballer.com/player-news/zach-edey-cleared-to-play-friday/2006345)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Isaiah Stewart19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Isaiah Stewart20 h ago   
 Downgraded to Out Friday](https://www.rotoballer.com/player-news/zach-edey-a-game-time-decision-isaiah-stewart-out-vs-minnesota-friday/2006314)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving20 h ago   
 Ruled Out Against Suns](https://www.rotoballer.com/player-news/kyrie-irving-ruled-out-against-suns/2006339)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson20 h ago   
 Out Against Hawks While Recovering From COVID](https://www.rotoballer.com/player-news/mitchell-robinson-in-reconditioning-program-after-covid-19/2006306)
 [![](https://upload.wikimedia.org/wikipedia/en/1/1b/Indiana_Pacers.svg) T.J. McConnell20 h ago   
 Out of Action on Friday](https://www.rotoballer.com/player-news/t-j-mcconnell-out-of-action-on-friday-2/2006330)
@@ -1226,11 +1226,11 @@ Limited in Practice on Friday](https://www.rotoballer.com/player-news/tetairoa-m
 Viewed as Week-to-Week](https://www.rotoballer.com/player-news/colston-loveland-viewed-as-week-to-week/2005976)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans21 h ago   
 Questionable to Face the Seahawks](https://www.rotoballer.com/player-news/brock-purdy-ankle-out-mike-evans-achilles-questionable/2006235)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Hallander21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Hallander22 h ago   
 to Miss Multiple Weeks with MCL Sprain](https://www.rotoballer.com/player-news/filip-hallander-to-miss-multiple-weeks-with-mcl-sprain/2006279)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Zach Hyman21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Zach Hyman22 h ago   
 Without Timeline for Return](https://www.rotoballer.com/player-news/zach-hyman-without-timeline-for-return/2006275)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy21 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy22 h ago   
 Ruled Out in Week 12, Will Avoid Surgery](https://www.rotoballer.com/player-news/brock-purdy-does-not-need-surgery-shanahan-optimistic-about-next-week/2006238)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) TOR22 h ago   
 Chris Tanev Exits Early Friday with Lower-Body Injury](https://www.rotoballer.com/player-news/chris-tanev-exits-early-friday-with-lower-body-injury/2006259)
@@ -1899,7 +1899,7 @@ DEF
 [Chuba Hubbard](http://www.rotoballer.com/nfl/player/21691/Chuba+Hubbard) CAR
 17
 [View All Players](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/09/Fantasy-Genius-RotoBaller-small.png)](https://www.rotoballer.com/genius)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
 [![](https://cdn.rotoballer.com/2024/08/RotoBaller-fantasy-football-rankings-accuracy-mariano-top-five-small.jpg)](https://www.rotoballer.com/nfl-fantasy-football-cheat-sheet-draft-kit)
 ######  RANKINGS  Roto Points Dynasty
 C
@@ -1959,23 +1959,23 @@ RP
   * [NHL](https://www.rotoballer.com/nba-player-prop-betting-picks-for-today-11-16-26/1995126)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Anthony Davis15 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Anthony Davis36 min ago   
 Questionable on Saturday With Illness](https://www.rotoballer.com/player-news/anthony-davis-illness-questionable-for-tonight-vs-orlando/2007126)
-[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black15 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black37 min ago   
 Out vs. Wizards on Saturday](https://www.rotoballer.com/player-news/anthony-black-back-soreness-now-out-vs-wizards-tonight/2007123)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Tua Tagovailoa2 h ago   
 Falcons Release Tua Tagovailoa](https://www.rotoballer.com/player-news/falcons-release-tua-tagovailoa-andy-dalton-to-be-backup/2007003)
 [![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Colston Loveland2 h ago   
 Expected to Avoid Injured Reserve](https://www.rotoballer.com/player-news/colston-loveland-mcl-expected-to-avoid-injured-reserve-week-to-week/2006981)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Tetairoa McMillan2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Tetairoa McMillan3 h ago   
 Not on Final Injury Report](https://www.rotoballer.com/player-news/tetairoa-mcmillan-not-on-final-injury-report/2006956)
 [![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks3 h ago   
 Questionable for Week 12](https://www.rotoballer.com/player-news/johnathon-brooks-questionable-for-week-12/2006952)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Davante Adams3 h ago   
 Not Ready to Open Practice Window Yet](https://www.rotoballer.com/player-news/davante-adams-not-ready-to-open-practice-window-yet/2006915)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c4/Charlotte_Hornets_%282014%29.svg) Grayson Allen4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c4/Charlotte_Hornets_%282014%29.svg) Grayson Allen5 h ago   
 Questionable Against Nets](https://www.rotoballer.com/player-news/grayson-allen-questionable-against-nets/2006828)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith5 h ago   
 Expected to Play Saturday](https://www.rotoballer.com/player-news/jalen-smith-expected-to-play-saturday/2006808)
 [![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Aday Mara5 h ago   
 Ruled Out for Fourth Straight Game](https://www.rotoballer.com/player-news/aday-mara-ruled-out-for-fourth-straight-game/2006793)
@@ -1995,29 +1995,29 @@ Out Saturday Against Houston](https://www.rotoballer.com/player-news/lebron-jame
 Ruled Out Against Rockets](https://www.rotoballer.com/player-news/joel-embiid-ruled-out-against-rockets/2006742)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Matvei Michkov5 h ago   
 to Return to Flyers Lineup Saturday](https://www.rotoballer.com/player-news/matvei-michkov-to-return-to-flyers-lineup-saturday/2006740)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Philipp Grubauer5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Philipp Grubauer6 h ago   
 Hurt Versus Oilers](https://www.rotoballer.com/player-news/philipp-grubauer-hurt-versus-oilers/2006731)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman6 h ago   
 Exits Early in Friday's Loss](https://www.rotoballer.com/player-news/victor-hedman-exits-early-in-fridays-loss/2006691)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone6 h ago   
 Makes Early Exit Due to Injury Friday](https://www.rotoballer.com/player-news/mark-stone-makes-early-exit-due-to-injury-friday/2006685)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk6 h ago   
 Commanders Expect Brandon Aiyuk to Play this Season](https://www.rotoballer.com/player-news/commanders-expect-brandon-aiyuk-to-play-this-season/2006659)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Puka Nacua6 h ago   
 Rams Not Expecting Puka Nacua Back from MCL Surgery for the Playoffs](https://www.rotoballer.com/player-news/rams-not-expecting-puka-nacua-back-from-mcl-surgery-for-playoffs/2006652)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) Aaron Rodgers6 h ago   
 Unlikely to Play Again this Season After Clearing Waivers](https://www.rotoballer.com/player-news/aaron-rodgers-unlikely-to-play-again-this-season-after-clearing-waivers/2006637)
-[![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Jaylen Warren16 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Jaylen Warren17 h ago   
 Disappoints for the Third Week in a Row](https://www.rotoballer.com/player-news/jaylen-warren-disappoints-for-the-third-week-in-a-row/2006412)
 [![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) DK Metcalf17 h ago   
 Salvages Another Performance with a Touchdown](https://www.rotoballer.com/player-news/dk-metcalf-salvages-another-performance-with-a-touchdown/2006409)
 [![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Jonah Coleman17 h ago   
 Efficiency Takes a Hit Against Pittsburgh](https://www.rotoballer.com/player-news/jonah-colemans-efficiency-takes-a-hit-against-pittsburgh/2006406)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jaxson Hayes18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jaxson Hayes19 h ago   
 Upgraded to Available Friday](https://www.rotoballer.com/player-news/jaxson-hayes-upgraded-to-available-friday/2006374)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jusuf Nurkić18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jusuf Nurkić19 h ago   
 Jusuf Nurkic Set to Make Season Debut Friday](https://www.rotoballer.com/player-news/jusuf-nurkic-set-to-make-season-debut-friday/2006366)
-[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) Jazz Chisholm Jr.18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) Jazz Chisholm Jr.19 h ago   
 Blue Jays Agree on One-Year Deal](https://www.rotoballer.com/player-news/jazz-chisholm-jr-blue-jays-agree-on-one-year-deal/2006363)
 [![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Bennedict Mathurin19 h ago   
 Remains Out Friday](https://www.rotoballer.com/player-news/bennedict-mathurin-remains-out-friday-2/2006359)
@@ -2033,9 +2033,9 @@ Ruled Out for Three More Games](https://www.rotoballer.com/player-news/stephen-c
 Closing in on Return](https://www.rotoballer.com/player-news/tyrese-haliburton-expects-to-return-soon/2006318)
 [![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey19 h ago   
 Cleared to Play Friday](https://www.rotoballer.com/player-news/zach-edey-cleared-to-play-friday/2006345)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Isaiah Stewart19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Isaiah Stewart20 h ago   
 Downgraded to Out Friday](https://www.rotoballer.com/player-news/zach-edey-a-game-time-decision-isaiah-stewart-out-vs-minnesota-friday/2006314)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving20 h ago   
 Ruled Out Against Suns](https://www.rotoballer.com/player-news/kyrie-irving-ruled-out-against-suns/2006339)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson20 h ago   
 Out Against Hawks While Recovering From COVID](https://www.rotoballer.com/player-news/mitchell-robinson-in-reconditioning-program-after-covid-19/2006306)
@@ -2049,11 +2049,11 @@ Limited in Practice on Friday](https://www.rotoballer.com/player-news/tetairoa-m
 Viewed as Week-to-Week](https://www.rotoballer.com/player-news/colston-loveland-viewed-as-week-to-week/2005976)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans21 h ago   
 Questionable to Face the Seahawks](https://www.rotoballer.com/player-news/brock-purdy-ankle-out-mike-evans-achilles-questionable/2006235)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Hallander21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Hallander22 h ago   
 to Miss Multiple Weeks with MCL Sprain](https://www.rotoballer.com/player-news/filip-hallander-to-miss-multiple-weeks-with-mcl-sprain/2006279)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Zach Hyman21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Zach Hyman22 h ago   
 Without Timeline for Return](https://www.rotoballer.com/player-news/zach-hyman-without-timeline-for-return/2006275)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy21 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy22 h ago   
 Ruled Out in Week 12, Will Avoid Surgery](https://www.rotoballer.com/player-news/brock-purdy-does-not-need-surgery-shanahan-optimistic-about-next-week/2006238)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) TOR22 h ago   
 Chris Tanev Exits Early Friday with Lower-Body Injury](https://www.rotoballer.com/player-news/chris-tanev-exits-early-friday-with-lower-body-injury/2006259)
@@ -2781,23 +2781,23 @@ RP
   * [NHL](https://www.rotoballer.com/nba-player-prop-bet-picks-for-today-11-13-26/1992344)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Anthony Davis15 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Anthony Davis37 min ago   
 Questionable on Saturday With Illness](https://www.rotoballer.com/player-news/anthony-davis-illness-questionable-for-tonight-vs-orlando/2007126)
-[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black15 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black37 min ago   
 Out vs. Wizards on Saturday](https://www.rotoballer.com/player-news/anthony-black-back-soreness-now-out-vs-wizards-tonight/2007123)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Tua Tagovailoa2 h ago   
 Falcons Release Tua Tagovailoa](https://www.rotoballer.com/player-news/falcons-release-tua-tagovailoa-andy-dalton-to-be-backup/2007003)
 [![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Colston Loveland2 h ago   
 Expected to Avoid Injured Reserve](https://www.rotoballer.com/player-news/colston-loveland-mcl-expected-to-avoid-injured-reserve-week-to-week/2006981)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Tetairoa McMillan2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Tetairoa McMillan3 h ago   
 Not on Final Injury Report](https://www.rotoballer.com/player-news/tetairoa-mcmillan-not-on-final-injury-report/2006956)
 [![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks3 h ago   
 Questionable for Week 12](https://www.rotoballer.com/player-news/johnathon-brooks-questionable-for-week-12/2006952)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Davante Adams3 h ago   
 Not Ready to Open Practice Window Yet](https://www.rotoballer.com/player-news/davante-adams-not-ready-to-open-practice-window-yet/2006915)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c4/Charlotte_Hornets_%282014%29.svg) Grayson Allen4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c4/Charlotte_Hornets_%282014%29.svg) Grayson Allen5 h ago   
 Questionable Against Nets](https://www.rotoballer.com/player-news/grayson-allen-questionable-against-nets/2006828)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith5 h ago   
 Expected to Play Saturday](https://www.rotoballer.com/player-news/jalen-smith-expected-to-play-saturday/2006808)
 [![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Aday Mara5 h ago   
 Ruled Out for Fourth Straight Game](https://www.rotoballer.com/player-news/aday-mara-ruled-out-for-fourth-straight-game/2006793)
@@ -2817,27 +2817,27 @@ Out Saturday Against Houston](https://www.rotoballer.com/player-news/lebron-jame
 Ruled Out Against Rockets](https://www.rotoballer.com/player-news/joel-embiid-ruled-out-against-rockets/2006742)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Matvei Michkov5 h ago   
 to Return to Flyers Lineup Saturday](https://www.rotoballer.com/player-news/matvei-michkov-to-return-to-flyers-lineup-saturday/2006740)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Philipp Grubauer5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Philipp Grubauer6 h ago   
 Hurt Versus Oilers](https://www.rotoballer.com/player-news/philipp-grubauer-hurt-versus-oilers/2006731)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman6 h ago   
 Exits Early in Friday's Loss](https://www.rotoballer.com/player-news/victor-hedman-exits-early-in-fridays-loss/2006691)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone6 h ago   
 Makes Early Exit Due to Injury Friday](https://www.rotoballer.com/player-news/mark-stone-makes-early-exit-due-to-injury-friday/2006685)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk6 h ago   
 Commanders Expect Brandon Aiyuk to Play this Season](https://www.rotoballer.com/player-news/commanders-expect-brandon-aiyuk-to-play-this-season/2006659)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Puka Nacua6 h ago   
 Rams Not Expecting Puka Nacua Back from MCL Surgery for the Playoffs](https://www.rotoballer.com/player-news/rams-not-expecting-puka-nacua-back-from-mcl-surgery-for-playoffs/2006652)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) Aaron Rodgers6 h ago   
 Unlikely to Play Again this Season After Clearing Waivers](https://www.rotoballer.com/player-news/aaron-rodgers-unlikely-to-play-again-this-season-after-clearing-waivers/2006637)
-[![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Jaylen Warren16 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Jaylen Warren17 h ago   
 Disappoints for the Third Week in a Row](https://www.rotoballer.com/player-news/jaylen-warren-disappoints-for-the-third-week-in-a-row/2006412)
 [![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) DK Metcalf17 h ago   
 Salvages Another Performance with a Touchdown](https://www.rotoballer.com/player-news/dk-metcalf-salvages-another-performance-with-a-touchdown/2006409)
 [![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Jonah Coleman17 h ago   
 Efficiency Takes a Hit Against Pittsburgh](https://www.rotoballer.com/player-news/jonah-colemans-efficiency-takes-a-hit-against-pittsburgh/2006406)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jaxson Hayes18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jaxson Hayes19 h ago   
 Upgraded to Available Friday](https://www.rotoballer.com/player-news/jaxson-hayes-upgraded-to-available-friday/2006374)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jusuf Nurkić18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jusuf Nurkić19 h ago   
 Jusuf Nurkic Set to Make Season Debut Friday](https://www.rotoballer.com/player-news/jusuf-nurkic-set-to-make-season-debut-friday/2006366)
 [![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) Jazz Chisholm Jr.19 h ago   
 Blue Jays Agree on One-Year Deal](https://www.rotoballer.com/player-news/jazz-chisholm-jr-blue-jays-agree-on-one-year-deal/2006363)
@@ -2855,9 +2855,9 @@ Ruled Out for Three More Games](https://www.rotoballer.com/player-news/stephen-c
 Closing in on Return](https://www.rotoballer.com/player-news/tyrese-haliburton-expects-to-return-soon/2006318)
 [![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey19 h ago   
 Cleared to Play Friday](https://www.rotoballer.com/player-news/zach-edey-cleared-to-play-friday/2006345)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Isaiah Stewart19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Isaiah Stewart20 h ago   
 Downgraded to Out Friday](https://www.rotoballer.com/player-news/zach-edey-a-game-time-decision-isaiah-stewart-out-vs-minnesota-friday/2006314)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving20 h ago   
 Ruled Out Against Suns](https://www.rotoballer.com/player-news/kyrie-irving-ruled-out-against-suns/2006339)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson20 h ago   
 Out Against Hawks While Recovering From COVID](https://www.rotoballer.com/player-news/mitchell-robinson-in-reconditioning-program-after-covid-19/2006306)
@@ -2871,11 +2871,11 @@ Limited in Practice on Friday](https://www.rotoballer.com/player-news/tetairoa-m
 Viewed as Week-to-Week](https://www.rotoballer.com/player-news/colston-loveland-viewed-as-week-to-week/2005976)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans21 h ago   
 Questionable to Face the Seahawks](https://www.rotoballer.com/player-news/brock-purdy-ankle-out-mike-evans-achilles-questionable/2006235)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Hallander21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Hallander22 h ago   
 to Miss Multiple Weeks with MCL Sprain](https://www.rotoballer.com/player-news/filip-hallander-to-miss-multiple-weeks-with-mcl-sprain/2006279)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Zach Hyman21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Zach Hyman22 h ago   
 Without Timeline for Return](https://www.rotoballer.com/player-news/zach-hyman-without-timeline-for-return/2006275)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy21 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy22 h ago   
 Ruled Out in Week 12, Will Avoid Surgery](https://www.rotoballer.com/player-news/brock-purdy-does-not-need-surgery-shanahan-optimistic-about-next-week/2006238)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) TOR22 h ago   
 Chris Tanev Exits Early Friday with Lower-Body Injury](https://www.rotoballer.com/player-news/chris-tanev-exits-early-friday-with-lower-body-injury/2006259)
