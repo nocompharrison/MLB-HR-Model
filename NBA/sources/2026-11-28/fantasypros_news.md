@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-28 18:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-28 18:49 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,20 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Josh Giddey](https://images.fantasypros.com/images/players/nba/5360/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-giddey.php)
+G - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/josh-giddey.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/josh-giddey.php)  
+[» More News](https://www.fantasypros.com/nba/news/josh-giddey.php)
+[Josh Giddey (ankle) ruled out Saturday](https://www.fantasypros.com/nba/news/623182/josh-giddey-ankle-ruled-out-saturday.php)  
+
+Sat, Nov 28th 6:30pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Josh Giddey (ankle) will not play in Saturday’s contest between the Chicago Bulls and Indiana Pacers according to K.C. Johnson. (Source: [K.C. Johnson on Twitter ](https://x.com/kcjhoop/status/2126817341249827153?a=vGngSiI5oOzTBL4w524&s=46))
+**_Fantasy Impact:_** Giddey will receive the night by head coach Tiago Splitter, with Tre Jones and Jordan Hawkins in line for increased minutes against the Pacers Saturday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Ja'Kobe Walter](https://images.fantasypros.com/images/players/nba/6151/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jakobe-walter.php)
 G - TOR
 [» Rankings](https://www.fantasypros.com/nba/players/jakobe-walter.php)  
@@ -270,20 +284,6 @@ Sat, Nov 28th 4:32pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Stephon Castle filled the stat sheet for the Spurs Friday night, dishing out nine assists, recording two steals, grabbing four rebounds, blocking one shot, and scoring a team-high 26 points (10-15 FG, 4-7 3PT, 2-3 FT) in a 99-96 win over the Lakers.
 **_Fantasy Impact:_** Castle continues a productive stretch on both ends of the floor, grabbing three or more rebounds, dishing out six or more assists, and scoring 19 or more points in each of his last five games. The guard remains another impactful option all over the floor in a deep San Antonio lineup for head coach Mitch Johnson, averaging 17.2 points, 5.3 rebounds, and 6.5 assists per game while posting a 24.4% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Walker Kessler](https://images.fantasypros.com/images/players/nba/5537/headshot/100x100.png)](https://www.fantasypros.com/nba/players/walker-kessler.php)
-C - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/walker-kessler.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/walker-kessler.php)  
-[» More News](https://www.fantasypros.com/nba/news/walker-kessler.php)
-[Walker Kessler records double-double Friday against Spurs](https://www.fantasypros.com/nba/news/623154/walker-kessler-records-double-double-friday-against-spurs.php)  
-
-Sat, Nov 28th 4:28pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Walker Kessler recorded a double-double for the Lakers Friday night, grabbing 13 rebounds and chipping in 10 points (3-5 FG, 4-4 FT) while also recording one steal, dishing out four assists, and blocking one shot in a 99-96 loss to the Spurs.
-**_Fantasy Impact:_** Kessler continues a steady stretch on both ends of the floor, finishing with seven or more rebounds and 10 or more points in each of his last five games. The center remains a reliable interior option in the Los Angeles starting five to this point, averaging 13.8 points, 10.9 rebounds, and 2.1 blocks per game to go along with a usage rate of 15.8% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

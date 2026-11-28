@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 18:49 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Nov. 27
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and three-pointers, plus odds from top sportsbooks for Saturday's five-game Nov. 28 slate.
@@ -43,6 +43,11 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)
+Ruled out Saturday
+NBA
+Chicago Bulls
   * ![New York Mets](https://assets.rotowire.com/images/teamlogo/baseball/100NYM.png?v=8)
 [Carson Benge](https://www.rotowire.com/baseball/player/carson-benge-19509)
 Lands eight-year extension
@@ -63,11 +68,6 @@ Washington Wizards
 Will play Monday night
 NFL
 Carolina Panthers
-  * ![Los Angeles Rams](https://assets.rotowire.com/images/teamlogo/football/LAR.svg?v=12)
-[Davante Adams](https://www.rotowire.com/football/player/davante-adams-9455)
-Won't return for Week 13
-NFL
-Los Angeles Rams
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -86,44 +86,44 @@ Toronto Blue Jays
 Back with Atlanta
 MLB
 Atlanta Braves
+  * ![Cincinnati Reds](https://assets.rotowire.com/images/teamlogo/baseball/100CIN.png?v=8)
+[Frankie Montas](https://www.rotowire.com/baseball/player/frankie-montas-12845)
+Latches on with Reds
+MLB
+Cincinnati Reds
   * ![New York Mets](https://assets.rotowire.com/images/teamlogo/baseball/100NYM.png?v=8)
 [Alex Vesia](https://www.rotowire.com/baseball/player/alex-vesia-16615)
 Lands with Mets
 MLB
 New York Mets
-  * ![St. Louis Cardinals](https://assets.rotowire.com/images/teamlogo/baseball/100STL.png?v=8)
-[Griffin Canning](https://www.rotowire.com/baseball/player/griffin-canning-14783)
-Joining Cardinals
-MLB
-St. Louis Cardinals
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)
+Ruled out Saturday
+NBA
+Chicago Bulls
   * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)
 Won't play Saturday
 NBA
 Washington Wizards
-  * ![Memphis Grizzlies](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Zach Edey](https://www.rotowire.com/basketball/player/zach-edey-6263)
-Doubtful to play Sunday
+  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Jalen Smith](https://www.rotowire.com/basketball/player/jalen-smith-5169)
+Returning Saturday
 NBA
-Memphis Grizzlies
-  * ![Charlotte Hornets](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Ryan Kalkbrenner](https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567)
-Starting in place of Diabate Saturday
-NBA
-Charlotte Hornets
-  * ![Charlotte Hornets](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Moussa Diabate](https://www.rotowire.com/basketball/player/moussa-diabate-5708)
-Now questionable Saturday
-NBA
-Charlotte Hornets
-  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Josh Hart](https://www.rotowire.com/basketball/player/josh-hart-4136)
+Chicago Bulls
+  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Keldon Johnson](https://www.rotowire.com/basketball/player/keldon-johnson-4782)
 Questionable for Sunday
 NBA
-New York Knicks
+San Antonio Spurs
+  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Mitchell Robinson](https://www.rotowire.com/basketball/player/mitchell-robinson-4426)
+Questionable for Sunday
+NBA
+Boston Celtics
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
