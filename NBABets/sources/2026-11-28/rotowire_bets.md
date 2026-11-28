@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 15:47 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-nov-28-148834 | fetched: 2026-11-28 16:07 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Nov. 27
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and three-pointers, plus odds from top sportsbooks for Saturday's five-game Nov. 28 slate.
@@ -58,16 +58,16 @@ Carolina Panthers
 Won't return for Week 13
 NFL
 Los Angeles Rams
+  * ![Vegas Golden Knights](https://assets.rotowire.com/images/teamlogo/hockey/100VGK.png?v=5)
+[Mark Stone](https://www.rotowire.com/hockey/player/mark-stone-3566)
+Unavailable Saturday
+NHL
+Vegas Golden Knights
   * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
 [Nathan MacKinnon](https://www.rotowire.com/hockey/player/nathan-mackinnon-4075)
 Shifts to IR
 NHL
 Colorado Avalanche
-  * ![Seattle Kraken](https://assets.rotowire.com/images/teamlogo/hockey/100SEA.png?v=5)
-[Philipp Grubauer](https://www.rotowire.com/hockey/player/philipp-grubauer-3549)
-Moves to IR
-NHL
-Seattle Kraken
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -154,6 +154,11 @@ Los Angeles Rams
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Vegas Golden Knights](https://assets.rotowire.com/images/teamlogo/hockey/100VGK.png?v=5)
+[Mark Stone](https://www.rotowire.com/hockey/player/mark-stone-3566)
+Unavailable Saturday
+NHL
+Vegas Golden Knights
   * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
 [Nathan MacKinnon](https://www.rotowire.com/hockey/player/nathan-mackinnon-4075)
 Shifts to IR
@@ -169,16 +174,11 @@ Seattle Kraken
 Deemed day-to-day
 NHL
 Boston Bruins
-  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
-[Nikolaj Ehlers](https://www.rotowire.com/hockey/player/nikolaj-ehlers-4389)
-Not playing Saturday
+  * ![Florida Panthers](https://assets.rotowire.com/images/teamlogo/hockey/100FLA.png?v=5)
+[Akira Schmid](https://www.rotowire.com/hockey/player/akira-schmid-6440)
+Expected to guard home goal
 NHL
-Carolina Hurricanes
-  * ![Los Angeles Kings](https://assets.rotowire.com/images/teamlogo/hockey/100LAK.png?v=5)
-[Anton Forsberg](https://www.rotowire.com/hockey/player/anton-forsberg-4051)
-Between pipes Saturday
-NHL
-Los Angeles Kings
+Florida Panthers
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

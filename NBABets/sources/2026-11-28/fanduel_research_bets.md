@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-28 15:47 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-28 16:07 ET -->
 
 
 ---
@@ -35,7 +35,7 @@ Magic at Wizards — 5:00 p.m. ET
 Desmond Bane - Made Threes
 Desmond Bane Over
 O 3.5
--106
+-108
 Nov 28 10:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/orlando-magic-@-washington-wizards-36361509)
 Odds/lines subject to change
 [Desmond Bane](https://sportsbook.fanduel.com/teams/nba/roster/desmond-bane-2930) has become one of the NBA’s most productive perimeter threats for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster). 
@@ -46,7 +46,7 @@ Nets at Hornets — 6:00 p.m. ET
 Brandon Miller - Points
 Brandon Miller Under
 U 21.5
--125
+-128
 Nov 28 11:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-charlotte-hornets-36361510)
 Odds/lines subject to change
 [Brandon Miller](https://sportsbook.fanduel.com/teams/nba/roster/brandon-miller-3190) enters this matchup averaging 20.9 points for the [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster), but his shooting efficiency has been a concern. He’s got a 37.2% field-goal percentage for the season, and Miller has exceeded 21.5 points in only three of his last 10 games. 
