@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-11-29 11:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-11-29 16:05 ET -->
 
 
 ---
@@ -2148,7 +2148,7 @@ The matchup Sunday gives Murray a good chance of delivering one of his higher-pe
 
 ![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10213.png)Desmond Bane
 
-[![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661965/underdog_sc)[O/U Points Scored (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_points/661965/underdog_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661965/underdog_sc)
+[![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661965/underdog_sc)[O/U Points Scored (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_points/661965/underdog_sc)[17.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661965/underdog_sc)
 
 [![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661965/kalshi_sc)[O/U Total Rebounds (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661965/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661965/kalshi_sc)
 
