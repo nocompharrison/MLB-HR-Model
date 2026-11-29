@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-29 16:34 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-29 17:08 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,20 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Ja Morant](https://images.fantasypros.com/images/players/nba/4469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ja-morant.php)
+G - POR
+[» Rankings](https://www.fantasypros.com/nba/players/ja-morant.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/ja-morant.php)  
+[» More News](https://www.fantasypros.com/nba/news/ja-morant.php)
+[Ja Morant (hamstring) back in lineup Sunday](https://www.fantasypros.com/nba/news/623357/ja-morant-hamstring-back-lineup-sunday.php)  
+
+Sun, Nov 29th 4:28pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Ja Morant (hamstring) is back in the lineup for Sunday’s contest between the Portland Trail Blazers and New Orleans Pelicans the team announced. (Source: [Portland Trail Blazers PR on Twitter ](https://x.com/trailblazerspr/status/2127150289769873864?a=VVjLul2QN5TgVPJarJ0&s=46))
+**_Fantasy Impact:_** Morant returns after missing the last 15 games with the hamstring injury, boosting a Portland starting five for head coach Micah Nori against the Pelicans Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Josh Hart](https://images.fantasypros.com/images/players/nba/3345/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-hart.php)
 G - NYK
 [» Rankings](https://www.fantasypros.com/nba/players/josh-hart.php)  
@@ -270,20 +284,6 @@ Sun, Nov 29th 1:05pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 AJ Dybantsa filled the stat sheet for the Wizards Saturday, dishing out three assists, recording one steal, grabbing six rebounds, blocking one shot, and scoring 16 points (5-16 FG, 2-3 3PT, 4-4 FT) in a 116-91 loss to the Magic.
 **_Fantasy Impact:_** Dybantsa continues a steady stretch on both ends of the floor, dishing out two or more assists, grabbing six or more rebounds, and scoring 16 or more points in each of his last five games. The rookie remains one of the more impactful options in the Washington starting five to this point, averaging 16.7 points and 7.1 rebounds per game while posting a usage rate of 23.7% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Suggs](https://images.fantasypros.com/images/players/nba/5317/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-suggs.php)
-G - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-suggs.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-suggs.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-suggs.php)
-[Jalen Suggs flirts with triple-double Saturday against Wizards](https://www.fantasypros.com/nba/news/623299/jalen-suggs-flirts-with-triple-double-saturday-against-wizards.php)  
-
-Sun, Nov 29th 1:01pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jalen Suggs flirted with a triple-double for the Magic Saturday, dishing out 11 assists, grabbing eight rebounds, and chipping in 11 points (4-10 FG, 2-3 3PT, 1-2 FT) while also recording one steal in a 116-91 win over the Wizards.
-**_Fantasy Impact:_** Suggs continues a modest stretch on both ends of the floor, finishing with two or more assists, three or more rebounds, and four or more points in each of his last five games. The guard has offered head coach Sean Sweeney another stable option in the Orlando starting five, averaging 8.9 points, 1.2 steals, 4.8 assists, and 5.2 rebounds per game to go along with a 19.1% usage rate so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-11-29 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-11-29 17:08 ET -->
 
 [ ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg) ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg)Win your week. Every start/sit, every waiver, every trade, plus NBA and NHL all winter. We make the call. Every start/sit, every waiver, every trade. We make the call. Win my league ](https://www.rotowire.com/subscribe/payment/?plan=fantasy&billing=12)
 Date
@@ -59,12 +59,12 @@ Show Display Settings Add Lineup Alerts
 
 
 **Referees:** [Tyler Ford](https://www.rotowire.com/basketball/ref.php?id=852194), [Eric Dalen](https://www.rotowire.com/basketball/ref.php?id=349837), [Robert Hussey](https://www.rotowire.com/basketball/ref.php?id=1262262)
-**LINE** CLE -190 MIA -200 MIA -190 MIA -200
-**SPREAD** CLE -4.5 MIA -4.5 MIA -4.5 MIA -4.5
-**O/U** 238.0 Pts 237.5 Pts 236.5 Pts 234.5 Pts
-[![](https://assets.rotowire.com/images/props/prizepicks.svg)](https://www.rotowire.com/picks/prizepicks/) [Make The Right Picks](https://www.rotowire.com/picks/prizepicks/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/prizepicks/)
-If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
-[ See Our Top Picks For PrizePicks ](https://www.rotowire.com/picks/prizepicks/)
+**LINE** CLE -168 CLE -174 CLE -175 CLE -155
+**SPREAD** CLE -3.0 CLE -3.5 CLE -3.5 CLE -2.5
+**O/U** 235.0 Pts 233.5 Pts 233.5 Pts 231.5 Pts
+[![](https://assets.rotowire.com/images/props/sleeper.svg)](https://www.rotowire.com/picks/sleeper/) [Make The Right Picks](https://www.rotowire.com/picks/sleeper/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/sleeper/)
+If you play on Sleeper, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
+[ See Our Top Picks For Sleeper ](https://www.rotowire.com/picks/sleeper/)
 4:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -109,10 +109,10 @@ If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our
 
 
 **Referees:** [Josh Tiven](https://www.rotowire.com/basketball/ref.php?id=534511), [Ashley Moyer-Gleich](https://www.rotowire.com/basketball/ref.php?id=1116808), 
-**LINE** SAS -146 SAS -150 SAS -150 SAS -150
-**SPREAD** SAS -2.5 SAS -2.5 SAS -2.5 SAS -2.5
-**O/U** 218.0 Pts 217.5 Pts 217.5 Pts 217.5 Pts
-[ ![Fanatics Sport](https://objects.kaxmedia.com/auto/o/259291/3a1a0aa74c.png) ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=1f9678ca-b18e-45e7-a96a-8114168cbebb&cta_id=5a22ca65-d4a0-45dc-87bb-91fd06eacd5e&pageview_id=ead6d4dd-0ab1-4445-9919-bb7b188b5951)
+**LINE** SAS -261 SAS -265 SAS -275 SAS -250
+**SPREAD** SAS -6.5 SAS -6.5 SAS -6.5 SAS -5.5
+**O/U** 221.0 Pts 220.5 Pts 221.5 Pts 220.5 Pts
+[ ![Fanatics Sport](https://objects.kaxmedia.com/auto/o/259291/3a1a0aa74c.png) ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=ca4536a9-7b34-4eb8-859b-30467a7694e4&cta_id=fa26b10e-9c2a-44e3-a01b-fa2542c10f0f&pageview_id=67355254-487e-403f-89c9-fb44aec0fc07)
 Sign Up Bonus
 New Customers Get Up To $1,000 Matched In FanCash
 ![Checkmark Icon](https://objects2.kaxmedia.com/partnershipsites/rotowire/assets-4d06a6548ed74e5995fd1df2ac102f94/img/green-tick.svg)
@@ -125,7 +125,7 @@ Accepted Payments:
 [ ![Rollcard](https://objects.kaxmedia.com/auto/o/286427/0735c4f332.png) Best Payment Method ](https://get.rollcard.com/4RQSJ/M2GJW/?sub1=Rotoctaicon&sub2={{tracker}}) ![Visa](https://objects.kaxmedia.com/auto/o/140269/b389c22a72.svg) ![MasterCard](https://objects.kaxmedia.com/auto/o/140245/f42a085bd0.svg) ![PayPal](https://objects.kaxmedia.com/auto/o/140254/b9fb4d8d18.svg)
 ROTOWIRE
 Click to Copy Code
-[ Bet Now ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=1f9678ca-b18e-45e7-a96a-8114168cbebb&cta_id=eea4db8b-df0b-42ce-ab6a-70cd13326151&pageview_id=ead6d4dd-0ab1-4445-9919-bb7b188b5951)
+[ Bet Now ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=ca4536a9-7b34-4eb8-859b-30467a7694e4&cta_id=4e062edf-5ad7-4097-bf0b-18dd3187fe01&pageview_id=67355254-487e-403f-89c9-fb44aec0fc07)
 * * *
 21+. New customers in AZ, CO, CT, DC, IA, IL, IN, KS, KY, LA, MA, MD, MI, MO, NC, NJ, NY, OH, PA, TN, VA, VT, WV, or WY (excludes NY). Apply promotion in bet slip and place a $1+ cash wager (min odds -200) daily for 10 consecutive days starting day of account creation. FanCash rewards will equal the qualifying wager amount (max $100 FanCash/day). FanCash issued under this promotion expires at 11:59 p.m. ET 7 days from issuance. Terms, incl. FanCash terms, apply—see Fanatics Sportsbook app. Gambling Problem? Call or Text 1-800-GAMBLER, 1-800-NEXT-STEP (AZ), 1-800-9-WITH-IT (IN), 1-888-532-3500 (VA), Call (877-8-HOPENY) or text HOPENY (467369).
 4:00 PM ET
@@ -177,15 +177,15 @@ Click to Copy Code
 
 
 **Referees:** [Mark Lindsay](https://www.rotowire.com/basketball/ref.php?id=350431), [Nate Green](https://www.rotowire.com/basketball/ref.php?id=859012), [Michael Smith](https://www.rotowire.com/basketball/ref.php?id=3607)
-**LINE** LAL -306 LAL -320 LAL -320 LAL -295
-**SPREAD** LAL -7.5 LAL -7.5 LAL -8.5 LAL -6.5
-**O/U** 224.5 Pts 224.5 Pts 224.5 Pts 225.5 Pts
+**LINE** LAL -2392 LAL -3500 LAL -1200 LAL -3000
+**SPREAD** LAL -15.5 LAL -16.5 LAL -15.5 LAL -17.5
+**O/U** 217.0 Pts 216.5 Pts 214.5 Pts 214.5 Pts
 5:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
 [ ![PHX](https://assets.rotowire.com/images/teamlogo/basketball/100PHX.png?v=10) PHX ](https://www.rotowire.com/basketball/nba-depth-charts/suns-depth-chart-phx) [ ![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10) UTA ](https://www.rotowire.com/basketball/nba-depth-charts/jazz-depth-chart-uta)
 [ Suns (9-9) ](https://basketball/nba-depth-charts/suns-depth-chart-phx) [ Jazz (3-17) ](https://basketball/nba-depth-charts/jazz-depth-chart-uta)
-  * Expected Lineup 
+  * Confirmed Lineup 
   * PG
 [Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711 "Devin Booker")
   * SG
@@ -203,7 +203,7 @@ Click to Copy Code
 [M. Williams](https://www.rotowire.com/basketball/player/mark-williams-5647 "Mark Williams") Out
 
 
-  * Expected Lineup 
+  * Confirmed Lineup 
   * PG
 [K. George](https://www.rotowire.com/basketball/player/keyonte-george-5899 "Keyonte George")
   * SG
@@ -226,9 +226,9 @@ Click to Copy Code
 
 
 **Referees:** [James Williams](https://www.rotowire.com/basketball/ref.php?id=527087), [Natalie Sago](https://www.rotowire.com/basketball/ref.php?id=1143377), [Matt Kallio](https://www.rotowire.com/basketball/ref.php?id=1263110)
-**LINE** PHX -189 PHX -186 PHX -191 PHX -190
+**LINE** PHX -188 PHX -186 PHX -191 PHX -185
 **SPREAD** PHX -4.5 PHX -4.5 PHX -4.5 PHX -4.5
-**O/U** 222.0 Pts 222.5 Pts 221.5 Pts 222.5 Pts
+**O/U** 221.5 Pts 222.5 Pts 221.5 Pts 221.5 Pts
 6:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -238,7 +238,7 @@ Click to Copy Code
   * PG
 [Jalen Suggs](https://www.rotowire.com/basketball/player/jalen-suggs-5379 "Jalen Suggs")
   * SG
-[A. Black](https://www.rotowire.com/basketball/player/anthony-black-5910 "Anthony Black") Ques
+[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910 "Anthony Black")
   * SF
 [Desmond Bane](https://www.rotowire.com/basketball/player/desmond-bane-5159 "Desmond Bane")
   * PF
@@ -248,8 +248,6 @@ Click to Copy Code
   * Projected Minutes
   * On/Off Court Stats
   * MAY NOT PLAY
-  * G
-[A. Black](https://www.rotowire.com/basketball/player/anthony-black-5910 "Anthony Black") Ques
   * F
 [P. Banchero](https://www.rotowire.com/basketball/player/paolo-banchero-5700 "Paolo Banchero") Out
   * F
@@ -289,8 +287,8 @@ Click to Copy Code
 
 
 **Referees:** [Tre Maddox](https://www.rotowire.com/basketball/ref.php?id=524988), [Marat Kogut](https://www.rotowire.com/basketball/ref.php?id=531094), [Brandon Schwab](https://www.rotowire.com/basketball/ref.php?id=1262923)
-**LINE** DET -183 DET -180 DET -179 DET -185
-**SPREAD** DET -4.0 DET -4.5 DET -4.5 DET -4.5
+**LINE** DET -177 DET -168 DET -179 DET -190
+**SPREAD** DET -4.0 DET -3.5 DET -3.5 DET -3.5
 **O/U** 205.5 Pts 205.5 Pts 206.5 Pts 205.5 Pts
 6:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
@@ -344,9 +342,9 @@ Click to Copy Code
 
 
 **Referees:** [Zach Zarba](https://www.rotowire.com/basketball/ref.php?id=240434), [Brent Barnaky](https://www.rotowire.com/basketball/ref.php?id=534510), [Brett Nansel](https://www.rotowire.com/basketball/ref.php?id=525624)
-**LINE** NYK -217 NYK -210 NYK -217 NYK -220
+**LINE** NYK -218 NYK -210 NYK -217 NYK -220
 **SPREAD** NYK -5.5 NYK -5.5 NYK -5.5 NYK -5.5
-**O/U** 218.5 Pts 218.5 Pts 218.5 Pts 218.5 Pts
+**O/U** 218.0 Pts 218.5 Pts 217.5 Pts 218.5 Pts
 6:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -403,9 +401,9 @@ Click to Copy Code
 
 
 **Referees:** [Karl Lane](https://www.rotowire.com/basketball/ref.php?id=525083), [Bill Kennedy](https://www.rotowire.com/basketball/ref.php?id=3584), [JT Orr](https://www.rotowire.com/basketball/ref.php?id=526241)
-**LINE** POR -569 POR -620 POR -551 POR -550
-**SPREAD** POR -11.5 POR -11.5 POR -11.5 POR -11.5
-**O/U** 228.0 Pts 227.5 Pts 227.5 Pts 228.5 Pts
+**LINE** POR -579 POR -620 POR -518 POR -550
+**SPREAD** POR -12.0 POR -12.5 POR -12.5 POR -12.5
+**O/U** 229.5 Pts 228.5 Pts 229.5 Pts 229.5 Pts
 6:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -449,7 +447,7 @@ Click to Copy Code
 
 
 **Referees:** [Scott Foster](https://www.rotowire.com/basketball/ref.php?id=3575), [Gediminas Petraitis](https://www.rotowire.com/basketball/ref.php?id=720664), [Nate Cearley](https://www.rotowire.com/basketball/ref.php?id=1326405)
-**LINE** DEN -146 DEN -142 DEN -143 DEN -145
+**LINE** DEN -145 DEN -142 DEN -143 DEN -145
 **SPREAD** DEN -2.5 DEN -2.5 DEN -2.5 DEN -2.5
 **O/U** 224.5 Pts 224.5 Pts 224.5 Pts 224.5 Pts
 8:30 PM ET
@@ -506,7 +504,7 @@ Click to Copy Code
 
 
 **Referees:** [Kevin Scott](https://www.rotowire.com/basketball/ref.php?id=525082), [John Butler](https://www.rotowire.com/basketball/ref.php?id=861396), 
-**LINE** GSW -154 GSW -152 GSW -155 GSW -155
+**LINE** GSW -155 GSW -152 GSW -155 GSW -155
 **SPREAD** GSW -3.0 GSW -2.5 GSW -3.5 GSW -2.5
 **O/U** 216.0 Pts 215.5 Pts 215.5 Pts 216.5 Pts
 9:00 PM ET
@@ -565,7 +563,7 @@ Click to Copy Code
 **Referees:** [Curtis Blair](https://www.rotowire.com/basketball/ref.php?id=344876), [Kevin Cutler](https://www.rotowire.com/basketball/ref.php?id=413140), [Jenna Schroeder](https://www.rotowire.com/basketball/ref.php?id=1116812)
 **LINE** MIN -392 MIN -375 MIN -380 MIN -400
 **SPREAD** MIN -9.5 MIN -9.5 MIN -9.5 MIN -9.5
-**O/U** 220.0 Pts 219.5 Pts 219.5 Pts 219.5 Pts
+**O/U** 220.0 Pts 219.5 Pts 220.5 Pts 219.5 Pts
 You may also be interested in...
 [Daily Fantasy NBA Tools](https://www.rotowire.com/daily/nba/)
 Build the best lineup for today's NBA games.

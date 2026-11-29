@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-29 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-29 17:08 ET -->
 
 # NBA DFS Picks Today
 November 29, 2026
@@ -12,7 +12,7 @@ All the tools you need for building winning NBA DFS lineups, starting with the t
 **Top NBA DFS Plays Today**
 Sunday's four-game main slate tips off at 6:00 p.m. ET, with all four matchups getting underway simultaneously. Star centers [Nikola Jokic](https://www.rotowire.com/basketball/player.php?id=3612) and [Karl-Anthony Towns](https://www.rotowire.com/basketball/player.php?id=3741) headline the slate at salaries of $11,800 and $9,800, respectively, though finding value will be important to finishing in the green. Below, I'll highlight three players who could deliver strong returns Sunday. 
 [**Scottie Barnes**](https://www.rotowire.com/basketball/player.php?id=5390)**, Raptors![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10) ($9,100) vs. Nuggets**
-Barnes has been productive of late, logging 43.3 or more DK points in four of his last five outings while averaging 28.8 points, 4.8 rebounds, 4.8 assists and 3.0 combined steals-plus-blocks in 36.2 minutes per showing in that stretch. The star forward recorded 37.0 DK points in his last outing against Denver, though the Raptors will be without [RJ Barrett](https://www.rotowire.com/basketball/player.php?id=4767) (hamstring) this time around. Additionally, [Immanuel Quickley](https://www.rotowire.com/basketball/player.php?id=5201) (foot), [Ja'Kobe Walter](https://www.rotowire.com/basketball/player.php?id=6261) (quadriceps) and [Collin Murray-Boyles](https://www.rotowire.com/basketball/player.php?id=6585) (knee) are all in danger of joining [Kawhi Leonard](https://www.rotowire.com/basketball/player.php?id=3195) (knee) and Barrett on the inactive list. 
+Barnes has been productive of late, logging 43.3 or more DK points in four of his last five outings while averaging 28.8 points, 4.8 rebounds, 4.8 assists and 3.0 combined steals-plus-blocks in 36.2 minutes per showing in that stretch. The star forward recorded 37.0 DK points in his last outing against Denver, though the Raptors will be without [RJ Barrett](https://www.rotowire.com/basketball/player.php?id=4767) (hamstring) this time around. 
 [**Donovan Clingan**](https://www.rotowire.com/basketball/player.php?id=6254)**, Trail Blazers![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10) ($7,400) vs. Pelicans **
 Clingan enters a favorable matchup against the Pelicans, who have struggled against centers this season and rank 28th in average DK points allowed to the position. The third-year big man has supplied at least 35.5 DK points in three of his last four outings, averaging 13.0 points, 12.8 rebounds, 3.3 assists and 1.8 blocks in 28.0 minutes per contest during that span. 
 [**Isaiah Joe**](https://www.rotowire.com/basketball/player.php?id=5291)**, Pistons![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10) ($5,200) vs. Magic **
@@ -23,6 +23,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, November 29 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (20) All NBA news Atlanta Hawks (ATL @ NYK) Boston Celtics (BOS @ SAN) Cleveland Cavaliers (MIA @ CLE) Denver Nuggets (DEN @ TOR) Detroit Pistons (ORL @ DET) Golden State Warriors (LAC @ GSW) Los Angeles Clippers (LAC @ GSW) Los Angeles Lakers (LAL @ MEM) Memphis Grizzlies (LAL @ MEM) Miami Heat (MIA @ CLE) Minnesota Timberwolves (MIN @ SAC) New Orleans Pelicans (NOP @ POR) New York Knicks (ATL @ NYK) Orlando Magic (ORL @ DET) Phoenix Suns (PHX @ UTA) Portland Trail Blazers (NOP @ POR) Sacramento Kings (MIN @ SAC) San Antonio Spurs (BOS @ SAN) Toronto Raptors (DEN @ TOR) Utah Jazz (PHX @ UTA)
+Orlando MagicORL @ DET - 6:00 PM ET
+**[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)** _G_ _Top_ 4:40 PM ET
+#### Available Sunday
+Black (back) is available for Sunday's game at Detroit, Jason Beede of the Orlando Sentinel reports.
+Analysis
+Black was held out of Saturday's win over Washington due to back soreness, though he'll shed his questionable tag and return to action in the second leg of this back-to-back set. Over his last five games, the fourth-year guard has averaged 13.4 points, 4.6 assists, 4.0 rebounds, 1.8 steals and 1.0 blocks in 34.0 minutes per showing.
 Portland Trail BlazersNOP @ POR - 6:00 PM ET
 **[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)** _C_ Q4:30 PM ET
 #### Iffy for Sunday
@@ -47,13 +53,7 @@ Portland Trail BlazersNOP @ POR - 6:00 PM ET
 Morant (hamstring) is available for Sunday's game against New Orleans, Marc J. Spears of ESPN.com reports.
 Analysis
 Morant will ditch his questionable tag and return from a 15-game absence due to a left hamstring strain. However, it wouldn't be shocking to see the 27-year-old point guard operate under a minutes restriction in his return to action. Through four regular-season appearances with Portland, he's averaging 15.8 points, 5.5 assists, 2.5 rebounds and 1.0 steals across 25.8 minutes per contest.
-Toronto RaptorsDEN @ TOR - 6:00 PM ET
-**[Collin Murray-Boyles](https://www.rotowire.com/basketball/player/collin-murray-boyles-6585)** _F_ _Top_ 4:23 PM ET
-#### Playing Sunday
-Murray-Boyles (knee) is available for Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.
-Analysis
-Murray-Boyles was questionable to suit up due to a left knee contusion, but he's good to go and will avoid missing his third contest of the season.
-Show 5 more (43 remaining)
+Show 5 more (44 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -65,16 +65,16 @@ Implied total vs. the slate _Lowest_ _Highest_
 **ORL @ DET**
 O/U 206.56:00 PM ET
 MagicExpectedAway
-_Implied_**101.0** _Spread_**+4.5**  
+_Implied_**101.5** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Wendell Carter  | $6,000  | 25.4  |  
 | PF  | Franz Wagner  | $9,400  | 40.6  |  
 | PG  | Jalen Suggs  | $5,700  | 25.1  |  
 | SF  | Desmond Bane  | $6,700  | 27.7  |  
-| SG  | Anthony BlackQ  | $6,800  | 30.0  |  
+| SG  | Anthony Black  | $6,800  | 30.0  |  
 PistonsExpectedHome
-_Implied_**105.5** _Spread_**-4.5**  
+_Implied_**105.0** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | John Collins  | $5,100  | 20.7  |  
@@ -83,9 +83,9 @@ _Implied_**105.5** _Spread_**-4.5**
 | SF  | Ausar Thompson  | $7,300  | 36.3  |  
 | SG  | Kevin Huerter  | $6,000  | 25.7  |  
 **ATL @ NYK**
-O/U 218.56:00 PM ET
+O/U 217.56:00 PM ET
 HawksExpectedAway
-_Implied_**106.5** _Spread_**+5.5**  
+_Implied_**106.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,700  | 32.9  |  
@@ -94,7 +94,7 @@ _Implied_**106.5** _Spread_**+5.5**
 | SF  | Dyson Daniels  | $7,100  | 36.4  |  
 | SG  | Nickeil Alexander-Walker  | $7,000  | 32.4  |  
 KnicksExpectedHome
-_Implied_**112.0** _Spread_**-5.5**  
+_Implied_**111.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Karl-Anthony Towns  | $9,800  | 51.1  |  
@@ -123,9 +123,9 @@ _Implied_**111.0** _Spread_**+2.5**
 | SF  | Allen Graves  | $4,900  | 23.2  |  
 | SG  | Ja'Kobe Walter  | $5,800  | 27.2  |  
 **NOP @ POR**
-O/U 227.56:00 PM ET
+O/U 229.56:00 PM ET
 PelicansExpectedAway
-_Implied_**108.0** _Spread_**+11.5**  
+_Implied_**108.5** _Spread_**+12.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Yves Missi  | $5,100  | 25.1  |  
@@ -134,7 +134,7 @@ _Implied_**108.0** _Spread_**+11.5**
 | SF  | Trey Murphy  | $6,800  | 29.8  |  
 | SG  | Herbert Jones  | $4,200  | 17.4  |  
 Trail BlazersExpectedHome
-_Implied_**119.5** _Spread_**-11.5**  
+_Implied_**121.0** _Spread_**-12.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Donovan Clingan  | $7,400  | 38.8  |  
