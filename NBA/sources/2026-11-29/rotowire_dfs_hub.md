@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-29 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-29 18:49 ET -->
 
 # NBA DFS Picks Today
 November 29, 2026
@@ -23,6 +23,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, November 29 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (20) All NBA news Atlanta Hawks (ATL @ NYK) Boston Celtics (BOS @ SAN) Cleveland Cavaliers (MIA @ CLE) Denver Nuggets (DEN @ TOR) Detroit Pistons (ORL @ DET) Golden State Warriors (LAC @ GSW) Los Angeles Clippers (LAC @ GSW) Los Angeles Lakers (LAL @ MEM) Memphis Grizzlies (LAL @ MEM) Miami Heat (MIA @ CLE) Minnesota Timberwolves (MIN @ SAC) New Orleans Pelicans (NOP @ POR) New York Knicks (ATL @ NYK) Orlando Magic (ORL @ DET) Phoenix Suns (PHX @ UTA) Portland Trail Blazers (NOP @ POR) Sacramento Kings (MIN @ SAC) San Antonio Spurs (BOS @ SAN) Toronto Raptors (DEN @ TOR) Utah Jazz (PHX @ UTA)
+Los Angeles LakersLAL @ MEM - 4:00 PM ET
+**[Luka Doncic](https://www.rotowire.com/basketball/player/luka-doncic-4396)** _G_ _Top_ 6:40 PM ET
+#### Drops 38 points, six triples in win
+Doncic posted 38 points (13-27 FG, 6-12 3Pt, 6-6 FT), seven rebounds, six assists, one steal and two blocks across 36 minutes during Sunday's 103-95 win over Memphis.
+Analysis
+Doncic delivered his second straight 30-plus-point outing behind a much-needed barrage of three-pointers. He finished shooting 50 percent on triples following a 1-for-13 (7.7 percent) showing Friday and a 3-for-14 (21.4 percent) mark from long range on Nov. 23. Doncic continues to provide stellar fantasy production in nearly every category, and if his three-point accuracy starts to improve, so will his overall percentage from the field.
+Cleveland CavaliersMIA @ CLE - 3:30 PM ET
+**[Donovan Mitchell](https://www.rotowire.com/basketball/player/donovan-mitchell-4166)** _G_ _Top_ 6:39 PM ET
+#### Collects five steals in loss
+Mitchell recorded 27 points (9-21 FG, 2-5 3Pt, 7-9 FT), nine assists, five steals and four rebounds in 35 minutes during Sunday's 124-119 loss to the Heat.
+Analysis
+Mitchell remains Cleveland's primary scoring threat, although sharing the backcourt with James Harden, who matched Mitchell with nine assists Sunday. That dynamic hasn't slowed Mitchell's production, as he poured in 27 points with five steals in Sunday's loss and has now scored 25 or more points in six of his last seven outings. As long as Mitchell continues to command the bulk of Cleveland's shot volume, he remains locked in as an upper-tier fantasy guard.
 Miami HeatMIA @ CLE - 3:30 PM ET
 **[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)** _F_ _Top_ 6:26 PM ET
 #### Dominant off bench Sunday
@@ -41,19 +53,7 @@ Portland Trail BlazersNOP @ POR - 6:00 PM ET
 Morant will start Sunday's game against the Pelicans.
 Analysis
 After missing the last 15 games due to a left hamstring strain, Morant will rejoin the starting lineup upon his return. Scoot Henderson's minutes will take a noticeable hit, while Jayson Kent could fall out of the rotation entirely.
-Portland Trail BlazersNOP @ POR - 6:00 PM ET
-**[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)** _G_ 5:35 PM ET
-#### Back to bench
-Holiday will come off the bench during Sunday's game against the Pelicans.
-Analysis
-Holiday started Friday's game against the Warriors due to Ja Morant (hamstring) and Damian Lillard (calf) being out, but he will return to a bench role with Morant returning to the lineup. In his last five games off the bench, Holiday has averaged 17.4 points, 6.4 assists, 4.8 rebounds and 2.0 steals in 30.6 minutes per contest.
-Orlando MagicORL @ DET - 6:00 PM ET
-**[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)** _G_ _Top_ 5:35 PM ET
-#### Not starting Sunday
-Black won't start Sunday's game against Detroit.
-Analysis
-Black will return from a one-game absence due to back soreness, though he'll come off the bench for the first time since Oct. 25. Goga Bitadze will remain in the starting five alongside Jalen Suggs, Desmond Bane, Franz Wagner and Wendell Carter.
-Show 5 more (52 remaining)
+Show 5 more (54 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.

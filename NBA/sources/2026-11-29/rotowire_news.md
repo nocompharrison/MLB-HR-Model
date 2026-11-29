@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-29 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-29 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,20 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
+[Luka Doncic](https://www.rotowire.com/basketball/player/luka-doncic-4396)[Drops 38 points, six triples in win](https://www.rotowire.com/basketball/headlines/luka-doncic-news-drops-38-points-six-triples-in-win-541560)
+**G** Los Angeles Lakers
+November 29, 2026
+Doncic posted 38 points (13-27 FG, 6-12 3Pt, 6-6 FT), seven rebounds, six assists, one steal and two blocks across 36 minutes during Sunday's 103-95 win over Memphis.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Donovan Mitchell](https://www.rotowire.com/basketball/player/donovan-mitchell-4166)[Collects five steals in loss](https://www.rotowire.com/basketball/headlines/donovan-mitchell-news-collects-five-steals-in-loss-541559)
+**G** Cleveland Cavaliers
+November 29, 2026
+Mitchell recorded 27 points (9-21 FG, 2-5 3Pt, 7-9 FT), nine assists, five steals and four rebounds in 35 minutes during Sunday's 124-119 loss to the Heat.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)[Dominant off bench Sunday](https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-news-dominant-off-bench-sunday-541558)
 **F** Miami Heat
@@ -182,20 +196,6 @@ Williams (illness) is [out](https://x.com/TrailBlazersPR/status/2127161553988518
 Thigh
 November 29, 2026
 Williamson (thigh) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_00PM.pdf) for Sunday's game against the Trail Blazers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Joshua Jefferson](https://www.rotowire.com/basketball/player/joshua-jefferson-6992)[Recalled from G League](https://www.rotowire.com/basketball/headlines/joshua-jefferson-news-recalled-from-g-league-541533)
-**F** Brooklyn Nets
-November 29, 2026
-The Nets recalled Jefferson from the G League's Long Island Nets on Sunday, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2127158502871519337?s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Drake Powell](https://www.rotowire.com/basketball/player/drake-powell-6610)[Recalled from G League](https://www.rotowire.com/basketball/headlines/drake-powell-news-recalled-from-g-league-541532)
-**F** Brooklyn Nets
-November 29, 2026
-Powell was recalled from the G League's Long Island Nets on Sunday, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2127158502871519337?a=rP2XE6EadJ1J9SHT9kc&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

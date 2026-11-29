@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 18:49 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Nov. 29
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and points + assists, plus odds from top sportsbooks for Sunday's 10-game Nov. 29 NBA slate.
@@ -40,6 +40,16 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
+Dominant off bench Sunday
+NBA
+Miami Heat
+  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
+[Ja'Marr Chase](https://www.rotowire.com/football/player/jamarr-chase-15183)
+Production dampened by weather
+NFL
+Cincinnati Bengals
   * ![New York Jets](https://assets.rotowire.com/images/teamlogo/football/NYJ.svg?v=12)
 [Garrett Wilson](https://www.rotowire.com/football/player/garrett-wilson-15829)
 Six yards shy of 100 in Week 12 win
@@ -55,16 +65,6 @@ Portland Trail Blazers
 Another 100-yard effort in loss
 NFL
 New Orleans Saints
-  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
-[Malachi Fields](https://www.rotowire.com/football/player/malachi-fields-19313)
-Career-high 140 yards, TD in win
-NFL
-New York Giants
-  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
-[Cam Skattebo](https://www.rotowire.com/football/player/cam-skattebo-18514)
-Turns 14 touches into 63 yards
-NFL
-New York Giants
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -88,14 +88,19 @@ Texas Rangers
 Signing with Texas
 MLB
 Texas Rangers
-  * ![Colorado Rockies](https://assets.rotowire.com/images/teamlogo/baseball/100COL.png?v=8)
-[Jeff Criswell](https://www.rotowire.com/baseball/player/jeff-criswell-16777)
-Removed from 40-man roster
+  * ![Atlanta Braves](https://assets.rotowire.com/images/teamlogo/baseball/100ATL.png?v=8)
+[Parker Mushinski](https://www.rotowire.com/baseball/player/parker-mushinski-17855)
+Gets minor-league deal with Atlanta
 MLB
-Colorado Rockies
+Atlanta Braves
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
+Dominant off bench Sunday
+NBA
+Miami Heat
   * ![Portland Trail Blazers](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
 [Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)
 Starting in return
@@ -106,11 +111,6 @@ Portland Trail Blazers
 Returning Sunday
 NBA
 New York Knicks
-  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
-Checks in Sunday
-NBA
-Miami Heat
   * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Daniel Gafford](https://www.rotowire.com/basketball/player/daniel-gafford-4824)
 Questionable for Monday
@@ -124,6 +124,11 @@ Dallas Mavericks
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
+[Ja'Marr Chase](https://www.rotowire.com/football/player/jamarr-chase-15183)
+Production dampened by weather
+NFL
+Cincinnati Bengals
   * ![New York Jets](https://assets.rotowire.com/images/teamlogo/football/NYJ.svg?v=12)
 [Garrett Wilson](https://www.rotowire.com/football/player/garrett-wilson-15829)
 Six yards shy of 100 in Week 12 win
@@ -137,11 +142,6 @@ New Orleans Saints
   * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
 [Malachi Fields](https://www.rotowire.com/football/player/malachi-fields-19313)
 Career-high 140 yards, TD in win
-NFL
-New York Giants
-  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
-[Cam Skattebo](https://www.rotowire.com/football/player/cam-skattebo-18514)
-Turns 14 touches into 63 yards
 NFL
 New York Giants
   * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
