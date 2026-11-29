@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-29 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-29 16:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Josh Hart](https://images.fantasypros.com/images/players/nba/3345/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-hart.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/josh-hart.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/josh-hart.php)  
+[» More News](https://www.fantasypros.com/nba/news/josh-hart.php)
+[Josh Hart (calf) ruled out Sunday ](https://www.fantasypros.com/nba/news/623355/josh-hart-calf-ruled-out-sunday.php)  
+
+Sun, Nov 29th 4:18pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Josh Hart (calf) has been ruled out for Sunday’s contest between the New York Knicks and Atlanta Hawks according to Brad Rowland. (Source: [Brad Rowland on Twitter](https://x.com/btrowland/status/2127145816695709860?a=uj4yv9uvZdR8-CNmi3U&s=46))
+**_Fantasy Impact:_** Hart will receive the afternoon off with calf tightness, with Landry Shamet likely remaining in the starting five for head coach Mike Brown against the Hawks Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![OG Anunoby](https://images.fantasypros.com/images/players/nba/3325/headshot/100x100.png)](https://www.fantasypros.com/nba/players/og-anunoby.php)
+F - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/og-anunoby.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/og-anunoby.php)  
+[» More News](https://www.fantasypros.com/nba/news/og-anunoby.php)
+[OG Anunoby (calf) off injury report Sunday](https://www.fantasypros.com/nba/news/623354/og-anunoby-calf-off-injury-report-sunday.php)  
+
+Sun, Nov 29th 4:15pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+OG Anunoby (calf) is back in the lineup for Sunday’s matchup between the New York Knicks and Atlanta Hawks according to Ian Begley. (Source: [Ian Begley on Twitter ](https://x.com/ianbegley/status/2127146022967345471?a=rAz5YuqzIb9qVqsR1kI&s=46))
+**_Fantasy Impact:_** Anunoby returns to the floor after missing the last four games, boosting a New York starting missing Josh Hart against the Hawks Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Zach Edey](https://images.fantasypros.com/images/players/nba/5540/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zach-edey.php)
 C - MEM
 [» Rankings](https://www.fantasypros.com/nba/players/zach-edey.php)  
@@ -257,34 +285,6 @@ By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schomm
 Jalen Suggs flirted with a triple-double for the Magic Saturday, dishing out 11 assists, grabbing eight rebounds, and chipping in 11 points (4-10 FG, 2-3 3PT, 1-2 FT) while also recording one steal in a 116-91 win over the Wizards.
 **_Fantasy Impact:_** Suggs continues a modest stretch on both ends of the floor, finishing with two or more assists, three or more rebounds, and four or more points in each of his last five games. The guard has offered head coach Sean Sweeney another stable option in the Orlando starting five, averaging 8.9 points, 1.2 steals, 4.8 assists, and 5.2 rebounds per game to go along with a 19.1% usage rate so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Franz Wagner](https://images.fantasypros.com/images/players/nba/5340/headshot/100x100.png)](https://www.fantasypros.com/nba/players/franz-wagner.php)
-F - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/franz-wagner.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/franz-wagner.php)  
-[» More News](https://www.fantasypros.com/nba/news/franz-wagner.php)
-[Franz Wagner leads offense in Saturday's win over Wizards](https://www.fantasypros.com/nba/news/623298/franz-wagner-leads-offense-saturdays-win-over-wizards.php)  
-
-Sun, Nov 29th 12:56pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Franz Wagner led the Magic offense Saturday, scoring 23 points (10-19 FG, 1-3 3PT, 2-3 FT) while also dishing out six assists and grabbing four rebounds in a 116-91 win over the Wizards.
-**_Fantasy Impact:_** Wagner continues a solid stretch on both ends of the floor, grabbing four or more rebounds, dishing out six or more assists, and scoring 16 or more points in each of his last five contests. The forward offers head coach Sean Sweeney one of the more impactful options in an Orlando starting five missing Paolo Banchero, averaging 24.2 points, 6.8 rebounds, and 8.0 assists per game while carrying a usage rate of 29.7% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Myles Turner](https://images.fantasypros.com/images/players/nba/3020/headshot/100x100.png)](https://www.fantasypros.com/nba/players/myles-turner.php)
-C - MIL
-[» Rankings](https://www.fantasypros.com/nba/players/myles-turner.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/myles-turner.php)  
-[» More News](https://www.fantasypros.com/nba/news/myles-turner.php)
-[Myles Turner suffers knee injury Saturday ](https://www.fantasypros.com/nba/news/623251/myles-turner-suffers-knee-injury-saturday.php)  
-
-Sun, Nov 29th 3:41am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Myles Turner left Saturday’s game against the Thunder with a knee injury. 
-**_Fantasy Impact:_** Turner suffered the injury early in the second half. He was diagnosed with a sprained right knee. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)

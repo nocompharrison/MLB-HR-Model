@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-11-29 16:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-11-29 16:34 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -9,32 +9,32 @@ Markdown Content:
 
 Skip to main content Skip to navigation
 
-[](https://www.espn.com/nba/game/_/gameId/401910054/heat-cavaliers)
+[](https://www.espn.com/nba/game/_/gameId/401910054)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910054/heat-cavaliers)[Tickets](https://www.vividseats.com/cleveland-cavaliers-tickets-rocket-arena-11-29-2026/production/7431004?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910054)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910054)
 
-*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mia.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIA  11-7  
-*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cle.png&w=32&h=32&scale=crop&cquality=40&location=origin)CLE  9-10  
+*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mia.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIA  40  
+*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cle.png&w=32&h=32&scale=crop&cquality=40&location=origin)CLE  30  
 
-2:30 PM
+9:35 - 2nd
 
-[](https://www.espn.com/nba/game/_/gameId/401910051/lakers-grizzlies)
+[](https://www.espn.com/nba/game/_/gameId/401910051)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910051/lakers-grizzlies)[Tickets](https://www.vividseats.com/memphis-grizzlies-tickets-fedexforum-11-29-2026/production/7431762?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910051)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910051)
 
-*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lal.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAL  15-4  
-*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  15-5  
+*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lal.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAL  5  
+*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  7  
 
-3:00 PM
+8:34 - 1st
 
-[](https://www.espn.com/nba/game/_/gameId/401910052/celtics-spurs)
+[](https://www.espn.com/nba/game/_/gameId/401910052)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910052/celtics-spurs)[Tickets](https://www.vividseats.com/san-antonio-spurs-tickets-frost-bank-center-11-29-2026/production/7431068?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910052)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910052)
 
-*   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS  12-7  
-*   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sa.png&w=32&h=32&scale=crop&cquality=40&location=origin)SA  16-4  
+*   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS  10  
+*   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sa.png&w=32&h=32&scale=crop&cquality=40&location=origin)SA  7  
 
-3:00 PM
+8:25 - 1st
 
 NBA TV
 
@@ -45,7 +45,7 @@ NBA TV
 *   ![Image 8](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  9-9  
 *   ![Image 9](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/utah.png&w=32&h=32&scale=crop&cquality=40&location=origin)UTAH  3-17  
 
-4:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910055/magic-pistons)
 
@@ -54,7 +54,7 @@ NBA TV
 *   ![Image 10](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/orl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ORL  8-10  
 *   ![Image 11](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET  12-6  
 
-5:00 PM
+6:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910056/hawks-knicks)
 
@@ -63,7 +63,7 @@ NBA TV
 *   ![Image 12](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/atl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ATL  12-6  
 *   ![Image 13](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ny.png&w=32&h=32&scale=crop&cquality=40&location=origin)NY  12-7  
 
-5:00 PM
+6:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910057/nuggets-raptors)
 
@@ -72,7 +72,7 @@ NBA TV
 *   ![Image 14](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/den.png&w=32&h=32&scale=crop&cquality=40&location=origin)DEN  11-6  
 *   ![Image 15](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  7-11  
 
-5:00 PM
+6:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910058/pelicans-trail-blazers)
 
@@ -81,7 +81,7 @@ NBA TV
 *   ![Image 16](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/no.png&w=32&h=32&scale=crop&cquality=40&location=origin)NO  6-14  
 *   ![Image 17](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/por.png&w=32&h=32&scale=crop&cquality=40&location=origin)POR  13-6  
 
-5:00 PM
+6:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910059/clippers-warriors)
 
@@ -90,7 +90,7 @@ NBA TV
 *   ![Image 18](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lac.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAC  4-14  
 *   ![Image 19](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/gs.png&w=32&h=32&scale=crop&cquality=40&location=origin)GS  10-9  
 
-7:30 PM
+8:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910060/timberwolves-kings)
 
@@ -99,7 +99,7 @@ NBA TV
 *   ![Image 20](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/min.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIN  14-6  
 *   ![Image 21](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sac.png&w=32&h=32&scale=crop&cquality=40&location=origin)SAC  2-16  
 
-8:00 PM
+9:00 PM
 
 [Full Scoreboard »](https://www.espn.com/nba/scoreboard)
 
@@ -231,7 +231,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Yanic Konan Niederhauser](https://www.espn.com/nba/player/_/id/5108024/yanic-konan-niederhauser) | C | Nov 29 | Day-To-Day | Nov 28: Niederhauser (toe) is questionable to suit up for Sunday's game against the Warriors. |
+| [Yanic Konan Niederhauser](https://www.espn.com/nba/player/_/id/5108024/yanic-konan-niederhauser) | C | Dec 1 | Out | Nov 29: Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports. |
 | [Bradley Beal](https://www.espn.com/nba/player/_/id/6580/bradley-beal) | G | Dec 6 | Out | Oct 14: Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports. |
 | [Jordan Miller](https://www.espn.com/nba/player/_/id/4396818/jordan-miller) | G | Mar 2 | Out | Aug 26: Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic. |
 
@@ -240,7 +240,6 @@ NBA TV
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Zach Edey](https://www.espn.com/nba/player/_/id/4600663/zach-edey) | C | Dec 1 | Out | Nov 29: Edey (ankle) has been ruled out for Sunday's game against the Lakers. |
-| [Isaiah Stewart](https://www.espn.com/nba/player/_/id/4432810/isaiah-stewart) | C | Nov 29 | Day-To-Day | Nov 28: Stewart (hip) is listed as questionable for Sunday's game against the Lakers. |
 | [Scotty Pippen Jr.](https://www.espn.com/nba/player/_/id/4431785/scotty-pippen-jr) | G | Dec 12 | Out | Nov 24: Pippen (back) is out for Wednesday's game against the Clippers. |
 | [Cameron Boozer](https://www.espn.com/nba/player/_/id/5041935/cameron-boozer) | F | Dec 21 | Out | Nov 23: Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports. |
 | [Jerami Grant](https://www.espn.com/nba/player/_/id/2991070/jerami-grant) | F | Dec 12 | Out | Nov 22: Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks. |
@@ -272,6 +271,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Zion Williamson](https://www.espn.com/nba/player/_/id/4395628/zion-williamson) | F | Nov 29 | Day-To-Day | Nov 29: Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management. |
 | [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Nov 30 | Out | Nov 29: Mathurin (foot) has been ruled out for Sunday's game against Portland. |
 | [Julian Reese](https://www.espn.com/nba/player/_/id/4683742/julian-reese) | F | Dec 1 | Day-To-Day | Nov 25: The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday. |
 | [Dejounte Murray](https://www.espn.com/nba/player/_/id/3907497/dejounte-murray) | G | Dec 7 | Out | Nov 13: Murray (ankle) is out for Friday's game against Memphis. |
@@ -280,11 +280,8 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Nov 29 | Out | Nov 29: Clarkson (foot) is probable to play Sunday's game against the Hawks. |
-| [Miles McBride](https://www.espn.com/nba/player/_/id/4431823/miles-mcbride) | G | Nov 29 | Out | Nov 29: McBride (groin) has been upgraded to probable for Sunday's game against the Hawks. |
-| [OG Anunoby](https://www.espn.com/nba/player/_/id/3934719/og-anunoby) | F | Nov 29 | Out | Nov 29: Anunoby (calf) is listed as questionable for Sunday's game against the Hawks. |
+| [Josh Hart](https://www.espn.com/nba/player/_/id/3062679/josh-hart) | G | Dec 1 | Out | Nov 29: Hart (calf) won't play in Sunday's game against the Hawks. |
 | [Andre Drummond](https://www.espn.com/nba/player/_/id/6585/andre-drummond) | C | Dec 1 | Out | Nov 28: Drummond (concussion) has been ruled out for Sunday's game against the Hawks. |
-| [Josh Hart](https://www.espn.com/nba/player/_/id/3062679/josh-hart) | G | Nov 29 | Day-To-Day | Nov 28: Hart (calf) is questionable for Sunday's game against the Hawks. |
 
 ![Image 42: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
 
@@ -366,8 +363,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Mo Bamba](https://www.espn.com/nba/player/_/id/4277919/mo-bamba) | C | Nov 29 | Day-To-Day | Nov 28: Bamba (illness) is listed as questionable for Sunday's game against Phoenix. |
-| [Svi Mykhailiuk](https://www.espn.com/nba/player/_/id/3133602/svi-mykhailiuk) | G | Nov 29 | Day-To-Day | Nov 28: Mykhailiuk (calf) is questionable for Sunday's game against Phoenix. |
+| [Svi Mykhailiuk](https://www.espn.com/nba/player/_/id/3133602/svi-mykhailiuk) | G | Dec 1 | Out | Nov 29: Mykhailiuk (calf) won't play in Sunday's game against Phoenix. |
 | [Lauri Markkanen](https://www.espn.com/nba/player/_/id/4066336/lauri-markkanen) | F | Jan 4 | Out | Nov 11: Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports. |
 | [Jaren Jackson Jr.](https://www.espn.com/nba/player/_/id/4277961/jaren-jackson-jr) | F | Dec 14 | Out | Oct 27: Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN. |
 
@@ -385,41 +381,87 @@ Data Provided by Rotowire
 
 Sponsored Headlines
 
-[](https://ridgeviewdispatch.com/)[MDs Studied the Sharpest Seniors Over 80. They All Say These 2 Words. Do You?ridgeviewdispatch | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ridgeviewdispatch.com/ "MDs Studied the Sharpest Seniors Over 80. They All Say These 2 Words. Do You?")
+[](https://giftst.gadgetedit.com/)[Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026 Gadget Edit | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://giftst.gadgetedit.com/ "Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026")
 
-[](https://trk.shopperjournal-us.com/6afdaa8442f907cd7ef2c3dc)[The "Genius" Swedish Technology That Breaks Through The Ice Every Morning Ice Scraper Pro | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trk.shopperjournal-us.com/6afdaa8442f907cd7ef2c3dc "The \"Genius\" Swedish Technology That Breaks Through The Ice Every Morning")
+Undo
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials Iowa Officials Are Banning From Kitchens Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials Iowa Officials Are Banning From Kitchens")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
 
-[](https://ridgeviewdispatch.com/)[MDs Studied the Sharpest Minds Over 80. They All Say These 2 Words. Do You Too?ridgeviewdispatch | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://ridgeviewdispatch.com/ "MDs Studied the Sharpest Minds Over 80. They All Say These 2 Words. Do You Too?")
+Undo
 
-[](https://giftst.trending-gadgets.org/)[Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026 Trending Gadgets | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://giftst.trending-gadgets.org/ "Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026")
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
 
-[](https://www.esquire.com/lifestyle/health/a74084374/how-i-took-control-of-my-weight-loss-journey)[How I Took Control of My Weight Loss Journey | Paid Partnership with Novo Nordisk |Learn more about Heath's journey.Esquire | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.esquire.com/lifestyle/health/a74084374/how-i-took-control-of-my-weight-loss-journey "How I Took Control of My Weight Loss Journey | Paid Partnership with Novo Nordisk |")
+Undo
 
-[](https://trk.shopperjournal-us.com/6afdaa8442f907cd7ef2c3dc)[Breakthrough The Ice This Winter: Instantly Clear Windshields Imported from the Arctic. How This "Genius" Ice Scraper Instantly Clears Windshields' Every Morning Ice Scraper Pro | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://trk.shopperjournal-us.com/6afdaa8442f907cd7ef2c3dc "Breakthrough The Ice This Winter: Instantly Clear Windshields")
+[](https://www.blinkist.com/magazine/posts/warren-buffett-5-hour-rule-firstperson-tts)[Buffett's Real Edge Isn't Money. It's His 5-Hour Rule.He's spoken about it openly for decades. It costs nothing and requires no special talent. Yet almost nobody who hears about it actually does it.Blinkist Magazine | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.blinkist.com/magazine/posts/warren-buffett-5-hour-rule-firstperson-tts "Buffett's Real Edge Isn't Money. It's His 5-Hour Rule.")
 
-[](https://healthylife-mag.com/nv-pv-tb-letter-v3)[Up at Night for the Bathroom? This Simple Routine Is Genius Two things keep calling you back before morning. Most men only work on one.WithinMag | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://healthylife-mag.com/nv-pv-tb-letter-v3 "Up at Night for the Bathroom? This Simple Routine Is Genius")
+Undo
 
-[](https://wellnesstodayonline.net/lactrase-black-friday)[Dairy Upsets Your Stomach? Germany’s No. 1 Lactase Is Here Lactrase | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://wellnesstodayonline.net/lactrase-black-friday "Dairy Upsets Your Stomach? Germany’s No. 1 Lactase Is Here")
+[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are A newer online application process has lowered costs for many people in their 50s and 60s. Takes about 10 minutes to check your rate.Policy Bull | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
+
+Undo
+
+[](https://trk.vitalhealthscout.com/cf/r/6aff252a1c7972e72e138661)[The 80-Year-Olds Who Never Fall All Share One Strange Morning Habit Health Report | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://trk.vitalhealthscout.com/cf/r/6aff252a1c7972e72e138661 "The 80-Year-Olds Who Never Fall All Share One Strange Morning Habit")
+
+Undo
+
+[](https://www.blinkist.com/magazine/posts/the-worlds-richest-person-follows-the-5-hour-rule-firstperson-tts-books-v1)[The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know He follows the 5 Hour Rule: an hour of learning a day. This is the list he recommends, and there's a faster way to absorb every idea on it without clearing your calendar.Blinkist Magazine | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.blinkist.com/magazine/posts/the-worlds-richest-person-follows-the-5-hour-rule-firstperson-tts-books-v1 "The First Trillionaire's Reading List: 5 Books He Says Everyone Should Know")
+
+Undo
+
+[](https://nowhealthdaily.com/)[The 3 Words the Sharpest 80-Year-Olds Say Every Morning (See Which Ones)Times Today 60+ | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://nowhealthdaily.com/ "The 3 Words the Sharpest 80-Year-Olds Say Every Morning (See Which Ones)")
+
+Undo
+
+[](https://www.leaffilterusa.com/lp)[All-in-1 Gutter Cost for 1500 Sq Ft Home Revolutionary Clog-Free Gutters Are Sweeping The US All-In-1 Gutter System | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.leaffilterusa.com/lp "All-in-1 Gutter Cost for 1500 Sq Ft Home")
+
+Undo
 
 ### NBA News
 
-[![Image 52: Wizards prez cites lack of effort, accountability as reason for coaching change](https://a.espncdn.com/combiner/i?img=/photo/2026/1129/r1753113_1296x729_16-9.jpg&w=220) ## Wizards prez cites lack of effort, accountability as reason for coaching change Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe. * 1h](https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change)
+[![Image 52: Wizards prez cites lack of effort, accountability as reason for coaching change](https://a.espncdn.com/combiner/i?img=/photo/2026/1129/r1753113_1296x729_16-9.jpg&w=220) ## Wizards prez cites lack of effort, accountability as reason for coaching change Wizards president Michael Winger cited effort, accountability and team identity for reasons the team fired coach Brian Keefe. * 2h](https://www.espn.com/nba/story/_/id/50635048/wizards-cite-lack-effort-accountability-coaching-change)
 
-[![Image 53: Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves](https://a.espncdn.com/combiner/i?img=/photo/2026/1129/r1752969_576x324_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 4h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today)
+[![Image 53: Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves](https://a.espncdn.com/combiner/i?img=/photo/2026/1129/r1752969_576x324_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 5h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50631436/fantasy-basketball-tips-nba-betting-picks-today)
 
-[![Image 54: Oklahoma City faces Brooklyn, aims to end 4-game skid](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910063.png?templateId=espn.all.awayhome.1x1.1) ## Oklahoma City faces Brooklyn, aims to end 4-game skid Oklahoma City Thunder (10-10, 10th in the Western Conference) vs. Brooklyn Nets (5-14, 13th in the Eastern Conference) * 13h](https://www.espn.com/nba/preview/_/gameId/401910063)
+[![Image 54: Oklahoma City faces Brooklyn, aims to end 4-game skid](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910063.png?templateId=espn.all.awayhome.1x1.1) ## Oklahoma City faces Brooklyn, aims to end 4-game skid Oklahoma City Thunder (10-10, 10th in the Western Conference) vs. Brooklyn Nets (5-14, 13th in the Eastern Conference) * 14h](https://www.espn.com/nba/preview/_/gameId/401910063)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative A doctor threw out her non-stick pans, then spent six months failing to replace them. The answer came from a lab that can't risk contamination.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
+[](https://pn.ybp.yahoo.com/cj/cd/4ddt019gA6mBVKW4x0fEVRum8hgMOLd1ef42GT1z8Xjm5tGZAGdvW89rzTZmvHJnsPfdsKhvapxwzB6DUXwpQhfVYqLlQYb66a0RsdxTqOXIzkREt0ZlKrvJgD4lp16iCvFGWGC_qnvRUMfpoveF7jbHo2Mk-Cvk9gdJxdPtTwqLkZuA8ipQI0D3kdiXLghCDUxri1hzrzDSdGeM4oD96n1eYAvGLU9F2CCaGL4Y2cL3ZWxRqU_3KSI8sEwI7mPPgfVkVDR1BPg/rurl/https://www.yahoo.com/games/play/daily-sudoku-together)[You Could Be Playing Sudoku Free Play Sudoku reimagined with 14 levels and exciting new modes. Discover fresh, free puzzles every day on Yahoo Games.Yahoo Games | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Play now](https://pn.ybp.yahoo.com/cj/cd/4ddt019gA6mBVKW4x0fEVRum8hgMOLd1ef42GT1z8Xjm5tGZAGdvW89rzTZmvHJnsPfdsKhvapxwzB6DUXwpQhfVYqLlQYb66a0RsdxTqOXIzkREt0ZlKrvJgD4lp16iCvFGWGC_qnvRUMfpoveF7jbHo2Mk-Cvk9gdJxdPtTwqLkZuA8ipQI0D3kdiXLghCDUxri1hzrzDSdGeM4oD96n1eYAvGLU9F2CCaGL4Y2cL3ZWxRqU_3KSI8sEwI7mPPgfVkVDR1BPg/rurl/https://www.yahoo.com/games/play/daily-sudoku-together "You Could Be Playing Sudoku Free")
 
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
+Undo
 
-[](https://www.goodrx.com/conditions/hypothyroidism/hypothyroidism-in-men-symptoms-causes-treatments)[What Does Hypothyroidism Look Like in Men?GoodRx is NOT insurance.GoodRx | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.goodrx.com/conditions/hypothyroidism/hypothyroidism-in-men-symptoms-causes-treatments "What Does Hypothyroidism Look Like in Men?")
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)
+
+Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+[](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0)[No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Tap Into Your Equity (Won't Affect Your Mortgage Rate)Top Loans Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0 "No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC")
+
+Undo
 
 ![Image 55: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

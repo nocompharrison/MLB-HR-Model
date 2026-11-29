@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 16:34 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Nov. 29
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and points + assists, plus odds from top sportsbooks for Sunday's 10-game Nov. 29 NBA slate.
@@ -40,9 +40,14 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
+Returning Sunday
+NBA
+New York Knicks
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
-Questionable to play Sunday
+Checks in Sunday
 NBA
 Miami Heat
   * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
@@ -60,11 +65,6 @@ San Francisco 49ers
 Expected to play Monday
 NBA
 Dallas Mavericks
-  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
-[Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
-Inactive for Sunday's game
-NFL
-Cincinnati Bengals
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -96,9 +96,14 @@ Los Angeles Dodgers
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
+Returning Sunday
+NBA
+New York Knicks
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
-Questionable to play Sunday
+Checks in Sunday
 NBA
 Miami Heat
   * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
@@ -106,21 +111,16 @@ Miami Heat
 Expected to play Monday
 NBA
 Dallas Mavericks
-  * ![Memphis Grizzlies](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Lawson Lovering](https://www.rotowire.com/basketball/player/lawson-lovering-6744)
-Starting Sunday sans Edey
+  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Josh Hart](https://www.rotowire.com/basketball/player/josh-hart-4136)
+Ruled out Sunday
 NBA
-Memphis Grizzlies
-  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Bobby Portis](https://www.rotowire.com/basketball/player/bobby-portis-3705)
-Starting Sunday
+New York Knicks
+  * ![New Orleans Pelicans](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Zion Williamson](https://www.rotowire.com/basketball/player/zion-williamson-4777)
+Downgraded to questionable
 NBA
-Miami Heat
-  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Jaylon Tyson](https://www.rotowire.com/basketball/player/jaylon-tyson-6277)
-Enters starting lineup Sunday
-NBA
-Cleveland Cavaliers
+New Orleans Pelicans
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)

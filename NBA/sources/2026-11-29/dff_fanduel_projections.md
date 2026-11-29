@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-11-29 16:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-11-29 16:34 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sun, Nov 29, 2026, 3:57 PM ET
+_Updated At:_ Sun, Nov 29, 2026, 4:10 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 5 GAME SLATE:
 SUN 5:00PM ET · Main
@@ -18,8 +18,8 @@ Main · 5 Game Slate · 5:00PM ET
 |  Projections  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) N. Jokic  C · $11800 FPTS 57.9 VALUE 4.9x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Nikola Jokic   |  $11.8k  | EXP.  | DEN  | TOR  | 13  |  57.9  | 4.91  |   | 52.8  | 54.8  | 55.0  | 223.5  | 113  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) S. Barnes  PG · $9900 FPTS 47.4 VALUE 4.8x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) Scottie Barnes   |  $9.9k  | EXP.  | TOR  | DEN  | 9  |  47.4  | 4.78  |   | 49.2  | 49.2  | 46.6  | 223.5  | 110.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) K. Towns  PF · $9600 FPTS 47.4 VALUE 4.9x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Karl-Anthony Towns   |  $9.6k  | EXP.  | NY  | ATL  | 27  |  47.4  | 4.94  |   | 48.8  | 50.6  | 45.9  | 217.5  | 111.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Deni Avdija  SF/SF · $9000 FPTS 47.2 VALUE 5.3x  | SF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Deni Avdija   |  $9.0k  | EXP.  | POR  | NO  | 12  |  47.2  | 5.25  |   | 47.4  | 44.9  | 43.4  | 228.5  | 119.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) K. Towns  PF · $9600 FPTS 45.9 VALUE 4.8x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Karl-Anthony Towns   |  $9.6k  | EXP.  | NY  | ATL  | 27  |  45.9  | 4.78  |   | 48.8  | 50.6  | 45.9  | 217.5  | 111.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) J. Johnson  PF · $9500 FPTS 43.4 VALUE 4.6x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) Jalen Johnson   |  $9.5k  | EXP.  | ATL  | NY  | 4  |  43.4  | 4.57  |   | 41.4  | 39.8  | 42.4  | 217.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ORL.svg) F. Wagner  SF/PF · $9800 FPTS 40.8 VALUE 4.2x  | SF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ORL.svg) Franz Wagner   |  $9.8k  | EXP.  | ORL  | DET  | 20  |  40.8  | 4.16  |   | 47.8  | 51.6  | 45.8  | 205.5  | 100.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHO.svg) D. Booker  PG · $8000 FPTS 40.6 VALUE 5.1x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHO.svg) Devin Booker   |  $8.0k  | EXP.  | PHO  | UTA  | 23  |  40.6  | 5.07  |   | 37.9  | 38.4  | 37.9  | 221.5  | 113  |  
@@ -34,13 +34,13 @@ Main · 5 Game Slate · 5:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) D. Daniels  SG/SG · $7300 FPTS 33.1 VALUE 4.5x  | SG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) Dyson Daniels   |  $7.3k  | EXP.  | ATL  | NY  | 24  |  33.1  | 4.53  |   | 38.7  | 39.6  | 36.1  | 217.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/UTA.svg) D. Peterson  PG · $6400 FPTS 32.5 VALUE 5.1x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/UTA.svg) Darryn Peterson   |  $6.4k  | EXP.  | UTA  | PHO  | 29  |  32.5  | 5.08  |   | 28.6  | 31.8  | 30.9  | 221.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Jrue Holiday  PG/PG · $6400 FPTS 32.0 VALUE 5.0x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Jrue Holiday   |  $6.4k  | EXP.  | POR  | NO  | 20  |  32.0  | 5.00  |   | 33.9  | 29.7  | 27.7  | 228.5  | 119.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Josh Hart  Q SG/PF · $5700 FPTS 31.2 VALUE 5.5x  | SG/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Josh Hart  Q  |  $5.7k  | EXP.  | NY  | ATL  | 29  |  31.2  | 5.47  |   | 31.5  | 25.0  | 26.0  | 217.5  | 111.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) O. Okongwu  C · $6300 FPTS 31.2 VALUE 5.0x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) Onyeka Okongwu   |  $6.3k  | EXP.  | ATL  | NY  | 7  |  31.2  | 4.95  |   | 28.5  | 33.8  | 31.0  | 217.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) N. Alexander-Walker  PG/PG · $6500 FPTS 30.9 VALUE 4.8x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) Nickeil Alexander-Walker   |  $6.5k  | EXP.  | ATL  | NY  | 6  |  30.9  | 4.75  |   | 32.0  | 33.1  | 32.9  | 217.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) J. Fears  PG · $6900 FPTS 30.7 VALUE 4.4x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Jeremiah Fears   |  $6.9k  | EXP.  | NO  | POR  | 21  |  30.7  | 4.44  |   | 34.0  | 33.3  | 32.0  | 228.5  | 109  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Trey Murphy  SG/SF · $6500 FPTS 29.8 VALUE 4.6x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Trey Murphy   |  $6.5k  | EXP.  | NO  | POR  | 6  |  29.8  | 4.58  |   | 34.5  | 32.3  | 30.2  | 228.5  | 109  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) J. Poeltl  C · $5600 FPTS 29.1 VALUE 5.2x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) Jakob Poeltl   |  $5.6k  | EXP.  | TOR  | DEN  | 3  |  29.1  | 5.20  |   | 31.3  | 30.6  | 24.9  | 223.5  | 110.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ORL.svg) A. Black  Q PG/SG · $6800 FPTS 29.0 VALUE 4.3x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ORL.svg) Anthony Black  Q  |  $6.8k  | EXP.  | ORL  | DET  | 3  |  29.0  | 4.26  |   | 29.9  | 34.2  | 33.6  | 205.5  | 100.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Ja Morant  Q PG/SG · $5600 FPTS 28.9 VALUE 5.2x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Ja Morant  Q  |  $5.6k  |   | POR  | NO  | 20  |  28.9  | 5.16  |   | 33.1  | 36.8  | 28.8  | 228.5  | 119.5  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
 ## Industry Leading NBA DFS Projections 

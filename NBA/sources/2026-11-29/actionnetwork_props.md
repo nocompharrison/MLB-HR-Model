@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-sunday-november-29 | fetched: 2026-11-29 16:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-sunday-november-29 | fetched: 2026-11-29 16:34 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -91,7 +91,7 @@ Jordan Poole Points Escalator
 NBA
 [NBA Best Bets for Lakers vs Grizzlies, Hawks vs Knicks, Clippers vs Warriors, More (Sunday, November 29)](https://www.actionnetwork.com/nba/nba-best-bets-for-lakers-vs-grizzlies-hawks-vs-knicks-clippers-vs-warriors-more-sunday-november-29)
 Action Network Staff
-55 mins ago
+1 hour ago
 [![Heat vs Cavaliers Prediction, Pick, NBA Odds for Sunday, November 29](https://images.actionnetwork.com/blog/2026/11/Heat-vs-Cavaliers-11_29_26-1.jpg)](https://www.actionnetwork.com/nba/miami-heat-vs-cleveland-cavaliers-prediction-pick-odds-nba-sunday-november-29)
 NBA
 [Heat vs Cavaliers Prediction, Pick, NBA Odds for Sunday, November 29](https://www.actionnetwork.com/nba/miami-heat-vs-cleveland-cavaliers-prediction-pick-odds-nba-sunday-november-29)
@@ -111,12 +111,12 @@ Matt Moore
 NBA
 [Lakers vs Grizzlies Prediction, Pick, NBA Odds for Sunday, November 29](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-memphis-grizzlies-prediction-pick-odds-nba-sunday-november-29)
 Matt Moore
-8 hours ago
+9 hours ago
 [![Suns vs Jazz Prediction, Pick, NBA Odds for Sunday, November 29](https://images.actionnetwork.com/blog/2026/11/Suns-vs-Jazz-11_29_26.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-utah-jazz-prediction-pick-odds-nba-sunday-november-29)
 NBA
 [Suns vs Jazz Prediction, Pick, NBA Odds for Sunday, November 29](https://www.actionnetwork.com/nba/phoenix-suns-vs-utah-jazz-prediction-pick-odds-nba-sunday-november-29)
 Ryan Minion
-5 hours ago
+6 hours ago
 [![Magic vs Pistons Prediction, Pick, NBA Odds for Sunday, November 29](https://images.actionnetwork.com/blog/2026/11/Magic-vs-Pistons-11.29.26.jpg)](https://www.actionnetwork.com/nba/orlando-magic-vs-detroit-pistons-prediction-pick-nba-odds-for-sunday-november-29)
 NBA
 [Magic vs Pistons Prediction, Pick, NBA Odds for Sunday, November 29](https://www.actionnetwork.com/nba/orlando-magic-vs-detroit-pistons-prediction-pick-nba-odds-for-sunday-november-29)
@@ -131,18 +131,18 @@ Michael Arinze
 NBA
 [Pelicans vs Trail Blazers Prediction, Pick, NBA Odds for Sunday, November 29](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-portland-trail-blazers-prediction-pick-nba-odds-for-sunday-november-29)
 Ryan Minion
-5 hours ago
+6 hours ago
 [![Clippers vs Warriors Prediction, Pick, NBA Odds for Sunday, November 29](https://images.actionnetwork.com/blog/2026/11/Clippers-Warriors-NBA-11_29.jpg)](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-golden-state-warriors-prediction-pick-nba-odds-for-sunday-november-29)
 NBA
 [Clippers vs Warriors Prediction, Pick, NBA Odds for Sunday, November 29](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-golden-state-warriors-prediction-pick-nba-odds-for-sunday-november-29)
 Action Network Staff
-32 mins ago
+1 hour ago
 [![Timberwolves vs Kings Prediction, Pick, NBA Odds for Sunday, November 29](https://images.actionnetwork.com/blog/2026/11/Wolves-Kings-NBA-11_29.jpg)](https://www.actionnetwork.com/nba/minnesota-timberwolves-vs-sacramento-kings-prediction-pick-nba-odds-for-sunday-november-29)
 NBA
 [Timberwolves vs Kings Prediction, Pick, NBA Odds for Sunday, November 29](https://www.actionnetwork.com/nba/minnesota-timberwolves-vs-sacramento-kings-prediction-pick-nba-odds-for-sunday-november-29)
 Action Network Staff
-14 mins ago
+43 mins ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5f35de06-d586-4bc9-886b-0e6e44d92e8c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6882025c-a929-4f4e-b37f-72d318c95c31&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-november-29&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=150&tw_session_id=1795986200694-532515288&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5f35de06-d586-4bc9-886b-0e6e44d92e8c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6882025c-a929-4f4e-b37f-72d318c95c31&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-november-29&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=150&tw_session_id=1795986200694-532515288&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9fc96e06-2c0c-41dc-bcaf-52036bb1ed89&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6882025c-a929-4f4e-b37f-72d318c95c31&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-november-29&tw_engaged_ms=7490&tw_iframe_status=0&tw_pid_src=2&tw_session_count=150&tw_session_id=1795986200694-532515288&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9fc96e06-2c0c-41dc-bcaf-52036bb1ed89&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6882025c-a929-4f4e-b37f-72d318c95c31&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-november-29&tw_engaged_ms=7490&tw_iframe_status=0&tw_pid_src=2&tw_session_count=150&tw_session_id=1795986200694-532515288&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=31e84865-b8d7-458a-890c-2ecd442cce03&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c388513b-2a4d-4c03-858f-cba365b0e239&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-november-29&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=150&tw_session_id=1795986200694-532515288&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=31e84865-b8d7-458a-890c-2ecd442cce03&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c388513b-2a4d-4c03-858f-cba365b0e239&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-november-29&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=150&tw_session_id=1795986200694-532515288&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f678b38d-299e-4663-8d64-57077a890b9c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c388513b-2a4d-4c03-858f-cba365b0e239&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-november-29&tw_engaged_ms=7402&tw_iframe_status=0&tw_pid_src=2&tw_session_count=150&tw_session_id=1795986200694-532515288&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f678b38d-299e-4663-8d64-57077a890b9c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c388513b-2a4d-4c03-858f-cba365b0e239&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-november-29&tw_engaged_ms=7402&tw_iframe_status=0&tw_pid_src=2&tw_session_count=150&tw_session_id=1795986200694-532515288&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
