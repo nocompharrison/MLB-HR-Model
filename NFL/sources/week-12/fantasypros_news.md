@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-11-26 11:31 ET -->
+<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-11-29 09:33 ET -->
 
 # Fantasy Football News
 ##  Latest Player Updates 
@@ -7,88 +7,228 @@
 All News Breaking News Rumors NFL Draft Game Recaps Injuries Transactions
 Teams Arizona Cardinals Atlanta Falcons Baltimore Ravens Buffalo Bills Carolina Panthers Chicago Bears Cincinnati Bengals Cleveland Browns Dallas Cowboys Denver Broncos Detroit Lions Green Bay Packers Houston Texans Indianapolis Colts Jacksonville Jaguars Kansas City Chiefs Las Vegas Raiders Los Angeles Chargers Los Angeles Rams Miami Dolphins Minnesota Vikings New England Patriots New Orleans Saints New York Giants New York Jets Philadelphia Eagles Pittsburgh Steelers San Francisco 49ers Seattle Seahawks Tampa Bay Buccaneers Tennessee Titans Washington Commanders
 Positions Quarterbacks Running Backs Wide Receivers Tight Ends Kickers Defensive Linemen Linebackers Defensive Backs
-[![Matthew Stafford](https://images.fantasypros.com/images/players/nfl/9451/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/matthew-stafford.php)
-QB - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/matthew-stafford.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/matthew-stafford.php)  
-[» More News](https://www.fantasypros.com/nfl/news/matthew-stafford.php)
-[Matthew Stafford held in check in Week 12 win over Packers](https://www.fantasypros.com/nfl/news/622698/matthew-stafford-held-check-week-12-win-over-packers.php)  
+[![Velus Jones Jr.](https://images.fantasypros.com/images/players/nfl/24214/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/velus-jonesjr.php)
+WR - SEA
+[» Rankings](https://www.fantasypros.com/nfl/players/velus-jonesjr.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/velus-jonesjr.php)  
+[» More News](https://www.fantasypros.com/nfl/news/velus-jonesjr.php)
+[Velus Jones Jr. elevated by Seahawks ](https://www.fantasypros.com/nfl/news/623276/velus-jones-jr-elevated-by-seahawks.php)  
 
-Thu, Nov 26th 10:30am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Matthew Stafford completed 16-of-23 pass attempts for 140 yards and one interception in the Rams' 26-13 Week 12 win over the Packers. 
-**_Fantasy Impact:_** Stafford relied on a dominant Rams rushing attack Wednesday night, passing for under 200 yards for the third time in his last five games. The quarterback will hope to get the Los Angeles passing attack back on track with the potential return of wideout Davante Adams for a Week 13 matchup against the Kansas City Chiefs.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:22am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Seahawks elevated RB Velus Jones Jr. for Sunday's game against the 49ers. (Source: [Brady Henderson on Twitter](https://x.com/BradyHenderson/status/2126806465524703528))
+**_Fantasy Impact:_** Jones will add depth in the backfield for Seattle. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Blake Corum](https://images.fantasypros.com/images/players/nfl/23013/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/blake-corum.php)
-RB - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/blake-corum.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/blake-corum.php)  
-[» More News](https://www.fantasypros.com/nfl/news/blake-corum.php)
-[Blake Corum dominates on ground in Week 12 win over Packers](https://www.fantasypros.com/nfl/news/622697/blake-corum-dominates-on-ground-week-12-win-over-packers.php)  
+[![Andrei Iosivas](https://images.fantasypros.com/images/players/nfl/25335/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/andrei-iosivas.php)
+WR - CIN
+[» Rankings](https://www.fantasypros.com/nfl/players/andrei-iosivas.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/andrei-iosivas.php)  
+[» More News](https://www.fantasypros.com/nfl/news/andrei-iosivas.php)
+[Andrei Iosivas (thumb) activated from IR](https://www.fantasypros.com/nfl/news/623275/andrei-iosivas-thumb-activated-from-ir.php)  
 
-Thu, Nov 26th 10:27am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Blake Corum carried the ball 32 times for 184 yards and one touchdown while also hauling in two of his three targets for 21 yards in the Rams' 26-13 Week 12 win over the Packers.
-**_Fantasy Impact:_** Corum has taken advantage of increased touches out of the Los Angeles backfield of late, finishing with over 50 offensive yards and rushing for one touchdown in each of his last five games. The running back has offered fantasy managers an impactful backfield option while wrestling touches away from Kyren Williams, with a Week 13 matchup against the Kansas City Chiefs up next.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:21am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Bengals activated WR Andrei Iosivas from injured reserve. (Source: [Adam Schefter on Twitter](https://x.com/AdamSchefter/status/2126783672905085038))
+**_Fantasy Impact:_** Iosivas will return to his WR3 role for the Bengals. He remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Kyren Williams](https://images.fantasypros.com/images/players/nfl/23059/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/kyren-williams.php)
-RB - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/kyren-williams.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/kyren-williams.php)  
-[» More News](https://www.fantasypros.com/nfl/news/kyren-williams.php)
-[Kyren Williams reaches end zone in Week 12 win over Packers](https://www.fantasypros.com/nfl/news/622696/kyren-williams-reaches-end-zone-week-12-win-over-packers.php)  
+[![Russ Yeast](https://images.fantasypros.com/images/players/nfl/23974/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/russ-yeast.php)
+S - FA
+[» Rankings](https://www.fantasypros.com/nfl/players/russ-yeast.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/russ-yeast.php)  
+[» More News](https://www.fantasypros.com/nfl/news/russ-yeast.php)
+[Russ Yeast waived by Bengals ](https://www.fantasypros.com/nfl/news/623274/russ-yeast-waived-by-bengals.php)  
 
-Thu, Nov 26th 10:23am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Kyren Williams rushed 12 times for 46 yards and one touchdown while also catching four of his five targets for 19 yards in the Rams' 26-13 Week 12 win over the Packers.
-**_Fantasy Impact:_** Williams maximized his role while being out-touched 34-16 by Blake Corum Wednesday night, reaching the end zone for at least once for the fifth time in his last eight games. The running back faces a stiff test in Week 13 against the Kansas City Chiefs.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:20am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Bengals waived S Russ Yeast. (Source: [Adam Schefter on Twitter](https://x.com/AdamSchefter/status/2126783672905085038))
+**_Fantasy Impact:_** Yeast will figure to seek another opportunity. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Konata Mumpfield](https://images.fantasypros.com/images/players/nfl/27449/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/konata-mumpfield.php)
-WR - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/konata-mumpfield.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/konata-mumpfield.php)  
-[» More News](https://www.fantasypros.com/nfl/news/konata-mumpfield.php)
-[Konata Mumpfield leads pass-catchers in Week 12 win over Packers](https://www.fantasypros.com/nfl/news/622695/konata-mumpfield-leads-pass-catchers-week-12-win-over-packers.php)  
+[![Isaiah Hodgins](https://images.fantasypros.com/images/players/nfl/19375/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/isaiah-hodgins.php)
+WR - FA
+[» Rankings](https://www.fantasypros.com/nfl/players/isaiah-hodgins.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/isaiah-hodgins.php)  
+[» More News](https://www.fantasypros.com/nfl/news/isaiah-hodgins.php)
+[Isaiah Hodgins signs with Steelers ](https://www.fantasypros.com/nfl/news/623273/isaiah-hodgins-signs-with-steelers.php)  
 
-Thu, Nov 26th 10:19am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Konata Mumpfield hauled in four of his team-leading five targets for 69 yards in the Rams' 26-13 Week 12 win over the Packers.
-**_Fantasy Impact:_** Mumpfield has taken advantage of a larger pass-catching role of late, logging over 60 receiving yards in each of his last two games. The wideout could be pushed back to a WR2 role with the potential return of Davante Adams entering a Week 13 matchup against the Kansas City Chiefs.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:19am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Steelers re-signed WR Isaiah Hodgins to their practice squad. (Source: [Gerry Dulac on Twitter](https://x.com/gerrydulac/status/2126790833160503737))
+**_Fantasy Impact:_** Pittsburgh released Marquez Valdes-Scantling as the corresponding move. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Tyler Higbee](https://images.fantasypros.com/images/players/nfl/15623/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tyler-higbee.php)
-TE - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/tyler-higbee.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/tyler-higbee.php)  
-[» More News](https://www.fantasypros.com/nfl/news/tyler-higbee.php)
-[Tyler Higbee (chest) quiet before exiting in Week 12](https://www.fantasypros.com/nfl/news/622694/tyler-higbee-chest-quiet-before-exiting-week-12.php)  
+[![Marquez Valdes-Scantling](https://images.fantasypros.com/images/players/nfl/17528/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/marquez-valdesscantling.php)
+WR - FA
+[» Rankings](https://www.fantasypros.com/nfl/players/marquez-valdesscantling.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/marquez-valdesscantling.php)  
+[» More News](https://www.fantasypros.com/nfl/news/marquez-valdesscantling.php)
+[Marquez Valdes-Scantling released by Steelers ](https://www.fantasypros.com/nfl/news/623272/marquez-valdes-scantling-released-by-steelers.php)  
 
-Thu, Nov 26th 10:15am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Tyler Higbee caught one of his three targets for 14 yards in the Rams' 26-13 Week 12 win over the Packers.
-**_Fantasy Impact:_** Higbee has made minimal impact on offense of late, recording under 60 receiving yards in each of his last seven games. The tight end's status will need to be monitored after exiting the win with a chest injury, with a Week 13 matchup against the Kansas City Chiefs up next.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:18am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Steelers released WR Marquez Valdes-Scantling. (Source: [Gerry Dulac on Twitter](https://x.com/gerrydulac/status/2126790833160503737))
+**_Fantasy Impact:_** Valdes-Scantling will figure to seek another opportunity. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Colby Parkinson](https://images.fantasypros.com/images/players/nfl/19372/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/colby-parkinson.php)
-TE - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/colby-parkinson.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/colby-parkinson.php)  
-[» More News](https://www.fantasypros.com/nfl/news/colby-parkinson.php)
-[Colby Parkinson quiet in Week 12](https://www.fantasypros.com/nfl/news/622693/colby-parkinson-quiet-week-12.php)  
+[![Cameron Ross](https://images.fantasypros.com/images/players/nfl/28627/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/cam-ross.php)
+WR - KC
+[» Rankings](https://www.fantasypros.com/nfl/players/cam-ross.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/cam-ross.php)  
+[» More News](https://www.fantasypros.com/nfl/news/cam-ross.php)
+[Cameron Ross signs with Chiefs ](https://www.fantasypros.com/nfl/news/623271/cameron-ross-signs-with-chiefs.php)  
 
-Thu, Nov 26th 10:08am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Colby Parkinson caught both of his targets for a loss of one yard in the Rams' 26-13 win over the Packers in Week 12.
-**_Fantasy Impact:_** Parkinson has underwhelmed in the Los Angeles offense of late, finishing with under 40 receiving yards in eight of nine contests. The tight end could be in line for increased snaps heading into a Week 13 contest against the Kansas City Chiefs after both Tyler Higbee and Davis Allen suffered injuries in the Week 12 win.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:18am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Chiefs signed Cameron Ross to their practice squad. 
+**_Fantasy Impact:_** Ross will add depth for Kansas City. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Benjamin Morrison](https://images.fantasypros.com/images/players/nfl/27019/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/benjamin-morrison.php)
+CB - TB
+[» Rankings](https://www.fantasypros.com/nfl/players/benjamin-morrison.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/benjamin-morrison.php)  
+[» More News](https://www.fantasypros.com/nfl/news/benjamin-morrison.php)
+[Benjamin Morrison (hamstring) placed on IR](https://www.fantasypros.com/nfl/news/623270/benjamin-morrison-hamstring-placed-on-ir.php)  
+
+Sun, Nov 29th 4:16am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Buccaneers placed Benjamin Morrison on injured reserve. 
+**_Fantasy Impact:_** Morrison will miss at least the next four games for Tampa Bay. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Zay Jones](https://images.fantasypros.com/images/players/nfl/16431/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/zay-jones.php)
+WR - ARI
+[» Rankings](https://www.fantasypros.com/nfl/players/zay-jones.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/zay-jones.php)  
+[» More News](https://www.fantasypros.com/nfl/news/zay-jones.php)
+[Zay Jones elevated by Cardinals ](https://www.fantasypros.com/nfl/news/623269/zay-jones-elevated-by-cardinals.php)  
+
+Sun, Nov 29th 4:15am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Cardinals elevated WR Zay Jones for Sunday's game against the Commanders. 
+**_Fantasy Impact:_** Jones will continue to add depth in the wide receiver room for Arizona. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Austen Pleasants](https://images.fantasypros.com/images/players/nfl/20013/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/austen-pleasants.php)
+OL - SF
+[» Rankings](https://www.fantasypros.com/nfl/players/austen-pleasants.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/austen-pleasants.php)  
+[» More News](https://www.fantasypros.com/nfl/news/austen-pleasants.php)
+[Austen Pleasants (knee) activated from IR](https://www.fantasypros.com/nfl/news/623268/austen-pleasants-knee-activated-from-ir.php)  
+
+Sun, Nov 29th 4:14am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The 49ers activated OL Austen Pleasants from injured reserve. (Source: [Nick Wagoner on Twitter](https://x.com/nwagoner/status/2126792001815490911))
+**_Fantasy Impact:_** Pleasants had been listed as questionable. He will return for Sunday's game against the Seahawks. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tatum Bethune](https://images.fantasypros.com/images/players/nfl/26489/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tatum-bethune.php)
+LB - FA
+[» Rankings](https://www.fantasypros.com/nfl/players/tatum-bethune.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tatum-bethune.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tatum-bethune.php)
+[Tatum Bethune waived by 49ers ](https://www.fantasypros.com/nfl/news/623267/tatum-bethune-waived-by-49ers.php)  
+
+Sun, Nov 29th 4:13am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The 49ers waived LB Tatum Bethune. 
+**_Fantasy Impact:_** Bethune will figure to seek another opportunity. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Austin Trammell](https://images.fantasypros.com/images/players/nfl/23260/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/austin-trammell.php)
+WR - JAC
+[» Rankings](https://www.fantasypros.com/nfl/players/austin-trammell.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/austin-trammell.php)  
+[» More News](https://www.fantasypros.com/nfl/news/austin-trammell.php)
+[Austin Trammell elevated by Jaguars ](https://www.fantasypros.com/nfl/news/623266/austin-trammell-elevated-by-jaguars.php)  
+
+Sun, Nov 29th 4:11am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Jaguars elevated WR Austin Trammell for Sunday's game against the Titans. 
+**_Fantasy Impact:_** Trammell will add depth in the wide receiver room for Jacksonville. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![A.J. Brown](https://images.fantasypros.com/images/players/nfl/18218/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/aj-brown.php)
+WR - NE
+[» Rankings](https://www.fantasypros.com/nfl/players/aj-brown.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/aj-brown.php)  
+[» More News](https://www.fantasypros.com/nfl/news/aj-brown.php)
+[A.J. Brown (hamstring) placed on IR](https://www.fantasypros.com/nfl/news/623265/aj-brown-hamstring-placed-on-ir.php)  
+
+Sun, Nov 29th 4:11am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Patriots placed WR A.J. Brown on injured reserve. (Source: [Mike Reiss on Twitter](https://x.com/MikeReiss/status/2126784086194958574))
+**_Fantasy Impact:_** Brown will miss at least four more games with another stint on injured reserve. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Alijah Vera-Tucker](https://images.fantasypros.com/images/players/nfl/22687/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/alijah-vera-tucker.php)
+OG - NE
+[» Rankings](https://www.fantasypros.com/nfl/players/alijah-vera-tucker.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/alijah-vera-tucker.php)  
+[» More News](https://www.fantasypros.com/nfl/news/alijah-vera-tucker.php)
+[Alijah Vera-Tucker activated by Patriots ](https://www.fantasypros.com/nfl/news/623264/alijah-vera-tucker-activated-by-patriots.php)  
+
+Sun, Nov 29th 4:09am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Patriots activated Alijah Vera-Tucker from injured reserve. (Source: [Mike Reiss on Twitter](https://x.com/MikeReiss/status/2126784086194958574))
+**_Fantasy Impact:_** Vera-Tucker will return for Sunday's game against the Chargers. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Eric Gregory](https://images.fantasypros.com/images/players/nfl/27104/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/eric-gregory.php)
+DT - NE
+[» Rankings](https://www.fantasypros.com/nfl/players/eric-gregory.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/eric-gregory.php)  
+[» More News](https://www.fantasypros.com/nfl/news/eric-gregory.php)
+[Eric Gregory elevated by Patriots ](https://www.fantasypros.com/nfl/news/623263/eric-gregory-elevated-by-patriots.php)  
+
+Sun, Nov 29th 4:09am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Patriots elevated DT Eric Gregory for Sunday's game against the Chargers. (Source: [Mike Reiss on Twitter](https://x.com/MikeReiss/status/2126784086194958574))
+**_Fantasy Impact:_** Gregory will add depth on the defensive line for New England. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Caleb Johnson](https://images.fantasypros.com/images/players/nfl/26088/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/caleb-johnson-lb.php)
+LB - HOU
+[» Rankings](https://www.fantasypros.com/nfl/players/caleb-johnson-lb.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/caleb-johnson-lb.php)  
+[» More News](https://www.fantasypros.com/nfl/news/caleb-johnson-lb.php)
+[Caleb Johnson elevated by Texans ](https://www.fantasypros.com/nfl/news/623262/caleb-johnson-elevated-by-texans.php)  
+
+Sun, Nov 29th 4:07am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Texans elevated Caleb Johnson for Sunday's game against the Ravens. 
+**_Fantasy Impact:_** Johnson will add depth in the linebacker room for Houston. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Matthew Wright](https://images.fantasypros.com/images/players/nfl/18779/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/matthew-wright.php)
+K - TEN
+[» Rankings](https://www.fantasypros.com/nfl/players/matthew-wright.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/matthew-wright.php)  
+[» More News](https://www.fantasypros.com/nfl/news/matthew-wright.php)
+[Matthew Wright elevated by Titans](https://www.fantasypros.com/nfl/news/623261/matthew-wright-elevated-by-titans.php)  
+
+Sun, Nov 29th 4:06am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Titans elevated Matthew Wright for Sunday's game against the Jaguars. 
+**_Fantasy Impact:_** Wright will be available as a backup option at kicker for Tennessee. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
 [![Davis Allen](https://images.fantasypros.com/images/players/nfl/23761/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/davis-allen.php)
@@ -96,195 +236,55 @@ TE - LAR
 [» Rankings](https://www.fantasypros.com/nfl/players/davis-allen.php)  
 [» Stats](https://www.fantasypros.com/nfl/stats/davis-allen.php)  
 [» More News](https://www.fantasypros.com/nfl/news/davis-allen.php)
-[Davis Allen catches two passes in Week 12](https://www.fantasypros.com/nfl/news/622692/davis-allen-catches-two-passes-week-12.php)  
+[Davis Allen (ankle) placed on IR](https://www.fantasypros.com/nfl/news/623260/davis-allen-ankle-placed-on-ir.php)  
 
-Thu, Nov 26th 10:02am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Davis Allen caught both of his targets for 14 yards in the Rams' 26-13 win over the Packers in Week 12.
-**_Fantasy Impact:_** Allen has underwhelmed on offense of late, finishing with under 25 receiving yards in each of his 11 games. The tight end can remain off rosters in all formats ahead of a Week 13 contest against the Kansas City Chiefs.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:05am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Rams officially placed TE Davis Allen on injured reserve. (Source: [Los Angeles Rams on Twitter](https://x.com/RamsNFL/status/2126775889300017453))
+**_Fantasy Impact:_** Allen will miss at least the next four games for the Rams. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Xavier Smith](https://images.fantasypros.com/images/players/nfl/25627/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/xavier-smith.php)
+[![Bill Murray](https://images.fantasypros.com/images/players/nfl/19850/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/bill-murray.php)
+DT - LAR
+[» Rankings](https://www.fantasypros.com/nfl/players/bill-murray.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/bill-murray.php)  
+[» More News](https://www.fantasypros.com/nfl/news/bill-murray.php)
+[Bill Murray (Achilles) placed on IR](https://www.fantasypros.com/nfl/news/623259/bill-murray-achilles-placed-on-ir.php)  
+
+Sun, Nov 29th 4:04am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Rams placed OL Bill Murray on injured reserve. (Source: [Los Angeles Rams on Twitter](https://x.com/RamsNFL/status/2126775889300017453))
+**_Fantasy Impact:_** Murray will be out for the season with a ruptured Achilles tendon. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Brennan Presley](https://images.fantasypros.com/images/players/nfl/27769/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/brennan-presley.php)
 WR - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/xavier-smith.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/xavier-smith.php)  
-[» More News](https://www.fantasypros.com/nfl/news/xavier-smith.php)
-[Xavier Smith sees three touches in Week 12](https://www.fantasypros.com/nfl/news/622691/xavier-smith-sees-three-touches-week-12.php)  
+[» Rankings](https://www.fantasypros.com/nfl/players/brennan-presley.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/brennan-presley.php)  
+[» More News](https://www.fantasypros.com/nfl/news/brennan-presley.php)
+[Brennan Presley signs with Rams' active roster](https://www.fantasypros.com/nfl/news/623258/brennan-presley-signs-with-rams-active-roster.php)  
 
-Thu, Nov 26th 9:57am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Xavier Smith caught his only target for four yards while also rushing twice for 11 yards in the Rams' 26-13 win over the Packers in Week 12.
-**_Fantasy Impact:_** Smith has struggled to make an impact in limited action of late, logging one reception or less in three of his last four contests. The wideout can remain off rosters in all formats ahead of a Week 13 contest against the Kansas City Chiefs.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:02am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Rams signed WR Brennan Presley to their active roster. (Source: [Los Angeles Rams on Twitter](https://x.com/RamsNFL/status/2126775889300017453))
+**_Fantasy Impact:_** Presley will add depth in the wide receiver room for the Rams. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[LAR](https://www.fantasypros.com/nfl/players/los-angeles-rams-defense.php)
-DST - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/los-angeles-rams-defense.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/los-angeles-rams-defense.php)  
-[» More News](https://www.fantasypros.com/nfl/news/los-angeles-rams-defense.php)
-[Rams D/ST forces three turnovers in Week 12](https://www.fantasypros.com/nfl/news/622690/rams-dst-forces-three-turnovers-week-12.php)  
+[![Wyatt Bowles](https://images.fantasypros.com/images/players/nfl/27745/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/wyatt-bowles.php)
+IOL - LAR
+[» Rankings](https://www.fantasypros.com/nfl/players/wyatt-bowles.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/wyatt-bowles.php)  
+[» More News](https://www.fantasypros.com/nfl/news/wyatt-bowles.php)
+[Wyatt Bowles signs with Rams](https://www.fantasypros.com/nfl/news/623257/wyatt-bowles-signs-with-rams.php)  
 
-Thu, Nov 26th 9:52am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-The Rams D/ST forced three turnovers (one fumble recovery, two interceptions) while also registering one sack in the Rams' 26-13 win over the Packers in Week 12.
-**_Fantasy Impact:_** The defense held the Green Bay offense in check, allowing just 244 offensive yards in the win. The unit faces a much stiffer test entering a Week 13 matchup against the Kansas City Chiefs.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Brandon McManus](https://images.fantasypros.com/images/players/nfl/13274/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/brandon-mcmanus.php)
-K - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/brandon-mcmanus.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/brandon-mcmanus.php)  
-[» More News](https://www.fantasypros.com/nfl/news/brandon-mcmanus.php)
-[Brandon McManus racks up 14 points in Week 12](https://www.fantasypros.com/nfl/news/622689/brandon-mcmanus-racks-up-14-points-week-12.php)  
-
-Thu, Nov 26th 9:47am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Brandon McManus converted all four of his field goal attempts as well as both of his extra point attempts to finish with 14 points in the Rams' 26-13 win over the Packers in Week 12.
-**_Fantasy Impact:_** McManus has been dynamic of late, connecting on all 16 of his attempts while recording eight or more points in each of his last three contests. The kicker will look to remain hot entering a Week 13 contest against the Kansas City Chiefs.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jordan Love](https://images.fantasypros.com/images/players/nfl/19246/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jordan-love.php)
-QB - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/jordan-love.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/jordan-love.php)  
-[» More News](https://www.fantasypros.com/nfl/news/jordan-love.php)
-[Jordan Love disappoints in Week 12 loss to Rams](https://www.fantasypros.com/nfl/news/622688/jordan-love-disappoints-week-12-loss-to-rams.php)  
-
-Thu, Nov 26th 9:36am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jordan Love completed 17-of-29 pass attempts for 198 yards, one touchdown, and two interceptions while also rushing once for seven yards in the Packers' 26-13 Week 12 loss to the Rams.
-**_Fantasy Impact:_** Love has struggled behind center of late, passing for less than 250 yards while throwing one or more interceptions in each of his last two games. The quarterback will look to get back on track against the New Orleans Saints in Week 13.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Christian Watson](https://images.fantasypros.com/images/players/nfl/23886/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/christian-watson.php)
-WR - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/christian-watson.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/christian-watson.php)  
-[» More News](https://www.fantasypros.com/nfl/news/christian-watson.php)
-[Christian Watson (concussion) lone bright spot before exiting in Week 12 ](https://www.fantasypros.com/nfl/news/622687/christian-watson-concussion-lone-bright-spot-before-exiting-week-12.php)  
-
-Thu, Nov 26th 9:31am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Christian Watson (concussion) hauled in all four of his targets for 65 yards and one touchdown in the Packers' 26-13 Week 12 loss to the Rams.
-**_Fantasy Impact:_** Watson continues a reliable stretch in the Green Bay offense, finishing with 50 or more receiving yards in six of his last seven games. The wideout remains one of the few dynamic pass-catching options as part of an inconsistent Green Bay offense that will look to take advantage of an extended break to clear through concussion protocols ahead of a Week 13 matchup against the New Orleans Saints.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Matthew Golden](https://images.fantasypros.com/images/players/nfl/26024/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/matthew-golden.php)
-WR - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/matthew-golden.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/matthew-golden.php)  
-[» More News](https://www.fantasypros.com/nfl/news/matthew-golden.php)
-[Matthew Golden quiet in Week 12 loss to Rams](https://www.fantasypros.com/nfl/news/622686/matthew-golden-quiet-week-12-loss-to-rams.php)  
-
-Thu, Nov 26th 9:28am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Matthew Golden hauled in just one of his team-leading five targets for 39 yards in the Packers' 26-13 Week 12 loss to the Rams.
-**_Fantasy Impact:_** Golden was held in check by a physical Los Angeles secondary, finishing under 70 receiving yards for the first time in his last four contests. The wideout remains one of the more impactful pass-catching options in an inconsistent Green Bay offense entering a Week 13 matchup against the New Orleans Saints.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tucker Kraft](https://images.fantasypros.com/images/players/nfl/25298/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tucker-kraft.php)
-TE - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/tucker-kraft.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/tucker-kraft.php)  
-[» More News](https://www.fantasypros.com/nfl/news/tucker-kraft.php)
-[Tucker Kraft hauls in three passes in Week 12 loss to Rams](https://www.fantasypros.com/nfl/news/622685/tucker-kraft-hauls-three-passes-week-12-loss-to-rams.php)  
-
-Thu, Nov 26th 9:25am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Tucker Kraft hauled in three of his five targets for 24 yards while also losing a fumble in the Packers' 26-13 Week 12 loss to the Rams.
-**_Fantasy Impact:_** Kraft has struggled to make an impact on offense of late, finishing with less than 45 receiving yards in each of his last three games. The tight end continues to frustrate fantasy managers with inconsistent output in the Green Bay passing attack to this point, with a Week 13 matchup against the New Orleans Saints up next.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kaleb Johnson](https://images.fantasypros.com/images/players/nfl/27165/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/kaleb-johnson-rb.php)
-RB - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/kaleb-johnson-rb.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/kaleb-johnson-rb.php)  
-[» More News](https://www.fantasypros.com/nfl/news/kaleb-johnson-rb.php)
-[Kaleb Johnson bottled up in Week 12 loss to Rams](https://www.fantasypros.com/nfl/news/622684/kaleb-johnson-bottled-up-week-12-loss-to-rams.php)  
-
-Thu, Nov 26th 9:22am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Kaleb Johnson rushed eight times for 13 yards while also hauling in one of his two targets for 19 yards in the Packers' 26-13 Week 12 loss to the Rams.
-**_Fantasy Impact:_** Johnson struggled to find running room against a stout Los Angeles front seven, finishing with under 40 rushing yards for the first time in his last three games. The running back will look to find success against the New Orleans Saints in Week 13 if Josh Jacobs (finger) remains sidelined.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![MarShawn Lloyd](https://images.fantasypros.com/images/players/nfl/23118/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/marshawn-lloyd.php)
-RB - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/marshawn-lloyd.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/marshawn-lloyd.php)  
-[» More News](https://www.fantasypros.com/nfl/news/marshawn-lloyd.php)
-[MarShawn Lloyd dismal out of backfield in Week 12 loss](https://www.fantasypros.com/nfl/news/622683/marshawn-lloyd-dismal-out-backfield-week-12-loss.php)  
-
-Thu, Nov 26th 9:18am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-MarShawn Lloyd rushed once for 10 yards while also catching his only target for six yards in the Packers' 26-13 Week 12 loss to the Rams.
-**_Fantasy Impact:_** Lloyd has been dismal out of the backfield to this point, finishing with less than 40 offensive yards in each of his 10 games. The running back is best left off rosters in all formats ahead of a Week 13 contest against the New Orleans Saints.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Savion Williams](https://images.fantasypros.com/images/players/nfl/27144/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/savion-williams.php)
-WR - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/savion-williams.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/savion-williams.php)  
-[» More News](https://www.fantasypros.com/nfl/news/savion-williams.php)
-[Savion Williams sees three touches in Week 12](https://www.fantasypros.com/nfl/news/622682/savion-williams-sees-three-touches-week-12.php)  
-
-Thu, Nov 26th 9:15am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Savion Williams hauled in one of his three targets for three yards while also rushing twice for a team-high 18 yards in the Packers' 26-13 loss to the Rams in Week 12.
-**_Fantasy Impact:_** Williams has underwhelmed in the Green Bay offense of late, recording under 50 offensive yards in all seven of his games. The wideout remains another inconsistent option that is best left off rosters in all formats entering a Week 13 contest against the New Orleans Saints.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Chris Brooks](https://images.fantasypros.com/images/players/nfl/25823/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/christopher-brooks.php)
-RB - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/christopher-brooks.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/christopher-brooks.php)  
-[» More News](https://www.fantasypros.com/nfl/news/christopher-brooks.php)
-[Chris Brooks sees five touches in Week 12](https://www.fantasypros.com/nfl/news/622681/chris-brooks-sees-five-touches-week-12.php)  
-
-Thu, Nov 26th 9:06am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Chris Brooks rushed once for four yards while also catching four of his five targets for 22 yards in the Packers' 26-13 loss to the Rams in Week 12.
-**_Fantasy Impact:_** Brooks has struggled to make an impact out of the backfield when active, recording less than 40 offensive yards in each of his seven contests. The running back can remain off rosters in all formats ahead of a Week 13 contest against the New Orleans Saints.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Bo Melton](https://images.fantasypros.com/images/players/nfl/24049/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/bo-melton.php)
-WR - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/bo-melton.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/bo-melton.php)  
-[» More News](https://www.fantasypros.com/nfl/news/bo-melton.php)
-[Bo Melton sees three touches in Week 12](https://www.fantasypros.com/nfl/news/622680/bo-melton-sees-three-touches-week-12.php)  
-
-Thu, Nov 26th 9:01am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Bo Melton rushed once for three yards while also catching two of his three targets for 20 yards in the Packers' 26-13 loss to the Rams in Week 12.
-**_Fantasy Impact:_** Melton has offered minimal impact on offense of late, finishing under 25 offensive yards in all 11 contests. The wideout can be left off rosters in all formats ahead of a Week 13 contest against the New Orleans Saints.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![J. Michael Sturdivant](https://images.fantasypros.com/images/players/nfl/26139/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jmichael-sturdivant.php)
-WR - GB
-[» Rankings](https://www.fantasypros.com/nfl/players/jmichael-sturdivant.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/jmichael-sturdivant.php)  
-[» More News](https://www.fantasypros.com/nfl/news/jmichael-sturdivant.php)
-[J. Michael Sturdivant sees one target in Week 12](https://www.fantasypros.com/nfl/news/622679/j-michael-sturdivant-sees-one-target-week-12.php)  
-
-Thu, Nov 26th 8:55am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-J. Michael Sturdivant failed to catch his only target in the Packers' 26-13 loss to the Rams in Week 12.
-**_Fantasy Impact:_** Sturdivant has seen minimal involvement on offense of late, finishing with one reception or less in seven of his last eight contests. The wideout can remain off rosters in all formats entering a Week 13 contest against the New Orleans Saints.
-Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+Sun, Nov 29th 4:01am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Rams signed OL Wyatt Bowles to their practice squad. (Source: [Los Angeles Rams on Twitter](https://x.com/RamsNFL/status/2126775889300017453))
+**_Fantasy Impact:_** Bowles will add depth on the offensive line for the Rams. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nfl/player-news.php?page=2)
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NFL Home Page ](https://www.fantasypros.com/nfl/)[ Who Should I Start? ](https://www.fantasypros.com/nfl/start/)[ NFL Draft Coverage ](https://www.fantasypros.com/nfl/draft-coverage.php)[ Boom Bust Player Report ](https://www.fantasypros.com/nfl/reports/boom-bust.php)[ Fantasy Football Leaders ](https://www.fantasypros.com/nfl/reports/leaders/)[ Quarterback Points Distribution Analysis ](https://www.fantasypros.com/nfl/reports/points-distribution/qb.php)[ Most Targeted Players ](https://www.fantasypros.com/nfl/reports/targets/)[ Fantasy Roster Management Tools ](https://www.fantasypros.com/nfl/roster-tools/)[ 20-Yard Shuttle Combine Results ](https://www.fantasypros.com/nfl/stats/combine/20-yard-shuttle.php)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659f989697989e9d96666666uokewi0e0y6o646062646m6k600000)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659c979f9c97999666666666uokewi0e0y6i626o6i626660000000)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
