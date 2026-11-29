@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-11-29 11:16 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-11-29 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,39 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Utah State](https://assets.rotowire.com/images/teamlogo/cbasketball/Utah-State.png?v=16)
+[Connor Turnbull](https://www.rotowire.com/cbasketball/player/connor-turnbull-20514)
+Scores 17, grabs eight boards
+**F** Utah State
+November 29, 2026
+Turnbull contributed 17 points (7-10 FG, 1-1 3Pt, 2-2 FT), eight rebounds and one block across 12 minutes during Sunday's 77-71 loss to New Mexico.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Memphis](https://assets.rotowire.com/images/teamlogo/cbasketball/Memphis.png?v=16)
+[Luke Almodovar](https://www.rotowire.com/cbasketball/player/luke-almodovar-27369)
+Suffers injury Sunday
+**G** Memphis
+Undisclosed
+November 29, 2026
+Almodovar suffered an undisclosed injury during Saturday's 78-70 loss to Dayton, per [Leon Taylor of 247Sports](https://x.com/LeonGoTigers247/status/2127139536480116799).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Dayton](https://assets.rotowire.com/images/teamlogo/cbasketball/Dayton.png?v=16)
+[Landen Joseph](https://www.rotowire.com/cbasketball/player/landen-joseph-26997)
+Provides 15 points off bench
+**G** Dayton
+November 29, 2026
+Joseph (undisclosed) posted 15 points (4-7 FG, 2-5 3Pt, 5-6 FT), three rebounds, four assists, one block and one steal over 29 minutes during Sunday's 78-70 win over Memphis.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon-State.png?v=16)
+[Daniel Freitag](https://www.rotowire.com/cbasketball/player/daniel-freitag-23458)
+Not part of starting lineup
+**G** Oregon State
+November 29, 2026
+Freitag is [not in the starting lineup](https://x.com/BeaverMBB/status/2127120534148358552) for Sunday's game against UW-Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Oklahoma State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma-State.png?v=16)
 [Kanye Clary](https://www.rotowire.com/cbasketball/player/kanye-clary-20443)
 Out against TSU
@@ -175,38 +208,6 @@ November 28, 2026
 Hammond recorded three points (1-4 FG, 1-3 3Pt) in 15 minutes during Saturday's 96-72 victory over Elon.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![High Point](https://assets.rotowire.com/images/teamlogo/cbasketball/High-Point.png?v=16)
-[Isaac Garrett](https://www.rotowire.com/cbasketball/player/isaac-garrett-27235)
-Logs season-high scoring effort in win
-**F** High Point
-November 28, 2026
-Garrett posted 27 points (11-12 FG, 5-6 FT), eight rebounds, one block and one steal in 34 minutes during Saturday's 95-89 win over Citadel.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Virginia](https://assets.rotowire.com/images/teamlogo/cbasketball/Virginia.png?v=16)
-[Thijs De Ridder](https://www.rotowire.com/cbasketball/player/thijs-de-ridder-26151)
-Scores 14 points Friday
-**F** Virginia
-November 28, 2026
-De Ridder provided 14 points (5-12 FG, 2-7 3Pt, 2-3 FT), 10 rebounds and one assist in 35 minutes during Friday's 83-71 win over Xavier.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Citadel](https://assets.rotowire.com/images/teamlogo/cbasketball/Citadel.png?v=16)
-[Tyler Mrus](https://www.rotowire.com/cbasketball/player/tyler-mrus-22834)
-Drops season-high 29 points
-**F** Citadel
-November 28, 2026
-Mrus supplied 29 points (8-19 FG, 8-17 3Pt, 5-5 FT), three rebounds, two assists and one block in 38 minutes during Saturday's 95-89 loss to High Point.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
-[Kareem Thomas](https://www.rotowire.com/cbasketball/player/kareem-thomas-24179)
-Nails two threes off bench
-**G** Seton Hall
-November 28, 2026
-Thomas finished with seven points (2-4 FG, 2-4 3Pt, 1-2 FT), one rebound and one assist in 10 minutes during Saturday's 92-89 win over Siena.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a659c979f9c97999666666666uokewi0e0y6i626o6i626660000000)![](https://kraken.prod.kargo.com/api/v1/event/render?ctx=01a22817-18f6-7ae6-b801-bbac3734c7db&cts=1795968933912&domain=www.rotowire.com&eventtype=adtag_ready&sender=0&slotId=_jnPL5SpGYL&adTagVersion=10.10.0&adTagStartTime=3740&adTagLoadDuration=85)![](https://kraken.prod.kargo.com/api/v1/event/render?ctx=01a22817-18f6-7ae6-b801-bbac3734c7db&cts=1795968934231&domain=www.rotowire.com&eventtype=render&sender=0&slotId=_jnPL5SpGYL&adTagVersion=10.10.0&adTagStartTime=3740&adTagLoadDuration=85&execution=&mediatype=banner&sdk=&container=&pageurl=https%3A%2F%2Fwww.rotowire.com%2Fcbasketball%2Fnews.php&top=1&format=34&rw=300&rh=600&ww=1080&wh=600&sw=1080&sh=600&ratio=1&dur=0)
+![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a659c979f9c97999666666666uokewi0e0y6i626o6i626660000000)
 
