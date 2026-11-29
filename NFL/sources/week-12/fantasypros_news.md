@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-11-29 09:33 ET -->
+<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-11-29 11:48 ET -->
 
 # Fantasy Football News
 ##  Latest Player Updates 
@@ -7,6 +7,104 @@
 All News Breaking News Rumors NFL Draft Game Recaps Injuries Transactions
 Teams Arizona Cardinals Atlanta Falcons Baltimore Ravens Buffalo Bills Carolina Panthers Chicago Bears Cincinnati Bengals Cleveland Browns Dallas Cowboys Denver Broncos Detroit Lions Green Bay Packers Houston Texans Indianapolis Colts Jacksonville Jaguars Kansas City Chiefs Las Vegas Raiders Los Angeles Chargers Los Angeles Rams Miami Dolphins Minnesota Vikings New England Patriots New Orleans Saints New York Giants New York Jets Philadelphia Eagles Pittsburgh Steelers San Francisco 49ers Seattle Seahawks Tampa Bay Buccaneers Tennessee Titans Washington Commanders
 Positions Quarterbacks Running Backs Wide Receivers Tight Ends Kickers Defensive Linemen Linebackers Defensive Backs
+[![Brock Bowers](https://images.fantasypros.com/images/players/nfl/22955/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/brock-bowers.php)
+TE - LV
+[» Rankings](https://www.fantasypros.com/nfl/players/brock-bowers.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/brock-bowers.php)  
+[» More News](https://www.fantasypros.com/nfl/news/brock-bowers.php)
+[Brock Bowers (ankle) unlikely to play Sunday](https://www.fantasypros.com/nfl/news/623294/brock-bowers-ankle-unlikely-to-play-sunday.php)  
+
+Sun, Nov 29th 11:41am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Brock Bowers (ankle) is unlikely to play Sunday for the Las Vegas Raiders against the Cleveland Browns according to Ian Rapoport. (Source: [Ian Rapoport on Twitter ](https://x.com/rapsheet/status/2127066727297011780?a=iTcgIHJhRPJZOIRsrbM&s=46))
+**_Fantasy Impact:_** Bowers ended the week not practicing for head coach Klint Kubiak, setting up Michael Mayer to line up in a TE1 role against the Browns Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tee Higgins](https://images.fantasypros.com/images/players/nfl/19211/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tee-higgins.php)
+WR - CIN
+[» Rankings](https://www.fantasypros.com/nfl/players/tee-higgins.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tee-higgins.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tee-higgins.php)
+[Tee Higgins (hamstring) officially inactive for Week 12 ](https://www.fantasypros.com/nfl/news/623293/tee-higgins-hamstring-officially-inactive-week-12.php)  
+
+Sun, Nov 29th 11:33am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Bengals WR Tee Higgins (hamstring) is officially inactive for Week 12.
+**_Fantasy Impact:_** Higgins reportedly began dealing with a sore hamstring on Friday and was not seen on the field in pregame warmups. This should lead to increased targets for Andrei Iosivas and Mike Gesicki, with some other depth wide receivers mixing in against the Saints. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Brock Purdy](https://images.fantasypros.com/images/players/nfl/19797/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/brock-purdy.php)
+QB - SF
+[» Rankings](https://www.fantasypros.com/nfl/players/brock-purdy.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/brock-purdy.php)  
+[» More News](https://www.fantasypros.com/nfl/news/brock-purdy.php)
+[Brock Purdy (ankle) expected to be back Week 13, but not guaranteed ](https://www.fantasypros.com/nfl/news/623292/brock-purdy-ankle-expected-to-be-back-week-13-but-not-guaranteed.php)  
+
+Sun, Nov 29th 11:27am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+49ers QB Brock Purdy is currently dealing with a mid-ankle sprain, but he could return in Week 13 depending on how practice goes next week. (Source: [Adam Schefter on Twitter ](https://x.com/AdamSchefter/status/2127068873476149703?s=20))
+**_Fantasy Impact:_** Purdy has already been ruled out for Week 12, with Mac Jones starting for the 49ers against Seattle. Purdy is not guaranteed to be ready for next week, so fantasy managers will want to keep an eye on early practice reports. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Quinn Ewers](https://images.fantasypros.com/images/players/nfl/23680/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/quinn-ewers.php)
+QB - JAC
+[» Rankings](https://www.fantasypros.com/nfl/players/quinn-ewers.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/quinn-ewers.php)  
+[» More News](https://www.fantasypros.com/nfl/news/quinn-ewers.php)
+[Quinn Ewers (illness) expected to be active ](https://www.fantasypros.com/nfl/news/623291/quinn-ewers-illness-expected-to-be-active.php)  
+
+Sun, Nov 29th 11:24am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Jaguars QB Quinn Ewers is dealing with an illness but is expected to be active Sunday. (Source: [Adam Schefter on Twitter ](https://x.com/AdamSchefter/status/2127066535009067469?s=20))
+**_Fantasy Impact:_** Ewers and Cam Little are dealing with an illness, but are expected to suit up against the Titans. Ewers will remain the backup quarterback to Trevor Lawrence. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Cam Little](https://images.fantasypros.com/images/players/nfl/26475/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/cam-little.php)
+K - JAC
+[» Rankings](https://www.fantasypros.com/nfl/players/cam-little.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/cam-little.php)  
+[» More News](https://www.fantasypros.com/nfl/news/cam-little.php)
+[Cam Little (illness) expected to play](https://www.fantasypros.com/nfl/news/623290/cam-little-illness.php)  
+
+Sun, Nov 29th 11:22am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Jaguars K Cam Little is dealing with an illness but is expected to be active for Week 12. (Source: [Adam Schefter on Twitter ](https://x.com/AdamSchefter/status/2127066535009067469?s=20))
+**_Fantasy Impact:_** Little was not on the official injury report, so it was likely something he just recently picked up. Fantasy managers should expect Little to play, with official inactives for the Jaguars coming out soon. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Denzel Boston](https://images.fantasypros.com/images/players/nfl/27339/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/denzel-boston.php)
+WR - CLE
+[» Rankings](https://www.fantasypros.com/nfl/players/denzel-boston.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/denzel-boston.php)  
+[» More News](https://www.fantasypros.com/nfl/news/denzel-boston.php)
+[Denzel Boston (quad) unlikely to play Sunday](https://www.fantasypros.com/nfl/news/623288/denzel-boston-quad-unlikely-to-play-sunday.php)  
+
+Sun, Nov 29th 9:53am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Denzel Boston (quad) is unlikely to play for the Cleveland Browns Sunday night according to Jeremy Fowler. (Source: [Jeremy Fowler on Twitter ](https://x.com/jfowlerespn/status/2127037727753253052?a=uPZfPfFz2c-gywPZIcs&s=46))
+**_Fantasy Impact:_** Boston enters Sunday night carrying a questionable designation, but barring some late development will be a “long shot” to suit up for head coach Todd Monken. KC Concepcion, Jerry Jeudy, and Harold Fannin Jr. should consume any additional targets against the Raiders Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Mike Evans](https://images.fantasypros.com/images/players/nfl/12119/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/mike-evans.php)
+WR - SF
+[» Rankings](https://www.fantasypros.com/nfl/players/mike-evans.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/mike-evans.php)  
+[» More News](https://www.fantasypros.com/nfl/news/mike-evans.php)
+[Mike Evans (Achilles) expected to play Sunday](https://www.fantasypros.com/nfl/news/623287/mike-evans-achilles-expected-to-play-sunday.php)  
+
+Sun, Nov 29th 9:44am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Mike Evans (Achilles) is expected to play Sunday for the San Francisco 49ers according to Adam Schefter. (Source: [Adam Schefter on Twitter](https://x.com/adamschefter/status/2127032386567520458?a=9te5ijrox8rEs1825VA&s=46))
+**_Fantasy Impact:_** Evans will test out the nagging injury after logging at least limited practice sessions since Wednesday, and barring any setbacks will operate as a primary pass-catching option for backup quarterback Mac Jones against the Seahawks Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Velus Jones Jr.](https://images.fantasypros.com/images/players/nfl/24214/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/velus-jonesjr.php)
 WR - SEA
 [» Rankings](https://www.fantasypros.com/nfl/players/velus-jonesjr.php)  
@@ -187,104 +285,6 @@ By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 The Patriots activated Alijah Vera-Tucker from injured reserve. (Source: [Mike Reiss on Twitter](https://x.com/MikeReiss/status/2126784086194958574))
 **_Fantasy Impact:_** Vera-Tucker will return for Sunday's game against the Chargers. 
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Eric Gregory](https://images.fantasypros.com/images/players/nfl/27104/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/eric-gregory.php)
-DT - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/eric-gregory.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/eric-gregory.php)  
-[» More News](https://www.fantasypros.com/nfl/news/eric-gregory.php)
-[Eric Gregory elevated by Patriots ](https://www.fantasypros.com/nfl/news/623263/eric-gregory-elevated-by-patriots.php)  
-
-Sun, Nov 29th 4:09am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Patriots elevated DT Eric Gregory for Sunday's game against the Chargers. (Source: [Mike Reiss on Twitter](https://x.com/MikeReiss/status/2126784086194958574))
-**_Fantasy Impact:_** Gregory will add depth on the defensive line for New England. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Caleb Johnson](https://images.fantasypros.com/images/players/nfl/26088/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/caleb-johnson-lb.php)
-LB - HOU
-[» Rankings](https://www.fantasypros.com/nfl/players/caleb-johnson-lb.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/caleb-johnson-lb.php)  
-[» More News](https://www.fantasypros.com/nfl/news/caleb-johnson-lb.php)
-[Caleb Johnson elevated by Texans ](https://www.fantasypros.com/nfl/news/623262/caleb-johnson-elevated-by-texans.php)  
-
-Sun, Nov 29th 4:07am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Texans elevated Caleb Johnson for Sunday's game against the Ravens. 
-**_Fantasy Impact:_** Johnson will add depth in the linebacker room for Houston. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Matthew Wright](https://images.fantasypros.com/images/players/nfl/18779/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/matthew-wright.php)
-K - TEN
-[» Rankings](https://www.fantasypros.com/nfl/players/matthew-wright.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/matthew-wright.php)  
-[» More News](https://www.fantasypros.com/nfl/news/matthew-wright.php)
-[Matthew Wright elevated by Titans](https://www.fantasypros.com/nfl/news/623261/matthew-wright-elevated-by-titans.php)  
-
-Sun, Nov 29th 4:06am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Titans elevated Matthew Wright for Sunday's game against the Jaguars. 
-**_Fantasy Impact:_** Wright will be available as a backup option at kicker for Tennessee. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Davis Allen](https://images.fantasypros.com/images/players/nfl/23761/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/davis-allen.php)
-TE - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/davis-allen.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/davis-allen.php)  
-[» More News](https://www.fantasypros.com/nfl/news/davis-allen.php)
-[Davis Allen (ankle) placed on IR](https://www.fantasypros.com/nfl/news/623260/davis-allen-ankle-placed-on-ir.php)  
-
-Sun, Nov 29th 4:05am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Rams officially placed TE Davis Allen on injured reserve. (Source: [Los Angeles Rams on Twitter](https://x.com/RamsNFL/status/2126775889300017453))
-**_Fantasy Impact:_** Allen will miss at least the next four games for the Rams. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Bill Murray](https://images.fantasypros.com/images/players/nfl/19850/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/bill-murray.php)
-DT - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/bill-murray.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/bill-murray.php)  
-[» More News](https://www.fantasypros.com/nfl/news/bill-murray.php)
-[Bill Murray (Achilles) placed on IR](https://www.fantasypros.com/nfl/news/623259/bill-murray-achilles-placed-on-ir.php)  
-
-Sun, Nov 29th 4:04am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Rams placed OL Bill Murray on injured reserve. (Source: [Los Angeles Rams on Twitter](https://x.com/RamsNFL/status/2126775889300017453))
-**_Fantasy Impact:_** Murray will be out for the season with a ruptured Achilles tendon. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Brennan Presley](https://images.fantasypros.com/images/players/nfl/27769/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/brennan-presley.php)
-WR - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/brennan-presley.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/brennan-presley.php)  
-[» More News](https://www.fantasypros.com/nfl/news/brennan-presley.php)
-[Brennan Presley signs with Rams' active roster](https://www.fantasypros.com/nfl/news/623258/brennan-presley-signs-with-rams-active-roster.php)  
-
-Sun, Nov 29th 4:02am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Rams signed WR Brennan Presley to their active roster. (Source: [Los Angeles Rams on Twitter](https://x.com/RamsNFL/status/2126775889300017453))
-**_Fantasy Impact:_** Presley will add depth in the wide receiver room for the Rams. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Wyatt Bowles](https://images.fantasypros.com/images/players/nfl/27745/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/wyatt-bowles.php)
-IOL - LAR
-[» Rankings](https://www.fantasypros.com/nfl/players/wyatt-bowles.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/wyatt-bowles.php)  
-[» More News](https://www.fantasypros.com/nfl/news/wyatt-bowles.php)
-[Wyatt Bowles signs with Rams](https://www.fantasypros.com/nfl/news/623257/wyatt-bowles-signs-with-rams.php)  
-
-Sun, Nov 29th 4:01am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Rams signed OL Wyatt Bowles to their practice squad. (Source: [Los Angeles Rams on Twitter](https://x.com/RamsNFL/status/2126775889300017453))
-**_Fantasy Impact:_** Bowles will add depth on the offensive line for the Rams. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nfl/player-news.php?page=2)
