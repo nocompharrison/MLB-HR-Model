@@ -1,30 +1,29 @@
-# CBB transcripts | 2026-11-29 | updated 2026-11-29 11:19 ET
+# CBB transcripts | 2026-11-29 | updated 2026-11-29 17:03 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 6 files in CBB/transcripts/2026-11-29:
+# 7 files in CBB/transcripts/2026-11-29:
 CBB/transcripts/2026-11-29/15ScmB_rNTE_TCE_College_Basketball_Picks_For_November_29th_NCAA_Basketball_Banter_Best.txt
+CBB/transcripts/2026-11-29/TCHX6x7B9SI_FieldOf68_Matt_Jones_IF_Mark_Pope_gets_fired_THESE_are_the_FIRST_names_Kentucky.txt
 CBB/transcripts/2026-11-29/WREsBOiNXuM_PickDawgz_College_Basketball_Picks_for_Today_11_29_26_Sunday_Best_College_Basket.txt
 CBB/transcripts/2026-11-29/ZmkRkBJ5-J0_TCE_College_Basketball_Best_Bets_For_November_29th_Spread_Moneyline_Bettin.txt
 CBB/transcripts/2026-11-29/sI7WKK1TIJo_FieldOf68_LOUISVILLE_WINS_THE_PLAYERS_ERA_Are_the_Cardinals_this_year_s_Michigan.txt
 CBB/transcripts/2026-11-29/sivXgA9rsdA_TCE_College_Basketball_PICKS_ONLY_Sunday_November_29th_TCE_Trims.txt
 CBB/transcripts/2026-11-29/xITsBjV6a-o_FieldOf68_GOODMAN_FRIENDS_Matt_Jones_on_what_s_gone_SO_wrong_for_Mark_Pope_and_K.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-11-28
+# also filed this run under the slate their titles name: CBB/transcripts/2026-11-27
 
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
-NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-11-29/xITsBjV6a-o_FieldOf68_GOODMAN_FRIENDS_Matt_Jones_on_what_s_gone_SO_wrong_for_Mark_Pope_and_K.txt  (7,497 words, via Groq)
-NEW     CBB/transcripts/2026-11-29/sI7WKK1TIJo_FieldOf68_LOUISVILLE_WINS_THE_PLAYERS_ERA_Are_the_Cardinals_this_year_s_Michigan.txt  (1,293 words)
-NEW     CBB/transcripts/2026-11-28/iuoY8N7VH0k_FieldOf68_REACTION_No_1_PG_Beckham_Black_COMMITS_to_Texas_Sean_Miller_is_COOKING.txt  (1,457 words)
+UPCOMING CBSCollegeBB 8Tezqv1Z4HE Louisville's rise, Kentucky's fall; Players Era 16: Creighto  (not aired yet - scheduled for 11/29/26 7:00PM)
+UPCOMING FieldOf68 Eple-_199Rw Louisville wins Players Era! What's next for Mark Pope? Feas  (not aired yet - scheduled for 11/29/26 7:30PM)
+NEW     CBB/transcripts/2026-11-27/X-jkBSBnhwU_FieldOf68_Matt_Jones_The_Mark_Pope_Era_ENDED_on_Friday_night_What_do_you_do_NOW.txt  (1,407 words)
+NEW     CBB/transcripts/2026-11-29/TCHX6x7B9SI_FieldOf68_Matt_Jones_IF_Mark_Pope_gets_fired_THESE_are_the_FIRST_names_Kentucky.txt  (2,011 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-11-29/ZmkRkBJ5-J0_TCE_College_Basketball_Best_Bets_For_November_29th_Spread_Moneyline_Bettin.txt  (933 words)
-NEW     CBB/transcripts/2026-11-29/sivXgA9rsdA_TCE_College_Basketball_PICKS_ONLY_Sunday_November_29th_TCE_Trims.txt  (10,739 words)
-NEW     CBB/transcripts/2026-11-29/15ScmB_rNTE_TCE_College_Basketball_Picks_For_November_29th_NCAA_Basketball_Banter_Best.txt  (21,260 words)
+NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-11-29/WREsBOiNXuM_PickDawgz_College_Basketball_Picks_for_Today_11_29_26_Sunday_Best_College_Basket.txt  (1,515 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
