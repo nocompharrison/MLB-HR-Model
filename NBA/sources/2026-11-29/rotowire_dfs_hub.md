@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-29 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-29 18:35 ET -->
 
 # NBA DFS Picks Today
 November 29, 2026
@@ -23,6 +23,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, November 29 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (20) All NBA news Atlanta Hawks (ATL @ NYK) Boston Celtics (BOS @ SAN) Cleveland Cavaliers (MIA @ CLE) Denver Nuggets (DEN @ TOR) Detroit Pistons (ORL @ DET) Golden State Warriors (LAC @ GSW) Los Angeles Clippers (LAC @ GSW) Los Angeles Lakers (LAL @ MEM) Memphis Grizzlies (LAL @ MEM) Miami Heat (MIA @ CLE) Minnesota Timberwolves (MIN @ SAC) New Orleans Pelicans (NOP @ POR) New York Knicks (ATL @ NYK) Orlando Magic (ORL @ DET) Phoenix Suns (PHX @ UTA) Portland Trail Blazers (NOP @ POR) Sacramento Kings (MIN @ SAC) San Antonio Spurs (BOS @ SAN) Toronto Raptors (DEN @ TOR) Utah Jazz (PHX @ UTA)
+Miami HeatMIA @ CLE - 3:30 PM ET
+**[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)** _F_ _Top_ 6:26 PM ET
+#### Dominant off bench Sunday
+Antetokounmpo (Achilles) racked up 36 points (13-23 FG, 10-11 FT), nine rebounds, four assists, two steals and one block across 32 minutes during Sunday's 124-119 win over Cleveland.
+Analysis
+Antetokounmpo was questionable prior to tipoff due to a left Achilles issue, per Tim Reynolds of Associated Press. Bobby Portis received the start over Antetokounmpo, but the latter came off the bench at the 8:47 mark in the first quarter. He notched a game-high 36 points, giving him eight outings with 30-plus points across 18 contests in 2026-27. Antetokounmpo also managed to record three steals-plus-blocks after finishing with zero defensive stats during Friday's 108-105 win over the Knicks.
 New Orleans PelicansNOP @ POR - 6:00 PM ET
 **[Saddiq Bey](https://www.rotowire.com/basketball/player/saddiq-bey-5182)** _F_ _Top_ 5:41 PM ET
 #### Starting sans Williamson
@@ -47,13 +53,7 @@ Orlando MagicORL @ DET - 6:00 PM ET
 Black won't start Sunday's game against Detroit.
 Analysis
 Black will return from a one-game absence due to back soreness, though he'll come off the bench for the first time since Oct. 25. Goga Bitadze will remain in the starting five alongside Jalen Suggs, Desmond Bane, Franz Wagner and Wendell Carter.
-Portland Trail BlazersNOP @ POR - 6:00 PM ET
-**[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)** _C_ OUT5:10 PM ET
-#### Won't play Sunday
-Williams (illness) is out for Sunday's game against the Pelicans.
-Analysis
-Williams will be absent for a fourth time this season, this time due to an illness. Donovan Clingan figures to see a significant role with Williams out, while Micah Potter and Branden Carlson could also get some extra run.
-Show 5 more (51 remaining)
+Show 5 more (52 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.

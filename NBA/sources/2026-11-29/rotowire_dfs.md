@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 18:35 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Nov. 29
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and points + assists, plus odds from top sportsbooks for Sunday's 10-game Nov. 29 NBA slate.
@@ -112,15 +112,15 @@ Checks in Sunday
 NBA
 Miami Heat
   * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
-Expected to play Monday
+[Daniel Gafford](https://www.rotowire.com/basketball/player/daniel-gafford-4824)
+Questionable for Monday
 NBA
 Dallas Mavericks
-  * ![Milwaukee Bucks](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Myles Turner](https://www.rotowire.com/basketball/player/myles-turner-3725)
-Ruled out Monday
+  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Caleb Martin](https://www.rotowire.com/basketball/player/caleb-martin-4931)
+Doubtful for Monday
 NBA
-Milwaukee Bucks
+Dallas Mavericks
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -152,6 +152,11 @@ New York Giants
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
+[Elias Lindholm](https://www.rotowire.com/hockey/player/elias-lindholm-4145)
+Injured against Vancouver
+NHL
+Boston Bruins
   * ![Chicago BlackHawks](https://assets.rotowire.com/images/teamlogo/hockey/100CHI.png?v=5)
 [Teuvo Teravainen](https://www.rotowire.com/hockey/player/teuvo-teravainen-3980)
 In on all three goals in win
@@ -170,11 +175,6 @@ Boston Bruins
   * ![Montreal Canadiens](https://assets.rotowire.com/images/teamlogo/hockey/100MTL.png?v=5)
 [Jacob Fowler](https://www.rotowire.com/hockey/player/jacob-fowler-6988)
 Tending twine Monday
-NHL
-Montreal Canadiens
-  * ![Montreal Canadiens](https://assets.rotowire.com/images/teamlogo/hockey/100MTL.png?v=5)
-[Ivan Demidov](https://www.rotowire.com/hockey/player/ivan-demidov-7133)
-Full participant Sunday
 NHL
 Montreal Canadiens
 

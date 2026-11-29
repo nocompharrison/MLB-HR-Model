@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-29 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-29 18:35 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,29 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)[Dominant off bench Sunday](https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-news-dominant-off-bench-sunday-541558)
+**F** Miami Heat
+November 29, 2026
+Antetokounmpo (Achilles) racked up 36 points (13-23 FG, 10-11 FT), nine rebounds, four assists, two steals and one block across 32 minutes during Sunday's 124-119 win over Cleveland.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Daniel Gafford](https://www.rotowire.com/basketball/player/daniel-gafford-4824)[Questionable for Monday](https://www.rotowire.com/basketball/headlines/daniel-gafford-injury-questionable-for-monday-541557)
+**C** Dallas Mavericks
+Shoulder
+November 29, 2026
+Gafford (shoulder) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_45PM.pdf) for Monday's game against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Caleb Martin](https://www.rotowire.com/basketball/player/caleb-martin-4931)[Doubtful for Monday](https://www.rotowire.com/basketball/headlines/caleb-martin-injury-doubtful-for-monday-541556)
+**F** Dallas Mavericks
+Ankle
+November 29, 2026
+Martin (ankle) is [doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_45PM.pdf) to play in Monday's game against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Tobi Lawal](https://www.rotowire.com/basketball/player/tobi-lawal-6981)[Won't play Monday](https://www.rotowire.com/basketball/headlines/tobi-lawal-injury-wont-play-monday-541555)
 **F** Dallas Mavericks
@@ -173,28 +196,6 @@ The Nets recalled Jefferson from the G League's Long Island Nets on Sunday, [Eri
 **F** Brooklyn Nets
 November 29, 2026
 Powell was recalled from the G League's Long Island Nets on Sunday, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2127158502871519337?a=rP2XE6EadJ1J9SHT9kc&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)[Available Sunday](https://www.rotowire.com/basketball/headlines/anthony-black-news-available-sunday-541531)
-**G** Orlando Magic
-November 29, 2026
-Black (back) is available for Sunday's game at Detroit, [Jason Beede of the Orlando Sentinel](https://x.com/therealBeede/status/2127154207203668282?a=gVJJRVYBqSHi9WIBk_o&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/robert-williams-injury-iffy-for-sunday-541530)
-**C** Portland Trail Blazers
-Illness
-November 29, 2026
-Williams (illness) is [questionable](https://x.com/TrailBlazersPR/status/2127150289769873864?s=20) for Sunday's game against the Pelicans.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Ja'Kobe Walter](https://www.rotowire.com/basketball/player/jakobe-walter-6261)[Good to go Sunday](https://www.rotowire.com/basketball/headlines/jakobe-walter-news-good-to-go-sunday-541529)
-**G** Toronto Raptors
-November 29, 2026
-Walter (quadriceps) is available for Sunday's game against Denver, [Josh Lewenberg of TSN.ca](https://x.com/JLew1050/status/2127149807164600781?a=w6t8qi2juoOsojC8N1Q&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
