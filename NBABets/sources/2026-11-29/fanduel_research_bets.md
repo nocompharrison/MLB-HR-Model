@@ -1,10 +1,10 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-29 16:37 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-29 17:11 ET -->
 
 
 ---
 ## SOURCE: https://www.fanduel.com/research/nba-predictions-odds-11-29-2026
 
-Title: NBA Predictions, Odds and Betting Lines - November 29 | FanDuel Research
+Title: NBA Predictions, Odds and Betting Lines - November 29
 
 URL Source: https://www.fanduel.com/research/nba-predictions-odds-11-29-2026
 
@@ -343,7 +343,7 @@ START YOUR OWN WINNING STREAK
 
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
 
-22h
+23h
 
 Subscribe to our newsletter
 
@@ -495,41 +495,41 @@ I confirm I am 21+ years of age
 
 ### Recent Stories
 
+[6 Best Bets and NFL Player Props Tonight for Raiders vs Browns Sunday Night Football](https://www.fanduel.com/research/6-best-bets-and-nfl-player-props-tonight-for-raiders-vs-browns-sunday-night-football)
+
+1h
+
+![Image 57: 6 Best Bets and NFL Player Props Tonight for Raiders vs Browns Sunday Night Football](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbf08412ddc6d7d3e31d3a40d8c2afd9829c7b65c-7245x4830.jpg%3Frect%3D0%2C451%2C7245%2C3928%26w%3D332%26h%3D180&w=330&q=100)
+
 [NFL Player Props Today: 3 Best Prop Bets for Week 12](https://www.fanduel.com/research/nfl-player-props-today-3-best-prop-bets-for-week-12)
 
-4h
+5h
 
-![Image 57: NFL Player Props Today: 3 Best Prop Bets for Week 12](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fecd651c4f084ab5329fc4ff4d1b30f897f1934aa-7949x5299.jpg%3Frect%3D537%2C0%2C6876%2C3728%26w%3D332%26h%3D180&w=330&q=100)
+![Image 58: NFL Player Props Today: 3 Best Prop Bets for Week 12](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fecd651c4f084ab5329fc4ff4d1b30f897f1934aa-7949x5299.jpg%3Frect%3D537%2C0%2C6876%2C3728%26w%3D332%26h%3D180&w=330&q=100)
 
 [Commanders vs Cardinals Prediction, NFL Odds, Picks, NFL Props and Best Bets Today](https://www.fanduel.com/research/commanders-vs-cardinals-prediction-nfl-odds-picks-nfl-props-and-best-bets-today)
 
-4h
+5h
 
-![Image 58: Commanders vs Cardinals Prediction, NFL Odds, Picks, NFL Props and Best Bets Today](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F3139ed644203b4006907c782bce0c70894c6614a-5682x3788.jpg%3Frect%3D722%2C84%2C4960%2C2689%26w%3D332%26h%3D180&w=330&q=100)
+![Image 59: Commanders vs Cardinals Prediction, NFL Odds, Picks, NFL Props and Best Bets Today](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F3139ed644203b4006907c782bce0c70894c6614a-5682x3788.jpg%3Frect%3D722%2C84%2C4960%2C2689%26w%3D332%26h%3D180&w=330&q=100)
 
 [Seahawks vs 49ers Prediction, NFL Props, Odds, Picks and 4 Best Bets Today](https://www.fanduel.com/research/seahawks-vs-49ers-prediction-nfl-props-odds-picks-and-4-best-bets-today)
 
-4h
+5h
 
-![Image 59: Seahawks vs 49ers Prediction, NFL Props, Odds, Picks and 4 Best Bets Today](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0ac8a1a38235367e34713379fce471a0daa03870-4550x3034.jpg%3Frect%3D0%2C284%2C4550%2C2467%26w%3D332%26h%3D180&w=330&q=100)
+![Image 60: Seahawks vs 49ers Prediction, NFL Props, Odds, Picks and 4 Best Bets Today](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0ac8a1a38235367e34713379fce471a0daa03870-4550x3034.jpg%3Frect%3D0%2C284%2C4550%2C2467%26w%3D332%26h%3D180&w=330&q=100)
 
 [NFL Touchdown Picks Today: 3 Best NFL TD Predictions for Week 12](https://www.fanduel.com/research/nfl-touchdown-picks-predictions-today-week-12)
 
-4h
+6h
 
-![Image 60: NFL Touchdown Picks Today: 3 Best NFL TD Predictions for Week 12](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F3a97c1b266f9ab5ec66616f08455b956d23a3b46-2553x1702.jpg%3Frect%3D95%2C0%2C2119%2C1149%26w%3D332%26h%3D180&w=330&q=100)
+![Image 61: NFL Touchdown Picks Today: 3 Best NFL TD Predictions for Week 12](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F3a97c1b266f9ab5ec66616f08455b956d23a3b46-2553x1702.jpg%3Frect%3D95%2C0%2C2119%2C1149%26w%3D332%26h%3D180&w=330&q=100)
 
 [Patriots vs Chargers Prediction, 4 Best Bets, NFL Props, Odds and NFL Picks Today](https://www.fanduel.com/research/patriots-vs-chargers-prediction-4-best-bets-nfl-props-odds-and-nfl-picks-today)
 
-5h
+6h
 
-![Image 61: Patriots vs Chargers Prediction, 4 Best Bets, NFL Props, Odds and NFL Picks Today](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbb7e9a5e2701675e52288568d9375fda7537dc7e-5342x3561.jpg%3Frect%3D0%2C333%2C5342%2C2896%26w%3D332%26h%3D180&w=330&q=100)
-
-[Falcons vs Vikings Prediction, NFL Player Props, NFL Odds and 4 Best Bets Today](https://www.fanduel.com/research/falcons-vs-vikings-prediction-nfl-player-props-nfl-odds-and-4-best-bets-today)
-
-5h
-
-![Image 62: Falcons vs Vikings Prediction, NFL Player Props, NFL Odds and 4 Best Bets Today](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff6cdb76b678f01ab4c390500379a47f5e11ad351-6024x4018.jpg%3Frect%3D0%2C19%2C6024%2C3266%26w%3D332%26h%3D180&w=330&q=100)
+![Image 62: Patriots vs Chargers Prediction, 4 Best Bets, NFL Props, Odds and NFL Picks Today](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbb7e9a5e2701675e52288568d9375fda7537dc7e-5342x3561.jpg%3Frect%3D0%2C333%2C5342%2C2896%26w%3D332%26h%3D180&w=330&q=100)
 
 Show more news
 
@@ -537,21 +537,21 @@ Show more news
 
 [View All](https://sportsbook.fanduel.com/promotions)
 
-![Image 63: Amazon Prime Video x FanDuel Account Linking ](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F11%2F25%2F2026-11-25_16-30-51_600x300.jpg&w=1920&q=100)
+![Image 63: New Customers Get $250 in Bonus Bets Guaranteed! Bet $5 each day for 5 days and earn $50 in bonus bets daily](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F11%2F17%2F2026-11-17_16-50-41_600x300.jpg&w=1920&q=100)
 
-[More Info](https://il.sportsbook.fanduel.com/promotions?promoCode=APVFDALSTAT1127)[Link Now](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
+[More Info](https://md.sportsbook.fanduel.com/promotions?promoCode=ACQB5G250BB1123)[Join Now](https://va.sportsbook.fanduel.com/login?external-referrer-next=promotions%3FpromoCode%3DACQB5G250BB1123)
 
 ![Image 64: Responsible Gaming Holiday Sweepstakes](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F11%2F25%2F2026-11-25_15-42-30_600x300.jpg&w=1920&q=100)
 
 [More Info](https://va.sportsbook.fanduel.com/promotions?promoCode=VASBKRGHSWP1231)[Check My Spend](https://account.va.sportsbook.fanduel.com/my-spend)
 
-![Image 65: Track Your Bets on Prime Video](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F10%2F23%2F2026-10-23_19-47-59_600x300.jpg&w=1920&q=100)
+![Image 65: Refer A Friend Thanksgiving Sweepstakes](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F11%2F18%2F2026-11-18_19-20-30_600x300.png&w=1920&q=100)
 
-[More Info](https://oh.sportsbook.fanduel.com/promotions?promoCode=NBAPRIMEST26)[Learn More](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
+[More Info](https://in.sportsbook.fanduel.com/promotions?promoCode=RAFTHX2026STAT)[Invite friends](https://sportsbook.fanduel.com/refer)
 
-![Image 66: Faceoff ThanksGaming Week](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F11%2F19%2F2026-11-19_14-43-43_600x300.jpg&w=1920&q=100)
+![Image 66: Track Your Bets on Prime Video](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F10%2F23%2F2026-10-23_19-47-59_600x300.jpg&w=1920&q=100)
 
-[More Info](https://il.sportsbook.fanduel.com/promotions?promoCode=FOTHANKS112326)[Play Now](https://fdfaceoff.onelink.me/Z1Od/npmg5bwt)
+[More Info](https://nj.sportsbook.fanduel.com/promotions?promoCode=NBAPRIMEST26)[Learn More](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
 
 *   ### ABOUT
 

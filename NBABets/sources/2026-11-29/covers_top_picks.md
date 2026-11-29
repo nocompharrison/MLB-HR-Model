@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/top-picks-nov-29-2026 | fetched: 2026-11-29 16:08 ET -->
+<!-- source: https://www.covers.com/nba/top-picks-nov-29-2026 | fetched: 2026-11-29 17:11 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -157,7 +157,6 @@ Read More
 ![Panthers vs. Buccaneers Prediction](https://img.covers.com/cms/covers/2b9db6ee-1096-4796-97c0-9c20fab461bc.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Panthers vs Buccaneers Prediction, Top Picks & Odds: Monday Night Football Week 12 ](https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026)
 ![Raiders vs Browns Prediction, Picks & Early Odds. Cleveland Browns quarterback Deshaun Watson. Las Vegas Raiders quarterback Fernando Mendoza NFL](https://img.covers.com/cms/covers/bd06d1fb-47d3-478a-9e5f-48197de0e2e5.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Raiders vs Browns Prediction, Picks & Early Odds: Sunday Night Football ](https://www.covers.com/nfl/raiders-vs-browns-prediction-picks-odds-early-leans-week-12-2026)
 ![Raiders vs. Browns prediction. Custom image of Fernando Mendoza and Quinshon Judkins.](https://img.covers.com/cms/covers/c51ccc4d-1eb0-4f35-8065-6eb548bf9e88.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Raiders vs Browns Prediction, Top Picks & Odds: Sunday Night Football Week 12 ](https://www.covers.com/nfl/raiders-vs-browns-prediction-picks-nov-29-2026)
-![Canucks vs Bruins Predictions Zeev Buium Vancouver Canucks James Hagens Boston Bruins](https://img.covers.com/cms/covers/eda7a649-6e1b-47b4-bda3-6e5fcf63231f.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Canucks vs Bruins Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/canucks-vs-bruins-prediction-picks-nov-29-2026)
 ###  Popular Content
 ![Best NBA Parlays & Combos](https://img.covers.com/cms/covers/cc48f27d-5c16-4f3e-a92a-b6349dc12974.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Parlays Today: Top Same-Game Parlays & Combos for Sunday, Nov. 29 ](https://www.covers.com/nba/top-parlays-combos-nov-29-2026)
 ![Best NBA player props. Custom image of Giannis Antetokounmpo, Stephon Castle, and Jamal Murray.](https://img.covers.com/cms/covers/2d0f7ec2-f13b-4de2-84aa-98a02127fe45.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Player Props Today: Picks & Predictions for Sunday, Nov. 29 ](https://www.covers.com/nba/player-props-nov-29-2026)
