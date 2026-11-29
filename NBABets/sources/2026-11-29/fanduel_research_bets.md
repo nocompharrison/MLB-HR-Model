@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-29 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-29 18:52 ET -->
 
 
 ---
@@ -731,7 +731,7 @@ START YOUR OWN WINNING STREAK
 # Cavaliers vs. Heat Prediction, Odds, Picks, Best Bets for Nov. 29
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-24h
+1d
 Link
 ![Cavaliers vs. Heat Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F23ac5c339075f64cbcf52f8eb3d6d484169c4381-4777x3062.jpg%3Frect%3D0%2C349%2C4777%2C2364%26w%3D964%26h%3D477&w=1920&q=100)
 ## Cavaliers vs. Heat Game Info
@@ -819,7 +819,7 @@ START YOUR OWN WINNING STREAK
 # Spurs vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 29
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-24h
+1d
 Link
 ![Spurs vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 29](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7d49fe4af9251f22bff3d8ad358be1937617a49b-3981x2652.jpg%3Frect%3D0%2C341%2C3981%2C1970%26w%3D964%26h%3D477&w=1920&q=100)
 ## Spurs vs. Celtics Game Info
@@ -917,7 +917,7 @@ Link
   * **Coverage:**
 
 
-The Atlanta Hawks (12-6) are underdogs (+5.5) as they try to build on a five-game win streak when they visit the New York Knicks (12-7) at 6 p.m. ET on Sunday, November 29, 2026 at Madison Square Garden. The contest airs on New York Knicks. The over/under in the matchup is set at 217.5.
+The Atlanta Hawks (12-6) visit the New York Knicks (12-7) after winning three straight road games. The Knicks are favored by 5.5 points in the matchup, which begins at 6 p.m. ET on Sunday, November 29, 2026. The over/under for the matchup is set at 217.5.
 ## Knicks vs. Hawks Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -925,32 +925,32 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
  |  
 ## Knicks vs. Hawks Prediction & Pick
 _All NBA win probability predictions and picks are according to numberFire._  
-**Prediction:** Knicks win (71.7%)
+**Prediction:**
 ## Knicks vs. Hawks Betting Trends
-  * The Knicks have compiled a 10-9-0 record against the spread this season.
-  * The Hawks have eight wins against the spread in 18 games this year.
-  * Knicks games have gone over the total six times out of 18 chances this season.
+  * The Knicks have covered the spread in a matchup 10 times this season (10-9-0).
+  * The Hawks are 8-10-0 against the spread this season.
+  * Knicks games have finished with a final combined score above the over/under six times out of 18 chances this season.
   * Hawks games this year have gone over the point total 44.4% of the time (eight out of 18 games with a set point total).
-  * New York sports a better record against the spread in home games (6-5-0) than it does in away games (4-4-0).
-  * Looking at over/unders, the Knicks hit the over more often when playing at home, as they've gone over the total four times in 11 opportunities this season (36.4%). On the road, they have hit the over two times in eight opportunities (25%).
-  * Against the spread, Atlanta has had better results away (5-5-0) than at home (3-5-0).
-  * In 2026-27, a higher percentage of the Hawks' games have finished above the over/under at home (62.5%, five of eight) compared to away (30%, three of 10).
+  * New York has covered the spread in a higher percentage of its home games than away games. It has covered six times in 11 opportunities at home, and it has covered four times in eight opportunities in away games.
+  * The Knicks have gone over the total in four of 11 home games (36.4%), compared to two of eight road games (25%).
+  * Atlanta's winning percentage against the spread at home is .375 (3-5-0). On the road, it is .500 (5-5-0).
+  * In terms of the over/under, Hawks games have finished over five of eight times at home (62.5%), and three of 10 away (30%).
 
 
 ## Knicks Leaders
   * Karl-Anthony Towns averages 21.1 points, 13.4 boards and 4.2 assists.
-  * Jalen Brunson averages 26.2 points, 3.1 boards and 6 assists, shooting 42.7% from the field and 38.5% from beyond the arc, with 2.9 made 3-pointers per contest.
-  * OG Anunoby's numbers on the season are 16.3 points, 5.4 boards and 2 assists per game, shooting 40.1% from the floor and 32.3% from downtown, with an average of 2 made 3-pointers.
-  * Josh Hart averages 7.1 points, 6.9 boards and 4.7 assists, shooting 34.4% from the floor and 26.4% from downtown, with 1.2 made treys per game.
-  * Mikal Bridges is averaging 8.8 points, 2.2 assists and 3.8 rebounds.
+  * Jalen Brunson is averaging 26.2 points, 3.1 rebounds and 6.0 assists. Defensively, he averages 0.8 steals and 0.3 blocked shots.
+  * OG Anunoby is averaging 16.3 points, 5.4 rebounds and 2.0 assists. At the other end, he averages 1.1 steals and 0.9 blocked shots.
+  * Mikal Bridges' numbers on the season are 8.8 points, 3.8 rebounds and 2.2 assists per game, shooting 43.8% from the field and 32.4% from beyond the arc, with an average of 1.2 made treys.
+  * Landry Shamet is averaging 11.4 points, 1.9 assists and 1.9 boards.
 
 
 ## Hawks Leaders
-  * Jalen Johnson's numbers on the season are 19.5 points, 9.3 rebounds and 6.7 assists per game. He is also draining 44.5% of his shots from the field.
-  * Per game, Dyson Daniels gives the Hawks 9.1 points, 7.9 rebounds and 5.8 assists. He also averages 3.1 steals (first in NBA) and 0.3 blocks.
-  * The Hawks are getting 21.2 points, 3.6 rebounds and 2.9 assists per game from Nickeil Alexander-Walker.
-  * Onyeka Okongwu averages 13.9 points, 8.2 boards and 2.3 assists. He is draining 47.8% of his shots from the field and 31% from beyond the arc, with 1.7 treys per game.
-  * Per game, Aaron Wiggins gets the Hawks 13.8 points, 3.4 boards and 2.3 assists, plus 1 steal and 0.2 blocks.
+  * Jalen Johnson's numbers on the season are 19.5 points, 9.3 boards and 6.7 assists per game. He is also sinking 44.5% of his shots from the floor.
+  * The Hawks get 9.1 points per game from Dyson Daniels, plus 7.9 boards and 5.8 assists.
+  * Nickeil Alexander-Walker averages 21.2 points, 3.6 boards and 2.9 assists. He is sinking 40.8% of his shots from the field and 34.8% from 3-point range, with 3.5 treys per contest (fourth in league).
+  * Per game, Onyeka Okongwu gets the Hawks 13.9 points, 8.2 rebounds and 2.3 assists, plus 0.9 steals and 0.8 blocks.
+  * Aaron Wiggins averages 13.8 points, 3.4 boards and 2.3 assists. He is making 45.7% of his shots from the floor and 40.7% from beyond the arc, with 2.8 treys per contest.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1005,7 +1005,7 @@ Link
   * **Coverage:** WMYD, DAZN-DET, WRDQ, and DAZN-ORL
 
 
-The Detroit Pistons (12-6) face the Orlando Magic (8-10) as 4.5-point favorites on Sunday, November 29, 2026 at 6 p.m. ET on WMYD, DAZN-DET, WRDQ, and DAZN-ORL. The point total for the matchup is 205.5.
+The Detroit Pistons (12-6) are favored by 3.5 points against the Orlando Magic (8-10) on Sunday, November 29, 2026 at 6 p.m. ET. The matchup airs on WMYD, DAZN-DET, WRDQ, and DAZN-ORL. The matchup has an over/under of 205.5.
 ## Pistons vs. Magic Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1013,32 +1013,32 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
  |  
 ## Pistons vs. Magic Prediction & Pick
 _All NBA win probability predictions and picks are according to numberFire._  
-**Prediction:** Pistons win (83.3%)
+**Prediction:**
 ## Pistons vs. Magic Betting Trends
-  * The Pistons have gone 11-7-0 against the spread this season.
-  * In the Magic's 18 games this season, they have seven wins against the spread.
-  * This season, Pistons games have hit the over eight times.
-  * Magic games this year have hit the over on eight of 18 set point totals (44.4%).
-  * At home, Detroit sports a worse record against the spread (4-3-0) compared to its ATS record in road games (7-4-0).
-  * The Pistons have gone over the total in three of seven home games (42.9%). They've done better in road games, going over the total in five of 11 matchups (45.5%).
-  * In 2026-27 against the spread, Orlando has a lower winning percentage at home (.000, 0-7-0 record) than on the road (.636, 7-4-0).
-  * Looking at the over/under, Magic games have finished over less often at home (two of seven, 28.6%) than away (six of 11, 54.5%).
+  * The Pistons have covered the spread 11 times in 18 games with a set spread.
+  * The Magic have played 18 games, with seven wins against the spread.
+  * Pistons games have finished with a final combined score above the over/under eight times this season.
+  * The Magic have eclipsed the over/under 44.4% of the time this year (eight of 18 games with a set point total).
+  * Detroit has covered the spread in a lower percentage of its home games than away games. It has covered four times in seven games at home, and it has covered seven times in 11 games on the road.
+  * The Pistons have gone over the over/under in a lower percentage of games at home (42.9%) than games on the road (45.5%).
+  * This year, Orlando is 0-7-0 at home against the spread (.000 winning percentage). Away, it is 7-4-0 ATS (.636).
+  * Magic games have gone above the over/under less often at home (two times out of seven) than away (six of 11) this year.
 
 
 ## Pistons Leaders
-  * Ausar Thompson's numbers on the season are 10.8 points, 8.5 rebounds and 5.4 assists per game, shooting 54.8% from the floor.
-  * Paul Reed averages 11.7 points, 7.3 boards and 2.1 assists.
-  * Daniss Jenkins is averaging 14.1 points, 4.6 assists and 3.7 rebounds.
-  * John Collins' numbers on the season are 11.2 points, 5.8 boards and 0.7 assists per contest, shooting 49.3% from the field and 45.6% from downtown (10th in NBA), with an average of 1.4 made treys.
-  * Kevin Huerter averages 10 points, 2.9 boards and 2.9 assists, shooting 42.9% from the floor and 30.9% from downtown, with 1.4 made treys per contest.
+  * Ausar Thompson averages 10.8 points, 8.5 rebounds and 5.4 assists, shooting 54.8% from the floor.
+  * Paul Reed's numbers on the season are 11.7 points, 7.3 boards and 2.1 assists per contest, shooting 57.4% from the field (seventh in NBA).
+  * Daniss Jenkins averages 14.1 points, 3.7 boards and 4.6 assists, shooting 43.1% from the floor and 39.6% from beyond the arc, with 2.1 made 3-pointers per contest.
+  * John Collins is averaging 11.2 points, 0.7 assists and 5.8 rebounds.
+  * Kevin Huerter averages 10.0 points, 2.9 boards and 2.9 assists, shooting 42.9% from the field and 30.9% from beyond the arc, with 1.4 made 3-pointers per game.
 
 
 ## Magic Leaders
-  * Per game, Franz Wagner gets the Magic 24.2 points, 6.8 boards and 8 assists. He also averages 1.1 steals and 0.3 blocks.
-  * The Magic are receiving 12.8 points, 8.7 rebounds and 1.6 assists per game from Wendell Carter Jr.
-  * Per game, Desmond Bane gets the Magic 18 points, 3.7 rebounds and 3.1 assists, plus 1.1 steals and 0.4 blocks.
-  * The Magic receive 15.3 points per game from Anthony Black, plus 5 boards and 5.1 assists.
-  * The Magic receive 14.7 points per game from Tristan da Silva, plus 3.6 boards and 1.6 assists.
+  * Per game, Franz Wagner gives the Magic 24.2 points, 6.8 boards and 8.0 assists. He also averages 1.1 steals and 0.3 blocks.
+  * Wendell Carter Jr.'s numbers on the season are 12.8 points, 8.7 boards and 1.6 assists per contest. He is draining 56.2% of his shots from the field and 40.4% from beyond the arc, with an average of 1.1 triples.
+  * Per game, Desmond Bane gets the Magic 18.0 points, 3.7 boards and 3.1 assists, plus 1.1 steals and 0.4 blocks.
+  * The Magic get 15.3 points per game from Anthony Black, plus 5.0 rebounds and 5.1 assists.
+  * The Magic are getting 14.7 points, 3.6 boards and 1.6 assists per game from Tristan da Silva.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1093,7 +1093,7 @@ Link
   * **Coverage:** NBCS-BA, PCK-GSW, and ClipperVision
 
 
-The Los Angeles Clippers (4-14) are 2.5-point underdogs as they try to stop a six-game losing streak when they visit the Golden State Warriors (10-9) on Sunday, November 29, 2026 at Chase Center. The matchup airs at 8:30 p.m. ET on NBCS-BA, PCK-GSW, and ClipperVision. The point total for the matchup is set at 215.5.
+The Los Angeles Clippers (4-14) are 2.5-point underdogs as they try to break a six-game losing streak when they visit the Golden State Warriors (10-9) on Sunday, November 29, 2026 at Chase Center. The matchup airs at 8:30 p.m. ET on NBCS-BA, PCK-GSW, and ClipperVision. The matchup's over/under is set at 215.5.
 ## Warriors vs. Clippers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1103,30 +1103,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Warriors win (62.2%)
 ## Warriors vs. Clippers Betting Trends
-  * The Warriors are 10-9-0 against the spread this season.
-  * The Clippers are 9-9-0 against the spread this year.
-  * Warriors games have gone over the total eight times out of 18 chances this season.
-  * Clippers games this season have gone over the total in 10 of 18 opportunities (55.6%).
-  * At home, Golden State owns a better record against the spread (7-2-0) compared to its ATS record in road games (3-7-0).
-  * The Warriors have gone over the over/under in four of nine home games (44.4%), compared to four of 10 road games (40%).
-  * Los Angeles' winning percentage against the spread at home is .556 (5-4-0). On the road, it is .444 (4-5-0).
-  * Looking at the over/under, Clippers games have finished over 55.6% of the time this year, both at home (five of nine) and away (five of nine).
+  * The Warriors have registered a 10-9-0 record against the spread this season.
+  * The Clippers have played 18 games, with nine wins against the spread.
+  * This season, eight of the Warriors' games have gone over the point total out of 18 chances.
+  * Clippers games this year have gone over the total in 10 of 18 opportunities (55.6%).
+  * Golden State sports a better record against the spread when playing at home (7-2-0) than it does in road games (3-7-0).
+  * The Warriors have exceeded the total in four of nine home games (44.4%), compared to four of 10 road games (40%).
+  * This season, Los Angeles is 5-4-0 at home against the spread (.556 winning percentage). Away, it is 4-5-0 ATS (.444).
+  * In terms of the over/under, Clippers games have finished over 55.6% of the time this season, both at home (five of nine) and on the road (five of nine).
 
 
 ## Warriors Leaders
-  * Yaxel Lendeborg's numbers on the season are 18.9 points, 7.4 boards and 3.5 assists per game, shooting 45.1% from the field and 35.1% from downtown, with an average of 1.8 made treys.
-  * Brandin Podziemski's numbers on the season are 15.8 points, 4.6 boards and 3.7 assists per contest, shooting 44.7% from the field and 37.3% from downtown, with an average of 2.6 made 3-pointers.
-  * De'Anthony Melton's numbers on the season are 9.9 points, 3.9 boards and 2.9 assists per contest, shooting 38.5% from the field and 41.3% from beyond the arc, with an average of 2.4 made treys.
-  * Charles Bassey is averaging 8.9 points, 6.1 rebounds and 0.8 assists. Defensively, he averages 0.4 steals and 0.9 blocked shots.
-  * Draymond Green is averaging 3.7 points, 4.8 rebounds and 6.3 assists.
+  * Yaxel Lendeborg's numbers on the season are 18.9 points, 7.4 rebounds and 3.5 assists per contest, shooting 45.1% from the floor and 35.1% from downtown, with an average of 1.8 made 3-pointers.
+  * Brandin Podziemski's numbers on the season are 15.8 points, 4.6 rebounds and 3.7 assists per contest, shooting 44.7% from the field and 37.3% from downtown, with an average of 2.6 made treys.
+  * De'Anthony Melton is averaging 9.9 points, 3.9 rebounds and 2.9 assists. At the other end, he averages 1.4 steals and 0.5 blocked shots.
+  * Charles Bassey is averaging 8.9 points, 6.1 rebounds and 0.8 assists. At the other end, he averages 0.4 steals and 0.9 blocked shots.
+  * Draymond Green averages 3.7 points, 4.8 rebounds and 6.3 assists, shooting 38.3% from the floor.
 
 
 ## Clippers Leaders
-  * Darius Garland averages 20.6 points, 2.2 boards and 6.6 assists. He is also draining 46.6% of his shots from the field and 36.2% from beyond the arc, with 2.6 triples per game.
-  * The Clippers get 14.6 points per game from Brook Lopez, plus 5.1 boards and 1.7 assists.
-  * Per game, Rui Hachimura gets the Clippers 14.3 points, 6.4 rebounds and 2 assists, plus 0.8 steals and 0.3 blocks.
-  * Per game, Kris Dunn gets the Clippers 7.1 points, 4.1 boards and 4.1 assists, plus 1.8 steals (eighth in NBA) and 0.5 blocks.
-  * The Clippers get 10.9 points per game from Keaton Wagler, plus 3.4 rebounds and 2.6 assists.
+  * Per game, Darius Garland provides the Clippers 20.6 points, 2.2 rebounds and 6.6 assists. He also averages 0.6 steals and 0.3 blocks.
+  * Per game, Brook Lopez provides the Clippers 14.6 points, 5.1 boards and 1.7 assists. He also averages 0.4 steals and 0.8 blocks.
+  * Rui Hachimura averages 14.3 points, 6.4 rebounds and 2.0 assists. He is draining 43.2% of his shots from the floor and 40.9% from beyond the arc, with 2.3 triples per contest.
+  * The Clippers are receiving 7.1 points, 4.1 rebounds and 4.1 assists per game from Kris Dunn.
+  * The Clippers receive 10.9 points per game from Keaton Wagler, plus 3.4 rebounds and 2.6 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
