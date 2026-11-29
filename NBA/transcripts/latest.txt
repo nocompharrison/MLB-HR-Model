@@ -1,18 +1,13 @@
-# NBA transcripts | 2026-11-28 | updated 2026-11-28 18:50 ET
+# NBA transcripts | 2026-11-29 | updated 2026-11-29 11:07 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 9 files in NBA/transcripts/2026-11-28:
-NBA/transcripts/2026-11-28/I8V_-x5Mays_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_11_28_26.txt
-NBA/transcripts/2026-11-28/NSsebz1whPY_PickDawgz_NBA_Alternate_Line_Prediction_11_28_26_The_Extendo_Clip.txt
-NBA/transcripts/2026-11-28/b-7_mpkK-hQ_Stokastic_NBA_DFS_Live_Before_Lock_Saturday_11_28_26_DraftKings_FanDuel_NBA_Line.txt
-NBA/transcripts/2026-11-28/hM30jhi_N4Y_FantasyAces_Best_NBA_Picks_Bets_for_Satuday_11_28.txt
-NBA/transcripts/2026-11-28/oBtaDeIfY6E_PickDawgz_NBA_Picks_Today_11_28_26_Best_Saturday_NBA_Bets_are_ON_DECK.txt
-NBA/transcripts/2026-11-28/quosa589fGY_PickDawgz_NBA_Picks_Saturday_11_28_26_Jay_s_NBA_Jam_Session.txt
-NBA/transcripts/2026-11-28/tMwnFdDLJpc_LockedOnNBA_GAME_NIGHT_Battle_of_SUPREMACY_IN_THE_WEST_THE_HEAT_BEAT_THE_KNICKS.txt
-NBA/transcripts/2026-11-28/wddshpLmAkQ_CallingOurShot_Saturday_s_NBA_Best_Picks_and_Predictions_for_November_28th.txt
-NBA/transcripts/2026-11-28/ztucC0Y71V0_ShipItNation_NBA_DFS_Picks_Today_Saturday_11_28_NBA_DFS_Process_DraftKings_FanDuel.txt
+# 4 files in NBA/transcripts/2026-11-29:
+NBA/transcripts/2026-11-29/Kfrulqgbloc_CallingOurShot_Sunday_s_NBA_Best_Picks_and_Predictions_for_November_29th.txt
+NBA/transcripts/2026-11-29/c3emiHFm8H4_LockedOnNBA_GAME_NIGHT_Wizards_BLOWN_OUT_FIRE_Brian_Keefe_INJURIES_Across_the_Asso.txt
+NBA/transcripts/2026-11-29/lYEfCynxi50_PickDawgz_NBA_Picks_Today_11_29_26_Best_Sunday_NBA_Bets_are_ON_DECK.txt
+NBA/transcripts/2026-11-29/oZnMHEKLHnA_PickDawgz_NBA_Alternate_Line_Prediction_11_29_26_The_Extendo_Clip.txt
 
 # this run:
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+UPCOMING ActionNetwork dcDq_0QWuYc Top NBA Sides, Totals & Player Props for Monday! | Buckets P  (not aired yet - scheduled for 11/29/26 11:00PM)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
@@ -23,11 +18,11 @@ NONE    channel DFSArmy: nothing new in the date window (or everything already s
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-11-29/c3emiHFm8H4_LockedOnNBA_GAME_NIGHT_Wizards_BLOWN_OUT_FIRE_Brian_Keefe_INJURIES_Across_the_Asso.txt  (6,220 words)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
-NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney zAjFOv7PgSM Sunday NBA Talk With Jay Money Is Money  (not aired yet - scheduled for 11/29/26 1:00PM)
+NEW     NBA/transcripts/2026-11-29/Kfrulqgbloc_CallingOurShot_Sunday_s_NBA_Best_Picks_and_Predictions_for_November_29th.txt  (2,932 words)
+NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
@@ -36,5 +31,6 @@ NONE    channel SlopRules: nothing new in the date window (or everything already
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-11-29/oZnMHEKLHnA_PickDawgz_NBA_Alternate_Line_Prediction_11_29_26_The_Extendo_Clip.txt  (1,132 words)
+NEW     NBA/transcripts/2026-11-29/lYEfCynxi50_PickDawgz_NBA_Picks_Today_11_29_26_Best_Sunday_NBA_Bets_are_ON_DECK.txt  (3,666 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
