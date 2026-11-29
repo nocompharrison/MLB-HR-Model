@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-11-29 | updated 2026-11-29 17:08 ET
+# NBA transcripts | 2026-11-29 | updated 2026-11-29 18:05 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in NBA/transcripts/2026-11-29:
 NBA/transcripts/2026-11-29/Kfrulqgbloc_CallingOurShot_Sunday_s_NBA_Best_Picks_and_Predictions_for_November_29th.txt
@@ -26,7 +26,7 @@ NONE    channel CallingOurShot: nothing new in the date window (or everything al
 UPCOMING JayMoney U7b53YG4Gqc Monday  NBA Talk With Jay Money & The Shark 11/30/26 Free NB  (not aired yet - scheduled for 11/30/26 1:00PM)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine 5d7UOulQueU Monday Night Football Picks + NBA Bets | Early Edge  (not aired yet - scheduled for 11/30/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
