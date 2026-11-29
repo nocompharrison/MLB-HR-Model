@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 17:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 18:04 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Nov. 29
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and points + assists, plus odds from top sportsbooks for Sunday's 10-game Nov. 29 NBA slate.
@@ -40,31 +40,31 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
-  * ![Tennessee Titans](https://assets.rotowire.com/images/teamlogo/football/TEN.svg?v=12)
-[Carnell Tate](https://www.rotowire.com/football/player/carnell-tate-19268)
-Stellar showing in defeat
+  * ![New York Jets](https://assets.rotowire.com/images/teamlogo/football/NYJ.svg?v=12)
+[Garrett Wilson](https://www.rotowire.com/football/player/garrett-wilson-15829)
+Six yards shy of 100 in Week 12 win
 NFL
-Tennessee Titans
-  * ![Minnesota Vikings](https://assets.rotowire.com/images/teamlogo/football/MIN.svg?v=12)
-[Justin Jefferson](https://www.rotowire.com/football/player/justin-jefferson-14509)
-Stays busy in Week 12 win
+New York Jets
+  * ![Portland Trail Blazers](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
+[Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)
+Starting in return
+NBA
+Portland Trail Blazers
+  * ![New Orleans Saints](https://assets.rotowire.com/images/teamlogo/football/NO.svg?v=12)
+[Chris Olave](https://www.rotowire.com/football/player/chris-olave-15895)
+Another 100-yard effort in loss
 NFL
-Minnesota Vikings
-  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
-[Joe Burrow](https://www.rotowire.com/football/player/joe-burrow-14442)
-Dealing with ankle soreness, per coach
+New Orleans Saints
+  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
+[Malachi Fields](https://www.rotowire.com/football/player/malachi-fields-19313)
+Career-high 140 yards, TD in win
 NFL
-Cincinnati Bengals
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Drake London](https://www.rotowire.com/football/player/drake-london-15868)
-Eclipses century mark in loss
+New York Giants
+  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
+[Cam Skattebo](https://www.rotowire.com/football/player/cam-skattebo-18514)
+Turns 14 touches into 63 yards
 NFL
-Atlanta Falcons
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Bijan Robinson](https://www.rotowire.com/football/player/bijan-robinson-16739)
-Dominates talented defense in loss
-NFL
-Atlanta Falcons
+New York Giants
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -73,6 +73,11 @@ Atlanta Falcons
 Heading to Rangers
 MLB
 Texas Rangers
+  * ![New York Yankees](https://assets.rotowire.com/images/teamlogo/baseball/100NYY.png?v=8)
+[Luis Arraez](https://www.rotowire.com/baseball/player/luis-arraez-14053)
+Agrees to three-year deal with Yankees
+MLB
+New York Yankees
   * ![Texas Rangers](https://assets.rotowire.com/images/teamlogo/baseball/100TEX.png?v=8)
 [Cedric Mullins](https://www.rotowire.com/baseball/player/cedric-mullins-14740)
 Links up with Rangers
@@ -88,14 +93,14 @@ Texas Rangers
 Removed from 40-man roster
 MLB
 Colorado Rockies
-  * ![Los Angeles Dodgers](https://assets.rotowire.com/images/teamlogo/baseball/100LAD.png?v=8)
-[Zack Kelly](https://www.rotowire.com/baseball/player/zack-kelly-18240)
-Gets minor-league deal with Dodgers
-MLB
-Los Angeles Dodgers
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Portland Trail Blazers](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
+[Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)
+Starting in return
+NBA
+Portland Trail Blazers
   * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
 [OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
 Returning Sunday
@@ -111,47 +116,47 @@ Miami Heat
 Expected to play Monday
 NBA
 Dallas Mavericks
-  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)
-Available Sunday
+  * ![Milwaukee Bucks](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Myles Turner](https://www.rotowire.com/basketball/player/myles-turner-3725)
+Ruled out Monday
 NBA
-Orlando Magic
-  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Ja'Kobe Walter](https://www.rotowire.com/basketball/player/jakobe-walter-6261)
-Good to go Sunday
-NBA
-Toronto Raptors
+Milwaukee Bucks
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
-  * ![Tennessee Titans](https://assets.rotowire.com/images/teamlogo/football/TEN.svg?v=12)
-[Carnell Tate](https://www.rotowire.com/football/player/carnell-tate-19268)
-Stellar showing in defeat
+  * ![New York Jets](https://assets.rotowire.com/images/teamlogo/football/NYJ.svg?v=12)
+[Garrett Wilson](https://www.rotowire.com/football/player/garrett-wilson-15829)
+Six yards shy of 100 in Week 12 win
 NFL
-Tennessee Titans
-  * ![Minnesota Vikings](https://assets.rotowire.com/images/teamlogo/football/MIN.svg?v=12)
-[Justin Jefferson](https://www.rotowire.com/football/player/justin-jefferson-14509)
-Stays busy in Week 12 win
+New York Jets
+  * ![New Orleans Saints](https://assets.rotowire.com/images/teamlogo/football/NO.svg?v=12)
+[Chris Olave](https://www.rotowire.com/football/player/chris-olave-15895)
+Another 100-yard effort in loss
 NFL
-Minnesota Vikings
-  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
-[Joe Burrow](https://www.rotowire.com/football/player/joe-burrow-14442)
-Dealing with ankle soreness, per coach
+New Orleans Saints
+  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
+[Malachi Fields](https://www.rotowire.com/football/player/malachi-fields-19313)
+Career-high 140 yards, TD in win
 NFL
-Cincinnati Bengals
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Drake London](https://www.rotowire.com/football/player/drake-london-15868)
-Eclipses century mark in loss
+New York Giants
+  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
+[Cam Skattebo](https://www.rotowire.com/football/player/cam-skattebo-18514)
+Turns 14 touches into 63 yards
 NFL
-Atlanta Falcons
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Bijan Robinson](https://www.rotowire.com/football/player/bijan-robinson-16739)
-Dominates talented defense in loss
+New York Giants
+  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
+[Malik Nabers](https://www.rotowire.com/football/player/malik-nabers-17704)
+Four catches in Week 12 win
 NFL
-Atlanta Falcons
+New York Giants
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Chicago BlackHawks](https://assets.rotowire.com/images/teamlogo/hockey/100CHI.png?v=5)
+[Teuvo Teravainen](https://www.rotowire.com/hockey/player/teuvo-teravainen-3980)
+In on all three goals in win
+NHL
+Chicago BlackHawks
   * ![Vancouver Canucks](https://assets.rotowire.com/images/teamlogo/hockey/100VAN.png?v=5)
 [Leevi Merilainen](https://www.rotowire.com/hockey/player/leevi-merilainen-6365)
 Defending crease Sunday
@@ -172,11 +177,6 @@ Montreal Canadiens
 Full participant Sunday
 NHL
 Montreal Canadiens
-  * ![Vancouver Canucks](https://assets.rotowire.com/images/teamlogo/hockey/100VAN.png?v=5)
-[Filip Chytil](https://www.rotowire.com/hockey/player/filip-chytil-5510)
-Set to miss next two games
-NHL
-Vancouver Canucks
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

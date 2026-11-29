@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-29 17:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-29 18:04 ET -->
 
 # NBA DFS Picks Today
 November 29, 2026
@@ -23,37 +23,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, November 29 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (20) All NBA news Atlanta Hawks (ATL @ NYK) Boston Celtics (BOS @ SAN) Cleveland Cavaliers (MIA @ CLE) Denver Nuggets (DEN @ TOR) Detroit Pistons (ORL @ DET) Golden State Warriors (LAC @ GSW) Los Angeles Clippers (LAC @ GSW) Los Angeles Lakers (LAL @ MEM) Memphis Grizzlies (LAL @ MEM) Miami Heat (MIA @ CLE) Minnesota Timberwolves (MIN @ SAC) New Orleans Pelicans (NOP @ POR) New York Knicks (ATL @ NYK) Orlando Magic (ORL @ DET) Phoenix Suns (PHX @ UTA) Portland Trail Blazers (NOP @ POR) Sacramento Kings (MIN @ SAC) San Antonio Spurs (BOS @ SAN) Toronto Raptors (DEN @ TOR) Utah Jazz (PHX @ UTA)
+New Orleans PelicansNOP @ POR - 6:00 PM ET
+**[Saddiq Bey](https://www.rotowire.com/basketball/player/saddiq-bey-5182)** _F_ _Top_ 5:41 PM ET
+#### Starting sans Williamson
+Bey is listed in the starting lineup for Sunday's game at Portland.
+Analysis
+With Zion Williamson (thigh) sidelined, Bey will enter the starting five in the front end of this back-to-back set. The 27-year-old forward has averaged 15.9 points, 5.7 rebounds and 3.1 assists in 34.9 minutes per game across seven starts this season.
+Portland Trail BlazersNOP @ POR - 6:00 PM ET
+**[Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)** _G_ _Top_ 5:37 PM ET
+#### Starting in return
+Morant will start Sunday's game against the Pelicans.
+Analysis
+After missing the last 15 games due to a left hamstring strain, Morant will rejoin the starting lineup upon his return. Scoot Henderson's minutes will take a noticeable hit, while Jayson Kent could fall out of the rotation entirely.
+Portland Trail BlazersNOP @ POR - 6:00 PM ET
+**[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)** _G_ 5:35 PM ET
+#### Back to bench
+Holiday will come off the bench during Sunday's game against the Pelicans.
+Analysis
+Holiday started Friday's game against the Warriors due to Ja Morant (hamstring) and Damian Lillard (calf) being out, but he will return to a bench role with Morant returning to the lineup. In his last five games off the bench, Holiday has averaged 17.4 points, 6.4 assists, 4.8 rebounds and 2.0 steals in 30.6 minutes per contest.
 Orlando MagicORL @ DET - 6:00 PM ET
-**[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)** _G_ _Top_ 4:40 PM ET
-#### Available Sunday
-Black (back) is available for Sunday's game at Detroit, Jason Beede of the Orlando Sentinel reports.
+**[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)** _G_ _Top_ 5:35 PM ET
+#### Not starting Sunday
+Black won't start Sunday's game against Detroit.
 Analysis
-Black was held out of Saturday's win over Washington due to back soreness, though he'll shed his questionable tag and return to action in the second leg of this back-to-back set. Over his last five games, the fourth-year guard has averaged 13.4 points, 4.6 assists, 4.0 rebounds, 1.8 steals and 1.0 blocks in 34.0 minutes per showing.
+Black will return from a one-game absence due to back soreness, though he'll come off the bench for the first time since Oct. 25. Goga Bitadze will remain in the starting five alongside Jalen Suggs, Desmond Bane, Franz Wagner and Wendell Carter.
 Portland Trail BlazersNOP @ POR - 6:00 PM ET
-**[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)** _C_ Q4:30 PM ET
-#### Iffy for Sunday
-Williams (illness) is questionable for Sunday's game against the Pelicans.
+**[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)** _C_ OUT5:10 PM ET
+#### Won't play Sunday
+Williams (illness) is out for Sunday's game against the Pelicans.
 Analysis
-Williams has been downgraded to questionable due to an illness. Donovan Clingan will handle the majority of the center minutes if Williams is unable to play, while Micah Potter and Branden Carlson would get a bump in minutes off the bench.
-Toronto RaptorsDEN @ TOR - 6:00 PM ET
-**[Ja'Kobe Walter](https://www.rotowire.com/basketball/player/jakobe-walter-6261)** _G_ _Top_ 4:28 PM ET
-#### Good to go Sunday
-Walter (quadriceps) is available for Sunday's game against Denver, Josh Lewenberg of TSN.ca reports.
-Analysis
-Walter exited Friday's win over the Nets with a right quad contusion and did not return, though he'll shed his questionable tag and suit up Sunday. Through 13 appearances in November, the third-year swingman is averaging 11.3 points, 4.1 rebounds, 2.2 assists and 0.9 steals in 32.7 minutes per contest.
-Toronto RaptorsDEN @ TOR - 6:00 PM ET
-**[Immanuel Quickley](https://www.rotowire.com/basketball/player/immanuel-quickley-5201)** _G_ _Top_ 4:26 PM ET
-#### Good to go Sunday
-Quickley (foot) is available for Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports.
-Analysis
-Quickley will shake off a questionable tag due to a sore right foot. He tallied his first triple-double of the season during Friday's 124-100 win over Brooklyn, compiling 24 points, 10 rebounds, 14 assists and one steal in 38 minutes.
-Portland Trail BlazersNOP @ POR - 6:00 PM ET
-**[Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)** _G_ _Top_ 4:23 PM ET
-#### Cleared to play Sunday
-Morant (hamstring) is available for Sunday's game against New Orleans, Marc J. Spears of ESPN.com reports.
-Analysis
-Morant will ditch his questionable tag and return from a 15-game absence due to a left hamstring strain. However, it wouldn't be shocking to see the 27-year-old point guard operate under a minutes restriction in his return to action. Through four regular-season appearances with Portland, he's averaging 15.8 points, 5.5 assists, 2.5 rebounds and 1.0 steals across 25.8 minutes per contest.
-Show 5 more (44 remaining)
+Williams will be absent for a fourth time this season, this time due to an illness. Donovan Clingan figures to see a significant role with Williams out, while Micah Potter and Branden Carlson could also get some extra run.
+Show 5 more (51 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,29 +63,26 @@ DraftKings FanDuel
 Main Slate - 4 games - 6:00 PM Nov 30 - Main Slate - 6 games - 7:00 PM (lineups pending) Main Slate - 3 games - 3:30 PM Nov 30 - Main Slate - 3 games - 8:00 PM (lineups pending) Main Slate - 2 games - 8:30 PM Nov 30 - Main Slate - 2 games - 7:30 PM (lineups pending) Showdown - MIN @ SAC - 10:00 PM Nov 30 - Showdown - NOP @ SAC - 11:00 PM (lineups pending) Showdown - BOS @ SAS - 4:00 PM Nov 30 - Showdown - DEN @ DET - 7:00 PM (lineups pending) Nov 30 - Showdown - LAL @ HOU - 7:30 PM (lineups pending) Showdown - MIN @ SAC - 9:00 PM Nov 30 - Showdown - NOP @ SAC - 10:00 PM (lineups pending) Showdown - ORL @ DET - 6:00 PM Showdown - PHX @ UTA - 5:00 PM Main Slate - 4 games - 6:00 PM Nov 30 - Main Slate - 6 games - 7:00 PM (lineups pending) All games (4) ORL @ DET - 6:00 PM ET ATL @ NYK - 6:00 PM ET DEN @ TOR - 6:00 PM ET NOP @ POR - 6:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **ORL @ DET**
-O/U 206.56:00 PM ET
-MagicExpectedAway
-_Implied_**101.5** _Spread_**+3.5**  
+6:00 PM ET
+MagicConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Wendell Carter  | $6,000  | 25.4  |  
-| PF  | Franz Wagner  | $9,400  | 40.6  |  
+| C  | Goga Bitadze  | $3,400  | 17.2  |  
+| PF  | Wendell Carter  | $6,000  | 25.4  |  
 | PG  | Jalen Suggs  | $5,700  | 25.1  |  
-| SF  | Desmond Bane  | $6,700  | 27.7  |  
-| SG  | Anthony Black  | $6,800  | 30.0  |  
-PistonsExpectedHome
-_Implied_**105.0** _Spread_**-3.5**  
+| SF  | Franz Wagner  | $9,400  | 40.6  |  
+| SG  | Desmond Bane  | $6,700  | 27.6  |  
+PistonsConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | John Collins  | $5,100  | 20.7  |  
-| PF  | Javonte Green  | $4,000  | 20.1  |  
+| PF  | Ausar Thompson  | $7,300  | 36.3  |  
 | PG  | Daniss Jenkins  | $6,900  | 35.1  |  
-| SF  | Ausar Thompson  | $7,300  | 36.3  |  
-| SG  | Kevin Huerter  | $6,000  | 25.7  |  
+| SF  | Kevin Huerter  | $6,000  | 25.7  |  
+| SG  | Javonte Green  | $4,000  | 20.1  |  
 **ATL @ NYK**
-O/U 217.56:00 PM ET
-HawksExpectedAway
-_Implied_**106.0** _Spread_**+5.5**  
+6:00 PM ET
+HawksConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,700  | 32.9  |  
@@ -93,55 +90,50 @@ _Implied_**106.0** _Spread_**+5.5**
 | PG  | Kingston Flemings  | $4,500  | 21.1  |  
 | SF  | Dyson Daniels  | $7,100  | 36.4  |  
 | SG  | Nickeil Alexander-Walker  | $7,000  | 32.4  |  
-KnicksExpectedHome
-_Implied_**111.5** _Spread_**-5.5**  
+KnicksConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Karl-Anthony Towns  | $9,800  | 51.1  |  
-| PF  | OG Anunoby  | $6,400  | 23.4  |  
-| PG  | Jalen Brunson  | $9,000  | 44.0  |  
-| SF  | Mikal Bridges  | $5,100  | 24.2  |  
-| SG  | Landry Shamet  | $5,000  | 20.9  |  
+| C  | Karl-Anthony Towns  | $9,800  | 49.0  |  
+| PF  | OG Anunoby  | $6,400  | 24.8  |  
+| PG  | Jalen Brunson  | $9,000  | 41.8  |  
+| SF  | Mikal Bridges  | $5,100  | 23.3  |  
+| SG  | Landry Shamet  | $5,000  | 21.9  |  
 **DEN @ TOR**
-O/U 224.56:00 PM ET
-NuggetsExpectedAway
-_Implied_**113.5** _Spread_**-2.5**  
+6:00 PM ET
+NuggetsConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Nikola Jokic  | $11,800  | 56.2  |  
+| C  | Nikola Jokic  | $11,800  | 56.3  |  
 | PF  | Aaron Gordon  | $5,500  | 24.4  |  
 | PG  | Jamal Murray  | $8,900  | 43.0  |  
 | SF  | Cameron Johnson  | $5,300  | 22.6  |  
-| SG  | Christian Braun  | $6,100  | 26.5  |  
-RaptorsExpectedHome
-_Implied_**111.0** _Spread_**+2.5**  
+| SG  | Christian Braun  | $6,100  | 26.6  |  
+RaptorsConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jakob Poeltl  | $5,600  | 26.2  |  
-| PF  | Scottie Barnes  | $9,100  | 48.2  |  
-| PG  | Immanuel Quickley  | $7,600  | 38.4  |  
+| PF  | Scottie Barnes  | $9,100  | 48.3  |  
+| PG  | Immanuel Quickley  | $7,600  | 38.5  |  
 | SF  | Allen Graves  | $4,900  | 23.2  |  
 | SG  | Ja'Kobe Walter  | $5,800  | 27.2  |  
 **NOP @ POR**
-O/U 229.56:00 PM ET
-PelicansExpectedAway
-_Implied_**108.5** _Spread_**+12.5**  
+6:00 PM ET
+PelicansConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Yves Missi  | $5,100  | 25.1  |  
-| PF  | Zion WilliamsonQ  | $7,500  | 36.2  |  
-| PG  | Jeremiah Fears  | $7,700  | 35.0  |  
-| SF  | Trey Murphy  | $6,800  | 29.8  |  
-| SG  | Herbert Jones  | $4,200  | 17.4  |  
-Trail BlazersExpectedHome
-_Implied_**121.0** _Spread_**-12.5**  
+| C  | Yves Missi  | $5,100  | 27.4  |  
+| PF  | Saddiq Bey  | $6,300  | 30.2  |  
+| PG  | Jeremiah Fears  | $7,700  | 35.9  |  
+| SF  | Trey Murphy  | $6,800  | 30.5  |  
+| SG  | Herbert Jones  | $4,200  | 18.9  |  
+Trail BlazersConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Donovan Clingan  | $7,400  | 38.8  |  
-| PF  | Deni Avdija  | $9,500  | 50.0  |  
-| PG  | Jrue Holiday  | $6,400  | 32.3  |  
-| SF  | Toumani Camara  | $5,600  | 25.1  |  
-| SG  | Sidy Cissoko  | $4,100  | 21.3  |  
+| C  | Donovan Clingan  | $7,400  | 40.2  |  
+| PF  | Deni Avdija  | $9,500  | 50.1  |  
+| PG  | Ja Morant  | $5,900  | 22.9  |  
+| SF  | Toumani Camara  | $5,600  | 25.0  |  
+| SG  | Sidy Cissoko  | $4,100  | 21.9  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
 Explore the top value play options by salary tier, plus use the data to build value stacks. Don't forget to take what you learn here to our [DraftKings NBA Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php) and put your top plays to the test. Data is powered by the RotoWire [NBA daily projections](https://www.rotowire.com/basketball/projections.php?type=today). 
@@ -153,16 +145,16 @@ Main slatesMain - 4 games - 6:00 PMMain - 3 games - 3:30 PMMain - 2 games - 8:30
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Scottie BarnesTOR - PG  | vs DEN  | $9,100  | 35  | 48.2  | **5.30**  |  
-| 2  |  Deni AvdijaPOR - SF  | vs NOP  | $9,500  | 34  | 50.0  | **5.27**  |  
-| 3  |  Donovan ClinganPOR - C  | vs NOP  | $7,400  | 28  | 38.8  | **5.24**  |  
-| 4  |  Luguentz DortATL - SF  | @ NYK  | $3,800  | 28  | 19.9  | **5.23**  |  
-| 5  |  Karl-Anthony TownsNYK - PF  | vs ATL  | $9,800  | 34  | 51.1  | **5.21**  |  
-| 6  |  Jalen JohnsonATL - PF  | @ NYK  | $8,800  | 35  | 45.8  | **5.20**  |  
-| 7  |  Sidy CissokoPOR - SG  | vs NOP  | $4,100  | 29  | 21.2  | **5.18**  |  
-| 8  |  Dyson DanielsATL - SG  | @ NYK  | $7,100  | 36  | 36.4  | **5.13**  |  
-| 9  |  Daniss JenkinsDET - PG  | vs ORL  | $6,900  | 36  | 35.1  | **5.09**  |  
-| 10  |  Immanuel QuickleyTOR - PG  | vs DEN  | $7,600  | 34  | 38.4  | **5.05**  |  
+| 1  |  Derik QueenNOP - PF  | @ POR  | $5,400  | 27  | 33.0  | **6.12**  |  
+| 2  |  Donovan ClinganPOR - C  | vs NOP  | $7,400  | 29  | 40.2  | **5.43**  |  
+| 3  |  Yves MissiNOP - C  | @ POR  | $5,100  | 27  | 27.4  | **5.38**  |  
+| 4  |  Sidy CissokoPOR - SG  | vs NOP  | $4,100  | 30  | 21.9  | **5.34**  |  
+| 5  |  Scottie BarnesTOR - PG  | vs DEN  | $9,100  | 35  | 48.3  | **5.31**  |  
+| 6  |  Deni AvdijaPOR - SF  | vs NOP  | $9,500  | 34  | 50.1  | **5.27**  |  
+| 7  |  Luguentz DortATL - SF  | @ NYK  | $3,800  | 28  | 19.9  | **5.23**  |  
+| 8  |  Jalen JohnsonATL - PF  | @ NYK  | $8,800  | 35  | 45.8  | **5.20**  |  
+| 9  |  Jordan PooleNOP - PG  | @ POR  | $4,800  | 25  | 24.9  | **5.19**  |  
+| 10  |  Dyson DanielsATL - SG  | @ NYK  | $7,100  | 36  | 36.4  | **5.13**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -171,7 +163,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Early · Today · 3:30 PM ET · 3 games — 63 players projected Main · Today · 6:00 PM ET · 4 games — 82 players projected Night · Today · 8:30 PM ET · 2 games — 49 players projected Main · Mon 11/30 · 7:00 PM ET · 6 games — 52 players projected Turbo · Mon 11/30 · 7:30 PM ET · 2 games — 10 players projected Night · Mon 11/30 · 8:00 PM ET · 3 games — 43 players projected Today · 4:00 PM ET · BOS@SAS single game — 21 players projected Today · 5:00 PM ET · PHX@UTA single game — 21 players projected Today · 6:00 PM ET · ORL@DET single game — 20 players projected Today · 9:00 PM ET · MIN@SAC single game — 23 players projected Mon 11/30 · 7:00 PM ET · DEN@DET single game — 21 players projected Mon 11/30 · 7:30 PM ET · LAL@HOU single game — 10 players projected Mon 11/30 · 10:00 PM ET · NOP@SAC single game — 22 players projected
+Slate Early · Today · 3:30 PM ET · 3 games — 63 players projected Main · Today · 6:00 PM ET · 4 games — 81 players projected Night · Today · 8:30 PM ET · 2 games — 49 players projected Main · Mon 11/30 · 7:00 PM ET · 6 games — 52 players projected Turbo · Mon 11/30 · 7:30 PM ET · 2 games — 10 players projected Night · Mon 11/30 · 8:00 PM ET · 3 games — 42 players projected Today · 4:00 PM ET · BOS@SAS single game — 21 players projected Today · 5:00 PM ET · PHX@UTA single game — 21 players projected Today · 6:00 PM ET · ORL@DET single game — 20 players projected Today · 9:00 PM ET · MIN@SAC single game — 23 players projected Mon 11/30 · 7:00 PM ET · DEN@DET single game — 21 players projected Mon 11/30 · 7:30 PM ET · LAL@HOU single game — 10 players projected Mon 11/30 · 10:00 PM ET · NOP@SAC single game — 21 players projected
 TeamAll ATL DEN DET NOP NYK ORL POR TOR
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -180,28 +172,28 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−15−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)WisemanJonesGreenCamaraDortJohnsonTownsAlexander-Walker
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)QueenCissokoHolidayJonesCamaraGravesWisemanShead
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** ATL@NYK, DEN@TOR, ORL@DET, NOP@POR  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  James WisemanNYK · C · ATL@NYK  | $3,200  | 1.9  | 15.5  | **29.9**  |   | +7.8  | +35  | 100  |  
-| 2  |  Herbert JonesNOP · SG/SF · NOP@POR  | $4,200  | 2.3  | 17.4  | **32.0**  |   | +3.4  | +31  | 92  |  
-| 3  |  Javonte GreenDET · PF · ORL@DET  | $4,000  | 4.3  | 20.1  | **32.5**  |   | +5.2  | +9  | 91  |  
-| 4  |  Toumani CamaraPOR · SF · NOP@POR  | $5,600  | 7.3  | 25.1  | **41.3**  |   | +3.6  | +15  | 90  |  
-| 5  |  Luguentz DortATL · SF/PF · ATL@NYK  | $3,800  | 6.3  | 19.9  | **33.8**  |   | +7.7  | +6  | 87  |  
-| 6  |  Aaron WigginsATL · PG/SF · ATL@NYK  | $5,100  | 7.3  | 22.8  | **37.8**  |   | +3.3  | +8  | 84  |  
-| 7  |  Jalen JohnsonATL · PF · ATL@NYK  | $8,800  | 16.4  | 45.8  | **61.2**  |   | +2.5  | +9  | 83  |  
-| 8  |  Karl-Anthony TownsNYK · PF/C · ATL@NYK  | $9,800  | 27.6  | 51.1  | **72.6**  |   | +7.5  | +5  | 83  |  
-| 9  |  Nickeil Alexander-WalkerATL · PG/SG · ATL@NYK  | $7,000  | 14.3  | 32.3  | **50.8**  |   | +3.9  | +6  | 82  |  
-| 10  |  Cameron JohnsonDEN · SG/SF · DEN@TOR  | $5,300  | 7.3  | 22.6  | **37.8**  |   | +2.0  | +9  | 81  |  
-| 11  |  Derik QueenNOP · PF/C · NOP@POR  | $5,400  | 5.4  | 22.6  | **37.5**  |   | +1.0  | +16  | 78  |  
-| 12  |  Jamal SheadTOR · PG/SG · DEN@TOR  | $4,700  | 3.6  | 19.1  | **32.9**  |   | +1.0  | +19  | 78  |  
-| 13  |  Mikal BridgesNYK · SF · ATL@NYK  | $5,100  | 5.3  | 24.2  | **36.8**  |   | +2.3  | +8  | 78  |  
-| 14  |  Donovan ClinganPOR · C · NOP@POR  | $7,400  | 16.1  | 38.8  | **54.6**  |   | +5.1  | +2  | 75  |  
-| 15  |  Goga BitadzeORL · C · ORL@DET  | $3,400  | 4.1  | 17.2  | **28.3**  |   | +4.9  | +1  | 74  |  
-Show all 68 players
+| 1  |  Derik QueenNOP · PF/C · NOP@POR  | $5,400  | 13.1  | 33.0  | **52.6**  |   | +16.5  | +14  | 96  |  
+| 2  |  Sidy CissokoPOR · SG · NOP@POR  | $4,100  | 2.3  | 21.9  | **34.0**  |   | +6.5  | +15  | 95  |  
+| 3  |  Jrue HolidayPOR · PG/SF · NOP@POR  | $6,400  | 12.3  | 32.3  | **49.5**  |   | +6.8  | +8  | 89  |  
+| 4  |  Herbert JonesNOP · SG/SF · NOP@POR  | $4,200  | 3.3  | 18.9  | **32.0**  |   | +3.8  | +14  | 89  |  
+| 5  |  Toumani CamaraPOR · SF · NOP@POR  | $5,600  | 7.3  | 25.0  | **41.3**  |   | +3.9  | +14  | 89  |  
+| 6  |  Allen GravesTOR · SF/PF · DEN@TOR  | $4,900  | 5.6  | 23.2  | **36.9**  |   | +4.1  | +8  | 85  |  
+| 7  |  James WisemanNYK · C · ATL@NYK  | $3,200  | 2.3  | 14.7  | **25.8**  |   | +4.3  | +7  | 84  |  
+| 8  |  Jamal SheadTOR · PG/SG · DEN@TOR  | $4,700  | 3.6  | 19.1  | **32.9**  |   | +1.4  | +15  | 84  |  
+| 9  |  Javonte GreenDET · PF · ORL@DET  | $4,000  | 4.3  | 20.1  | **32.5**  |   | +5.7  | +6  | 83  |  
+| 10  |  Mikal BridgesNYK · SF · ATL@NYK  | $5,100  | 3.8  | 23.3  | **35.5**  |   | +1.4  | +10  | 81  |  
+| 11  |  Luguentz DortATL · SF/PF · ATL@NYK  | $3,800  | 6.3  | 19.9  | **33.8**  |   | +8.2  | +3  | 79  |  
+| 12  |  Nickeil Alexander-WalkerATL · PG/SG · ATL@NYK  | $7,000  | 14.3  | 32.4  | **50.8**  |   | +4.2  | +6  | 79  |  
+| 13  |  Jalen JohnsonATL · PF · ATL@NYK  | $8,800  | 18.4  | 45.8  | **61.2**  |   | +2.7  | +6  | 76  |  
+| 14  |  Donovan ClinganPOR · C · NOP@POR  | $7,400  | 19.6  | 40.2  | **57.9**  |   | +8.6  | +1  | 74  |  
+| 15  |  Scottie BarnesTOR · PG/SF · DEN@TOR  | $9,100  | 20.7  | 48.3  | **63.2**  |   | +2.7  | +4  | 74  |  
+Show all 71 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 6:00 PM ET · 4 games slate · 2026-11-29.
 ## **NBA Injury Report**
 Stay on top of who may be out on today's NBA slate, and who could be the next man up to earn extra minutes in a player's absence. For the full list of injured players and their estimated return dates, visit our [NBA injury report](https://www.rotowire.com/basketball/injury-report.php).

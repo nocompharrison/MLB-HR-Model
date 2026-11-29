@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-29 17:08 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-11-29 18:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Anthony Davis](https://images.fantasypros.com/images/players/nba/2746/headshot/100x100.png)](https://www.fantasypros.com/nba/players/anthony-davis.php)
+F - WAS
+[» Rankings](https://www.fantasypros.com/nba/players/anthony-davis.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/anthony-davis.php)  
+[» More News](https://www.fantasypros.com/nba/news/anthony-davis.php)
+[Anthony Davis (illness) off injury report Monday](https://www.fantasypros.com/nba/news/623390/anthony-davis-illness-off-injury-report-monday.php)  
+
+Sun, Nov 29th 5:23pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Anthony Davis (illness) is off of the injury report for Monday’s matchup between the Washington Wizards and Charlotte Hornets. (Source: [NBA Injury Report on Twitter ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_15PM.pdf))
+**_Fantasy Impact:_** Davis is good to go after missing Saturday night’s contest against the Orlando Magic with an illness, boosting the Wizards starting five against the Hornets Monday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Zion Williamson](https://images.fantasypros.com/images/players/nba/4468/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zion-williamson.php)
+F - NOR
+[» Rankings](https://www.fantasypros.com/nba/players/zion-williamson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/zion-williamson.php)  
+[» More News](https://www.fantasypros.com/nba/news/zion-williamson.php)
+[Zion Williamson (thigh) ruled out Sunday](https://www.fantasypros.com/nba/news/623389/zion-williamson-thigh-ruled-out-sunday.php)  
+
+Sun, Nov 29th 5:21pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Zion Williamson (thigh) has been ruled out for Sunday’s contest between the New Orleans Pelicans and Portland Trail Blazers. (Source: [NBA Injury Report on Twitter](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_15PM.pdf))
+**_Fantasy Impact:_** Williamson will sit out the first leg of a back-to-back, with Derik Queen in line for increased minutes against the Trail Blazers Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Ja Morant](https://images.fantasypros.com/images/players/nba/4469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ja-morant.php)
 G - POR
 [» Rankings](https://www.fantasypros.com/nba/players/ja-morant.php)  
@@ -256,34 +284,6 @@ Sun, Nov 29th 1:17pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Ivica Zubac posted a double-double for the Pacers Saturday night, grabbing 16 rebounds and chipping in 14 points (5-10 FG, 4-4 FT) while also dishing out four assists in a 108-107 loss to the Bulls.
 **_Fantasy Impact:_** Zubac continues a modest stretch on both ends of the floor, scoring five or more points and grabbing 10 or more rebounds in each of his last five games. The center has offered head coach Rick Carlisle an impactful rebounding option on both ends of the floor in the Indiana starting five, averaging 10.8 points and 10.0 rebounds per game to go along with a usage rate of 18.2% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Trae Young](https://images.fantasypros.com/images/players/nba/3473/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trae-young.php)
-G - WAS
-[» Rankings](https://www.fantasypros.com/nba/players/trae-young.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/trae-young.php)  
-[» More News](https://www.fantasypros.com/nba/news/trae-young.php)
-[Trae Young flirts with double-double Saturday against Magic](https://www.fantasypros.com/nba/news/623303/trae-young-flirts-with-double-double-saturday-against-magic.php)  
-
-Sun, Nov 29th 1:10pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Trae Young flirted with a double-double for the Wizards Saturday, dishing out seven assists and scoring 19 points (6-12 FG, 4-6 3PT, 3-3 FT) while also recording one steal and grabbing three rebounds in a 116-91 loss to the Magic.
-**_Fantasy Impact:_** Young continues an impactful stretch on the offensive end of the floor, dishing out five or more assists and scoring 11 or more points in each of his last five games. The guard remains one of the more explosive options on the offensive end of the floor in the Washington starting five, averaging 17.2 points and 8.9 assists per game while carrying a usage rate of 21.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![AJ Dybantsa](https://images.fantasypros.com/images/players/nba/6502/headshot/100x100.png)](https://www.fantasypros.com/nba/players/aj-dybantsa.php)
-F - WAS
-[» Rankings](https://www.fantasypros.com/nba/players/aj-dybantsa.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/aj-dybantsa.php)  
-[» More News](https://www.fantasypros.com/nba/news/aj-dybantsa.php)
-[AJ Dybantsa fills stat sheet in Saturday's loss to Magic](https://www.fantasypros.com/nba/news/623302/aj-dybantsa-fills-stat-sheet-saturdays-loss-to-magic.php)  
-
-Sun, Nov 29th 1:05pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-AJ Dybantsa filled the stat sheet for the Wizards Saturday, dishing out three assists, recording one steal, grabbing six rebounds, blocking one shot, and scoring 16 points (5-16 FG, 2-3 3PT, 4-4 FT) in a 116-91 loss to the Magic.
-**_Fantasy Impact:_** Dybantsa continues a steady stretch on both ends of the floor, dishing out two or more assists, grabbing six or more rebounds, and scoring 16 or more points in each of his last five games. The rookie remains one of the more impactful options in the Washington starting five to this point, averaging 16.7 points and 7.1 rebounds per game while posting a usage rate of 23.7% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-11-29 17:08 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-11-29 18:04 ET -->
 
 
 ---
@@ -1098,11 +1098,11 @@ RP
 3
 ![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg)
 [Juan Soto](https://www.rotoballer.com/mlb/player/665742/Juan+Soto) NYM
-8
+7
 4
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg)
 [Aaron Judge](https://www.rotoballer.com/mlb/player/592450/Aaron+Judge) NYY
-9
+8
 5
 ![](https://upload.wikimedia.org/wikipedia/en/b/b8/Milwaukee_Brewers_logo.svg)
 [Jackson Chourio](https://www.rotoballer.com/mlb/player/694192/Jackson+Chourio) MIL
@@ -1114,15 +1114,15 @@ RP
 7
 ![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg)
 [Ronald Acuña Jr.](https://www.rotoballer.com/mlb/player/660670/Ronald+Acu%C3%B1a%20Jr.) ATL
-15
+16
 8
 ![](https://upload.wikimedia.org/wikipedia/commons/a/ac/Arizona_Diamondbacks_logo_teal.svg)
 [Corbin Carroll](https://www.rotoballer.com/mlb/player/682998/Corbin+Carroll) ARI
-16
+19
 9
 ![](https://upload.wikimedia.org/wikipedia/en/6/6d/Seattle_Mariners_logo_%28low_res%29.svg)
 [Julio Rodríguez](https://www.rotoballer.com/mlb/player/677594/Julio+Rodr%C3%ADguez) SEA
-20
+24
 10
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg)
 [Jackson Merrill](https://www.rotoballer.com/mlb/player/701538/Jackson+Merrill) SD
@@ -1136,139 +1136,139 @@ RP
   * [NHL](https://www.rotoballer.com/nba-prop-bet-picks-draftkings-king-of-the-court-11-17-26/1995742)
 
 
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Indianapolis_Colts_logo.svg) Jonathan Taylor10 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III3 min ago   
+Downgraded to Out Sunday](https://www.rotoballer.com/player-news/robert-williams-iii-downgraded-to-out-sunday/2007792)
+[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Zion Williamson9 min ago   
+Ruled Out Against Trail Blazers](https://www.rotoballer.com/player-news/zion-williamson-ruled-out-against-trail-blazers/2007787)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter16 min ago   
+Suits Up Against Denver on Sunday](https://www.rotoballer.com/player-news/jakobe-walter-suits-up-against-denver-on-sunday/2007783)
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Chris Rodriguez Jr.19 min ago   
+Gains Flex Value With Goal-Line Role](https://www.rotoballer.com/player-news/chris-rodriguez-jr-gains-flex-value-with-goal-line-role/2007781)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles21 min ago   
+Good to Go Sunday](https://www.rotoballer.com/player-news/collin-murray-boyles-good-to-go-sunday/2007779)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley27 min ago   
+Available Against Denver](https://www.rotoballer.com/player-news/immanuel-quickley-available-against-denver/2007775)
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant34 min ago   
+Cleared to Play Against Pelicans](https://www.rotoballer.com/player-news/ja-morant-cleared-to-play-against-pelicans/2007772)
+[![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate35 min ago   
+Dominates with a Large Workload in Week 12](https://www.rotoballer.com/player-news/carnell-tate-dominates-with-a-large-workload-in-week-12/2007769)
+[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black39 min ago   
+Good to Go Against Detroit](https://www.rotoballer.com/player-news/anthony-black-good-to-go-against-detroit/2007761)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Zach Charbonnet40 min ago   
+Returns to the Game on Sunday](https://www.rotoballer.com/player-news/zach-charbonnet-shoulder-back-in-game/2007752)
+[![](https://upload.wikimedia.org/wikipedia/en/1/16/Baltimore_Ravens_logo.svg) Zay Flowers46 min ago   
+Explodes for a Huge Touchdown in Week 12 Loss](https://www.rotoballer.com/player-news/zay-flowers-explodes-for-a-huge-touchdown-in-week-12-loss/2007756)
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby48 min ago   
+Cleared to Play Sunday](https://www.rotoballer.com/player-news/og-anunoby-cleared-to-play-sunday/2007750)
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart52 min ago   
+Downgraded to Out Sunday](https://www.rotoballer.com/player-news/josh-hart-downgraded-to-out-sunday/2007743)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Zach Charbonnet57 min ago   
+Questionable to Return With Shoulder Injury](https://www.rotoballer.com/player-news/zach-charbonnet-shoulder-questionable-to-return/2007735)
+[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Indianapolis_Colts_logo.svg) Jonathan Taylor1 h ago   
 Plays His Way Back Into the RB1 Mix](https://www.rotoballer.com/player-news/jonathan-taylor-plays-his-way-back-into-the-rb1-mix/2007727)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov20 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov1 h ago   
 Practices Fully Sunday](https://www.rotoballer.com/player-news/ivan-demidov-practices-fully-sunday/2007717)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow26 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow1 h ago   
 Dealing With Ankle Soreness After Week 12 Win](https://www.rotoballer.com/player-news/joe-burrow-dealing-with-ankle-issue-after-game/2007700)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Chytil30 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Chytil1 h ago   
 to Miss at Least Two Games](https://www.rotoballer.com/player-news/filip-chytil-to-miss-at-least-two-games/2007711)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) James Hagens37 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) James Hagens1 h ago   
 Bruins Activate James Hagens From Injured Reserve](https://www.rotoballer.com/player-news/bruins-activate-james-hagens-from-injured-reserve/2007709)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson41 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson1 h ago   
 Workload Keeps Him Among Fantasy's Top Backs](https://www.rotoballer.com/player-news/bijan-robinsons-workload-keeps-him-among-fantasys-top-backs/2007705)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov45 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov1 h ago   
 Dealing with Upper-Body Injury](https://www.rotoballer.com/player-news/danila-yurov-dealing-with-upper-body-injury/2007703)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Garnet Hathaway52 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Garnet Hathaway1 h ago   
 to Miss 1-3 Weeks](https://www.rotoballer.com/player-news/garnet-hathaway-to-miss-1-3-weeks/2007696)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Brenton Strange57 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Brenton Strange1 h ago   
 Ruled Out for Remainder of Game](https://www.rotoballer.com/player-news/brenton-strange-ruled-out-for-remainder-of-game/2007683)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Quinn Hughes58 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Quinn Hughes1 h ago   
 Expected to Return Next Week](https://www.rotoballer.com/player-news/quinn-hughes-expected-to-return-next-week/2007692)
-[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II2 h ago   
 Returns Against Jets](https://www.rotoballer.com/player-news/ollie-gordon-ii-back-in-game/2007672)
-[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II2 h ago   
 Questionable to Return With Knee Injury](https://www.rotoballer.com/player-news/ollie-gordon-ii-knee-questionable-to-return/2007654)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans2 h ago   
 Active Against Seahawks in Week 12](https://www.rotoballer.com/player-news/mike-evans-active-vs-seahawks/2007621)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Kansas_City_Chiefs_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Harrison Butker4 h ago   
 to be Replaced by Chiefs in Week 13](https://www.rotoballer.com/player-news/harrison-butker-to-be-replaced-thursday-justin-tucker-will-be-elevated/2007569)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington5 h ago   
 Week 13 Status Uncertain](https://www.rotoballer.com/player-news/parker-washingtons-week-13-status-uncertain/2007563)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten5 h ago   
 Could Miss Several Weeks](https://www.rotoballer.com/player-news/parker-washington-bhayshul-tuten-could-miss-several-weeks/2007555)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Christian Watson4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Christian Watson5 h ago   
 Has a Chance to Play in Week 13](https://www.rotoballer.com/player-news/theres-hope-that-christian-watson-clears-concussion-protocol-before-week-13/2007538)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy5 h ago   
 Not Guaranteed to Return Next Week](https://www.rotoballer.com/player-news/brock-purdy-not-guaranteed-to-return-next-week/2007535)
-[![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers4 h ago   
-"Signs Point" to Brock Bowers Sitting Again in Week 12](https://www.rotoballer.com/player-news/signs-point-to-him-not-playing-adam-schefter-on-brock-bowers/2007543)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold4 h ago   
-Seahawks Have No Intention of Benching Sam Darnold](https://www.rotoballer.com/player-news/seahawks-have-no-intention-of-benching-sam-darnold/2007532)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins5 h ago   
-Inactive for Week 12](https://www.rotoballer.com/player-news/tee-higgins-inactive-for-week-12/2007521)
 [![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers5 h ago   
+"Signs Point" to Brock Bowers Sitting Again in Week 12](https://www.rotoballer.com/player-news/signs-point-to-him-not-playing-adam-schefter-on-brock-bowers/2007543)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold5 h ago   
+Seahawks Have No Intention of Benching Sam Darnold](https://www.rotoballer.com/player-news/seahawks-have-no-intention-of-benching-sam-darnold/2007532)
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins6 h ago   
+Inactive for Week 12](https://www.rotoballer.com/player-news/tee-higgins-inactive-for-week-12/2007521)
+[![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers6 h ago   
 Unlikely to Play Against Browns](https://www.rotoballer.com/player-news/brock-bowers-unlikely-to-play-against-browns/2007510)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Bobby McMann6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Bobby McMann7 h ago   
 Kraken Lose Berkly Catton and Bobby McMann to Injury Saturday](https://www.rotoballer.com/player-news/kraken-lose-berkly-catton-and-bobby-mcmann-to-injury-saturday/2007480)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Anthony Duclair6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Anthony Duclair7 h ago   
 Suffers Apparent Knee Injury Against Flyers](https://www.rotoballer.com/player-news/anthony-duclair-suffers-apparent-knee-injury-against-flyers/2007453)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Roope Hintz6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Roope Hintz7 h ago   
 Hurt Versus Mammoth](https://www.rotoballer.com/player-news/roope-hintz-hurt-versus-mammoth/2007451)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mikhail Sergachev6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mikhail Sergachev7 h ago   
 Exits Early with Lower-Body Injury Saturday](https://www.rotoballer.com/player-news/mikhail-sergachev-exits-early-with-lower-body-injury-saturday/2007449)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jakob Chychrun6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jakob Chychrun7 h ago   
 Sustains Upper-Body Injury Against Blues](https://www.rotoballer.com/player-news/jakob-chychrun-sustains-upper-body-injury-against-blues/2007447)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Josh Morrissey7 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Josh Morrissey8 h ago   
 Nursing Lower-Body Injury](https://www.rotoballer.com/player-news/josh-morrissey-nursing-lower-body-injury/2007445)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov7 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov8 h ago   
 Exits Early with Injury Saturday](https://www.rotoballer.com/player-news/nikita-kucherov-exits-early-with-injury-saturday/2007443)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston7 h ago   
-Unlikely To Suit Up In Week 12](https://www.rotoballer.com/player-news/denzel-boston-considered-a-long-shot-to-play-sunday/2007436)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) NFL8 h ago   
-NFL Expected to Have More Discussions About Catch Rules](https://www.rotoballer.com/player-news/nfl-expected-to-hold-more-discussions-about-what-constitutes-a-catch-following-recent/2007378)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans8 h ago   
-Expected to Play Sunday](https://www.rotoballer.com/player-news/mike-evans-achilles-expected-to-play-vs-seahawks/2007429)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) Aaron Rodgers8 h ago   
-Has No "Clear and Obvious" Suitors](https://www.rotoballer.com/player-news/aaron-rodgers-has-no-clear-and-obvious-suitors-after-messy-steelers-split/2007387)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter9 h ago   
 Uncertain to Face Denver on Sunday](https://www.rotoballer.com/player-news/jakobe-walter-uncertain-to-face-denver-on-sunday/2007426)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk8 h ago   
-Commanders Eyeing Week 14 for Brandon Aiyuk's Debut](https://www.rotoballer.com/player-news/commanders-eyeing-week-14-vs-texans-for-brandon-aiyuk-debut/2007411)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles9 h ago   
 Questionable Against Nuggets](https://www.rotoballer.com/player-news/collin-murray-boyles-questionable-against-nuggets/2007417)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine9 h ago   
 Listed as Questionable for Sunday](https://www.rotoballer.com/player-news/zach-lavine-listed-as-questionable-for-sunday/2007415)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert10 h ago   
 Iffy for Sunday](https://www.rotoballer.com/player-news/rudy-gobert-iffy-for-sunday/2007406)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant10 h ago   
 Upgraded to Questionable Against Pelicans](https://www.rotoballer.com/player-news/ja-morant-upgraded-to-questionable-against-pelicans/2007399)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson10 h ago   
 Questionable Against Spurs](https://www.rotoballer.com/player-news/mitchell-robinson-questionable-against-spurs/2007395)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey10 h ago   
 Doubtful Against Lakers](https://www.rotoballer.com/player-news/zach-edey-doubtful-against-lakers/2007391)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby18 h ago   
 Upgraded to Questionable Against Hawks](https://www.rotoballer.com/player-news/og-anunoby-upgraded-to-questionable-against-hawks/2007349)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart18 h ago   
 Uncertain to Face Atlanta on Sunday](https://www.rotoballer.com/player-news/josh-hart-uncertain-to-face-atlanta-on-sunday/2007347)
 [![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Duncan Robinson18 h ago   
 Doubtful Against Magic](https://www.rotoballer.com/player-news/duncan-robinson-doubtful-against-magic/2007345)
-[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Washington Wizards18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Washington Wizards19 h ago   
 Wizards Fire Head Coach Brian Keefe](https://www.rotoballer.com/player-news/wizards-fire-head-coach-brian-keefe/2007343)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley19 h ago   
 Questionable Against Nuggets](https://www.rotoballer.com/player-news/immanuel-quickley-questionable-against-nuggets/2007338)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball18 h ago   
-Unavailable Sunday](https://www.rotoballer.com/player-news/lamelo-ball-unavailable-sunday/2007335)
-[![](https://upload.wikimedia.org/wikipedia/en/4/4a/Milwaukee_Bucks_logo.svg) Myles Turner18 h ago   
-Helped to Locker Room Saturday](https://www.rotoballer.com/player-news/myles-turner-helped-to-locker-room-saturday/2007331)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard20 h ago   
-Ruled Out Against Pelicans](https://www.rotoballer.com/player-news/damian-lillard-ruled-out-against-pelicans/2007291)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Cade Cunningham20 h ago   
-Sidelined Against Orlando](https://www.rotoballer.com/player-news/cade-cunningham-sidelined-against-orlando/2007289)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Dean Wade20 h ago   
-Remains Out Saturday](https://www.rotoballer.com/player-news/dean-wade-remains-out-saturday/2007285)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1b/Indiana_Pacers.svg) T.J. McConnell21 h ago   
-Back in Action Versus Chicago](https://www.rotoballer.com/player-news/t-j-mcconnell-back-in-action-versus-chicago/2007270)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1b/Indiana_Pacers.svg) Quenton Jackson21 h ago   
-Sidelined Against Chicago](https://www.rotoballer.com/player-news/quenton-jackson-sidelined-against-chicago/2007263)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith21 h ago   
-Cleared to Play Saturday](https://www.rotoballer.com/player-news/jalen-smith-cleared-to-play-saturday/2007258)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey21 h ago   
-Ruled Out Against Pacers](https://www.rotoballer.com/player-news/josh-giddey-ruled-out-against-pacers/2007255)
-[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Carson Benge22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Carson Benge23 h ago   
 Mets Sign Carson Benge to Eight-Year Extension](https://www.rotoballer.com/player-news/mets-sign-carson-benge-to-eight-year-extension/2007233)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg) Tyler Mahle23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg) Tyler Mahle1 d ago   
 Returns to Braves on Two-Year Deal](https://www.rotoballer.com/player-news/tyler-mahle-returns-to-braves-on-two-year-deal/2007228)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Pospisil23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Pospisil1 d ago   
 Ready to Return Saturday](https://www.rotoballer.com/player-news/martin-pospisil-ready-to-return-saturday/2007225)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Chicago_White_Sox.svg) Nick Martinez23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Chicago_White_Sox.svg) Nick Martinez1 d ago   
 Lands Two-Year Deal With White Sox](https://www.rotoballer.com/player-news/nick-martinez-lands-two-year-deal-with-white-sox/2007222)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nick Blankenburg23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nick Blankenburg1 d ago   
 Available Against Penguins Saturday](https://www.rotoballer.com/player-news/nick-blankenburg-available-against-penguins-saturday/2007220)
-[![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Adrian Morejon23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Adrian Morejon1 d ago   
 Blue Jays Agree to Record-Breaking Deal](https://www.rotoballer.com/player-news/adrian-morejon-blue-jays-agree-to-record-breaking-deal/2007214)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jack Roslovic23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jack Roslovic1 d ago   
 Considered a Game-Time Call Saturday](https://www.rotoballer.com/player-news/jack-roslovic-considered-a-game-time-call-saturday/2007212)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak1 d ago   
 to Miss Sunday's Action](https://www.rotoballer.com/player-news/david-pastrnak-to-miss-sundays-action/2007205)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell1 d ago   
 Unavailable Saturday](https://www.rotoballer.com/player-news/rickard-rakell-unavailable-saturday/2007199)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel1 d ago   
 Won't Play Saturday](https://www.rotoballer.com/player-news/brandon-hagel-wont-play-saturday/2007194)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas1 d ago   
 Misses Second Straight Game Saturday](https://www.rotoballer.com/player-news/martin-necas-misses-second-straight-game-saturday/2007189)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Noah Ostlund23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Noah Ostlund1 d ago   
 Out for at Least One Month](https://www.rotoballer.com/player-news/noah-ostlund-out-for-at-least-one-month/2007187)
 [![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) Jazz Chisholm Jr.1 d ago   
 Blue Jays Agree on One-Year Deal](https://www.rotoballer.com/player-news/jazz-chisholm-jr-blue-jays-agree-on-one-year-deal/2006363)
@@ -1328,6 +1328,7 @@ A Raptive Partner Site
 ---
 ## SOURCE: https://www.rotoballer.com/nba-player-prop-betting-picks-for-today-11-16-26/1995126
 
+![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=6%2C7&gpp_string=DBABzw~1YNY~BVQqAAAAAgA&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=1YNY)
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
 [](https://www.rotoballer.com/nba-player-prop-betting-picks-for-today-11-16-26/1995126)
@@ -1903,7 +1904,7 @@ DEF
 [Cam Skattebo](http://www.rotoballer.com/nfl/player/25887/Cam+Skattebo) NYG
 17
 [View All Players](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-RotoBaller-small.png)](https://www.rotoballer.com/x)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
 [![](https://cdn.rotoballer.com/2024/08/RotoBaller-fantasy-football-rankings-accuracy-mariano-top-five-small.jpg)](https://www.rotoballer.com/nfl-fantasy-football-cheat-sheet-draft-kit)
 ######  RANKINGS  Roto Points Dynasty
 C
@@ -1925,11 +1926,11 @@ RP
 3
 ![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg)
 [Juan Soto](https://www.rotoballer.com/mlb/player/665742/Juan+Soto) NYM
-8
+7
 4
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg)
 [Aaron Judge](https://www.rotoballer.com/mlb/player/592450/Aaron+Judge) NYY
-9
+8
 5
 ![](https://upload.wikimedia.org/wikipedia/en/b/b8/Milwaukee_Brewers_logo.svg)
 [Jackson Chourio](https://www.rotoballer.com/mlb/player/694192/Jackson+Chourio) MIL
@@ -1941,15 +1942,15 @@ RP
 7
 ![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg)
 [Ronald Acuña Jr.](https://www.rotoballer.com/mlb/player/660670/Ronald+Acu%C3%B1a%20Jr.) ATL
-15
+16
 8
 ![](https://upload.wikimedia.org/wikipedia/commons/a/ac/Arizona_Diamondbacks_logo_teal.svg)
 [Corbin Carroll](https://www.rotoballer.com/mlb/player/682998/Corbin+Carroll) ARI
-16
+19
 9
 ![](https://upload.wikimedia.org/wikipedia/en/6/6d/Seattle_Mariners_logo_%28low_res%29.svg)
 [Julio Rodríguez](https://www.rotoballer.com/mlb/player/677594/Julio+Rodr%C3%ADguez) SEA
-20
+24
 10
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg)
 [Jackson Merrill](https://www.rotoballer.com/mlb/player/701538/Jackson+Merrill) SD
@@ -1963,139 +1964,139 @@ RP
   * [NHL](https://www.rotoballer.com/nba-player-prop-betting-picks-for-today-11-16-26/1995126)
 
 
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Indianapolis_Colts_logo.svg) Jonathan Taylor10 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III3 min ago   
+Downgraded to Out Sunday](https://www.rotoballer.com/player-news/robert-williams-iii-downgraded-to-out-sunday/2007792)
+[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Zion Williamson9 min ago   
+Ruled Out Against Trail Blazers](https://www.rotoballer.com/player-news/zion-williamson-ruled-out-against-trail-blazers/2007787)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter16 min ago   
+Suits Up Against Denver on Sunday](https://www.rotoballer.com/player-news/jakobe-walter-suits-up-against-denver-on-sunday/2007783)
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Chris Rodriguez Jr.19 min ago   
+Gains Flex Value With Goal-Line Role](https://www.rotoballer.com/player-news/chris-rodriguez-jr-gains-flex-value-with-goal-line-role/2007781)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles21 min ago   
+Good to Go Sunday](https://www.rotoballer.com/player-news/collin-murray-boyles-good-to-go-sunday/2007779)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley27 min ago   
+Available Against Denver](https://www.rotoballer.com/player-news/immanuel-quickley-available-against-denver/2007775)
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant34 min ago   
+Cleared to Play Against Pelicans](https://www.rotoballer.com/player-news/ja-morant-cleared-to-play-against-pelicans/2007772)
+[![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate35 min ago   
+Dominates with a Large Workload in Week 12](https://www.rotoballer.com/player-news/carnell-tate-dominates-with-a-large-workload-in-week-12/2007769)
+[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black39 min ago   
+Good to Go Against Detroit](https://www.rotoballer.com/player-news/anthony-black-good-to-go-against-detroit/2007761)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Zach Charbonnet41 min ago   
+Returns to the Game on Sunday](https://www.rotoballer.com/player-news/zach-charbonnet-shoulder-back-in-game/2007752)
+[![](https://upload.wikimedia.org/wikipedia/en/1/16/Baltimore_Ravens_logo.svg) Zay Flowers46 min ago   
+Explodes for a Huge Touchdown in Week 12 Loss](https://www.rotoballer.com/player-news/zay-flowers-explodes-for-a-huge-touchdown-in-week-12-loss/2007756)
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby48 min ago   
+Cleared to Play Sunday](https://www.rotoballer.com/player-news/og-anunoby-cleared-to-play-sunday/2007750)
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart52 min ago   
+Downgraded to Out Sunday](https://www.rotoballer.com/player-news/josh-hart-downgraded-to-out-sunday/2007743)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Zach Charbonnet58 min ago   
+Questionable to Return With Shoulder Injury](https://www.rotoballer.com/player-news/zach-charbonnet-shoulder-questionable-to-return/2007735)
+[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Indianapolis_Colts_logo.svg) Jonathan Taylor1 h ago   
 Plays His Way Back Into the RB1 Mix](https://www.rotoballer.com/player-news/jonathan-taylor-plays-his-way-back-into-the-rb1-mix/2007727)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov20 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov1 h ago   
 Practices Fully Sunday](https://www.rotoballer.com/player-news/ivan-demidov-practices-fully-sunday/2007717)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow26 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow1 h ago   
 Dealing With Ankle Soreness After Week 12 Win](https://www.rotoballer.com/player-news/joe-burrow-dealing-with-ankle-issue-after-game/2007700)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Chytil30 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Chytil1 h ago   
 to Miss at Least Two Games](https://www.rotoballer.com/player-news/filip-chytil-to-miss-at-least-two-games/2007711)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) James Hagens37 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) James Hagens1 h ago   
 Bruins Activate James Hagens From Injured Reserve](https://www.rotoballer.com/player-news/bruins-activate-james-hagens-from-injured-reserve/2007709)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson41 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson1 h ago   
 Workload Keeps Him Among Fantasy's Top Backs](https://www.rotoballer.com/player-news/bijan-robinsons-workload-keeps-him-among-fantasys-top-backs/2007705)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov45 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov1 h ago   
 Dealing with Upper-Body Injury](https://www.rotoballer.com/player-news/danila-yurov-dealing-with-upper-body-injury/2007703)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Garnet Hathaway52 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Garnet Hathaway1 h ago   
 to Miss 1-3 Weeks](https://www.rotoballer.com/player-news/garnet-hathaway-to-miss-1-3-weeks/2007696)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Brenton Strange57 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Brenton Strange1 h ago   
 Ruled Out for Remainder of Game](https://www.rotoballer.com/player-news/brenton-strange-ruled-out-for-remainder-of-game/2007683)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Quinn Hughes58 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Quinn Hughes1 h ago   
 Expected to Return Next Week](https://www.rotoballer.com/player-news/quinn-hughes-expected-to-return-next-week/2007692)
-[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II2 h ago   
 Returns Against Jets](https://www.rotoballer.com/player-news/ollie-gordon-ii-back-in-game/2007672)
-[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II2 h ago   
 Questionable to Return With Knee Injury](https://www.rotoballer.com/player-news/ollie-gordon-ii-knee-questionable-to-return/2007654)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans2 h ago   
 Active Against Seahawks in Week 12](https://www.rotoballer.com/player-news/mike-evans-active-vs-seahawks/2007621)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Kansas_City_Chiefs_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Harrison Butker4 h ago   
 to be Replaced by Chiefs in Week 13](https://www.rotoballer.com/player-news/harrison-butker-to-be-replaced-thursday-justin-tucker-will-be-elevated/2007569)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington5 h ago   
 Week 13 Status Uncertain](https://www.rotoballer.com/player-news/parker-washingtons-week-13-status-uncertain/2007563)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten5 h ago   
 Could Miss Several Weeks](https://www.rotoballer.com/player-news/parker-washington-bhayshul-tuten-could-miss-several-weeks/2007555)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Christian Watson4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Christian Watson5 h ago   
 Has a Chance to Play in Week 13](https://www.rotoballer.com/player-news/theres-hope-that-christian-watson-clears-concussion-protocol-before-week-13/2007538)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy5 h ago   
 Not Guaranteed to Return Next Week](https://www.rotoballer.com/player-news/brock-purdy-not-guaranteed-to-return-next-week/2007535)
-[![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers4 h ago   
-"Signs Point" to Brock Bowers Sitting Again in Week 12](https://www.rotoballer.com/player-news/signs-point-to-him-not-playing-adam-schefter-on-brock-bowers/2007543)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold4 h ago   
-Seahawks Have No Intention of Benching Sam Darnold](https://www.rotoballer.com/player-news/seahawks-have-no-intention-of-benching-sam-darnold/2007532)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins5 h ago   
-Inactive for Week 12](https://www.rotoballer.com/player-news/tee-higgins-inactive-for-week-12/2007521)
 [![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers5 h ago   
+"Signs Point" to Brock Bowers Sitting Again in Week 12](https://www.rotoballer.com/player-news/signs-point-to-him-not-playing-adam-schefter-on-brock-bowers/2007543)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold5 h ago   
+Seahawks Have No Intention of Benching Sam Darnold](https://www.rotoballer.com/player-news/seahawks-have-no-intention-of-benching-sam-darnold/2007532)
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins6 h ago   
+Inactive for Week 12](https://www.rotoballer.com/player-news/tee-higgins-inactive-for-week-12/2007521)
+[![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers6 h ago   
 Unlikely to Play Against Browns](https://www.rotoballer.com/player-news/brock-bowers-unlikely-to-play-against-browns/2007510)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Bobby McMann6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Bobby McMann7 h ago   
 Kraken Lose Berkly Catton and Bobby McMann to Injury Saturday](https://www.rotoballer.com/player-news/kraken-lose-berkly-catton-and-bobby-mcmann-to-injury-saturday/2007480)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Anthony Duclair6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Anthony Duclair7 h ago   
 Suffers Apparent Knee Injury Against Flyers](https://www.rotoballer.com/player-news/anthony-duclair-suffers-apparent-knee-injury-against-flyers/2007453)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Roope Hintz6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Roope Hintz7 h ago   
 Hurt Versus Mammoth](https://www.rotoballer.com/player-news/roope-hintz-hurt-versus-mammoth/2007451)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mikhail Sergachev6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mikhail Sergachev7 h ago   
 Exits Early with Lower-Body Injury Saturday](https://www.rotoballer.com/player-news/mikhail-sergachev-exits-early-with-lower-body-injury-saturday/2007449)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jakob Chychrun6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jakob Chychrun7 h ago   
 Sustains Upper-Body Injury Against Blues](https://www.rotoballer.com/player-news/jakob-chychrun-sustains-upper-body-injury-against-blues/2007447)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Josh Morrissey7 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Josh Morrissey8 h ago   
 Nursing Lower-Body Injury](https://www.rotoballer.com/player-news/josh-morrissey-nursing-lower-body-injury/2007445)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov7 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov8 h ago   
 Exits Early with Injury Saturday](https://www.rotoballer.com/player-news/nikita-kucherov-exits-early-with-injury-saturday/2007443)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston7 h ago   
-Unlikely To Suit Up In Week 12](https://www.rotoballer.com/player-news/denzel-boston-considered-a-long-shot-to-play-sunday/2007436)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) NFL8 h ago   
-NFL Expected to Have More Discussions About Catch Rules](https://www.rotoballer.com/player-news/nfl-expected-to-hold-more-discussions-about-what-constitutes-a-catch-following-recent/2007378)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans8 h ago   
-Expected to Play Sunday](https://www.rotoballer.com/player-news/mike-evans-achilles-expected-to-play-vs-seahawks/2007429)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) Aaron Rodgers8 h ago   
-Has No "Clear and Obvious" Suitors](https://www.rotoballer.com/player-news/aaron-rodgers-has-no-clear-and-obvious-suitors-after-messy-steelers-split/2007387)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter9 h ago   
 Uncertain to Face Denver on Sunday](https://www.rotoballer.com/player-news/jakobe-walter-uncertain-to-face-denver-on-sunday/2007426)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk8 h ago   
-Commanders Eyeing Week 14 for Brandon Aiyuk's Debut](https://www.rotoballer.com/player-news/commanders-eyeing-week-14-vs-texans-for-brandon-aiyuk-debut/2007411)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles9 h ago   
 Questionable Against Nuggets](https://www.rotoballer.com/player-news/collin-murray-boyles-questionable-against-nuggets/2007417)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine9 h ago   
 Listed as Questionable for Sunday](https://www.rotoballer.com/player-news/zach-lavine-listed-as-questionable-for-sunday/2007415)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert10 h ago   
 Iffy for Sunday](https://www.rotoballer.com/player-news/rudy-gobert-iffy-for-sunday/2007406)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant10 h ago   
 Upgraded to Questionable Against Pelicans](https://www.rotoballer.com/player-news/ja-morant-upgraded-to-questionable-against-pelicans/2007399)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson10 h ago   
 Questionable Against Spurs](https://www.rotoballer.com/player-news/mitchell-robinson-questionable-against-spurs/2007395)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey10 h ago   
 Doubtful Against Lakers](https://www.rotoballer.com/player-news/zach-edey-doubtful-against-lakers/2007391)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby18 h ago   
 Upgraded to Questionable Against Hawks](https://www.rotoballer.com/player-news/og-anunoby-upgraded-to-questionable-against-hawks/2007349)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart18 h ago   
 Uncertain to Face Atlanta on Sunday](https://www.rotoballer.com/player-news/josh-hart-uncertain-to-face-atlanta-on-sunday/2007347)
 [![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Duncan Robinson18 h ago   
 Doubtful Against Magic](https://www.rotoballer.com/player-news/duncan-robinson-doubtful-against-magic/2007345)
-[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Washington Wizards18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Washington Wizards19 h ago   
 Wizards Fire Head Coach Brian Keefe](https://www.rotoballer.com/player-news/wizards-fire-head-coach-brian-keefe/2007343)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley19 h ago   
 Questionable Against Nuggets](https://www.rotoballer.com/player-news/immanuel-quickley-questionable-against-nuggets/2007338)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball18 h ago   
-Unavailable Sunday](https://www.rotoballer.com/player-news/lamelo-ball-unavailable-sunday/2007335)
-[![](https://upload.wikimedia.org/wikipedia/en/4/4a/Milwaukee_Bucks_logo.svg) Myles Turner18 h ago   
-Helped to Locker Room Saturday](https://www.rotoballer.com/player-news/myles-turner-helped-to-locker-room-saturday/2007331)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard20 h ago   
-Ruled Out Against Pelicans](https://www.rotoballer.com/player-news/damian-lillard-ruled-out-against-pelicans/2007291)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Cade Cunningham20 h ago   
-Sidelined Against Orlando](https://www.rotoballer.com/player-news/cade-cunningham-sidelined-against-orlando/2007289)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Dean Wade20 h ago   
-Remains Out Saturday](https://www.rotoballer.com/player-news/dean-wade-remains-out-saturday/2007285)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1b/Indiana_Pacers.svg) T.J. McConnell21 h ago   
-Back in Action Versus Chicago](https://www.rotoballer.com/player-news/t-j-mcconnell-back-in-action-versus-chicago/2007270)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1b/Indiana_Pacers.svg) Quenton Jackson21 h ago   
-Sidelined Against Chicago](https://www.rotoballer.com/player-news/quenton-jackson-sidelined-against-chicago/2007263)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith21 h ago   
-Cleared to Play Saturday](https://www.rotoballer.com/player-news/jalen-smith-cleared-to-play-saturday/2007258)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey21 h ago   
-Ruled Out Against Pacers](https://www.rotoballer.com/player-news/josh-giddey-ruled-out-against-pacers/2007255)
-[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Carson Benge22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Carson Benge23 h ago   
 Mets Sign Carson Benge to Eight-Year Extension](https://www.rotoballer.com/player-news/mets-sign-carson-benge-to-eight-year-extension/2007233)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg) Tyler Mahle23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg) Tyler Mahle1 d ago   
 Returns to Braves on Two-Year Deal](https://www.rotoballer.com/player-news/tyler-mahle-returns-to-braves-on-two-year-deal/2007228)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Pospisil23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Pospisil1 d ago   
 Ready to Return Saturday](https://www.rotoballer.com/player-news/martin-pospisil-ready-to-return-saturday/2007225)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Chicago_White_Sox.svg) Nick Martinez23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Chicago_White_Sox.svg) Nick Martinez1 d ago   
 Lands Two-Year Deal With White Sox](https://www.rotoballer.com/player-news/nick-martinez-lands-two-year-deal-with-white-sox/2007222)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nick Blankenburg23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nick Blankenburg1 d ago   
 Available Against Penguins Saturday](https://www.rotoballer.com/player-news/nick-blankenburg-available-against-penguins-saturday/2007220)
-[![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Adrian Morejon23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Adrian Morejon1 d ago   
 Blue Jays Agree to Record-Breaking Deal](https://www.rotoballer.com/player-news/adrian-morejon-blue-jays-agree-to-record-breaking-deal/2007214)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jack Roslovic23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jack Roslovic1 d ago   
 Considered a Game-Time Call Saturday](https://www.rotoballer.com/player-news/jack-roslovic-considered-a-game-time-call-saturday/2007212)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak1 d ago   
 to Miss Sunday's Action](https://www.rotoballer.com/player-news/david-pastrnak-to-miss-sundays-action/2007205)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell1 d ago   
 Unavailable Saturday](https://www.rotoballer.com/player-news/rickard-rakell-unavailable-saturday/2007199)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel1 d ago   
 Won't Play Saturday](https://www.rotoballer.com/player-news/brandon-hagel-wont-play-saturday/2007194)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas1 d ago   
 Misses Second Straight Game Saturday](https://www.rotoballer.com/player-news/martin-necas-misses-second-straight-game-saturday/2007189)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Noah Ostlund23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Noah Ostlund1 d ago   
 Out for at Least One Month](https://www.rotoballer.com/player-news/noah-ostlund-out-for-at-least-one-month/2007187)
 [![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) Jazz Chisholm Jr.1 d ago   
 Blue Jays Agree on One-Year Deal](https://www.rotoballer.com/player-news/jazz-chisholm-jr-blue-jays-agree-on-one-year-deal/2006363)
@@ -2149,6 +2150,7 @@ Information from your device can be used to personalize your ad experience.
   
 [Do not sell or share my personal information.](https://www.rotoballer.com/)
 A Raptive Partner Site
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&halo_id=060ixdaju6a659c979f9c97999666666666uokewi0e0y6i626o6i626660000000)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a659c979f9c97999666666666uokewi0e0y6i626o6i626660000000&gdpr=0)
 
 
 
@@ -2635,7 +2637,9 @@ NBA player prop bets and statistical analysis for Friday, November 13. Matchup a
 We're back for another Friday slate of NBA Cup action! There are nine games on the schedule, highlighted by an Eastern Conference showdown between the Cleveland Cavaliers and the Miami Heat.
 For today's picks, I'll include the best odds available at one of the books I use, but I'll also include the price at [Novig](https://novig.onelink.me/JHQQ/nfg364h9), which is one of our partners and absolutely one of the best sports prediction markets out there.
 As always, follow [RotoBaller on X](https://x.com/RotoBaller) and download the [RotoBaller app](https://www.rotoballer.com/app) for all your fantasy football and betting needs. Now, here are some of my favorite NBA bets and player props for Friday's NBA slate!
-_**Featured Promo:** New Novig users get a $25 purchase match (50% discount up to $25) on your first Novig deposit, and [6 free months of RotoBaller's "Big-4" Premium Pass](https://www.rotoballer.com/no) (NFL, NBA, MLB, NHL) which includes exclusive tools for Betting, Props, DFS and more!_ [CLAIM IT NOW](https://www.rotoballer.com/no)
+**_Bookmark our updated and revamped[fantasy football rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) portal for all league formats!_**   
+  
+[PPR rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860/rankings?spreadsheet=ppr) | [Half-PPR rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860/rankings?spreadsheet=half-ppr) | [Standard rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860/rankings?spreadsheet=standard) | [Rookie rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860/rankings?spreadsheet=rookie&league=Overall) | [Superflex rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860/rankings?spreadsheet=superflex&league=Overall) | [Dynasty rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860/rankings?spreadsheet=dynasty&league=Overall) | [Who To Start?](https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups) | [Injuries](https://www.rotoballer.com/nfl-injuries-report-fantasy-football-injury-updates) | [Matchup Ratings](https://www.rotoballer.com/fantasy-football-projections-matchup-ratings) | [Strength of Schedule](https://www.rotoballer.com/nfl-fantasy-football-strength-of-schedule)
 ## NBA Player Prop Bets
 We have a bit of a theme today (not planned, I promise) with a lot of big men popping in great rebounding spots!
 **[Karl-Anthony Towns](https://www.rotoballer.com/nba/player/20001431/Karl-Anthony+Towns) OVER 33.5 Points + Rebounds (-122 Novig)**
@@ -2729,7 +2733,7 @@ DEF
 [Cam Skattebo](http://www.rotoballer.com/nfl/player/25887/Cam+Skattebo) NYG
 17
 [View All Players](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-RotoBaller-small.png)](https://www.rotoballer.com/x)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/09/Fantasy-Genius-RotoBaller-small.png)](https://www.rotoballer.com/genius)
 [![](https://cdn.rotoballer.com/2024/08/RotoBaller-fantasy-football-rankings-accuracy-mariano-top-five-small.jpg)](https://www.rotoballer.com/nfl-fantasy-football-cheat-sheet-draft-kit)
 ######  RANKINGS  Roto Points Dynasty
 C
@@ -2751,11 +2755,11 @@ RP
 3
 ![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg)
 [Juan Soto](https://www.rotoballer.com/mlb/player/665742/Juan+Soto) NYM
-8
+7
 4
 ![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg)
 [Aaron Judge](https://www.rotoballer.com/mlb/player/592450/Aaron+Judge) NYY
-9
+8
 5
 ![](https://upload.wikimedia.org/wikipedia/en/b/b8/Milwaukee_Brewers_logo.svg)
 [Jackson Chourio](https://www.rotoballer.com/mlb/player/694192/Jackson+Chourio) MIL
@@ -2767,15 +2771,15 @@ RP
 7
 ![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg)
 [Ronald Acuña Jr.](https://www.rotoballer.com/mlb/player/660670/Ronald+Acu%C3%B1a%20Jr.) ATL
-15
+16
 8
 ![](https://upload.wikimedia.org/wikipedia/commons/a/ac/Arizona_Diamondbacks_logo_teal.svg)
 [Corbin Carroll](https://www.rotoballer.com/mlb/player/682998/Corbin+Carroll) ARI
-16
+19
 9
 ![](https://upload.wikimedia.org/wikipedia/en/6/6d/Seattle_Mariners_logo_%28low_res%29.svg)
 [Julio Rodríguez](https://www.rotoballer.com/mlb/player/677594/Julio+Rodr%C3%ADguez) SEA
-20
+24
 10
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg)
 [Jackson Merrill](https://www.rotoballer.com/mlb/player/701538/Jackson+Merrill) SD
@@ -2789,139 +2793,139 @@ RP
   * [NHL](https://www.rotoballer.com/nba-player-prop-bet-picks-for-today-11-13-26/1992344)
 
 
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Indianapolis_Colts_logo.svg) Jonathan Taylor10 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III3 min ago   
+Downgraded to Out Sunday](https://www.rotoballer.com/player-news/robert-williams-iii-downgraded-to-out-sunday/2007792)
+[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Zion Williamson9 min ago   
+Ruled Out Against Trail Blazers](https://www.rotoballer.com/player-news/zion-williamson-ruled-out-against-trail-blazers/2007787)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter16 min ago   
+Suits Up Against Denver on Sunday](https://www.rotoballer.com/player-news/jakobe-walter-suits-up-against-denver-on-sunday/2007783)
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Chris Rodriguez Jr.19 min ago   
+Gains Flex Value With Goal-Line Role](https://www.rotoballer.com/player-news/chris-rodriguez-jr-gains-flex-value-with-goal-line-role/2007781)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles21 min ago   
+Good to Go Sunday](https://www.rotoballer.com/player-news/collin-murray-boyles-good-to-go-sunday/2007779)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley27 min ago   
+Available Against Denver](https://www.rotoballer.com/player-news/immanuel-quickley-available-against-denver/2007775)
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant34 min ago   
+Cleared to Play Against Pelicans](https://www.rotoballer.com/player-news/ja-morant-cleared-to-play-against-pelicans/2007772)
+[![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate35 min ago   
+Dominates with a Large Workload in Week 12](https://www.rotoballer.com/player-news/carnell-tate-dominates-with-a-large-workload-in-week-12/2007769)
+[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Anthony Black39 min ago   
+Good to Go Against Detroit](https://www.rotoballer.com/player-news/anthony-black-good-to-go-against-detroit/2007761)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Zach Charbonnet41 min ago   
+Returns to the Game on Sunday](https://www.rotoballer.com/player-news/zach-charbonnet-shoulder-back-in-game/2007752)
+[![](https://upload.wikimedia.org/wikipedia/en/1/16/Baltimore_Ravens_logo.svg) Zay Flowers46 min ago   
+Explodes for a Huge Touchdown in Week 12 Loss](https://www.rotoballer.com/player-news/zay-flowers-explodes-for-a-huge-touchdown-in-week-12-loss/2007756)
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby48 min ago   
+Cleared to Play Sunday](https://www.rotoballer.com/player-news/og-anunoby-cleared-to-play-sunday/2007750)
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart52 min ago   
+Downgraded to Out Sunday](https://www.rotoballer.com/player-news/josh-hart-downgraded-to-out-sunday/2007743)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Zach Charbonnet58 min ago   
+Questionable to Return With Shoulder Injury](https://www.rotoballer.com/player-news/zach-charbonnet-shoulder-questionable-to-return/2007735)
+[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Indianapolis_Colts_logo.svg) Jonathan Taylor1 h ago   
 Plays His Way Back Into the RB1 Mix](https://www.rotoballer.com/player-news/jonathan-taylor-plays-his-way-back-into-the-rb1-mix/2007727)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov20 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov1 h ago   
 Practices Fully Sunday](https://www.rotoballer.com/player-news/ivan-demidov-practices-fully-sunday/2007717)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow26 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow1 h ago   
 Dealing With Ankle Soreness After Week 12 Win](https://www.rotoballer.com/player-news/joe-burrow-dealing-with-ankle-issue-after-game/2007700)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Chytil30 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Filip Chytil1 h ago   
 to Miss at Least Two Games](https://www.rotoballer.com/player-news/filip-chytil-to-miss-at-least-two-games/2007711)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) James Hagens37 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) James Hagens1 h ago   
 Bruins Activate James Hagens From Injured Reserve](https://www.rotoballer.com/player-news/bruins-activate-james-hagens-from-injured-reserve/2007709)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson41 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson1 h ago   
 Workload Keeps Him Among Fantasy's Top Backs](https://www.rotoballer.com/player-news/bijan-robinsons-workload-keeps-him-among-fantasys-top-backs/2007705)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov45 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov1 h ago   
 Dealing with Upper-Body Injury](https://www.rotoballer.com/player-news/danila-yurov-dealing-with-upper-body-injury/2007703)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Garnet Hathaway52 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Garnet Hathaway1 h ago   
 to Miss 1-3 Weeks](https://www.rotoballer.com/player-news/garnet-hathaway-to-miss-1-3-weeks/2007696)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Brenton Strange57 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Brenton Strange1 h ago   
 Ruled Out for Remainder of Game](https://www.rotoballer.com/player-news/brenton-strange-ruled-out-for-remainder-of-game/2007683)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Quinn Hughes58 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Quinn Hughes1 h ago   
 Expected to Return Next Week](https://www.rotoballer.com/player-news/quinn-hughes-expected-to-return-next-week/2007692)
-[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II2 h ago   
 Returns Against Jets](https://www.rotoballer.com/player-news/ollie-gordon-ii-back-in-game/2007672)
-[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II2 h ago   
 Questionable to Return With Knee Injury](https://www.rotoballer.com/player-news/ollie-gordon-ii-knee-questionable-to-return/2007654)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans2 h ago   
 Active Against Seahawks in Week 12](https://www.rotoballer.com/player-news/mike-evans-active-vs-seahawks/2007621)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Kansas_City_Chiefs_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Harrison Butker4 h ago   
 to be Replaced by Chiefs in Week 13](https://www.rotoballer.com/player-news/harrison-butker-to-be-replaced-thursday-justin-tucker-will-be-elevated/2007569)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington5 h ago   
 Week 13 Status Uncertain](https://www.rotoballer.com/player-news/parker-washingtons-week-13-status-uncertain/2007563)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten5 h ago   
 Could Miss Several Weeks](https://www.rotoballer.com/player-news/parker-washington-bhayshul-tuten-could-miss-several-weeks/2007555)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Christian Watson4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Christian Watson5 h ago   
 Has a Chance to Play in Week 13](https://www.rotoballer.com/player-news/theres-hope-that-christian-watson-clears-concussion-protocol-before-week-13/2007538)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy5 h ago   
 Not Guaranteed to Return Next Week](https://www.rotoballer.com/player-news/brock-purdy-not-guaranteed-to-return-next-week/2007535)
-[![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers4 h ago   
-"Signs Point" to Brock Bowers Sitting Again in Week 12](https://www.rotoballer.com/player-news/signs-point-to-him-not-playing-adam-schefter-on-brock-bowers/2007543)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold4 h ago   
-Seahawks Have No Intention of Benching Sam Darnold](https://www.rotoballer.com/player-news/seahawks-have-no-intention-of-benching-sam-darnold/2007532)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins5 h ago   
-Inactive for Week 12](https://www.rotoballer.com/player-news/tee-higgins-inactive-for-week-12/2007521)
 [![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers5 h ago   
+"Signs Point" to Brock Bowers Sitting Again in Week 12](https://www.rotoballer.com/player-news/signs-point-to-him-not-playing-adam-schefter-on-brock-bowers/2007543)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold5 h ago   
+Seahawks Have No Intention of Benching Sam Darnold](https://www.rotoballer.com/player-news/seahawks-have-no-intention-of-benching-sam-darnold/2007532)
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins6 h ago   
+Inactive for Week 12](https://www.rotoballer.com/player-news/tee-higgins-inactive-for-week-12/2007521)
+[![](https://upload.wikimedia.org/wikipedia/en/4/48/Las_Vegas_Raiders_logo.svg) Brock Bowers6 h ago   
 Unlikely to Play Against Browns](https://www.rotoballer.com/player-news/brock-bowers-unlikely-to-play-against-browns/2007510)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Bobby McMann6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Bobby McMann7 h ago   
 Kraken Lose Berkly Catton and Bobby McMann to Injury Saturday](https://www.rotoballer.com/player-news/kraken-lose-berkly-catton-and-bobby-mcmann-to-injury-saturday/2007480)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Anthony Duclair6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Anthony Duclair7 h ago   
 Suffers Apparent Knee Injury Against Flyers](https://www.rotoballer.com/player-news/anthony-duclair-suffers-apparent-knee-injury-against-flyers/2007453)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Roope Hintz6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Roope Hintz7 h ago   
 Hurt Versus Mammoth](https://www.rotoballer.com/player-news/roope-hintz-hurt-versus-mammoth/2007451)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mikhail Sergachev6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mikhail Sergachev7 h ago   
 Exits Early with Lower-Body Injury Saturday](https://www.rotoballer.com/player-news/mikhail-sergachev-exits-early-with-lower-body-injury-saturday/2007449)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jakob Chychrun6 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jakob Chychrun7 h ago   
 Sustains Upper-Body Injury Against Blues](https://www.rotoballer.com/player-news/jakob-chychrun-sustains-upper-body-injury-against-blues/2007447)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Josh Morrissey7 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Josh Morrissey8 h ago   
 Nursing Lower-Body Injury](https://www.rotoballer.com/player-news/josh-morrissey-nursing-lower-body-injury/2007445)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov7 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov8 h ago   
 Exits Early with Injury Saturday](https://www.rotoballer.com/player-news/nikita-kucherov-exits-early-with-injury-saturday/2007443)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston7 h ago   
-Unlikely To Suit Up In Week 12](https://www.rotoballer.com/player-news/denzel-boston-considered-a-long-shot-to-play-sunday/2007436)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) NFL8 h ago   
-NFL Expected to Have More Discussions About Catch Rules](https://www.rotoballer.com/player-news/nfl-expected-to-hold-more-discussions-about-what-constitutes-a-catch-following-recent/2007378)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans8 h ago   
-Expected to Play Sunday](https://www.rotoballer.com/player-news/mike-evans-achilles-expected-to-play-vs-seahawks/2007429)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nfl/nfl.png) Aaron Rodgers8 h ago   
-Has No "Clear and Obvious" Suitors](https://www.rotoballer.com/player-news/aaron-rodgers-has-no-clear-and-obvious-suitors-after-messy-steelers-split/2007387)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Ja'Kobe Walter9 h ago   
 Uncertain to Face Denver on Sunday](https://www.rotoballer.com/player-news/jakobe-walter-uncertain-to-face-denver-on-sunday/2007426)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk8 h ago   
-Commanders Eyeing Week 14 for Brandon Aiyuk's Debut](https://www.rotoballer.com/player-news/commanders-eyeing-week-14-vs-texans-for-brandon-aiyuk-debut/2007411)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Collin Murray-Boyles9 h ago   
 Questionable Against Nuggets](https://www.rotoballer.com/player-news/collin-murray-boyles-questionable-against-nuggets/2007417)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine9 h ago   
 Listed as Questionable for Sunday](https://www.rotoballer.com/player-news/zach-lavine-listed-as-questionable-for-sunday/2007415)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert10 h ago   
 Iffy for Sunday](https://www.rotoballer.com/player-news/rudy-gobert-iffy-for-sunday/2007406)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant10 h ago   
 Upgraded to Questionable Against Pelicans](https://www.rotoballer.com/player-news/ja-morant-upgraded-to-questionable-against-pelicans/2007399)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson10 h ago   
 Questionable Against Spurs](https://www.rotoballer.com/player-news/mitchell-robinson-questionable-against-spurs/2007395)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey10 h ago   
 Doubtful Against Lakers](https://www.rotoballer.com/player-news/zach-edey-doubtful-against-lakers/2007391)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby18 h ago   
 Upgraded to Questionable Against Hawks](https://www.rotoballer.com/player-news/og-anunoby-upgraded-to-questionable-against-hawks/2007349)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Josh Hart18 h ago   
 Uncertain to Face Atlanta on Sunday](https://www.rotoballer.com/player-news/josh-hart-uncertain-to-face-atlanta-on-sunday/2007347)
 [![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Duncan Robinson18 h ago   
 Doubtful Against Magic](https://www.rotoballer.com/player-news/duncan-robinson-doubtful-against-magic/2007345)
-[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Washington Wizards18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Washington Wizards19 h ago   
 Wizards Fire Head Coach Brian Keefe](https://www.rotoballer.com/player-news/wizards-fire-head-coach-brian-keefe/2007343)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Immanuel Quickley19 h ago   
 Questionable Against Nuggets](https://www.rotoballer.com/player-news/immanuel-quickley-questionable-against-nuggets/2007338)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball18 h ago   
-Unavailable Sunday](https://www.rotoballer.com/player-news/lamelo-ball-unavailable-sunday/2007335)
-[![](https://upload.wikimedia.org/wikipedia/en/4/4a/Milwaukee_Bucks_logo.svg) Myles Turner18 h ago   
-Helped to Locker Room Saturday](https://www.rotoballer.com/player-news/myles-turner-helped-to-locker-room-saturday/2007331)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard20 h ago   
-Ruled Out Against Pelicans](https://www.rotoballer.com/player-news/damian-lillard-ruled-out-against-pelicans/2007291)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Cade Cunningham20 h ago   
-Sidelined Against Orlando](https://www.rotoballer.com/player-news/cade-cunningham-sidelined-against-orlando/2007289)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Dean Wade20 h ago   
-Remains Out Saturday](https://www.rotoballer.com/player-news/dean-wade-remains-out-saturday/2007285)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1b/Indiana_Pacers.svg) T.J. McConnell21 h ago   
-Back in Action Versus Chicago](https://www.rotoballer.com/player-news/t-j-mcconnell-back-in-action-versus-chicago/2007270)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1b/Indiana_Pacers.svg) Quenton Jackson21 h ago   
-Sidelined Against Chicago](https://www.rotoballer.com/player-news/quenton-jackson-sidelined-against-chicago/2007263)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Jalen Smith21 h ago   
-Cleared to Play Saturday](https://www.rotoballer.com/player-news/jalen-smith-cleared-to-play-saturday/2007258)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey21 h ago   
-Ruled Out Against Pacers](https://www.rotoballer.com/player-news/josh-giddey-ruled-out-against-pacers/2007255)
-[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Carson Benge22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Carson Benge23 h ago   
 Mets Sign Carson Benge to Eight-Year Extension](https://www.rotoballer.com/player-news/mets-sign-carson-benge-to-eight-year-extension/2007233)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg) Tyler Mahle23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f2/Atlanta_Braves.svg) Tyler Mahle1 d ago   
 Returns to Braves on Two-Year Deal](https://www.rotoballer.com/player-news/tyler-mahle-returns-to-braves-on-two-year-deal/2007228)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Pospisil23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Pospisil1 d ago   
 Ready to Return Saturday](https://www.rotoballer.com/player-news/martin-pospisil-ready-to-return-saturday/2007225)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Chicago_White_Sox.svg) Nick Martinez23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Chicago_White_Sox.svg) Nick Martinez1 d ago   
 Lands Two-Year Deal With White Sox](https://www.rotoballer.com/player-news/nick-martinez-lands-two-year-deal-with-white-sox/2007222)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nick Blankenburg23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nick Blankenburg1 d ago   
 Available Against Penguins Saturday](https://www.rotoballer.com/player-news/nick-blankenburg-available-against-penguins-saturday/2007220)
-[![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Adrian Morejon23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Adrian Morejon1 d ago   
 Blue Jays Agree to Record-Breaking Deal](https://www.rotoballer.com/player-news/adrian-morejon-blue-jays-agree-to-record-breaking-deal/2007214)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jack Roslovic23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jack Roslovic1 d ago   
 Considered a Game-Time Call Saturday](https://www.rotoballer.com/player-news/jack-roslovic-considered-a-game-time-call-saturday/2007212)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak1 d ago   
 to Miss Sunday's Action](https://www.rotoballer.com/player-news/david-pastrnak-to-miss-sundays-action/2007205)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell1 d ago   
 Unavailable Saturday](https://www.rotoballer.com/player-news/rickard-rakell-unavailable-saturday/2007199)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel1 d ago   
 Won't Play Saturday](https://www.rotoballer.com/player-news/brandon-hagel-wont-play-saturday/2007194)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas1 d ago   
 Misses Second Straight Game Saturday](https://www.rotoballer.com/player-news/martin-necas-misses-second-straight-game-saturday/2007189)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Noah Ostlund23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Noah Ostlund1 d ago   
 Out for at Least One Month](https://www.rotoballer.com/player-news/noah-ostlund-out-for-at-least-one-month/2007187)
 [![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) Jazz Chisholm Jr.1 d ago   
 Blue Jays Agree on One-Year Deal](https://www.rotoballer.com/player-news/jazz-chisholm-jr-blue-jays-agree-on-one-year-deal/2006363)
