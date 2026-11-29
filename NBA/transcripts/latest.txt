@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-11-29 | updated 2026-11-29 16:06 ET
+# NBA transcripts | 2026-11-29 | updated 2026-11-29 16:35 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in NBA/transcripts/2026-11-29:
 NBA/transcripts/2026-11-29/Kfrulqgbloc_CallingOurShot_Sunday_s_NBA_Best_Picks_and_Predictions_for_November_29th.txt
@@ -32,5 +32,5 @@ NONE    channel SlopRules: nothing new in the date window (or everything already
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-11-29/ZnENJjrGyGI_PickDawgz_NBA_Picks_Sunday_11_29_26_Jay_s_NBA_Jam_Session.txt  (2,552 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
