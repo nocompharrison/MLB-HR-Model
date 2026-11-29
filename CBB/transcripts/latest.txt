@@ -1,34 +1,30 @@
-# CBB transcripts | 2026-11-28 | updated 2026-11-28 17:02 ET
+# CBB transcripts | 2026-11-29 | updated 2026-11-29 11:19 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 15 files in CBB/transcripts/2026-11-28:
-CBB/transcripts/2026-11-28/-Jxsj5UaiD0_FieldOf68_EXCLUSIVE_Seth_Trimble_on_Louisville_s_win_over_Tennessee_and_Players.txt
-CBB/transcripts/2026-11-28/0KllHXRLS2A_FieldOf68_St_John_s_BOUNCES_BACK_after_quick_turnaround_in_Vegas_This_is_STILL_a.txt
-CBB/transcripts/2026-11-28/1Ew936-RV0s_FieldOf68_Kansas_HANDLES_Villanova_When_fully_healthy_this_is_a_LEGIT_title_cont.txt
-CBB/transcripts/2026-11-28/41J31D0EmhY_FieldOf68_WHAT_JUST_HAPPENED_Kentucky_STUNNED_in_OT_after_MAJOR_GAFFES_AFTER_DA.txt
-CBB/transcripts/2026-11-28/4uJFOJpaNL0_PickDawgz_College_Basketball_Picks_Predictions_Today_11_28_26_Ron_s_Bank_Shot_Br.txt
-CBB/transcripts/2026-11-28/6lu1X71mL5U_FieldOf68_This_is_the_beginning_of_the_end_for_Mark_Pope_Kentucky_s_MELTDOWN_ag.txt
-CBB/transcripts/2026-11-28/A-GmzVxAXik_TCE_College_Basketball_Picks_For_November_28th_NCAA_Basketball_Banter_Best.txt
-CBB/transcripts/2026-11-28/B59K_jnIS-I_FieldOf68_Memphis_isn_t_a_fluke_they_re_just_GOOD_Penny_s_BIG_turnaround_is_WOR.txt
-CBB/transcripts/2026-11-28/CC1OhCB8J3M_TCE_College_Basketball_Best_Bets_For_November_28th_Spread_Moneyline_Bettin.txt
-CBB/transcripts/2026-11-28/IhmWErmOGCs_PickDawgz_College_Basketball_Picks_for_Today_11_28_26_Saturday_Best_College_Bask.txt
-CBB/transcripts/2026-11-28/LOHZaf7G_Hk_FieldOf68_Does_Mark_Pope_even_survive_the_SEASON_That_was_coaching_MALPRACTICE.txt
-CBB/transcripts/2026-11-28/O_VOvVZvRak_FieldOf68_Louisville_is_headed_to_the_Players_Era_TITLE_WHAT_A_WEEK_for_Pat_Kels.txt
-CBB/transcripts/2026-11-28/PLeegcudoR8_TCE_College_Basketball_PICKS_ONLY_Saturday_November_28th_TCE_Trims.txt
-CBB/transcripts/2026-11-28/VglZdulVYdM_FieldOf68_KENTUCKY_STUNNED_IN_OT_What_went_wrong_in_Lexington_Plus_Feast_Week_RE.txt
-CBB/transcripts/2026-11-28/iiibGm0hQlA_FieldOf68_GOODMAN_Will_Mark_Pope_SURVIVE_the_Season_Potential_Candidates_to_Repl.txt
+# 6 files in CBB/transcripts/2026-11-29:
+CBB/transcripts/2026-11-29/15ScmB_rNTE_TCE_College_Basketball_Picks_For_November_29th_NCAA_Basketball_Banter_Best.txt
+CBB/transcripts/2026-11-29/WREsBOiNXuM_PickDawgz_College_Basketball_Picks_for_Today_11_29_26_Sunday_Best_College_Basket.txt
+CBB/transcripts/2026-11-29/ZmkRkBJ5-J0_TCE_College_Basketball_Best_Bets_For_November_29th_Spread_Moneyline_Bettin.txt
+CBB/transcripts/2026-11-29/sI7WKK1TIJo_FieldOf68_LOUISVILLE_WINS_THE_PLAYERS_ERA_Are_the_Cardinals_this_year_s_Michigan.txt
+CBB/transcripts/2026-11-29/sivXgA9rsdA_TCE_College_Basketball_PICKS_ONLY_Sunday_November_29th_TCE_Trims.txt
+CBB/transcripts/2026-11-29/xITsBjV6a-o_FieldOf68_GOODMAN_FRIENDS_Matt_Jones_on_what_s_gone_SO_wrong_for_Mark_Pope_and_K.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-11-28
 
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
 NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
-NONE    channel FieldOf68: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-11-29/xITsBjV6a-o_FieldOf68_GOODMAN_FRIENDS_Matt_Jones_on_what_s_gone_SO_wrong_for_Mark_Pope_and_K.txt  (7,497 words, via Groq)
+NEW     CBB/transcripts/2026-11-29/sI7WKK1TIJo_FieldOf68_LOUISVILLE_WINS_THE_PLAYERS_ERA_Are_the_Cardinals_this_year_s_Michigan.txt  (1,293 words)
+NEW     CBB/transcripts/2026-11-28/iuoY8N7VH0k_FieldOf68_REACTION_No_1_PG_Beckham_Black_COMMITS_to_Texas_Sean_Miller_is_COOKING.txt  (1,457 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-UPCOMING TCE 15ScmB_rNTE College Basketball Picks For November 29th - NCAA Basketball  (not aired yet - scheduled for 11/28/26 11:45PM)
+NEW     CBB/transcripts/2026-11-29/ZmkRkBJ5-J0_TCE_College_Basketball_Best_Bets_For_November_29th_Spread_Moneyline_Bettin.txt  (933 words)
+NEW     CBB/transcripts/2026-11-29/sivXgA9rsdA_TCE_College_Basketball_PICKS_ONLY_Sunday_November_29th_TCE_Trims.txt  (10,739 words)
+NEW     CBB/transcripts/2026-11-29/15ScmB_rNTE_TCE_College_Basketball_Picks_For_November_29th_NCAA_Basketball_Banter_Best.txt  (21,260 words)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-11-29/WREsBOiNXuM_PickDawgz_College_Basketball_Picks_for_Today_11_29_26_Sunday_Best_College_Basket.txt  (1,515 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
