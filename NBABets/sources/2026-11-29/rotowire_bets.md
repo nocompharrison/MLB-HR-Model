@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 16:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-nov-29-149122 | fetched: 2026-11-29 16:37 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Nov. 29
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and points + assists, plus odds from top sportsbooks for Sunday's 10-game Nov. 29 NBA slate.
@@ -40,31 +40,31 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
-  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
-Questionable to play Sunday
-NBA
-Miami Heat
-  * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
-[Kenneth Walker](https://www.rotowire.com/football/player/kenneth-walker-15909)
-On the practice field Sunday
-NFL
-Kansas City Chiefs
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Mike Evans](https://www.rotowire.com/football/player/mike-evans-9253)
-Active for Sunday's game
-NFL
-San Francisco 49ers
-  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
-Expected to play Monday
-NBA
-Dallas Mavericks
   * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
-[Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
-Inactive for Sunday's game
+[Joe Burrow](https://www.rotowire.com/football/player/joe-burrow-14442)
+Dealing with ankle soreness, per coach
 NFL
 Cincinnati Bengals
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Drake London](https://www.rotowire.com/football/player/drake-london-15868)
+Eclipses century mark in loss
+NFL
+Atlanta Falcons
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Bijan Robinson](https://www.rotowire.com/football/player/bijan-robinson-16739)
+Dominates talented defense in loss
+NFL
+Atlanta Falcons
+  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
+Returning Sunday
+NBA
+New York Knicks
+  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
+Checks in Sunday
+NBA
+Miami Heat
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -96,9 +96,14 @@ Los Angeles Dodgers
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
+Returning Sunday
+NBA
+New York Knicks
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
-Questionable to play Sunday
+Checks in Sunday
 NBA
 Miami Heat
   * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
@@ -106,24 +111,34 @@ Miami Heat
 Expected to play Monday
 NBA
 Dallas Mavericks
-  * ![Memphis Grizzlies](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Lawson Lovering](https://www.rotowire.com/basketball/player/lawson-lovering-6744)
-Starting Sunday sans Edey
+  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Ja'Kobe Walter](https://www.rotowire.com/basketball/player/jakobe-walter-6261)
+Good to go Sunday
 NBA
-Memphis Grizzlies
-  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Bobby Portis](https://www.rotowire.com/basketball/player/bobby-portis-3705)
-Starting Sunday
+Toronto Raptors
+  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Immanuel Quickley](https://www.rotowire.com/basketball/player/immanuel-quickley-5201)
+Good to go Sunday
 NBA
-Miami Heat
-  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Jaylon Tyson](https://www.rotowire.com/basketball/player/jaylon-tyson-6277)
-Enters starting lineup Sunday
-NBA
-Cleveland Cavaliers
+Toronto Raptors
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
+[Joe Burrow](https://www.rotowire.com/football/player/joe-burrow-14442)
+Dealing with ankle soreness, per coach
+NFL
+Cincinnati Bengals
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Drake London](https://www.rotowire.com/football/player/drake-london-15868)
+Eclipses century mark in loss
+NFL
+Atlanta Falcons
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Bijan Robinson](https://www.rotowire.com/football/player/bijan-robinson-16739)
+Dominates talented defense in loss
+NFL
+Atlanta Falcons
   * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
 [Kenneth Walker](https://www.rotowire.com/football/player/kenneth-walker-15909)
 On the practice field Sunday
@@ -134,24 +149,14 @@ Kansas City Chiefs
 Active for Sunday's game
 NFL
 San Francisco 49ers
-  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
-[Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
-Inactive for Sunday's game
-NFL
-Cincinnati Bengals
-  * ![Las Vegas Raiders](https://assets.rotowire.com/images/teamlogo/football/LV.svg?v=12)
-[Brock Bowers](https://www.rotowire.com/football/player/brock-bowers-17693)
-Unlikely to play Sunday
-NFL
-Las Vegas Raiders
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
-May miss Week 13, too
-NFL
-San Francisco 49ers
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Vancouver Canucks](https://assets.rotowire.com/images/teamlogo/hockey/100VAN.png?v=5)
+[Leevi Merilainen](https://www.rotowire.com/hockey/player/leevi-merilainen-6365)
+Defending crease Sunday
+NHL
+Vancouver Canucks
   * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
 [James Hagens](https://www.rotowire.com/hockey/player/james-hagens-7380)
 Activated from IR
@@ -172,11 +177,6 @@ Montreal Canadiens
 Set to miss next two games
 NHL
 Vancouver Canucks
-  * ![Chicago BlackHawks](https://assets.rotowire.com/images/teamlogo/hockey/100CHI.png?v=5)
-[Spencer Knight](https://www.rotowire.com/hockey/player/spencer-knight-6003)
-Between pipes Sunday
-NHL
-Chicago BlackHawks
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
