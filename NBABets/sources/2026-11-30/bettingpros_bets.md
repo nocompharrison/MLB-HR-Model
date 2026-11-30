@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/ | fetched: 2026-11-30 18:09 ET -->
+<!-- source: https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/ | fetched: 2026-11-30 18:39 ET -->
 
 [![freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_728x90)
 # NBA Picks & Predictions: Monday (11/30)
@@ -47,4 +47,5 @@ Houston (15-5) has won its last three games and eight of its last 10, including 
 The 17-4 Spurs are 13.5-point favorites over the 3-18 Bucks, so the game is projected to be a blowout that can slow down in the fourth quarter. San Antonio is also on the second leg of a back-to-back, so Victor Wembanyama may play less than usual, and the Spurs could rest some players.
 ### **How many NBA games are on Monday, November 30?**
 There are seven NBA games scheduled for Monday, November 30.
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979e979b9a9c989c9d9766uokewi0e0y626m626g6e6i646i6k62)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 

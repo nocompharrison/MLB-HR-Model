@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-nov-30-149437 | fetched: 2026-11-30 18:09 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-nov-30-149437 | fetched: 2026-11-30 18:39 ET -->
 
 # NBA Best Bets Today: Player Props, Odds and Picks for Nov. 30
 Get the best NBA bets today, with expert player prop picks on points + rebounds, points and assists, plus odds from top sportsbooks for Monday's Nov. 30 NBA slate.
@@ -41,11 +41,11 @@ _FanDuel, 4:43 PM ET_
 **Alex Barutha:** White finally crossed the 30-minute threshold last game, posting 37/3/4/3/1 in 31 minutes. Per 36 minutes, he's averaging 6.4 dimes. The Wizards are an easy target, allowing the most assists to opponents per 48 minutes (28.8). They've already allowed 12 performances of 8+ assists to individual opponents.
 ![FanDuel](https://objects.kaxmedia.com/auto/o/148014/a68085dd6d.png)
 NBA Player Prop | WAS @ CHA
-Coby White Over 4.5 Assists-140
+Coby White Over 4.5 Assists-146
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
-[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $3.57](https://bet.rotowire.com/fanduel/offer/12454)
+[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $3.42](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:07 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:36 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)
@@ -61,6 +61,11 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Seattle Seahawks](https://assets.rotowire.com/images/teamlogo/football/SEA.svg?v=12)
+[Sam Darnold](https://www.rotowire.com/football/player/sam-darnold-12490)
+Remains starting QB
+NFL
+Seattle Seahawks
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
 Iffy for Tuesday
@@ -81,11 +86,6 @@ Green Bay Packers
 Faring well with rehab program
 NFL
 San Francisco 49ers
-  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
-[Lamar Jackson](https://www.rotowire.com/football/player/lamar-jackson-12561)
-Remains in early stages of injury rehab
-NFL
-Baltimore Ravens
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -137,14 +137,19 @@ Boston Celtics
 Out at least six weeks with MCL sprain
 NBA
 Milwaukee Bucks
-  * ![Minnesota Timberwolves](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[LaMelo Ball](https://www.rotowire.com/basketball/player/lamelo-ball-5151)
-Listed out for Tuesday
+  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Daniel Gafford](https://www.rotowire.com/basketball/player/daniel-gafford-4824)
+Available to play
 NBA
-Minnesota Timberwolves
+Dallas Mavericks
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Seattle Seahawks](https://assets.rotowire.com/images/teamlogo/football/SEA.svg?v=12)
+[Sam Darnold](https://www.rotowire.com/football/player/sam-darnold-12490)
+Remains starting QB
+NFL
+Seattle Seahawks
   * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
 [Kenneth Walker](https://www.rotowire.com/football/player/kenneth-walker-15909)
 Logs full practice Monday
@@ -165,11 +170,6 @@ San Francisco 49ers
 Remains in early stages of injury rehab
 NFL
 Baltimore Ravens
-  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
-[Joe Burrow](https://www.rotowire.com/football/player/joe-burrow-14442)
-Managing ankle soreness
-NFL
-Cincinnati Bengals
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
@@ -178,11 +178,6 @@ Cincinnati Bengals
 Considered day-to-day
 NHL
 Vegas Golden Knights
-  * ![Utah Mammoth](https://assets.rotowire.com/images/teamlogo/hockey/100UTA.png?v=5)
-[Mikhail Sergachev](https://www.rotowire.com/hockey/player/mikhail-sergachev-5133)
-Considered week-to-week
-NHL
-Utah Mammoth
   * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
 [David Pastrnak](https://www.rotowire.com/hockey/player/david-pastrnak-4405)
 Moves to IR
@@ -193,6 +188,11 @@ Boston Bruins
 Lands on injured reserve
 NHL
 Washington Capitals
+  * ![Utah Mammoth](https://assets.rotowire.com/images/teamlogo/hockey/100UTA.png?v=5)
+[Mikhail Sergachev](https://www.rotowire.com/hockey/player/mikhail-sergachev-5133)
+Surfaces on IR
+NHL
+Utah Mammoth
   * ![Calgary Flames](https://assets.rotowire.com/images/teamlogo/hockey/100CGY.png?v=5)
 [Jonathan Huberdeau](https://www.rotowire.com/hockey/player/jonathan-huberdeau-3742)
 Back from conditioning loan
