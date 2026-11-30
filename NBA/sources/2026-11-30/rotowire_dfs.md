@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-nov-30-149437 | fetched: 2026-11-30 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-nov-30-149437 | fetched: 2026-11-30 18:50 ET -->
 
 # NBA Best Bets Today: Player Props, Odds and Picks for Nov. 30
 Get the best NBA bets today, with expert player prop picks on points + rebounds, points and assists, plus odds from top sportsbooks for Monday's Nov. 30 NBA slate.
@@ -41,11 +41,11 @@ _FanDuel, 4:43 PM ET_
 **Alex Barutha:** White finally crossed the 30-minute threshold last game, posting 37/3/4/3/1 in 31 minutes. Per 36 minutes, he's averaging 6.4 dimes. The Wizards are an easy target, allowing the most assists to opponents per 48 minutes (28.8). They've already allowed 12 performances of 8+ assists to individual opponents.
 ![FanDuel](https://objects.kaxmedia.com/auto/o/148014/a68085dd6d.png)
 NBA Player Prop | WAS @ CHA
-Coby White Over 4.5 Assists-142
+Coby White Over 4.5 Assists-146
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
-[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $3.52](https://bet.rotowire.com/fanduel/offer/12454)
+[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $3.42](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:32 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:46 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)

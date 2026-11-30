@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-30 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-11-30 18:50 ET -->
 
 # NBA DFS Picks Today
 November 30, 2026
@@ -24,37 +24,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Monday, November 30 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (14) All NBA news Boston Celtics (BOS @ DAL) Brooklyn Nets (OKC @ BKN) Charlotte Hornets (WSH @ CHA) Dallas Mavericks (BOS @ DAL) Denver Nuggets (DEN @ DET) Detroit Pistons (DEN @ DET) Houston Rockets (LAL @ HOU) Los Angeles Lakers (LAL @ HOU) Milwaukee Bucks (SAN @ MIL) New Orleans Pelicans (NOP @ SAC) Oklahoma City Thunder (OKC @ BKN) Sacramento Kings (NOP @ SAC) San Antonio Spurs (SAN @ MIL) Washington Wizards (WSH @ CHA)
-Brooklyn NetsOKC @ BKN - 7:30 PM ET
-**[Moritz Wagner](https://www.rotowire.com/basketball/player/moritz-wagner-4389)** _C_ OUT6:18 PM ET
-#### Ruled out for Wednesday
-Wagner (knee) has been ruled out for Wednesday's game against the Thunder, Erik Slater of ClutchPoints.com reports.
+San Antonio SpursSAN @ MIL - 8:00 PM ET
+**[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)** _C_ _Top_ 6:42 PM ET
+#### Starting sans Wembanyama Monday
+Kornet will join the starting lineup for Monday's game against the Bucks, Cameron Ezeir reports.
 Analysis
-With Wednesday's scheduled absence, Wagner is slated to miss four consecutive games due to left knee soreness. It's not a great sign that's he being ruled out several days in advance, but Wagner and the Nets don't play again until Monday, Dec. 7 following their home-and-home series with Oklahoma City.
-Dallas MavericksBOS @ DAL - 8:00 PM ET
-**[Caleb Martin](https://www.rotowire.com/basketball/player/caleb-martin-4931)** _F_ OUT6:09 PM ET
-#### Officially out Monday
-Martin (ankle) won't play Monday against the Celtics.
-Analysis
-Martin was added to the injury report as doubtful leading up to Monday's clash, so this update isn't much of a surprise. Max Christie, Marcus Sasser and Zaccharie Risacher could see more opportunities in Martin's absence.
-Dallas MavericksBOS @ DAL - 8:00 PM ET
-**[Daniel Gafford](https://www.rotowire.com/basketball/player/daniel-gafford-4824)** _C_ _Top_ 6:07 PM ET
-#### Available to play
-Gafford (shoulder) is available for Monday's matchup with the Celtics.
-Analysis
-Gafford, who has yet to miss a game this season, will power through the shoulder issue. The big man is averaging 8.9 points, 5.5 rebounds and 1.6 blocks per game this season.
+Victor Wembanyama has been ruled out due to a back injury, leaving Kornet to handle starting center duties for the second time in 2026-27. During his last start in a win over Sacramento on Nov. 23, Kornet double-doubled with 18 points (7-10 FG, 4-4 FT), 11 rebounds and three assists in 29 minutes.
 Denver NuggetsDEN @ DET - 7:00 PM ET
-**[DeMar DeRozan](https://www.rotowire.com/basketball/player/demar-derozan-3019)** _F_ OUT _Top_ 5:54 PM ET
-#### Out Monday
-DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.
+**[Ryan Nembhard](https://www.rotowire.com/basketball/player/ryan-nembhard-6614)** _G_ _Top_ 6:38 PM ET
+#### Starting Monday
+Nembhard is listed in the starting lineup for Monday's game against the Pistons.
 Analysis
-After supplying six points, two rebounds, two assists and two steals across 21 minutes in Sunday's loss to Toronto, DeRozan will take a seat in the second leg of this back-to-back set. His next chance to play will come Wednesday at Philadelphia. With DeRozan, Aaron Gordon (knee injury management), Jamal Murray (knee injury management), Christian Braun (illness) and Spencer Jones (thumb) all sidelined, guys like Julian Strawther, Trevon Brazile and Alpha Diallo figure to see a significant bump in minutes.
+Nembhard will earn his first start as a Nugget with Jamal Murray (rest), Aaron Gordon (rest), DeMar DeRozan (back), Christian Braun (illness) and Spencer Jones (thumb) all sidelined. Across five outings in 2026-27, Nembhard is averaging 2.6 points and 1.4 assists in 6.2 minutes.
 Denver NuggetsDEN @ DET - 7:00 PM ET
-**[Aaron Gordon](https://www.rotowire.com/basketball/player/aaron-gordon-3577)** _F_ OUT _Top_ 5:51 PM ET
-#### Not playing Monday
-Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.
+**[Julian Strawther](https://www.rotowire.com/basketball/player/julian-strawther-5915)** _F_ 6:38 PM ET
+#### Drawing first start of season Monday
+Strawther is starting Monday's game against the Pistons.
 Analysis
-Gordon will miss his first game of the 2026-27 campaign to rest. With all of Jamal Murray (rest), Christian Braun (illness), DeMar DeRozan (back) and Spencer Jones (thumb) sidelined, Gordon earns the night off for the second leg of Denver's back-to-back set. His next chance to suit up will come Wednesday versus Philadelphia.
-Show 5 more (63 remaining)
+Strawther will draw the start due to the absences of Jamal Murray (rest), Christian Braun (illness) and Aaron Gordon (rest). Strawther recently returned from a left knee sprain and hasn't yet logged more than 20 minutes in a game, so it would be fair to expect Tyus Jones and Alpha Diallo to also see an uptick in playing time.
+Denver NuggetsDEN @ DET - 7:00 PM ET
+**[Trevon Brazile](https://www.rotowire.com/basketball/player/trevon-brazile-6999)** _F_ _Top_ 6:37 PM ET
+#### Starting Monday
+Brazile will start Monday against the Pistons.
+Analysis
+Aaron Gordon (knee) is taking the night off, so Brazile will get some time to shine in the first unit. In his previous start this season, Brazile finished with 11.0 points, eight rebounds, one three-pointer, one steal and one block over 32 minutes.
+Washington WizardsWSH @ CHA - 7:00 PM ET
+**[Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)** _F_ 6:34 PM ET
+#### Headed to bench
+Coulibaly will come off the bench in Monday's matchup with the Hornets.
+Analysis
+Anthony Davis (illness) is back and starting after a one-game layoff, so Coulibaly will return to the second unit. As a reserve this season, Coulibaly is averaging 7.4 points, 4.2 rebounds and 1.2 blocks per game.
+Show 5 more (68 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -85,28 +85,28 @@ _Implied_**108.5** _Spread_**-3.5**
 | SG  | Sion James  | $4,100  | 15.6  |  
 **DEN @ DET**
 O/U 218.57:00 PM ET
-NuggetsExpectedAway
+NuggetsConfirmedAway
 _Implied_**107.0** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Nikola Jokic  | $11,700  | 60.8  |  
 | PF  | Trevon Brazile  | $3,000  | 22.5  |  
-| PG  | Tyus Jones  | $3,000  | 20.4  |  
+| PG  | Ryan Nembhard  | $3,200  | 16.7  |  
 | SF  | Cameron Johnson  | $5,100  | 27.7  |  
 | SG  | Julian Strawther  | $3,100  | 23.9  |  
-PistonsExpectedHome
+PistonsConfirmedHome
 _Implied_**111.5** _Spread_**-4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | John Collins  | $5,100  | 21.2  |  
 | PF  | Ausar Thompson  | $7,400  | 37.8  |  
 | PG  | Daniss Jenkins  | $6,900  | 33.9  |  
-| SF  | Kevin HuerterQ  | $5,600  | 24.4  |  
-| SG  | Duncan RobinsonQ  | $4,900  | 18.1  |  
+| SF  | Duncan Robinson  | $4,900  | 18.1  |  
+| SG  | Isaiah Joe  | $5,200  | 27.9  |  
 **OKC @ BKN**
 O/U 225.57:30 PM ET
 ThunderExpectedAway
-_Implied_**117.0** _Spread_**-8.5**  
+_Implied_**117.5** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Isaiah Hartenstein  | $6,900  | 34.5  |  
@@ -115,7 +115,7 @@ _Implied_**117.0** _Spread_**-8.5**
 | SF  | Ajay Mitchell  | $6,600  | 33.1  |  
 | SG  | Bennett Stirtz  | $4,400  | 14.4  |  
 NetsExpectedHome
-_Implied_**108.5** _Spread_**+8.5**  
+_Implied_**108.0** _Spread_**+9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Day'Ron Sharpe  | $6,000  | 32.9  |  

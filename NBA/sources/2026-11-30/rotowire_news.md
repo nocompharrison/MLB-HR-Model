@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-30 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-30 18:50 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,34 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Starting sans Wembanyama Monday](https://www.rotowire.com/basketball/headlines/luke-kornet-news-starting-sans-wembanyama-monday-541773)
+**C** San Antonio Spurs
+November 30, 2026
+Kornet will join the starting lineup for Monday's game against the Bucks, [Cameron Ezeir](https://x.com/camezeir/status/2127546756737204537?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Julian Strawther](https://www.rotowire.com/basketball/player/julian-strawther-5915)[Drawing first start of season Monday](https://www.rotowire.com/basketball/headlines/julian-strawther-news-drawing-first-start-of-season-monday-541772)
+**F** Denver Nuggets
+November 30, 2026
+Strawther [is starting](https://x.com/nuggets/status/2127546436804059529?a=YdWvJIzdVLroodPNDpY&s=20) Monday's game against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Trevon Brazile](https://www.rotowire.com/basketball/player/trevon-brazile-6999)[Starting Monday](https://www.rotowire.com/basketball/headlines/trevon-brazile-news-starting-monday-541770)
+**F** Denver Nuggets
+November 30, 2026
+Brazile will [start](https://x.com/nuggets/status/2127546436804059529?s=20) Monday against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)[Headed to bench](https://www.rotowire.com/basketball/headlines/bilal-coulibaly-news-headed-to-bench-541769)
+**F** Washington Wizards
+November 30, 2026
+Coulibaly will [come off the bench](https://x.com/WashWizards/status/2127545748141101502) in Monday's matchup with the Hornets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
 [Moritz Wagner](https://www.rotowire.com/basketball/player/moritz-wagner-4389)[Ruled out for Wednesday](https://www.rotowire.com/basketball/headlines/moritz-wagner-injury-ruled-out-for-wednesday-541768)
 **C** Brooklyn Nets
@@ -175,36 +203,6 @@ Stewart (hip) is [questionable](https://ak-static.cms.nba.com/referee/injury/Inj
 **G** Indiana Pacers
 November 30, 2026
 Jackson is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) on the injury report for Tuesday's game against Cleveland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[LeBron James](https://www.rotowire.com/basketball/player/lebron-james-2344)[Good to go for Tuesday](https://www.rotowire.com/basketball/headlines/lebron-james-news-good-to-go-for-tuesday-541746)
-**F** Philadelphia 76ers
-November 30, 2026
-James (back) has been [cleared to play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) Tuesday against Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)[Ruled out for Tuesday](https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-ruled-out-for-tuesday-541745)
-**F** Philadelphia 76ers
-Hamstring
-November 30, 2026
-Brown (hamstring) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) Tuesday against Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572)[Cleared to play vs. Grizzlies](https://www.rotowire.com/basketball/headlines/joel-embiid-news-cleared-to-play-vs-grizzlies-541744)
-**C** Philadelphia 76ers
-November 30, 2026
-Embiid (foot) [isn't listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) on the injury report ahead of Tuesday's game against Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)[Probable for Tuesday](https://www.rotowire.com/basketball/headlines/tyrese-haliburton-injury-probable-for-tuesday-541743)
-**G** Indiana Pacers
-Hamstring
-November 30, 2026
-Haliburton (hamstring) is [probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) for Tuesday's game against the Cavaliers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

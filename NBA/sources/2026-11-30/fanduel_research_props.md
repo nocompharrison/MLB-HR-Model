@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30 | fetched: 2026-11-30 18:35 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30 | fetched: 2026-11-30 18:50 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -37,12 +37,12 @@ Spread
 @
 * * *
 [Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/odds)
-+162
++166
 O 218.5
 -108
 +4.5
 -110
--194
+-198
 U 218.5
 -112
 -4.5
@@ -55,7 +55,7 @@ Wizards at Hornets — 7:00 p.m. ET
 Brandon Miller - Points
 Brandon Miller Under
 U 20.5
--120
+-118
 Dec 1 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/washington-wizards-@-charlotte-hornets-36372982)
 Odds/lines subject to change
 [Brandon Miller](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster) has exceeded 20.5 points in only three of his last 10 games entering Monday, leaving seven results on the under side of this line. Although the [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster) face a [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/roster) team that can surrender efficient scoring chances, Miller’s recent scoring still makes 21 points a meaningful hurdle. His points market is vulnerable to shooting variance, which could swing the other way after his recent woes given Miller’s talent. But with Miller in a bit of a funk lately, the under is the side I want to be on.
@@ -73,7 +73,7 @@ Celtics at Mavericks — 8:00 p.m. ET
 Cooper Flagg - Assists
 Cooper Flagg Over
 O 6.5
-+102
++104
 Dec 1 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-dallas-mavericks-36372986)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) has recorded at least six assists in seven of his last 10 games, and the recent high-end performances show how much creation responsibility he carries for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster). Flagg handed out 12 assists against Denver on November 24 and eight against Phoenix on November 27, the latter coming alongside 34 points in 42 minutes. His ability to generate passes off scoring pressure creates more than one route to six helpers. The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/teams) can slow down games, but Flagg’s sustained facilitating role makes the over viable even without a fast-paced matchup.
