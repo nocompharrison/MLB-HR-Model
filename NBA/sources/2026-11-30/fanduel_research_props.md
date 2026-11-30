@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30 | fetched: 2026-11-30 11:05 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30 | fetched: 2026-11-30 16:06 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30
 ![FanDuel Staff](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://www.fanduel.com/research/author/fanduel-staff)
-44m
+6h
 Link
 ![NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F80b59952653c20f6cb3997b3433f3517d7e136f4-6134x4089.jpg%3Frect%3D587%2C0%2C5236%2C2591%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -33,7 +33,7 @@ Nuggets at Pistons — 7:00 p.m. ET
 Christian Braun - Rebounds
 Christian Braun Over
 O 4.5
--114
+-120
 Dec 1 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-detroit-pistons-36372984)
 Odds/lines subject to change
 [Christian Braun](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/roster) has cleared 4.5 rebounds in eight of his last 10 appearances, a compelling recent hit rate for a modest line. The [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/roster)’ wing collected eight boards in Friday’s win over Utah and also posted eight against Chicago and five against Houston in recent outings. Braun logged 32 minutes against the Jazz, giving him a dependable rebounding opportunity when the rotation is intact. Against the [Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/roster), volume and playing time make five rebounds an attainable target.
@@ -42,7 +42,7 @@ Wizards at Hornets — 7:00 p.m. ET
 Brandon Miller - Points
 Brandon Miller Under
 U 20.5
--122
+-120
 Dec 1 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/washington-wizards-@-charlotte-hornets-36372982)
 Odds/lines subject to change
 [Brandon Miller](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster) has exceeded 20.5 points in only three of his last 10 games entering Monday, leaving seven results on the under side of this line. Although the [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster) face a [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/roster) team that can surrender efficient scoring chances, Miller’s recent scoring still makes 21 points a meaningful hurdle. His points market is vulnerable to shooting variance, which could swing the other way after his recent woes given Miller’s talent. But with Miller in a bit of a funk lately, the under is the side I want to be on.
@@ -51,7 +51,7 @@ Lakers at Rockets — 7:30 p.m. ET
 Fred VanVleet - Made Threes
 Fred VanVleet Over
 O 2.5
--110
+-111
 Dec 1 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/los-angeles-lakers-@-houston-rockets-36372987)
 Odds/lines subject to change
 [Fred VanVleet](https://sportsbook.fanduel.com/teams/nba/roster/fred-vanvleet-2494) has made at least three triples in eight of his past 10 games, one of the stronger recent shooting trends on Monday’s board. That 8-for-10 run gives me confidence. With [Kevin Durant](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) and the rest of the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster)’ offense drawing attention inside the arc, VanVleet has a plausible path to perimeter opportunities. The matchup with the [Los Angeles Lakers](https://sportsbook.fanduel.com/teams/nba/teams) is competitive enough on paper to support normal starter minutes, which matters for shot volume.
@@ -59,17 +59,30 @@ Odds/lines subject to change
 Celtics at Mavericks — 8:00 p.m. ET
 Cooper Flagg - Assists
 Cooper Flagg Over
-O 5.5
--136
+O 6.5
+-102
 Dec 1 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-dallas-mavericks-36372986)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) has recorded at least six assists in seven of his last 10 games, and the recent high-end performances show how much creation responsibility he carries for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster). Flagg handed out 12 assists against Denver on November 24 and eight against Phoenix on November 27, the latter coming alongside 34 points in 42 minutes. His ability to generate passes off scoring pressure creates more than one route to six helpers. The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/teams) can slow down games, but Flagg’s sustained facilitating role makes the over viable even without a fast-paced matchup.
 ### [Trey Murphy III Over 2.5 Assists (-104)](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-sacramento-kings-36372981)
 Pelicans at Kings — 10:00 p.m. ET
-Trey Murphy III - Assists
-Trey Murphy III Over
-O 2.5
--125
+Moneyline
+Spread
+Total Points
+[New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds)
+@
+* * *
+[Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/sacramento-kings/odds)
+-136
+-2.5
+-106
+O 229.5
+-115
++116
++2.5
+-114
+U 229.5
+-105
 Dec 1 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-sacramento-kings-36372981)
 Odds/lines subject to change
 [Trey Murphy III](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster) has cleared 2.5 assists in seven of his past 10 games, making a three-assist target appealing at near-even money. The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster)’ wing has logged sizable minutes recently, including 34 against the Clippers and 35 against Phoenix. He is more than a spot-up scorer and shooter, and the low assist threshold means he needs only a handful of successful passes to clear this line. A date with the [Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/teams) is a friendly one as the Kings rank eighth in pace and next to last in defensive rating.
@@ -110,22 +123,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-44m
+6h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-1h
+6h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-4h
+9h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
-## [Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-8h
-Find Mavericks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
-[](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+13h
+Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
+[](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 

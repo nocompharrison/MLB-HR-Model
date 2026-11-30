@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-11-30 11:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-11-30 16:06 ET -->
 
 
 ---
@@ -2116,7 +2116,7 @@ Let’s dive into three player props that catch our eye for Sunday’s action. B
 
 ![Image 32](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10195.png)Jamal Murray
 
-[![Image 33: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/kalshi_sc)[O/U Points Scored (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/kalshi_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/kalshi_sc)
+[![Image 33: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/underdog_sc)[O/U Points Scored (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/underdog_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/underdog_sc)
 
 [![Image 34: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661972/kalshi_sc)[O/U Total Rebounds (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661972/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661972/kalshi_sc)
 
@@ -2128,7 +2128,7 @@ Let’s dive into three player props that catch our eye for Sunday’s action. B
 
 ![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10195.png)Jamal Murray
 
-[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/kalshi_sc)[O/U Points Scored (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/kalshi_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/kalshi_sc)
+[![Image 38: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/underdog_sc)[O/U Points Scored (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/underdog_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661972/underdog_sc)
 
 [![Image 39: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661972/kalshi_sc)[O/U Total Rebounds (@ DET)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661972/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661972/kalshi_sc)
 
