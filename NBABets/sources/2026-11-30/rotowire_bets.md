@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-nov-30-149437 | fetched: 2026-11-30 18:39 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-nov-30-149437 | fetched: 2026-11-30 18:53 ET -->
 
 # NBA Best Bets Today: Player Props, Odds and Picks for Nov. 30
 Get the best NBA bets today, with expert player prop picks on points + rebounds, points and assists, plus odds from top sportsbooks for Monday's Nov. 30 NBA slate.
@@ -41,11 +41,11 @@ _FanDuel, 4:43 PM ET_
 **Alex Barutha:** White finally crossed the 30-minute threshold last game, posting 37/3/4/3/1 in 31 minutes. Per 36 minutes, he's averaging 6.4 dimes. The Wizards are an easy target, allowing the most assists to opponents per 48 minutes (28.8). They've already allowed 12 performances of 8+ assists to individual opponents.
 ![FanDuel](https://objects.kaxmedia.com/auto/o/148014/a68085dd6d.png)
 NBA Player Prop | WAS @ CHA
-Coby White Over 4.5 Assists-146
+Coby White Over 4.5 Assists-142
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
-[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $3.42](https://bet.rotowire.com/fanduel/offer/12454)
+[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $3.52](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:36 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:51 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)
@@ -61,6 +61,16 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Los Angeles Chargers](https://assets.rotowire.com/images/teamlogo/football/LAC.svg?v=12)
+[Justin Herbert](https://www.rotowire.com/football/player/justin-herbert-14446)
+Remains in concussion protocol
+NFL
+Los Angeles Chargers
+  * ![Cleveland Browns](https://assets.rotowire.com/images/teamlogo/football/CLE.svg?v=12)
+[Deshaun Watson](https://www.rotowire.com/football/player/deshaun-watson-11712)
+Faces extended recovery
+NFL
+Cleveland Browns
   * ![Seattle Seahawks](https://assets.rotowire.com/images/teamlogo/football/SEA.svg?v=12)
 [Sam Darnold](https://www.rotowire.com/football/player/sam-darnold-12490)
 Remains starting QB
@@ -76,16 +86,6 @@ Miami Heat
 Logs full practice Monday
 NFL
 Kansas City Chiefs
-  * ![Green Bay Packers](https://assets.rotowire.com/images/teamlogo/football/GB.svg?v=12)
-[Christian Watson](https://www.rotowire.com/football/player/christian-watson-15946)
-Remains in protocol, but progressing
-NFL
-Green Bay Packers
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
-Faring well with rehab program
-NFL
-San Francisco 49ers
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -137,14 +137,24 @@ Boston Celtics
 Out at least six weeks with MCL sprain
 NBA
 Milwaukee Bucks
-  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Daniel Gafford](https://www.rotowire.com/basketball/player/daniel-gafford-4824)
-Available to play
+  * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Duncan Robinson](https://www.rotowire.com/basketball/player/duncan-robinson-4470)
+Available and starting Monday
 NBA
-Dallas Mavericks
+Detroit Pistons
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Los Angeles Chargers](https://assets.rotowire.com/images/teamlogo/football/LAC.svg?v=12)
+[Justin Herbert](https://www.rotowire.com/football/player/justin-herbert-14446)
+Remains in concussion protocol
+NFL
+Los Angeles Chargers
+  * ![Cleveland Browns](https://assets.rotowire.com/images/teamlogo/football/CLE.svg?v=12)
+[Deshaun Watson](https://www.rotowire.com/football/player/deshaun-watson-11712)
+Faces extended recovery
+NFL
+Cleveland Browns
   * ![Seattle Seahawks](https://assets.rotowire.com/images/teamlogo/football/SEA.svg?v=12)
 [Sam Darnold](https://www.rotowire.com/football/player/sam-darnold-12490)
 Remains starting QB
@@ -160,16 +170,6 @@ Kansas City Chiefs
 Remains in protocol, but progressing
 NFL
 Green Bay Packers
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
-Faring well with rehab program
-NFL
-San Francisco 49ers
-  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
-[Lamar Jackson](https://www.rotowire.com/football/player/lamar-jackson-12561)
-Remains in early stages of injury rehab
-NFL
-Baltimore Ravens
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
@@ -188,16 +188,16 @@ Boston Bruins
 Lands on injured reserve
 NHL
 Washington Capitals
-  * ![Utah Mammoth](https://assets.rotowire.com/images/teamlogo/hockey/100UTA.png?v=5)
-[Mikhail Sergachev](https://www.rotowire.com/hockey/player/mikhail-sergachev-5133)
-Surfaces on IR
+  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
+[Nikolaj Ehlers](https://www.rotowire.com/hockey/player/nikolaj-ehlers-4389)
+Remains out
 NHL
-Utah Mammoth
-  * ![Calgary Flames](https://assets.rotowire.com/images/teamlogo/hockey/100CGY.png?v=5)
-[Jonathan Huberdeau](https://www.rotowire.com/hockey/player/jonathan-huberdeau-3742)
-Back from conditioning loan
+Carolina Hurricanes
+  * ![Pittsburgh Penguins](https://assets.rotowire.com/images/teamlogo/hockey/100PIT.png?v=5)
+[Rickard Rakell](https://www.rotowire.com/hockey/player/rickard-rakell-3766)
+Good to go Monday
 NHL
-Calgary Flames
+Pittsburgh Penguins
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

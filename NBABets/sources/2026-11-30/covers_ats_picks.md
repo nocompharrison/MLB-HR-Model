@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026 | fetched: 2026-11-30 18:39 ET -->
+<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026 | fetched: 2026-11-30 18:53 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -9,14 +9,14 @@ CODE:  COVERS
 # NBA Against the Spread Picks: Monday, Nov. 30
 ![](https://img.covers.com/covers/icons/global-icons/covers-c-new.svg)
 [Quinn Allen](https://www.covers.com/writers/quinn-allen) • Betting Analyst 7+ years betting experience
-Updated: Nov 30, 2026 , 07:27 AM ET • 4 min read
+Updated: Nov 30, 2026 , 06:36 PM ET • 4 min read
 The Spurs, Lakers, and Mavericks all offer value against the spread tonight in our NBA picks.
 Jump to section:
 [ATS Best Bets](https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026#ATS_Best_Bets) [Analysis](https://www.covers.com/nba/against-the-spread-predictions-picks-nov-30-2026#Analysis)
 ![NBA ATS picks: Nov. 30. - Luka Doncic, Victor Wembanyama, Cooper Flagg.](https://img.covers.com/cms/covers/917f5f38-916b-49ac-8d8b-934eb9053ccf.webp?w=64&h=64&ar=1:1&fit=crop)
 Photo By - Reuters Connect. Custom image of Luka Doncic, Victor Wembanyama, Cooper Flagg.
 Check out our **NBA against-the-spread picks** for tonight's seven-game slate, with expert analysis and the latest probabilities at Polymarket.
-The Los Angeles Lakers will keep things competitive against the Houston Rockets, while the San Antonio Spurs should cover a massive spread vs. the Milwaukee Bucks. 
+The Los Angeles Lakers will keep things competitive against the Houston Rockets, while I beleive the San Antonio Spurs should cover a massive spread vs. the Milwaukee Bucks. 
 For more NBA predictions, check out our [NBA picks](https://www.covers.com/picks/nba) page.
 ## NBA against the spread picks: Nov. 30
 _For help understanding Polymarket probabilities, see our_ _[odds calculator](https://www.covers.com/tools/odds-converter)_ _._  
