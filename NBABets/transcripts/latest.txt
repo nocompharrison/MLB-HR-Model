@@ -1,20 +1,21 @@
-# NBABets transcripts | 2026-11-29 | updated 2026-11-29 18:53 ET
+# NBABets transcripts | 2026-11-30 | updated 2026-11-30 11:13 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-11-29:
-
+# 1 files in NBABets/transcripts/2026-11-30:
+NBABets/transcripts/2026-11-30/d6lRa1KLn1E_ChrisBets_Nov_30th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 UPCOMING JayMoney U7b53YG4Gqc Monday  NBA Talk With Jay Money & The Shark 11/30/26 Free NB  (not aired yet - scheduled for 11/30/26 1:00PM)
-NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod 3f7dKIVrAK8 NBA Monday Picks - 11/30/26 | NBA Bets, Player Props and Pre  (not aired yet - scheduled for 11/29/26 9:05PM)
+NEW     NBABets/transcripts/2026-11-30/d6lRa1KLn1E_ChrisBets_Nov_30th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (2,847 words)
+NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork dcDq_0QWuYc Top NBA Sides, Totals & Player Props for Monday! | Buckets P  (not aired yet - scheduled for 11/29/26 11:00PM)
+UPCOMING ActionNetwork 8E-fo7FJhdE Top NBA Sides, Totals & Player Props for Tuesday! | Buckets   (not aired yet - scheduled for 11/30/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine 5d7UOulQueU Monday Night Football Picks + NBA Bets | Early Edge  (not aired yet - scheduled for 11/30/26 10:00AM)
+NOCAPS  SportsLine 5d7UOulQueU Monday Night Football Picks + NBA Bets + NHL | Early Edge  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
