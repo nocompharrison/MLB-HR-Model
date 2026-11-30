@@ -1,15 +1,15 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-props-our-staffs-3-bets-for-monday-november-30 | fetched: 2026-11-30 16:06 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-props-our-staffs-3-bets-for-monday-november-30 | fetched: 2026-11-30 18:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
-# NBA Player Props: Our Staff’s 3 Bets for Monday, November 30
+# NBA Player Prop Picks: 3 Bets for Monday, November 30
 ![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 [Action Network Staff](https://www.actionnetwork.com/article/author/action-network)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Nov 30, 2026, 02:28 PM EST
+Nov 30, 2026, 05:35 PM EST
 Updated:
-Nov 30, 2026, 02:28 PM EST
+Nov 30, 2026, 05:35 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured Kyshawn George
 We have another excellent slate on tap in the NBA today, and the prop market is full of value waiting to be exploited.
@@ -24,7 +24,7 @@ _If you want more Action Network content, be sure to[add us as a preferred sourc
 | 7:30 p.m.  | [![Oklahoma City Thunder Logo](https://static.sprtactn.co/teamlogos/nba/100/okc.png)Shai Gilgeous-Alexander](https://www.actionnetwork.com/nba/nba-player-props-our-staffs-3-bets-for-monday-november-30#3)  |  
 | _Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our[NBA Odds page](https://www.actionnetwork.com/nba/odds), which automatically surfaces the best lines for every game._ |  
 * * *
-## Wizards vs. Hornets
+## Wizards vs Hornets Player Prop Pick
 [![Washington Wizards Logo](https://static.sprtactn.co/teamlogos/nba/100/wsh.png)](https://www.actionnetwork.com/nba/odds/washington-wizards)
 Monday, Nov. 30
 7 p.m. ET
@@ -71,17 +71,17 @@ Jun 5th
 Josh Hart MORE assists than Stephon Castle
 +208 (1.1u)
 Copy Bet
-Jalen Brunson OR Julian Champagnie 6+ 3pm
-+660 (0.25u)
+OG Anunoby OR Julian Champagnie 4+ 3s
++120 (0.55u)
 Copy Bet
 OG Anunoby OR Julian Champagnie 5+ 3PM
 +330 (0.25u)
 Copy Bet
-OG Anunoby OR Julian Champagnie 4+ 3s
-+120 (0.55u)
+Jalen Brunson OR Julian Champagnie 6+ 3pm
++660 (0.25u)
 Copy Bet
 See All
-## Nuggets vs. Pistons
+## Nuggets vs Pistons Player Prop Bet
 [![Denver Nuggets Logo](https://assets.actionnetwork.com/725847_nba_den_150x150.png)](https://www.actionnetwork.com/nba/odds/denver-nuggets)
 Monday, Nov. 30
 7:30 p.m. ET
@@ -98,7 +98,7 @@ If Cunningham remains out, Joe has the capacity to keep this going.
 **Pick:**[Isaiah Joe Over 15.5 Points](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3272441893&context=playbook-slack-quickslip&sport=basketball) (-112)****
 _**If you want more picks for this game, read our full[Nuggets vs Pistons betting preview](https://www.actionnetwork.com/nba/denver-nuggets-vs-detroit-pistons-prediction-pick-odds-nba-monday-november-30)!**_
 * * *
-## Thunder vs. Nets
+## Thunder vs Nets Player Prop Prediction
 [![Oklahoma City Thunder Logo](https://static.sprtactn.co/teamlogos/nba/100/okc.png)](https://www.actionnetwork.com/nba/odds/oklahoma-city-thunder)
 Monday, Nov. 30
 7:30 p.m. ET
@@ -116,7 +116,7 @@ Not to mention that because of all the injuries OKC is dealing with, SGA is shoo
 **Pick:[Shai Gilgeous-Alexander Over 29.5 Points](https://playbookbot.com/books/betmgm/passthrough?deeplinkId%5B0%5D=ML3273724757&context=action-articles) (-125)**
 _**If you want more picks for this game, read our full[Thunder vs Nets betting preview](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-brooklyn-nets-prediction-pick-odds-nba-monday-november-30)!**_
 * * *
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30)[](https://twitter.com/intent/tweet?text=NBA%20Player%20Props%3A%20Our%20Staff%E2%80%99s%203%20Bets%20for%20Monday%2C%20November%2030&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30)[](https://twitter.com/intent/tweet?text=NBA%20Player%20Prop%20Picks%3A%203%20Bets%20for%20Monday%2C%20November%2030&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30)
 ![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 About the Author
 Action Network is a team of seasoned sports betting experts specializing in a broad range of sports, from the NFL and NBA to less mainstream options like cricket and darts. Their staff includes well-known analysts like Sean Koerner and Stuckey, recognized for their accurate predictions and deep sports knowledge. The team is dedicated to delivering expert analysis and daily best bets, ensuring bettors are well-informed across all major sports.
@@ -126,74 +126,74 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 NBA Player Props for Monday, November 30
 Right Arrow
-Wizards vs. Hornets
+Wizards vs Hornets Player Prop Pick
 Right Arrow
 Kyshawn George Over 15.5 Points (-120)
 Right Arrow
-Nuggets vs. Pistons
+Nuggets vs Pistons Player Prop Bet
 Right Arrow
 Isaiah Joe Over 15.5 Points (-112)
 Right Arrow
-Thunder vs. Nets
+Thunder vs Nets Player Prop Prediction
 Right Arrow
 Shai Gilgeous-Alexander Over 29.5 Points (-125)
 ### Top Stories
-[![NBA Best Bets for Rockets vs Lakers, Nets vs Thunder, More \(Monday, November 30\)](https://images.actionnetwork.com/blog/2026/11/NBABestBets113026.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-rockets-vs-lakers-nets-vs-thunder-more-monday-november-30)
+[![NBA Best Bets for Thunder vs Nets, Nuggets vs Pistons, More \(Monday, Nov. 30\)](https://images.actionnetwork.com/blog/2026/11/NBABestBets113026.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-rockets-vs-lakers-nets-vs-thunder-more-monday-november-30)
 NBA
-[NBA Best Bets for Rockets vs Lakers, Nets vs Thunder, More (Monday, November 30)](https://www.actionnetwork.com/nba/nba-best-bets-for-rockets-vs-lakers-nets-vs-thunder-more-monday-november-30)
+[NBA Best Bets for Thunder vs Nets, Nuggets vs Pistons, More (Monday, Nov. 30)](https://www.actionnetwork.com/nba/nba-best-bets-for-rockets-vs-lakers-nets-vs-thunder-more-monday-november-30)
 Action Network Staff
-3 hours ago
+37 mins ago
 [![NBA Parlay Picks for Lakers vs Rockets, Pelicans vs Kings \(Monday, Nov. 30\)](https://images.actionnetwork.com/blog/2026/11/lukaz.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-monday-november-30)
 NBA
 [NBA Parlay Picks for Lakers vs Rockets, Pelicans vs Kings (Monday, Nov. 30)](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-monday-november-30)
 Alex Hinton
-36 mins ago
-[![NBA Predictions for Lakers vs Rockets, Hornets vs Wizards, More \(Monday, November 30\)](https://images.actionnetwork.com/blog/2026/11/MooreCard1130.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-lakers-vs-rockets-hornets-vs-wizards-more-monday-november-30)
-NBA
-[NBA Predictions for Lakers vs Rockets, Hornets vs Wizards, More (Monday, November 30)](https://www.actionnetwork.com/nba/nba-predictions-for-lakers-vs-rockets-hornets-vs-wizards-more-monday-november-30)
-Matt Moore
 2 hours ago
+[![NBA Predictions for Rockets vs Lakers, Wizards vs Hornets, More \(Monday, Nov. 30\)](https://images.actionnetwork.com/blog/2026/11/MooreCard1130.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-lakers-vs-rockets-hornets-vs-wizards-more-monday-november-30)
+NBA
+[NBA Predictions for Rockets vs Lakers, Wizards vs Hornets, More (Monday, Nov. 30)](https://www.actionnetwork.com/nba/nba-predictions-for-lakers-vs-rockets-hornets-vs-wizards-more-monday-november-30)
+Matt Moore
+33 mins ago
 [![NBA Prop Ladders, Escalator Picks for Monday, November 30](https://images.actionnetwork.com/blog/2026/11/NBA-Props-Escalators-11_30_26.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-monday-november-30)
 NBA
 [NBA Prop Ladders, Escalator Picks for Monday, November 30](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-monday-november-30)
 Ameer Tyree
-6 hours ago
+8 hours ago
 [![NBA Parlay Picks: Our +185 Prediction for Monday, November 30](https://images.actionnetwork.com/blog/2026/11/MoneylineParlay-11302026.jpg)](https://www.actionnetwork.com/nba/nba-moneyline-parlay-picks-our-185-prediction-for-monday-november-30)
 NBA
 [NBA Parlay Picks: Our +185 Prediction for Monday, November 30](https://www.actionnetwork.com/nba/nba-moneyline-parlay-picks-our-185-prediction-for-monday-november-30)
 Ryan Minion
-5 hours ago
-[![Lakers vs Rockets Prediction, Pick, NBA Odds for Monday, November 30](https://images.actionnetwork.com/blog/2026/11/Lakers-Rockets-11302026.jpg)](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-houston-rockets-prediction-pick-odds-nba-monday-november-30)
+7 hours ago
+[![Lakers vs Rockets Predictions, Odds, Picks: Houston Is Really Good](https://images.actionnetwork.com/blog/2026/11/Lakers-Rockets-11302026.jpg)](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-houston-rockets-prediction-pick-odds-nba-monday-november-30)
 NBA
-[Lakers vs Rockets Prediction, Pick, NBA Odds for Monday, November 30](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-houston-rockets-prediction-pick-odds-nba-monday-november-30)
+[Lakers vs Rockets Predictions, Odds, Picks: Houston Is Really Good](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-houston-rockets-prediction-pick-odds-nba-monday-november-30)
 Matt Moore
-6 hours ago
+13 mins ago
 [![Hornets vs Wizards Prediction, Pick, NBA Odds for Monday, November 30](https://images.actionnetwork.com/blog/2026/11/Hornets-Wizards-11302026.jpg)](https://www.actionnetwork.com/nba/charlotte-hornets-vs-washington-wizards-prediction-pick-odds-nba-monday-november-30)
 NBA
 [Hornets vs Wizards Prediction, Pick, NBA Odds for Monday, November 30](https://www.actionnetwork.com/nba/charlotte-hornets-vs-washington-wizards-prediction-pick-odds-nba-monday-november-30)
 Doug Kezirian
-6 hours ago
-[![Nuggets vs Pistons Prediction, Pick, NBA Odds for Monday, November 30](https://images.actionnetwork.com/blog/2026/11/joe_isaiah_113026.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-detroit-pistons-prediction-pick-odds-nba-monday-november-30)
+8 hours ago
+[![Nuggets vs Pistons Predictions, Odds, Picks: Take Advantage of the Injury Report](https://images.actionnetwork.com/blog/2026/11/joe_isaiah_113026.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-detroit-pistons-prediction-pick-odds-nba-monday-november-30)
 NBA
-[Nuggets vs Pistons Prediction, Pick, NBA Odds for Monday, November 30](https://www.actionnetwork.com/nba/denver-nuggets-vs-detroit-pistons-prediction-pick-odds-nba-monday-november-30)
+[Nuggets vs Pistons Predictions, Odds, Picks: Take Advantage of the Injury Report](https://www.actionnetwork.com/nba/denver-nuggets-vs-detroit-pistons-prediction-pick-odds-nba-monday-november-30)
 Bryan Fonseca
-4 hours ago
+22 mins ago
 [![NBA Prop Bet for Celtics vs Mavericks on Monday, November 30](https://images.actionnetwork.com/blog/2026/11/PropBomb1130.jpg)](https://www.actionnetwork.com/nba/nba-prop-bet-for-celtics-vs-mavericks-on-monday-november-30)
 NBA
 [NBA Prop Bet for Celtics vs Mavericks on Monday, November 30](https://www.actionnetwork.com/nba/nba-prop-bet-for-celtics-vs-mavericks-on-monday-november-30)
 Prop Bomb
-3 mins ago
+2 hours ago
 [![Thunder vs Nets Prediction, Pick, NBA Odds for Monday, November 30](https://images.actionnetwork.com/blog/2026/11/Thunder-vs-Nets-11_30_26.jpg)](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-brooklyn-nets-prediction-pick-odds-nba-monday-november-30)
 NBA
 [Thunder vs Nets Prediction, Pick, NBA Odds for Monday, November 30](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-brooklyn-nets-prediction-pick-odds-nba-monday-november-30)
 Bryan Fonseca
-4 hours ago
+6 hours ago
 [![Pelicans vs Kings Prediction, Pick, NBA Odds for Monday, November 30](https://images.actionnetwork.com/blog/2026/11/Pelicans-vs-Kings-11_30_26.jpg)](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-sacramento-kings-prediction-pick-odds-nba-monday-november-30)
 NBA
 [Pelicans vs Kings Prediction, Pick, NBA Odds for Monday, November 30](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-sacramento-kings-prediction-pick-odds-nba-monday-november-30)
 Doug Kezirian
-5 hours ago
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1ccbfcd5-84eb-41c6-ab27-a0c8b519311e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=85320959-40c3-4de2-8dc5-6dba6d8e91d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=154&tw_session_id=1796072640717-261695800&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1ccbfcd5-84eb-41c6-ab27-a0c8b519311e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=85320959-40c3-4de2-8dc5-6dba6d8e91d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=154&tw_session_id=1796072640717-261695800&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d20caf63-46ee-4706-97c9-b0008d611661&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=85320959-40c3-4de2-8dc5-6dba6d8e91d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30&tw_engaged_ms=7404&tw_iframe_status=0&tw_pid_src=2&tw_session_count=154&tw_session_id=1796072640717-261695800&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d20caf63-46ee-4706-97c9-b0008d611661&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=85320959-40c3-4de2-8dc5-6dba6d8e91d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30&tw_engaged_ms=7404&tw_iframe_status=0&tw_pid_src=2&tw_session_count=154&tw_session_id=1796072640717-261695800&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=3fdd9bd2-0b6f-4053-b8ac-e8d31fce8b62&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=68c83d7f-a658-48bf-95bd-f38093f3f67b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=156&tw_session_id=1796079807499-294040659&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=3fdd9bd2-0b6f-4053-b8ac-e8d31fce8b62&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=68c83d7f-a658-48bf-95bd-f38093f3f67b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=156&tw_session_id=1796079807499-294040659&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f3848c69-2544-40af-a9ba-d09de51c30f5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=68c83d7f-a658-48bf-95bd-f38093f3f67b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30&tw_engaged_ms=7431&tw_iframe_status=0&tw_pid_src=2&tw_session_count=156&tw_session_id=1796079807499-294040659&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f3848c69-2544-40af-a9ba-d09de51c30f5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=68c83d7f-a658-48bf-95bd-f38093f3f67b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-monday-november-30&tw_engaged_ms=7431&tw_iframe_status=0&tw_pid_src=2&tw_session_count=156&tw_session_id=1796079807499-294040659&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
