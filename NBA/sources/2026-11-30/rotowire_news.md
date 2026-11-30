@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-30 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-11-30 18:35 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,29 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Moritz Wagner](https://www.rotowire.com/basketball/player/moritz-wagner-4389)[Ruled out for Wednesday](https://www.rotowire.com/basketball/headlines/moritz-wagner-injury-ruled-out-for-wednesday-541768)
+**C** Brooklyn Nets
+Knee
+November 30, 2026
+Wagner (knee) has been ruled out for Wednesday's game against the Thunder, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2127541024516149520?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Caleb Martin](https://www.rotowire.com/basketball/player/caleb-martin-4931)[Officially out Monday](https://www.rotowire.com/basketball/headlines/caleb-martin-injury-officially-out-monday-541767)
+**F** Dallas Mavericks
+Ankle
+November 30, 2026
+Martin (ankle) [won't play](https://x.com/MavsPR/status/2127539420941492293?a=5OchlZnvF0p8RI0WCnI&s=20) Monday against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Daniel Gafford](https://www.rotowire.com/basketball/player/daniel-gafford-4824)[Available to play](https://www.rotowire.com/basketball/headlines/daniel-gafford-news-available-to-play-541766)
+**C** Dallas Mavericks
+November 30, 2026
+Gafford (shoulder) is [available](https://x.com/MavsPR/status/2127539420941492293?s=20) for Monday's matchup with the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
 [DeMar DeRozan](https://www.rotowire.com/basketball/player/demar-derozan-3019)[Out Monday](https://www.rotowire.com/basketball/headlines/demar-derozan-injury-out-monday-541765)
 **F** Denver Nuggets
@@ -182,30 +205,6 @@ Embiid (foot) [isn't listed](https://ak-static.cms.nba.com/referee/injury/Injury
 Hamstring
 November 30, 2026
 Haliburton (hamstring) is [probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) for Tuesday's game against the Cavaliers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Andre Drummond](https://www.rotowire.com/basketball/player/andre-drummond-3300)[Ruled out for Tuesday](https://www.rotowire.com/basketball/headlines/andre-drummond-injury-ruled-out-for-tuesday-541742)
-**C** New York Knicks
-Concussion
-November 30, 2026
-Drummond (concussion) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_04_45PM.pdf) for Tuesday's game against Chicago.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Josh Hart](https://www.rotowire.com/basketball/player/josh-hart-4136)[Iffy for Tuesday](https://www.rotowire.com/basketball/headlines/josh-hart-injury-iffy-for-tuesday-541741)
-**F** New York Knicks
-Calf
-November 30, 2026
-Hart (calf) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_04_45PM.pdf) for Tuesday's game against the Bulls.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Allen Graves](https://www.rotowire.com/basketball/player/allen-graves-6975)[Questionable for Tuesday](https://www.rotowire.com/basketball/headlines/allen-graves-injury-questionable-for-tuesday-541738)
-**F** Toronto Raptors
-Hip
-November 30, 2026
-Graves is questionable for Tuesday's game in Houston due to a left hip pointer, [Vivek Jacob of the Raptors' official site](https://x.com/vivekmjacob/status/2127512799970541856?a=KUR1jac0X2uu-UbvKz4&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

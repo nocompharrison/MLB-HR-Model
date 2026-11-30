@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30 | fetched: 2026-11-30 18:05 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30 | fetched: 2026-11-30 18:35 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -37,14 +37,14 @@ Spread
 @
 * * *
 [Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/odds)
-+148
-O 217.5
--110
++162
+O 218.5
+-108
 +4.5
 -110
--176
-U 217.5
--110
+-194
+U 218.5
+-112
 -4.5
 -110
 Dec 1 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-detroit-pistons-36372984)
@@ -90,12 +90,12 @@ Total Points
 -1.5
 -115
 O 230.5
--110
+-115
 +106
 +1.5
 -105
 U 230.5
--110
+-105
 Dec 1 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-sacramento-kings-36372981)
 Odds/lines subject to change
 [Trey Murphy III](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster) has cleared 2.5 assists in seven of his past 10 games, making a three-assist target appealing at near-even money. The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster)’ wing has logged sizable minutes recently, including 34 against the Clippers and 35 against Phoenix. He is more than a spot-up scorer and shooter, and the low assist threshold means he needs only a handful of successful passes to clear this line. A date with the [Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/teams) is a friendly one as the Kings rank eighth in pace and next to last in defensive rating.
@@ -141,17 +141,17 @@ What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-8h
+9h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-11h
+12h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-15h
+16h
 Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 

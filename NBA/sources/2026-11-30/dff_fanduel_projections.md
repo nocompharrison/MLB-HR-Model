@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-11-30 18:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-11-30 18:35 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Mon, Nov 30, 2026, 6:01 PM ET
+_Updated At:_ Mon, Nov 30, 2026, 6:30 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 6 GAME SLATE:
 MON 7:00PM ET · Main
@@ -17,8 +17,8 @@ Main · 6 Game Slate · 7:00PM ET
 | --- | --- | --- | --- | --- |  
  |  
 |  Projections  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) N. Jokic  C · $11900 FPTS 55.3 VALUE 4.6x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Nikola Jokic   |  $11.9k  | EXP.  | DEN  | DET  | 22  |  55.3  | 4.64  |   | 51.7  | 53.9  | 54.3  | 219.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Luka Doncic  PG · $12400 FPTS 53.2 VALUE 4.3x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Luka Doncic   |  $12.4k  | EXP.  | LAL  | HOU  | 10  |  53.2  | 4.29  |   | 48.9  | 54.6  | 58.2  | 221.5  | 108  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) N. Jokic  C · $11900 FPTS 51.3 VALUE 4.3x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Nikola Jokic   |  $11.9k  | EXP.  | DEN  | DET  | 22  |  51.3  | 4.31  |   | 51.7  | 53.9  | 54.3  | 219.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) J. Tatum  SF/SF · $9900 FPTS 50.9 VALUE 5.1x  | SF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Jayson Tatum   |  $9.9k  | EXP.  | BOS  | DAL  | 6  |  50.9  | 5.14  |   | 46.3  | 45.2  | 46.5  | 219.5  | 111  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Shai Gilgeous-Alexander  PG · $10900 FPTS 48.1 VALUE 4.4x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Shai Gilgeous-Alexander   |  $10.9k  | EXP.  | OKC  | BKN  | 13  |  48.1  | 4.41  |   | 50.1  | 47.3  | 46.7  | 225.5  | 117.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DAL.svg) C. Flagg  PG/PF · $10000 FPTS 44.0 VALUE 4.4x  | PG/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DAL.svg) Cooper Flagg   |  $10.0k  | EXP.  | DAL  | BOS  | 1  |  44.0  | 4.40  |   | 52.8  | 48.1  | 47.9  | 219.5  | 108.5  |  
