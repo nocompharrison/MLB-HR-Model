@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-30 11:12 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-30 16:12 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30
 ![FanDuel Staff](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://www.fanduel.com/research/author/fanduel-staff)
-1h
+6h
 Link
 ![NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F80b59952653c20f6cb3997b3433f3517d7e136f4-6134x4089.jpg%3Frect%3D587%2C0%2C5236%2C2591%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -37,7 +37,7 @@ Nuggets at Pistons — 7:00 p.m. ET
 Christian Braun - Rebounds
 Christian Braun Over
 O 4.5
--114
+-120
 Dec 1 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-detroit-pistons-36372984)
 Odds/lines subject to change
 [Christian Braun](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/roster) has cleared 4.5 rebounds in eight of his last 10 appearances, a compelling recent hit rate for a modest line. The [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/roster)’ wing collected eight boards in Friday’s win over Utah and also posted eight against Chicago and five against Houston in recent outings. Braun logged 32 minutes against the Jazz, giving him a dependable rebounding opportunity when the rotation is intact. Against the [Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/roster), volume and playing time make five rebounds an attainable target.
@@ -46,7 +46,7 @@ Wizards at Hornets — 7:00 p.m. ET
 Brandon Miller - Points
 Brandon Miller Under
 U 20.5
--122
+-120
 Dec 1 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/washington-wizards-@-charlotte-hornets-36372982)
 Odds/lines subject to change
 [Brandon Miller](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster) has exceeded 20.5 points in only three of his last 10 games entering Monday, leaving seven results on the under side of this line. Although the [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster) face a [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/roster) team that can surrender efficient scoring chances, Miller’s recent scoring still makes 21 points a meaningful hurdle. His points market is vulnerable to shooting variance, which could swing the other way after his recent woes given Miller’s talent. But with Miller in a bit of a funk lately, the under is the side I want to be on.
@@ -55,7 +55,7 @@ Lakers at Rockets — 7:30 p.m. ET
 Fred VanVleet - Made Threes
 Fred VanVleet Over
 O 2.5
--110
+-111
 Dec 1 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/los-angeles-lakers-@-houston-rockets-36372987)
 Odds/lines subject to change
 [Fred VanVleet](https://sportsbook.fanduel.com/teams/nba/roster/fred-vanvleet-2494) has made at least three triples in eight of his past 10 games, one of the stronger recent shooting trends on Monday’s board. That 8-for-10 run gives me confidence. With [Kevin Durant](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) and the rest of the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster)’ offense drawing attention inside the arc, VanVleet has a plausible path to perimeter opportunities. The matchup with the [Los Angeles Lakers](https://sportsbook.fanduel.com/teams/nba/teams) is competitive enough on paper to support normal starter minutes, which matters for shot volume.
@@ -63,17 +63,30 @@ Odds/lines subject to change
 Celtics at Mavericks — 8:00 p.m. ET
 Cooper Flagg - Assists
 Cooper Flagg Over
-O 5.5
--136
+O 6.5
++102
 Dec 1 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-dallas-mavericks-36372986)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) has recorded at least six assists in seven of his last 10 games, and the recent high-end performances show how much creation responsibility he carries for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster). Flagg handed out 12 assists against Denver on November 24 and eight against Phoenix on November 27, the latter coming alongside 34 points in 42 minutes. His ability to generate passes off scoring pressure creates more than one route to six helpers. The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/teams) can slow down games, but Flagg’s sustained facilitating role makes the over viable even without a fast-paced matchup.
 ### [Trey Murphy III Over 2.5 Assists (-104)](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-sacramento-kings-36372981)
 Pelicans at Kings — 10:00 p.m. ET
-Trey Murphy III - Assists
-Trey Murphy III Over
-O 2.5
--125
+Moneyline
+Spread
+Total Points
+[New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds)
+@
+* * *
+[Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/sacramento-kings/odds)
+-130
+-2.5
+-105
+O 229.5
+-115
++110
++2.5
+-115
+U 229.5
+-105
 Dec 1 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-sacramento-kings-36372981)
 Odds/lines subject to change
 [Trey Murphy III](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster) has cleared 2.5 assists in seven of his past 10 games, making a three-assist target appealing at near-even money. The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster)’ wing has logged sizable minutes recently, including 34 against the Clippers and 35 against Phoenix. He is more than a spot-up scorer and shooter, and the low assist threshold means he needs only a handful of successful passes to clear this line. A date with the [Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/teams) is a friendly one as the Kings rank eighth in pace and next to last in defensive rating.
@@ -114,24 +127,24 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-1h
+6h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-1h
+6h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-4h
+9h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
-## [Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-8h
-Find Mavericks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
-[](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+13h
+Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
+[](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
 
 
@@ -149,7 +162,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30
 ![FanDuel Staff](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://www.fanduel.com/research/author/fanduel-staff)
-1h
+6h
 Link
 ![NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc1d90b526da6857090f2d6234a6e045dd7b9ed20-4000x2250.jpg%3Frect%3D161%2C0%2C3678%2C1820%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -169,8 +182,8 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 Lakers at Rockets — 7:30 p.m. ET
 Spread
 Houston Rockets
--7.5
--105
+-6.5
+-108
 Dec 1 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/los-angeles-lakers-@-houston-rockets-36372987)
 Odds/lines subject to change
 The [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) enter this matchup with a +9.9 net rating, compared with +6.4 for the [Los Angeles Lakers](https://sportsbook.fanduel.com/teams/nba/teams). Houston also owns a 122.2 offensive rating, the NBA’s best, and holds opponents to 112.2 points per 100 possessions. 
@@ -180,8 +193,8 @@ The Lakers are playing on the second night of a back-to-back after Sunday’s ga
 Spurs at Bucks — 8:00 p.m. ET
 Spread
 San Antonio Spurs
--13.5
--105
+-8.5
+-110
 Dec 1 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-milwaukee-bucks-36372983)
 Odds/lines subject to change
 The [San Antonio Spurs](https://sportsbook.fanduel.com/teams/nba/teams) have been the strongest net-rating team in the league at +11.6 points per 100 possessions while the [Milwaukee Bucks](https://sportsbook.fanduel.com/teams/nba/milwaukee-bucks/roster) sit at -10.4, a staggering 22-point differential between the two teams. 
@@ -193,7 +206,7 @@ Celtics at Mavericks — 8:00 p.m. ET
 Total Points
 Under
 U 218.5
--115
+-110
 Dec 1 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-dallas-mavericks-36372986)
 Odds/lines subject to change
 The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/roster) rank among the NBA’s slowest teams at only 96.7 possessions per 48 minutes, a natural starting point for an under. 
@@ -203,8 +216,8 @@ Although [Jayson Tatum](https://sportsbook.fanduel.com/teams/nba/roster/jayson-t
 Pelicans at Kings — 10:00 p.m. ET
 Total Points
 Over
-O 228.5
--105
+O 229.5
+-115
 Dec 1 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-sacramento-kings-36372981)
 Odds/lines subject to change
 The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster) and [Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/sacramento-kings/roster) both have vulnerable defenses, allowing 117.6 and 119.2 points per 100 possessions, respectively. They also play at elevated tempos (100.9 possessions per 48 minutes for New Orleans and 100.2 for Sacramento), offering enough opportunities for a high-scoring contest. 
@@ -230,24 +243,24 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-1h
+6h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-1h
+6h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-4h
+9h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
-## [Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-8h
-Find Mavericks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
-[](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+13h
+Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
+[](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
 
 
@@ -265,16 +278,16 @@ START YOUR OWN WINNING STREAK
 # NBA Predictions, Odds and Betting Lines - November 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-11h
+16h
 Link
 ![NBA Predictions, Odds and Betting Lines - November 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fb6f2dab7d0a8681db268616bab842ef894a83a30-2076x1384.jpg%3Frect%3D0%2C179%2C2076%2C1027%26w%3D964%26h%3D477&w=1920&q=100)
-Today's NBA slate features plenty of excitement, including the matchup between the Denver Nuggets and the Detroit Pistons.
-Don't miss out on all of the NBA action today. We've got the inside scoop on the betting info you need to get an edge.
+Today's NBA slate has plenty of exciting matchups in store. Among those games is the Denver Nuggets taking on the Detroit Pistons.
+Ready to explore the betting info for today's NBA action? Let's break down them together.
 ### Detroit Pistons vs. Denver Nuggets
   * **Projected Favorite:** Pistons (67.28% win probability)
   * **Spread:** Pistons (-2.5)
   * **Total:** 218.5
-  * **Moneyline:** Pistons -120, Nuggets +102
+  * **Moneyline:** Pistons -126, Nuggets +108
   * **Time:** 7:00 PM ET
   * **TV Channel:** WMYD, DAZN-DET, ALT, ALT+
 
@@ -292,9 +305,9 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 [Bet on Charlotte Hornets vs. Washington Wizards with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
 ### Brooklyn Nets vs. Oklahoma City Thunder
   * **Projected Favorite:** Thunder (80.60% win probability)
-  * **Spread:** Thunder (-8.5)
+  * **Spread:** Thunder (-9.5)
   * **Total:** 225.5
-  * **Moneyline:** Thunder -330, Nets +265
+  * **Moneyline:** Thunder -334, Nets +270
   * **Time:** 7:30 PM ET
   * **TV Channel:** YES, DAZN-YES, KSBI, Thunder+
 
@@ -302,9 +315,9 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 [Bet on Brooklyn Nets vs. Oklahoma City Thunder with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
 ### Houston Rockets vs. Los Angeles Lakers
   * **Projected Favorite:** Rockets (69.02% win probability)
-  * **Spread:** Rockets (-7.5)
-  * **Total:** 221.5
-  * **Moneyline:** Rockets -225, Lakers +190
+  * **Spread:** Rockets (-6.5)
+  * **Total:** 222.5
+  * **Moneyline:** Rockets -210, Lakers +176
   * **Time:** 7:30 PM ET
   * **TV Channel:** Peacock/NBCSN
 
@@ -313,8 +326,8 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 ### Dallas Mavericks vs. Boston Celtics
   * **Projected Favorite:** Celtics (62.55% win probability)
   * **Spread:** Celtics (-2.5)
-  * **Total:** 217.5
-  * **Moneyline:** Celtics -154, Mavericks +130
+  * **Total:** 219.5
+  * **Moneyline:** Celtics -132, Mavericks +112
   * **Time:** 8:00 PM ET
   * **TV Channel:** KFAA, MavsTV, NBCS-BOS, PCK-BOS
 
@@ -322,9 +335,9 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 [Bet on Dallas Mavericks vs. Boston Celtics with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
 ### Milwaukee Bucks vs. San Antonio Spurs
   * **Projected Favorite:** Spurs (76.97% win probability)
-  * **Spread:** Spurs (-13.5)
-  * **Total:** 223.5
-  * **Moneyline:** Spurs -719, Bucks +520
+  * **Spread:** Spurs (-8.5)
+  * **Total:** 227.5
+  * **Moneyline:** Spurs -360, Bucks +290
   * **Time:** 8:00 PM ET
   * **TV Channel:** WCGV, Bucks+, DAZN-SAS
 
@@ -348,24 +361,24 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-1h
+6h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-1h
+6h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-4h
+9h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
-## [Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-8h
-Find Mavericks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
-[](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+13h
+Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
+[](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
 
 
@@ -383,7 +396,7 @@ START YOUR OWN WINNING STREAK
 # Rockets vs. Lakers Prediction, Odds, Picks, Best Bets for Nov. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Rockets vs. Lakers Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F112f4e85e1ab72cddfe13b6c55b0c59120b70f2f-4950x4304.jpg%3Frect%3D0%2C928%2C4950%2C2449%26w%3D964%26h%3D477&w=1920&q=100)
 ## Rockets vs. Lakers Game Info
@@ -393,7 +406,7 @@ Link
   * **Coverage:** Peacock/NBCSN
 
 
-The Houston Rockets (15-5) are 7.5-point favorites as they look to extend a six-game home winning streak when they take on the Los Angeles Lakers (16-4) on Monday, November 30, 2026 at Toyota Center. The contest airs at 7:30 p.m. ET on Peacock/NBCSN. The over/under for the matchup is 221.5.
+The Houston Rockets (15-5) are favored (by 6.5 points) to build on a six-game home win streak when they host the Los Angeles Lakers (16-4) on Monday, November 30, 2026 at 7:30 p.m. ET. The point total in the matchup is set at 222.5.
 ## Rockets vs. Lakers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -403,30 +416,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Rockets win (69%)
 ## Rockets vs. Lakers Betting Trends
-  * The Rockets are 13-7-0 against the spread this season.
+  * The Rockets have covered the spread 13 times this season (13-7-0).
   * The Lakers have 13 wins against the spread in 20 games this season.
-  * This season, 12 of the Rockets' games have gone over the point total.
-  * Lakers games this year have gone over the total in 11 of 20 opportunities (55%).
-  * Houston has covered the spread in a higher percentage of its home games than away games. It has covered eight times in 11 opportunities when playing at home, and it has covered five times in nine opportunities in road games.
-  * The Rockets have eclipsed the total in six of 11 home games (54.5%). They've done better in road games, going over the total in six of nine matchups (66.7%).
-  * Against the spread, Los Angeles has had better results away (8-2-0) than at home (5-5-0).
-  * Lakers games have finished above the over/under 60% of the time at home (six of 10), and 50% of the time on the road (five of 10).
+  * Rockets games have gone over the total 12 times this season.
+  * Lakers games this year have gone over the point total 55% of the time (11 out of 20 games with a set point total).
+  * Houston owns a better record against the spread when playing at home (8-3-0) than it does in away games (5-4-0).
+  * At home, the Rockets exceed the over/under 54.5% of the time (six of 11 games). They hit the over more often on the road, going over the total in 66.7% of games (six of nine).
+  * Los Angeles has performed better against the spread on the road (8-2-0) than at home (5-5-0) this season.
+  * Lakers games have finished above the over/under more frequently at home (six times out of 10) than away (five of 10) this year.
 
 
 ## Rockets Leaders
-  * Alperen Sengun is averaging 21.9 points, 7.1 assists and 9.2 rebounds.
-  * Kevin Durant's numbers on the season are 21.3 points, 5.5 rebounds and 3.7 assists per game, shooting 50.9% from the floor and 40.5% from downtown, with an average of 1.6 made treys.
-  * Amen Thompson's numbers on the season are 16.6 points, 6.9 boards and 3.4 assists per game, shooting 57.1% from the floor (eighth in NBA).
-  * Jabari Smith Jr. averages 15.5 points, 6.1 rebounds and 2.0 assists, shooting 48.0% from the field and 41.0% from downtown, with 2.4 made 3-pointers per game.
-  * Fred VanVleet is averaging 13.8 points, 5.5 assists and 2.9 boards.
+  * Alperen Sengun averages 21.9 points, 9.2 rebounds and 7.1 assists, shooting 55.2% from the floor and 48.7% from downtown, with 1.1 made treys per contest.
+  * Kevin Durant is averaging 21.3 points, 3.7 assists and 5.5 rebounds.
+  * Amen Thompson's numbers on the season are 16.6 points, 6.9 boards and 3.4 assists per game, shooting 57.1% from the field (eighth in league).
+  * Jabari Smith Jr. is averaging 15.5 points, 6.1 rebounds and 2 assists.
+  * Fred VanVleet is averaging 13.8 points, 2.9 boards and 5.5 assists.
 
 
 ## Lakers Leaders
-  * Luka Doncic averages 36.4 points, 6.6 rebounds and 7.6 assists. He is also draining 46.1% of his shots from the floor and 35.6% from 3-point range, with 4.7 triples per contest (first in NBA).
-  * Walker Kessler's numbers on the season are 13.6 points, 11.2 rebounds and 1.8 assists per contest. He is making 66.0% of his shots from the field (first in league).
-  * The Lakers are getting 24.6 points, 4.0 rebounds and 4.5 assists per game from Austin Reaves.
-  * Quentin Grimes averages 11.9 points, 3.1 boards and 2.9 assists. He is making 46.3% of his shots from the field and 40.0% from 3-point range, with 1.8 treys per contest.
-  * Sandro Mamukelashvili's numbers on the season are 8.5 points, 4.3 rebounds and 1.6 assists per game. He is sinking 41.2% of his shots from the floor and 30.6% from 3-point range, with an average of 1.1 triples.
+  * Luka Doncic averages 36.4 points for the Lakers, plus 6.6 rebounds and 7.6 assists.
+  * The Lakers are receiving 13.6 points, 11.2 boards and 1.8 assists per game from Walker Kessler.
+  * Austin Reaves' numbers on the season are 24.6 points, 4 boards and 4.5 assists per contest. He is sinking 50.7% of his shots from the floor and 43.2% from 3-point range, with an average of 2.5 triples.
+  * Quentin Grimes' numbers on the season are 11.9 points, 3.1 boards and 2.9 assists per contest. He is sinking 46.3% of his shots from the floor and 40% from beyond the arc, with an average of 1.8 triples.
+  * Sandro Mamukelashvili's numbers on the season are 8.5 points, 4.3 boards and 1.6 assists per game. He is draining 41.2% of his shots from the field and 30.6% from 3-point range, with an average of 1.1 triples.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -436,24 +449,24 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-1h
+6h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-1h
+6h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-4h
+9h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
-## [Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-8h
-Find Mavericks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
-[](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+13h
+Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
+[](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
 
 
@@ -471,7 +484,7 @@ START YOUR OWN WINNING STREAK
 # Pistons vs. Nuggets Prediction, Odds, Picks, Best Bets for Nov. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Pistons vs. Nuggets Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0fe32716bd2f6f266e4707e7e19690791888d682-3048x2032.jpg%3Frect%3D0%2C262%2C3048%2C1508%26w%3D964%26h%3D477&w=1920&q=100)
 ## Pistons vs. Nuggets Game Info
@@ -481,7 +494,7 @@ Link
   * **Coverage:** WMYD, DAZN-DET, ALT, and ALT+
 
 
-The Detroit Pistons (12-7) take the court against the Denver Nuggets (11-7) as only 2.5-point favorites on Monday, November 30, 2026 at 7 p.m. ET on WMYD, DAZN-DET, ALT, and ALT+. The point total for the matchup is set at 218.5.
+The Denver Nuggets (11-7) are just 2.5-point underdogs against the Detroit Pistons (12-7) at Little Caesars Arena on Monday, November 30, 2026. The game begins at 7 p.m. ET on WMYD, DAZN-DET, ALT, and ALT+. The point total is set at 218.5 for the matchup.
 ## Pistons vs. Nuggets Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -491,30 +504,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Pistons win (67.3%)
 ## Pistons vs. Nuggets Betting Trends
-  * The Pistons have covered the spread in a game 11 times this season (11-8-0).
-  * The Nuggets have played 18 games, with eight wins against the spread.
-  * Pistons games have gone over the total nine times out of 18 chances this season.
-  * Nuggets games this season have hit the over on seven of 18 set point totals (38.9%).
-  * Detroit has done a better job covering the spread in away games (7-4-0) than it has in home games (4-4-0).
-  * When playing at home, the Pistons exceed the over/under 50% of the time (four of eight games). They've hit the over in 45.5% of away games (five of 11 contests).
+  * The Pistons have covered the spread 11 times in 19 games with a set spread.
+  * In the Nuggets' 18 games this year, they have eight wins against the spread.
+  * This season, Pistons games have hit the over nine times out of 18 chances.
+  * Nuggets games this season have gone over the total in seven of 18 opportunities (38.9%).
+  * Against the spread, Detroit has performed worse at home, covering four times in eight home games, and seven times in 11 road games.
+  * In terms of over/unders, the Pistons hit the over more consistently when playing at home, as they've eclipsed the total four times in eight opportunities this season (50%). On the road, they have hit the over five times in 11 opportunities (45.5%).
   * Denver's winning percentage against the spread at home is .375 (3-5-0). Away, it is .500 (5-5-0).
-  * Nuggets games have finished above the over/under 50% of the time at home (four of eight), and 30% of the time away (three of 10).
+  * Looking at the over/under, Nuggets games have finished over more often at home (four of eight, 50%) than away (three of 10, 30%).
 
 
 ## Pistons Leaders
-  * Ausar Thompson is averaging 10.8 points, 5.4 assists and 8.4 boards.
-  * Paul Reed averages 11.9 points, 7.2 boards and 2.2 assists, shooting 57.5% from the field (seventh in NBA).
-  * Daniss Jenkins averages 13.8 points, 3.7 boards and 4.6 assists, shooting 43.1% from the field and 39.4% from downtown, with 2.1 made 3-pointers per contest.
-  * John Collins' numbers on the season are 10.8 points, 5.6 rebounds and 0.7 assists per contest, shooting 48.1% from the field and 42.6% from downtown, with an average of 1.4 made 3-pointers.
-  * Kevin Huerter averages 10.1 points, 2.8 rebounds and 2.9 assists, shooting 43.4% from the floor and 31.0% from beyond the arc, with 1.4 made treys per game.
+  * Cade Cunningham's numbers on the season are 24.2 points, 5.1 rebounds and 8.3 assists per game, shooting 46.7% from the field and 31.5% from beyond the arc, with an average of 1.9 made treys.
+  * Ausar Thompson averages 10.8 points, 8.4 boards and 5.4 assists.
+  * Paul Reed is averaging 11.9 points, 7.2 rebounds and 2.2 assists. Defensively, he averages 1.2 steals and 0.8 blocked shots.
+  * Daniss Jenkins is averaging 13.8 points, 4.6 assists and 3.7 boards.
+  * John Collins is averaging 10.8 points, 5.6 rebounds and 0.7 assists.
 
 
 ## Nuggets Leaders
-  * Per game, Nikola Jokic provides the Nuggets 24.2 points, 10.7 rebounds and 9.0 assists. He also averages 1.6 steals and 0.8 blocks.
-  * Per game, Jamal Murray gets the Nuggets 25.9 points, 4.7 boards and 5.3 assists. He also averages 1.3 steals and 0.9 blocks.
-  * Per game, Christian Braun gives the Nuggets 14.0 points, 4.7 boards and 2.7 assists, plus 1.9 steals (fourth in NBA) and 0.4 blocks.
-  * Per game, Aaron Gordon gets the Nuggets 11.3 points, 4.9 boards and 2.2 assists, plus 0.8 steals and 0.4 blocks.
-  * Cameron Johnson averages 12.7 points, 3.5 boards and 2.5 assists. He is draining 45.1% of his shots from the floor and 36.0% from beyond the arc, with 2.1 triples per game.
+  * Nikola Jokic is averaging 24.2 points, 10.7 rebounds and 9 assists for the Nuggets.
+  * Jamal Murray averages 25.9 points, 4.7 boards and 5.3 assists. He is also making 49.8% of his shots from the field and 44% from 3-point range, with 3.1 treys per contest (10th in NBA).
+  * The Nuggets receive 14 points per game from Christian Braun, plus 4.7 rebounds and 2.7 assists.
+  * Aaron Gordon averages 11.3 points, 4.9 boards and 2.2 assists. He is sinking 42.9% of his shots from the field.
+  * The Nuggets are receiving 12.7 points, 3.5 rebounds and 2.5 assists per game from Cameron Johnson.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -524,24 +537,24 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-1h
+6h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-1h
+6h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-4h
+9h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
-## [Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-8h
-Find Mavericks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
-[](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+13h
+Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
+[](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
 
 
@@ -559,7 +572,7 @@ START YOUR OWN WINNING STREAK
 # Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F59637fa7952fd0fc6536dd8963881f43b0e7f6e6-3936x2632.jpg%3Frect%3D0%2C342%2C3936%2C1948%26w%3D964%26h%3D477&w=1920&q=100)
 ## Mavericks vs. Celtics Game Info
@@ -569,7 +582,7 @@ Link
   * **Coverage:** KFAA, MavsTV, NBCS-BOS, and PCK-BOS
 
 
-The Dallas Mavericks (12-7) are just 2.5-point underdogs as they try to continue a five-game home win streak when they square off against the Boston Celtics (12-8) on Monday, November 30, 2026 at American Airlines Center. The game airs at 8 p.m. ET on KFAA, MavsTV, NBCS-BOS, and PCK-BOS. The over/under is set at 217.5 for the matchup.
+The Dallas Mavericks (12-7) are underdogs (+2.5) as they try to continue a five-game winning streak when they host the Boston Celtics (12-8) at 8 p.m. ET on Monday, November 30, 2026 at American Airlines Center. The game airs on KFAA, MavsTV, NBCS-BOS, and PCK-BOS. The point total is set at 219.5 for the matchup.
 ## Mavericks vs. Celtics Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -579,30 +592,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Celtics win (62.6%)
 ## Mavericks vs. Celtics Betting Trends
-  * The Celtics are 8-12-0 against the spread this season.
-  * In the Mavericks' 19 games this season, they have 11 wins against the spread.
-  * Celtics games have gone over the total nine times out of 19 chances this season.
-  * The Mavericks have hit the over 36.8% of the time this season (seven of 19 games with a set point total).
-  * Boston has a worse record against the spread in home games (3-5-0) than it does on the road (5-7-0).
-  * Looking at point totals, the Celtics hit the over more often in home games, as they've eclipsed the total five times in eight opportunities this season (62.5%). In away games, they have hit the over four times in 12 opportunities (33.3%).
-  * In 2026-27 against the spread, Dallas has a better winning percentage at home (.667, 6-3-0 record) than on the road (.500, 5-5-0).
-  * In terms of the over/under, Mavericks games have gone over two of nine times at home (22.2%), and five of 10 away (50%).
+  * The Celtics have covered the spread eight times over 20 games with a set spread.
+  * The Mavericks are 11-8-0 against the spread this year.
+  * Games involving the Celtics have hit the over nine times out of 19 chances this season.
+  * Mavericks games this year have gone over the total in seven of 19 opportunities (36.8%).
+  * In home games, Boston owns a worse record against the spread (3-5-0) compared to its ATS record on the road (5-7-0).
+  * In home games, the Celtics eclipse the total 62.5% of the time (five of eight games). They've hit the over in 33.3% of road games (four of 12 contests).
+  * Dallas' winning percentage against the spread at home is .667 (6-3-0). On the road, it is .500 (5-5-0).
+  * In terms of the over/under, Mavericks games have gone over less often at home (two of nine, 22.2%) than on the road (five of 10, 50%).
 
 
 ## Celtics Leaders
-  * Jayson Tatum is averaging 26.7 points, 6.9 boards and 6.7 assists. Defensively, he averages 0.9 steals and 0.7 blocked shots.
-  * Paul George's numbers on the season are 19.2 points, 5.2 rebounds and 3.9 assists per game, shooting 44.7% from the floor and 41.4% from beyond the arc, with an average of 3.2 made 3-pointers (eighth in NBA).
-  * Derrick White averages 12.5 points, 3.3 boards and 4.7 assists, shooting 40.9% from the floor and 30.6% from downtown, with 1.8 made 3-pointers per contest.
-  * Payton Pritchard is averaging 12.7 points, 4.2 assists and 3.1 boards.
-  * Neemias Queta's numbers on the season are 10.5 points, 7.7 boards and 1.9 assists per game, shooting 60.9% from the floor (fourth in league).
+  * Jayson Tatum is averaging 26.7 points, 6.7 assists and 6.9 boards.
+  * Paul George averages 19.2 points, 5.2 rebounds and 3.9 assists.
+  * Derrick White's numbers on the season are 12.5 points, 3.3 boards and 4.7 assists per contest, shooting 40.9% from the field and 30.6% from downtown, with an average of 1.8 made 3-pointers.
+  * Payton Pritchard is averaging 12.7 points, 3.1 rebounds and 4.2 assists.
+  * Neemias Queta is averaging 10.5 points, 7.7 rebounds and 1.9 assists.
 
 
 ## Mavericks Leaders
-  * Cooper Flagg averages 24.8 points, 6.3 rebounds and 6.8 assists. He is also sinking 47.8% of his shots from the field and 31.8% from beyond the arc, with 1.6 triples per game.
-  * The Mavericks receive 21.3 points per game from Kyrie Irving, plus 3.7 rebounds and 4.7 assists.
-  * The Mavericks are receiving 13.6 points, 6.6 rebounds and 1.2 assists per game from P.J. Washington.
-  * Per game, Daniel Gafford gets the Mavericks 8.9 points, 5.5 rebounds and 2.1 assists, plus 0.7 steals and 1.6 blocks (seventh in league).
-  * The Mavericks are receiving 9.2 points, 5.1 boards and 1.2 assists per game from Zaccharie Risacher.
+  * Cooper Flagg averages 24.8 points, 6.3 rebounds and 6.8 assists. He is also sinking 47.8% of his shots from the floor and 31.8% from 3-point range, with 1.6 triples per contest.
+  * The Mavericks receive 21.3 points per game from Kyrie Irving, plus 3.7 boards and 4.7 assists.
+  * The Mavericks get 13.6 points per game from P.J. Washington, plus 6.6 boards and 1.2 assists.
+  * The Mavericks are receiving 8.9 points, 5.5 boards and 2.1 assists per game from Daniel Gafford.
+  * Zaccharie Risacher's numbers on the season are 9.2 points, 5.1 rebounds and 1.2 assists per contest. He is making 46.4% of his shots from the floor and 29.2% from 3-point range, with an average of 1 treys.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -612,24 +625,24 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-1h
+6h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-1h
+6h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-4h
+9h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
-## [Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-8h
-Find Mavericks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
-[](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+13h
+Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
+[](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
 
 
@@ -647,7 +660,7 @@ START YOUR OWN WINNING STREAK
 # Nets vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Nets vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc3f7bfcc5aadd538ba0945f9c5d64c996129c08e-3842x2561.jpg%3Frect%3D0%2C331%2C3842%2C1901%26w%3D964%26h%3D477&w=1920&q=100)
 ## Nets vs. Thunder Game Info
@@ -657,7 +670,7 @@ Link
   * **Coverage:** YES, DAZN-YES, KSBI, and Thunder+
 
 
-The Oklahoma City Thunder (10-10) will try to stop a four-game win streak when they visit the Brooklyn Nets (5-14) on Monday, November 30, 2026 at Barclays Center as 8.5-point favorites. The game airs at 7:30 p.m. ET on YES, DAZN-YES, KSBI, and Thunder+. The matchup has an over/under set at 225.5 points.
+The Oklahoma City Thunder (10-10) will look to stop a four-game win streak when they visit the Brooklyn Nets (5-14) on Monday, November 30, 2026 at Barclays Center as 9.5-point favorites. The contest airs at 7:30 p.m. ET on YES, DAZN-YES, KSBI, and Thunder+. The over/under is set at 225.5 for the matchup.
 ## Nets vs. Thunder Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -667,30 +680,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Thunder win (80.6%)
 ## Nets vs. Thunder Betting Trends
-  * The Thunder have put together an 8-12-0 record against the spread this season.
-  * Against the spread, the Nets are 10-9-0 this year.
-  * This season, Thunder games have hit the over 11 times out of 19 chances.
-  * Nets games this season have hit the over on 13 of 19 set point totals (68.4%).
-  * Oklahoma City has covered the spread in a higher percentage of its home games than away games. It has covered four times in eight opportunities when playing at home, and it has covered four times in 12 opportunities in away games.
-  * At home, the Thunder go over the total 50% of the time (four of eight games). They hit the over more often on the road, eclipsing the total in 58.3% of games (seven of 12).
-  * Against the spread, Brooklyn has had better results on the road (8-4-0) than at home (2-5-0).
-  * Nets games have gone above the over/under 71.4% of the time at home (five of seven), and 66.7% of the time on the road (eight of 12).
+  * The Thunder have covered the spread eight times over 20 games with a set spread.
+  * Against the spread, the Nets are 10-9-0 this season.
+  * Thunder games have gone over the total 11 times out of 19 chances this season.
+  * Nets games this year have gone over the total in 13 of 19 opportunities (68.4%).
+  * Oklahoma City has done a better job covering the spread when playing at home (4-4-0) than it has in road tilts (4-8-0).
+  * In terms of point totals, the Thunder hit the over less often when playing at home, as they've eclipsed the total four times in eight opportunities this season (50%). In road games, they have hit the over seven times in 12 opportunities (58.3%).
+  * In 2026-27 against the spread, Brooklyn has a lower winning percentage at home (.286, 2-5-0 record) than away (.667, 8-4-0).
+  * In 2026-27, a higher percentage of the Nets' games have finished above the over/under at home (71.4%, five of seven) than away (66.7%, eight of 12).
 
 
 ## Thunder Leaders
-  * Shai Gilgeous-Alexander is averaging 32.0 points, 4.8 assists and 3.8 boards.
-  * Isaiah Hartenstein averages 8.1 points, 10.9 boards and 4.0 assists.
-  * Ajay Mitchell averages 17.6 points, 3.6 rebounds and 3.7 assists, shooting 48.8% from the field and 32.8% from beyond the arc, with 1.1 made treys per game.
+  * Shai Gilgeous-Alexander's numbers on the season are 32 points, 3.8 rebounds and 4.8 assists per contest, shooting 48% from the floor and 37.3% from downtown, with an average of 2.5 made 3-pointers.
+  * Isaiah Hartenstein's numbers on the season are 8.1 points, 10.9 boards and 4 assists per game, shooting 51.9% from the field.
+  * Ajay Mitchell averages 17.6 points, 3.6 rebounds and 3.7 assists.
   * Jared McCain is averaging 13.7 points, 1.6 assists and 3.4 boards.
-  * Kenrich Williams averages 8.5 points, 4.0 boards and 1.6 assists, shooting 47.7% from the floor and 43.7% from downtown, with 1.6 made 3-pointers per contest.
+  * Kenrich Williams averages 8.5 points, 4 boards and 1.6 assists, shooting 47.7% from the floor and 43.7% from beyond the arc, with 1.6 made treys per game.
 
 
 ## Nets Leaders
-  * Julius Randle averages 22.2 points for the Nets, plus 6.0 rebounds and 4.5 assists.
-  * Per game, Michael Porter Jr. provides the Nets 19.2 points, 6.8 boards and 1.7 assists. He also averages 1.2 steals and 0.3 blocks.
-  * Day'Ron Sharpe's numbers on the season are 9.4 points, 7.7 boards and 4.1 assists per game. He is sinking 56.1% of his shots from the field.
-  * Noah Clowney averages 7.4 points, 4.1 boards and 1.2 assists. He is sinking 44.1% of his shots from the floor and 32.8% from beyond the arc, with 1.2 triples per contest.
-  * Mikel Brown Jr.'s numbers on the season are 12.3 points, 1.9 rebounds and 3.6 assists per game. He is draining 37.7% of his shots from the field and 35.2% from 3-point range, with an average of 2.1 triples.
+  * Julius Randle averages 22.2 points, 6 boards and 4.5 assists. He is also draining 49.3% of his shots from the floor and 34.4% from beyond the arc, with 1.6 triples per contest.
+  * The Nets are receiving 19.2 points, 6.8 rebounds and 1.7 assists per game from Michael Porter Jr.
+  * The Nets get 9.4 points per game from Day'Ron Sharpe, plus 7.7 rebounds and 4.1 assists.
+  * The Nets receive 7.4 points per game from Noah Clowney, plus 4.1 boards and 1.2 assists.
+  * Per game, Mikel Brown Jr. gives the Nets 12.3 points, 1.9 rebounds and 3.6 assists, plus 0.7 steals and 0.1 blocks.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -700,22 +713,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-1h
+6h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-1h
+6h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-4h
+9h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
-## [Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-8h
-Find Mavericks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
-[](https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
+13h
+Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
+[](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
