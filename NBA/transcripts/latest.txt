@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-11-30 | updated 2026-11-30 18:36 ET
+# NBA transcripts | 2026-11-30 | updated 2026-11-30 18:51 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 16 files in NBA/transcripts/2026-11-30:
 NBA/transcripts/2026-11-30/14BROIzBHOw_FantasyAlarm_NBA_DFS_Picks_Today_11_30_DraftKings_Lineup_Strategy_Top_Values.txt
@@ -26,7 +26,7 @@ NONE    channel VSiN: nothing new in the date window (or everything already save
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NOCAPS  RotoGrinders aNkAxpjPm2w NBA DFS Picks & Strategy for #DraftKings & #FanDuel (11/30/2  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  DFSArmy qXzZ4MEGrJc NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
+NOCAPS  DFSArmy qXzZ4MEGrJc NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 DEFER   Stokastic zIg-cR9joZs NBA DFS Strategy Friday 12/4/26 | DraftKings & FanDuel NBA L  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
 DEFER   Stokastic 6LOOxC8v3iI NBA DFS Live Before Lock (Friday 12/4/26) | DraftKings & Fan  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
@@ -47,7 +47,7 @@ UPCOMING SportsLine sUF-7r5_pnE College Basketball Bets + NBA Picks + NHL | Earl
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-11-30/14BROIzBHOw_FantasyAlarm_NBA_DFS_Picks_Today_11_30_DraftKings_Lineup_Strategy_Top_Values.txt  (9,489 words, via Groq)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
