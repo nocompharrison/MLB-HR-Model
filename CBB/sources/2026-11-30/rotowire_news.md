@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-11-30 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-11-30 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,42 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Melvin Council](https://www.rotowire.com/cbasketball/player/melvin-council-22939)
+Remains in walking boot
+**G** Kansas
+Foot
+November 30, 2026
+Council (foot) won't be reevaluated until his walking boot comes off in seven-to-10 days, [Matt Tait of R1S1](https://x.com/mctait/status/2127478499829051688) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Tyran Stokes](https://www.rotowire.com/cbasketball/player/tyran-stokes-28068)
+Unlikely to play Tuesday
+**G** Kansas
+Lower Body
+November 30, 2026
+Stokes (lower leg) is unlikely to play Tuesday against Northern Iowa, per [Matt Tait of R1S1](https://x.com/mctait/status/2127478691433443634?a=2mNlFvo_UBHvuohmzk8&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
+[Boogie Fland](https://www.rotowire.com/cbasketball/player/boogie-fland-23411)
+Game-time call vs. Duke
+**G** Florida
+Shoulder
+November 30, 2026
+Fland (shoulder) will be a game-time decision for Florida's tilt with Duke on Tuesday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2127469511423275231?a=TdIP2hOFZ-b9DT5fuqc&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
+[Tae Davis](https://www.rotowire.com/cbasketball/player/tae-davis-20532)
+Granted temporary restraining order
+**F** Oklahoma
+Undisclosed
+November 30, 2026
+Davis has been granted a temporary restraining order in his NCAA eligibility case, [Brody Lusk of 247Sports](https://x.com/BrodyLusk247/status/2127439034075250733) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Washington](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington.png?v=16)
 [Tayshawn Comer](https://www.rotowire.com/cbasketball/player/tayshawn-comer-21141)
 Remains quiet in win
@@ -175,39 +211,6 @@ Adds 16 points in win
 **F** Boise State
 November 29, 2026
 Carmichael closed with 16 points (6-10 FG, 4-7 3Pt), five rebounds and one assist in 27 minutes during Sunday's 97-73 win over North Dakota State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Boise State](https://assets.rotowire.com/images/teamlogo/cbasketball/Boise-State.png?v=16)
-[Rayzhon Bergersen](https://www.rotowire.com/cbasketball/player/rayzhon-bergersen-26437)
-Knocks in 10 points
-**G** Boise State
-November 29, 2026
-Bergersen logged 10 points (4-7 FG, 2-5 3Pt), four rebounds, one assist and two steals across 24 minutes during Sunday's 97-73 victory over North Dakota State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oregon State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon-State.png?v=16)
-[Josiah Lake](https://www.rotowire.com/cbasketball/player/josiah-lake-22635)
-Puts up season-high 22 points
-**G** Oregon State
-November 29, 2026
-Lake contributed 22 points (8-12 FG, 2-5 3Pt, 4-9 FT), four rebounds, three assists and one steal in 36 minutes during Sunday's 85-76 OT victory over Milwaukee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oregon State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon-State.png?v=16)
-[Legend Smiley](https://www.rotowire.com/cbasketball/player/legend-smiley-27355)
-Starts, scores 15
-**G** Oregon State
-November 29, 2026
-Smiley recorded 15 points (5-9 FG, 5-7 3Pt), two rebounds and one assist over 32 minutes during Sunday's 85-76 OT win over Milwaukee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oregon State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon-State.png?v=16)
-[Daniel Freitag](https://www.rotowire.com/cbasketball/player/daniel-freitag-23458)
-Sits out with injury
-**G** Oregon State
-Undisclosed
-November 29, 2026
-Freitag (undisclosed) did not play in Sunday's win over UW-Milwaukee.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

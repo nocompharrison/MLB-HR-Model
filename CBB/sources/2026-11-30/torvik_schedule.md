@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261130 | fetched: 2026-11-30 11:17 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261130 | fetched: 2026-11-30 17:02 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -41,7 +41,7 @@ at 227 [Houston Christian](https://barttorvik.com/team.php?team=Houston+Christia
 |  07:30 PM  |  0 [Champion Chris.](https://barttorvik.com/team.php?team=Champion+Chris.&year=2027)   
 at 108 [McNeese St.](https://barttorvik.com/team.php?team=McNeese+St.&year=2027) ESPN+  | [McNeese St. (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Champion+Chris.&t2l=McNeese+St.&)  | -0  | [](https://barttorvik.com/box.php?muid=Champion+Chris.McNeese+St.11-30&year=2027)  |  
 |  12:00 PM  |  0 [S'western Adventist](https://barttorvik.com/team.php?team=S%27western+Adventist&year=2027)   
-at 215 [Texas A&M Corpus Chris](https://barttorvik.com/team.php?team=Texas+A%26M+Corpus+Chris&year=2027) ESPN+  | [Texas A&M Corpus Chris (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=S%27western+Adventist&t2l=Texas+A%26M+Corpus+Chris&)  | -7  | [](https://barttorvik.com/box.php?muid=S%27western+AdventistTexas+A%26M+Corpus+Chris11-30&year=2027)  |  
+at 215 [Texas A&M Corpus Chris](https://barttorvik.com/team.php?team=Texas+A%26M+Corpus+Chris&year=2027) ESPN+  | [Texas A&M Corpus Chris (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=S%27western+Adventist&t2l=Texas+A%26M+Corpus+Chris&)  | -7  | [Texas A&M Corpus Chris, 79-36](https://barttorvik.com/box.php?muid=S%27western+AdventistTexas+A%26M+Corpus+Chris11-30&year=2027)  |  
 |  08:00 PM  |  0 [Peru St.](https://barttorvik.com/team.php?team=Peru+St.&year=2027)   
 at 252 [UMKC](https://barttorvik.com/team.php?team=UMKC&year=2027) Summit League Network  | [UMKC (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Peru+St.&t2l=UMKC&)  | -10  | [](https://barttorvik.com/box.php?muid=Peru+St.UMKC11-30&year=2027)  |  
 |  07:00 PM  |  0 [Central Penn](https://barttorvik.com/team.php?team=Central+Penn&year=2027)   
