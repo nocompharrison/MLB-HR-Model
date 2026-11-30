@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-30 16:12 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-11-30 18:09 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30
 ![FanDuel Staff](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://www.fanduel.com/research/author/fanduel-staff)
-6h
+8h
 Link
 ![NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F80b59952653c20f6cb3997b3433f3517d7e136f4-6134x4089.jpg%3Frect%3D587%2C0%2C5236%2C2591%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -34,10 +34,23 @@ _Please note: lines and projections are subject to change throughout the day aft
 ## NBA Prop Bets for Today: Best NBA Props
 ### [Christian Braun Over 4.5 Rebounds (-114)](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-detroit-pistons-36372984)
 Nuggets at Pistons — 7:00 p.m. ET
-Christian Braun - Rebounds
-Christian Braun Over
-O 4.5
--120
+Moneyline
+Total Points
+Spread
+[Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds)
+@
+* * *
+[Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/odds)
++148
+O 217.5
+-110
++4.5
+-110
+-176
+U 217.5
+-110
+-4.5
+-110
 Dec 1 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-detroit-pistons-36372984)
 Odds/lines subject to change
 [Christian Braun](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/roster) has cleared 4.5 rebounds in eight of his last 10 appearances, a compelling recent hit rate for a modest line. The [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/roster)’ wing collected eight boards in Friday’s win over Utah and also posted eight against Chicago and five against Houston in recent outings. Braun logged 32 minutes against the Jazz, giving him a dependable rebounding opportunity when the rotation is intact. Against the [Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/roster), volume and playing time make five rebounds an attainable target.
@@ -77,16 +90,16 @@ Total Points
 @
 * * *
 [Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/sacramento-kings/odds)
--130
--2.5
--105
-O 229.5
+-124
+-1.5
 -115
-+110
-+2.5
--115
-U 229.5
+O 230.5
+-110
++106
++1.5
 -105
+U 230.5
+-110
 Dec 1 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-sacramento-kings-36372981)
 Odds/lines subject to change
 [Trey Murphy III](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster) has cleared 2.5 assists in seven of his past 10 games, making a three-assist target appealing at near-even money. The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster)’ wing has logged sizable minutes recently, including 34 against the Clippers and 35 against Phoenix. He is more than a spot-up scorer and shooter, and the low assist threshold means he needs only a handful of successful passes to clear this line. A date with the [Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/teams) is a friendly one as the Kings rank eighth in pace and next to last in defensive rating.
@@ -127,22 +140,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-6h
+8h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-6h
+8h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-9h
+11h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-13h
+15h
 Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
@@ -162,7 +175,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30
 ![FanDuel Staff](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://www.fanduel.com/research/author/fanduel-staff)
-6h
+8h
 Link
 ![NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc1d90b526da6857090f2d6234a6e045dd7b9ed20-4000x2250.jpg%3Frect%3D161%2C0%2C3678%2C1820%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -183,7 +196,7 @@ Lakers at Rockets — 7:30 p.m. ET
 Spread
 Houston Rockets
 -6.5
--108
+-105
 Dec 1 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/los-angeles-lakers-@-houston-rockets-36372987)
 Odds/lines subject to change
 The [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) enter this matchup with a +9.9 net rating, compared with +6.4 for the [Los Angeles Lakers](https://sportsbook.fanduel.com/teams/nba/teams). Houston also owns a 122.2 offensive rating, the NBA’s best, and holds opponents to 112.2 points per 100 possessions. 
@@ -194,7 +207,7 @@ Spurs at Bucks — 8:00 p.m. ET
 Spread
 San Antonio Spurs
 -8.5
--110
+-108
 Dec 1 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-milwaukee-bucks-36372983)
 Odds/lines subject to change
 The [San Antonio Spurs](https://sportsbook.fanduel.com/teams/nba/teams) have been the strongest net-rating team in the league at +11.6 points per 100 possessions while the [Milwaukee Bucks](https://sportsbook.fanduel.com/teams/nba/milwaukee-bucks/roster) sit at -10.4, a staggering 22-point differential between the two teams. 
@@ -206,7 +219,7 @@ Celtics at Mavericks — 8:00 p.m. ET
 Total Points
 Under
 U 218.5
--110
+-105
 Dec 1 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-dallas-mavericks-36372986)
 Odds/lines subject to change
 The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/roster) rank among the NBA’s slowest teams at only 96.7 possessions per 48 minutes, a natural starting point for an under. 
@@ -216,8 +229,8 @@ Although [Jayson Tatum](https://sportsbook.fanduel.com/teams/nba/roster/jayson-t
 Pelicans at Kings — 10:00 p.m. ET
 Total Points
 Over
-O 229.5
--115
+O 230.5
+-110
 Dec 1 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-sacramento-kings-36372981)
 Odds/lines subject to change
 The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster) and [Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/sacramento-kings/roster) both have vulnerable defenses, allowing 117.6 and 119.2 points per 100 possessions, respectively. They also play at elevated tempos (100.9 possessions per 48 minutes for New Orleans and 100.2 for Sacramento), offering enough opportunities for a high-scoring contest. 
@@ -243,22 +256,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-6h
+8h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-6h
+8h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-9h
+11h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-13h
+15h
 Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
@@ -278,7 +291,7 @@ START YOUR OWN WINNING STREAK
 # NBA Predictions, Odds and Betting Lines - November 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-16h
+18h
 Link
 ![NBA Predictions, Odds and Betting Lines - November 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fb6f2dab7d0a8681db268616bab842ef894a83a30-2076x1384.jpg%3Frect%3D0%2C179%2C2076%2C1027%26w%3D964%26h%3D477&w=1920&q=100)
 Today's NBA slate has plenty of exciting matchups in store. Among those games is the Denver Nuggets taking on the Detroit Pistons.
@@ -361,22 +374,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-6h
+8h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-6h
+8h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-9h
+11h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-13h
+15h
 Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
@@ -396,7 +409,7 @@ START YOUR OWN WINNING STREAK
 # Rockets vs. Lakers Prediction, Odds, Picks, Best Bets for Nov. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+15h
 Link
 ![Rockets vs. Lakers Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F112f4e85e1ab72cddfe13b6c55b0c59120b70f2f-4950x4304.jpg%3Frect%3D0%2C928%2C4950%2C2449%26w%3D964%26h%3D477&w=1920&q=100)
 ## Rockets vs. Lakers Game Info
@@ -449,22 +462,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-6h
+8h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-6h
+8h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-9h
+11h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-13h
+15h
 Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
@@ -484,7 +497,7 @@ START YOUR OWN WINNING STREAK
 # Pistons vs. Nuggets Prediction, Odds, Picks, Best Bets for Nov. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+15h
 Link
 ![Pistons vs. Nuggets Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0fe32716bd2f6f266e4707e7e19690791888d682-3048x2032.jpg%3Frect%3D0%2C262%2C3048%2C1508%26w%3D964%26h%3D477&w=1920&q=100)
 ## Pistons vs. Nuggets Game Info
@@ -537,22 +550,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-6h
+8h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-6h
+8h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-9h
+11h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-13h
+15h
 Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
@@ -572,7 +585,7 @@ START YOUR OWN WINNING STREAK
 # Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+15h
 Link
 ![Mavericks vs. Celtics Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F59637fa7952fd0fc6536dd8963881f43b0e7f6e6-3936x2632.jpg%3Frect%3D0%2C342%2C3936%2C1948%26w%3D964%26h%3D477&w=1920&q=100)
 ## Mavericks vs. Celtics Game Info
@@ -625,22 +638,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-6h
+8h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-6h
+8h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-9h
+11h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-13h
+15h
 Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
@@ -660,7 +673,7 @@ START YOUR OWN WINNING STREAK
 # Nets vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+15h
 Link
 ![Nets vs. Thunder Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc3f7bfcc5aadd538ba0945f9c5d64c996129c08e-3842x2561.jpg%3Frect%3D0%2C331%2C3842%2C1901%26w%3D964%26h%3D477&w=1920&q=100)
 ## Nets vs. Thunder Game Info
@@ -713,22 +726,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
-6h
+8h
 What are the best NBA prop bets to target today?
 [](https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks Today: 4 NBA Predictions and Best Bets for Monday, Nov. 30](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
-6h
+8h
 NBA betting picks for Monday. What are today's best NBA bets?
 [](https://www.fanduel.com/research/nba-picks-today-predictions-best-bets-monday-nov-30)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Kings vs. Pelicans Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-9h
+11h
 Find Kings vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/kings-vs-pelicans-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Spurs Prediction, Odds, Picks, Best Bets for Nov. 30](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
-13h
+15h
 Find Bucks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Nov. 30 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-spurs-prediction-nba-odds-spread-best-bets-for-11-30-2026)
 
