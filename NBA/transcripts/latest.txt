@@ -1,6 +1,7 @@
-# NBA transcripts | 2026-11-30 | updated 2026-11-30 18:06 ET
+# NBA transcripts | 2026-11-30 | updated 2026-11-30 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 15 files in NBA/transcripts/2026-11-30:
+# 16 files in NBA/transcripts/2026-11-30:
+NBA/transcripts/2026-11-30/14BROIzBHOw_FantasyAlarm_NBA_DFS_Picks_Today_11_30_DraftKings_Lineup_Strategy_Top_Values.txt
 NBA/transcripts/2026-11-30/3f7dKIVrAK8_NBAGamblingPod_NBA_Monday_Picks_11_30_26_NBA_Bets_Player_Props_and_Predictions.txt
 NBA/transcripts/2026-11-30/5d7UOulQueU_SportsLine_Monday_Night_Football_Picks_NBA_Bets_NHL_Early_Edge.txt
 NBA/transcripts/2026-11-30/LLMDWGW6HWc_Stokastic_NBA_DFS_Strategy_Monday_11_30_26_DraftKings_FanDuel_NBA_Lineup_Picks.txt
@@ -46,7 +47,7 @@ UPCOMING SportsLine sUF-7r5_pnE College Basketball Bets + NBA Picks + NHL | Earl
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm 14BROIzBHOw NBA DFS Picks Today 11/30 | DraftKings Lineup Strategy & Top  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBA/transcripts/2026-11-30/14BROIzBHOw_FantasyAlarm_NBA_DFS_Picks_Today_11_30_DraftKings_Lineup_Strategy_Top_Values.txt  (9,489 words, via Groq)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
