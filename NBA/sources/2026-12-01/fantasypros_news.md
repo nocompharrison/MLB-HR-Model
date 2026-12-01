@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-01 11:06 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-01 15:35 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,17 +7,101 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Fred VanVleet](https://images.fantasypros.com/images/players/nba/3247/headshot/100x100.png)](https://www.fantasypros.com/nba/players/fred-vanvleet.php)
+G - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/fred-vanvleet.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/fred-vanvleet.php)  
+[» More News](https://www.fantasypros.com/nba/news/fred-vanvleet.php)
+[Fred VanVleet ruled out Tuesday ](https://www.fantasypros.com/nba/news/623925/fred-vanvleet-ruled-out-tuesday.php)  
+
+Tue, Dec 1st 3:20pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Fred VanVleet has been ruled out for Tuesday’s game against the Raptors. 
+**_Fantasy Impact:_** VanVleet played 32 minutes in Monday's win over the Lakers. He will sit the second game of the back-to-back. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Yanic Konan Niederhauser](https://images.fantasypros.com/images/players/nba/6358/headshot/100x100.png)](https://www.fantasypros.com/nba/players/yanic-konan-niederhauser.php)
+C - LAC
+[» Rankings](https://www.fantasypros.com/nba/players/yanic-konan-niederhauser.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/yanic-konan-niederhauser.php)  
+[» More News](https://www.fantasypros.com/nba/news/yanic-konan-niederhauser.php)
+[Yanic Konan Niederhauser (toe) ruled out Tuesday ](https://www.fantasypros.com/nba/news/623924/yanic-konan-niederhauser-toe-ruled-out-tuesday.php)  
+
+Tue, Dec 1st 3:19pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Yanic Konan Niederhauser has been ruled out for Tuesday’s game against the Suns. 
+**_Fantasy Impact:_** Niederhauser will remain sidelined with a toe injury. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jordan Clarkson](https://images.fantasypros.com/images/players/nba/2837/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-clarkson.php)
 G - NYK
 [» Rankings](https://www.fantasypros.com/nba/players/jordan-clarkson.php)  
 [» Stats](https://www.fantasypros.com/nba/stats/jordan-clarkson.php)  
 [» More News](https://www.fantasypros.com/nba/news/jordan-clarkson.php)
-[Jordan Clarkson (foot) listed questionable Tuesday ](https://www.fantasypros.com/nba/news/623862/jordan-clarkson-foot-listed-questionable-tuesday.php)  
+[Jordan Clarkson (foot) ruled out Tuesday ](https://www.fantasypros.com/nba/news/623913/jordan-clarkson-foot-ruled-out-tuesday.php)  
 
-Tue, Dec 1st 4:18am EST  
+Tue, Dec 1st 1:45pm EST  
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jordan Clarkson is listed as questionable for Tuesday’s game against the Bulls.
-**_Fantasy Impact:_** Clarkson was a late addition to the original injury report. He remains off the fantasy radar. 
+Jordan Clarkson has been ruled out for Tuesday’s game against the Bulls.
+**_Fantasy Impact:_** Clarkson had been a late addition to the injury report. He remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Josh Hart](https://images.fantasypros.com/images/players/nba/3345/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-hart.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/josh-hart.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/josh-hart.php)  
+[» More News](https://www.fantasypros.com/nba/news/josh-hart.php)
+[Josh Hart (calf) ruled out Tuesday](https://www.fantasypros.com/nba/news/623911/josh-hart-calf-ruled-out-tuesday.php)  
+
+Tue, Dec 1st 1:30pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Josh Hart (calf) has been ruled out for Tuesday’s contest between the New York Knicks and Chicago Bulls according to Tommy Beer. (Source: [Tommy Beer on Twitter ](https://x.com/tommybeer/status/2127829734658580652?a=sNW_9EacBZhT5WKD8tM&s=46))
+**_Fantasy Impact:_** Hart will sit out for a second consecutive contest for head coach Mike Brown due to calf tightness, with Landry Shamet to once again be rewarded with increased minutes in the starting five against the Bulls Tuesday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Nickeil Alexander-Walker](https://images.fantasypros.com/images/players/nba/4492/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)
+G - ATL
+[» Rankings](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/nickeil-alexander-walker.php)  
+[» More News](https://www.fantasypros.com/nba/news/nickeil-alexander-walker.php)
+[Nickeil Alexander-Walker (illness) now questionable Tuesday ](https://www.fantasypros.com/nba/news/623904/nickeil-alexander-walker-illness-now-questionable-tuesday.php)  
+
+Tue, Dec 1st 1:13pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Nickeil Alexander-Walker is listed as questionable for Tuesday’s game against the Heat. 
+**_Fantasy Impact:_** Alexander-Walker is a late addition to the injury report due to an illness. He will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
+F - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
+[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
+[Giannis Antetokounmpo (leg) now probable Tuesday ](https://www.fantasypros.com/nba/news/623903/giannis-antetokounmpo-leg-now-probable-tuesday.php)  
+
+Tue, Dec 1st 1:12pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Giannis Antetokounmpo is now probable for Tuesday’s game against the Hawks. 
+**_Fantasy Impact:_** Antetokounmpo is on track to be good to go. He should return to his starting role. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Josh Giddey](https://images.fantasypros.com/images/players/nba/5360/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-giddey.php)
+G - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/josh-giddey.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/josh-giddey.php)  
+[» More News](https://www.fantasypros.com/nba/news/josh-giddey.php)
+[Josh Giddey (ankle) off injury report Tuesday](https://www.fantasypros.com/nba/news/623898/josh-giddey-ankle-off-injury-report-tuesday.php)  
+
+Tue, Dec 1st 12:32pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Josh Giddey (ankle) is off of the injury report for Tuesday’s matchup between the Chicago Bulls and New York Knicks according to Joel Lorenzi. (Source: [Joel Lorenzi on Twitter](https://x.com/joelxlorenzi/status/2127814101711692086?a=w04HgD5B9Keb0lYqGmw&s=46))
+**_Fantasy Impact:_** Giddey is back in the lineup after a one-game absence for head coach Tiago Splitter, with Tre Jones relegated back to a bench role against the Knicks Tuesday night.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -203,90 +287,6 @@ Isaiah Joe scored 18 points (6-13 FG, 4-10 3PT, 2-2 FT) to go along with eight r
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![John Collins](https://images.fantasypros.com/images/players/nba/3330/headshot/100x100.png)](https://www.fantasypros.com/nba/players/john-collins.php)
-F - DET
-[» Rankings](https://www.fantasypros.com/nba/players/john-collins.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/john-collins.php)  
-[» More News](https://www.fantasypros.com/nba/news/john-collins.php)
-[John Collins drops 33 points Monday](https://www.fantasypros.com/nba/news/623819/john-collins-drops-33-points-sunday.php)  
-
-Tue, Dec 1st 2:31am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-John Collins scored 33 points (12-17 FG, 6-9 3PT, 3-5 FT) to go along with four rebounds and one assist in the Pistons 112-99 win over the Nuggets. 
-**_Fantasy Impact:_** Collins exploded for his season-high in points with Cade Cunningham (knee) and Jalen Duren (hamstring) both sidelined. He should remain in a bigger role for as long as they both remain sidelined. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Julian Strawther](https://images.fantasypros.com/images/players/nba/5499/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julian-strawther.php)
-G - DEN
-[» Rankings](https://www.fantasypros.com/nba/players/julian-strawther.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/julian-strawther.php)  
-[» More News](https://www.fantasypros.com/nba/news/julian-strawther.php)
-[Julian Strawther chips in 16 points Monday ](https://www.fantasypros.com/nba/news/623818/julian-strawther-chips-16-points-monday.php)  
-
-Tue, Dec 1st 2:29am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Julian Strawther scored 16 points (5-10 FG, 4-8 3PT, 2-4 FT) to go along with one rebound and four assists in the Nuggets 112-99 loss against the Pistons. 
-**_Fantasy Impact:_** Strawther took advantage of the opportunity in a spot start with Denver down three starters. He remains on the streaming radar when in the starting lineup. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Cameron Johnson](https://images.fantasypros.com/images/players/nba/4558/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cameron-johnson-g.php)
-F - DEN
-[» Rankings](https://www.fantasypros.com/nba/players/cameron-johnson-g.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/cameron-johnson-g.php)  
-[» More News](https://www.fantasypros.com/nba/news/cameron-johnson-g.php)
-[Cameron Johnson scores 18 points Monday ](https://www.fantasypros.com/nba/news/623817/cameron-johnson-scores-18-points-monday.php)  
-
-Tue, Dec 1st 2:27am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Cameron Johnson scored 18 points (6-16 FG, 1-7 3PT, 5-6 FT) to go along with three rebounds, one assist and four steals in the Nuggets 112-99 loss against the Pistons. 
-**_Fantasy Impact:_** Johnson set his seaaon high with four steals. He struggled from deep as a shooter, but still just missed scoring 20 points. He saw more shooting opportunity with Denver down three starters. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Brandon Miller](https://images.fantasypros.com/images/players/nba/5982/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-miller.php)
-F - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/brandon-miller.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/brandon-miller.php)  
-[» More News](https://www.fantasypros.com/nba/news/brandon-miller.php)
-[Brandon Miller fills stat sheet Monday ](https://www.fantasypros.com/nba/news/623816/brandon-miller-fills-stat-sheet-monday.php)  
-
-Tue, Dec 1st 2:23am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Brandon Miller scored 24 points (8-20 FG, 2-10 3PT, 6-8 FT) to go along with three rebounds, six assists, one steal and one block in the Hornets 115-103 win over the Wizards. 
-**_Fantasy Impact:_** Miller struggled from deep, but shot more efficiently from inside the arc. His efficiency has been an issue at times this season, but he has still continued to score at a high level. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Coby White](https://images.fantasypros.com/images/players/nba/4472/headshot/100x100.png)](https://www.fantasypros.com/nba/players/coby-white.php)
-G - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/coby-white.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/coby-white.php)  
-[» More News](https://www.fantasypros.com/nba/news/coby-white.php)
-[Coby White drops 32 points Monday ](https://www.fantasypros.com/nba/news/623815/coby-white-drops-32-points-monday.php)  
-
-Tue, Dec 1st 2:20am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Coby White scored 32 points (11-20 FG, 7-12 3PT, 3-4 FT) to go along with two rebounds and two assists in the Hornets 115-103 win over the Wizards. 
-**_Fantasy Impact:_** White reached the 30 point mark for the second straight game. He did so in an efficient manner in Monday's win. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Trae Young](https://images.fantasypros.com/images/players/nba/3473/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trae-young.php)
-G - WAS
-[» Rankings](https://www.fantasypros.com/nba/players/trae-young.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/trae-young.php)  
-[» More News](https://www.fantasypros.com/nba/news/trae-young.php)
-[Trae Young drops 26 points Monday ](https://www.fantasypros.com/nba/news/623814/trae-young-drops-26-points-monday.php)  
-
-Tue, Dec 1st 2:18am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Trae Young scored 26 points (9-15 FG, 5-9 3PT, 3-5 FT) to go along with two rebounds, seven assists and three steals in the Wizards 115-103 loss against the Hornets. 
-**_Fantasy Impact:_** Young posted one of his best and most efficient scoring performances he has had in recent games. It was a good first game for him under a new coach. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)[ FantasyDraft Portal ](https://page.fantasydraft.com/nba/?m=fantasypros_pxvhhybg&r=fantasypros&utm_source=fantasypros&utm_m)[ DraftKings Platform ](https://www.draftkings.com/gateway?s=459044022)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a6598989c9d9a9a98969d9666uokewi0e0y64646i6k6e6e64606k60)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a6598989c9d9a9a98969d9666uokewi0e0y64646i6k6e6e64606k60)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
