@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-01 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-01 18:05 ET -->
 
 # NBA DFS Picks Today
 December 1, 2026
@@ -23,37 +23,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Tuesday, December 1 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (ATL @ MIA) Chicago Bulls (NYK @ CHI) Cleveland Cavaliers (IND @ CLE) Golden State Warriors (UTA @ GSW) Houston Rockets (TOR @ HOU) Indiana Pacers (IND @ CLE) Los Angeles Clippers (LAC @ PHX) Memphis Grizzlies (MEM @ PHI) Miami Heat (ATL @ MIA) Minnesota Timberwolves (MIN @ POR) New York Knicks (NYK @ CHI) Philadelphia 76ers (MEM @ PHI) Phoenix Suns (LAC @ PHX) Portland Trail Blazers (MIN @ POR) Toronto Raptors (TOR @ HOU) Utah Jazz (UTA @ GSW)
-Houston RocketsTOR @ HOU - 8:30 PM ET
-**[Isaiah Crawford](https://www.rotowire.com/basketball/player/isaiah-crawford-6313)** _F_ OUT2:05 PM ET
-#### Out again Tuesday
-Crawford (knee) has been ruled out for Tuesday's game against Toronto.
+Indiana PacersIND @ CLE - 7:00 PM ET
+**[T.J. McConnell](https://www.rotowire.com/basketball/player/tj-mcconnell-3760)** _G_ 5:50 PM ET
+#### Available to play Tuesday
+McConnell (hamstring) is available for Tuesday's game against the Cavaliers, Dustin Dopirak of The Indianapolis Star reports.
 Analysis
-Crawford will miss his second consecutive contest due to a left knee hyperextension. The forward is averaging just 5.4 minutes across 13 appearances this season, so his absence shouldn't significantly impact Houston's rotation.
-Los Angeles ClippersLAC @ PHX - 9:00 PM ET
-**[Yanic Konan Niederhauser](https://www.rotowire.com/basketball/player/yanic-konan-niederhauser-6616)** _C_ OUT2:05 PM ET
-#### Won't play Tuesday
-Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.
+McConnell has battled bilateral hamstring issues, though he will avoid his 13th absence of the 2026-27 campaign. The 34-year-old has averaged 13.6 minutes per contest this season. McConnell isn't expected to see more work than that for the foreseeable future, especially with Tyrese Haliburton (hamstring) in line to return Tuesday versus Cleveland.
+Miami HeatATL @ MIA - 7:30 PM ET
+**[Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)** _F_ _Top_ 5:49 PM ET
+#### Upgraded to available
+Larsson (hip) is listed as available for Tuesday's game against the Hawks.
 Analysis
-With Niederhauser now unavailable after initially carrying a questionable tag, the Clippers will be without a reserve center for a second straight game due to right toe soreness. His absence should leave more frontcourt playing time off the bench for Isaiah Jackson behind Brook Lopez.
-Houston RocketsTOR @ HOU - 8:30 PM ET
-**[Fred VanVleet](https://www.rotowire.com/basketball/player/fred-vanvleet-3935)** _G_ OUT _Top_ 2:02 PM ET
-#### Sitting out Tuesday
-VanVleet (rest) is out for Tuesday's game against Toronto.
+The swingman is fighting through a bout of left hip inflammation to suit up Tuesday. Larsson has started seven consecutive games, averaging 11.6 points, 3.4 rebounds, 3.0 assists and 1.0 steals in 26.7 minutes per game during that stretch.
+Miami HeatATL @ MIA - 7:30 PM ET
+**[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)** _F_ _Top_ 5:49 PM ET
+#### Available to play
+Antetokounmpo (leg) is available for Tuesday's game against the Hawks.
 Analysis
-The veteran point guard is sitting out the back end of this back-to-back set. Reed Sheppard should play a larger role in the backcourt for the Rockets on Tuesday and is worth streaming in most fantasy leagues.
-New York KnicksNYK @ CHI - 8:00 PM ET
-**[Josh Hart](https://www.rotowire.com/basketball/player/josh-hart-4136)** _F_ OUT _Top_ 1:42 PM ET
-#### Won't play Tuesday
-Hart (calf) is out for Tuesday's game against the Bulls.
+Antetokounmpo will power through the leg issue and should see his usual minutes. He's averaging 28.5 points, 13.1 rebounds, 5.2 assists, 0.9 steals and 1.2 blocks per game this season.
+Cleveland CavaliersIND @ CLE - 7:00 PM ET
+**[James Harden](https://www.rotowire.com/basketball/player/james-harden-3018)** _G_ Q _Top_ 5:09 PM ET
+#### Now listed as questionable
+Harden (illness) is listed as questionable for Tuesday's game against the Pacers.
 Analysis
-Hart is sitting out the front end of this back-to-back set. Landry Shamet should draw the start for the Knicks on Tuesday and see a boost in streaming value.
-New York KnicksNYK @ CHI - 8:00 PM ET
-**[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)** _G_ OUT1:24 PM ET
-#### Ruled out Tuesday
-Clarkson (foot) has been ruled out for Tuesday's game against Chicago.
+Harden recently appeared on the injury report due to an illness. If the multi-time All-Star ends up missing his second game of the 2026-27 campaign, it could mean additional minutes for Tyrese Proctor and Meleek Thomas. Donovan Mitchell would presumably handle the ball more, resulting in an uptick in usage.
+Portland Trail BlazersMIN @ POR - 11:00 PM ET
+**[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)** _C_ OUT4:03 PM ET
+#### Out sick Tuesday
+Williams (illness) is out for Tuesday's game against the Timberwolves.
 Analysis
-Clarkson will miss Tuesday's contest due to right plantar fasciitis after returning from a five-game absence Sunday against Atlanta. Miles McBride and Jose Alvarado could see additional minutes. Clarkson's next opportunity to play comes Wednesday against Milwaukee.
-Show 5 more (7 remaining)
+Williams can be deemed day-to-day going forward. His absence forces Portland to lean more heavily on Donovan Clingan and opens up more playing time at center for Micah Potter off the bench.
+Show 5 more (12 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,9 +63,9 @@ DraftKings FanDuel
 Dec 2 - Main Slate - 9 games - 7:00 PM (lineups pending) Main Slate - 6 games - 7:00 PM Main Slate - 2 games - 10:00 PM Dec 2 - Main Slate - 2 games - 9:00 PM (lineups pending) Dec 2 - Main Slate - 6 games - 8:00 PM (lineups pending) Main Slate - 2 games - 8:00 PM Dec 2 - Showdown - MIN @ LAC - 11:30 PM (lineups pending) Dec 2 - Showdown - MIN @ POR - 12:00 AM (lineups pending) Showdown - ATL @ MIA - 7:30 PM Dec 2 - Showdown - CHA @ BOS - 7:30 PM (lineups pending) Dec 2 - Showdown - DEN @ PHI - 7:00 PM (lineups pending) Showdown - LAC @ PHX - 9:00 PM Showdown - MEM @ PHI - 7:00 PM Dec 2 - Showdown - MIN @ LAC - 10:30 PM (lineups pending) Showdown - MIN @ POR - 11:00 PM Main Slate - 6 games - 7:00 PM Dec 2 - Main Slate - 9 games - 7:00 PM (lineups pending) All games (6) IND @ CLE - 7:00 PM ET MEM @ PHI - 7:00 PM ET ATL @ MIA - 7:30 PM ET NYK @ CHI - 8:00 PM ET TOR @ HOU - 8:30 PM ET LAC @ PHX - 9:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **IND @ CLE**
-O/U 238.57:00 PM ET
+O/U 235.57:00 PM ET
 PacersExpectedAway
-_Implied_**117.5** _Spread_**+3.5**  
+_Implied_**116.5** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Ivica Zubac  | $6,200  | 33.9  |  
@@ -74,18 +74,18 @@ _Implied_**117.5** _Spread_**+3.5**
 | SF  | Aaron Nesmith  | $5,000  | 24.0  |  
 | SG  | Andrew Nembhard  | $6,700  | 31.8  |  
 CavaliersExpectedHome
-_Implied_**121.0** _Spread_**-3.5**  
+_Implied_**119.0** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jarrett Allen  | $6,700  | 34.8  |  
 | PF  | Peyton Watson  | $5,700  | 26.2  |  
-| PG  | James Harden  | $7,800  | 40.4  |  
+| PG  | James HardenQ  | $7,800  | 40.4  |  
 | SF  | Jaylon Tyson  | $4,500  | 20.8  |  
 | SG  | Donovan Mitchell  | $9,000  | 46.4  |  
 **MEM @ PHI**
-O/U 225.57:00 PM ET
+O/U 224.57:00 PM ET
 GrizzliesExpectedAway
-_Implied_**110.5** _Spread_**+4.5**  
+_Implied_**110.5** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Isaiah StewartQ  | $4,100  | 21.1  |  
@@ -94,73 +94,73 @@ _Implied_**110.5** _Spread_**+4.5**
 | SF  | Jaylen Wells  | $4,200  | 20.7  |  
 | SG  | Cedric Coward  | $7,200  | 36.3  |  
 76ersExpectedHome
-_Implied_**115.0** _Spread_**-4.5**  
+_Implied_**114.0** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,700  | 42.2  |  
-| PF  | LeBron James  | $8,400  | 39.4  |  
+| PF  | LeBron James  | $8,400  | 39.3  |  
 | PG  | Tyrese Maxey  | $9,100  | 40.3  |  
 | SF  | Kentavious Caldwell-Pope  | $4,200  | 15.2  |  
 | SG  | VJ Edgecombe  | $6,900  | 31.4  |  
 **ATL @ MIA**
-O/U 235.57:30 PM ET
+O/U 235.47:30 PM ET
 HawksExpectedAway
-_Implied_**115.5** _Spread_**+4.5**  
+_Implied_**115.9** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,600  | 36.0  |  
 | PF  | Jalen Johnson  | $8,900  | 48.6  |  
 | PG  | Kingston Flemings  | $4,500  | 24.9  |  
 | SF  | Dyson Daniels  | $7,100  | 39.8  |  
-| SG  | Nickeil Alexander-WalkerQ  | $7,000  | 36.2  |  
+| SG  | Nickeil Alexander-Walker  | $7,000  | 36.2  |  
 HeatExpectedHome
-_Implied_**120.0** _Spread_**-4.5**  
+_Implied_**119.5** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Bam Adebayo  | $8,100  | 44.6  |  
-| PF  | Giannis AntetokounmpoP  | $11,300  | 59.3  |  
+| PF  | Giannis Antetokounmpo  | $11,300  | 59.3  |  
 | PG  | Davion Mitchell  | $7,200  | 35.3  |  
-| SF  | Pelle LarssonQ  | $4,800  | 24.6  |  
+| SF  | Pelle Larsson  | $4,800  | 24.6  |  
 | SG  | Klay Thompson  | $5,100  | 25.0  |  
 **NYK @ CHI**
-O/U 221.58:00 PM ET
+O/U 220.58:00 PM ET
 KnicksExpectedAway
-_Implied_**115.0** _Spread_**-8.5**  
+_Implied_**114.5** _Spread_**-8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Karl-Anthony Towns  | $9,800  | 48.1  |  
+| C  | Karl-Anthony Towns  | $9,800  | 48.0  |  
 | PF  | OG Anunoby  | $6,400  | 31.5  |  
 | PG  | Jalen Brunson  | $8,800  | 42.5  |  
 | SF  | Mikal Bridges  | $5,100  | 23.6  |  
 | SG  | Landry Shamet  | $4,900  | 20.6  |  
 BullsExpectedHome
-_Implied_**106.5** _Spread_**+8.5**  
+_Implied_**106.0** _Spread_**+8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jalen Smith  | $6,300  | 31.1  |  
-| PF  | Matas Buzelis  | $6,500  | 31.1  |  
-| PG  | Josh Giddey  | $7,900  | 35.6  |  
-| SF  | Isaac Okoro  | $4,600  | 19.1  |  
+| PF  | Matas Buzelis  | $6,500  | 31.2  |  
+| PG  | Josh Giddey  | $7,900  | 35.7  |  
+| SF  | Isaac Okoro  | $4,600  | 19.2  |  
 | SG  | Buddy Hield  | $5,500  | 27.3  |  
 **TOR @ HOU**
 O/U 214.58:30 PM ET
 RaptorsExpectedAway
-_Implied_**104.0** _Spread_**+6.5**  
+_Implied_**104.5** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jakob Poeltl  | $5,800  | 25.0  |  
-| PF  | Scottie Barnes  | $9,300  | 46.7  |  
-| PG  | Immanuel Quickley  | $7,700  | 35.6  |  
+| PF  | Scottie Barnes  | $9,300  | 46.6  |  
+| PG  | Immanuel Quickley  | $7,700  | 35.5  |  
 | SF  | Allen GravesQ  | $5,000  | 18.5  |  
-| SG  | Ja'Kobe Walter  | $5,700  | 25.9  |  
+| SG  | Ja'Kobe Walter  | $5,700  | 25.8  |  
 RocketsExpectedHome
-_Implied_**110.5** _Spread_**-6.5**  
+_Implied_**110.0** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alperen Sengun  | $9,600  | 42.5  |  
 | PF  | Jabari Smith  | $6,200  | 26.9  |  
 | PG  | Marcus Smart  | $3,600  | 18.7  |  
-| SF  | Kevin Durant  | $7,400  | 33.1  |  
+| SF  | Kevin Durant  | $7,400  | 33.2  |  
 | SG  | Amen Thompson  | $6,700  | 32.4  |  
 **LAC @ PHX**
 O/U 222.59:00 PM ET
@@ -170,7 +170,7 @@ _Implied_**108.0** _Spread_**+6.5**
 | --- | --- | --- | --- |  
 | C  | Brook Lopez  | $5,600  | 29.9  |  
 | PF  | Rui Hachimura  | $5,900  | 29.8  |  
-| PG  | Darius Garland  | $7,800  | 33.3  |  
+| PG  | Darius Garland  | $7,800  | 33.2  |  
 | SF  | Derrick Jones  | $4,500  | 18.7  |  
 | SG  | Brandon Ingram  | $6,500  | 29.4  |  
 SunsExpectedHome
@@ -198,11 +198,11 @@ AllGuardsForwardsCenters
 | 3  |  Kingston FlemingsATL - PG  | @ MIA  | $4,500  | 27  | 24.9  | **5.54**  |  
 | 4  |  Bam AdebayoMIA - C  | vs ATL  | $8,100  | 35  | 44.6  | **5.51**  |  
 | 5  |  Ivica ZubacIND - C  | @ CLE  | $6,200  | 30  | 33.9  | **5.47**  |  
-| 6  |  Jalen JohnsonATL - PF  | @ MIA  | $8,900  | 33  | 48.7  | **5.47**  |  
+| 6  |  Jalen JohnsonATL - PF  | @ MIA  | $8,900  | 33  | 48.6  | **5.46**  |  
 | 7  |  Onyeka OkongwuATL - C  | @ MIA  | $6,600  | 33  | 36.0  | **5.45**  |  
-| 8  |  Reed SheppardHOU - PG  | vs TOR  | $4,200  | 25  | 22.5  | **5.35**  |  
+| 8  |  Reed SheppardHOU - PG  | vs TOR  | $4,200  | 25  | 22.5  | **5.36**  |  
 | 9  |  Brook LopezLAC - C  | @ PHX  | $5,600  | 31  | 29.9  | **5.34**  |  
-| 10  |  Giannis AntetokounmpoPMIA - PF  | vs ATL  | $11,300  | 33  | 59.3  | **5.25**  |  
+| 10  |  Giannis AntetokounmpoMIA - PF  | vs ATL  | $11,300  | 33  | 59.3  | **5.25**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -211,7 +211,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 7:00 PM ET · 6 games — 124 players projected Turbo · Today · 8:00 PM ET · 2 games — 41 players projected Night · Today · 10:00 PM ET · 2 games — 42 players projected Main · Wed 12/2 · 7:00 PM ET · 9 games — 63 players projected Turbo · Wed 12/2 · 8:00 PM ET · 6 games — 41 players projected Night · Wed 12/2 · 9:00 PM ET · 2 games — 29 players projected Today · 7:00 PM ET · MEM@PHI single game — 22 players projected Today · 7:30 PM ET · ATL@MIA single game — 19 players projected Today · 9:00 PM ET · LAC@PHX single game — 20 players projected Today · 11:00 PM ET · MIN@POR single game — 19 players projected Wed 12/2 · 7:00 PM ET · DEN@PHI single game — 10 players projected Wed 12/2 · 7:30 PM ET · CHA@BOS single game — projections not yet available Wed 12/2 · 10:30 PM ET · MIN@LAC single game — 19 players projected
+Slate Main · Today · 7:00 PM ET · 6 games — 124 players projected Turbo · Today · 8:00 PM ET · 2 games — 41 players projected Night · Today · 10:00 PM ET · 2 games — 41 players projected Main · Wed 12/2 · 7:00 PM ET · 9 games — 63 players projected Turbo · Wed 12/2 · 8:00 PM ET · 6 games — 41 players projected Night · Wed 12/2 · 9:00 PM ET · 2 games — 29 players projected Today · 7:00 PM ET · MEM@PHI single game — 22 players projected Today · 7:30 PM ET · ATL@MIA single game — 19 players projected Today · 9:00 PM ET · LAC@PHX single game — 20 players projected Today · 11:00 PM ET · MIN@POR single game — 18 players projected Wed 12/2 · 7:00 PM ET · DEN@PHI single game — 10 players projected Wed 12/2 · 7:30 PM ET · CHA@BOS single game — projections not yet available Wed 12/2 · 10:30 PM ET · MIN@LAC single game — 19 players projected
 TeamAll ATL CHI CLE HOU IND LAC MEM MIA NYK PHI PHX TOR
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -220,27 +220,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)Alexander-WalkerEasonLarssonFlemingsWaglerJohnsonDortWatson
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)LarssonEasonSheppardAlexander-WalkerWaglerLopezWatson
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** ATL@MIA, NYK@CHI, IND@CLE, TOR@HOU, LAC@PHX, MEM@PHI  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Nickeil Alexander-WalkerATL · PG/SG · ATL@MIA  | $7,000  | 15.8  | 36.2  | **56.1**  |   | +9.6  | +13  | 93  |  
-| 2  |  Tari EasonHOU · SF/PF · TOR@HOU  | $4,500  | 3.6  | 22.6  | **36.1**  |   | +5.2  | +20  | 93  |  
-| 3  |  Pelle LarssonMIA · SG/SF · ATL@MIA  | $4,800  | 5.9  | 24.6  | **39.1**  |   | +6.3  | +16  | 93  |  
-| 4  |  Kingston FlemingsATL · PG · ATL@MIA  | $4,500  | 5.9  | 24.9  | **38.4**  |   | +7.6  | +12  | 91  |  
-| 5  |  Aaron WigginsATL · PG/SF · ATL@MIA  | $4,900  | 7.3  | 24.0  | **39.3**  |   | +5.9  | +13  | 89  |  
-| 6  |  Keaton WaglerLAC · PG/SG · LAC@PHX  | $3,900  | 3.3  | 18.6  | **31.3**  |   | +4.2  | +16  | 89  |  
-| 7  |  Jalen JohnsonATL · PF · ATL@MIA  | $8,900  | 20.9  | 48.7  | **65.7**  |   | +7.3  | +9  | 86  |  
-| 8  |  Luguentz DortATL · SF/PF · ATL@MIA  | $3,900  | 5.8  | 21.7  | **34.6**  |   | +7.4  | +6  | 81  |  
-| 9  |  Peyton WatsonCLE · SF/PF · IND@CLE  | $5,700  | 5.1  | 26.2  | **40.1**  |   | +1.7  | +18  | 80  |  
-| 10  |  Cedric CowardMEM · SG · MEM@PHI  | $7,200  | 15.5  | 36.3  | **53.7**  |   | +6.0  | +7  | 80  |  
-| 11  |  Zuby EjioforATL · PF/C · ATL@MIA  | $3,100  | 0.8  | 12.3  | **23.0**  |   | +0.9  | +25  | 79  |  
-| 12  |  Kelly OubreIND · SG · IND@CLE  | $4,900  | 5.8  | 23.3  | **36.5**  |   | +3.2  | +10  | 79  |  
-| 13  |  Max StrusLAC · SG/SF · LAC@PHX  | $4,400  | 5.3  | 20.7  | **33.8**  |   | +3.5  | +9  | 78  |  
-| 14  |  Isaiah StewartMEM · PF/C · MEM@PHI  | $4,100  | 2.3  | 21.1  | **31.3**  |   | +2.9  | +10  | 77  |  
-| 15  |  Taylor HendricksMEM · SF/PF · MEM@PHI  | $4,500  | 2.3  | 21.5  | **32.6**  |   | +1.7  | +14  | 76  |  
+| 1  |  Pelle LarssonMIA · SG/SF · ATL@MIA  | $4,800  | 5.9  | 24.6  | **39.1**  |   | +6.1  | +16  | 93  |  
+| 2  |  Aaron WigginsATL · PG/SF · ATL@MIA  | $4,900  | 6.8  | 24.0  | **39.3**  |   | +5.7  | +15  | 92  |  
+| 3  |  Tari EasonHOU · SF/PF · TOR@HOU  | $4,500  | 3.6  | 22.6  | **36.1**  |   | +5.1  | +20  | 92  |  
+| 4  |  Reed SheppardHOU · PG/SG · TOR@HOU  | $4,200  | 5.3  | 22.5  | **36.0**  |   | +6.9  | +13  | 91  |  
+| 5  |  Kingston FlemingsATL · PG · ATL@MIA  | $4,500  | 5.9  | 24.9  | **38.4**  |   | +7.4  | +12  | 91  |  
+| 6  |  Nickeil Alexander-WalkerATL · PG/SG · ATL@MIA  | $7,000  | 15.8  | 36.2  | **55.1**  |   | +8.1  | +10  | 89  |  
+| 7  |  Keaton WaglerLAC · PG/SG · LAC@PHX  | $3,900  | 3.7  | 18.6  | **31.3**  |   | +4.0  | +15  | 87  |  
+| 8  |  Brook LopezLAC · C · LAC@PHX  | $5,600  | 13.0  | 29.9  | **47.5**  |   | +9.4  | +7  | 84  |  
+| 9  |  Peyton WatsonCLE · SF/PF · IND@CLE  | $5,700  | 3.9  | 26.2  | **40.1**  |   | +1.4  | +23  | 83  |  
+| 10  |  Luguentz DortATL · SF/PF · ATL@MIA  | $3,900  | 5.8  | 21.7  | **34.6**  |   | +7.3  | +7  | 83  |  
+| 11  |  Jalen JohnsonATL · PF · ATL@MIA  | $8,900  | 19.6  | 48.6  | **64.1**  |   | +5.1  | +9  | 82  |  
+| 12  |  Cedric CowardMEM · SG · MEM@PHI  | $7,200  | 15.5  | 36.3  | **53.7**  |   | +5.5  | +7  | 81  |  
+| 13  |  Zuby EjioforATL · PF/C · ATL@MIA  | $3,100  | 0.8  | 12.3  | **23.0**  |   | +0.9  | +25  | 80  |  
+| 14  |  Jabari WalkerPHI · SF/PF · MEM@PHI  | $4,800  | 4.2  | 19.3  | **33.9**  |   | +0.9  | +22  | 80  |  
+| 15  |  Isaiah StewartMEM · PF/C · MEM@PHI  | $4,100  | 2.3  | 21.1  | **31.3**  |   | +2.8  | +10  | 80  |  
 Show all 103 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 6 games slate · 2026-12-01.
 ## **NBA Injury Report**

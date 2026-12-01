@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-01 16:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-01 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,160 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![James Harden](https://images.fantasypros.com/images/players/nba/2332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/james-harden.php)
+G - CLE
+[» Rankings](https://www.fantasypros.com/nba/players/james-harden.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/james-harden.php)  
+[» More News](https://www.fantasypros.com/nba/news/james-harden.php)
+[James Harden (illness) listed questionable Tuesday ](https://www.fantasypros.com/nba/news/623953/james-harden-illness-listed-questionable-tuesday.php)  
+
+Tue, Dec 1st 5:53pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+James Harden is listed as questionable for Tuesday’s game against the Pacers. 
+**_Fantasy Impact:_** Harden is a late addition to the injury report. He will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Spencer Jones](https://images.fantasypros.com/images/players/nba/6273/headshot/100x100.png)](https://www.fantasypros.com/nba/players/spencer-jones.php)
+F - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/spencer-jones.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/spencer-jones.php)  
+[» More News](https://www.fantasypros.com/nba/news/spencer-jones.php)
+[Spencer Jones (thumb) ruled out Wednesday ](https://www.fantasypros.com/nba/news/623952/spencer-jones-thumb-ruled-out-wednesday.php)  
+
+Tue, Dec 1st 5:52pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Spencer Jones has been ruled out for Wednesday’s game against the 76ers. 
+**_Fantasy Impact:_** Jones suffered a sprained left thumb during Sunday’s loss to the Raptors. He will miss a second straight game. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Christian Braun](https://images.fantasypros.com/images/players/nba/5464/headshot/100x100.png)](https://www.fantasypros.com/nba/players/christian-braun.php)
+G - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/christian-braun.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/christian-braun.php)  
+[» More News](https://www.fantasypros.com/nba/news/christian-braun.php)
+[Christian Braun (illness) listed questionable Wednesday ](https://www.fantasypros.com/nba/news/623951/christian-braun-illness-listed-questionable-wednesday.php)  
+
+Tue, Dec 1st 5:51pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Christian Braun is listed as questionable for Wednesday’s game against the Grizzlies. 
+**_Fantasy Impact:_** Braun missed Monday’s game with an illness. Julian Strawther would likely see another spot start if he remains sidelined. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Dennis Schroder](https://images.fantasypros.com/images/players/nba/2780/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dennis-schroder.php)
+G - CHA
+[» Rankings](https://www.fantasypros.com/nba/players/dennis-schroder.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/dennis-schroder.php)  
+[» More News](https://www.fantasypros.com/nba/news/dennis-schroder.php)
+[Dennis Schroder (hamstring) ruled out Wednesday ](https://www.fantasypros.com/nba/news/623950/dennis-schroder-hamstring-ruled-out-wednesday.php)  
+
+Tue, Dec 1st 5:47pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Dennis Schroder has been ruled out for Wednesday’s game against the Celtics.
+**_Fantasy Impact:_** Schroder will remain sidelined with a hamstring injury. Christian Anderson will continue to see more run in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kevin Porter Jr.](https://images.fantasypros.com/images/players/nba/4484/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)
+G - ORL
+[» Rankings](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kevin-porter-jr.php)  
+[» More News](https://www.fantasypros.com/nba/news/kevin-porter-jr.php)
+[Kevin Porter Jr. off injury report Wednesday ](https://www.fantasypros.com/nba/news/623949/kevin-porter-jr-off-injury-report-wednesday.php)  
+
+Tue, Dec 1st 5:46pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Kevin Porter Jr. is off the injury report for Wednesday’s game against the Mavericks.
+**_Fantasy Impact:_** Porter will be available to make his debut for Orlando. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Cade Cunningham](https://images.fantasypros.com/images/players/nba/5315/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cade-cunningham.php)
+G - DET
+[» Rankings](https://www.fantasypros.com/nba/players/cade-cunningham.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/cade-cunningham.php)  
+[» More News](https://www.fantasypros.com/nba/news/cade-cunningham.php)
+[Cade Cunningham (knee) listed questionable Wednesday ](https://www.fantasypros.com/nba/news/623948/cade-cunningham-knee-listed-questionable-wednesday.php)  
+
+Tue, Dec 1st 5:45pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Cade Cunningham is listed as questionable for Wednesday’s game against the Grizzlies. 
+**_Fantasy Impact:_** Cunningham has missed Detroit’s last four games due to a right knee injury. Isaiah Joe has seen more run in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Paul Reed](https://images.fantasypros.com/images/players/nba/5129/headshot/100x100.png)](https://www.fantasypros.com/nba/players/paul-reed.php)
+C - DET
+[» Rankings](https://www.fantasypros.com/nba/players/paul-reed.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/paul-reed.php)  
+[» More News](https://www.fantasypros.com/nba/news/paul-reed.php)
+[Paul Reed (wrist) listed questionable Wednesday ](https://www.fantasypros.com/nba/news/623947/paul-reed-wrist-listed-questionable-wednesday.php)  
+
+Tue, Dec 1st 5:44pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Paul Reed is listed as questionable for Wednesday’s game against the Grizzlies. 
+**_Fantasy Impact:_** Reed did not play in Monday’s win over the Nuggets. Tolu Smith saw more run in the rotation in his absence. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kevin Huerter](https://images.fantasypros.com/images/players/nba/3502/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-huerter.php)
+G - DET
+[» Rankings](https://www.fantasypros.com/nba/players/kevin-huerter.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kevin-huerter.php)  
+[» More News](https://www.fantasypros.com/nba/news/kevin-huerter.php)
+[Kevin Huerter (calf) listed questionable Wednesday ](https://www.fantasypros.com/nba/news/623946/kevin-huerter-calf-listed-questionable-wednesday.php)  
+
+Tue, Dec 1st 5:41pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Kevin Huerter is listed as questionable for Wednesday’s game against the Grizzlies. 
+**_Fantasy Impact:_** Huerter lands back on the injury report with a calf issue. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Paul George](https://images.fantasypros.com/images/players/nba/2169/headshot/100x100.png)](https://www.fantasypros.com/nba/players/paul-george.php)
+F - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/paul-george.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/paul-george.php)  
+[» More News](https://www.fantasypros.com/nba/news/paul-george.php)
+[Paul George (rest) off injury report Wednesday](https://www.fantasypros.com/nba/news/623945/paul-george-rest-off-injury-report-wednesday.php)  
+
+Tue, Dec 1st 5:39pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Paul George (rest) is off of the injury report for Wednesday’s contest between the Boston Celtics and Charlotte Hornets. (Source: [Boston Celtics on Twitter ](https://x.com/celtics/status/2127884133670191281?a=eS-YkSmLjmujsy4rFQ4&s=46))
+**_Fantasy Impact:_** George will take the floor after sitting out Monday night against the Mavericks for head coach Joe Mazzulla, with Jordan Walsh and Baylor Scheierman to see decreased minutes against the Hornets Wednesday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jalen Duren](https://images.fantasypros.com/images/players/nba/5487/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-duren.php)
+C - DET
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-duren.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-duren.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-duren.php)
+[Jalen Duren (hamstring) ruled out Wednesday ](https://www.fantasypros.com/nba/news/623944/jalen-duren-hamstring-ruled-out-wednesday.php)  
+
+Tue, Dec 1st 5:35pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jalen Duren has been ruled out for Wednesday’s game against the Grizzlies. 
+**_Fantasy Impact:_** Duren will miss at least one more game. John Collins will continue to start in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Robert Williams III](https://images.fantasypros.com/images/players/nba/3546/headshot/100x100.png)](https://www.fantasypros.com/nba/players/robert-williams-c.php)
+C - POR
+[» Rankings](https://www.fantasypros.com/nba/players/robert-williams-c.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/robert-williams-c.php)  
+[» More News](https://www.fantasypros.com/nba/news/robert-williams-c.php)
+[Robert Williams III (illness) ruled out Tuesday ](https://www.fantasypros.com/nba/news/623937/robert-williams-iii-illness-ruled-out-tuesday.php)  
+
+Tue, Dec 1st 4:43pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Robert Williams III has been ruled out for Tuesday’s game against the Timberwolves. 
+**_Fantasy Impact:_** Williams will be sidelined after being listed as questionable. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Fred VanVleet](https://images.fantasypros.com/images/players/nba/3247/headshot/100x100.png)](https://www.fantasypros.com/nba/players/fred-vanvleet.php)
 G - HOU
 [» Rankings](https://www.fantasypros.com/nba/players/fred-vanvleet.php)  
@@ -130,160 +284,6 @@ Tue, Dec 1st 3:01am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Jabari Smith Jr. scored 18 points (6-10 FG, 2-5 3PT, 4-4 FT) to go along with 11 rebounds, two assists and one steal in the Rockets 110-105 win over the Lakers. 
 **_Fantasy Impact:_** Smith was efficient from the field as a shooter to go along with a double-double. He has remained a steady producer for fantasy managers. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Alperen Sengun](https://images.fantasypros.com/images/players/nba/5384/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)
-C - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/alperen-sengun-c.php)  
-[» More News](https://www.fantasypros.com/nba/news/alperen-sengun-c.php)
-[Alperen Sengun drops 27 points Monday ](https://www.fantasypros.com/nba/news/623830/alperen-sengun-drops-27-points-monday.php)  
-
-Tue, Dec 1st 3:00am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Alperen Sengun scored 27 points (10-14 FG, 1-3 3PT, 6-8 FT) to go along with three rebounds, eight assists, one steal and two blocks in the Rockets 110-105 win over the Lakers. 
-**_Fantasy Impact:_** Sengun posted a full stat line and was efficient as a shooter. He continues his career season across the board. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Sandro Mamukelashvili](https://images.fantasypros.com/images/players/nba/5185/headshot/100x100.png)](https://www.fantasypros.com/nba/players/sandro-mamukelashvili.php)
-C - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/sandro-mamukelashvili.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/sandro-mamukelashvili.php)  
-[» More News](https://www.fantasypros.com/nba/news/sandro-mamukelashvili.php)
-[Sandro Mamukelashvili chips in 17 points Monday ](https://www.fantasypros.com/nba/news/623829/sandro-mamukelashvili-chips-17-points-monday.php)  
-
-Tue, Dec 1st 2:57am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Sandro Mamukelashvili scored 17 points (6-8 FG, 5-6 FT) to go along with six rebounds and two assists in the Lakers 110-105 loss against the Rockets. 
-**_Fantasy Impact:_** Mamukelashvili scored 14 of his 17 points in the first half alone. He remains a steady bench scorer for the Lakers. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
-G - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/luka-doncic.php)  
-[» More News](https://www.fantasypros.com/nba/news/luka-doncic.php)
-[Luka Doncic scores 26 points Monday ](https://www.fantasypros.com/nba/news/623828/luka-doncic-scores-26-points-monday.php)  
-
-Tue, Dec 1st 2:55am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Luka Doncic scored 26 points (9-26 FG, 2-11 3PT, 6-6 FT) to go along with one rebound, nine assists and one steal in the Lakers 110-105 loss against the Rockets. 
-**_Fantasy Impact:_** Doncic played in both games of the back-to-back, but didn't have his most efficient shooting night on Monday. He needed 26 shots to score 26 points. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Michael Porter Jr.](https://images.fantasypros.com/images/players/nba/3471/headshot/100x100.png)](https://www.fantasypros.com/nba/players/michael-porter.php)
-F - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/michael-porter.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/michael-porter.php)  
-[» More News](https://www.fantasypros.com/nba/news/michael-porter.php)
-[Michael Porter Jr. drops 24 points Monday ](https://www.fantasypros.com/nba/news/623827/michael-porter-jr-drops-24-points-monday.php)  
-
-Tue, Dec 1st 2:52am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Michael Porter Jr. scored 24 points (9-18 FG, 6-14 3PT) to go along with eight rebounds, five assists and one steal in the Nets 109-101 loss against the Thunder. 
-**_Fantasy Impact:_** Porter connected on all six shots from deep in the first half as Brooklyn held a 14 point lead going into the break. He struggled in the second half where the Nets blew the lead. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Julius Randle](https://images.fantasypros.com/images/players/nba/2852/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julius-randle.php)
-F - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/julius-randle.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/julius-randle.php)  
-[» More News](https://www.fantasypros.com/nba/news/julius-randle.php)
-[Julius Randle scores 20 points Monday ](https://www.fantasypros.com/nba/news/623826/julius-randle-scores-20-points-monday.php)  
-
-Tue, Dec 1st 2:50am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Julius Randle scored 20 points (6-15 FG, 4-9 3PT, 4-6 FT) to go along with six rebounds, four assists and two steals in the Nets 109-101 loss against the Thunder. 
-**_Fantasy Impact:_** Randle scored 16 points in the first two quarters as Brooklyn held a 14 point lead going into the break. He has scored at least 20 points in six straight games. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jared McCain](https://images.fantasypros.com/images/players/nba/6147/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jared-mccain.php)
-G - OKC
-[» Rankings](https://www.fantasypros.com/nba/players/jared-mccain.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jared-mccain.php)  
-[» More News](https://www.fantasypros.com/nba/news/jared-mccain.php)
-[Jared McCain scores 20 points Monday ](https://www.fantasypros.com/nba/news/623825/jared-mccain-scores-20-points-monday.php)  
-
-Tue, Dec 1st 2:47am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jared McCain scored 20 points (9-15 FG, 2-7 3PT) to go along with three rebounds and one assist in the 109-101 win for the Thunder over the Nets. 
-**_Fantasy Impact:_** McCain led the way for the second unit alongside Alex Caruso. He has scored at least 20 points in six games this season. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Shai Gilgeous-Alexander](https://images.fantasypros.com/images/players/nba/3485/headshot/100x100.png)](https://www.fantasypros.com/nba/players/shai-gilgeous-alexander.php)
-G - OKC
-[» Rankings](https://www.fantasypros.com/nba/players/shai-gilgeous-alexander.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/shai-gilgeous-alexander.php)  
-[» More News](https://www.fantasypros.com/nba/news/shai-gilgeous-alexander.php)
-[Shai Gilgeous-Alexander scores 31 points Monday ](https://www.fantasypros.com/nba/news/623824/shai-gilgeous-alexander-scores-31-points-monday.php)  
-
-Tue, Dec 1st 2:45am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Shai Gilgeous-Alexander scored 31 points (13-27 FG, 2-6 3PT, 3-3 FT) to go along with six rebounds, six assists and one steal in the 109-101 win for the Thunder over the Nets. 
-**_Fantasy Impact:_** Gilgeous-Alexander helped the Thunder end a four-game losing streak. He scored 23 points in the second half alone after a slow first two quarters. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Darius Acuff Jr.](https://images.fantasypros.com/images/players/nba/6614/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darius-acuff.php)
-G - SAC
-[» Rankings](https://www.fantasypros.com/nba/players/darius-acuff.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/darius-acuff.php)  
-[» More News](https://www.fantasypros.com/nba/news/darius-acuff.php)
-[Darius Acuff Jr. drops 32 points Monday ](https://www.fantasypros.com/nba/news/623823/darius-acuff-jr-drops-32-points-monday.php)  
-
-Tue, Dec 1st 2:42am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Darius Acuff Jr. scored 32 points (14-25 FG, 2-7 3PT, 2-2 FT) to go along with two rebounds, seven assists and two steals in the Kings 113-105 loss against the Pelicans. 
-**_Fantasy Impact:_** Acuff dropped over 30 points for the second straight night while shooting efficiently from the field. He became the 11th player in NBA history to score at least 500 points in their first 20 career games. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jeremiah Fears](https://images.fantasypros.com/images/players/nba/6313/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jeremiah-fears.php)
-G - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/jeremiah-fears.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jeremiah-fears.php)  
-[» More News](https://www.fantasypros.com/nba/news/jeremiah-fears.php)
-[Jeremiah Fears scores 21 points Monday ](https://www.fantasypros.com/nba/news/623822/jeremiah-fears-scores-21-points-monday.php)  
-
-Tue, Dec 1st 2:38am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jeremiah Fears scored 21 points (6-17 FG, 0-4 3PT, 9-12 FT) to go along with three rebounds and six assists in the Pelicans 113-105 win over the Kings. 
-**_Fantasy Impact:_** Fears struggled from deep and from the field overall, but he took advantage of his trips to the free throw line. He continues to start with Dejounte Murray having requested a trade. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Zion Williamson](https://images.fantasypros.com/images/players/nba/4468/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zion-williamson.php)
-F - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/zion-williamson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/zion-williamson.php)  
-[» More News](https://www.fantasypros.com/nba/news/zion-williamson.php)
-[Zion Williamson drops 34 points Monday ](https://www.fantasypros.com/nba/news/623821/zion-williamson-drops-34-points-monday.php)  
-
-Tue, Dec 1st 2:36am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Zion Williamson scored 34 points (14-19 FG, 2-2 3PT, 4-8 FT) to go along with 12 rebounds, five assists and one steal in the Pelicans 113-105 win over the Kings. 
-**_Fantasy Impact:_** Williamson made his return to the lineup to post one of his best performances of the season. He was efficient from the field, including knocking down both shot attempts from deep. He recorded season-highs in both points and rebounds. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Isaiah Joe](https://images.fantasypros.com/images/players/nba/5210/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-joe.php)
-G - DET
-[» Rankings](https://www.fantasypros.com/nba/players/isaiah-joe.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/isaiah-joe.php)  
-[» More News](https://www.fantasypros.com/nba/news/isaiah-joe.php)
-[Isaiah Joe records double-double Monday ](https://www.fantasypros.com/nba/news/623820/isaiah-joe-records-double-double-monday.php)  
-
-Tue, Dec 1st 2:33am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Isaiah Joe scored 18 points (6-13 FG, 4-10 3PT, 2-2 FT) to go along with eight rebounds, 10 assists, three steals and two blocks in the Pistons 112-99 win over the Nuggets. 
-**_Fantasy Impact:_** With Cade Cunningham sidelined, Joe took on more of a playmaking role. He finished just two rebounds shy of a triple-double as part of a full stat line. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
