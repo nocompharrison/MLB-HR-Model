@@ -1,6 +1,6 @@
 0,PLAYER,SALARY,PROJ,POS,PG,SG,SF,PF,PG/SG,SG/SF,SF/PF,PF/C,C,Team,,,,,Total,,Max,Min,,All (Exclude?),Count,,Locks?,Skip Google Sheet,Today's Schedule
 0,Luka Doncic,12400,54.89,PG,0,46165,,,,,,,,LAL,,Salary,Score,Players,PG,0,2,2,,ATL,0,,,,Washington Wizards vs Charlotte Hornets 7:00p
-0,Nikola Jokic,11900,53.91,C,,,,,,,,,0,DEN,,60000,339.87,24442,SG,46167,2,2,,BKN,0,,,,Denver Nuggets vs Detroit Pistons 7:00p
+0,Nikola Jokic,11900,53.91,C,,,,,,,,,0,DEN,,60000,339.87000000000006,24442,SG,46167,2,2,,BKN,0,,,,Denver Nuggets vs Detroit Pistons 7:00p
 0,Jayson Tatum,9900,48.48,PF/SF,,,,,,,0,,,BOS,,,,,SF,0,2,2,,BOS,0,2,,,Oklahoma City Thunder vs Brooklyn Nets 7:30p
 0,Shai Gilgeous-Alexander,10900,47.36,PG,0,,,,,,,,,OKC,,60000,,9,PF,0,2,2,,CHA,0,1,,,Los Angeles Lakers vs Houston Rockets 7:30p
 1,Stephon Castle,7200,42.41,SG/PG,,,,,1,,,,,SA,,,,,C,1,1,1,,CHI,0,46171,,,Boston Celtics vs Dallas Mavericks 8:00p
@@ -19,7 +19,7 @@
 0,Anthony Davis,10100,46.19,PF/C,,,,,,,,0,,WAS,Ausar Thompson,F/C,7600,45.31,,,,,,MIN,0,,,,
 0,Julius Randle,7100,34.84,PF,,,,0,,,,,,BKN,Isaiah Joe,UTIL,4900,31.86,,,,,,NO,0,,,,
 0,Neemias Queta,5800,30.31,C,,,,,,,,,0,BOS,Javonte Green,UTIL,4100,24.16,,,,,,NY,0,,,,
-1,Ajay Mitchell,6300,33.71,SG/PG,,,,,1,,,,,OKC,Total,,60000,339.87,,,,,,OKC,2,,,,
+1,Ajay Mitchell,6300,33.71,SG/PG,,,,,1,,,,,OKC,Total,,60000,339.87000000000006,,,,,,OKC,2,,,,
 0,De'Aaron Fox,5400,26.96,PG,0,,,,,,,,,SA,,,,,,,,,,ORL,0,,,,
 0,Trae Young,7300,35.47,PG,0,,,,,,,,,WAS,,,,,,,,,,PHI,0,,,,
 0,Michael Porter,6100,31.62,SF,,,0,,,,,,,BKN,,,,,,,,,,PHO,0,,,,
