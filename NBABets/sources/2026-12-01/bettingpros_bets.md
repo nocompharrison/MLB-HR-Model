@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-01 11:13 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-01 16:09 ET -->
 
 
 ---
@@ -9,9 +9,10 @@
 ![Author image](https://secure.gravatar.com/avatar/a568af3567e19f4387e4e426defa3d0a8769b10ffaa0bf5176e6b1a0ed99bcc4?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [Phil Wood](https://www.bettingpros.com/articles/author/philip-wood/) | [@Phil_Wood_Jr](https://x.com/Phil_Wood_Jr) | Dec 1, 2026
 ![Author image](https://secure.gravatar.com/avatar/a568af3567e19f4387e4e426defa3d0a8769b10ffaa0bf5176e6b1a0ed99bcc4?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [Phil Wood](https://www.bettingpros.com/articles/author/philip-wood/) | [@Phil_Wood_Jr](https://x.com/Phil_Wood_Jr) | Dec 1, 2026
 ![NBA Picks & Predictions: Tuesday \(12/1\)](https://www.bettingpros.com/img/tyler_kolek_knicks_2-1.jpg/1470x650.webp)
-Eight NBA games will be played tonight, including a nationally televised contest between the Knicks and Bulls. Below, I highlight my best play for that game, then explain why the Heat and Hawks should be a high-scoring affair, while the Timberwolves and Trail Blazers will struggle to score against each other for the third time this season. Here are the best [NBA picks](https://www.bettingpros.com/articles/sports/picks-nba/) for Tuesday, December 1st.
+The best NBA bets for Tuesday, December 1 are the Knicks team total Over 114.5 points (-110) against the Bulls, Over 236.5 points (-113) in Hawks vs. Heat, and Under 220.5 points (-115) in Timberwolves vs. Trail Blazers. New York has scored at least 133 points in both meetings with Chicago this season, Atlanta and Miami are two of the NBA’s hottest teams, and Minnesota and Portland have combined for 211 points or fewer in both of their matchups.
+Eight NBA games will be played tonight, including a nationally televised contest between the Knicks and Bulls. Below, I highlight my best play for that game, then explain why the Heat and Hawks should be a high-scoring affair, while the Timberwolves and Trail Blazers will struggle to score against each other for the third time this season. Here are the best [NBA picks](https://www.bettingpros.com/articles/sports/picks-nba/) for Tuesday, December 1.
   * [More NBA Betting Advice](https://www.bettingpros.com/articles/sports/nba/)
-  * [Player Prop BetCheat Sheet](https://www.bettingpros.com/nba/picks/prop-bets/)
+  * [Player Prop Bet Cheat Sheet](https://www.bettingpros.com/nba/picks/prop-bets/)
   * [First Basket Cheat Sheet](https://www.bettingpros.com/nba/picks/first-basket/)
   * [Best +EV NBA Props](https://www.bettingpros.com/market-ev/nba/)
   * [Prop Bet Analyzer](https://www.bettingpros.com/nba/props/)
@@ -19,29 +20,44 @@ Eight NBA games will be played tonight, including a nationally televised contest
 
 **[Get instant alerts when a line reaches your target via the BettingPros App>>](https://www.bettingpros.com/sports-betting-apps/#download?tag=bp-articles)**
 [![NBA +EV](https://www.bettingpros.com/img/NBA-EV-1-1.png/0x0.webp)](https://www.bettingpros.com/market-ev/nba/)
-##  **Tuesday’s****Best NBA Picks & Predictions**
+## **What Are the Best NBA Picks & Predictions for Tuesday?**
 _(Odds courtesy of[DraftKings Sportsbook](https://dksb.sng.link/As9kz/zdg8?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D801206430%26wpcid%3D255224%26wpsrc%3D1756%26wpcn%3DNFLPlayoffs2023%26wpscn%3DBet5Get200%26wpcrn%3DFP1%26wpscid%3Dxx%26wpcrid%3Dxx&pcid=255224))_
-### **New York Knicks at Chicago Bulls**
+### **Will the Knicks Score Over 114.5 Points Against the Bulls?**
+**New York Knicks at Chicago Bulls**
 The Knicks are averaging only 109.3 points per game, but this team total line is still way too low considering the matchup. The Knicks have already faced the Bulls twice this season and scored at least 133 points in each game. In the most recent meeting, the Knicks shot 51% from the field, knocking down 17 of their 40 three-point attempts.
-The Bulls are allowing 121.7 points per game, which is the most in the NBA. This is despite allowing just 106.7 points per game over their last three contests. They've held each opponent below 110 points during that stretch.
-Yet, recent good performances don't erase an entire bad body of work. The Bulls are allowing teams to shoot 47.5% from the field, and even when the Knicks shot just 45% against them earlier this season, New York still scored over 130 points. 
-The Knicks have the seventh-best three-point shooting rate in the league, and they're averaging 19.5 made threes per game against the Bulls this season.
+The Bulls are allowing 121.7 points per game, which is the most in the NBA. This is despite allowing just 106.7 points per game over their last three contests. They’ve held each opponent below 110 points during that stretch.
+Yet, recent good performances don’t erase an entire bad body of work. The Bulls are allowing teams to shoot 47.5% from the field, and even when the Knicks shot just 45% against them earlier this season, New York still scored over 130 points.
+The Knicks have the seventh-best three-point shooting rate in the league, and they’re averaging 19.5 made threes per game against the Bulls this season.
 **Pick: Knicks Team Total Over 114.5 Points ([-110](https://dksb.sng.link/As9kz/zdg8?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D801206430%26wpcid%3D255224%26wpsrc%3D1756%26wpcn%3DNFLPlayoffs2023%26wpscn%3DBet5Get200%26wpcrn%3DFP1%26wpscid%3Dxx%26wpcrid%3Dxx&pcid=255224))**
 * * *
-### **Atlanta Hawks at Miami Heat**
-Two of the hottest teams in the NBA meet tonight in Miami, with the Hawks coming off six straight wins and the Heat coming off nine wins in their last 10 games. With both teams playing so well lately, I'm not picking a winner, as this game could go either way. However, I am expecting a _lot of_ points in this contest.
-Despite scoring fewer than 110 points in two of their last three games, the Heat are still averaging the most points per game this season (119.3). They've topped 120 points in eight of their 19 games, and earlier this season, they dropped 129 against the Hawks in a 12-point road victory.
-The Hawks are averaging the eighth-most points per game (115.9). They dropped 117 against the Heat earlier this season, and they should be able to take advantage of the 25th-ranked scoring defense yet again. The Heat allow 14.7 made three-pointers per game, ranking third-worst in the league. Expect the Hawks, who average 14.8 made three-pointers per game, to exploit this weakness easily. 
+### **Will Hawks vs. Heat Go Over 236.5 Points?**
+**Atlanta Hawks at Miami Heat**
+Two of the hottest teams in the NBA meet tonight in Miami, with the Hawks coming off six straight wins and the Heat coming off nine wins in their last 10 games. With both teams playing so well lately, I’m not picking a winner, as this game could go either way. However, I am expecting a _lot of_ points in this contest.
+Despite scoring fewer than 110 points in two of their last three games, the Heat are still averaging the most points per game this season (119.3). They’ve topped 120 points in eight of their 19 games, and earlier this season, they dropped 129 against the Hawks in a 12-point road victory.
+The Hawks are averaging the eighth-most points per game (115.9). They dropped 117 against the Heat earlier this season, and they should be able to take advantage of the 25th-ranked scoring defense yet again. The Heat allow 14.7 made three-pointers per game, ranking third-worst in the league. Expect the Hawks, who average 14.8 made three-pointers per game, to exploit this weakness easily.
 **Pick: Over 236.5 Points ([-113](https://dksb.sng.link/As9kz/zdg8?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D801206430%26wpcid%3D255224%26wpsrc%3D1756%26wpcn%3DNFLPlayoffs2023%26wpscn%3DBet5Get200%26wpcrn%3DFP1%26wpscid%3Dxx%26wpcrid%3Dxx&pcid=255224))**
 * * *
-### **Minnesota Timberwolves at Portland Trail Blazers**
+### **Will Timberwolves vs. Trail Blazers Go Under 220.5 Points?**
+**Minnesota Timberwolves at Portland Trail Blazers**
 These two teams keep playing low-scoring games. Yet, oddsmakers keep setting the total relatively high. Minnesota and Portland already met twice this season, and no team has scored more than 106 points in either game. The first game totaled 204 points, and the second reached 211.
-The Timberwolves have been especially impressive on defense, allowing just 105.8 points per game. They've held two of their last five opponents below 100 points, and they've allowed more than 117 points just three times all season. Since the start of November, the Timberwolves have allowed more than 110 points just three times in 14 games.
-While the Trail Blazers haven't been as impressive defensively, they've still been very good. They're allowing just 109.5 points per game, and their last three opponents are averaging just 104.7 per game. The Trail Blazers have held 10 of their last 11 opponents to 111 points or fewer.
+The Timberwolves have been especially impressive on defense, allowing just 105.8 points per game. They’ve held two of their last five opponents below 100 points, and they’ve allowed more than 117 points just three times all season. Since the start of November, the Timberwolves have allowed more than 110 points just three times in 14 games.
+While the Trail Blazers haven’t been as impressive defensively, they’ve still been very good. They’re allowing just 109.5 points per game, and their last three opponents are averaging just 104.7 per game. The Trail Blazers have held 10 of their last 11 opponents to 111 points or fewer.
 **Pick: Under 220.5 Points ([-115](https://dksb.sng.link/As9kz/zdg8?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D801206430%26wpcid%3D255224%26wpsrc%3D1756%26wpcn%3DNFLPlayoffs2023%26wpscn%3DBet5Get200%26wpcrn%3DFP1%26wpscid%3Dxx%26wpcrid%3Dxx&pcid=255224))**
 * * *
-[![BettingPros App 3.0](https://www.bettingpros.com/img/bettingpros_app_launch_1470650.png/0x0.webp)](https://www.bettingpros.com/appDownload/?tag=bp-articles)
-_Phil Wood is a featured writer at BettingPros. For more from Phil, check out his_[ _archive_](https://www.bettingpros.com/articles/author/philip-wood/) _and follow him_[ _@Phil_Wood_Jr_](https://twitter.com/phil_wood_jr) _._
+[![Sharp money is the action professional bettors put down on a game. Here's what it means, how to spot it, and how to follow the sharps to better prices.](https://www.bettingpros.com/img/smart_money_billboard_2.jpg/0x0.webp)](https://www.bettingpros.com/smart-money/)
+## **Tuesday NBA Best Bets FAQ**
+### **What are the best NBA bets for Tuesday, December 1?**
+The three best NBA bets for Tuesday, December 1 are the Knicks team total Over 114.5 points (-110) against the Bulls, Over 236.5 points (-113) in Hawks vs. Heat, and Under 220.5 points (-115) in Timberwolves vs. Trail Blazers, with odds from DraftKings Sportsbook.
+### **Why bet the Knicks team total Over 114.5 against the Bulls?**
+The Knicks have scored at least 133 points in both games against the Bulls this season and are averaging 19.5 made threes per game in those matchups. Chicago allows an NBA-worst 121.7 points per game and lets opponents shoot 47.5% from the field.
+### **Why bet the Over 236.5 in Hawks vs. Heat?**
+Miami leads the NBA in scoring at 119.3 points per game, and Atlanta ranks eighth at 115.9. The Heat beat the Hawks 129-117 earlier this season, and Miami allows 14.7 made three-pointers per game, the third-most in the league, against a Hawks team that makes 14.8 per game.
+### **Why bet the Under 220.5 in Timberwolves vs. Trail Blazers?**
+Minnesota and Portland have met twice this season, totaling 204 and 211 points, with neither team topping 106 points in either game. The Timberwolves allow just 105.8 points per game, and the Trail Blazers have held 10 of their last 11 opponents to 111 points or fewer.
+### **How many NBA games are on Tuesday, December 1?**
+There are eight NBA games scheduled for Tuesday, December 1, including a nationally televised matchup between the Knicks and Bulls.
+_Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a6598989c9d9a9a98969d9666uokewi0e0y64646i6k6e6e64606k60)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a6598989c9d9a9a98969d9666uokewi0e0y64646i6k6e6e64606k60&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001795108161-4LBAS5XA-X9W4&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)
 
 
 
@@ -698,12 +714,12 @@ _Pick and analysis by [Phil Wood](https://www.bettingpros.com/articles/author/ph
 
 ## Related articles
 
+*   [Which NFL Betting Trends Should You Trust? (Stats That Matter)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
+*   [NFL Bet Types Explained: 5 Bets Every Beginner Should Know](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
+*   [When Should You Place Your NFL Bets? Pregame vs. Live Betting](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [NBA Picks & Predictions: Tuesday (12/1)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/)
+*   [NFL Futures Betting Guide: How to Bet NFL Futures and Find Value](https://www.bettingpros.com/articles/nfl-futures-betting-guide/)
 *   [NBA Picks & Predictions: Monday (11/30)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/)
-*   [NFL Monday Night Football Player Props: Panthers vs. Buccaneers](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-panthers-vs-buccaneers-2026/)
-*   [Best NFL Player Props: Monday Night Football (Panthers vs. Buccaneers)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-panthers-vs-buccaneers/)
-*   [NFL Monday Night Football Same Game Parlay: Panthers vs. Buccaneers](https://www.bettingpros.com/articles/nfl-monday-night-football-same-game-parlay-panthers-vs-buccaneers-2026/)
-*   [NFL Monday Night Football Anytime & First TD Scorers: Panthers vs. Buccaneers](https://www.bettingpros.com/articles/nfl-monday-night-football-anytime-first-td-scorers-panthers-vs-buccaneers-2026/)
 
 [Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)
 
@@ -711,7 +727,7 @@ _Pick and analysis by [Phil Wood](https://www.bettingpros.com/articles/author/ph
 
 Current Article|2 min read
 
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/tyler_kolek_knicks_2-1-65x65.jpg/65x65.webp)Next Up: NBA Picks & Predictions: Tuesday (12/1)[Next Article](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/)
+![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Goal_Posts_1470x650_1-65x65.jpg/65x65.webp)Next Up: Which NFL Betting Trends Should You Trust? (Stats That Matter)[Next Article](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
 
 Start here!
 ## New to BettingPros?
@@ -768,41 +784,41 @@ Join
 
 ## Recent Articles
 
-[![Image 27: Article image](https://www.bettingpros.com/img/tyler_kolek_knicks_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/)
+[![Image 27: Article image](https://www.bettingpros.com/img/Goal_Posts_1470x650_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
+
+[Which NFL Betting Trends Should You Trust? (Stats That Matter)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
+
+[3 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
+
+[![Image 28: Article image](https://www.bettingpros.com/img/Justin-Jefferson_Vikings_1470_647-160x96.jpg/160x96.webp)](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
+
+[NFL Bet Types Explained: 5 Bets Every Beginner Should Know](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
+
+[8 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
+
+[![Image 29: Article image](https://www.bettingpros.com/img/Fantasy_Football_818x288-160x96.jpg/160x96.webp)](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
+
+[When Should You Place Your NFL Bets? Pregame vs. Live Betting](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
+
+[9 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
+
+[![Image 30: Article image](https://www.bettingpros.com/img/tyler_kolek_knicks_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/)
 
 [NBA Picks & Predictions: Tuesday (12/1)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
-[![Image 28: Article image](https://www.bettingpros.com/img/amen_thompson_rockets_7-1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/)
+[![Image 31: Article image](https://www.bettingpros.com/img/jayden_daniels_commanders_12-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-futures-betting-guide/)
+
+[NFL Futures Betting Guide: How to Bet NFL Futures and Find Value](https://www.bettingpros.com/articles/nfl-futures-betting-guide/)
+
+[10 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
+
+[![Image 32: Article image](https://www.bettingpros.com/img/amen_thompson_rockets_7-1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/)
 
 [NBA Picks & Predictions: Monday (11/30)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/)
 
-[23 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
-
-[![Image 29: Article image](https://www.bettingpros.com/img/bryce_young_panthers_5-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-panthers-vs-buccaneers-2026/)
-
-[NFL Monday Night Football Player Props: Panthers vs. Buccaneers](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-panthers-vs-buccaneers-2026/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
-
-[![Image 30: Article image](https://www.bettingpros.com/img/Tetairoa_McMillan_panthers_4-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-panthers-vs-buccaneers/)
-
-[Best NFL Player Props: Monday Night Football (Panthers vs. Buccaneers)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-panthers-vs-buccaneers/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/blaine/)
-
-[![Image 31: Article image](https://www.bettingpros.com/img/darren_Waller_panthers_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-same-game-parlay-panthers-vs-buccaneers-2026/)
-
-[NFL Monday Night Football Same Game Parlay: Panthers vs. Buccaneers](https://www.bettingpros.com/articles/nfl-monday-night-football-same-game-parlay-panthers-vs-buccaneers-2026/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/dan-servodidio/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/bucky_irving_buccaneers_7-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-anytime-first-td-scorers-panthers-vs-buccaneers-2026/)
-
-[NFL Monday Night Football Anytime & First TD Scorers: Panthers vs. Buccaneers](https://www.bettingpros.com/articles/nfl-monday-night-football-anytime-first-td-scorers-panthers-vs-buccaneers-2026/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/mike-fanelli/)
+[1 day ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
 
 * * *
 
@@ -812,7 +828,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 10 Mistakes to Avoid](https://www.bettingpros.com/articles/top-10-mistakes-that-sports-bettors-should-avoid/)
+*   [Betting 101 How to Predict Line Movements](https://www.bettingpros.com/articles/how-to-predict-line-movements-in-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -933,5 +949,5 @@ Allow All
 
 [![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
-![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001796141574-YTIZFHLX-JVG8&halo_id=060ixfkju6a659766666666666666666666uooywi0e0y62000000000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001796141574-YTIZFHLX-JVG8)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001796141574-YTIZFHLX-JVG8&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001796141574-YTIZFHLX-JVG8%26auid%3DAU1D-0100-001796141574-YTIZFHLX-JVG8&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001796141574-YTIZFHLX-JVG8&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001796141574-YTIZFHLX-JVG8&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001796141574-YTIZFHLX-JVG8&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001796141574-YTIZFHLX-JVG8&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001796141574-YTIZFHLX-JVG8%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NjE0MTU3NC1ZVElaRkhMWC1KVkc4&id=AU1D-0100-001796141574-YTIZFHLX-JVG8&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001796141574-YTIZFHLX-JVG8)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001796141574-YTIZFHLX-JVG8&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001796141574-YTIZFHLX-JVG8%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001796159352-0ZOOSF96-MNTU&halo_id=060ixfkju6a65989b9d6666666666666666uooywi0e0y646g6k00000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001796159352-0ZOOSF96-MNTU)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001796159352-0ZOOSF96-MNTU&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001796159352-0ZOOSF96-MNTU%26auid%3DAU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001796159352-0ZOOSF96-MNTU&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001796159352-0ZOOSF96-MNTU%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NjE1OTM1Mi0wWk9PU0Y5Ni1NTlRV&id=AU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001796159352-0ZOOSF96-MNTU)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001796159352-0ZOOSF96-MNTU&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001796159352-0ZOOSF96-MNTU%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
