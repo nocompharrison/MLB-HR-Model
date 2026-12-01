@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-01 15:54 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-01 16:04 ET -->
 
 
 ---
@@ -489,7 +489,6 @@ A Raptive Partner Site
 ---
 ## SOURCE: https://www.rotoballer.com/nba-prop-bet-picks-draftkings-king-of-the-court-11-17-26/1995742
 
-![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=6%2C7&gpp_string=DBABzw~1YNY~BVQqAAAAAgA&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=1YNY)
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
 [](https://www.rotoballer.com/nba-prop-bet-picks-draftkings-king-of-the-court-11-17-26/1995742)
@@ -1137,7 +1136,7 @@ RP
   * [NHL](https://www.rotoballer.com/nba-prop-bet-picks-draftkings-king-of-the-court-11-17-26/1995742)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Baker Mayfield33 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Baker Mayfield44 min ago   
 Keeps Starting Job in Tampa Bay](https://www.rotoballer.com/player-news/todd-bowles-will-not-make-any-changes-at-quarterback-and-play-calling/2009610)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Kyren Williams1 h ago   
 Expected to Play on Thursday](https://www.rotoballer.com/player-news/kyren-williams-tyler-higbee-expected-to-play-thursday/2009584)
@@ -1153,7 +1152,7 @@ Jordan Clarkson Out vs. Bulls Tuesday](https://www.rotoballer.com/player-news/jo
 Upgraded to Probable vs. Atlanta Tuesday](https://www.rotoballer.com/player-news/giannis-antetokounmpo-upgraded-to-probable-vs-atlanta-tuesday/2009526)
 [![](https://upload.wikimedia.org/wikipedia/en/2/24/Atlanta_Hawks_logo.svg) Nickeil Alexander-Walker2 h ago   
 Questionable vs. Miami Tuesday](https://www.rotoballer.com/player-news/nickeil-alexander-walker-questionable-vs-miami-tuesday/2009521)
-[![](https://upload.wikimedia.org/wikipedia/en/5/58/San_Francisco_Giants_Logo.svg) Rafael Devers2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/58/San_Francisco_Giants_Logo.svg) Rafael Devers3 h ago   
 Padres Have Interest in Rafael Devers](https://www.rotoballer.com/player-news/padres-have-interest-in-rafael-devers/2009320)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey3 h ago   
 Available vs. Knicks Tuesday](https://www.rotoballer.com/player-news/josh-giddey-available-vs-knicks-tuesday/2009476)
@@ -1163,11 +1162,11 @@ Agrees to Long-Term Extension With Padres](https://www.rotoballer.com/player-new
 Questionable for Tuesday](https://www.rotoballer.com/player-news/giannis-antetokounmpo-left-posterior-tibialis-questionable-vs-hawks-tuesday/2008821)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey5 h ago   
 Likely to Return Tuesday](https://www.rotoballer.com/player-news/josh-giddey-likely-to-return-tuesday/2009346)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey6 h ago   
 Remains Sidelined Tuesday](https://www.rotoballer.com/player-news/zach-edey-remains-sidelined-tuesday/2009329)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Christopher Tanev5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Christopher Tanev6 h ago   
 Out Week-to-Week](https://www.rotoballer.com/player-news/chris-tanev-out-week-to-week/2009325)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard6 h ago   
 Out for Third Straight Game](https://www.rotoballer.com/player-news/damian-lillard-out-for-third-straight-game/2009313)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov6 h ago   
 to Sit Out 1-2 Weeks](https://www.rotoballer.com/player-news/danila-yurov-to-sit-out-1-2-weeks/2009310)
@@ -1189,7 +1188,7 @@ Won't Play Tuesday, Listed as Day-to-Day](https://www.rotoballer.com/player-news
 Dominates Rival Bucs with Massive Outing](https://www.rotoballer.com/player-news/jalen-coker-dominates-rival-bucs-with-massive-outing/2009095)
 [![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Bucky Irving14 h ago   
 Continues Midseason Surge](https://www.rotoballer.com/player-news/bucky-irving-continues-midseason-surge/2009090)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Chuba Hubbard14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Chuba Hubbard15 h ago   
 Erupts Against League-Best Rush Defense](https://www.rotoballer.com/player-news/chuba-hubbard-erupts-against-league-best-rush-defense/2009087)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold15 h ago   
 Seahawks Sticking with Quarterback Sam Darnold](https://www.rotoballer.com/player-news/mike-macdonald-sticking-with-sam-darnold-at-qb/2009070)
@@ -1199,9 +1198,9 @@ Injures Shoulder Late in Loss](https://www.rotoballer.com/player-news/kenny-gain
 Finally Turning a Corner After Quiet Start to Year](https://www.rotoballer.com/player-news/jerry-jeudy-finally-turning-a-corner-after-quiet-start-to-year/2009055)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk16 h ago   
 Already in the Mix to Contribute for Fantasy Football](https://www.rotoballer.com/player-news/brandon-aiyuk-already-in-the-mix-to-contribute-for-fantasy-football/2009052)
-[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Romeo Doubs17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Romeo Doubs18 h ago   
 is Worth Stashing with Return Looming](https://www.rotoballer.com/player-news/romeo-doubs-is-worth-stashing-with-return-looming/2009029)
-[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) José Caballero17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) José Caballero18 h ago   
 Jose Caballero Acquired by Mariners in Trade With Yankees](https://www.rotoballer.com/player-news/jose-caballero-traded-to-mariners-from-yankees-for-relief-pitcher-and-prospect/2009011)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e3/Detroit_Tigers_logo.svg) Gleyber Torres18 h ago   
 Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/gleyber-torres-signs-one-year-12m-deal-with-phillies/2008923)
@@ -1209,9 +1208,9 @@ Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/gleybe
 Gets in Limited Practice Session on Monday](https://www.rotoballer.com/player-news/kyren-williams-gets-in-limited-practice-session-on-monday/2009018)
 [![](https://upload.wikimedia.org/wikipedia/commons/1/17/Minnesota_Twins_New_Logo.svg) Taj Bradley18 h ago   
 Signs Five-Year Extension With Twins](https://www.rotoballer.com/player-news/taj-bradley-signs-five-year-72m-extension-with-twins/2008799)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine19 h ago   
 Sidelined for Third Straight Game](https://www.rotoballer.com/player-news/zach-lavine-sidelined-for-third-straight-game/2009009)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/55/Tampa_Bay_Rays_Logo.svg) Matthew Boyd18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/55/Tampa_Bay_Rays_Logo.svg) Matthew Boyd19 h ago   
 Signs One-Year Deal With Rays](https://www.rotoballer.com/player-news/matthew-boyd-signs-one-year-13m-deal-with-rays/2008744)
 [![](https://upload.wikimedia.org/wikipedia/en/f/f0/Philadelphia_Phillies_%282019%29_logo.svg) Daulton Varsho19 h ago   
 Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/dalton-varsho-signs-one-year-12m-deal-with-phillies/2008733)
@@ -1223,9 +1222,9 @@ Out at Least Six Weeks with MCL Sprain](https://www.rotoballer.com/player-news/m
 Out at Least 1-2 More Weeks](https://www.rotoballer.com/player-news/evan-mobley-toe-out-at-least-one-to-two-weeks/2008527)
 [![](https://upload.wikimedia.org/wikipedia/commons/a/a6/Los_Angeles_Chargers_logo.svg) Kimani Vidal19 h ago   
 Expected to Miss Multiple Weeks](https://www.rotoballer.com/player-news/kimani-vidal-out-at-least-two-weeks/2008905)
-[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Bam Knight19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Bam Knight20 h ago   
 "Most Likely" Won't Play This Week](https://www.rotoballer.com/player-news/bam-knight-back-most-likely-wont-play-this-week/2008930)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Caleb Martin19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Caleb Martin20 h ago   
 Out Monday Against Boston](https://www.rotoballer.com/player-news/caleb-martin-out-monday-against-boston/2008979)
 [![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson20 h ago   
 Suffers Torn ACL, Could Play in 2027](https://www.rotoballer.com/player-news/deshaun-watson-suffers-torn-acl-could-play-in-2027/2008902)
@@ -1243,11 +1242,11 @@ Remains on Injured Reserve on Monday](https://www.rotoballer.com/player-news/jon
 Available Against Dallas](https://www.rotoballer.com/player-news/mitchell-robinson-available-against-dallas/2008946)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Paul George20 h ago   
 Ruled Out Against Mavericks](https://www.rotoballer.com/player-news/paul-george-resting-vs-dallas-monday/2008610)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Paul Reed20 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Paul Reed21 h ago   
 Downgraded to Out Monday](https://www.rotoballer.com/player-news/paul-reed-downgraded-to-out-monday/2008897)
 [![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jauan Jennings21 h ago   
 Vikings Waive Receiver Jauan Jennings](https://www.rotoballer.com/player-news/vikings-waive-wr-jauan-jennings/2008808)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Elias Lindholm21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Elias Lindholm22 h ago   
 Set for Long-Term Absence](https://www.rotoballer.com/player-news/elias-lindholm-set-for-long-term-absence/2008858)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak22 h ago   
 Lands on Injured Reserve](https://www.rotoballer.com/player-news/david-pastrnak-lands-on-injured-reserve/2008854)
@@ -1263,7 +1262,7 @@ Unavailable Monday, Listed as Day-to-Day](https://www.rotoballer.com/player-news
 Considered Week-to-Week](https://www.rotoballer.com/player-news/mikhail-sergachev-considered-week-to-week/2008795)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov22 h ago   
 Returning Against Mammoth Monday](https://www.rotoballer.com/player-news/ivan-demidov-returning-against-mammoth-monday/2008784)
-[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Tarik Skubal23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Tarik Skubal1 d ago   
 Steps Down From MLBPA Role](https://www.rotoballer.com/player-news/tarik-skubal-steps-down-from-mlbpa-role/2008664)
 [![](https://upload.wikimedia.org/wikipedia/en/6/6d/Seattle_Mariners_logo_%28low_res%29.svg) Randy Arozarena1 d ago   
 Phillies, Yankees, Blue Jays Monitoring Randy Arozarena](https://www.rotoballer.com/player-news/phillies-yankees-blue-jays-monitoring-randy-arozarena/2008593)
@@ -1333,7 +1332,6 @@ Information from your device can be used to personalize your ad experience.
   
 [Do not sell or share my personal information.](https://www.rotoballer.com/)
 A Raptive Partner Site
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)
 
 
 
@@ -1975,7 +1973,7 @@ RP
   * [NHL](https://www.rotoballer.com/nba-player-prop-betting-picks-for-today-11-16-26/1995126)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Baker Mayfield33 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Baker Mayfield44 min ago   
 Keeps Starting Job in Tampa Bay](https://www.rotoballer.com/player-news/todd-bowles-will-not-make-any-changes-at-quarterback-and-play-calling/2009610)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Kyren Williams1 h ago   
 Expected to Play on Thursday](https://www.rotoballer.com/player-news/kyren-williams-tyler-higbee-expected-to-play-thursday/2009584)
@@ -1991,7 +1989,7 @@ Jordan Clarkson Out vs. Bulls Tuesday](https://www.rotoballer.com/player-news/jo
 Upgraded to Probable vs. Atlanta Tuesday](https://www.rotoballer.com/player-news/giannis-antetokounmpo-upgraded-to-probable-vs-atlanta-tuesday/2009526)
 [![](https://upload.wikimedia.org/wikipedia/en/2/24/Atlanta_Hawks_logo.svg) Nickeil Alexander-Walker2 h ago   
 Questionable vs. Miami Tuesday](https://www.rotoballer.com/player-news/nickeil-alexander-walker-questionable-vs-miami-tuesday/2009521)
-[![](https://upload.wikimedia.org/wikipedia/en/5/58/San_Francisco_Giants_Logo.svg) Rafael Devers2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/58/San_Francisco_Giants_Logo.svg) Rafael Devers3 h ago   
 Padres Have Interest in Rafael Devers](https://www.rotoballer.com/player-news/padres-have-interest-in-rafael-devers/2009320)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey3 h ago   
 Available vs. Knicks Tuesday](https://www.rotoballer.com/player-news/josh-giddey-available-vs-knicks-tuesday/2009476)
@@ -2001,11 +1999,11 @@ Agrees to Long-Term Extension With Padres](https://www.rotoballer.com/player-new
 Questionable for Tuesday](https://www.rotoballer.com/player-news/giannis-antetokounmpo-left-posterior-tibialis-questionable-vs-hawks-tuesday/2008821)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey5 h ago   
 Likely to Return Tuesday](https://www.rotoballer.com/player-news/josh-giddey-likely-to-return-tuesday/2009346)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey6 h ago   
 Remains Sidelined Tuesday](https://www.rotoballer.com/player-news/zach-edey-remains-sidelined-tuesday/2009329)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Christopher Tanev5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Christopher Tanev6 h ago   
 Out Week-to-Week](https://www.rotoballer.com/player-news/chris-tanev-out-week-to-week/2009325)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard6 h ago   
 Out for Third Straight Game](https://www.rotoballer.com/player-news/damian-lillard-out-for-third-straight-game/2009313)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov6 h ago   
 to Sit Out 1-2 Weeks](https://www.rotoballer.com/player-news/danila-yurov-to-sit-out-1-2-weeks/2009310)
@@ -2027,7 +2025,7 @@ Won't Play Tuesday, Listed as Day-to-Day](https://www.rotoballer.com/player-news
 Dominates Rival Bucs with Massive Outing](https://www.rotoballer.com/player-news/jalen-coker-dominates-rival-bucs-with-massive-outing/2009095)
 [![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Bucky Irving14 h ago   
 Continues Midseason Surge](https://www.rotoballer.com/player-news/bucky-irving-continues-midseason-surge/2009090)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Chuba Hubbard14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Chuba Hubbard15 h ago   
 Erupts Against League-Best Rush Defense](https://www.rotoballer.com/player-news/chuba-hubbard-erupts-against-league-best-rush-defense/2009087)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold15 h ago   
 Seahawks Sticking with Quarterback Sam Darnold](https://www.rotoballer.com/player-news/mike-macdonald-sticking-with-sam-darnold-at-qb/2009070)
@@ -2037,9 +2035,9 @@ Injures Shoulder Late in Loss](https://www.rotoballer.com/player-news/kenny-gain
 Finally Turning a Corner After Quiet Start to Year](https://www.rotoballer.com/player-news/jerry-jeudy-finally-turning-a-corner-after-quiet-start-to-year/2009055)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk16 h ago   
 Already in the Mix to Contribute for Fantasy Football](https://www.rotoballer.com/player-news/brandon-aiyuk-already-in-the-mix-to-contribute-for-fantasy-football/2009052)
-[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Romeo Doubs17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Romeo Doubs18 h ago   
 is Worth Stashing with Return Looming](https://www.rotoballer.com/player-news/romeo-doubs-is-worth-stashing-with-return-looming/2009029)
-[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) José Caballero17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) José Caballero18 h ago   
 Jose Caballero Acquired by Mariners in Trade With Yankees](https://www.rotoballer.com/player-news/jose-caballero-traded-to-mariners-from-yankees-for-relief-pitcher-and-prospect/2009011)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e3/Detroit_Tigers_logo.svg) Gleyber Torres18 h ago   
 Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/gleyber-torres-signs-one-year-12m-deal-with-phillies/2008923)
@@ -2047,9 +2045,9 @@ Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/gleybe
 Gets in Limited Practice Session on Monday](https://www.rotoballer.com/player-news/kyren-williams-gets-in-limited-practice-session-on-monday/2009018)
 [![](https://upload.wikimedia.org/wikipedia/commons/1/17/Minnesota_Twins_New_Logo.svg) Taj Bradley18 h ago   
 Signs Five-Year Extension With Twins](https://www.rotoballer.com/player-news/taj-bradley-signs-five-year-72m-extension-with-twins/2008799)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine19 h ago   
 Sidelined for Third Straight Game](https://www.rotoballer.com/player-news/zach-lavine-sidelined-for-third-straight-game/2009009)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/55/Tampa_Bay_Rays_Logo.svg) Matthew Boyd18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/55/Tampa_Bay_Rays_Logo.svg) Matthew Boyd19 h ago   
 Signs One-Year Deal With Rays](https://www.rotoballer.com/player-news/matthew-boyd-signs-one-year-13m-deal-with-rays/2008744)
 [![](https://upload.wikimedia.org/wikipedia/en/f/f0/Philadelphia_Phillies_%282019%29_logo.svg) Daulton Varsho19 h ago   
 Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/dalton-varsho-signs-one-year-12m-deal-with-phillies/2008733)
@@ -2061,9 +2059,9 @@ Out at Least Six Weeks with MCL Sprain](https://www.rotoballer.com/player-news/m
 Out at Least 1-2 More Weeks](https://www.rotoballer.com/player-news/evan-mobley-toe-out-at-least-one-to-two-weeks/2008527)
 [![](https://upload.wikimedia.org/wikipedia/commons/a/a6/Los_Angeles_Chargers_logo.svg) Kimani Vidal19 h ago   
 Expected to Miss Multiple Weeks](https://www.rotoballer.com/player-news/kimani-vidal-out-at-least-two-weeks/2008905)
-[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Bam Knight19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Bam Knight20 h ago   
 "Most Likely" Won't Play This Week](https://www.rotoballer.com/player-news/bam-knight-back-most-likely-wont-play-this-week/2008930)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Caleb Martin19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Caleb Martin20 h ago   
 Out Monday Against Boston](https://www.rotoballer.com/player-news/caleb-martin-out-monday-against-boston/2008979)
 [![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson20 h ago   
 Suffers Torn ACL, Could Play in 2027](https://www.rotoballer.com/player-news/deshaun-watson-suffers-torn-acl-could-play-in-2027/2008902)
@@ -2081,11 +2079,11 @@ Remains on Injured Reserve on Monday](https://www.rotoballer.com/player-news/jon
 Available Against Dallas](https://www.rotoballer.com/player-news/mitchell-robinson-available-against-dallas/2008946)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Paul George20 h ago   
 Ruled Out Against Mavericks](https://www.rotoballer.com/player-news/paul-george-resting-vs-dallas-monday/2008610)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Paul Reed20 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Paul Reed21 h ago   
 Downgraded to Out Monday](https://www.rotoballer.com/player-news/paul-reed-downgraded-to-out-monday/2008897)
 [![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jauan Jennings21 h ago   
 Vikings Waive Receiver Jauan Jennings](https://www.rotoballer.com/player-news/vikings-waive-wr-jauan-jennings/2008808)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Elias Lindholm21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Elias Lindholm22 h ago   
 Set for Long-Term Absence](https://www.rotoballer.com/player-news/elias-lindholm-set-for-long-term-absence/2008858)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak22 h ago   
 Lands on Injured Reserve](https://www.rotoballer.com/player-news/david-pastrnak-lands-on-injured-reserve/2008854)
@@ -2101,7 +2099,7 @@ Unavailable Monday, Listed as Day-to-Day](https://www.rotoballer.com/player-news
 Considered Week-to-Week](https://www.rotoballer.com/player-news/mikhail-sergachev-considered-week-to-week/2008795)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov22 h ago   
 Returning Against Mammoth Monday](https://www.rotoballer.com/player-news/ivan-demidov-returning-against-mammoth-monday/2008784)
-[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Tarik Skubal23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Tarik Skubal1 d ago   
 Steps Down From MLBPA Role](https://www.rotoballer.com/player-news/tarik-skubal-steps-down-from-mlbpa-role/2008664)
 [![](https://upload.wikimedia.org/wikipedia/en/6/6d/Seattle_Mariners_logo_%28low_res%29.svg) Randy Arozarena1 d ago   
 Phillies, Yankees, Blue Jays Monitoring Randy Arozarena](https://www.rotoballer.com/player-news/phillies-yankees-blue-jays-monitoring-randy-arozarena/2008593)
@@ -2811,7 +2809,7 @@ RP
   * [NHL](https://www.rotoballer.com/nba-player-prop-bet-picks-for-today-11-13-26/1992344)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Baker Mayfield33 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Baker Mayfield44 min ago   
 Keeps Starting Job in Tampa Bay](https://www.rotoballer.com/player-news/todd-bowles-will-not-make-any-changes-at-quarterback-and-play-calling/2009610)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Kyren Williams1 h ago   
 Expected to Play on Thursday](https://www.rotoballer.com/player-news/kyren-williams-tyler-higbee-expected-to-play-thursday/2009584)
@@ -2827,7 +2825,7 @@ Jordan Clarkson Out vs. Bulls Tuesday](https://www.rotoballer.com/player-news/jo
 Upgraded to Probable vs. Atlanta Tuesday](https://www.rotoballer.com/player-news/giannis-antetokounmpo-upgraded-to-probable-vs-atlanta-tuesday/2009526)
 [![](https://upload.wikimedia.org/wikipedia/en/2/24/Atlanta_Hawks_logo.svg) Nickeil Alexander-Walker2 h ago   
 Questionable vs. Miami Tuesday](https://www.rotoballer.com/player-news/nickeil-alexander-walker-questionable-vs-miami-tuesday/2009521)
-[![](https://upload.wikimedia.org/wikipedia/en/5/58/San_Francisco_Giants_Logo.svg) Rafael Devers2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/58/San_Francisco_Giants_Logo.svg) Rafael Devers3 h ago   
 Padres Have Interest in Rafael Devers](https://www.rotoballer.com/player-news/padres-have-interest-in-rafael-devers/2009320)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey3 h ago   
 Available vs. Knicks Tuesday](https://www.rotoballer.com/player-news/josh-giddey-available-vs-knicks-tuesday/2009476)
@@ -2837,11 +2835,11 @@ Agrees to Long-Term Extension With Padres](https://www.rotoballer.com/player-new
 Questionable for Tuesday](https://www.rotoballer.com/player-news/giannis-antetokounmpo-left-posterior-tibialis-questionable-vs-hawks-tuesday/2008821)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Giddey5 h ago   
 Likely to Return Tuesday](https://www.rotoballer.com/player-news/josh-giddey-likely-to-return-tuesday/2009346)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Zach Edey6 h ago   
 Remains Sidelined Tuesday](https://www.rotoballer.com/player-news/zach-edey-remains-sidelined-tuesday/2009329)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Christopher Tanev5 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Christopher Tanev6 h ago   
 Out Week-to-Week](https://www.rotoballer.com/player-news/chris-tanev-out-week-to-week/2009325)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Damian Lillard6 h ago   
 Out for Third Straight Game](https://www.rotoballer.com/player-news/damian-lillard-out-for-third-straight-game/2009313)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Danila Yurov6 h ago   
 to Sit Out 1-2 Weeks](https://www.rotoballer.com/player-news/danila-yurov-to-sit-out-1-2-weeks/2009310)
@@ -2863,7 +2861,7 @@ Won't Play Tuesday, Listed as Day-to-Day](https://www.rotoballer.com/player-news
 Dominates Rival Bucs with Massive Outing](https://www.rotoballer.com/player-news/jalen-coker-dominates-rival-bucs-with-massive-outing/2009095)
 [![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Bucky Irving14 h ago   
 Continues Midseason Surge](https://www.rotoballer.com/player-news/bucky-irving-continues-midseason-surge/2009090)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Chuba Hubbard14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Chuba Hubbard15 h ago   
 Erupts Against League-Best Rush Defense](https://www.rotoballer.com/player-news/chuba-hubbard-erupts-against-league-best-rush-defense/2009087)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Sam Darnold15 h ago   
 Seahawks Sticking with Quarterback Sam Darnold](https://www.rotoballer.com/player-news/mike-macdonald-sticking-with-sam-darnold-at-qb/2009070)
@@ -2873,9 +2871,9 @@ Injures Shoulder Late in Loss](https://www.rotoballer.com/player-news/kenny-gain
 Finally Turning a Corner After Quiet Start to Year](https://www.rotoballer.com/player-news/jerry-jeudy-finally-turning-a-corner-after-quiet-start-to-year/2009055)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk16 h ago   
 Already in the Mix to Contribute for Fantasy Football](https://www.rotoballer.com/player-news/brandon-aiyuk-already-in-the-mix-to-contribute-for-fantasy-football/2009052)
-[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Romeo Doubs17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Romeo Doubs18 h ago   
 is Worth Stashing with Return Looming](https://www.rotoballer.com/player-news/romeo-doubs-is-worth-stashing-with-return-looming/2009029)
-[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) José Caballero17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/f/fe/New_York_Yankees_Primary_Logo.svg) José Caballero18 h ago   
 Jose Caballero Acquired by Mariners in Trade With Yankees](https://www.rotoballer.com/player-news/jose-caballero-traded-to-mariners-from-yankees-for-relief-pitcher-and-prospect/2009011)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e3/Detroit_Tigers_logo.svg) Gleyber Torres18 h ago   
 Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/gleyber-torres-signs-one-year-12m-deal-with-phillies/2008923)
@@ -2883,9 +2881,9 @@ Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/gleybe
 Gets in Limited Practice Session on Monday](https://www.rotoballer.com/player-news/kyren-williams-gets-in-limited-practice-session-on-monday/2009018)
 [![](https://upload.wikimedia.org/wikipedia/commons/1/17/Minnesota_Twins_New_Logo.svg) Taj Bradley18 h ago   
 Signs Five-Year Extension With Twins](https://www.rotoballer.com/player-news/taj-bradley-signs-five-year-72m-extension-with-twins/2008799)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine19 h ago   
 Sidelined for Third Straight Game](https://www.rotoballer.com/player-news/zach-lavine-sidelined-for-third-straight-game/2009009)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/55/Tampa_Bay_Rays_Logo.svg) Matthew Boyd18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/55/Tampa_Bay_Rays_Logo.svg) Matthew Boyd19 h ago   
 Signs One-Year Deal With Rays](https://www.rotoballer.com/player-news/matthew-boyd-signs-one-year-13m-deal-with-rays/2008744)
 [![](https://upload.wikimedia.org/wikipedia/en/f/f0/Philadelphia_Phillies_%282019%29_logo.svg) Daulton Varsho19 h ago   
 Signs One-Year Deal With Phillies](https://www.rotoballer.com/player-news/dalton-varsho-signs-one-year-12m-deal-with-phillies/2008733)
@@ -2897,9 +2895,9 @@ Out at Least Six Weeks with MCL Sprain](https://www.rotoballer.com/player-news/m
 Out at Least 1-2 More Weeks](https://www.rotoballer.com/player-news/evan-mobley-toe-out-at-least-one-to-two-weeks/2008527)
 [![](https://upload.wikimedia.org/wikipedia/commons/a/a6/Los_Angeles_Chargers_logo.svg) Kimani Vidal19 h ago   
 Expected to Miss Multiple Weeks](https://www.rotoballer.com/player-news/kimani-vidal-out-at-least-two-weeks/2008905)
-[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Bam Knight19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Bam Knight20 h ago   
 "Most Likely" Won't Play This Week](https://www.rotoballer.com/player-news/bam-knight-back-most-likely-wont-play-this-week/2008930)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Caleb Martin19 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Caleb Martin20 h ago   
 Out Monday Against Boston](https://www.rotoballer.com/player-news/caleb-martin-out-monday-against-boston/2008979)
 [![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson20 h ago   
 Suffers Torn ACL, Could Play in 2027](https://www.rotoballer.com/player-news/deshaun-watson-suffers-torn-acl-could-play-in-2027/2008902)
@@ -2917,11 +2915,11 @@ Remains on Injured Reserve on Monday](https://www.rotoballer.com/player-news/jon
 Available Against Dallas](https://www.rotoballer.com/player-news/mitchell-robinson-available-against-dallas/2008946)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Paul George20 h ago   
 Ruled Out Against Mavericks](https://www.rotoballer.com/player-news/paul-george-resting-vs-dallas-monday/2008610)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Paul Reed20 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Paul Reed21 h ago   
 Downgraded to Out Monday](https://www.rotoballer.com/player-news/paul-reed-downgraded-to-out-monday/2008897)
 [![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jauan Jennings21 h ago   
 Vikings Waive Receiver Jauan Jennings](https://www.rotoballer.com/player-news/vikings-waive-wr-jauan-jennings/2008808)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Elias Lindholm21 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Elias Lindholm22 h ago   
 Set for Long-Term Absence](https://www.rotoballer.com/player-news/elias-lindholm-set-for-long-term-absence/2008858)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak22 h ago   
 Lands on Injured Reserve](https://www.rotoballer.com/player-news/david-pastrnak-lands-on-injured-reserve/2008854)
@@ -2937,7 +2935,7 @@ Unavailable Monday, Listed as Day-to-Day](https://www.rotoballer.com/player-news
 Considered Week-to-Week](https://www.rotoballer.com/player-news/mikhail-sergachev-considered-week-to-week/2008795)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ivan Demidov22 h ago   
 Returning Against Mammoth Monday](https://www.rotoballer.com/player-news/ivan-demidov-returning-against-mammoth-monday/2008784)
-[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Tarik Skubal23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/7b/New_York_Mets.svg) Tarik Skubal1 d ago   
 Steps Down From MLBPA Role](https://www.rotoballer.com/player-news/tarik-skubal-steps-down-from-mlbpa-role/2008664)
 [![](https://upload.wikimedia.org/wikipedia/en/6/6d/Seattle_Mariners_logo_%28low_res%29.svg) Randy Arozarena1 d ago   
 Phillies, Yankees, Blue Jays Monitoring Randy Arozarena](https://www.rotoballer.com/player-news/phillies-yankees-blue-jays-monitoring-randy-arozarena/2008593)
