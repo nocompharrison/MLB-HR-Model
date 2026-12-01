@@ -1,21 +1,22 @@
-# NBABets transcripts | 2026-11-30 | updated 2026-11-30 18:54 ET
+# NBABets transcripts | 2026-12-01 | updated 2026-12-01 11:14 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 2 files in NBABets/transcripts/2026-11-30:
-NBABets/transcripts/2026-11-30/d6lRa1KLn1E_ChrisBets_Nov_30th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
-NBABets/transcripts/2026-11-30/j_5QEN4f-D4_whatslaps_The_Most_UNTRADABLE_player_in_the_NBA.txt
+# 2 files in NBABets/transcripts/2026-12-01:
+NBABets/transcripts/2026-12-01/sUF-7r5_pnE_SportsLine_College_Basketball_Bets_NBA_Picks_NHL_Early_Edge.txt
+NBABets/transcripts/2026-12-01/xlTrWvrqnMg_ChrisBets_Dec_1st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney C__kY15wx-o Overnight NBA Talk With Jay Money Is Money  (not aired yet - scheduled for 12/01/26 12:00AM)
-NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod 6QgFl1n7ODE NBA Tuesday Picks - 12/1/26 | NBA Bets, Player Props and Pre  (not aired yet - scheduled for 11/30/26 9:05PM)
+UPCOMING JayMoney -YzgUkYza-E Tuesday NBA Talk With Jay Money & The Shark 12/1/26 Free NBA  (not aired yet - scheduled for 12/01/26 1:00PM)
+NEW     NBABets/transcripts/2026-12-01/xlTrWvrqnMg_ChrisBets_Dec_1st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (3,434 words)
+NOCAPS  NBAGamblingPod 6QgFl1n7ODE NBA Tuesday Picks - 12/1/26 | NBA Bets, Player Props and Pre  (no captions; Groq: live stream still processing - audio not final yet)
+UPCOMING NBAGamblingPod RFCuIsKz-0Q NBA Wednesday Picks - 12/2/26 | NBA Bets, Player Props and P  (not aired yet - scheduled for 12/01/26 9:00PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork 8E-fo7FJhdE Top NBA Sides, Totals & Player Props for Tuesday! | Buckets   (not aired yet - scheduled for 11/30/26 11:00PM)
+UPCOMING ActionNetwork 7ZCRQF9t9eo Top NBA Sides, Totals & Player Props for Wednesday! | Bucket  (not aired yet - scheduled for 12/01/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine sUF-7r5_pnE College Basketball Bets + NBA Picks + NHL | Early Edge  (not aired yet - scheduled for 12/01/26 10:00AM)
+NEW     NBABets/transcripts/2026-12-01/sUF-7r5_pnE_SportsLine_College_Basketball_Bets_NBA_Picks_NHL_Early_Edge.txt  (6,153 words, via Groq)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
