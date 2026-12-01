@@ -1,6 +1,6 @@
-# NBA transcripts | 2026-12-01 | updated 2026-12-01 18:08 ET
+# NBA transcripts | 2026-12-01 | updated 2026-12-01 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 21 files in NBA/transcripts/2026-12-01:
+# 22 files in NBA/transcripts/2026-12-01:
 NBA/transcripts/2026-12-01/-YzgUkYza-E_JayMoney_Tuesday_NBA_Talk_With_Jay_Money_The_Shark_12_1_26_Free_NBA_Picks_Sport.txt
 NBA/transcripts/2026-12-01/0taIpLw7wqI_Stokastic_NBA_DFS_Strategy_Tuesday_12_1_26_DraftKings_FanDuel_NBA_Lineup_Picks.txt
 NBA/transcripts/2026-12-01/6PIdzTkkn24_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_December_1st.txt
@@ -11,6 +11,7 @@ NBA/transcripts/2026-12-01/BZibUTU-ZM8_LockedOnNBA_REACTION_Houston_Rockets_Make
 NBA/transcripts/2026-12-01/HkRTxFnTdEo_FantasyAces_Best_NBA_Picks_Bets_for_Tuesday_12_01.txt
 NBA/transcripts/2026-12-01/LqmaC7qWgCk_CallingOurShot_Tuesday_s_NBA_Best_Picks_and_Predictions_for_December_1st.txt
 NBA/transcripts/2026-12-01/NweOkt1dN0c_SlopRules_Top_3_NBA_Plays_for_December_1_2026.txt
+NBA/transcripts/2026-12-01/O-gOxB-sZD4_FantasyAlarm_NBA_DFS_Picks_Today_12_1_DraftKings_Lineup_Strategy_Top_Values.txt
 NBA/transcripts/2026-12-01/W0sxuBHWFcw_PickDawgz_NBA_Picks_Today_12_1_26_Best_Tuesday_NBA_Bets_are_ON_DECK.txt
 NBA/transcripts/2026-12-01/_1ZijkzaEVg_PickDawgz_NBA_Picks_Predictions_For_Today_Tuesday_12_1_26_FREE_NBA_Best_Bets_and.txt
 NBA/transcripts/2026-12-01/ck16-fez-KA_SportsLine_NBA_Picks_Today_Bets_and_Props_for_Tuesday_Games.txt
@@ -32,10 +33,10 @@ NONE    channel WagerTalk: nothing new in the date window (or everything already
 UPCOMING RotoGrinders rsHUF_9E8vQ NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/3/26  (not aired yet - scheduled for 12/03/26 6:30PM)
 UPCOMING RotoGrinders u3Pcm-CcZEE NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/2/26  (not aired yet - scheduled for 12/02/26 5:40PM)
 NOCAPS  RotoGrinders JQsQuepbIvE NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/1/26  (no captions; Groq: still live - audio not final yet)
-NEW     NBA/transcripts/2026-12-01/iogpL5Sh4Fw_ShipItNation_NBA_DFS_Picks_Today_Tuesday_12_1_NBA_DFS_Process_DraftKings_FanDuel.txt  (11,342 words, via Groq)
+NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NOCAPS  DFSArmy v-uL8P8frq0 NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-DEFER   Stokastic zIg-cR9joZs NBA DFS Strategy Friday 12/4/26 | DraftKings & FanDuel NBA L  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
+DEFER   Stokastic FzJM-FTI85Y NBA DFS Live Before Lock (Tuesday 12/1/26) | DraftKings & Fa  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
 UPCOMING Stokastic iuTl73vAhog NBA DFS Strategy Wednesday 12/2/26 | DraftKings & FanDuel NB  (not aired yet - scheduled for 12/02/26 9:00AM)
 UPCOMING Stokastic q2tQVDeApxM NBA DFS Live Before Lock (Wednesday 12/2/26) | DraftKings &   (not aired yet - scheduled for 12/02/26 6:00PM)
 UPCOMING Stokastic hrhBAkWysz0 NBA DFS Strategy Thursday 12/3/26 | DraftKings & FanDuel NBA  (not aired yet - scheduled for 12/03/26 9:00AM)
@@ -52,7 +53,7 @@ UPCOMING SportsLine IYDXNpcA7Wk NBA Bets + College Basketball Picks | Early Edge
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm O-gOxB-sZD4 NBA DFS Picks Today 12/1 | DraftKings Lineup Strategy & Top   (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBA/transcripts/2026-12-01/O-gOxB-sZD4_FantasyAlarm_NBA_DFS_Picks_Today_12_1_DraftKings_Lineup_Strategy_Top_Values.txt  (9,256 words, via Groq)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
