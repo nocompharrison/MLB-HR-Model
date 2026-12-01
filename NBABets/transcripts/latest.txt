@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-01 | updated 2026-12-01 16:09 ET
+# NBABets transcripts | 2026-12-01 | updated 2026-12-01 18:11 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 2 files in NBABets/transcripts/2026-12-01:
 NBABets/transcripts/2026-12-01/sUF-7r5_pnE_SportsLine_College_Basketball_Bets_NBA_Picks_NHL_Early_Edge.txt
@@ -17,5 +17,5 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 UPCOMING ActionNetwork 7ZCRQF9t9eo Top NBA Sides, Totals & Player Props for Wednesday! | Bucket  (not aired yet - scheduled for 12/01/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine IYDXNpcA7Wk NBA Bets + College Basketball Picks | Early Edge  (not aired yet - scheduled for 12/02/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
