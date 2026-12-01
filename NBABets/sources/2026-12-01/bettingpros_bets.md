@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-01 16:09 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-01 18:10 ET -->
 
 
 ---
@@ -57,14 +57,14 @@ Minnesota and Portland have met twice this season, totaling 204 and 211 points, 
 ### **How many NBA games are on Tuesday, December 1?**
 There are eight NBA games scheduled for Tuesday, December 1, including a nationally televised matchup between the Knicks and Bulls.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a6598989c9d9a9a98969d9666uokewi0e0y64646i6k6e6e64606k60)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a6598989c9d9a9a98969d9666uokewi0e0y64646i6k6e6e64606k60&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001795108161-4LBAS5XA-X9W4&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a6598989c9d9a9a98969d9666uokewi0e0y64646i6k6e6e64606k60)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
 ---
 ## SOURCE: https://www.bettingpros.com/articles/best-timberwolves-vs-trail-blazers-nba-props-picks-tuesday-december-1-2026/
 
-Title: Best Timberwolves vs. Trail Blazers NBA Props & Picks (Tuesday)
+Title: Best Timberwolves vs. Trail Blazers NBA Props &amp; Picks (Tuesday) | BettingPros
 
 URL Source: https://www.bettingpros.com/articles/best-timberwolves-vs-trail-blazers-nba-props-picks-tuesday-december-1-2026/
 
@@ -85,7 +85,7 @@ Markdown Content:
 *   [Home](https://www.bettingpros.com/)
 *   [Games](https://www.bettingpros.com/nfl/matchups/)
 *   [Picks](https://www.bettingpros.com/nfl/picks/prop-bets/)
-*   [P Premium Feature Free Trial](https://www.bettingpros.com/premium/?utm_source=global_nav)
+*   [Upgrade](https://www.bettingpros.com/premium/?utm_source=global_nav)
 *     Menu 
 
 *   Picks
@@ -653,27 +653,19 @@ Markdown Content:
     *   [Chat](https://discord.com/invite/YaVeB7J9hK)
     *   [Shop](http://bettingpros.com/shop)
 
-Click to Find a bet ...
-
-[Free Trial](https://www.bettingpros.com/premium/?utm_source=global_nav)
-
- Get Started 
-
-Click to expand picks panel
+Click to Find a bet ...Click to expand picks panel
 
 Click to open Sharp AI
 
-[![Image 2: freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_728x90)
-
 # Best Timberwolves vs. Trail Blazers NBA Props & Picks (Tuesday)
+
+![Image 2: Author image](https://secure.gravatar.com/avatar/06390b15d360fc30fb8963f26f9a2ba94caf4dd04ce200d8768934309608cb09?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g)by [BettingPros Staff](https://www.bettingpros.com/articles/author/blaine/)| [@BettingPros](https://x.com/BettingPros)|Dec 1, 2026
 
 ![Image 3: Author image](https://secure.gravatar.com/avatar/06390b15d360fc30fb8963f26f9a2ba94caf4dd04ce200d8768934309608cb09?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g)by [BettingPros Staff](https://www.bettingpros.com/articles/author/blaine/)| [@BettingPros](https://x.com/BettingPros)|Dec 1, 2026
 
-![Image 4: Author image](https://secure.gravatar.com/avatar/06390b15d360fc30fb8963f26f9a2ba94caf4dd04ce200d8768934309608cb09?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g)by [BettingPros Staff](https://www.bettingpros.com/articles/author/blaine/)| [@BettingPros](https://x.com/BettingPros)|Dec 1, 2026
+[![Image 4: Twitter](https://www.bettingpros.com/assets/images/logos/social/twitter-x.svg)](https://twitter.com/BettingPros)[![Image 5: Instagram](https://www.bettingpros.com/assets/images/logos/social/instagram.svg)](https://www.instagram.com/bettingprosnfl)[![Image 6: TikTok](https://www.bettingpros.com/assets/images/logos/social/tiktok.svg)](https://www.tiktok.com/@bettingpros)[![Image 7: YouTube](https://www.bettingpros.com/assets/images/logos/social/youtube.svg)](https://www.youtube.com/bettingpros)[![Image 8: Discord](https://www.bettingpros.com/assets/images/logos/social/discord.svg)](https://discord.gg/YaVeB7J9hK)
 
-[![Image 5: Twitter](https://www.bettingpros.com/assets/images/logos/social/twitter-x.svg)](https://twitter.com/BettingPros)[![Image 6: Instagram](https://www.bettingpros.com/assets/images/logos/social/instagram.svg)](https://www.instagram.com/bettingprosnfl)[![Image 7: TikTok](https://www.bettingpros.com/assets/images/logos/social/tiktok.svg)](https://www.tiktok.com/@bettingpros)[![Image 8: YouTube](https://www.bettingpros.com/assets/images/logos/social/youtube.svg)](https://www.youtube.com/bettingpros)[![Image 9: Discord](https://www.bettingpros.com/assets/images/logos/social/discord.svg)](https://discord.gg/YaVeB7J9hK)
-
-![Image 10: Best Timberwolves vs. Trail Blazers NBA Props & Picks (Tuesday)](https://www.bettingpros.com/img/ja_morant_trail_blazers_2-1.jpg/1470x650.webp)[![Image 11: Twitter](https://www.bettingpros.com/assets/images/logos/social/twitter-x.svg)](https://twitter.com/BettingPros)[![Image 12: Instagram](https://www.bettingpros.com/assets/images/logos/social/instagram.svg)](https://www.instagram.com/bettingprosnfl)[![Image 13: TikTok](https://www.bettingpros.com/assets/images/logos/social/tiktok.svg)](https://www.tiktok.com/@bettingpros)[![Image 14: YouTube](https://www.bettingpros.com/assets/images/logos/social/youtube.svg)](https://www.youtube.com/bettingpros)[![Image 15: Discord](https://www.bettingpros.com/assets/images/logos/social/discord.svg)](https://discord.gg/YaVeB7J9hK)
+![Image 9: Best Timberwolves vs. Trail Blazers NBA Props & Picks (Tuesday)](https://www.bettingpros.com/img/ja_morant_trail_blazers_2-1.jpg/1470x650.webp)[![Image 10: Twitter](https://www.bettingpros.com/assets/images/logos/social/twitter-x.svg)](https://twitter.com/BettingPros)[![Image 11: Instagram](https://www.bettingpros.com/assets/images/logos/social/instagram.svg)](https://www.instagram.com/bettingprosnfl)[![Image 12: TikTok](https://www.bettingpros.com/assets/images/logos/social/tiktok.svg)](https://www.tiktok.com/@bettingpros)[![Image 13: YouTube](https://www.bettingpros.com/assets/images/logos/social/youtube.svg)](https://www.youtube.com/bettingpros)[![Image 14: Discord](https://www.bettingpros.com/assets/images/logos/social/discord.svg)](https://discord.gg/YaVeB7J9hK)
 
 The Minnesota Timberwolves visit the Oklahoma City Thunder on Wednesday, November 25, for an Emirates NBA Cup matchup at 7:30 p.m. ET on ESPN. Oklahoma City is a 1.5-point home favorite at DraftKings. Both teams rank in the top six in points allowed per game, setting up a matchup between two of the league’s stingiest defenses. Below, we break down our Timberwolves vs. Thunder pick on the game total and share our NBA Player Prop Bet Cheat Sheet.
 
@@ -682,7 +674,7 @@ The Minnesota Timberwolves visit the Oklahoma City Thunder on Wednesday, Novembe
 *   [First Basket Cheat Sheet](https://www.bettingpros.com/nba/picks/first-basket/)
 *   [NBA Consensus Odds](https://www.bettingpros.com/nba/odds/spread/)
 
-[![Image 16: NBA +EV](https://www.bettingpros.com/img/NBA-EV-1-1.png/0x0.webp)](https://www.bettingpros.com/market-ev/nba/)
+[![Image 15: NBA +EV](https://www.bettingpros.com/img/NBA-EV-1-1.png/0x0.webp)](https://www.bettingpros.com/market-ev/nba/)
 
 ## **Best NBA Picks & Predictions: Timberwolves vs. Thunder**
 
@@ -714,129 +706,14 @@ _Pick and analysis by [Phil Wood](https://www.bettingpros.com/articles/author/ph
 
 ## Related articles
 
+*   [NFL Spread vs. Moneyline: Which Bet Is Better?](https://www.bettingpros.com/articles/how-much-does-the-spread-matter-when-betting-nfl-football-moneyline-underdog/)
 *   [Which NFL Betting Trends Should You Trust? (Stats That Matter)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
 *   [NFL Bet Types Explained: 5 Bets Every Beginner Should Know](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
 *   [When Should You Place Your NFL Bets? Pregame vs. Live Betting](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [NBA Picks & Predictions: Tuesday (12/1)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/)
 *   [NFL Futures Betting Guide: How to Bet NFL Futures and Find Value](https://www.bettingpros.com/articles/nfl-futures-betting-guide/)
-*   [NBA Picks & Predictions: Monday (11/30)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/)
 
-[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)
-
- Rate This Article:  Tail  Fade [YouTube 83.0K](https://www.youtube.com/bettingpros)[Follow](https://twitter.com/BettingPros)
-
-Current Article|2 min read
-
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Goal_Posts_1470x650_1-65x65.jpg/65x65.webp)Next Up: Which NFL Betting Trends Should You Trust? (Stats That Matter)[Next Article](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
-
-Start here!
-## New to BettingPros?
-
-Create a BettingPros account and sync your sportsbooks for free!
-
-[![Image 18: Google Logo](https://www.bettingpros.com/assets/images/logos/google-g.webp) Continue with Google](https://secure.bettingpros.com/accounts/google/login/?next=https%3A%2F%2Fwww.bettingpros.com%2Faccounts%2Fredirect%2F%3Fthen%3Dhttps%253A%252F%252Fwww.bettingpros.com%252Farticles%252Fbest-timberwolves-vs-trail-blazers-nba-props-picks-tuesday-december-1-2026%252F&action=signed_in)[![Image 19: Apple Logo](https://www.bettingpros.com/assets/images/logos/apple-black.svg) Continue with Apple](https://secure.bettingpros.com/accounts/apple/login/?next=https%3A%2F%2Fwww.bettingpros.com%2Faccounts%2Fredirect%2F%3Fthen%3Dhttps%253A%252F%252Fwww.bettingpros.com%252Farticles%252Fbest-timberwolves-vs-trail-blazers-nba-props-picks-tuesday-december-1-2026%252F&action=signed_in)
-
-[Create an Account](https://www.bettingpros.com/accounts/signup/?next=https%3A%2F%2Fwww.bettingpros.com%2Farticles%2Fbest-timberwolves-vs-trail-blazers-nba-props-picks-tuesday-december-1-2026%2F) By registering or logging in, you agree to our [Terms of Use](https://www.bettingpros.com/terms/) and [Privacy Policy](https://www.bettingpros.com/privacy-policy/). 
-
-* * *
-
-## Partner Offers
-
-*   [![Image 20: Logo for Novig](https://www.bettingpros.com/assets/images/books/novig-icon.svg)Novig Deposit $10, Get $50](https://btng.pro/ZL6ZMc)
-*   [![Image 21: Logo for Polymarket US](https://www.bettingpros.com/assets/images/books/polymarket-usa-icon.webp)Polymarket US Deposit $10, Get $25](https://btng.pro/D1wLDQ)
-*   [![Image 22: Logo for Plus500](https://www.bettingpros.com/assets/images/books/plus500-icon.webp)Plus500 Trade $10, Get $20](https://btng.pro/MxFTo3)
-*   [![Image 23: Logo for DraftKings Pick6](https://www.bettingpros.com/assets/images/books/draftkings-pick6-icon.webp)DraftKings Pick6 Spend $5, Get $25](https://btng.pro/yBY6om)
-*   [![Image 24: Logo for Kalshi](https://www.bettingpros.com/assets/images/books/kalshi-icon.webp)Kalshi Trade $25, Get $25](https://btng.pro/fZlQbW)
-
-Click to view more sportsbook offers
-
-* * *
-
-![Image 25: User groups icon](https://www.bettingpros.com/assets/icons/user-groups-icon.svg)
-
-Top Groups
-
-[Daily Juice](https://www.bettingpros.com/groups/92235354371d6b6ac895dd12164c8aa8)
-
-15401 Members •All Sports
-
-Join
-
-[NBA BettingPros Insiders 🏀](https://www.bettingpros.com/groups/eeb222eada77fa219145e604cca46d30)
-
-11431 Members •NBA
-
-Join
-
-[2025 NBA Post Season Player Prop Contest](https://www.bettingpros.com/groups/8dae63c3524b1895329e6afd1e0c0d4f)
-
-9794 Members •NBA
-
-Join
-
-[View More Groups](https://www.bettingpros.com/groups/)
-
-* * *
-
-[![Image 26: freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_300x250_1)
-
-* * *
-
-## Recent Articles
-
-[![Image 27: Article image](https://www.bettingpros.com/img/Goal_Posts_1470x650_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
-
-[Which NFL Betting Trends Should You Trust? (Stats That Matter)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
-
-[3 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
-
-[![Image 28: Article image](https://www.bettingpros.com/img/Justin-Jefferson_Vikings_1470_647-160x96.jpg/160x96.webp)](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
-
-[NFL Bet Types Explained: 5 Bets Every Beginner Should Know](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
-
-[8 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
-
-[![Image 29: Article image](https://www.bettingpros.com/img/Fantasy_Football_818x288-160x96.jpg/160x96.webp)](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
-
-[When Should You Place Your NFL Bets? Pregame vs. Live Betting](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
-
-[9 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
-
-[![Image 30: Article image](https://www.bettingpros.com/img/tyler_kolek_knicks_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/)
-
-[NBA Picks & Predictions: Tuesday (12/1)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/)
-
-[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
-
-[![Image 31: Article image](https://www.bettingpros.com/img/jayden_daniels_commanders_12-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-futures-betting-guide/)
-
-[NFL Futures Betting Guide: How to Bet NFL Futures and Find Value](https://www.bettingpros.com/articles/nfl-futures-betting-guide/)
-
-[10 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/amen_thompson_rockets_7-1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/)
-
-[NBA Picks & Predictions: Monday (11/30)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
-
-* * *
-
-## NFL Betting Tips
-
-*   [Betting 101 Top 5 Bet Types for Beginners](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
-*   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
-*   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
-*   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 How to Predict Line Movements](https://www.bettingpros.com/articles/how-to-predict-line-movements-in-sports-betting/)
-
-[View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
-
-* * *
-
-BettingPros App Betting Systems![Image 33: Line alert example image](https://www.bettingpros.com/assets/images/betting-systems-promo.webp)Download the App and access 20,000+ systems across various sports at your fingertips![Get the App](https://www.bettingpros.com/sports-betting-apps/)
-
-[![Image 34: BettingPros Logo](https://www.bettingpros.com/assets/images/logos/bettingpros/full/secondary.svg)Click to go to homepage](https://www.bettingpros.com/)
+[![Image 16: BettingPros Logo](https://www.bettingpros.com/assets/images/logos/bettingpros/full/secondary.svg)Click to go to homepage](https://www.bettingpros.com/)
 *   [NFL Home](https://www.bettingpros.com/nfl/)
 *   [Odds](https://www.bettingpros.com/nfl/odds/spread/)
 *   [Picks](https://www.bettingpros.com/nfl/picks/prop-bets/)
@@ -883,71 +760,6 @@ BettingPros App Betting Systems![Image 33: Line alert example image](https://www
 
 © 2018–2026 BettingPros.com. All rights reserved.BettingPros® and the BettingPros logo are registered trademarks of Marzen Media LLC
 
-Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
+ Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
-
-This website uses cookies to provide basic functionality, enhance user experience, and to analyze performance and traffic. We also share information about your use of our site with our social media, advertising, and analytics partners. 
-
-Do Not Sell My Personal Information Accept Cookies
-
-![Image 35: Company Logo](https://cdn.cookielaw.org/logos/42fd97d3-dd28-403b-945b-ebd369451aee/6fbf7f8d-67e5-4e31-b3a8-b196f6bf5169/bb712602-76b4-466f-926d-4b11182865e0/bp-wordmark.png)
-
-## Do Not Sell My Personal Information
-
-## Do Not Sell My Personal Information
-
-*   ### Your Privacy 
-*   ### Strictly Necessary Cookies 
-*   ### Sale of Personal Data 
-
-#### Your Privacy
-
-When you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.   
-[Privacy Policy](https://www.bettingpros.com/privacy-policy/)
-
-#### Strictly Necessary Cookies
-
-Always Active
-
-These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.
-
-#### Sale of Personal Data
-
-- [x] Sale of Personal Data 
-
-Under the California Consumer Privacy Act, you have the right to opt-out of the sale of your personal information to third parties. These cookies collect information for analytics and to personalize your experience with targeted ads. You may exercise your right to opt out of the sale of personal information by using this toggle switch. If you opt out we will not be able to offer you personalised ads and will not hand over your personal information to any third parties. Additionally, you may contact our legal department for further clarification about your rights as a California consumer by using this Exercise My Rights link. If you have enabled privacy controls on your browser (such as a plugin), we have to take that as a valid request to opt-out. Therefore we would not be able to track your activity through the web. This may affect our ability to personalize ads according to your preferences.
-
-*   ##### Performance Cookies
-
-- [x] Switch Label label  
-These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.
-
-*   ##### Targeting Cookies
-
-- [x] Switch Label label  
-These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
-
-### Cookie List
-
-Consent Leg.Interest
-
-- [x] checkbox label label
-
-- [x] checkbox label label
-
-- [x] checkbox label label
-
-Clear
-
-*   - [x] checkbox label label 
-
-Apply Cancel
-
-Confirm My Choices
-
-Allow All
-
-[![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
-
-![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001796159352-0ZOOSF96-MNTU&halo_id=060ixfkju6a65989b9d6666666666666666uooywi0e0y646g6k00000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001796159352-0ZOOSF96-MNTU)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001796159352-0ZOOSF96-MNTU&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001796159352-0ZOOSF96-MNTU%26auid%3DAU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001796159352-0ZOOSF96-MNTU&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001796159352-0ZOOSF96-MNTU%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NjE1OTM1Mi0wWk9PU0Y5Ni1NTlRV&id=AU1D-0100-001796159352-0ZOOSF96-MNTU&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001796159352-0ZOOSF96-MNTU)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001796159352-0ZOOSF96-MNTU&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001796159352-0ZOOSF96-MNTU%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
