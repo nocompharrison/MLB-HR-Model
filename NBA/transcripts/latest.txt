@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-01 | updated 2026-12-01 18:36 ET
+# NBA transcripts | 2026-12-01 | updated 2026-12-01 18:51 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 22 files in NBA/transcripts/2026-12-01:
 NBA/transcripts/2026-12-01/-YzgUkYza-E_JayMoney_Tuesday_NBA_Talk_With_Jay_Money_The_Shark_12_1_26_Free_NBA_Picks_Sport.txt
@@ -53,7 +53,7 @@ UPCOMING SportsLine IYDXNpcA7Wk NBA Bets + College Basketball Picks | Early Edge
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-01/O-gOxB-sZD4_FantasyAlarm_NBA_DFS_Picks_Today_12_1_DraftKings_Lineup_Strategy_Top_Values.txt  (9,256 words, via Groq)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
