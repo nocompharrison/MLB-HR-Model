@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-props-our-staffs-3-bets-for-tuesday-december-1 | fetched: 2026-12-01 15:35 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-props-our-staffs-3-bets-for-tuesday-december-1 | fetched: 2026-12-01 15:54 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -53,7 +53,7 @@ Today
 /
 7:00 PM on DAZN-CLE
 •
-9.2k bets
+9.4k bets
 A.Nesmith o11.5 Pts
 -118 (1u)
 Copy Bet
@@ -66,7 +66,7 @@ Today
 /
 11:00 PM on NBC/Peacock
 •
-6.9k bets
+7.1k bets
 J.Holiday o21.5 Pts+Ast
 -108 (1u)
 Copy Bet
@@ -140,22 +140,17 @@ Action Network Staff
 NBA
 [NBA Parlay Picks for Grizzlies vs Sixers, Clippers vs Suns (Tuesday, Dec. 1)](https://www.actionnetwork.com/nba/nba-parlay-picks-for-grizzlies-vs-sixers-clippers-vs-suns-tuesday-dec-1)
 Alex Hinton
-28 mins ago
+47 mins ago
 [![NBA King of the Court Picks, Predictions for Tuesday, December 1](https://images.actionnetwork.com/blog/2026/12/NBAKOTC12126.jpg)](https://www.actionnetwork.com/nba/nba-king-of-the-court-picks-predictions-for-tuesday-december-1)
 NBA
 [NBA King of the Court Picks, Predictions for Tuesday, December 1](https://www.actionnetwork.com/nba/nba-king-of-the-court-picks-predictions-for-tuesday-december-1)
 Matt Moore
-2 hours ago
+3 hours ago
 [![NBA Predictions for Heat vs Hawks, Sixers vs Grizzlies, More \(Tuesday, December 1\)](https://images.actionnetwork.com/blog/2026/12/NBAPredictions12126.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-heat-vs-hawks-sixers-vs-grizzlies-more-tuesday-december-1)
 NBA
 [NBA Predictions for Heat vs Hawks, Sixers vs Grizzlies, More (Tuesday, December 1)](https://www.actionnetwork.com/nba/nba-predictions-for-heat-vs-hawks-sixers-vs-grizzlies-more-tuesday-december-1)
 Matt Moore
-3 hours ago
-[![NBA Parlay Picks: Our +247 Prediction for Tuesday, December 1](https://images.actionnetwork.com/blog/2026/12/NBAMLParlay-1212026.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-our-246-prediction-for-tuesday-december-1)
-NBA
-[NBA Parlay Picks: Our +247 Prediction for Tuesday, December 1](https://www.actionnetwork.com/nba/nba-parlay-picks-our-246-prediction-for-tuesday-december-1)
-Ryan Minion
-5 hours ago
+4 hours ago
 [![Pacers vs Cavaliers Prediction, Pick, NBA Odds for Tuesday, December 1](https://images.actionnetwork.com/blog/2026/12/Pacers-Cavs-1212026.jpg)](https://www.actionnetwork.com/nba/indiana-pacers-vs-cleveland-cavaliers-prediction-pick-nba-odds-for-tuesday-december-1)
 NBA
 [Pacers vs Cavaliers Prediction, Pick, NBA Odds for Tuesday, December 1](https://www.actionnetwork.com/nba/indiana-pacers-vs-cleveland-cavaliers-prediction-pick-nba-odds-for-tuesday-december-1)
@@ -171,6 +166,11 @@ NBA
 [Grizzlies vs 76ers Prediction, Pick, NBA Odds for Tuesday, December 1](https://www.actionnetwork.com/nba/memphis-grizzlies-vs-philadelphia-76ers-prediction-pick-odds-nba-tuesday-december-1)
 Matt Moore
 6 hours ago
+[![NBA Parlay Picks: Our +247 Prediction for Tuesday, December 1](https://images.actionnetwork.com/blog/2026/12/NBAMLParlay-1212026.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-our-246-prediction-for-tuesday-december-1)
+NBA
+[NBA Parlay Picks: Our +247 Prediction for Tuesday, December 1](https://www.actionnetwork.com/nba/nba-parlay-picks-our-246-prediction-for-tuesday-december-1)
+Ryan Minion
+5 hours ago
 [![Hawks vs Heat Prediction, Pick, NBA Odds for Tuesday, December 1](https://images.actionnetwork.com/blog/2026/11/Hawks-vs-Heat-12.1.26.jpg)](https://www.actionnetwork.com/nba/atlanta-hawks-vs-miami-heat-prediction-pick-nba-odds-tuesday-december-1)
 NBA
 [Hawks vs Heat Prediction, Pick, NBA Odds for Tuesday, December 1](https://www.actionnetwork.com/nba/atlanta-hawks-vs-miami-heat-prediction-pick-nba-odds-tuesday-december-1)
@@ -188,5 +188,5 @@ Andrew O'Connor-Watts
 6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9e9627dc-d374-4bbb-a2d5-c90a1413a6a0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e2b39c57-d3be-4726-b9e4-d0e47f1a5a50&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=158&tw_session_id=1796157207024-853850115&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9e9627dc-d374-4bbb-a2d5-c90a1413a6a0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e2b39c57-d3be-4726-b9e4-d0e47f1a5a50&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=158&tw_session_id=1796157207024-853850115&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d548cc0b-6bd9-4ebf-bb74-f4280ebc38e0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e2b39c57-d3be-4726-b9e4-d0e47f1a5a50&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-tuesday-december-1&tw_engaged_ms=7370&tw_iframe_status=0&tw_pid_src=2&tw_session_count=158&tw_session_id=1796157207024-853850115&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d548cc0b-6bd9-4ebf-bb74-f4280ebc38e0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e2b39c57-d3be-4726-b9e4-d0e47f1a5a50&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-tuesday-december-1&tw_engaged_ms=7370&tw_iframe_status=0&tw_pid_src=2&tw_session_count=158&tw_session_id=1796157207024-853850115&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=e8342ddd-08cc-42ff-bdd9-393b6d02fc4e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2e6367da-d7b0-4c2d-8371-ba6cbc915b62&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=158&tw_session_id=1796157207024-853850115&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=e8342ddd-08cc-42ff-bdd9-393b6d02fc4e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2e6367da-d7b0-4c2d-8371-ba6cbc915b62&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=158&tw_session_id=1796157207024-853850115&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ede77212-f460-4c8c-be00-c67bf0b2c2d9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2e6367da-d7b0-4c2d-8371-ba6cbc915b62&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-tuesday-december-1&tw_engaged_ms=7645&tw_iframe_status=0&tw_pid_src=2&tw_session_count=158&tw_session_id=1796157207024-853850115&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ede77212-f460-4c8c-be00-c67bf0b2c2d9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2e6367da-d7b0-4c2d-8371-ba6cbc915b62&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-our-staffs-3-bets-for-tuesday-december-1&tw_engaged_ms=7645&tw_iframe_status=0&tw_pid_src=2&tw_session_count=158&tw_session_id=1796157207024-853850115&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

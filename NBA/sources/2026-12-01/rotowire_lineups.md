@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-01 15:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-01 15:54 ET -->
 
 [ ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg) ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg)Win your week. Every start/sit, every waiver, every trade, plus NBA and NHL all winter. We make the call. Every start/sit, every waiver, every trade. We make the call. Win my league ](https://www.rotowire.com/subscribe/payment/?plan=fantasy&billing=12)
 Date
@@ -69,9 +69,9 @@ Show Display Settings Add Lineup Alerts
 **LINE** CLE -160 CLE -154 CLE -161 CLE -160
 **SPREAD** CLE -3.5 CLE -3.5 CLE -3.5 CLE -3.5
 **O/U** 238.5 Pts 238.5 Pts 238.5 Pts 239.5 Pts
-[![](https://assets.rotowire.com/images/props/underdog.svg)](https://www.rotowire.com/picks/underdog/) [Make The Right Picks](https://www.rotowire.com/picks/underdog/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/underdog/)
-If you play on Underdog, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
-[ See Our Top Picks For Underdog ](https://www.rotowire.com/picks/underdog/)
+[![](https://assets.rotowire.com/images/props/pick6.svg)](https://www.rotowire.com/picks/pick6/) [Make The Right Picks](https://www.rotowire.com/picks/pick6/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/pick6/)
+If you play on Pick6, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
+[ See Our Top Picks For Pick6 ](https://www.rotowire.com/picks/pick6/)
 7:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -130,25 +130,24 @@ If you play on Underdog, you should check out the RotoWire Picks tool. Get our b
 
 
 **Referees:** [Mitchell Ervin](https://www.rotowire.com/basketball/ref.php?id=714823), [Eric Dalen](https://www.rotowire.com/basketball/ref.php?id=349837), [Matt Myers](https://www.rotowire.com/basketball/ref.php?id=525826)
-**LINE** PHI -181 PHI -176 PHI -179 PHI -185
+**LINE** PHI -180 PHI -176 PHI -179 PHI -185
 **SPREAD** PHI -4.5 PHI -4.5 PHI -4.5 PHI -4.5
 **O/U** 226.0 Pts 226.5 Pts 225.5 Pts 226.5 Pts
-[ ![Fanatics Sport](https://objects.kaxmedia.com/auto/o/259291/3a1a0aa74c.png) ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=e0ebb25a-29fb-4377-ba03-bfd6384bf042&cta_id=1b5150cf-8988-4c60-be50-db85500c2312&pageview_id=f8f801d0-098b-4231-b3c9-0120baa8caff)
+[ ![DraftKings Sports](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png) ](https://bet.rotowire.com/draftkings/offer/12422#listid=23527&listtype=ranking-type-tx&listlocation=_&listversion=20250919200808&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=45a9e1c2-a556-490d-91a0-e73478fa7342&cta_id=97210081-db38-428d-896e-5d63ccb805e2&pageview_id=24e6ed79-f860-4d58-b617-f6fe7c8f6c5c)
 Sign Up Bonus
-New Customers Get Up To $1,000 Matched In FanCash
+Spend $5, Get $25 In Bonuses
 ![Checkmark Icon](https://objects2.kaxmedia.com/partnershipsites/rotowire/assets-4d06a6548ed74e5995fd1df2ac102f94/img/green-tick.svg)
-Easy-to-Use App Great for Beginners
+Loads of Ongoing Promotions
 ![Checkmark Icon](https://objects2.kaxmedia.com/partnershipsites/rotowire/assets-4d06a6548ed74e5995fd1df2ac102f94/img/green-tick.svg)
-Industry-Leading Search Functionality
+Weekly Cash Prizes & Daily Contests
 ![Checkmark Icon](https://objects2.kaxmedia.com/partnershipsites/rotowire/assets-4d06a6548ed74e5995fd1df2ac102f94/img/green-tick.svg)
-Get FanCash Back With Every Wager
+Huge User Base With Millions of Players
 Accepted Payments:
-[ ![Rollcard](https://objects.kaxmedia.com/auto/o/286427/0735c4f332.png) Best Payment Method ](https://get.rollcard.com/4RQSJ/M2GJW/?sub1=Rotoctaicon&sub2={{tracker}}) ![Visa](https://objects.kaxmedia.com/auto/o/140269/b389c22a72.svg) ![MasterCard](https://objects.kaxmedia.com/auto/o/140245/f42a085bd0.svg) ![PayPal](https://objects.kaxmedia.com/auto/o/140254/b9fb4d8d18.svg)
-ROTOWIRE
-Click to Copy Code
-[ Bet Now ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=e0ebb25a-29fb-4377-ba03-bfd6384bf042&cta_id=366d9039-3bce-4601-aad9-bdd70fa2ee21&pageview_id=f8f801d0-098b-4231-b3c9-0120baa8caff)
+![Visa](https://objects.kaxmedia.com/auto/o/140269/b389c22a72.svg) ![MasterCard](https://objects.kaxmedia.com/auto/o/140245/f42a085bd0.svg) ![American Express](https://objects.kaxmedia.com/auto/o/140217/be00e9f3e8.svg) ![PayPal](https://objects.kaxmedia.com/auto/o/140254/b9fb4d8d18.svg) ![Venmo](https://objects.kaxmedia.com/auto/o/140267/b260d81a58.svg) ![Check](https://objects.kaxmedia.com/auto/o/140225/ce7119eecd.svg) ![PayNearMe](https://objects.kaxmedia.com/auto/o/140253/4087e55bdc.svg)
+[ GET OFFER HERE ](https://bet.rotowire.com/draftkings/offer/12422#listid=23527&listtype=ranking-type-tx&listlocation=_&listversion=20250919200808&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=45a9e1c2-a556-490d-91a0-e73478fa7342&cta_id=01e3def3-8b46-4990-bd7e-4d58046ab33c&pageview_id=24e6ed79-f860-4d58-b617-f6fe7c8f6c5c)
+[ Bet Now ](https://bet.rotowire.com/draftkings/offer/12422#listid=23527&listtype=ranking-type-tx&listlocation=_&listversion=20250919200808&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=45a9e1c2-a556-490d-91a0-e73478fa7342&cta_id=43795e79-9aed-4ed8-94ef-6650b0578890&pageview_id=24e6ed79-f860-4d58-b617-f6fe7c8f6c5c)
 * * *
-21+. New customers in AZ, CO, CT, DC, IA, IL, IN, KS, KY, LA, MA, MD, MI, MO, NC, NJ, NY, OH, PA, TN, VA, VT, WV, or WY (excludes NY). Apply promotion in bet slip and place a $1+ cash wager (min odds -200) daily for 10 consecutive days starting day of account creation. FanCash rewards will equal the qualifying wager amount (max $100 FanCash/day). FanCash issued under this promotion expires at 11:59 p.m. ET 7 days from issuance. Terms, incl. FanCash terms, apply—see Fanatics Sportsbook app. Gambling Problem? Call or Text 1-800-GAMBLER, 1-800-NEXT-STEP (AZ), 1-800-9-WITH-IT (IN), 1-888-532-3500 (VA), Call (877-8-HOPENY) or text HOPENY (467369).
+Gambling Problem? Call 1-800-GAMBLER. Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT). 18+ (19+ AL/NE, 21+ AZ/IL/MA/VA). Valid only where Pick6 operates, see dkng.co/pick6states. Void in NY/AB/ONT and where prohibited. Eligibility restrictions apply. 1 per new DraftKings customer. First $5+ paid Pick Set to receive max. $50 issued as non-withdrawable Bonus Picks that expire in 14 days (336 hours). Ends 9/20/26 at 11:59 PM ET. Terms: pick6.draftkings.com/promos Sponsored by DraftKings.
 7:30 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -203,9 +202,9 @@ Click to Copy Code
 
 
 **Referees:** [Josh Tiven](https://www.rotowire.com/basketball/ref.php?id=534511), [Ashley Moyer-Gleich](https://www.rotowire.com/basketball/ref.php?id=1116808), [Chelisa Painter](https://www.rotowire.com/basketball/ref.php?id=1326850)
-**LINE** MIA -168 MIA -168 MIA -170 MIA -170
+**LINE** MIA -170 MIA -164 MIA -170 MIA -175
 **SPREAD** MIA -4.0 MIA -3.5 MIA -4.5 MIA -3.5
-**O/U** 235.0 Pts 235.5 Pts 235.5 Pts 235.5 Pts
+**O/U** 235.0 Pts 235.5 Pts 235.5 Pts 234.5 Pts
 8:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -259,6 +258,8 @@ Click to Copy Code
 **LINE** NYK -331 NYK -330 NYK -324 NYK -325
 **SPREAD** NYK -8.5 NYK -8.5 NYK -8.5 NYK -8.5
 **O/U** 221.5 Pts 221.5 Pts 221.5 Pts 221.5 Pts
+[ ](https://www.kargo.com/privacy)
+[ ADVERTISEMENT ](https://www.kargo.com/privacy)
 8:30 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -417,7 +418,7 @@ Click to Copy Code
 
 
 **Referees:** [Curtis Blair](https://www.rotowire.com/basketball/ref.php?id=344876), [Kevin Cutler](https://www.rotowire.com/basketball/ref.php?id=413140), [Jenna Schroeder](https://www.rotowire.com/basketball/ref.php?id=1116812)
-**LINE** GSW -186 GSW -186 GSW -185 GSW -190
+**LINE** GSW -187 GSW -186 GSW -185 GSW -190
 **SPREAD** GSW -4.5 GSW -4.5 GSW -4.5 GSW -4.5
 **O/U** 216.5 Pts 216.5 Pts 216.5 Pts 216.5 Pts
 11:00 PM ET
@@ -482,7 +483,7 @@ Click to Copy Code
 **Referees:** [Kevin Scott](https://www.rotowire.com/basketball/ref.php?id=525082), [John Butler](https://www.rotowire.com/basketball/ref.php?id=861396), 
 **LINE** POR -138 POR -136 POR -135 POR -140
 **SPREAD** POR -2.5 POR -2.5 POR -2.5 POR -2.5
-**O/U** 217.0 Pts 216.5 Pts 217.5 Pts 217.5 Pts
+**O/U** 217.0 Pts 216.5 Pts 217.5 Pts 216.5 Pts
 You may also be interested in...
 [Daily Fantasy NBA Tools](https://www.rotowire.com/daily/nba/)
 Build the best lineup for today's NBA games.
@@ -514,5 +515,5 @@ Our staff sets the expected daily lineups 24-30 hours before tip-off. The expect
 Lineups are only confirmed when an official NBA source provides that information.
 Unfortunately, the NBA does not require that starting lineups be submitted before tipoff, which is why we are sometimes limited to waiting until a game tips off to accurately pass on who is starting for some games. Also, sometimes players are "scratched" at the very last minute.
 If a player has a color bar next to his name, that reflects some level of uncertainty about whether he'll be active for the game. Most players have a color bar when dealing with an injury, but we will also add estimates if a player's status in doubt due to rest or other off-court issues.
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a6598989c9d9a9a98969d9666uokewi0e0y64646i6k6e6e64606k60)
+![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65989b9a9f9797989a9c9d66uokewi0e0y646g6e6o6262646e6i6k)![](https://kraken.prod.kargo.com/api/v1/event/render?ctx=01a2335f-2f2c-732f-9474-36e453d46925&cts=1796158207968&domain=www.rotowire.com&eventtype=adtag_ready&sender=0&slotId=_x5IgTRPZ8b&adTagVersion=10.10.0&adTagStartTime=3984&adTagLoadDuration=42)![](https://kraken.prod.kargo.com/api/v1/event/render?ctx=01a2335f-2f2c-732f-9474-36e453d46925&cts=1796158209244&domain=www.rotowire.com&eventtype=render&sender=0&slotId=_x5IgTRPZ8b&adTagVersion=10.10.0&adTagStartTime=3984&adTagLoadDuration=42&execution=animated&mediatype=banner&sdk=&container=&pageurl=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&top=1&format=11&rw=300&rh=250&ww=1080&wh=600&sw=1080&sh=600&ratio=1&dur=0)
 

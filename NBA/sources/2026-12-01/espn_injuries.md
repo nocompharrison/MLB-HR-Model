@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-01 15:35 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-01 15:54 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -405,13 +405,23 @@ Undo
 
 [](https://reviews.comparisun.com/best-gold-ira-guide-t)[Comparisun Offers Free Gold Provider Matching Comparisun matches you with gold retirement account providers in about one minute, with no obligation. See how it works.Comparisun | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Go To Quiz](https://reviews.comparisun.com/best-gold-ira-guide-t "Comparisun Offers Free Gold Provider Matching")
 
+Undo
+
 [](https://reviews.comparisun.com/best-gold-ira-guide-t)[Compare Gold Providers Before You Roll Over Considering a gold rollover? Answer five questions to match providers to your rollover size. Take the free quiz.Comparisun | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Go To Quiz](https://reviews.comparisun.com/best-gold-ira-guide-t "Compare Gold Providers Before You Roll Over")
+
+Undo
 
 [](https://quiz.glowdrop.co/skin-routine-quiz)[Which Shade Are You? Take the Tan You Drink Quiz Skin & Body Toning After 50 | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Try Now](https://quiz.glowdrop.co/skin-routine-quiz "Which Shade Are You? Take the Tan You Drink Quiz")
 
+Undo
+
 [](https://freshstartinfo.org/january-tax-relief-deadline)[Tuesday: IRS Forgives Millions In Tax Debt Before Deadline Thousands of Americans with back taxes are checking whether they qualify for the IRS Fresh Start Program. A short survey shows which options may apply to you.Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "Tuesday: IRS Forgives Millions In Tax Debt Before Deadline")
 
+Undo
+
 [](https://related.advisorbooth.net/topics/4331003/F42AE16)[Major Banks Introduce New 12-Month Jumbo CDs For $100K Deposits - Take A Peek!Explore Jumbo CD Options For A $100,000 Deposit. (Take A Look)AdvisorBooth | Jumbo CD | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Learn More](https://related.advisorbooth.net/topics/4331003/F42AE16 "Major Banks Introduce New 12-Month Jumbo CDs For $100K Deposits - Take A Peek!")
+
+Undo
 
 ### NBA News
 
@@ -456,6 +466,8 @@ Undo
 Undo
 
 [](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Pain May Never Go Away Unless You Do This One Thing Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Pain May Never Go Away Unless You Do This One Thing")
+
+Undo
 
 ![Image 53: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-tuesday-dec-1 | fetched: 2026-12-01 15:35 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-tuesday-dec-1 | fetched: 2026-12-01 15:54 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -32,7 +32,7 @@ _Pacers at Cavaliers — 7:00 p.m. ET_
 Andrew Nembhard - Assists
 Andrew Nembhard Over
 O 5.5
--156
+-158
 Dec 2 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/indiana-pacers-@-cleveland-cavaliers-36377751)
 Odds/lines subject to change
 [Andrew Nembhard](https://sportsbook.fanduel.com/teams/nba/roster/andrew-nembhard-3126) is averaging 7.4 assists per game this season, and tonight's matchup with the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/odds) offers an appealing opportunity for the [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/indiana-pacers/odds)' floor general.
@@ -113,7 +113,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Knicks vs. Bulls: NBA Prediction, Picks and Prop Bets (Dec. 1)](https://www.fanduel.com/research/knicks-vs-bulls-nba-prediction-picks-dec-1)
-5h
+6h
 Best bets and picks for Knicks vs. Bulls.
 [](https://www.fanduel.com/research/knicks-vs-bulls-nba-prediction-picks-dec-1)
 [NBA](https://www.fanduel.com/research/nba)
