@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-01 11:18 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-01 17:03 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,139 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Georgia](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgia.png?v=16)
+[Marcus Millender](https://www.rotowire.com/cbasketball/player/marcus-millender-23365)
+Available for Dawgs
+**G** Georgia
+December 1, 2026
+Millender (ankle) is [good to go](https://x.com/UGABasketball/status/2127884206478950883) for Georgia's tilt with Boston College on Tuesday.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Texas A&M](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-A&M.png?v=16)
+[Cade Phillips](https://www.rotowire.com/cbasketball/player/cade-phillips-22606)
+Should play Wednesday
+**F** Texas A&M
+Knee
+December 1, 2026
+Phillips (knee) should be able to play Wednesday against Stanford in limited minutes, [Travis L. Brown of The Bryan-College Station Eagle](https://x.com/Travis_L_Brown/status/2127842417969598922) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[London Jemison](https://www.rotowire.com/cbasketball/player/london-jemison-25992)
+Likely unavailable vs. Miami
+**F** Alabama
+Hip
+December 1, 2026
+Jemison (hip) is likely unavailable to face the Hurricanes on Wednesday, per [Olivia Sayer of 247Sports](https://x.com/OliviaKSayer/status/2127831697253159406).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[Tarris Bouie](https://www.rotowire.com/cbasketball/player/tarris-bouie-28312)
+Not 100 percent, expected to face 'Canes
+**G** Alabama
+Undisclosed
+December 1, 2026
+Bouie (undisclosed) isn't 100 percent but he's practicing and is expected to play against Miami on Wednesday, per [Olivia Sayer of 247Sports](https://x.com/OliviaKSayer/status/2127831697253159406).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[Brandon Garrison](https://www.rotowire.com/cbasketball/player/brandon-garrison-22297)
+Practices Tuesday, iffy for Miami game
+**F** Alabama
+Ankle
+December 1, 2026
+Garrison (ankle) didn't practice Monday but reportedly returned to practice on Tuesday and is questionable for Wednesday's clash with Miami, per [Olivia Sayer of 247Sports](https://x.com/OliviaKSayer/status/2127831697253159406).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Connecticut](https://assets.rotowire.com/images/teamlogo/cbasketball/Connecticut.png?v=16)
+[Najai Hines](https://www.rotowire.com/cbasketball/player/najai-hines-26312)
+Productive versus Rider
+**F** Connecticut
+December 1, 2026
+Hines totaled 14 points (6-9 FG, 2-2 FT), nine rebounds, one assist, one block and one steal across 22 minutes during Monday's 103-49 win over Rider.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Connecticut](https://assets.rotowire.com/images/teamlogo/cbasketball/Connecticut.png?v=16)
+[Jayden Ross](https://www.rotowire.com/cbasketball/player/jayden-ross-22333)
+Scores 20 versus Rider
+**F** Connecticut
+December 1, 2026
+Ross closed Monday's 103-49 win over Rider with 20 points (7-11 FG, 4-7 3Pt, 2-2 FT), three rebounds, three assists and one block over 24 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Connecticut](https://assets.rotowire.com/images/teamlogo/cbasketball/Connecticut.png?v=16)
+[Colben Landrew](https://www.rotowire.com/cbasketball/player/colben-landrew-28217)
+Productive in Monday's win
+**F** Connecticut
+December 1, 2026
+Landrew provided 17 points (6-11 FG, 1-3 3Pt, 4-5 FT), nine rebounds, four assists and two steals across 27 minutes during Monday's 103-49 victory over Rider.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Iowa](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa.png?v=16)
+[Andrew McKeever](https://www.rotowire.com/cbasketball/player/andrew-mckeever-22419)
+Questionable to face Purdue
+**C** Iowa
+Undisclosed
+December 1, 2026
+McKeever (undisclosed) is questionable to face Purdue on Tuesday night, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2127827117505208659?a=386UkbYs097dl6u4kLU&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![](https://assets.rotowire.com/images/teamlogo/cbasketball/fa.png?v=16)
+[Jason Edwards](https://www.rotowire.com/cbasketball/player/jason-edwards-22233)
+Eligible for 2026-27
+**G** Free Agent
+December 1, 2026
+Edwards has been ruled eligible to play this season as he was granted a preliminary injunction alongside a handful of other athletes in an Indiana courtroom, per [The Field of 68](https://x.com/TheFieldOf68/status/2127808235994575004).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Grand Canyon](https://assets.rotowire.com/images/teamlogo/cbasketball/Grand-Canyon.png?v=16)
+[Dan Skillings](https://www.rotowire.com/cbasketball/player/dan-skillings-20626)
+Immediately eligible to play
+**G** Grand Canyon
+December 1, 2026
+Skillings is now immediately eligible to play for Grand Canyon after receiving a preliminary injunction in an Indiana courtroom, per [The Field of 68](https://x.com/TheFieldOf68/status/2127808235994575004).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![UNLV](https://assets.rotowire.com/images/teamlogo/cbasketball/UNLV.png?v=16)
+[AJ Storr](https://www.rotowire.com/cbasketball/player/aj-storr-20535)
+Granted eligibility
+**G** UNLV
+December 1, 2026
+Storr is part of a group of players who have received an injunction in an Indiana courtroom and are now eligible for the 2026-27 season, per [The Field of 68](https://x.com/TheFieldOf68/status/2127808235994575004).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
+[Cade Tyson](https://www.rotowire.com/cbasketball/player/cade-tyson-20936)
+Ruled eligible
+**F** Minnesota
+December 1, 2026
+Tyson has been deemed eligible to play based off a court hearing that allows him and several other players to suit up for a fifth year, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2127807231467155599?a=T1W_KTrXl-lJBUxhQFA&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Tennessee](https://assets.rotowire.com/images/teamlogo/cbasketball/Tennessee.png?v=16)
+[Jalen Washington](https://www.rotowire.com/cbasketball/player/jalen-washington-20369)
+Deemed eligible for Vols
+**C** Tennessee
+December 1, 2026
+Washington is eligible for Tennessee after a court ruling granted him and several other players seeking a fifth year immediate eligibility, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2127807231467155599?a=T1W_KTrXl-lJBUxhQFA&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Boise State](https://assets.rotowire.com/images/teamlogo/cbasketball/Boise-State.png?v=16)
+[Lamar Washington](https://www.rotowire.com/cbasketball/player/lamar-washington-20402)
+Deemed eligible
+**G** Boise State
+December 1, 2026
+Washington was granted a preliminary injunction and is immediately eligible to play for Boise State, per [B.J. Rains of BroncoNationNews.com](https://x.com/BJRains/status/2127804616008208597?a=LrZ0N5icMhcHcXPldvc&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DePaul](https://assets.rotowire.com/images/teamlogo/cbasketball/DePaul.png?v=16)
+[Brandon Maclin](https://www.rotowire.com/cbasketball/player/brandon-maclin-23921)
+Eligible for DePaul
+**G** DePaul
+December 1, 2026
+Maclin has been granted a temporary restraining order by an Indiana judge, granting him immediate eligibility, per [247Sports.com](https://x.com/WeAreDePaul/status/2127802937988767753?a=cFHbEZXesqSCMOgEKas&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![West Virginia](https://assets.rotowire.com/images/teamlogo/cbasketball/West-Virginia.png?v=16)
 [Amir Jenkins](https://www.rotowire.com/cbasketball/player/amir-jenkins-26240)
 Aiming for debut in conference play
@@ -82,139 +215,6 @@ Returns to practice Monday
 Concussion
 November 30, 2026
 Moreno (concussion) returned to practice Monday, but his status for Wednesday's game at Virginia is uncertain, according to [Jack Pilgrim of On3.com](https://www.on3.com/teams/kentucky-wildcats/news/malachi-moreno-returned-to-practice-for-kentucky-ahead-of-virginia/).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
-[Mercy Miller](https://www.rotowire.com/cbasketball/player/mercy-miller-23487)
-Records first double double
-**G** Houston
-November 30, 2026
-Miller amassed 21 points (9-14 FG, 2-3 3Pt, 1-2 FT), 10 rebounds, five assists and one block over 30 minutes during Sunday's 95-60 victory over Queens University.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Wisconsin](https://assets.rotowire.com/images/teamlogo/cbasketball/Wisconsin.png?v=16)
-[Jackson Ball](https://www.rotowire.com/cbasketball/player/jackson-ball-27990)
-Out for season with knee injury
-**G** Wisconsin
-Knee
-November 30, 2026
-Ball is out for the season with the knee injury he suffered in last Wednesday's 91-54 win over Northeastern, per [Wisconsin's communications department](https://x.com/UWStatsInfo/status/2127554158748197098).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
-[Melvin Council](https://www.rotowire.com/cbasketball/player/melvin-council-22939)
-Remains in walking boot
-**G** Kansas
-Foot
-November 30, 2026
-Council (foot) won't be reevaluated until his walking boot comes off in seven-to-10 days, [Matt Tait of R1S1](https://x.com/mctait/status/2127478499829051688) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
-[Tyran Stokes](https://www.rotowire.com/cbasketball/player/tyran-stokes-28068)
-Unlikely to play Tuesday
-**G** Kansas
-Lower Body
-November 30, 2026
-Stokes (lower leg) is unlikely to play Tuesday against Northern Iowa, per [Matt Tait of R1S1](https://x.com/mctait/status/2127478691433443634?a=2mNlFvo_UBHvuohmzk8&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
-[Boogie Fland](https://www.rotowire.com/cbasketball/player/boogie-fland-23411)
-Game-time call vs. Duke
-**G** Florida
-Shoulder
-November 30, 2026
-Fland (shoulder) will be a game-time decision for Florida's tilt with Duke on Tuesday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2127469511423275231?a=TdIP2hOFZ-b9DT5fuqc&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
-[Tae Davis](https://www.rotowire.com/cbasketball/player/tae-davis-20532)
-Granted temporary restraining order
-**F** Oklahoma
-Undisclosed
-November 30, 2026
-Davis has been granted a temporary restraining order in his NCAA eligibility case, [Brody Lusk of 247Sports](https://x.com/BrodyLusk247/status/2127439034075250733) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Washington](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington.png?v=16)
-[Tayshawn Comer](https://www.rotowire.com/cbasketball/player/tayshawn-comer-21141)
-Remains quiet in win
-**G** Washington
-November 30, 2026
-Comer logged seven points (1-2 FG, 0-1 3Pt, 5-7 FT), two rebounds and four assists across 31 minutes during Sunday's 68-59 victory over Norfolk State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Washington](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington.png?v=16)
-[LeJuan Watts](https://www.rotowire.com/cbasketball/player/lejuan-watts-21546)
-Thriving back in starting five
-**F** Washington
-November 30, 2026
-Watts notched 18 points (6-9 FG, 0-2 3Pt, 6-8 FT), 11 rebounds, one assist and two blocks in 36 minutes during Sunday's 68-59 win over Norfolk State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Washington](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington.png?v=16)
-[Nikola Dzepina](https://www.rotowire.com/cbasketball/player/nikola-dzepina-26333)
-Stays hot in Sunday win
-**F** Washington
-November 30, 2026
-Dzepina totaled 17 points (7-11 FG, 2-3 3Pt, 1-3 FT), nine rebounds, one assist, two blocks and one steal across 36 minutes during Sunday's 68-59 win over Norfolk State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
-[LJ Smith](https://www.rotowire.com/cbasketball/player/lj-smith-28155)
-Limited output off bench
-**G** Ohio State
-November 30, 2026
-Smith logged four points (2-6 FG, 0-4 3Pt), one rebound, three assists and one steal over 18 minutes during Sunday's 93-71 victory over Lipscomb.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
-[Amare Bynum](https://www.rotowire.com/cbasketball/player/amare-bynum-26079)
-Erupts for 27 vs. Lipscomb
-**F** Ohio State
-November 30, 2026
-Bynum chipped in 27 points (11-17 FG, 3-5 3Pt, 2-4 FT) and 11 rebounds in 31 minutes during Sunday's 93-71 win over Lipscomb.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
-[Andrija Jelavic](https://www.rotowire.com/cbasketball/player/andrija-jelavic-25759)
-Notches double-double Sunday
-**F** Ohio State
-November 30, 2026
-Jelavic finished with 15 points (6-6 FG, 3-3 FT), 10 rebounds and one block across 22 minutes during Sunday's 93-71 win over Lipscomb.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
-[John Mobley](https://www.rotowire.com/cbasketball/player/john-mobley-23357)
-Another 20-point outing
-**G** Ohio State
-November 30, 2026
-Mobley closed Sunday's 93-71 win over Lipscomb with 20 points (6-12 FG, 4-9 3Pt, 4-4 FT), one rebound, seven assists and two steals in 31 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Stanford](https://assets.rotowire.com/images/teamlogo/cbasketball/Stanford.png?v=16)
-[Elias Obenyah](https://www.rotowire.com/cbasketball/player/elias-obenyah-28273)
-Scores 19 points Sunday
-**G** Stanford
-November 30, 2026
-Obenyah registered 19 points (8-11 FG, 3-5 3Pt), two rebounds and three assists in 25 minutes during Sunday's 81-60 victory over Portland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
-[Sebastian Rancik](https://www.rotowire.com/cbasketball/player/sebastian-rancik-23507)
-Goes for 24 points in win
-**F** Florida State
-November 30, 2026
-Rancik posted 24 points (8-9 FG, 2-3 3Pt, 6-7 FT) and seven rebounds over 30 minutes during Sunday's 93-72 win over West Florida.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
-[Marcis Ponder](https://www.rotowire.com/cbasketball/player/marcis-ponder-28245)
-Records double-double Sunday
-**C** Florida State
-November 30, 2026
-Ponder notched 14 points (5-7 FG, 4-4 FT), 10 rebounds, one block and one steal in 20 minutes during Sunday's 93-72 victory over West Florida.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

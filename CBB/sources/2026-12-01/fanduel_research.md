@@ -1,4 +1,4 @@
-<!-- source: https://fanduel.com/research/ncaab | fetched: 2026-12-01 11:18 ET -->
+<!-- source: https://fanduel.com/research/ncaab | fetched: 2026-12-01 17:03 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # College Basketball Picks Today: 3 Predictions and Player Props for Tuesday, Dec. 1
 ![FanDuel Staff](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://fanduel.com/research/author/fanduel-staff)
-38m
+6h
 Link
 ![College Basketball Picks Today: 3 Predictions and Player Props for Tuesday, Dec. 1](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F59d7df345e141881ce02ad22091de9572d9bf64f-7311x4874.jpg%3Frect%3D0%2C427%2C6110%2C3023%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best College Basketball Bets in Summary**
@@ -45,7 +45,7 @@ Tennessee held Michigan State to just 46 points earlier this season, and the Vol
 _Duke at Florida, 9:30 p.m. ET_
 To Score 10+ Points
 Joaquim Boumtje Boumtje (DUKE)
--172
+-168
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/duke-@-florida-36383406)
 Odds/lines subject to change
@@ -88,22 +88,22 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks Today: 3 Predictions and Player Props for Tuesday, Dec. 1](https://fanduel.com/research/college-basketball-picks-today-3-predictions-props-tuesday-dec-1)
-38m
-Today’s Best College Basketball Bets in Summary Florida State-Tennessee Under 150.5 (-105) Joaquim Boumtje Boumtje to Score 10+ Points (-160) Oregon +12.5 (-110) If you want more FanDuel Research content, be sure to add FanDuel as a preferred source on Google. December is here, and Tuesday's college basketball slate is loaded with marquee matchups thanks to the SEC/ACC Challenge. We've also got some Big Ten action on tap, including a West Coast clash between Oregon and UCLA. Let's check out FanDuel Sportsbook's college basketball odds and select some of the best bets for today. College basketball odds via FanDuel Sportsbook, and they may change throughout the day after this article is published
+6h
+Tuesday college basketball betting picks. What are the best bets for a busy CBB slate?
 [](https://fanduel.com/research/college-basketball-picks-today-3-predictions-props-tuesday-dec-1)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Texas vs. Louisville Prediction: Picks and Player Props for Today (Dec. 1)](https://fanduel.com/research/texas-vs-louisville-prediction-picks-and-player-props-for-today-dec-1)
-3h
+8h
 Texas vs. Louisville picks and best bets for tonight.
 [](https://fanduel.com/research/texas-vs-louisville-prediction-picks-and-player-props-for-today-dec-1)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Duke vs. Florida Prediction and Picks for Today (Dec. 1)](https://fanduel.com/research/duke-vs-florida-prediction-and-picks-for-today-dec-1)
-3h
+9h
 Duke vs. Florida picks and best bets for tonight.
 [](https://fanduel.com/research/duke-vs-florida-prediction-and-picks-for-today-dec-1)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [UCLA vs Oregon College Basketball Prediction, Odds, Picks, Best Bets for Dec. 1](https://fanduel.com/research/ucla-vs-oregon-college-basketball-predictions-odds-picks-best-bets-for-12-1-2026)
-4h
+9h
 Find UCLA vs. Oregon predictions, betting odds, moneyline, spread, over/under and more for the Dec. 1 college basketball matchup.
 [](https://fanduel.com/research/ucla-vs-oregon-college-basketball-predictions-odds-picks-best-bets-for-12-1-2026)
 
@@ -120,7 +120,7 @@ START YOUR OWN WINNING STREAK
 # FanDuel College Basketball Promo Today: 30% Boost for Duke vs. Florida (Dec. 1)
 ![FanDuel Staff](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://fanduel.com/research/author/fanduel-staff)
-3h
+9h
 Link
 ![FanDuel College Basketball Promo Today: 30% Boost for Duke vs. Florida \(Dec. 1\)](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F066896501482dd0b1f573f3980f9785bf7ab1a0f-600x300.jpg%3Frect%3D0%2C2%2C600%2C297%26w%3D964%26h%3D477&w=1920&q=100)
 The college basketball season is heating up, and [FanDuel Sportsbook](https://sportsbook.fanduel.com) is giving customers a [30% Profit Boost Token](https://sportsbook.fanduel.com/promotions/LOCBBPARPBT1201) to use on any wager for the Duke vs. Florida game on December 1st, 2026  
@@ -160,17 +160,17 @@ Link
 ## More Articles You May Like
 [FanDuel Sportsbook Promos](https://fanduel.com/research/fanduel-sportsbook-promo-codes)
 ## [FanDuel College Basketball Promo Today: 30% Boost for Duke vs. Florida (Dec. 1)](https://fanduel.com/research/fanduel-college-basketball-promo-today-30-boost-for-duke-vs-florida-dec-1)
-3h
+9h
 FanDuel Sportsbook college basketball promo for Duke vs. Florida today.
 [](https://fanduel.com/research/fanduel-college-basketball-promo-today-30-boost-for-duke-vs-florida-dec-1)
 [FanDuel Sportsbook Promos](https://fanduel.com/research/fanduel-sportsbook-promo-codes)
 ## [FanDuel New Customer Promo: Bet $5, Get $200 in Bonus Bets -- Guaranteed!](https://fanduel.com/research/fanduel-new-customer-promo-get-200-in-bonus-bets-guaranteed-12-1-2026)
-3h
+9h
 New FanDuel customers can get $200 in Bonus Bets. Bet $5 once and earn $20 in Bonus Bets for 10 days!
 [](https://fanduel.com/research/fanduel-new-customer-promo-get-200-in-bonus-bets-guaranteed-12-1-2026)
 [FanDuel Sportsbook Promos](https://fanduel.com/research/fanduel-sportsbook-promo-codes)
 ## [FanDuel NBA Promo: 30% SGP Profit Boost for Today (Dec. 1)](https://fanduel.com/research/fanduel-sportsbook-nba-promo-30-sgp-profit-boost-for-today-dec-1)
-3h
+9h
 FanDuel Sportsbook NBA promo for today.
 [](https://fanduel.com/research/fanduel-sportsbook-nba-promo-30-sgp-profit-boost-for-today-dec-1)
 [FanDuel Sportsbook Promos](https://fanduel.com/research/fanduel-sportsbook-promo-codes)
@@ -195,11 +195,11 @@ START YOUR OWN WINNING STREAK
 # Louisville vs Texas College Basketball Prediction, Odds, Picks, Best Bets for Dec. 1
 ![Data Skrive](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Louisville vs Texas College Basketball Prediction, Odds, Picks, Best Bets for Dec. 1](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F24af4536e24a769616697bc9e20558c30263eeb1-3000x1999.jpg%3Frect%3D0%2C258%2C3000%2C1484%26w%3D964%26h%3D477&w=1920&q=100)
-A pair of streaking teams meet when the Louisville Cardinals (7-1) host the Texas Longhorns (8-0) on December 1, 2026. The Cardinals will put their five-game win streak on the line against the Longhorns, winners of eight straight.
-Before you place your bet on this game at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
+The Louisville Cardinals (7-1) will attempt to build on a five-game win streak when they host the Texas Longhorns (8-0) on December 1, 2026. The Longhorns have won eight games in a row.
+Before you place your bet on this matchup at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
 ## Louisville vs. Texas Game Info and Odds
   * **Game day:** Tuesday, December 1, 2026
   * **Game time:** 9 p.m. ET
@@ -208,32 +208,34 @@ Before you place your bet on this game at FanDuel Sportsbook, here are the [NCAA
   * **Arena:** KFC Yum! Center
 
 
-Louisville is a 4.5-point favorite over Texas on Tuesday and the over/under has been set at 161.5 points. Here's some betting trends and insights if you plan to place a wager on the matchup.
+Check out these betting insights and trends before you bet on Tuesday's Louisville-Texas spread (Louisville -5.5) or over/under (160.5 points).
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
 ## Louisville vs. Texas: ATS Betting Stats and Trends
-  * Louisville has won five games against the spread this season, while failing to cover three times.
-  * Texas has compiled a 3-5-0 record against the spread this season.
-  * Against the spread last season, the Cardinals fared better when playing at home, covering 10 times in 17 home games, and three times in 11 road games.
-  * The Longhorns' winning percentage against the spread at home was .471 (8-9-0) last year. On the road, it was .700 (7-3-0).
+  * Louisville has compiled a 5-3-0 ATS record so far this year.
+  * Texas has put together a 3-5-0 ATS record so far this year.
+  * The Cardinals had a better record against the spread when playing at home (10-7-0) than they did in road games (3-8-0) last season.
+  * In 2025-26 against the spread, the Longhorns had a lower winning percentage at home (.471, 8-9-0 record) than away (.700, 7-3-0).
 
 
 ## Louisville vs. Texas: Moneyline Betting Stats
-  * Louisville has won in three of the four contests it has been named as the moneyline favorite in this year.
-  * This year, the Cardinals have won two of three games when listed as at least -210 or better on the moneyline.
-  * Texas is the moneyline underdog for the first time this season.
-  * The Longhorns have not played a game this season with moneyline odds of +172 or longer.
-  * The moneyline set for this matchup implies Louisville has a 67.7% chance of coming away with a victory in the contest.
+  * Louisville has come away with three wins in the four contests it has been listed as the moneyline favorite in this season.
+  * This season, the Cardinals have been victorious two times in three chances when named as a favorite of at least -220 or better on the moneyline.
+  * Texas has not been the moneyline underdog so far this season.
+  * The Longhorns have not yet played a game with moneyline odds of +184 or longer.
+  * Louisville has an implied victory probability of 68.8% according to the moneyline set by sportsbooks for this matchup.
 
 
 ## Louisville vs. Texas Head-to-Head Comparison
-  * Offensively, Louisville was the 18th-best team in the country (84.3 points per game) last year. Defensively, it was 135th (72.5 points conceded per game).
-  * On the glass, Louisville was 25th-best in the nation in rebounds (36 per game) last year. It was 133rd in rebounds allowed (30.5 per game).
-  * Louisville was 22nd-best in the nation in assists (17.1 per game) last year.
-  * At 11.5 turnovers committed per game and 11.2 turnovers forced last season, Louisville was 243rd and 158th in college basketball, respectively.
-  * With 82.8 points per game on offense, Texas was 39th in college basketball last year. At the other end of the court, it allowed 76.2 points per contest, which ranked 242nd in college basketball.
-  * Texas ranked 11th-best in the nation by allowing only 27 rebounds per game. It ranked 56th in college basketball by averaging 34.5 rebounds per contest.
-  * Texas ranked 287th in the country with 12.4 dimes per game.
-  * Texas, who was 121st in college basketball with 10.4 turnovers per game, forced 8.7 turnovers per contest, which was fifth-worst in the nation.
+  * Louisville has a +116 scoring differential, topping opponents by 14.5 points per game. It is putting up 87.1 points per game to rank 42nd in college basketball and is giving up 72.6 per outing to rank 187th in college basketball.
+  * Seth Trimble's 18.9 points per game lead Louisville and rank 65th in the nation.
+  * Texas outscores opponents by 25.5 points per game (posting 91.5 points per game, 12th in college basketball, and allowing 66 per outing, 57th in college basketball) and has a +204 scoring differential.
+  * Texas' leading scorer, Matas Vokietaitis, ranks 41st in the country, scoring 19.8 points per game.
+  * The Cardinals record 38.8 rebounds per game (23rd in college basketball) while allowing 26.6 per outing to their opponents. They outrebound opponents by 12.2 boards per game.
+  * Flory Bidunga is 36th in college basketball play with 8.5 rebounds per game to lead the Cardinals.
+  * The 38.3 rebounds per game the Longhorns accumulate rank 30th in the country, 15.4 more than the 22.9 their opponents pull down.
+  * Vokietaitis is 54th in the nation with 8.1 rebounds per game, leading the Longhorns.
+  * Louisville ranks 31st in college basketball by averaging 108.9 points per 100 possessions on offense, and defensively is 178th in college basketball, allowing 90.7 points per 100 possessions.
+  * The Longhorns average 112 points per 100 possessions on offense (13th in college basketball), and give up 80.8 points per 100 possessions (31st in college basketball).
 
 
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
@@ -241,22 +243,22 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks Today: 3 Predictions and Player Props for Tuesday, Dec. 1](https://fanduel.com/research/college-basketball-picks-today-3-predictions-props-tuesday-dec-1)
-38m
-Today’s Best College Basketball Bets in Summary Florida State-Tennessee Under 150.5 (-105) Joaquim Boumtje Boumtje to Score 10+ Points (-160) Oregon +12.5 (-110) If you want more FanDuel Research content, be sure to add FanDuel as a preferred source on Google. December is here, and Tuesday's college basketball slate is loaded with marquee matchups thanks to the SEC/ACC Challenge. We've also got some Big Ten action on tap, including a West Coast clash between Oregon and UCLA. Let's check out FanDuel Sportsbook's college basketball odds and select some of the best bets for today. College basketball odds via FanDuel Sportsbook, and they may change throughout the day after this article is published
+6h
+Tuesday college basketball betting picks. What are the best bets for a busy CBB slate?
 [](https://fanduel.com/research/college-basketball-picks-today-3-predictions-props-tuesday-dec-1)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Texas vs. Louisville Prediction: Picks and Player Props for Today (Dec. 1)](https://fanduel.com/research/texas-vs-louisville-prediction-picks-and-player-props-for-today-dec-1)
-3h
+8h
 Texas vs. Louisville picks and best bets for tonight.
 [](https://fanduel.com/research/texas-vs-louisville-prediction-picks-and-player-props-for-today-dec-1)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Duke vs. Florida Prediction and Picks for Today (Dec. 1)](https://fanduel.com/research/duke-vs-florida-prediction-and-picks-for-today-dec-1)
-3h
+9h
 Duke vs. Florida picks and best bets for tonight.
 [](https://fanduel.com/research/duke-vs-florida-prediction-and-picks-for-today-dec-1)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [UCLA vs Oregon College Basketball Prediction, Odds, Picks, Best Bets for Dec. 1](https://fanduel.com/research/ucla-vs-oregon-college-basketball-predictions-odds-picks-best-bets-for-12-1-2026)
-4h
+9h
 Find UCLA vs. Oregon predictions, betting odds, moneyline, spread, over/under and more for the Dec. 1 college basketball matchup.
 [](https://fanduel.com/research/ucla-vs-oregon-college-basketball-predictions-odds-picks-best-bets-for-12-1-2026)
 

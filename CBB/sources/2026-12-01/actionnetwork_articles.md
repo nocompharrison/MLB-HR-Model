@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-01 11:18 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-01 17:03 ET -->
 
 
 ---
@@ -140,30 +140,30 @@ Nov 30, 2026 EST
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
 Kyle Hunter
-1 hour ago
-[![Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+7 hours ago
+[![Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 Colby Marchio
-6 hours ago
-[![Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-NCAAB
-[Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-Colby Marchio
-4 hours ago
+2 hours ago
 [![Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/ngoy.jpg)](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
 [Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Sean Paul
-4 hours ago
-[![Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+9 hours ago
+[![Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Charlie Disturco
-4 hours ago
+2 hours ago
+[![Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+NCAAB
+[Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+Colby Marchio
+59 mins ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=d3bbdef4-3dc5-424e-be01-fb4b5cb8507e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0ecb5520-8bf9-4e22-b498-cc5afc722543&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=d3bbdef4-3dc5-424e-be01-fb4b5cb8507e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0ecb5520-8bf9-4e22-b498-cc5afc722543&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=eb8bbb0e-1195-4642-821b-1ff430ae14f2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0ecb5520-8bf9-4e22-b498-cc5afc722543&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-1&tw_engaged_ms=7474&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=eb8bbb0e-1195-4642-821b-1ff430ae14f2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0ecb5520-8bf9-4e22-b498-cc5afc722543&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-1&tw_engaged_ms=7474&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4fc5d45b-8936-44d3-855b-896cfb0406ed&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7cd8489d-3b1d-4533-a92e-e429b915657b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4fc5d45b-8936-44d3-855b-896cfb0406ed&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7cd8489d-3b1d-4533-a92e-e429b915657b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=88c59978-b6c5-4e37-a572-046cab8ff44b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7cd8489d-3b1d-4533-a92e-e429b915657b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-1&tw_engaged_ms=7697&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=88c59978-b6c5-4e37-a572-046cab8ff44b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7cd8489d-3b1d-4533-a92e-e429b915657b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-1&tw_engaged_ms=7697&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -255,35 +255,35 @@ Arkansas vs North Carolina
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-1)
 Action Network Staff
-4 hours ago
+10 hours ago
 [![SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/RC.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
 NCAAB
 [SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
 Action Network Staff
 Nov 30, 2026 EST
-[![Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+[![Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 Colby Marchio
-6 hours ago
-[![Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-NCAAB
-[Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-Colby Marchio
-4 hours ago
+2 hours ago
 [![Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/ngoy.jpg)](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
 [Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Sean Paul
-4 hours ago
-[![Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+9 hours ago
+[![Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Charlie Disturco
-4 hours ago
+2 hours ago
+[![Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+NCAAB
+[Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+Colby Marchio
+59 mins ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=63c73c61-22bd-4cde-989e-2b3142cf7303&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e40571ba-f902-4215-8e3f-0c831f400798&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=63c73c61-22bd-4cde-989e-2b3142cf7303&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e40571ba-f902-4215-8e3f-0c831f400798&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=71679eab-88e5-4bf6-8e7f-f56ec78a94cb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e40571ba-f902-4215-8e3f-0c831f400798&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1&tw_engaged_ms=7464&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=71679eab-88e5-4bf6-8e7f-f56ec78a94cb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e40571ba-f902-4215-8e3f-0c831f400798&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1&tw_engaged_ms=7464&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=997f50dc-c0b1-4ed0-9f85-522420fc9ce9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9ba02ba0-997c-4522-a60f-9b356cb53309&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=997f50dc-c0b1-4ed0-9f85-522420fc9ce9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9ba02ba0-997c-4522-a60f-9b356cb53309&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=82d0faa3-b59b-4f08-b5f8-ad58aba5e317&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9ba02ba0-997c-4522-a60f-9b356cb53309&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1&tw_engaged_ms=7712&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=82d0faa3-b59b-4f08-b5f8-ad58aba5e317&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9ba02ba0-997c-4522-a60f-9b356cb53309&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1&tw_engaged_ms=7712&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -578,35 +578,35 @@ Duke vs. Florida
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-1)
 Action Network Staff
-4 hours ago
+10 hours ago
 [![College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/12/boynton12126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
 Kyle Hunter
-1 hour ago
-[![Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+7 hours ago
+[![Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 Colby Marchio
-6 hours ago
-[![Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-NCAAB
-[Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-Colby Marchio
-4 hours ago
+2 hours ago
 [![Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/ngoy.jpg)](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
 [Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Sean Paul
-4 hours ago
-[![Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+9 hours ago
+[![Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Charlie Disturco
-4 hours ago
+2 hours ago
+[![Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+NCAAB
+[Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+Colby Marchio
+59 mins ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=92beffe4-8c3f-4ade-9a89-6e06253d0d19&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f380e71-8977-40da-907a-b6ed99b0f4c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=92beffe4-8c3f-4ade-9a89-6e06253d0d19&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f380e71-8977-40da-907a-b6ed99b0f4c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=3b31a7fa-7f0b-4a6b-a41c-4a891eda80ba&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f380e71-8977-40da-907a-b6ed99b0f4c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1&tw_engaged_ms=7434&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=3b31a7fa-7f0b-4a6b-a41c-4a891eda80ba&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4f380e71-8977-40da-907a-b6ed99b0f4c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1&tw_engaged_ms=7434&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=658b145d-c401-408a-a7ea-3d39a0437dd9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d628a7f8-6803-4b14-9677-241d9e4dc30b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=658b145d-c401-408a-a7ea-3d39a0437dd9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d628a7f8-6803-4b14-9677-241d9e4dc30b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=524a3ac3-d00d-4097-a5d6-06a40d11ce0f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d628a7f8-6803-4b14-9677-241d9e4dc30b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1&tw_engaged_ms=7686&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=524a3ac3-d00d-4097-a5d6-06a40d11ce0f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d628a7f8-6803-4b14-9677-241d9e4dc30b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1&tw_engaged_ms=7686&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -615,45 +615,45 @@ Charlie Disturco
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1
+# Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 01, 2026, 05:05 AM EST
+Dec 01, 2026, 02:44 PM EST
 Updated:
-Dec 01, 2026, 05:05 AM EST
+Dec 01, 2026, 02:44 PM EST
 Credit:
 Nov 6, 2026; Boston, Massachusetts, USA; Boston College Eagles head coach Luke Murray speaks to guard Ernest Shelton (3) during the second half against the Massachusetts Minutemen at TD Garden. Mandatory Credit: Eric Canha-Imagn Images
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [Boston College](https://www.actionnetwork.com/ncaab/odds/boston-college-eagles) Eagles take on the [Georgia](https://www.actionnetwork.com/ncaab/odds/georgia-bulldogs) Bulldogs in Athens, GA, in the SEC/ACC Challenge. Tip-off is set for 5 p.m. ET on ESPN2.
-[Georgia](https://www.actionnetwork.com/ncaab/odds/georgia-bulldogs) is favored by 9.5 points on the spread with a moneyline of -110. The total is set at 149.5 points.
+[Georgia](https://www.actionnetwork.com/ncaab/odds/georgia-bulldogs) is favored by 8.5 points on the spread with a moneyline of -425. The total is set at 148.5 points.
 Here’s my **Boston College vs. Georgia prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 1, 2026.
 * * *
 ## Boston College vs Georgia Prediction
 **Pick:[ Boston College +9.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3276373538&context=action-articles&sport=basketball)**
 My**Boston College vs Georgia best bet** is on the Eagles to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Boston College vs Georgia Odds
-[![Boston College Logo](https://static.sprtactn.co/teamlogos/ncaab/100/bc.png)](https://www.actionnetwork.com/ncaab/odds/boston-college-eagles)
+## Boston College vs Georgia Odds, Spread
+[![Boston Col Logo](https://static.sprtactn.co/teamlogos/ncaab/100/bc.png)](https://www.actionnetwork.com/ncaab/odds/boston-college-eagles)
 Tuesday, Dec 1
 5 p.m. ET
 ESPN2
 [![Georgia Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uga.png)](https://www.actionnetwork.com/ncaab/odds/georgia-bulldogs)  
-| Boston College Odds |  
+| Boston Col Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +9.5 -110  |  149.5 -115o / -105u  | +360  |  
+|  +8.5 -108  |  148.5 -111o / -108u  | +330  |  
 | Georgia Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -9.5 -110  |  149.5 -115o / -105u  | -465  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Boston College vs Georgia spread:** Boston College +9.5 (-110), Georgia -9.5 (-110)
-  * **Boston College vs Georgia over/under:** 149.5 (-115o / -105u)
-  * **Boston College vs Georgia moneyline:** Boston College +360, Georgia -465
+|  -8.5 -112  |  148.5 -111o / -108u  | -425  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Boston College vs Georgia spread:** Boston College +8.5 (-108), Georgia -8.5 (-112)
+  * **Boston College vs Georgia over/under:** 148.5 (-111o / -108u)
+  * **Boston College vs Georgia moneyline:** Boston College +330, Georgia -425
 
 
 * * *
@@ -689,7 +689,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN2
 Boston Col vs Georgia is scheduled for 5:00 PM EST live from Stegeman Coliseum on Tuesday. The game will be broadcast on ESPN2.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)[](https://twitter.com/intent/tweet?text=Boston%20College%20vs%20Georgia%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Tuesday%2C%20Dec.%201&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)[](https://twitter.com/intent/tweet?text=Boston%20College%20vs%20Georgia%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Tuesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Colby Marchio • Betting Analyst
@@ -698,7 +698,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Boston College vs Georgia Prediction
 Right Arrow
-Boston College vs Georgia Odds
+Boston College vs Georgia Odds, Spread
 Right Arrow
 Boston College vs Georgia College Basketball Preview
 Right Arrow
@@ -714,7 +714,7 @@ How To Watch Boston Col vs Georgia
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-1)
 Action Network Staff
-4 hours ago
+10 hours ago
 [![SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/RC.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
 NCAAB
 [SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
@@ -724,165 +724,25 @@ Nov 30, 2026 EST
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
 Kyle Hunter
-1 hour ago
-[![Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-NCAAB
-[Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-Colby Marchio
-4 hours ago
+7 hours ago
 [![Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/ngoy.jpg)](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
 [Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Sean Paul
-4 hours ago
-[![Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+9 hours ago
+[![Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Charlie Disturco
-4 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=63f23932-2a81-414b-8dfb-7d17cc72b243&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=28ea56bf-caef-4be9-be98-82007870fca3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=63f23932-2a81-414b-8dfb-7d17cc72b243&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=28ea56bf-caef-4be9-be98-82007870fca3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d6d4ca87-99ef-4b33-a757-ce4922543e45&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=28ea56bf-caef-4be9-be98-82007870fca3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7481&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d6d4ca87-99ef-4b33-a757-ce4922543e45&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=28ea56bf-caef-4be9-be98-82007870fca3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7481&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
-Betting Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 01, 2026, 07:05 AM EST
-Updated:
-Dec 01, 2026, 07:05 AM EST
-Credit:
-IMAGN IMAGES via Reuters Connect. Pictured: Rick Barnes (Tennessee)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Florida State Seminoles take on the [Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers) Volunteers in Knoxville, TN, in the SEC/ACC Challenge. Tip-off is set for 7 p.m. ET on ESPN2.
-Tennessee is favored by 6.5 points on the spread with a moneyline of -275. The total is set at 150.5 points.
-Here’s my **Florida State vs. Tennessee prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 1, 2026.
-* * *
-## Florida State vs Tennessee Prediction
-**Pick:[Florida State Team Total Under 71.5](https://playbookbot.com/books/fanatics/passthrough?deeplinkId%5B0%5D=ML3276358084&context=playbook-slack-quickslip&sport=basketball) (Play to 69.5)**
-My**Florida State vs Tennessee best bet** is on the Noles to go under their team total. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Florida State vs Tennessee Odds
-[![Florida State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fsu.png)](https://www.actionnetwork.com/ncaab/odds/florida-state-seminoles)
-Tuesday, Dec 1
-7 p.m. ET
-ESPN2
-[![Tennessee Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers)  
-| Florida State Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +6.5 -106  |  150.5 -110o / -110u  | +225  |  
-| Tennessee Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -6.5 -114  |  150.5 -110o / -110u  | -275  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Florida State vs Tennessee spread:** Florida State +6.5 (-106), Tennessee -6.5 (-114)
-  * **Florida State vs Tennessee over/under:** 150.5 (-110o / -110u)
-  * **Florida State vs Tennessee moneyline:** Florida State +225, Tennessee -275
-
-
-* * *
-## Florida State vs Tennessee College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fsu.png)
-### Florida State Basketball
-A team projected to miss the Big Dance later this season has been humming. Well, they should be, when they're playing your stepbrother's sixth-grade AAU team.
-Haslametrics grades Florida State's strength of schedule as the 15th easiest, while its opponent on Tuesday has endured the 65th-toughest schedule.
-I'll tip my cap to the Seminoles for covering these big spreads. As a favorite of 22.5 points or more, Florida State is 5-2.
-Now, back to reality. Tuesday's matchup will mark not only Florida State's first true road game, but also its first game away from home against a team that isn't ranked in the bottom 35.
-It will be interesting to see how prepared Luke Loucks' boys are against one of the best defenses in the country.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)
-### Tennessee Basketball
-Coming off its first loss of the season to [Louisville](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals), Tennessee looks to Tuesday's matchup against Florida State to get back on track.
-Prior to that loss, the Volunteers were rolling, beating [Iowa State](https://www.actionnetwork.com/ncaab/odds/iowa-hawkeyes), [Maryland](https://www.actionnetwork.com/ncaab/odds/maryland-terrapins) and earning a very impressive 61-46 win over [Michigan State](https://www.actionnetwork.com/ncaab/odds/michigan-state-spartans) two weeks ago.
-Rick Barnes yet again has a very lethal defensive unit, complemented by a rather competent offense that does an excellent job of moving the ball around and attacking the rim.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fsu.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)
-## Florida State vs. Tennessee Pick, Betting Analysis
-I am sure we would all have a top-50 offense if the majority of our games were played against bottom feeders, which is what Florida State has done this season.
-The Seminoles have faced just one top-100 opponent, resulting in an 81-72 loss to big brother Florida on Nov. 10.
-Aside from that game, five of Florida State's other six games were played against teams ranked outside the top 150 (that team ranked outside the bottom 150 is ranked 208th).
-Now, the Seminoles draw a Tennessee defense ranked seventh in adjusted efficiency and No. 1 in effective field goal percentage defense.
-Overall, the Volunteers rank inside the top 25 in block percentage and 3-point percentage allowed, while owning the No. 1 interior defense.
-Not to mention, Barnes will have his squad running at a mall walker's pace — slow.
-The Seminoles did record 72 points against Florida, but doing so against Tennessee inside its home gym will be a lot tougher.
-Good luck getting over the 70-point mark.
-**Pick:[Florida State Team Total Under 71.5](https://playbookbot.com/books/fanatics/passthrough?deeplinkId%5B0%5D=ML3276358084&context=playbook-slack-quickslip&sport=basketball) (Play to 69.5)**
-* * *
-### How To Watch Florida St vs Tennessee
-Location:
-Thompson-Boling Arena in Knoxville, TN
-Date:
-Tue, Dec 1
-Tipoff Time:
-7:00 PM EST
-TV/Streaming:
-ESPN2
-Florida St vs Tennessee is scheduled for 7:00 PM EST live from Thompson-Boling Arena on Tuesday. The game will be broadcast on ESPN2.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fflorida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)[](https://twitter.com/intent/tweet?text=Florida%20State%20vs%20Tennessee%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Tuesday%2C%20Dec.%201&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fflorida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fflorida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Colby Marchio • Betting Analyst
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Florida State vs Tennessee Prediction
-Right Arrow
-Florida State vs Tennessee Odds
-Right Arrow
-Florida State vs Tennessee College Basketball Preview
-Right Arrow
-Florida State Basketball
-Right Arrow
-Tennessee Basketball
-Right Arrow
-Florida State vs. Tennessee Pick, Betting Analysis
-Right Arrow
-How To Watch Florida St vs Tennessee
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/Jake-West.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-1)
+2 hours ago
+[![Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-1)
-Action Network Staff
-4 hours ago
-[![SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/RC.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
-NCAAB
-[SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
-Action Network Staff
-Nov 30, 2026 EST
-[![College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/12/boynton12126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
-NCAAB
-[College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
-Kyle Hunter
-1 hour ago
-[![Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
-NCAAB
-[Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Colby Marchio
-6 hours ago
-[![Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/ngoy.jpg)](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
-NCAAB
-[Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
-Sean Paul
-4 hours ago
-[![Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
-NCAAB
-[Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
-Charlie Disturco
-4 hours ago
+59 mins ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fee69e50-a20a-493b-bb38-9ff4752b7892&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a98a94a7-9e74-4c41-b28d-800b167fa4ff&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fflorida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fee69e50-a20a-493b-bb38-9ff4752b7892&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a98a94a7-9e74-4c41-b28d-800b167fa4ff&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fflorida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6d5c1f80-553d-4d68-af83-8dc6e3c1ec23&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a98a94a7-9e74-4c41-b28d-800b167fa4ff&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fflorida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7490&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6d5c1f80-553d-4d68-af83-8dc6e3c1ec23&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a98a94a7-9e74-4c41-b28d-800b167fa4ff&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fflorida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7490&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=504a9e91-1d77-4866-85c7-0d1b2723d705&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=06be218b-165e-43c8-9a9f-550e902169cc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=504a9e91-1d77-4866-85c7-0d1b2723d705&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=06be218b-165e-43c8-9a9f-550e902169cc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=92fd2311-f9c8-4598-b4c5-2d67f2043edf&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=06be218b-165e-43c8-9a9f-550e902169cc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7698&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=92fd2311-f9c8-4598-b4c5-2d67f2043edf&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=06be218b-165e-43c8-9a9f-550e902169cc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fboston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7698&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -1003,7 +863,7 @@ How To Watch Auburn vs Clemson
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-1)
 Action Network Staff
-4 hours ago
+10 hours ago
 [![SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/RC.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
 NCAAB
 [SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
@@ -1013,23 +873,203 @@ Nov 30, 2026 EST
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
 Kyle Hunter
-1 hour ago
-[![Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+7 hours ago
+[![Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Boston College vs Georgia Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
 Colby Marchio
-6 hours ago
-[![Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+2 hours ago
+[![Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 NCAAB
-[Florida State vs Tennessee Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
-Colby Marchio
-4 hours ago
-[![Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/cawcaw.jpg)](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
-NCAAB
-[Pitt vs Missouri Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+[Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
 Charlie Disturco
-4 hours ago
+2 hours ago
+[![Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+NCAAB
+[Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+Colby Marchio
+1 hour ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=066e7c28-9efe-4316-84ff-e16da0a73a90&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4ce49970-00e3-4797-81c2-f05b3feb597e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fauburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=066e7c28-9efe-4316-84ff-e16da0a73a90&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4ce49970-00e3-4797-81c2-f05b3feb597e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fauburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b423951b-18f6-4a5e-a290-f652e749f35a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4ce49970-00e3-4797-81c2-f05b3feb597e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fauburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7493&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b423951b-18f6-4a5e-a290-f652e749f35a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4ce49970-00e3-4797-81c2-f05b3feb597e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fauburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7493&tw_iframe_status=0&tw_pid_src=2&tw_session_count=157&tw_session_id=1796141008674-802422551&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2f83d1c2-58b6-4b02-9ea5-406e86983af4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=074ca029-b100-4cac-8610-fce065dca126&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fauburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2f83d1c2-58b6-4b02-9ea5-406e86983af4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=074ca029-b100-4cac-8610-fce065dca126&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fauburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=66548650-a4b0-4f7d-9a29-bc0ee4edbb32&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=074ca029-b100-4cac-8610-fce065dca126&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fauburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7701&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=66548650-a4b0-4f7d-9a29-bc0ee4edbb32&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=074ca029-b100-4cac-8610-fce065dca126&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fauburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7701&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Pitt vs Missouri Predictions, Start Time, Odds: NCAAB Picks for Tuesday
+![Author Profile](https://images.actionnetwork.com/blog/2021/11/T7M9A9GT0-U024JC89U87-06ee385641d6-512-100x100.jpeg)
+[Charlie Disturco](https://www.actionnetwork.com/article/author/charlie-disturco)
+Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 01, 2026, 02:48 PM EST
+Updated:
+Dec 01, 2026, 02:48 PM EST
+Credit:
+Nov 27, 2026; Columbia, Missouri, USA; Missouri Tigers guard Jason Crowe Jr. (5) shoots a jump shot against the Arkansas-Pine Bluff Golden Lions during the first half of the game at Mizzou Arena. Mandatory Credit: Denny Medley-Imagn Images
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The [Pitt](https://www.actionnetwork.com/ncaab/odds/pittsburgh-panthers) Panthers take on the [Missouri](https://www.actionnetwork.com/ncaab/odds/missouri-tigers) Tigers in Columbia, MO, in the SEC/ACC Challenge. Tip-off is set for 7 p.m. ET on SEC Network.
+Missouri is favored by 7.5 points on the spread with a moneyline of -310. The total is set at 150.5 points.
+Here’s my **Pitt vs. Missouri prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 1, 2026.
+* * *
+## Pitt vs Missouri Prediction
+**Pick:[ Missouri -6.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3276373600&context=action-articles&sport=basketball)**
+My**Pitt vs Missouri best bet** is on the Tigers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Pitt vs Missouri Odds, Spread
+[![Pittsburgh Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pit.png)](https://www.actionnetwork.com/ncaab/odds/pittsburgh-panthers)
+Tuesday, Dec 1
+7 p.m. ET
+SEC Network
+[![Missouri Logo](https://static.sprtactn.co/teamlogos/ncaab/100/miz.png)](https://www.actionnetwork.com/ncaab/odds/missouri-tigers)  
+| Pittsburgh Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +7.5 -115  |  150.5 -107o / -113u  | +250  |  
+| Missouri Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -7.5 -105  |  150.5 -107o / -113u  | -310  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Pitt vs Missouri spread:** Pitt +7.5 (-115), Missouri -7.5 (-105)
+  * **Pitt vs Missouri over/under:** 150.5 (-107o / -113u)
+  * **Pitt vs Missouri moneyline:** Pitt +250, Missouri -310
+
+
+* * *
+## Pitt vs Missouri College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pit.png)
+### Pitt Basketball
+One of the biggest surprises of the 2026-27 season so far has been a veteran-laden Pittsburgh team that is off to a perfect 8-0 start. This team has been a true moneymaker, as it's also a perfect 8-0 against the spread.
+Jeff Capel’s squad has climbed more than 30 spots in KenPom’s rankings, picking up wins over [Villanova](https://www.actionnetwork.com/ncaab/odds/villanova-wildcats), [DePaul](https://www.actionnetwork.com/ncaab/odds/depaul-blue-demons) and [Oklahoma](https://www.actionnetwork.com/ncaab/odds/oklahoma-sooners) along the way.
+Despite rolling out an entirely new roster, Pitt has shown virtually no growing pains. This is an offense that takes care of the basketball and is shooting lights out from 3 (38.9%, 30th nationally).
+Five players average at least 12 points per game, led by [Georgia Tech](https://www.actionnetwork.com/ncaab/odds/georgia-tech-yellow-jackets) transfer Baye Ndongo, who’s putting up 19.5 per contest.
+Defensively, the Panthers rank inside the top 25 in adjusted efficiency, with an emphasis on protecting the paint. That’s been their strong suit, as they rank 26th nationally in 2-point defense.
+Pitt will live and die by the 3 on the defensive end. Nearly half of its opponents’ shot attempts come from deep, where they have connected at just a 30.6% clip. The Panthers’ length and athleticism are primarily concentrated in the frontcourt, with not a single player checking in below 6-foot-4.
+The Achilles’ heel? Depth. Despite ranking 11th in Division I experience, Pitt ranks near the bottom nationally in bench minutes (355th).
+This is a rotation that goes just seven deep. If foul trouble becomes an issue, things could get dicey in a hurry.
+![Charlie DiSturco](https://s3.amazonaws.com/tan-user-assets/profile_images/4377546/1780604139713-9e34c5fa7246460db4f347132cdc7462.jpg)
+[Charlie DiSturco](https://www.actionnetwork.com/picks/profile/charliedisturco)
+Last 30d: 110-208-0 (-1.1u)
+Follow
+![PITT](https://static.sprtactn.co/teamlogos/ncaab/100/pit.png)
+![MIZZ](https://static.sprtactn.co/teamlogos/ncaab/100/miz.png)
+Pittsburgh @ Missouri Picks
+Today
+/
+7:00 PM on SEC Network
+•
+10.8k bets
+MIZZ -5.5
+-107 (0.54u)
+![Bally Bet NY](https://assets.actionnetwork.com/328278_White.png)
+Bet Now
+Copy Bet
+✍️: https://www.actionnetwork.com/ncaab/pitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1?utm_source=action_app&utm_medium=app&utm_campaign=article_share
+More
+![TEX](https://static.sprtactn.co/teamlogos/ncaab/100/tex.png)
+![LOU](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)
+Texas @ Louisville Picks
+Today
+/
+9:00 PM on ESPN2
+•
+9.4k bets
+TEX +5.5
+-110 (0.55u)
+Copy Bet
+Louisville is a sure fire Top 10 team and made it known during Feast Week, but this is as horrible a spot as ever. Even though they’re home; Louisville played 3 games in 3 days (Thurs-Sat). They have 2 off days before another matchup against a strong Texas team that has an extra day of rest/prep on them. Louisville doesn’t force turnovers - the UT weakness and struggle to defend the 2 (129th in 2pt defense). This should be a slam dunk spot for Vokietaitis and Punch on the interior. This game should be closer to 1 possession spread + that’s before you even factor in the horrific spot for Cards
+More
+See All
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/miz.png)
+### Missouri Basketball
+[I wrote about buying Missouri before the season](https://www.actionnetwork.com/ncaab/sec-college-basketball-betting-preview-2026-27-odds-picks-predictions), grabbing a piece of the Tigers to win the SEC at +7000.
+This is a team I’m extremely high on, and it’s shown throughout the opening month. Missouri ranks 12th in adjusted offensive efficiency and has been one of the best 2-point offenses in the country.
+While Pitt boasts plenty of size, Missouri is a whole different beast. This is a roster that can roll out four players at 6-foot-9 or taller at any given time, with Mark Mitchell officially back in the starting lineup following his head injury.
+As expected, the Tigers create plenty of havoc on the glass, ranking 40th nationally in offensive rebounding rate.
+In total, six players average double figures. Five-star freshman Jason Crowe Jr. has been exactly as advertised, leading the way with 21 points per game.
+On the defensive end, Missouri’s length and aggressiveness funnel opponents into the mid-range. The Tigers want you shooting over their trees in the paint, and that approach often leads to blocked shots (19.1%) and forced turnovers (14.1% steal rate, 15th nationally).
+Missouri’s only loss came against [Saint Louis](https://www.actionnetwork.com/ncaab/odds/saint-louis-billikens), which simply couldn’t miss from deep. The Billikens finished 14-of-25 from 3-point range and scored 90 points. No other team has managed more than 67 against the Tigers this season.
+Don’t be surprised if this squad makes some noise in March. Missouri has the veteran experience and size to compete with anyone, along with a surefire offensive weapon in Crowe.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pit.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/miz.png)
+## Pittsburgh vs. Missouri Pick, Betting Analysis
+At some point, the Pitt train is going to lose some steam, and I think that happens on the road against Missouri.
+Pitt’s offense often settles for mid-range looks and struggles to create second-chance opportunities (198th nationally in offensive rebounding rate).
+That plays right into Missouri’s hands.
+Against other teams, the Panthers’ length and physicality can give them an edge. That won’t be the case against Bryson Tiller, Toni Bryant and company.
+I also touched on this earlier, but Pitt’s lack of depth could become a major issue if a couple of players find themselves in early foul trouble. The Panthers rank outside the top 100 in FTA/FGA, while Missouri is an offense that welcomes contact and gets to the line.
+This is a great spot to back Missouri in its biggest home game of non-conference play. With Mitchell back and looking healthy, the Tigers have the pieces to keep this offense chugging along.
+**Pick:[ Missouri -6.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3276373600&context=action-articles&sport=basketball)**
+* * *
+### How To Watch Pittsburgh vs Missouri
+Location:
+Mizzou Arena in Columbia, MO
+Date:
+Tue, Dec 1
+Tipoff Time:
+7:00 PM EST
+TV/Streaming:
+SEC Network
+Pittsburgh vs Missouri is scheduled for 7:00 PM EST live from Mizzou Arena on Tuesday. The game will be broadcast on SEC Network.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)[](https://twitter.com/intent/tweet?text=Pitt%20vs%20Missouri%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Tuesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+![Author Profile](https://images.actionnetwork.com/blog/2021/11/T7M9A9GT0-U024JC89U87-06ee385641d6-512-100x100.jpeg)
+About the Author
+Charlie Disturco • Analyst
+[Follow @charliedisturco on X](https://x.com/charliedisturco)
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Pitt vs Missouri Prediction
+Right Arrow
+Pitt vs Missouri Odds, Spread
+Right Arrow
+Pitt vs Missouri College Basketball Preview
+Right Arrow
+Pitt Basketball
+Right Arrow
+Missouri Basketball
+Right Arrow
+Pittsburgh vs. Missouri Pick, Betting Analysis
+Right Arrow
+How To Watch Pittsburgh vs Missouri
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/Jake-West.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-1)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-1)
+Action Network Staff
+10 hours ago
+[![SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/RC.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
+NCAAB
+[SEC/ACC Challenge Predictions: Odds and Picks for 11 Games on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-11-games-tuesday-december-1)
+Action Network Staff
+Nov 30, 2026 EST
+[![College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/12/boynton12126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
+NCAAB
+[College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-1)
+Kyle Hunter
+7 hours ago
+[![Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/11/bcluke.jpg)](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+NCAAB
+[Boston College vs Georgia Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/boston-college-eagles-vs-georgia-bulldogs-prediction-pick-odds-college-basketball-tuesday-december-1)
+Colby Marchio
+2 hours ago
+[![Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://images.actionnetwork.com/blog/2026/11/ngoy.jpg)](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+NCAAB
+[Auburn vs Clemson Prediction, Pick, College Basketball Odds for Tuesday, Dec. 1](https://www.actionnetwork.com/ncaab/auburn-tigers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-1)
+Sean Paul
+9 hours ago
+[![Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://images.actionnetwork.com/blog/2026/11/Rick-Barnes.png)](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+NCAAB
+[Florida State vs Tennessee Predictions, Picks, Odds — 12/1](https://www.actionnetwork.com/ncaab/florida-state-seminoles-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-tuesday-december-1)
+Colby Marchio
+1 hour ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f574547e-4730-4e11-b002-ae50bbbeaba0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3a8fb413-7e54-43f1-8cc0-c3e43ba0292e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f574547e-4730-4e11-b002-ae50bbbeaba0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3a8fb413-7e54-43f1-8cc0-c3e43ba0292e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=dd9d5441-0fbd-4799-8786-2c44124174c8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3a8fb413-7e54-43f1-8cc0-c3e43ba0292e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7623&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=dd9d5441-0fbd-4799-8786-2c44124174c8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3a8fb413-7e54-43f1-8cc0-c3e43ba0292e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpitt-panthers-vs-missouri-tigers-prediction-pick-odds-college-basketball-tuesday-december-1&tw_engaged_ms=7623&tw_iframe_status=0&tw_pid_src=2&tw_session_count=159&tw_session_id=1796162459527-939790307&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
