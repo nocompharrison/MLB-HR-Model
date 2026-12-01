@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-01 | updated 2026-12-01 18:11 ET
+# NBABets transcripts | 2026-12-01 | updated 2026-12-01 18:39 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 2 files in NBABets/transcripts/2026-12-01:
 NBABets/transcripts/2026-12-01/sUF-7r5_pnE_SportsLine_College_Basketball_Bets_NBA_Picks_NHL_Early_Edge.txt
