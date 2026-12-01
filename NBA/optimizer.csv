@@ -1,6 +1,6 @@
 0,PLAYER,SALARY,PROJ,POS,PG,SG,SF,PF,PG/SG,SG/SF,SF/PF,PF/C,C,Team,,,,,Total,,Max,Min,,All (Exclude?),Count,,Locks?,Skip Google Sheet,Today's Schedule
 0,Luka Doncic,12400,53.2,PG,0,46165,,,,,,,,LAL,,Salary,Score,Players,PG,1,2,2,,ATL,0,,,,Washington Wizards vs Charlotte Hornets 7:00p
-0,Nikola Jokic,11900,51.31,C,,,,,,,,,0,DEN,,60000,326.43,24442,SG,46165,2,2,,BKN,1,,,,Denver Nuggets vs Detroit Pistons 7:00p
+0,Nikola Jokic,11900,51.31,C,,,,,,,,,0,DEN,,60000,326.43000000000006,24442,SG,46165,2,2,,BKN,1,,,,Denver Nuggets vs Detroit Pistons 7:00p
 1,Jayson Tatum,9900,48.51,PF/SF,,,,,,,1,,,BOS,,,,,SF,1,2,2,,BOS,2,3,,,Oklahoma City Thunder vs Brooklyn Nets 7:30p
 0,Shai Gilgeous-Alexander,10900,51.23,PG,0,,,,,,,,,OKC,,60000,,9,PF,1,2,2,,CHA,0,4,,,Los Angeles Lakers vs Houston Rockets 7:30p
 1,Stephon Castle,7200,43,SG/PG,,,,,1,,,,,SA,,,,,C,0,1,1,,CHI,0,46169,,,Boston Celtics vs Dallas Mavericks 8:00p
@@ -19,9 +19,9 @@
 0,Anthony Davis,10100,43.43,PF/C,,,,,,,,0,,WAS,Kevin Durant,F/C,7100,37.63,,,,,,MIN,0,,,,
 1,Julius Randle,7100,36.21,PF,,,,1,,,,,,BKN,Payton Pritchard,UTIL,4800,28.8,,,,,,NO,0,,,,
 0,Neemias Queta,5800,28.84,C,,,,,,,,,0,BOS,Julian Champagnie,UTIL,4600,28.29,,,,,,NY,0,,,,
-0,Ajay Mitchell,6300,31.18,SG/PG,,,,,0,,,,,OKC,Total,,60000,326.43,,,,,,OKC,1,,,,
-0,De'Aaron Fox,5400,29.16,PG,0,,,,,,,,,SA,,,,,,,,,,ORL,0,,,,
-0,Trae Young,7300,32.12,PG,0,,,,,,,,,WAS,,,,,,,,,,PHI,0,,,,
+0,Ajay Mitchell,6300,31.18,SG/PG,,,,,0,,,,,OKC,Total,,60000,326.43000000000006,,,,,,OKC,1,,,,
+0,De'Aaron Fox,5400,29.160000000000004,PG,0,,,,,,,,,SA,,,,,,,,,,ORL,0,,,,
+0,Trae Young,7300,32.120000000000005,PG,0,,,,,,,,,WAS,,,,,,,,,,PHI,0,,,,
 0,Michael Porter,6100,33.43,SF,,,0,,,,,,,BKN,,,,,,,,,,PHO,0,,,,
 0,Austin Reaves,7600,31.79,SG,,0,,,,,,,,LAL,,,,,,,,,,POR,0,,,,
 0,Moussa Diabate,6600,29.74,C/PF,,,,,,,,0,,CHA,,,,,,,,,,SAC,0,,,,
@@ -87,7 +87,7 @@
 0,Christian Anderson,4300,14.46,PG,0,,,,,,,,,CHA,,,,,,,,,,,,,,,
 0,Baylor Scheierman,3700,14.42,SG/SF,,,,,,0,,,,BOS,,,,,,,,,,,,,,,
 0,Sandro Mamukelashvili,3900,14.15,C,,,,,,,,,0,LAL,,,,,,,,,,,,,,,
-0,Marcus Smart,3800,15.58,PG,0,,,,,,,,,HOU,,,,,,,,,,,,,,,
+0,Marcus Smart,3800,15.579999999999998,PG,0,,,,,,,,,HOU,,,,,,,,,,,,,,,
 0,Hugo Gonzalez,3700,14.12,SG/SF,,,,,,0,,,,BOS,,,,,,,,,,,,,,,
 0,Nate Ament,3700,13.77,SF,,,0,,,,,,,MIL,,,,,,,,,,,,,,,
 0,Bryce Hopkins,3500,13.27,SF,,,0,,,,,,,DEN,,,,,,,,,,,,,,,
