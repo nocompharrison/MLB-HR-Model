@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-tuesday-dec-1 | fetched: 2026-12-01 18:05 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-tuesday-dec-1 | fetched: 2026-12-01 18:34 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -44,7 +44,7 @@ _Grizzlies at 76ers — 7:00 p.m. ET_
 Ty Jerome - Points
 Ty Jerome Under
 U 21.5
--108
+-111
 Dec 2 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-philadelphia-76ers-36377764)
 Odds/lines subject to change
 While [Ty Jerome](https://sportsbook.fanduel.com/teams/nba/roster/ty-jerome-2773) is averaging north of 23 points per game this season for the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/odds), his scoring production has cooled considerably of late.
@@ -55,7 +55,7 @@ _Knicks at Bulls — 8:00 p.m. ET_
 Mikal Bridges - Points
 Mikal Bridges Under
 U 10.5
-+102
+-108
 Dec 2 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-chicago-bulls-36377756)
 Odds/lines subject to change
 [Mikal Bridges](https://sportsbook.fanduel.com/teams/nba/roster/mikal-bridges-2642) hasn't been a particularly productive scorer for the [New York Knicks](https://sportsbook.fanduel.com/teams/nba/new-york-knicks/odds) this season, averaging just 8.7 points per game across 20 appearances.
@@ -66,7 +66,7 @@ _Clippers at Suns — 9:00 p.m. ET_
 Darius Garland - Points
 Darius Garland Over
 O 18.5
-+104
++102
 Dec 2 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/los-angeles-clippers-@-phoenix-suns-36377752)
 Odds/lines subject to change
 [Darius Garland](https://sportsbook.fanduel.com/teams/nba/roster/darius-garland-2754) continues to handle a sizable offensive workload for the [Los Angeles Clippers](https://sportsbook.fanduel.com/teams/nba/los-angeles-clippers/odds), registering a 27.1% usage rate while averaging 32.9 minutes per game.
@@ -113,12 +113,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks: One Bet From Every Game Today (Dec. 1)](https://www.fanduel.com/research/nba-picks-predictions-today-dec-1)
-29m
+1h
 NBA picks for tonight. One bet for every Tuesday NBA game.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-dec-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 NBA Prop Bets for Tuesday, Dec. 1](https://www.fanduel.com/research/nba-props-today-tuesday-dec-1)
-2h
+3h
 NBA prop bets to target today. What are the best NBA player props for Tuesday's slate?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-1)
 [NBA](https://www.fanduel.com/research/nba)
@@ -128,7 +128,7 @@ Best bets and picks for Knicks vs. Bulls.
 [](https://www.fanduel.com/research/knicks-vs-bulls-nba-prediction-picks-dec-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions Today: One Bet for Every Tuesday NBA Game (Dec. 1)](https://www.fanduel.com/research/nba-picks-predictions-today-best-bet-for-every-tuesday-nba-game-dec-1)
-8h
+9h
 NBA picks for tonight. One bet for every Tuesday NBA game.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-best-bet-for-every-tuesday-nba-game-dec-1)
 

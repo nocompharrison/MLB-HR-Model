@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-01 18:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-01 18:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -12,12 +12,26 @@ G - CLE
 [» Rankings](https://www.fantasypros.com/nba/players/james-harden.php)  
 [» Stats](https://www.fantasypros.com/nba/stats/james-harden.php)  
 [» More News](https://www.fantasypros.com/nba/news/james-harden.php)
-[James Harden (illness) listed questionable Tuesday ](https://www.fantasypros.com/nba/news/623953/james-harden-illness-listed-questionable-tuesday.php)  
+[James Harden (illness) ruled out Tuesday](https://www.fantasypros.com/nba/news/623955/james-harden-illness-ruled-out-tuesday.php)  
 
-Tue, Dec 1st 5:53pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-James Harden is listed as questionable for Tuesday’s game against the Pacers. 
-**_Fantasy Impact:_** Harden is a late addition to the injury report. He will need to be monitored closer to tip-off. 
+Tue, Dec 1st 6:12pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+James Harden (illness) has been ruled out for Tuesday’s matchup between the Cleveland Cavaliers and Indiana Pacers according to Danny Cunningham. (Source: [Danny Cunningham on Twitter](https://x.com/realdcunningham/status/2127900395519258951?a=FyRYo_5zUeb8Y0Izf8s&s=46))
+**_Fantasy Impact:_** Harden will receive the night off after being added to the injury report with the illness earlier Tuesday, with Meleek Thomas and Tyrese Proctor to see increased minutes against the Pacers Tuesday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
+F - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
+[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
+[Giannis Antetokounmpo (leg) off injury report Tuesday](https://www.fantasypros.com/nba/news/623954/giannis-antetokounmpo-leg-off-injury-report-tuesday.php)  
+
+Tue, Dec 1st 6:08pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Giannis Antetokounmpo (leg) is off of the injury report for Wednesday’s matchup between the Miami Heat and Atlanta Hawks according to Ira Winderman. (Source: [Ira Winderman on Twitter ](https://x.com/iraheatbeat/status/2127896509224006078?a=DVQNDVo286FZwW5AGlg&s=46))
+**_Fantasy Impact:_** Antetokounmpo is good to go after being upgraded from probable for head coach Erik Spoelstra, boosting a Miami starting five against the Hawks Tuesday night.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -228,20 +242,6 @@ Tue, Dec 1st 1:13pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Nickeil Alexander-Walker is listed as questionable for Tuesday’s game against the Heat. 
 **_Fantasy Impact:_** Alexander-Walker is a late addition to the injury report due to an illness. He will need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
-F - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
-[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
-[Giannis Antetokounmpo (leg) now probable Tuesday ](https://www.fantasypros.com/nba/news/623903/giannis-antetokounmpo-leg-now-probable-tuesday.php)  
-
-Tue, Dec 1st 1:12pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Giannis Antetokounmpo is now probable for Tuesday’s game against the Hawks. 
-**_Fantasy Impact:_** Antetokounmpo is on track to be good to go. He should return to his starting role. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

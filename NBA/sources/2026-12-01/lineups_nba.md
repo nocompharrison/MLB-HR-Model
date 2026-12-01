@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-01 18:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-01 18:34 ET -->
 
 
 ---
@@ -973,6 +973,16 @@ Let’s dive into three player props that catch our eye for Monday’s action. B
 
 ### **Trae Young (Wizards vs. Hornets) Over Points + Assists**
 
+[](https://www.lineups.com/)
+
+![Image 31](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10223.png)Trae Young
+
+[![Image 32: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/104938/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/104938/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/104938/kalshi_sc)
+
+[![Image 33: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/104938/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/104938/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/104938/kalshi_sc)
+
+[![Image 34](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/trae_young/player_104938 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 Young’s first full season in Washington has had some hiccups, but the former All-Star is still supplying a solid 17.2 points, 8.9 assists, 2.7 rebounds and 1.3 steals per contest. Young’s inefficiency from in front of the arc has held him back – he’s shooting a career-low 37.4% from the field overall – but 34.4% success rate from deep is actually his best since the 2023-24 season. Young also finds himself in a favorable positional matchup Monday, one he already generated 30 points + assists in back in the second game of the season.
 
 The Hornets have allowed the eighth-highest offensive efficiency rating to point guards (28.9), and they’ve given up the eighth-most points per game to ones (27.6) partly due to having conceded 39.1% three-point shooting to the position. The Hornets have surrendered just under 11 additional points + assists per game at home (141.5) than on the road (130.9), furthering Young’s case for eclipsing 23.5 points + assists for the 14th time in 21 games.
@@ -981,6 +991,18 @@ The Hornets have allowed the eighth-highest offensive efficiency rating to point
 
 ### **Shai Gilgeous-Alexander (Thunder vs. Nets) Over Points**
 
+[](https://www.lineups.com/)
+
+![Image 35](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/15673.png)Shai Gilgeous-Alexander
+
+[![Image 36: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/104976/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/104976/kalshi_sc)[3¢](https://lineups.go.metabet.io/bet/nba_mvp/104976/kalshi_sc)
+
+[![Image 37: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)[4¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)
+
+[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[To Win Western Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[27¢](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)
+
+[![Image 39](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/shai_gilgeous_alexander/player_104976 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 Gilgeous-Alexander has once again made 30 points his baseline in the first month-plus of the season, providing at least that tally in 13 of 16 games. That includes an ongoing eight-game streak of 31-point-plus efforts, five of which have come on the road. Gilgeous-Alexander will be at Barclays Center for Monday’s interconference clash, and the matchup against a Nets squad that’s been generous to point guards gives SGA a good opportunity to build on his average of 32.1 points per road game, which has been partly fueled by his outstanding 40.6% success rate from three-point range when traveling.
 
 Brooklyn is surrendering the ninth-highest offensive efficiency rating to point guards (28.6), and the Nets are also allowing the third-most points per home game (120.7) via the third-highest opponent shooting percentage (48.3). Then, the Nets are also yielding the fourth-highest three-point shooting at home (38.2%), along with an NBA-high 16.1 made threes per game in that split. OKC has a solid 116.75-point implied team total for Monday’s game as well, affording Gilgeous-Alexander an excellent chance to hit 30 at minimum again if he approaches the 32.0 field-goal + free-throw attempts per contest he’s averaging.
@@ -988,6 +1010,16 @@ Brooklyn is surrendering the ninth-highest offensive efficiency rating to point 
 **Original Line Publish:**29.5
 
 ### **Coby White (Hornets vs. Wizards) Over Assists**
+
+[](https://www.lineups.com/)
+
+![Image 40](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10190.png)Coby White
+
+[![Image 41: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/132775/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/132775/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/132775/kalshi_sc)
+
+[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132775/kalshi_sc)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132775/kalshi_sc)[10¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132775/kalshi_sc)
+
+[![Image 43](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/coby_white/player_132775 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 White’s offensive production has been a bit difficult to prognosticate in the early going, as he’s posted six tallies of 11 points or fewer but has also scored 19 or more in five contests. He’s been a bit steadier on the assists end of things while also displaying some solid upside in that department, dishing out between four and nine dimes in five games. The matchup Monday lines up very well overall for point guards, but especially when it comes to assists.
 
@@ -1023,27 +1055,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 31: Mayfield](https://www.lineups.com/wp-content/uploads/2026/12/bakermayfield-150x150.jpg)](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
+[![Image 44: Mayfield](https://www.lineups.com/wp-content/uploads/2026/12/bakermayfield-150x150.jpg)](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
 
 [](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
 #### [](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)[Baker Mayfield Criticizes Tampa Turf After Loss to Panthers](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
 
-[![Image 32: Antonio Williams](https://www.lineups.com/wp-content/uploads/2026/12/antoniowilliams-150x150.jpg)](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
+[![Image 45: Antonio Williams](https://www.lineups.com/wp-content/uploads/2026/12/antoniowilliams-150x150.jpg)](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
 
 [](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
 #### [](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)[Antonio Williams Needs Knee Surgery; Commanders Won’t Rush Brandon Aiyuk](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
 
-[![Image 33: Vidal](https://www.lineups.com/wp-content/uploads/2026/12/vidal-lac-150x150.jpg)](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
+[![Image 46: Vidal](https://www.lineups.com/wp-content/uploads/2026/12/vidal-lac-150x150.jpg)](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
 
 [](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
 #### [](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)[Chargers RB Kimani Vidal Out at Least Two Weeks With MCL Sprain](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
 
-[![Image 34: NBA best bets](https://www.lineups.com/wp-content/uploads/2024/12/120324-nba-jarrett-allen-300x167.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
+[![Image 47: NBA best bets](https://www.lineups.com/wp-content/uploads/2024/12/120324-nba-jarrett-allen-300x167.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
 
 [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
 #### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)[NBA First Basket Picks Today (12/1/26): Jarrett Allen +550](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
 
-[![Image 35: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-150x150.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
+[![Image 48: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-150x150.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 
 [](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 #### [](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)[Avalanche-Bruins NHL Picks, Predictions & Odds for Tuesday, December 1, 2026](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
@@ -1054,7 +1086,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 36: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 37: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 49: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 50: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -1069,7 +1101,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 38: Mayfield](https://www.lineups.com/wp-content/uploads/2026/12/bakermayfield-390x230.jpg)](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
+[![Image 51: Mayfield](https://www.lineups.com/wp-content/uploads/2026/12/bakermayfield-390x230.jpg)](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1079,7 +1111,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Lineups Newsroom](https://www.lineups.com/author/lineups-staff/)December 01, 2026
 
-[![Image 39: Antonio Williams](https://www.lineups.com/wp-content/uploads/2026/12/antoniowilliams-390x230.jpg)](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
+[![Image 52: Antonio Williams](https://www.lineups.com/wp-content/uploads/2026/12/antoniowilliams-390x230.jpg)](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1089,7 +1121,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Lineups Newsroom](https://www.lineups.com/author/lineups-staff/)December 01, 2026
 
-[![Image 40: Vidal](https://www.lineups.com/wp-content/uploads/2026/12/vidal-lac-390x230.jpg)](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
+[![Image 53: Vidal](https://www.lineups.com/wp-content/uploads/2026/12/vidal-lac-390x230.jpg)](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1099,7 +1131,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Lineups Newsroom](https://www.lineups.com/author/lineups-staff/)December 01, 2026
 
-[![Image 41: NBA best bets](https://www.lineups.com/wp-content/uploads/2024/12/120324-nba-jarrett-allen.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
+[![Image 54: NBA best bets](https://www.lineups.com/wp-content/uploads/2024/12/120324-nba-jarrett-allen.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1109,7 +1141,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 01, 2026
 
-[![Image 42: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-390x230.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
+[![Image 55: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-390x230.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1119,7 +1151,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 01, 2026
 
-[![Image 43: Brady Tkachuk](https://www.lineups.com/wp-content/uploads/2026/12/Brady-Tkachuk-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
+[![Image 56: Brady Tkachuk](https://www.lineups.com/wp-content/uploads/2026/12/Brady-Tkachuk-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2188,6 +2220,14 @@ Let’s dive into three player props that catch our eye for Saturday’s action.
 
 ### **Wendell Carter Jr. (Magic vs. Wizards) Over Rebounds**
 
+[](https://www.lineups.com/)
+
+![Image 31](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10213.png)Wendell Carter Jr.
+
+[![Image 32: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/104945/underdog_sc)[To Win Defensive Player of the Year](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/104945/underdog_sc)[3¢](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/104945/underdog_sc)
+
+[![Image 33](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/wendell_carter_jr./player_104945 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 Carter has always been an above-average rebounder, and thanks in no small part to playing a significant chunk of this season to date without Paolo Banchero (ankle), the big man’s 8.8 boards per game are his highest since the 2021-22 season. Carter has picked it up on the offensive glass in particular, where his 2.6 offensive rebounds per contest qualify as his highest figure since the 2019-20 campaign.
 
 Carter has recorded at least eight rebounds in 12 of 17 games so far, and he’s finished right on the hook with seven boards on three of the four occasions he’s failed to get there. Carter pulled down nine boards the last time he saw the Wizards as well, and Washington checks in allowing the fourth-most rebounds per game to centers (16.0). Additionally, Carter is averaging 10.0 rebounds per 36 minutes with Banchero off the floor, and the 31.8% offensive rebounding rate the Wizards concede at home dovetails well with Carter’s aforementioned success on that end of the floor.
@@ -2195,6 +2235,18 @@ Carter has recorded at least eight rebounds in 12 of 17 games so far, and he’s
 **Original Line Publish:** 7.5
 
 ### **Amen Thompson (Rockets vs. 76ers) Over Points + Rebounds**
+
+[](https://www.lineups.com/)
+
+![Image 34](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10200.png)Amen Thompson
+
+[![Image 35: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661982/kalshi_sc)[O/U Points Scored (vs. TOR)](https://lineups.go.metabet.io/bet/nba_game_player_points/661982/kalshi_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661982/kalshi_sc)
+
+[![Image 36: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661982/kalshi_sc)[O/U Total Rebounds (vs. TOR)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661982/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661982/kalshi_sc)
+
+[![Image 37: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661982/kalshi_sc)[O/U Total Assists (vs. TOR)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661982/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/661982/kalshi_sc)
+
+[![Image 38](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/amen_thompson/player_188709 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Thompson is putting together a third consecutive productive season, averaging 16.4 points, 7.1 rebounds and 3.3 assists per contest while shooting a career-high 56.3% overall, including a career-best 35.3% from three-point range. The 2023 fourth overall pick has been cooking during the latter portion of November as well, averaging 27.4 points + rebounds across 30.0 minutes per contest over the last five games, a stretch where he’s shot a blistering 68.3% while going 4-for-6 from behind the arc.
 
@@ -2230,27 +2282,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 31: Mayfield](https://www.lineups.com/wp-content/uploads/2026/12/bakermayfield-150x150.jpg)](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
+[![Image 39: Mayfield](https://www.lineups.com/wp-content/uploads/2026/12/bakermayfield-150x150.jpg)](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
 
 [](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
 #### [](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)[Baker Mayfield Criticizes Tampa Turf After Loss to Panthers](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
 
-[![Image 32: Antonio Williams](https://www.lineups.com/wp-content/uploads/2026/12/antoniowilliams-150x150.jpg)](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
+[![Image 40: Antonio Williams](https://www.lineups.com/wp-content/uploads/2026/12/antoniowilliams-150x150.jpg)](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
 
 [](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
 #### [](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)[Antonio Williams Needs Knee Surgery; Commanders Won’t Rush Brandon Aiyuk](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
 
-[![Image 33: Vidal](https://www.lineups.com/wp-content/uploads/2026/12/vidal-lac-150x150.jpg)](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
+[![Image 41: Vidal](https://www.lineups.com/wp-content/uploads/2026/12/vidal-lac-150x150.jpg)](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
 
 [](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
 #### [](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)[Chargers RB Kimani Vidal Out at Least Two Weeks With MCL Sprain](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
 
-[![Image 34: NBA best bets](https://www.lineups.com/wp-content/uploads/2024/12/120324-nba-jarrett-allen-300x167.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
+[![Image 42: NBA best bets](https://www.lineups.com/wp-content/uploads/2024/12/120324-nba-jarrett-allen-300x167.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
 
 [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
 #### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)[NBA First Basket Picks Today (12/1/26): Jarrett Allen +550](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
 
-[![Image 35: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-150x150.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
+[![Image 43: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-150x150.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 
 [](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 #### [](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)[Avalanche-Bruins NHL Picks, Predictions & Odds for Tuesday, December 1, 2026](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
@@ -2261,7 +2313,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 36: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 37: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 44: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 45: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -2276,7 +2328,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 38: Mayfield](https://www.lineups.com/wp-content/uploads/2026/12/bakermayfield-390x230.jpg)](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
+[![Image 46: Mayfield](https://www.lineups.com/wp-content/uploads/2026/12/bakermayfield-390x230.jpg)](https://www.lineups.com/articles/baker-mayfield-criticizes-tampa-turf-after-loss-to-panthers/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2286,7 +2338,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Lineups Newsroom](https://www.lineups.com/author/lineups-staff/)December 01, 2026
 
-[![Image 39: Antonio Williams](https://www.lineups.com/wp-content/uploads/2026/12/antoniowilliams-390x230.jpg)](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
+[![Image 47: Antonio Williams](https://www.lineups.com/wp-content/uploads/2026/12/antoniowilliams-390x230.jpg)](https://www.lineups.com/articles/antonio-williams-needs-knee-surgery-commanders-won-t-rush-brandon-aiyuk/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2296,7 +2348,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Lineups Newsroom](https://www.lineups.com/author/lineups-staff/)December 01, 2026
 
-[![Image 40: Vidal](https://www.lineups.com/wp-content/uploads/2026/12/vidal-lac-390x230.jpg)](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
+[![Image 48: Vidal](https://www.lineups.com/wp-content/uploads/2026/12/vidal-lac-390x230.jpg)](https://www.lineups.com/articles/chargers-rb-kimani-vidal-out-at-least-two-weeks-with-mcl-sprain/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2306,7 +2358,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Lineups Newsroom](https://www.lineups.com/author/lineups-staff/)December 01, 2026
 
-[![Image 41: NBA best bets](https://www.lineups.com/wp-content/uploads/2024/12/120324-nba-jarrett-allen.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
+[![Image 49: NBA best bets](https://www.lineups.com/wp-content/uploads/2024/12/120324-nba-jarrett-allen.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-1-26-jarrett-allen-550/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2316,7 +2368,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 01, 2026
 
-[![Image 42: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-390x230.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
+[![Image 50: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-390x230.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2326,7 +2378,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 01, 2026
 
-[![Image 43: Brady Tkachuk](https://www.lineups.com/wp-content/uploads/2026/12/Brady-Tkachuk-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
+[![Image 51: Brady Tkachuk](https://www.lineups.com/wp-content/uploads/2026/12/Brady-Tkachuk-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2770,6 +2822,18 @@ Let’s dive into three player props that catch our eye for Wednesday’s action
 
 ### **Tyrese Maxey (76ers vs. Heat) Over Points + Rebounds + Assists**
 
+[](https://www.lineups.com/)
+
+![Image 31](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10214.png)Tyrese Maxey
+
+[![Image 32: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661979/polymarket_sc)[O/U Points Scored (vs. MEM)](https://lineups.go.metabet.io/bet/nba_game_player_points/661979/polymarket_sc)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661979/polymarket_sc)
+
+[![Image 33: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661979/kalshi_sc)[O/U Total Rebounds (vs. MEM)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661979/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661979/kalshi_sc)
+
+[![Image 34: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661979/polymarket_sc)[O/U Total Assists (vs. MEM)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661979/polymarket_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/661979/polymarket_sc)
+
+[![Image 35](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/tyrese_maxey/player_134068 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 We’ll jump on the first game of the day, a late-afternoon clash between the Heat and 76ers in Philadelphia. Maxey checks into the favorable matchup averaging exactly 34.5 points + rebounds + assists per game on the season, while also shooting 40.0% from three-point range at home. The dynamic veteran is still sporting a formidable 25.8% usage rate despite having gained a pair of highly prominent teammates in Jaylen Brown and LeBron James this past offseason, and Wednesday, he should be in line for more opportunity considering Joel Embiid is doubtful due to an illness.
 
 Maxey sports a 29.3% usage rate – the second highest on the Sixers behind Jaylen Brown – with Embiid off the floor this season, and he’s also averaging 35.4 points + rebounds + assists per 36 minutes in that scenario. Miami has also been a boon for point-guard production all season, allowing an NBA-high 33.6 offensive efficiency rating to the position, along with 48.8% shooting, including 42.9% from three-point range. The Heat is also conceding the fourth-most points + rebounds + assists per game (201.3), furthering Maxey’s prospects in a game where Philly has a robust 120.25-point implied team total.
@@ -2778,6 +2842,16 @@ Maxey sports a 29.3% usage rate – the second highest on the Sixers behind Jayl
 
 ### **Coby White (Hornets vs. Bulls) Over Points + Rebounds + Assists**
 
+[](https://www.lineups.com/)
+
+![Image 36](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10190.png)Coby White
+
+[![Image 37: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/132775/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/132775/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/132775/kalshi_sc)
+
+[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132775/kalshi_sc)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132775/kalshi_sc)[10¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132775/kalshi_sc)
+
+[![Image 39](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/coby_white/player_132775 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 White has been progressively ramping up since making his season debut Nov. 2, boosting his both his production and minutes over time. He’s close to hitting on all cylinders nine games in, as he just played a season-high 28 minutes on Sunday against the Grizzlies and tied a season best with 21 points in that span. White is averaging a solid 18.6 points, 3.8 assists and 2.6 rebounds across 24 minutes over his last five games, a span where he’s encouragingly putting up 18.8 field-goal + free-throw attempts per contest.
 
 White now gets a pre-Thanksgiving crack at his old Bulls squad, a team that’s been highly targetable with Overs all season. Chicago is ranked No. 28 in offensive efficiency rating allowed to point guards (31.6), also surrendering 47.2% shooting, including 41.6% from behind the arc. The Bulls are also averaging an NBA-high 107.7 possessions per game while allowing an Eastern Conference-high 212.2 points + rebounds + assists per road contest, all numbers that further boost White’s prospects.
@@ -2785,6 +2859,18 @@ White now gets a pre-Thanksgiving crack at his old Bulls squad, a team that’s 
 **Original Line Publish**: 23.5
 
 ### **Ty Jerome (Grizzlies vs. Clippers) Over Points + Rebounds + Assists**
+
+[](https://www.lineups.com/)
+
+![Image 40](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10206.png)Ty Jerome
+
+[![Image 41: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661979/kalshi_sc)[O/U Points Scored (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_points/661979/kalshi_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661979/kalshi_sc)
+
+[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661979/kalshi_sc)[O/U Total Rebounds (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661979/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661979/kalshi_sc)
+
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661979/kalshi_sc)[O/U Total Assists (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661979/kalshi_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/661979/kalshi_sc)
+
+[![Image 44](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/ty_jerome/player_132853 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Jerome is authoring a career-best season, averaging a stellar 25.1 points, 5.2 assists and 3.5 rebounds per contest while shooting an impressive 47.9% overall. The breakout veteran already has six tallies of 27 points or better, seven four-rebound-plus efforts and nine games with five assists or more. He’s been far and away at his best at home, where he’s put up 39.0 points + rebounds + assists across 31.6 minutes per game, a sample where he’s also shot a blistering 57.6%, including 39.5% from behind the arc.
 
@@ -2820,27 +2906,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 31: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-150x150.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
+[![Image 45: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-150x150.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 
 [](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 #### [](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)[Avalanche-Bruins NHL Picks, Predictions & Odds for Tuesday, December 1, 2026](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 
-[![Image 32: Brady Tkachuk](https://www.lineups.com/wp-content/uploads/2026/12/Brady-Tkachuk-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
+[![Image 46: Brady Tkachuk](https://www.lineups.com/wp-content/uploads/2026/12/Brady-Tkachuk-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
 
 [](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
 #### [](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)[NHL Goal Picks Today: Brady Tkachuk, Victor Arvidsson & Evan Bouchard Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
 
-[![Image 33: Ayo Dosunmu](https://www.lineups.com/wp-content/uploads/2026/11/Ayo-Dosunmu-150x150.jpg)](https://www.lineups.com/articles/timberwolves-trail-blazers-nba-picks-predictions-odds-for-tuesday-december-1-2026/)
+[![Image 47: Ayo Dosunmu](https://www.lineups.com/wp-content/uploads/2026/11/Ayo-Dosunmu-150x150.jpg)](https://www.lineups.com/articles/timberwolves-trail-blazers-nba-picks-predictions-odds-for-tuesday-december-1-2026/)
 
 [](https://www.lineups.com/articles/timberwolves-trail-blazers-nba-picks-predictions-odds-for-tuesday-december-1-2026/)
 #### [](https://www.lineups.com/articles/timberwolves-trail-blazers-nba-picks-predictions-odds-for-tuesday-december-1-2026/)[Timberwolves-Trail Blazers NBA Picks, Predictions & Odds for Tuesday, December 1, 2026](https://www.lineups.com/articles/timberwolves-trail-blazers-nba-picks-predictions-odds-for-tuesday-december-1-2026/)
 
-[![Image 34: Jalen Brunson](https://www.lineups.com/wp-content/uploads/2026/12/Jalen-Brunson-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-nickeil-alexander-walker-jalen-brunson-and-ja-morant-best-bets/)
+[![Image 48: Jalen Brunson](https://www.lineups.com/wp-content/uploads/2026/12/Jalen-Brunson-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-nickeil-alexander-walker-jalen-brunson-and-ja-morant-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-nickeil-alexander-walker-jalen-brunson-and-ja-morant-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-nickeil-alexander-walker-jalen-brunson-and-ja-morant-best-bets/)[NBA Player Props Today: Nickeil Alexander-Walker, Jalen Brunson and Ja Morant Best Bets](https://www.lineups.com/articles/nba-player-props-today-nickeil-alexander-walker-jalen-brunson-and-ja-morant-best-bets/)
 
-[![Image 35: Patrick Ngongba II](https://www.lineups.com/wp-content/uploads/2026/11/Patrick-Ngongba-II-150x150.jpg)](https://www.lineups.com/articles/duke-florida-picks-predictions-odds-college-basketball/)
+[![Image 49: Patrick Ngongba II](https://www.lineups.com/wp-content/uploads/2026/11/Patrick-Ngongba-II-150x150.jpg)](https://www.lineups.com/articles/duke-florida-picks-predictions-odds-college-basketball/)
 
 [](https://www.lineups.com/articles/duke-florida-picks-predictions-odds-college-basketball/)
 #### [](https://www.lineups.com/articles/duke-florida-picks-predictions-odds-college-basketball/)[Duke-Florida Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/duke-florida-picks-predictions-odds-college-basketball/)
@@ -2851,7 +2937,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 36: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 37: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 50: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 51: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -2866,7 +2952,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 38: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-390x230.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
+[![Image 52: Brock Nelson](https://www.lineups.com/wp-content/uploads/2026/11/Brock-Nelson-390x230.jpg)](https://www.lineups.com/articles/avalanche-bruins-nhl-picks-predictions-odds-for-tuesday-december-1-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2876,7 +2962,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 01, 2026
 
-[![Image 39: Brady Tkachuk](https://www.lineups.com/wp-content/uploads/2026/12/Brady-Tkachuk-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
+[![Image 53: Brady Tkachuk](https://www.lineups.com/wp-content/uploads/2026/12/Brady-Tkachuk-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brady-tkachuk-victor-arvidsson-evan-bouchard-best-bets/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2886,7 +2972,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 01, 2026
 
-[![Image 40: Ayo Dosunmu](https://www.lineups.com/wp-content/uploads/2026/11/Ayo-Dosunmu-390x230.jpg)](https://www.lineups.com/articles/timberwolves-trail-blazers-nba-picks-predictions-odds-for-tuesday-december-1-2026/)
+[![Image 54: Ayo Dosunmu](https://www.lineups.com/wp-content/uploads/2026/11/Ayo-Dosunmu-390x230.jpg)](https://www.lineups.com/articles/timberwolves-trail-blazers-nba-picks-predictions-odds-for-tuesday-december-1-2026/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2896,7 +2982,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 01, 2026
 
-[![Image 41: Jalen Brunson](https://www.lineups.com/wp-content/uploads/2026/12/Jalen-Brunson-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-nickeil-alexander-walker-jalen-brunson-and-ja-morant-best-bets/)
+[![Image 55: Jalen Brunson](https://www.lineups.com/wp-content/uploads/2026/12/Jalen-Brunson-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-nickeil-alexander-walker-jalen-brunson-and-ja-morant-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2906,7 +2992,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 01, 2026
 
-[![Image 42: Patrick Ngongba II](https://www.lineups.com/wp-content/uploads/2026/11/Patrick-Ngongba-II-390x230.jpg)](https://www.lineups.com/articles/duke-florida-picks-predictions-odds-college-basketball/)
+[![Image 56: Patrick Ngongba II](https://www.lineups.com/wp-content/uploads/2026/11/Patrick-Ngongba-II-390x230.jpg)](https://www.lineups.com/articles/duke-florida-picks-predictions-odds-college-basketball/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2916,7 +3002,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)November 30, 2026
 
-[![Image 43: Ilias Kamardine](https://www.lineups.com/wp-content/uploads/2026/11/Ilias-Kamardine-390x230.jpg)](https://www.lineups.com/articles/ole-miss-virginia-tech-picks-predictions-odds-college-basketball/)
+[![Image 57: Ilias Kamardine](https://www.lineups.com/wp-content/uploads/2026/11/Ilias-Kamardine-390x230.jpg)](https://www.lineups.com/articles/ole-miss-virginia-tech-picks-predictions-odds-college-basketball/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
