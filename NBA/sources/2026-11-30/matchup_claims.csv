@@ -1,0 +1,15 @@
+team,stat,claim,source
+BKN,points,worst defense in the league / 30th in defense,FantasyAlarm+Stokastic
+BKN,points,allows a lot of points everywhere,FantasyAlarm
+OKC,threes,allows the most threes per game in the league,FantasyAlarm
+CHA,rebounds,Hornets rebound the ball / limit threes,ActionNetwork Buckets
+WAS,rebounds,19th in rebounding / not a good rebounding team,FantasyAlarm
+WAS,points,allows a boatload of points in the paint,FantasyAlarm
+DEN,points,allows a boatload of points in the paint / not good defensively,FantasyAlarm+SportsLine
+MIL,threes,allows the second most threes per game,FantasyAlarm
+MIL,points,defense is terrible,Stokastic
+NOP,points,27th in defensive efficiency and 2nd in pace,SportsLine
+NOP,rebounds,gives up a ton of rebounds per game,CallingOurShot
+SAS,threes,gives up 4th fewest corner threes,CallingOurShot
+HOU,rebounds,number one in rebounding percentage,SportsLine
+HOU,points,number one in offensive rating,LockedOn
