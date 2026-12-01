@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-tuesday-dec-1-149549 | fetched: 2026-12-01 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-tuesday-dec-1-149549 | fetched: 2026-12-01 18:49 ET -->
 
 # Best NBA Bets Today: Player Props and Picks for Tuesday, Dec. 1
 Get the best NBA bets today, with expert player prop picks on PRA and rebounds, plus odds from top sportsbooks and betting apps for Tuesday's Dec. 1 NBA slate.
@@ -29,17 +29,17 @@ Josh Giddey Over 27.5 Pts+Reb+Ast-111
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
 [Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.50](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:31 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:46 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456) over 12.5 rebounds (-110) vs. Atlanta Hawks
 DraftKings, 4:06 PM ET
 Alex Barutha: Antetokounmpo averaged 13.4 rebounds in November, and he already had 18 rebounds against this Hawks team. Atlanta is giving up 45.5 rebounds per game -- the 7th-most in the NBA. In addition to allowing 18 boards to Antetokounmpo, the Hawks have allowed six other performances of at least 12 rebounds.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | ATL @ MIA
-Giannis Antetokounmpo Over 12.5 Rebounds-109
+Giannis Antetokounmpo Over 12.5 Rebounds-113
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.59](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.42](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:31 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:46 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)
@@ -121,19 +121,19 @@ Indiana Pacers
 Absent from injury report
 NBA
 Denver Nuggets
-  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[James Harden](https://www.rotowire.com/basketball/player/james-harden-3018)
-Out with illness
+  * ![Milwaukee Bucks](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Jaime Jaquez](https://www.rotowire.com/basketball/player/jaime-jaquez-5960)
+Questionable for Wednesday
 NBA
-Cleveland Cavaliers
+Milwaukee Bucks
   * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)
-Not listed on injury report
+[Stephon Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250)
+Sitting versus Toronto
 NBA
 San Antonio Spurs
   * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)
-Off injury report for Wednesday
+[Julian Champagnie](https://www.rotowire.com/basketball/player/julian-champagnie-5728)
+Questionable for Wednesday
 NBA
 San Antonio Spurs
 
@@ -182,16 +182,16 @@ Detroit Red Wings
 Slated to miss Wednesday's tilt
 NHL
 Tampa Bay Lightning
+  * ![Vancouver Canucks](https://assets.rotowire.com/images/teamlogo/hockey/100VAN.png?v=5)
+[Zeev Buium](https://www.rotowire.com/hockey/player/zeev-buium-7136)
+Won't play Tuesday
+NHL
+Vancouver Canucks
   * ![Florida Panthers](https://assets.rotowire.com/images/teamlogo/hockey/100FLA.png?v=5)
 [Jacob Markstrom](https://www.rotowire.com/hockey/player/jacob-markstrom-3008)
 Facing Isles on Tuesday
 NHL
 Florida Panthers
-  * ![Minnesota Wild](https://assets.rotowire.com/images/teamlogo/hockey/100MIN.png?v=5)
-[Jesper Wallstedt](https://www.rotowire.com/hockey/player/jesper-wallstedt-6464)
-Tending twine Tuesday
-NHL
-Minnesota Wild
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-01 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-01 18:49 ET -->
 
 # NBA DFS Picks Today
 December 1, 2026
@@ -23,37 +23,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Tuesday, December 1 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (ATL @ MIA) Chicago Bulls (NYK @ CHI) Cleveland Cavaliers (IND @ CLE) Golden State Warriors (UTA @ GSW) Houston Rockets (TOR @ HOU) Indiana Pacers (IND @ CLE) Los Angeles Clippers (LAC @ PHX) Memphis Grizzlies (MEM @ PHI) Miami Heat (ATL @ MIA) Minnesota Timberwolves (MIN @ POR) New York Knicks (NYK @ CHI) Philadelphia 76ers (MEM @ PHI) Phoenix Suns (LAC @ PHX) Portland Trail Blazers (MIN @ POR) Toronto Raptors (TOR @ HOU) Utah Jazz (UTA @ GSW)
+Philadelphia 76ersMEM @ PHI - 7:00 PM ET
+**[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)** _G_ 6:42 PM ET
+#### Headed to bench
+Caldwell-Pope will come off the bench in Tuesday's game against the Grizzlies, Kris Rhim of ESPN reports.
+Analysis
+LeBron James (back) is back and starting after sitting out Saturday's 131-93 loss to the Rockets, so Caldwell-Pope will return to a reserve role. As a member of the second unit this season, the veteran is averaging 5.4 points and 1.3 triples per game.
+Indiana PacersIND @ CLE - 7:00 PM ET
+**[Kelly Oubre](https://www.rotowire.com/basketball/player/kelly-oubre-3721)** _F_ 6:39 PM ET
+#### Moving to bench
+Oubre is not starting Tuesday's game against Cleveland, per Tony East of Forbes.com.
+Analysis
+Tyrese Haliburton (hamstring) is making his long-awaited return to the court Tuesday, sending Oubre to the second unit. Oubre has averaged 8.3 points, 1.8 rebounds and 1.5 assists in 19.4 minutes per game over four appearances off the bench this season.
+Cleveland CavaliersIND @ CLE - 7:00 PM ET
+**[Sam Merrill](https://www.rotowire.com/basketball/player/sam-merrill-5254)** _G_ 6:35 PM ET
+#### Starting sans Harden
+Merrill will start Tuesday's game against Indiana, per Serena Winters of FanDuel Sports Network Ohio.
+Analysis
+Merrill is moving back into the starting five after coming off the bench Sunday. He should be in line for a larger workload in Cleveland's backcourt due to James Harden's absence with an illnes.
+Memphis GrizzliesMEM @ PHI - 7:00 PM ET
+**[Lawson Lovering](https://www.rotowire.com/basketball/player/lawson-lovering-6744)** _C_ 6:35 PM ET
+#### Headed to bench
+Lovering will come off the bench in Tuesday's tilt with the 76ers.
+Analysis
+Isaiah Stewart will replace Lovering in the first unit for Tuesday's game. As a reserve this season, Lovering is averaging 1.3 rebounds in 7.6 minutes per game.
 Memphis GrizzliesMEM @ PHI - 7:00 PM ET
 **[Isaiah Stewart](https://www.rotowire.com/basketball/player/isaiah-stewart-5137)** _C_ 6:26 PM ET
 #### Available Tuesday
 Stewart (hip) is available for Tuesday's game at Philadelphia.
 Analysis
 After being listed as questionable entering the day, Stewart has been cleared to play through his hip issue. His availability gives Memphis another frontcourt option Tuesday, with Stewart in line for a significant role in the absence of Zach Edey (ankle).
-Chicago BullsNYK @ CHI - 8:00 PM ET
-**[Leonard Miller](https://www.rotowire.com/basketball/player/leonard-miller-5804)** _F_ OUT6:18 PM ET
-#### Ruled out Tuesday
-Miller (hamstring) is out for Tuesday's game against the Knicks.
-Analysis
-With Miller unavailable Tuesday, Chicago will be without a depth forward who had previously been listed as questionable for the contest. His absence is unlikely to have a major impact on the Bulls' rotation, though.
-Cleveland CavaliersIND @ CLE - 7:00 PM ET
-**[James Harden](https://www.rotowire.com/basketball/player/james-harden-3018)** _G_ OUT _Top_ 6:12 PM ET
-#### Out with illness
-Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.
-Analysis
-With Harden sidelined after entering the game as questionable, Cleveland will be without one of its primary shot creators against Indiana. His absence should leave more ballhandling duties and minutes available for Tyrese Proctor on Tuesday.
-Philadelphia 76ersMEM @ PHI - 7:00 PM ET
-**[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)** _C_ 6:10 PM ET
-#### Available Tuesday
-Barlow (back) is available for Tuesday's game against the Grizzlies, Kris Rhim of ESPN reports.
-Analysis
-After being listed as probable on the injury report Monday, Barlow has officially been cleared to play through his back issue. His availability gives Philadelphia added frontcourt depth Tuesday after he missed one game with a back issue.
-Indiana PacersIND @ CLE - 7:00 PM ET
-**[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)** _G_ _Top_ 6:08 PM ET
-#### Officially available
-Haliburton (hamstring) will play in Tuesday's game against the Cavaliers.
-Analysis
-Haliburton was officially listed as probable, but his status was never in doubt after it was reported Monday that he'd play Tuesday. The star floor general is likely to face a minutes restriction in his return to action.
-Show 5 more (18 remaining)
+Show 5 more (22 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,9 +63,9 @@ DraftKings FanDuel
 Dec 2 - Main Slate - 9 games - 7:00 PM (lineups pending) Main Slate - 6 games - 7:00 PM Main Slate - 2 games - 10:00 PM Dec 2 - Main Slate - 2 games - 9:00 PM (lineups pending) Dec 2 - Main Slate - 6 games - 8:00 PM (lineups pending) Main Slate - 2 games - 8:00 PM Dec 2 - Showdown - MIN @ LAC - 11:30 PM (lineups pending) Dec 2 - Showdown - MIN @ POR - 12:00 AM (lineups pending) Showdown - ATL @ MIA - 7:30 PM Dec 2 - Showdown - CHA @ BOS - 7:30 PM (lineups pending) Dec 2 - Showdown - DEN @ PHI - 7:00 PM (lineups pending) Showdown - LAC @ PHX - 9:00 PM Showdown - MEM @ PHI - 7:00 PM Dec 2 - Showdown - MIN @ LAC - 10:30 PM (lineups pending) Showdown - MIN @ POR - 11:00 PM Main Slate - 6 games - 7:00 PM Dec 2 - Main Slate - 9 games - 7:00 PM (lineups pending) All games (6) IND @ CLE - 7:00 PM ET MEM @ PHI - 7:00 PM ET ATL @ MIA - 7:30 PM ET NYK @ CHI - 8:00 PM ET TOR @ HOU - 8:30 PM ET LAC @ PHX - 9:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **IND @ CLE**
-O/U 235.57:00 PM ET
-PacersExpectedAway
-_Implied_**117.0** _Spread_**+1.5**  
+O/U 234.57:00 PM ET
+PacersConfirmedAway
+_Implied_**116.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Ivica Zubac  | $6,200  | 33.8  |  
@@ -73,8 +73,8 @@ _Implied_**117.0** _Spread_**+1.5**
 | PG  | Tyrese Haliburton  | $8,300  | 32.6  |  
 | SF  | Aaron Nesmith  | $5,000  | 23.9  |  
 | SG  | Andrew Nembhard  | $6,700  | 31.6  |  
-CavaliersExpectedHome
-_Implied_**118.5** _Spread_**-1.5**  
+CavaliersConfirmedHome
+_Implied_**118.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jarrett Allen  | $6,700  | 37.6  |  
@@ -84,7 +84,7 @@ _Implied_**118.5** _Spread_**-1.5**
 | SG  | Sam Merrill  | $3,800  | 18.3  |  
 **MEM @ PHI**
 O/U 225.57:00 PM ET
-GrizzliesExpectedAway
+GrizzliesConfirmedAway
 _Implied_**111.0** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -93,14 +93,14 @@ _Implied_**111.0** _Spread_**+3.5**
 | PG  | Ty Jerome  | $8,000  | 35.7  |  
 | SF  | Jaylen Wells  | $4,200  | 20.7  |  
 | SG  | Cedric Coward  | $7,200  | 36.3  |  
-76ersExpectedHome
+76ersConfirmedHome
 _Implied_**114.5** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,700  | 42.1  |  
-| PF  | LeBron James  | $8,400  | 39.3  |  
+| PF  | Dominick Barlow  | $3,700  | 15.9  |  
 | PG  | Tyrese Maxey  | $9,100  | 40.2  |  
-| SF  | Kentavious Caldwell-Pope  | $4,200  | 15.2  |  
+| SF  | LeBron James  | $8,400  | 39.3  |  
 | SG  | VJ Edgecombe  | $6,900  | 31.3  |  
 **ATL @ MIA**
 O/U 235.57:30 PM ET

@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-01 18:34 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-01 18:49 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Nickeil Alexander-Walker](https://images.fantasypros.com/images/players/nba/4492/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)
+G - ATL
+[» Rankings](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/nickeil-alexander-walker.php)  
+[» More News](https://www.fantasypros.com/nba/news/nickeil-alexander-walker.php)
+[Nickeil Alexander-Walker (illness) available Tuesday ](https://www.fantasypros.com/nba/news/623957/nickeil-alexander-walker-illness-available-tuesday.php)  
+
+Tue, Dec 1st 6:37pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Nickeil Alexander-Walker is available for Tuesday’s game against the Heat. 
+**_Fantasy Impact:_** Alexander-Walker is available despite being a late addition to the injury report. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Pelle Larsson](https://images.fantasypros.com/images/players/nba/6182/headshot/100x100.png)](https://www.fantasypros.com/nba/players/pelle-larsson.php)
+G - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/pelle-larsson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/pelle-larsson.php)  
+[» More News](https://www.fantasypros.com/nba/news/pelle-larsson.php)
+[Pelle Larsson (hip) available Tuesday ](https://www.fantasypros.com/nba/news/623956/pelle-larsson-hip-available-tuesday.php)  
+
+Tue, Dec 1st 6:32pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Pelle Larsson is available for Tuesday’s game against the Hawks. 
+**_Fantasy Impact:_** Larsson is good to go after being listed as questionable. He will remain in his usual role for Miami. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![James Harden](https://images.fantasypros.com/images/players/nba/2332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/james-harden.php)
 G - CLE
 [» Rankings](https://www.fantasypros.com/nba/players/james-harden.php)  
@@ -231,20 +259,6 @@ Josh Hart (calf) has been ruled out for Tuesday’s contest between the New York
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Nickeil Alexander-Walker](https://images.fantasypros.com/images/players/nba/4492/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)
-G - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/nickeil-alexander-walker.php)  
-[» More News](https://www.fantasypros.com/nba/news/nickeil-alexander-walker.php)
-[Nickeil Alexander-Walker (illness) now questionable Tuesday ](https://www.fantasypros.com/nba/news/623904/nickeil-alexander-walker-illness-now-questionable-tuesday.php)  
-
-Tue, Dec 1st 1:13pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Nickeil Alexander-Walker is listed as questionable for Tuesday’s game against the Heat. 
-**_Fantasy Impact:_** Alexander-Walker is a late addition to the injury report due to an illness. He will need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
 [![Josh Giddey](https://images.fantasypros.com/images/players/nba/5360/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-giddey.php)
 G - CHI
 [» Rankings](https://www.fantasypros.com/nba/players/josh-giddey.php)  
@@ -271,20 +285,6 @@ By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Svi Mykhailiuk has been ruled out for Tuesday’s game against the Warriors.
 **_Fantasy Impact:_** Mykhailiuk will miss a second straight game with a strained left calf. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jabari Smith Jr.](https://images.fantasypros.com/images/players/nba/5482/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jabari-smith.php)
-F - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/jabari-smith.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jabari-smith.php)  
-[» More News](https://www.fantasypros.com/nba/news/jabari-smith.php)
-[Jabari Smith Jr. records double-double Monday ](https://www.fantasypros.com/nba/news/623831/jabari-smith-jr-records-double-double-monday.php)  
-
-Tue, Dec 1st 3:01am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jabari Smith Jr. scored 18 points (6-10 FG, 2-5 3PT, 4-4 FT) to go along with 11 rebounds, two assists and one steal in the Rockets 110-105 win over the Lakers. 
-**_Fantasy Impact:_** Smith was efficient from the field as a shooter to go along with a double-double. He has remained a steady producer for fantasy managers. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
