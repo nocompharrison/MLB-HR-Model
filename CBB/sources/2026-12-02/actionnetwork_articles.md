@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-02 11:20 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-02 17:03 ET -->
 
 
 ---
@@ -130,34 +130,34 @@ NCAAB
 [SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
 Action Network Staff
 Dec 1, 2026 EST
-[![UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/rjac.jpg)](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-NCAAB
-[UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-Colby Marchio
-Dec 1, 2026 EST
 [![Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
-4 hours ago
+10 hours ago
 [![Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/chance.jpg)](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
-4 hours ago
+9 hours ago
 [![Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mav.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
-3 hours ago
-[![Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+9 hours ago
+[![Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
-[Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+[Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
-2 hours ago
+46 mins ago
+[![Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mari.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+Charlie Disturco
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5f4927df-c420-4679-9fbe-796f3e12ae80&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f9a11b0f-3595-4187-af36-781fdb6e3289&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-2&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5f4927df-c420-4679-9fbe-796f3e12ae80&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f9a11b0f-3595-4187-af36-781fdb6e3289&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-2&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=40d13a0b-6009-4de8-b403-f6ae7c54882f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f9a11b0f-3595-4187-af36-781fdb6e3289&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-2&tw_engaged_ms=7284&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=40d13a0b-6009-4de8-b403-f6ae7c54882f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f9a11b0f-3595-4187-af36-781fdb6e3289&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-2&tw_engaged_ms=7284&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2ddd8708-7978-4a99-a68a-99b6048f9250&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=30bd7918-25ae-49fd-a365-1fe119bbbb5a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2ddd8708-7978-4a99-a68a-99b6048f9250&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=30bd7918-25ae-49fd-a365-1fe119bbbb5a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5ec93f8f-4e36-47f9-a4dd-3117d96f8e4e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=30bd7918-25ae-49fd-a365-1fe119bbbb5a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-2&tw_engaged_ms=7704&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5ec93f8f-4e36-47f9-a4dd-3117d96f8e4e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=30bd7918-25ae-49fd-a365-1fe119bbbb5a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-2&tw_engaged_ms=7704&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -292,174 +292,35 @@ Georgia Tech vs. Mississippi State
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 2](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-2)
 Carter Elliott
-3 hours ago
-[![UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/rjac.jpg)](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-NCAAB
-[UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-Colby Marchio
-Dec 1, 2026 EST
+9 hours ago
 [![Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
-4 hours ago
+10 hours ago
 [![Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/chance.jpg)](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
-4 hours ago
+9 hours ago
 [![Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mav.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
-3 hours ago
-[![Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+9 hours ago
+[![Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
-[Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+[Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
-2 hours ago
+46 mins ago
+[![Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mari.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+Charlie Disturco
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=133ef690-265b-4281-96cd-4ba2f545a811&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=87e6a89b-127a-4c0d-a5f7-7b50a3ab56dc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=133ef690-265b-4281-96cd-4ba2f545a811&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=87e6a89b-127a-4c0d-a5f7-7b50a3ab56dc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=7bcb4459-ff09-4a63-83f1-6a2d0f07b3fc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=87e6a89b-127a-4c0d-a5f7-7b50a3ab56dc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2&tw_engaged_ms=7415&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=7bcb4459-ff09-4a63-83f1-6a2d0f07b3fc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=87e6a89b-127a-4c0d-a5f7-7b50a3ab56dc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2&tw_engaged_ms=7415&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
-Betting Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 01, 2026, 11:06 PM EST
-Updated:
-Dec 01, 2026, 11:06 PM EST
-Credit:
-Mar 17, 2026; Dayton, OH, USA; UMBC Retrievers forward Riley Jacobs (23) reacts in the first half against the Howard Bison during a first four game of the men’s 2026 NCAA Tournament at University of Dayton Arena. Mandatory Credit: Rick Osentoski-Imagn Images
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [UMBC](https://www.actionnetwork.com/ncaab/odds/umbc-retrievers) Retrievers take on the [Army](https://www.actionnetwork.com/ncaab/odds/army-black-knights) Black Knights in West Point, NY. Tip-off is set for 11 a.m. ET on ESPN+.
-Army is favored by -4.5 points on the spread with a moneyline of -175. The total is set at 145.5 points.
-Here’s my **UMBC vs. Army prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 2, 2026.
-* * *
-## UMBC vs Army Prediction
-**Pick:[ UMBC +4.5 (Play to +2.5)](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3281248092&context=action-articles&sport=basketball)**
-My**UMBC vs Army best bet** is on the Retrievers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## UMBC vs Army Odds
-[![UMBC Logo](https://static.sprtactn.co/teamlogos/ncaab/100/umbc.png)](https://www.actionnetwork.com/ncaab/odds/umbc-retrievers)
-Wednesday, Dec 2
-11 a.m. ET
-ESPN+
-[![Army Logo](https://static.sprtactn.co/teamlogos/ncaab/100/arm.png)](https://www.actionnetwork.com/ncaab/odds/army-black-knights)  
-| UMBC Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +4.5 -113  |  145.5 -106o / -115u  | +145  |  
-| Army Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -4.5 -107  |  145.5 -106o / -115u  | -175  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **UMBC vs Army spread:** UMBC +4.5 (-113), Army -4.5 (-107)
-  * **UMBC vs Army over/under:** 145.5 (-106o / -115u)
-  * **UMBC vs Army moneyline:** UMBC +145, Army -175
-
-
-* * *
-## UMBC vs Army College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/umbc.png)
-### UMBC Basketball
-Talk about a team that has been through it during the first month of the season. Bottom-40 UMBC has faced four top-100 opponents, which has made up most of its schedule when you exclude the non-Division I teams.
-Outside of those four losses, the Retrievers are 4-2. (Trying to find the positives, UMBC die-hards!)
-The team's best win came against [Iona](https://www.actionnetwork.com/ncaab/odds/iona-gaels) on Nov. 16, when UMBC took down the Gaels 75-67 as a short home underdog.
-After getting its rear end spanked by some of the nation's best teams, UMBC has some bright spots that are difficult to see through advanced analytics.
-However, the Retrievers should be in a very good spot in this matchup against an Army team that's close to them in talent.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/arm.png)
-### Army Basketball
-Army nearly returned its entire starting rotation from a season ago, bringing back four starters and a few reserves.
-That familiarity is tempting when looking to back the Black Knights in this matchup.
-However, with Army's schedule peppered with bottom feeders, this team hasn't really been battle-tested.
-The Black Knights have a few defensive bright spots that could keep them alive in this game, but will the far more battle-tested UMBC team be able to keep this early-morning matchup interesting, or will Army's familiarity dominate?
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/umbc.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/arm.png)
-## UMBC vs. Army Pick, Betting Analysis
-A team that has been tested as many times as the Retrievers should be able to find a way to keep it close against an opponent they're similarly ranked with.
-Three of the Retrievers' last four games have been against top-100 programs. Overall this season, they've faced four top-100 teams: [George Mason](https://www.actionnetwork.com/ncaab/odds/george-mason-patriots), [Ohio State](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes), [Iowa](https://www.actionnetwork.com/ncaab/odds/iowa-hawkeyes) and [George Washington](https://www.actionnetwork.com/ncaab/odds/george-washington-colonials).
-Now, the Retrievers go from playing two straight top-75 teams to facing a bottom-30 Army team.
-UMBC hasn't been the sexiest team in the country, as it has continuously been demolished by some of the nation's best.
-However, its defense has been its saving grace, currently ranking 239th overall. The Retrievers excel at keeping their hands to themselves (25th in free-throw rate defense), guarding the perimeter and forcing turnovers.
-The Retrievers should be prepared enough to take on a team ranked just 11 spots below them, even on the road.
-**Pick:[ UMBC +4.5 (Play to +2.5)](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3281248092&context=action-articles&sport=basketball)**
-* * *
-### How To Watch UMBC vs Army
-Location:
-Christl Arena in West Point, NY
-Date:
-Wed, Dec 2
-Tipoff Time:
-11:00 AM EST
-TV/Streaming:
-ESPN+
-UMBC vs Army is scheduled for 11:00 AM EST live from Christl Arena on Wednesday. The game will be broadcast on ESPN+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fumbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)[](https://twitter.com/intent/tweet?text=UMBC%20vs%20Army%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%202&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fumbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fumbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Colby Marchio • Betting Analyst
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-UMBC vs Army Prediction
-Right Arrow
-UMBC vs Army Odds
-Right Arrow
-UMBC vs Army College Basketball Preview
-Right Arrow
-UMBC Basketball
-Right Arrow
-Army Basketball
-Right Arrow
-UMBC vs. Army Pick, Betting Analysis
-Right Arrow
-How To Watch UMBC vs Army
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 2](https://images.actionnetwork.com/blog/2026/12/Danny-s.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-2)
-NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 2](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-2)
-Carter Elliott
-3 hours ago
-[![SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Kyle-smith-stanford.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
-NCAAB
-[SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
-Action Network Staff
-Dec 1, 2026 EST
-[![Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
-NCAAB
-[Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
-Carter Elliott
-4 hours ago
-[![Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/chance.jpg)](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
-NCAAB
-[Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
-Colby Marchio
-4 hours ago
-[![Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mav.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
-NCAAB
-[Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
-Colby Marchio
-3 hours ago
-[![Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
-NCAAB
-[Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
-Carter Elliott
-2 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6791bdce-f270-4926-84b2-950180ee06b7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4c68aa03-c505-45e0-9385-c40c024b4b3e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fumbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6791bdce-f270-4926-84b2-950180ee06b7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4c68aa03-c505-45e0-9385-c40c024b4b3e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fumbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6e625a47-6585-4d55-bdb6-5655798413e6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4c68aa03-c505-45e0-9385-c40c024b4b3e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fumbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7499&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6e625a47-6585-4d55-bdb6-5655798413e6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4c68aa03-c505-45e0-9385-c40c024b4b3e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fumbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7499&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=38680b4c-fac6-4b02-99b9-cef25b21817c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2bb6abeb-4b11-4f38-b9ad-487d9e83b85c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=38680b4c-fac6-4b02-99b9-cef25b21817c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2bb6abeb-4b11-4f38-b9ad-487d9e83b85c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=107d6b12-64d3-4870-9d22-dc1944786c13&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2bb6abeb-4b11-4f38-b9ad-487d9e83b85c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2&tw_engaged_ms=7677&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=107d6b12-64d3-4870-9d22-dc1944786c13&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2bb6abeb-4b11-4f38-b9ad-487d9e83b85c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2&tw_engaged_ms=7677&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -530,7 +391,7 @@ Today
 /
 6:30 PM on BTN
 •
-3.0k bets
+7.3k bets
 MSU -8.5
 -105 (1u)
 Copy Bet
@@ -543,7 +404,7 @@ Today
 /
 9:00 PM on Peacock/NBCSN
 •
-2.0k bets
+4.8k bets
 CAL +1.5
 -114 (1u)
 Copy Bet
@@ -601,35 +462,35 @@ How To Watch Minnesota vs Michigan St
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 2](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-2)
 Carter Elliott
-3 hours ago
+9 hours ago
 [![SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Kyle-smith-stanford.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
 NCAAB
 [SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
 Action Network Staff
 Dec 1, 2026 EST
-[![UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/rjac.jpg)](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-NCAAB
-[UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-Colby Marchio
-Dec 1, 2026 EST
 [![Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/chance.jpg)](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
-4 hours ago
+9 hours ago
 [![Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mav.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
-3 hours ago
-[![Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+9 hours ago
+[![Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
-[Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+[Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
-2 hours ago
+46 mins ago
+[![Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mari.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+Charlie Disturco
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=e91fb356-1277-4a70-88ac-16364179919a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d38dcee0-12df-4fde-8365-3f8a2fe75265&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fminnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=e91fb356-1277-4a70-88ac-16364179919a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d38dcee0-12df-4fde-8365-3f8a2fe75265&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fminnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e68fa12e-d421-44ab-a45f-2f8be7a413ba&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d38dcee0-12df-4fde-8365-3f8a2fe75265&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fminnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7462&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e68fa12e-d421-44ab-a45f-2f8be7a413ba&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d38dcee0-12df-4fde-8365-3f8a2fe75265&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fminnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7462&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=cead7041-2eaa-48b4-891c-6f05dfe74d8b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a78d3480-9cfd-47f5-ab72-57a3fd9cf6bc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fminnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=cead7041-2eaa-48b4-891c-6f05dfe74d8b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a78d3480-9cfd-47f5-ab72-57a3fd9cf6bc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fminnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=7e1937bf-f4c5-4561-8a94-3603549c782a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a78d3480-9cfd-47f5-ab72-57a3fd9cf6bc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fminnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7660&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=7e1937bf-f4c5-4561-8a94-3603549c782a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a78d3480-9cfd-47f5-ab72-57a3fd9cf6bc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fminnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7660&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -741,35 +602,35 @@ How To Watch Kentucky vs Virginia
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 2](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-2)
 Carter Elliott
-3 hours ago
+9 hours ago
 [![SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Kyle-smith-stanford.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
 NCAAB
 [SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
 Action Network Staff
 Dec 1, 2026 EST
-[![UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/rjac.jpg)](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-NCAAB
-[UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
-Colby Marchio
-Dec 1, 2026 EST
 [![Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
-4 hours ago
+10 hours ago
 [![Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mav.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
-3 hours ago
-[![Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+9 hours ago
+[![Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
-[Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+[Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
-2 hours ago
+46 mins ago
+[![Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mari.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+Charlie Disturco
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1f5b488a-9c80-4ad5-b6e3-8ce1a30752a0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2ea2f5ea-538e-4ee8-9400-01805a8371aa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1f5b488a-9c80-4ad5-b6e3-8ce1a30752a0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2ea2f5ea-538e-4ee8-9400-01805a8371aa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=376fb217-bded-4c55-88b7-f13cdac96014&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2ea2f5ea-538e-4ee8-9400-01805a8371aa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7434&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=376fb217-bded-4c55-88b7-f13cdac96014&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2ea2f5ea-538e-4ee8-9400-01805a8371aa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7434&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f9a4d62f-854d-481b-8982-708a50abd476&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=eb2d9e0e-d0c4-4e1c-a6d4-972bdd921088&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f9a4d62f-854d-481b-8982-708a50abd476&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=eb2d9e0e-d0c4-4e1c-a6d4-972bdd921088&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b8f3fb71-4322-4fb3-8af5-acd331a5a0fe&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=eb2d9e0e-d0c4-4e1c-a6d4-972bdd921088&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7703&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b8f3fb71-4322-4fb3-8af5-acd331a5a0fe&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=eb2d9e0e-d0c4-4e1c-a6d4-972bdd921088&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7703&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -879,33 +740,205 @@ How To Watch Vanderbilt vs Notre Dame
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 2](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-2)
 Carter Elliott
-3 hours ago
+9 hours ago
 [![SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Kyle-smith-stanford.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
 NCAAB
 [SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
 Action Network Staff
 Dec 1, 2026 EST
-[![UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/rjac.jpg)](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
+[![Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
-[UMBC vs Army Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/umbc-retrievers-vs-army-black-knights-prediction-pick-odds-college-basketball-wednesday-december-2)
+[Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
+Carter Elliott
+10 hours ago
+[![Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/chance.jpg)](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
+9 hours ago
+[![Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+Carter Elliott
+46 mins ago
+[![Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mari.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+Charlie Disturco
+7 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=3ce87e6b-23fb-43aa-923a-37644e1f55cb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1123585a-f081-4726-b136-ded201016315&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=3ce87e6b-23fb-43aa-923a-37644e1f55cb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1123585a-f081-4726-b136-ded201016315&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f9182ba5-fb83-4422-81e9-3a5265695998&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1123585a-f081-4726-b136-ded201016315&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7697&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f9182ba5-fb83-4422-81e9-3a5265695998&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1123585a-f081-4726-b136-ded201016315&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7697&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 02, 2026, 04:17 PM EST
+Updated:
+Dec 02, 2026, 04:17 PM EST
+Credit:
+Dylan Widger-Imagn Images. Pictured: Nebraska Cornhuskers forward Pryce Sandfort
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The Ohio State Buckeyes take on the Nebraska Cornhuskers in Lincoln, NE. Tip-off is set for 8:30 p.m. ET on BTN.
+Nebraska is favored by 7.5 points on the spread with a moneyline of -345. The total is set at 151.5 points.
+Here’s my **Ohio State vs. Nebraska prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 2, 2026.
+* * *
+## Ohio State vs Nebraska Prediction
+**Pick:[ Nebraska -8.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3281117679&context=playbook-slack-quickslip&sport=basketball)**
+My**Ohio State vs Nebraska best bet** is on the Cornhuskers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Ohio State vs Nebraska Odds, Spread
+[![Ohio State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/osu.png)](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes)
+Wednesday, Dec 2
+8:30 p.m. ET
+BTN
+[![Nebraska Logo](https://static.sprtactn.co/teamlogos/ncaab/100/neb.png)](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers)  
+| Ohio State Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +7.5 -108  |  151.5 -110o / -110u  | +275  |  
+| Nebraska Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -7.5 -112  |  151.5 -110o / -110u  | -345  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Ohio State vs Nebraska spread:** Ohio State +7.5 (-108), Nebraska -8.5 (-112)
+  * **Ohio State vs Nebraska over/under:** 151.5 (-110o / -110u)
+  * **Ohio State vs Nebraska moneyline:** Ohio State +275, Nebraska -345
+
+
+* * *
+## Ohio State vs Nebraska College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/osu.png)
+### Ohio State Basketball
+The [Buckeyes](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes) have had an up-and-down season thus far. They are 5-3 but have yet to beat an opponent inside the top 140 on KenPom.
+They have had some close calls — taking a sizable lead against [BYU](https://www.actionnetwork.com/ncaab/odds/byu-cougars) to start the season and putting [Vanderbilt](https://www.actionnetwork.com/ncaab/odds/vanderbilt-commodores) on the ropes before falling late at home — but they're still searching for their first major victory.
+Ohio State has fallen all the way down to 43rd on KenPom after starting the preseason ranked 18th.
+This game will be an uphill battle against a Nebraska team ranked 10th on KenPom and currently undefeated. The Huskers are also 42-8 in their last 50 home games, and Pinnacle Bank Arena is one of the more underrated home environments in the Big Ten.
+The Buckeyes are led by [John Mobley Jr.](https://www.actionnetwork.com/ncaab/players/john-mobley-282472-g), who is averaging just under 18 points a night and just under five assists a game, both team highs for the Buckeyes.
+In the frontcourt, [A'mare Bynum](https://www.actionnetwork.com/ncaab/players/amare-bynum-319921-f) is in the midst of a breakout sophomore season. The versatile forward is averaging 14 points and six rebounds per game.
+The Buckeyes will have to avoid turnovers, and shot selection will be key against an extremely sound and well-coached Nebraska team.
+![Carter Elliott](https://s3.amazonaws.com/tan-user-assets/profile_images/283091/1667833672810-f3a0aca05ead11ed9b2e8ff20452d41a.jpg)
+[Carter Elliott](https://www.actionnetwork.com/picks/profile/CarterElliott)
+Last 30d: 6-12-0 (-6.7u)
+Follow
+![MINN](https://static.sprtactn.co/teamlogos/ncaab/100/min.png)
+![MSU](https://static.sprtactn.co/teamlogos/ncaab/100/msud.png)
+Minnesota @ Michigan St Picks
+Today
+/
+6:30 PM on BTN
+•
+7.3k bets
+MSU -8.5
+-105 (1u)
+Copy Bet
+Minnesota’s offensive profile isn't typically suited for pulling off a victory inside the Breslin Center. The Golden Gophers rely heavily on 3-point shooting as their main offensive weapon, making them somewhat one-dimensional, and they suffer from a high turnover rate. One-dimensional offensive teams struggle with Michigan State's defense-first approach. Expect the Spartans to secure stops comfortably in the half-court and push the pace in transition.
+More
+![CAL](https://static.sprtactn.co/teamlogos/ncaab/100/cald.png)
+![UTAH](https://assets.actionnetwork.com/955951_utah.png)
+California @ Utah Picks
+Today
+/
+9:00 PM on Peacock/NBCSN
+•
+4.8k bets
+CAL +1.5
+-114 (1u)
+Copy Bet
+I think the wrong team is favored in this game. KenPom has this projected as a three-point Cal victory, and the Bears are almost 60 spots better than Utah on the advanced metrics service. Utah has been extremely underwhelming this season. The Utes are 3-3 overall while Cal is 7-2 and just had a really good win versus Minnesota. Minnesota just beat Utah by double digits last week. Utah is abysmal offensively right now and against a top-100 defense in Cal, I don’t see how the Utes score enough points to win this game. It could be ugly, but I will take the better team on the road in an arena that lacks true juice.
+More
+See All
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/neb.png)
+### Nebraska Basketball
+[Nebraska](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers) is quietly putting together an exceptional campaign so far. Undefeated on the season, the Cornhuskers have climbed to No. 10 nationally in the KenPom rankings.
+Under head coach Fred Hoiberg, Nebraska is powered by All-American candidate [Pryce Sandfort](https://www.actionnetwork.com/ncaab/players/pryce-sandfort-256180-f) and features a balanced squad that ranks 12th nationally in defensive efficiency and 22nd in offensive efficiency.
+While the Huskers already boast three victories against top-100 KenPom opponents, this upcoming matchup with Ohio State will mark their toughest test to date.
+Sandfort anchors the Huskers' attack, picking up right where he left off last season. The standout star is averaging 20 points per game while delivering remarkable efficiency: 52% on 2-pointers, 41% from beyond the arc and 95% at the free-throw line.
+As one of the nation's elite sharpshooters, Sandfort combines ideal size and mobility to create and hit shots anywhere on the floor, even in tight spaces.
+Complementing him on the wing is sophomore [Braden Frager](https://www.actionnetwork.com/ncaab/players/braden-frager-282452-f), the reigning Big Ten Sixth Man of the Year, who has seamlessly transitioned into the starting lineup to contribute 16 points and six rebounds per contest.
+To fill the void left by All-Big Ten big man Rienk Mast, Nebraska turned to the transfer portal for 6-foot-11 center Damon Wilkinson, who is providing 13 points and five rebounds in just 20 minutes of action per game.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/osu.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/neb.png)
+## Ohio State vs. Nebraska Pick, Betting Analysis
+Given the tough environment at Pinnacle Bank Arena and Nebraska's strong defense, it's hard to envision the Buckeyes taking care of the basketball and generating enough offense to pull off the victory.
+Meanwhile, the Huskers are well-positioned to capitalize on an Ohio State defense that — outside of staying disciplined with fouls and cleaning up the defensive glass — offers minimal resistance.
+Expect Nebraska to continue its momentum, securing both the win and the cover.
+**Pick:[ Nebraska -8.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3281117679&context=playbook-slack-quickslip&sport=basketball)**
+* * *
+### How To Watch Ohio State vs Nebraska
+Location:
+Pinnacle Bank Arena in Lincoln, NE
+Date:
+Wed, Dec 2
+Tipoff Time:
+8:30 PM EST
+TV/Streaming:
+BTN
+Ohio State vs Nebraska is scheduled for 8:30 PM EST live from Pinnacle Bank Arena on Wednesday. The game will be broadcast on BTN.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)[](https://twitter.com/intent/tweet?text=Ohio%20State%20vs%20Nebraska%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Carter Elliott • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Ohio State vs Nebraska Prediction
+Right Arrow
+Ohio State vs Nebraska Odds, Spread
+Right Arrow
+Ohio State vs Nebraska College Basketball Preview
+Right Arrow
+Ohio State Basketball
+Right Arrow
+Nebraska Basketball
+Right Arrow
+Ohio State vs. Nebraska Pick, Betting Analysis
+Right Arrow
+How To Watch Ohio State vs Nebraska
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 2](https://images.actionnetwork.com/blog/2026/12/Danny-s.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-2)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 2](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-2)
+Carter Elliott
+9 hours ago
+[![SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Kyle-smith-stanford.png)](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
+NCAAB
+[SEC/ACC Challenge Predictions: Odds and Picks for 5 Games on Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/sec-acc-challenge-predictions-odds-picks-5-games-wednesday-december-2)
+Action Network Staff
 Dec 1, 2026 EST
 [![Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Minnesota vs Michigan State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
-4 hours ago
+10 hours ago
 [![Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/chance.jpg)](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Kentucky vs Virginia Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/kentucky-wildcats-vs-virginia-cavaliers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Colby Marchio
-4 hours ago
-[![Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+9 hours ago
+[![Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mav.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
-[Ohio State vs Nebraska Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
-Carter Elliott
-2 hours ago
+[Vanderbilt vs Notre Dame Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2)
+Colby Marchio
+9 hours ago
+[![Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://images.actionnetwork.com/blog/2026/12/mari.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Alabama vs Miami Prediction, Pick, College Basketball Odds for Wednesday, Dec. 2](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-miami-hurricanes-prediction-pick-odds-college-basketball-wednesday-december-2)
+Charlie Disturco
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b3909635-b044-4894-94ea-84eca6782085&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=da9f0335-5838-4684-831c-ff38fab5347a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b3909635-b044-4894-94ea-84eca6782085&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=da9f0335-5838-4684-831c-ff38fab5347a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c39d4f1d-97d9-4509-83ab-0ba2fa81e229&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=da9f0335-5838-4684-831c-ff38fab5347a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7481&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c39d4f1d-97d9-4509-83ab-0ba2fa81e229&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=da9f0335-5838-4684-831c-ff38fab5347a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7481&tw_iframe_status=0&tw_pid_src=2&tw_session_count=161&tw_session_id=1796227390116-811080549&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a10124cf-bfbe-44b5-8c03-b8ea31234e45&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=edd64b71-9c0f-4e55-b005-753e691fe1be&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a10124cf-bfbe-44b5-8c03-b8ea31234e45&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=edd64b71-9c0f-4e55-b005-753e691fe1be&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=28e6b787-867a-4a31-9eaa-6e1d4a26dd1c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=edd64b71-9c0f-4e55-b005-753e691fe1be&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7722&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=28e6b787-867a-4a31-9eaa-6e1d4a26dd1c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=edd64b71-9c0f-4e55-b005-753e691fe1be&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2&tw_engaged_ms=7722&tw_iframe_status=0&tw_pid_src=2&tw_session_count=163&tw_session_id=1796248873151-267120491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

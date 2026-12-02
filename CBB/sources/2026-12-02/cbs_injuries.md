@@ -1,4 +1,4 @@
-<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-02 11:20 ET -->
+<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-02 17:03 ET -->
 
 Title: COLLEGEBASKETBALL Injury Report and Status 2026-27
 
@@ -550,34 +550,32 @@ Watch Leagues
     *   [![Image 175: logo](https://sports.cbsimg.net/fly/images/league-logos/2227253.svg) Europa League](https://www.cbssports.com/watch/europa-league)
     *   [![Image 176: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg) NCAA Women’s Basketball](https://www.cbssports.com/watch/womens-college-basketball)
     *   [![Image 177: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000002.svg) Conference League](https://www.cbssports.com/watch/europa-conference-league)
-    *   [![Image 178: logo](https://sports.cbsimg.net/fly/images/league-logos/73.svg) WNBA](https://www.cbssports.com/watch/wnba)
-    *   [![Image 179: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000037.svg) Women’s Champions League](https://www.cbssports.com/watch/uefa-womens-champions-league)
+    *   [![Image 178: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000037.svg) Women’s Champions League](https://www.cbssports.com/watch/uefa-womens-champions-league)
+    *   [![Image 179: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000031.svg) English Football League](https://www.cbssports.com/watch/efl)
 
-    *   [![Image 180: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000031.svg) English Football League](https://www.cbssports.com/watch/efl)
-    *   [![Image 181: logo](https://sports.cbsimg.net/fly/images/league-logos/3117101.svg) NWSL](https://www.cbssports.com/watch/nwsl)
-    *   [![Image 182: logo](https://sports.cbsimg.net/fly/images/icon-logos/boxing.svg) Zuffa Boxing](https://www.cbssports.com/watch/boxing)
-    *   [![Image 183: logo](https://sports.cbsimg.net/fly/images/league-logos/64.svg) PGA Tour](https://www.cbssports.com/watch/pga-tour)
-    *   [![Image 184: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000007.svg) BWSL](https://www.cbssports.com/watch/barclays-womens-super-league)
-    *   [![Image 185: logo](https://sports.cbsimg.net/fly/images/league-logos/1236993.svg) Serie A](https://www.cbssports.com/watch/serie-a)
-    *   [![Image 186: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000038.svg) PBR](https://www.cbssports.com/watch/pbr)
-    *   [![Image 187: logo](https://sports.cbsimg.net/fly/images/league-logos/148317.svg) World Rugby](https://www.cbssports.com/watch/world-rugby)
-    *   [![Image 188: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000030.svg) USL](https://www.cbssports.com/watch/usl)
-    *   [![Image 189: logo](https://sports.cbsimg.net/fly/images/league-logos/2227254.svg) SPFL](https://www.cbssports.com/watch/scottish-professional-football-league)
-    *   [![Image 190: logo](https://sports.cbsimg.net/fly/images/league-logos/2227257.svg) Liga MX](https://www.cbssports.com/watch/liga-mx)
-    *   [![Image 191: logo](https://sports.cbsimg.net/fly/images/league-logos/3117157.svg) CONCACAF Champions Cup](https://www.cbssports.com/watch/concacaf-champions-cup)
+    *   [![Image 180: logo](https://sports.cbsimg.net/fly/images/icon-logos/boxing.svg) Zuffa Boxing](https://www.cbssports.com/watch/boxing)
+    *   [![Image 181: logo](https://sports.cbsimg.net/fly/images/league-logos/64.svg) PGA Tour](https://www.cbssports.com/watch/pga-tour)
+    *   [![Image 182: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000007.svg) BWSL](https://www.cbssports.com/watch/barclays-womens-super-league)
+    *   [![Image 183: logo](https://sports.cbsimg.net/fly/images/league-logos/1236993.svg) Serie A](https://www.cbssports.com/watch/serie-a)
+    *   [![Image 184: logo](https://sports.cbsimg.net/fly/images/league-logos/3117106.svg) Coppa Italia](https://www.cbssports.com/watch/coppa-italia)
+    *   [![Image 185: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000038.svg) PBR](https://www.cbssports.com/watch/pbr)
+    *   [![Image 186: logo](https://sports.cbsimg.net/fly/images/league-logos/148317.svg) World Rugby](https://www.cbssports.com/watch/world-rugby)
+    *   [![Image 187: logo](https://sports.cbsimg.net/fly/images/league-logos/2227254.svg) SPFL](https://www.cbssports.com/watch/scottish-professional-football-league)
+    *   [![Image 188: logo](https://sports.cbsimg.net/fly/images/league-logos/2227257.svg) Liga MX](https://www.cbssports.com/watch/liga-mx)
+    *   [![Image 189: logo](https://sports.cbsimg.net/fly/images/league-logos/3117157.svg) CONCACAF Champions Cup](https://www.cbssports.com/watch/concacaf-champions-cup)
     *   [More Soccer](https://www.cbssports.com/watch/soccer)
     *   [CBS Sports Schedule](https://www.cbssports.com/cbssports)
 
 Live Channels
 
-[![Image 192: CBS Sports HQ - 24/7 Sports News](https://sportshub.cbsistatic.com/i/2026/10/22/97c43a92-380f-46b7-9ca8-ce78d46e24ce/hq-thumbnail-1920x1080.jpg?crop=16:9&width=400&format=webp) Live](https://www.cbssports.com/watch/live?ftag=CBS-16-10acb3e)
+[![Image 190: CBS Sports HQ - 24/7 Sports News](https://sportshub.cbsistatic.com/i/2026/10/22/97c43a92-380f-46b7-9ca8-ce78d46e24ce/hq-thumbnail-1920x1080.jpg?crop=16:9&width=400&format=webp) Live](https://www.cbssports.com/watch/live?ftag=CBS-16-10acb3e)
 
 CBS Sports HQ - 24/7 Sports News
 
-    *   [![Image 193: CBS Sports Golazo Network](https://sportshub.cbsistatic.com/i/2024/06/12/84b4f91e-ebbb-4114-9f43-3d8ef3425730/golazonetwork-p-thumbnails-1920x1080.jpg?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/cbs-sports-golazo-network?ftag=CBS-16-10ade3j)
-    *   [![Image 194: CBS Sports Network](https://sportshub.cbsistatic.com/i/2025/06/02/1139fd5f-1623-4ba8-b424-5f59582841d0/cbssn-tile-watchdown-1200x1200.jpg?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/cbs-sports-network)
-    *   [![Image 195: UEFA Channel](https://sportshub.cbsistatic.com/i/2024/10/01/a34cabb0-3243-4618-ab43-95ae98e6dfef/championsleague-p-thumbnails-1920x1080.png?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/uefa-champions-league-channel)
-    *   [![Image 196: NFL Channel](https://sportshub.cbsistatic.com/i/2025/04/22/1d1c7f0b-0c87-4909-99ba-9b00dff2a02b/image-1745356490747.png?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/nfl-channel)
+    *   [![Image 191: CBS Sports Golazo Network](https://sportshub.cbsistatic.com/i/2024/06/12/84b4f91e-ebbb-4114-9f43-3d8ef3425730/golazonetwork-p-thumbnails-1920x1080.jpg?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/cbs-sports-golazo-network?ftag=CBS-16-10ade3j)
+    *   [![Image 192: CBS Sports Network](https://sportshub.cbsistatic.com/i/2025/06/02/1139fd5f-1623-4ba8-b424-5f59582841d0/cbssn-tile-watchdown-1200x1200.jpg?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/cbs-sports-network)
+    *   [![Image 193: UEFA Channel](https://sportshub.cbsistatic.com/i/2024/10/01/a34cabb0-3243-4618-ab43-95ae98e6dfef/championsleague-p-thumbnails-1920x1080.png?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/uefa-champions-league-channel)
+    *   [![Image 194: NFL Channel](https://sportshub.cbsistatic.com/i/2025/04/22/1d1c7f0b-0c87-4909-99ba-9b00dff2a02b/image-1745356490747.png?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/nfl-channel)
 
 *   [Fantasy](https://www.cbssports.com/fantasy/)
 
@@ -608,17 +606,17 @@ Games You May Like
 
 [Play Now](https://www.cbssports.com/fantasy/games/football/)
 
-    *   [![Image 197: Football Pick'em](https://sportshub.cbsistatic.com/i/2024/07/24/18601814-a8fb-4e01-becf-20a84735af93/football-pickem-logo-2.jpg?crop=1:1&width=96&format=webp)](https://picks.cbssports.com/football/lobby)
-    *   [![Image 198: Fantasy Football](https://sportshub.cbsistatic.com/i/2024/08/02/37d45d84-3e6c-4bef-ae3c-e3a7ec249748/ff-logo-200x200-2.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/fantasy/games/football/)
-    *   [![Image 199: UFC Pickem](https://sportshub.cbsistatic.com/i/2026/06/08/e3e73af2-539b-4475-be15-3a182076d813/ufc-challenge-fantasy-navigation-1080x1080.png?crop=1:1&width=96&format=webp)](https://smart.link/hwnw5mkfxelz2)
+    *   [![Image 195: Football Pick'em](https://sportshub.cbsistatic.com/i/2024/07/24/18601814-a8fb-4e01-becf-20a84735af93/football-pickem-logo-2.jpg?crop=1:1&width=96&format=webp)](https://picks.cbssports.com/football/lobby)
+    *   [![Image 196: Fantasy Football](https://sportshub.cbsistatic.com/i/2024/08/02/37d45d84-3e6c-4bef-ae3c-e3a7ec249748/ff-logo-200x200-2.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/fantasy/games/football/)
+    *   [![Image 197: UFC Pickem](https://sportshub.cbsistatic.com/i/2026/06/08/e3e73af2-539b-4475-be15-3a182076d813/ufc-challenge-fantasy-navigation-1080x1080.png?crop=1:1&width=96&format=webp)](https://smart.link/hwnw5mkfxelz2)
 
 Shows & Podcasts
 
 [See All](https://www.cbssports.com/podcasts/)
 
-    *   [![Image 200: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
-    *   [![Image 201: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
-    *   [![Image 202: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
+    *   [![Image 198: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
+    *   [![Image 199: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
+    *   [![Image 200: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
 *   [Betting](https://www.cbssports.com/betting/)
 
@@ -660,28 +658,28 @@ Shows & Podcasts
 
 [See All](https://www.cbssports.com/podcasts/)
 
-    *   [![Image 203: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
-    *   [![Image 204: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
-    *   [![Image 205: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
+    *   [![Image 201: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
+    *   [![Image 202: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
+    *   [![Image 203: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
-[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=106729)
+[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=823129)
 
-[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=106729&login=confirmed)
+[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=823129&login=confirmed)
 
 Fantasy & Games
 
 [See All](https://www.cbssports.com/fantasy/games/my-teams/)
 
-*   [![Image 206: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) # #](https://www.cbssports.com/college-basketball/injuries/#)
+*   [![Image 204: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) # #](https://www.cbssports.com/college-basketball/injuries/#)
 
-[![Image 207: Play Fantasy Games](https://sportshub.cbsistatic.com/i/2024/08/29/3a2964f3-2965-450f-b569-526782d318a8/dynamic-1.png?crop=1:1&width=100&format=webp) Build a franchise, control your destiny, play like the pros Play Now](https://www.cbssports.com/fantasy/games/)
+[![Image 205: Play Fantasy Games](https://sportshub.cbsistatic.com/i/2024/08/29/3a2964f3-2965-450f-b569-526782d318a8/dynamic-1.png?crop=1:1&width=100&format=webp) Build a franchise, control your destiny, play like the pros Play Now](https://www.cbssports.com/fantasy/games/)
 
 Video Settings
 
 *      More live games and exclusives  [Log Out](https://www.cbssports.com/watch/paramount/logout)[Connect](https://www.cbssports.com/watch/paramount/login) 
 *      TV Provider More live games & exclusives  Log Out  Connect   
 
-[![Image 208: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg)](https://www.cbssports.com/college-basketball/)
+[![Image 206: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg)](https://www.cbssports.com/college-basketball/)
 
 *   [News](https://www.cbssports.com/college-basketball/)
 *   [Scores](https://www.cbssports.com/college-basketball/scoreboard/)
@@ -714,5 +712,5 @@ The content on this site is for entertainment purposes only and CBS Sports makes
 
 Images by Getty Images and Imagn
 
-Your Privacy Choices![Image 209](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)![Image 210](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=2&event_id=f516c61c-e266-4a47-bbd3-c5b519cf81d1&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2fa6f61b-dcec-4904-b578-45d65af454c2&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796228273885-338164152&tw_session_start=1&twpid=tw.1796228273885.716599390448482262&txn_id=o0cq4&type=javascript&version=2.4.12)![Image 211](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=2&event_id=f516c61c-e266-4a47-bbd3-c5b519cf81d1&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2fa6f61b-dcec-4904-b578-45d65af454c2&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796228273885-338164152&tw_session_start=1&twpid=tw.1796228273885.716599390448482262&txn_id=o0cq4&type=javascript&version=2.4.12)![Image 212: iiq_pixel](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=270675768&iiqidtype=2&iiqpcid=5caead47-f865-5cac-25b1-a7b77f7afe29&iiqpciddate=1796228277163&tsrnd=181_1796228277171&fbp=572711398&jsver=6.142&cz=0%3A1280%2C1%3A1280%2C2%3A1%2C3%3A1280%2C4%3A1280%2C5%3Aen-US&dw=1280&dh=1280&dpr=1&lan=en-US&testPercentage=-1&testGroup=U&uh=%7B%220%22%3A%22%5C%22Chromium%5C%22%3Bv%3D%5C%22158%5C%22%2C%20%5C%22Not.A%2FBrand%5C%22%3Bv%3D%5C%2224%5C%22%2C%20%5C%22Google%20Chrome%5C%22%3Bv%3D%5C%22158%5C%22%22%2C%221%22%3A%22%3F0%22%2C%222%22%3A%22%5C%22Linux%5C%22%22%2C%223%22%3A%22%5C%22x86%5C%22%22%2C%224%22%3A%22%5C%2264%5C%22%22%2C%227%22%3A%22%3F0%22%2C%228%22%3A%22%5C%22Chromium%5C%22%3Bv%3D%5C%22158.0.8127.88%5C%22%2C%20%5C%22Not.A%2FBrand%5C%22%3Bv%3D%5C%2224.0.0.0%5C%22%2C%20%5C%22Google%20Chrome%5C%22%3Bv%3D%5C%22158.0.8127.88%5C%22%22%7D&vrref=https%3A%2F%2Fwww.cbssports.com&gdpr_consent=undefined&us_privacy=1YNN&gpp=DBABLA~CVQqAAAAAABY.QA&gpc=undefined&gdpr=0)
+Your Privacy Choices![Image 207](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)![Image 208](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=2&event_id=1eaf25e0-7689-4c3a-9cde-79ee1347d31b&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbd45430-e6a6-43a6-a24a-3abd40720e58&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=7&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796248868833-630068477&tw_session_start=1&twpid=tw.1796248868833.33675762236226475&txn_id=o0cq4&type=javascript&version=2.4.12)![Image 209](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=2&event_id=1eaf25e0-7689-4c3a-9cde-79ee1347d31b&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbd45430-e6a6-43a6-a24a-3abd40720e58&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=7&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796248868833-630068477&tw_session_start=1&twpid=tw.1796248868833.33675762236226475&txn_id=o0cq4&type=javascript&version=2.4.12)
 

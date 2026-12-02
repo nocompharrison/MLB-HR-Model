@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-02 11:20 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-02 17:03 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,118 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Kentucky](https://assets.rotowire.com/images/teamlogo/cbasketball/Kentucky.png?v=16)
+[Malachi Moreno](https://www.rotowire.com/cbasketball/player/malachi-moreno-26015)
+Expected to be available Wednesday
+**C** Kentucky
+Concussion
+December 2, 2026
+Moreno (concussion) is expected to be available for Wednesday's game against Virginia, [Jack Pilgrim of Kentucky Sports Radio](https://x.com/JackPilgrimKSR/status/2128241661855539694) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Wei Lin](https://www.rotowire.com/cbasketball/player/wei-lin-26323)
+Sits second straight
+**G** Oregon
+Undisclosed
+December 2, 2026
+Lin (undisclosed) missed his second consecutive game for Oregon in Tuesday's 88-73 loss to UCLA.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Jasper Johnson](https://www.rotowire.com/cbasketball/player/jasper-johnson-26014)
+Surprise scratch Tuesday
+**G** Oregon
+Undisclosed
+December 2, 2026
+Johnson (undisclosed) was an unexpected scratch in Tuesday's 88-73 loss to UCLA.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
+[Chase McCarty](https://www.rotowire.com/cbasketball/player/chase-mccarty-23488)
+Ruled out Wednesday
+**F** Houston
+Knee
+December 2, 2026
+McCarty (knee) is out for Wednesday's game against Central Arkansas, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2128191397920485645) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Arizona](https://assets.rotowire.com/images/teamlogo/cbasketball/Arizona.png?v=16)
+[Caleb Holt](https://www.rotowire.com/cbasketball/player/caleb-holt-28080)
+Dominates on both ends
+**G** Arizona
+December 2, 2026
+Holt provided 31 points (11-15 FG, 2-4 3Pt, 7-8 FT), six rebounds, one assist, one block and eight steals across 28 minutes during Tuesday's 97-63 victory over LSU New Orleans.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Notre Dame](https://assets.rotowire.com/images/teamlogo/cbasketball/Notre-Dame.png?v=16)
+[Braeden Shrewsberry](https://www.rotowire.com/cbasketball/player/braeden-shrewsberry-22275)
+Game-time call for Wednesday
+**G** Notre Dame
+Ankle
+December 2, 2026
+Shrewsberry (ankle) will be a game-time call for Wednesday's game against Vanderbilt, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2128189547821363446) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[London Jemison](https://www.rotowire.com/cbasketball/player/london-jemison-25992)
+Doubtful to play Wednesday
+**F** Alabama
+Hip
+December 2, 2026
+Jemison (hip) is doubtful for Wednesday's game against Miami, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2128188627532263542) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[Tarris Bouie](https://www.rotowire.com/cbasketball/player/tarris-bouie-28312)
+Set to play Wednesday
+**G** Alabama
+December 2, 2026
+Bouie (undisclosed) is available for Wednesday's game against Miami, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2128188627532263542) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[Brandon Garrison](https://www.rotowire.com/cbasketball/player/brandon-garrison-22297)
+Will be available Wednesday
+**F** Alabama
+December 2, 2026
+Garrison (ankle) will be available for Wednesday's game against Miami, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2128188627532263542) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Clemson](https://assets.rotowire.com/images/teamlogo/cbasketball/Clemson.png?v=16)
+[Dillon Hunter](https://www.rotowire.com/cbasketball/player/dillon-hunter-20474)
+Eligibility remains in limbo
+**G** Clemson
+Not Injury Related
+December 2, 2026
+Hunter and the Tigers continue to await a ruling on his eligibility despite his case being heard in mid-November, [John Buhler of Fansided](https://rubbingtherock.com/brad-brownell-has-a-dillon-hunter-contingency-plan-in-motion-with-honor-huff-visiting) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![UNLV](https://assets.rotowire.com/images/teamlogo/cbasketball/UNLV.png?v=16)
+[AJ Storr](https://www.rotowire.com/cbasketball/player/aj-storr-20535)
+Will make season debut Wednesday
+**G** UNLV
+December 2, 2026
+Storr will be available to make his season debut Wednesday against San Francisco, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2128181308052455591) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Colorado](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado.png?v=16)
+[Goc Malual](https://www.rotowire.com/cbasketball/player/goc-malual-27795)
+Returns after two-game absence
+**F** Colorado
+December 2, 2026
+Malual (undisclosed) logged seven points (3-4 FG, 1-2 3Pt, 0-1 FT), five rebounds and an assist across 10 minutes off the bench in Tuesday's win over UTEP.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Memphis](https://assets.rotowire.com/images/teamlogo/cbasketball/Memphis.png?v=16)
+[Luke Almodovar](https://www.rotowire.com/cbasketball/player/luke-almodovar-27369)
+Expected to be available Saturday
+**G** Memphis
+Undisclosed
+December 2, 2026
+Almodovar (undisclosed) won't play Wednesday but is expected to be available Saturday at Baylor, [Jason Munz of The Memphis Commercial Appeal](https://x.com/munzly/status/2128152172462264547) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
 [Cade Tyson](https://www.rotowire.com/cbasketball/player/cade-tyson-20936)
 Will be available Wednesday
@@ -18,9 +130,9 @@ Tyson will be available for Wednesday's game against Michigan State, [Jon Rothst
 [Gavin Doty](https://www.rotowire.com/cbasketball/player/gavin-doty-24619)
 Sits with injury concern
 **G** Syracuse
-Undisclosed
+Knee
 December 2, 2026
-Doty was held out of Tuesday's game against Oklahoma due to an undisclosed injury, according to [The Post-Standard](https://x.com/syrbasketball/status/2128135985875591610).
+Doty (knee) was held out of Tuesday's game against Oklahoma, according to [Nicholas Alumkal of The Daily Orange](https://dailyorange.com/2026/12/syracuse-mens-basketball-oklahoma-observations/).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Clemson](https://assets.rotowire.com/images/teamlogo/cbasketball/Clemson.png?v=16)
@@ -104,111 +216,6 @@ December 2, 2026
 Page closed with 19 points (8-12 FG, 1-4 3Pt, 2-4 FT), three rebounds, two blocks and one steal across 23 minutes during Tuesday's 61-52 victory over Stonehill.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Villanova](https://assets.rotowire.com/images/teamlogo/cbasketball/Villanova.png?v=16)
-[Kwame Evans](https://www.rotowire.com/cbasketball/player/kwame-evans-22357)
-Scores 19 versus Temple
-**F** Villanova
-December 2, 2026
-Evans contributed 19 points (8-11 FG, 1-3 3Pt, 2-2 FT), five rebounds and one block over 30 minutes during Tuesday's 82-76 victory over Temple.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Villanova](https://assets.rotowire.com/images/teamlogo/cbasketball/Villanova.png?v=16)
-[Luigi Suigo](https://www.rotowire.com/cbasketball/player/luigi-suigo-28019)
-Drops 32 versus Temple
-**C** Villanova
-December 2, 2026
-Suigo totaled 32 points (12-14 FG, 2-2 3Pt, 6-8 FT), nine rebounds, one assist and one block across 25 minutes during Tuesday's 82-76 win over Temple.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![St. John's](https://assets.rotowire.com/images/teamlogo/cbasketball/St-John's.png?v=16)
-[Babacar Sane](https://www.rotowire.com/cbasketball/player/babacar-sane-27949)
-Scores 10 in first start
-**F** St. John's
-December 2, 2026
-Sane produced 10 points (4-8 FG, 1-2 3Pt, 1-1 FT), two rebounds and three assists in 17 minutes during Tuesday's 92-57 victory over Columbia.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Georgetown](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgetown.png?v=16)
-[Vyctorius Miller](https://www.rotowire.com/cbasketball/player/vyctorius-miller-23685)
-Ruled out Wednesday
-**G** Georgetown
-Hand
-December 2, 2026
-Miller (right hand) is out for Wednesday's game against UMass Lowell and has yet to play this season, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2128117832844263577) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![St. John's](https://assets.rotowire.com/images/teamlogo/cbasketball/St-John's.png?v=16)
-[Keyshawn Hall](https://www.rotowire.com/cbasketball/player/keyshawn-hall-20466)
-Productive in Tuesday's victory
-**F** St. John's
-December 2, 2026
-Hall closed with 15 points (5-14 FG, 1-5 3Pt, 4-5 FT), nine rebounds, five assists, one block and one steal over 27 minutes during Tuesday's 92-57 win over Columbia.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado State](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado-State.png?v=16)
-[Carey Booth](https://www.rotowire.com/cbasketball/player/carey-booth-22277)
-Goes for 13 points, eight boards
-**F** Colorado State
-December 2, 2026
-Booth supplied 13 points (5-11 FG, 2-6 3Pt, 1-1 FT), eight rebounds, one assist and three blocks over 25 minutes during Tuesday's 95-74 win over UT Arlington.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado State](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado-State.png?v=16)
-[Kyle Jorgensen](https://www.rotowire.com/cbasketball/player/kyle-jorgensen-23725)
-Scores 17, grabs seven boards
-**F** Colorado State
-December 2, 2026
-Jorgensen contributed 17 points (5-6 FG, 3-4 3Pt, 4-4 FT), seven rebounds, a season-high four assists, one block and two steals over 25 minutes during Tuesday's 95-74 win over UT Arlington.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
-[Rueben Chinyelu](https://www.rotowire.com/cbasketball/player/rueben-chinyelu-22388)
-Grabs 15 boards in loss
-**F** Florida
-December 2, 2026
-Chinyelu closed Tuesday's 74-63 loss to Duke with 16 points (7-11 FG, 2-2 FT), 15 rebounds and three assists in 31 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
-[Alex Condon](https://www.rotowire.com/cbasketball/player/alex-condon-22218)
-Gets third double-double
-**F** Florida
-December 2, 2026
-Condon logged 13 points (6-9 FG, 1-1 3Pt, 0-2 FT), 10 rebounds, three assists, one block and two steals across 37 minutes during Tuesday's 74-63 loss to Duke.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
-[Urban Klavzar](https://www.rotowire.com/cbasketball/player/urban-klavzar-23644)
-Tough game from the field
-**G** Florida
-December 2, 2026
-Klavzar accumulated four points (2-10 FG, 0-7 3Pt), one assist and one steal in 31 minutes during Tuesday's 74-63 loss to Duke.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
-[Adam Clark](https://www.rotowire.com/cbasketball/player/adam-clark-25702)
-Leads with 22 points, seven boards
-**G** Mississippi
-December 2, 2026
-Clark produced 22 points (6-9 FG, 10-10 FT), seven rebounds, five assists and two steals across 38 minutes during Tuesday's 72-66 victory over Virginia Tech.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
-[Corey Stephenson](https://www.rotowire.com/cbasketball/player/corey-stephenson-23097)
-Puts up 17 points
-**F** Mississippi
-December 2, 2026
-Stephenson racked up 17 points (7-16 FG, 3-8 3Pt), one rebound and one block over 31 minutes during Tuesday's 72-66 win over Virginia Tech.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
-[Derrion Reid](https://www.rotowire.com/cbasketball/player/derrion-reid-23318)
-Scores 21, grabs nine boards
-**F** Oklahoma
-December 2, 2026
-Reid had a season-high 21 points (6-11 FG, 1-2 3Pt, 8-10 FT), nine rebounds, one assist, one block and two steals in 36 minutes during Tuesday's 66-62 loss to Syracuse.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65999c9e989a9a99989a9e66uokewi0e0y666i6m646e6e66646e6m)
+![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65999c9e989a9a99989a9e66uokewi0e0y666i6m646e6e66646e6m)![](https://kraken.prod.kargo.com/api/v1/event/render?ctx=01a238c6-3a99-7799-b556-85198d2896fa&cts=1796248847598&domain=www.rotowire.com&eventtype=adtag_ready&sender=0&slotId=_jnPL5SpGYL&adTagVersion=10.10.0&adTagStartTime=5182&adTagLoadDuration=93)![](https://kraken.prod.kargo.com/api/v1/event/render?ctx=01a238c6-3a99-7799-b556-85198d2896fa&cts=1796248848935&domain=www.rotowire.com&eventtype=render&sender=0&slotId=_jnPL5SpGYL&adTagVersion=10.10.0&adTagStartTime=5182&adTagLoadDuration=93&execution=core&mediatype=banner&sdk=&container=&pageurl=https%3A%2F%2Fwww.rotowire.com%2Fcbasketball%2Fnews.php&top=1&format=17&rw=300&rh=460&ww=1080&wh=600&sw=1080&sh=600&ratio=1&dur=0)![](https://kraken.prod.kargo.com/api/v1/event/render?ctx=01a238c6-3a99-7799-b556-85198d2896fa&cts=1796248853272&domain=www.rotowire.com&eventtype=creative_ready&sender=0&slotId=_jnPL5SpGYL&adTagVersion=10.10.0&adTagStartTime=5182&adTagLoadDuration=93&creativeReadyDuration=5174&method=celtra)
 
