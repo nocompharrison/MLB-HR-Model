@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-02 | updated 2026-12-02 18:06 ET
+# NBA transcripts | 2026-12-02 | updated 2026-12-02 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 21 files in NBA/transcripts/2026-12-02:
 NBA/transcripts/2026-12-02/5q3_boNidkc_FantasyAces_Best_NBA_Picks_Bets_for_Wednesday_12_02.txt
@@ -28,7 +28,8 @@ UPCOMING ActionNetwork NIoVXF447LQ Top NBA Picks, Player Props & Best Bets for T
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
+UPCOMING WagerTalk 3DSohbvlU-I NBA Picks Today: Thursday Best Bets & Betting Odds | Profit   (not aired yet - scheduled for 12/03/26 1:30PM)
+UPCOMING WagerTalk e_Ct6lLyXVA NBA Picks Today: Thursday Best Bets & Betting Odds | Profit   (not aired yet - scheduled for 12/03/26 1:30PM)
 UPCOMING RotoGrinders rsHUF_9E8vQ NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/3/26  (not aired yet - scheduled for 12/03/26 6:30PM)
 NOCAPS  RotoGrinders u3Pcm-CcZEE NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/2/26  (no captions; Groq: still live - audio not final yet)
 NOCAPS  ShipItNation q4Qeg5CSMPg NBA DFS Picks Today Wednesday 12/2 | NBA DFS Process | Draft  (no captions; Groq: not enough Groq allowance left today (35 min left))
@@ -43,11 +44,11 @@ NONE    channel CallingOurShot: nothing new in the date window (or everything al
 UPCOMING JayMoney BHelcdJYudk Night Time Members Show Thursday Early NBA Bets  (not aired yet - scheduled for 12/03/26 12:10AM)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine WPP8TXa6B-s Thursday Night Football Bets + NBA Picks | Early Edge  (not aired yet - scheduled for 12/03/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NOCAPS  FantasyAlarm uuifL62jLgo NBA DFS Picks Today 12/2 | DraftKings Lineup Strategy & Top   (no captions; Groq skipped this run (not enough Groq allowance left today (35 min left)))
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-02/_QQmbEjj1-c_PickDawgz_NBA_Picks_Predictions_For_Today_Wednesday_12_2_26_FREE_NBA_Best_Bets_a.txt  (2,223 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
