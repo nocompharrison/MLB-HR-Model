@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-02 16:06 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-02 18:05 ET -->
 
 
 ---
@@ -298,7 +298,7 @@ Notifications Your inbox All Notifications
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
-[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)10 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)12 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
 ![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
@@ -374,9 +374,9 @@ Spread
 
  
 
-[-8.5 _(48¢)_ _(DEN)_![Image 40](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/661987/polymarket_sc)
+[-8.5 _(50¢)_ _(DEN)_![Image 40](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)
 
-[+8.5 _(51¢)_ _(DEN)_![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)
+[+8.5 _(50¢)_ _(DEN)_![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)
 
 Money
 
@@ -384,7 +384,7 @@ Line
 
  
 
-[72¢_(DEN)_![Image 42](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)
+[70¢_(DEN)_![Image 42](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)
 
 [29¢_(PHI)_![Image 43](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)
 
@@ -394,7 +394,7 @@ Under
 
  
 
-[> 226.5 _(53¢)_ _(O/U)_![Image 44](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/661987/polymarket_sc)[< 228.5 _(51¢)_ _(O/U)_![Image 45](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)
+[> 228.5 _(48¢)_ _(O/U)_![Image 44](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)[< 228.5 _(51¢)_ _(O/U)_![Image 45](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/661987/kalshi_sc)
 
 [![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=661987 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -947,7 +947,7 @@ Notifications Your inbox All Notifications
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
-[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)10 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)12 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
 ![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
@@ -999,7 +999,7 @@ Let’s dive into three player props that catch our eye for Wednesday’s action
 *   Paul George Over 21.5 Points + Rebounds
 *   Shai Gilgeous-Alexander Over 37.5 Points + Assists
 
-### **Tyrese Maxey (76ers vs. Nuggets) Under Points + Rebounds + Assists**[![Image 37: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)38.5 (55¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/661987/underdog_sc)
+### **Tyrese Maxey (76ers vs. Nuggets) Under Points + Rebounds + Assists**[![Image 37: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)38.5 (56¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/661987/underdog_sc)
 
 [](https://www.lineups.com/)
 
@@ -1027,7 +1027,7 @@ This number seems high even when factoring in Jaylen Brown’s (hamstring) absen
 
 [![Image 45: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661988/kalshi_sc)[O/U Points Scored (vs. CHA)](https://lineups.go.metabet.io/bet/nba_game_player_points/661988/kalshi_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661988/kalshi_sc)
 
-[![Image 46: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661988/underdog_sc)[O/U Total Rebounds (vs. CHA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661988/underdog_sc)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661988/underdog_sc)
+[![Image 46: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661988/kalshi_sc)[O/U Total Rebounds (vs. CHA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661988/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661988/kalshi_sc)
 
 [![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661988/kalshi_sc)[O/U Total Assists (vs. CHA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661988/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/661988/kalshi_sc)
 
@@ -1039,7 +1039,7 @@ George’s production has had its share of fluctuations this season, but he’s 
 
 **Original Line Publish:** 21.5
 
-### **Shai Gilgeous-Alexander (Thunder vs. Nets) Over Points + Assists**[![Image 49: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)36.5 (55¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_assists/661992/underdog_sc)
+### **Shai Gilgeous-Alexander (Thunder vs. Nets) Over Points + Assists**[![Image 49: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)36.5 (56¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_assists/661992/underdog_sc)
 
 [](https://www.lineups.com/)
 
@@ -1580,7 +1580,7 @@ Notifications Your inbox All Notifications
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
-[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)10 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)12 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
 ![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
@@ -1640,7 +1640,7 @@ Let’s dive into three player props that catch our eye for Tuesday’s action. 
 
 [![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661995/kalshi_sc)[O/U Points Scored (vs. IND)](https://lineups.go.metabet.io/bet/nba_game_player_points/661995/kalshi_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661995/kalshi_sc)
 
-[![Image 39: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661995/underdog_sc)[O/U Total Rebounds (vs. IND)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661995/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661995/underdog_sc)
+[![Image 39: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661995/kalshi_sc)[O/U Total Rebounds (vs. IND)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661995/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661995/kalshi_sc)
 
 [![Image 40: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661995/underdog_sc)[O/U Total Assists (vs. IND)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661995/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/661995/underdog_sc)
 
@@ -2213,7 +2213,7 @@ Notifications Your inbox All Notifications
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
-[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)10 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)12 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
 ![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
@@ -2844,7 +2844,7 @@ Notifications Your inbox All Notifications
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
-[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)10 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)12 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
 ![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
