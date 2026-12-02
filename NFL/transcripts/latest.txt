@@ -1,41 +1,56 @@
-# NFL transcripts | week 13 | updated 2026-12-01 20:15 ET
+# NFL transcripts | week 13 | updated 2026-12-02 06:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 4 files in NFL/transcripts/week-13:
+# 17 files in NFL/transcripts/week-13:
+NFL/transcripts/week-13/-91JUPZvxyE_PlayerProfiler_Fantasy_Football_Playoff_Prep_Best_Defenses_QB_Shakeups_Value_Killers.txt
+NFL/transcripts/week-13/-_y3xVUu8bE_ActionNetwork_Top_Week_13_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
+NFL/transcripts/week-13/5jeDe87RL3c_FootballersDFS_Week_13_NFL_Preview_Where_Are_All_the_QBs_Fantasy_Football_DFS_Betting.txt
+NFL/transcripts/week-13/89eylUGLCsM_PlayerProfiler_Week_13_Waiver_Wire_Targets_2026_Top_Fantasy_Football_Pickups.txt
 NFL/transcripts/week-13/8PvN7b9nHLw_BettingPros_NFL_Week_13_Early_Picks_Line_Movement_Predictions_2026.txt
+NFL/transcripts/week-13/BCD9Y9PJBdo_Stokastic_NFL_DFS_First_Look_Week_13_Picks_NFL_DFS_Strategy.txt
 NFL/transcripts/week-13/MGXgIATaPfE_PlayerProfiler_Week_13_TOP_Kickers_Defenses_High_Upside_Streamers.txt
+NFL/transcripts/week-13/UMwvvWaaXmE_DFSArmy_NFL_DFS_Week_13_Fanduel_BobbyWoww_First_Look.txt
+NFL/transcripts/week-13/ZgCy3FI17ng_TheAudible_Who_are_the_must_add_waiver_wire_players_and_who_should_you_drop_The_A.txt
+NFL/transcripts/week-13/bM7na4iN8Zs_SGPN_Thursday_Night_Football_Week_13_Prop_Bets_Best_Bets_Predictions.txt
+NFL/transcripts/week-13/fffoHy2slCc_DFSArmy_NFL_DFS_Week_13_Strategy_for_DraftKings_2026.txt
 NFL/transcripts/week-13/gILTQMn-q4o_SportsLine_NFL_Week_13_Player_Props_and_Bets_to_Make_Now.txt
+NFL/transcripts/week-13/hmfuFKSIkKw_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_13_Predictions_2026.txt
+NFL/transcripts/week-13/lv1tusMyX0k_FantasyAlarm_Week_13_Waiver_Wire_Adds_For_Fantasy_Football.txt
+NFL/transcripts/week-13/oY9J8e5ayNk_Footballers_Week_13_Waivers_Streamers_Witch_Targets_Fantasy_Football_2026_Ep_2025.txt
 NFL/transcripts/week-13/uD-4Dm2NOug_PlayerProfiler_Top_10_Takeaways_heading_into_Fantasy_Football_Week_13.txt
+NFL/transcripts/week-13/uaEIoR8Gfgc_ActionNetwork_NFL_Prediction_Markets_Our_Favorite_Trades_Futures_Right_Now.txt
 
 # this run:
-DEFER   Footballers oY9J8e5ayNk Week 13 Waivers & Streamers + Witch Targets | Fantasy Footba  (YouTube rate limit - stopping transcript pulls this run)
-DEFER   FootballersDFS 5jeDe87RL3c Week 13 NFL Preview + Where Are All the QBs? - Fantasy Footb  (YouTube rate limit hit earlier this run)
+NEW     NFL/transcripts/week-13/oY9J8e5ayNk_Footballers_Week_13_Waivers_Streamers_Witch_Targets_Fantasy_Football_2026_Ep_2025.txt  (9,101 words)
+NEW     NFL/transcripts/week-13/5jeDe87RL3c_FootballersDFS_Week_13_NFL_Preview_Where_Are_All_the_QBs_Fantasy_Football_DFS_Betting.txt  (12,092 words)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
-DEFER   RotoGrinders K7WmrOD4qyw Cowboys vs. Seahawks MNF Showdown! - NFL DFS Picks & Strateg  (YouTube rate limit hit earlier this run)
-DEFER   RotoGrinders uWLbwoGKJEI Texans vs. Steelers SNF Showdown! - NFL DFS Picks & Strategy  (YouTube rate limit hit earlier this run)
-DEFER   RotoGrinders bl5-X_5Bef4 Chiefs vs.Rams TNF Showdown! - NFL DFS Picks & Strategy  (YouTube rate limit hit earlier this run)
+UPCOMING RotoGrinders K7WmrOD4qyw Cowboys vs. Seahawks MNF Showdown! - NFL DFS Picks & Strateg  (not aired yet - scheduled for 12/07/26 7:30PM)
+UPCOMING RotoGrinders uWLbwoGKJEI Texans vs. Steelers SNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/06/26 7:30PM)
+UPCOMING RotoGrinders bl5-X_5Bef4 Chiefs vs.Rams TNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/03/26 7:35PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-DEFER   SGPN bM7na4iN8Zs Thursday Night Football Week 13 Prop Bets, Best Bets & Predi  (YouTube rate limit hit earlier this run)
-NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
-DEFER   ActionNetwork uaEIoR8Gfgc NFL Prediction Markets: Our Favorite Trades & Futures Right   (YouTube rate limit hit earlier this run)
-DEFER   ActionNetwork -_y3xVUu8bE Top Week 13 Waiver Wire Targets! | NFL Fantasy Football RBs,  (YouTube rate limit hit earlier this run)
-DEFER   DFSArmy fffoHy2slCc NFL DFS Week 13 Strategy for DraftKings 2026  (YouTube rate limit hit earlier this run)
+NEW     NFL/transcripts/week-13/bM7na4iN8Zs_SGPN_Thursday_Night_Football_Week_13_Prop_Bets_Best_Bets_Predictions.txt  (9,275 words)
+UPCOMING SGPN icTYIuHqR_M Monday Night Football Prop Bets + NFL Week 13 Recap  (not aired yet - scheduled for 12/06/26 11:30PM)
+UPCOMING SGPNPropcast SykyI_6BQKE NFL Week 13 Thursday Night Football Player Props - 12/2/26  (not aired yet - scheduled for 12/02/26 11:05AM)
+NEW     NFL/transcripts/week-13/uaEIoR8Gfgc_ActionNetwork_NFL_Prediction_Markets_Our_Favorite_Trades_Futures_Right_Now.txt  (11,607 words)
+NEW     NFL/transcripts/week-13/-_y3xVUu8bE_ActionNetwork_Top_Week_13_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt  (9,518 words)
+NEW     NFL/transcripts/week-13/UMwvvWaaXmE_DFSArmy_NFL_DFS_Week_13_Fanduel_BobbyWoww_First_Look.txt  (11,337 words)
+NEW     NFL/transcripts/week-13/fffoHy2slCc_DFSArmy_NFL_DFS_Week_13_Strategy_for_DraftKings_2026.txt  (8,723 words)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-DEFER   TheAudible ZgCy3FI17ng Who are the must-add waiver wire players — and who should yo  (YouTube rate limit hit earlier this run)
-DEFER   PlayerProfiler 89eylUGLCsM Week 13 Waiver Wire Targets (2026) | Top Fantasy Football Pi  (YouTube rate limit hit earlier this run)
-DEFER   PlayerProfiler -91JUPZvxyE Fantasy Football Playoff Prep: Best Defenses, QB Shakeups, &  (YouTube rate limit hit earlier this run)
-DEFER   Stokastic BCD9Y9PJBdo NFL DFS First Look Week 13 Picks | NFL DFS Strategy  (YouTube rate limit hit earlier this run)
-DEFER   Stokastic H1MyRGoTx_k Week 13 NFL DFS: Single Lineup Sim Building | NFL DFS Strate  (YouTube rate limit hit earlier this run)
-DEFER   Stokastic RZgt9l13LVg Chiefs-Rams Showdown Strategy TNF Week 13 DFS Picks | NFL DF  (YouTube rate limit hit earlier this run)
-DEFER   Stokastic jkw5poK602k NFL DFS Showdown Live Before Lock | Chiefs-Rams TNF Week 13   (YouTube rate limit hit earlier this run)
-DEFER   BettingPros hmfuFKSIkKw Early NFL BEST BETS & Survivor Pool Picks: Week 13 Predictio  (YouTube rate limit hit earlier this run)
+NEW     NFL/transcripts/week-13/ZgCy3FI17ng_TheAudible_Who_are_the_must_add_waiver_wire_players_and_who_should_you_drop_The_A.txt  (4,412 words)
+NEW     NFL/transcripts/week-13/89eylUGLCsM_PlayerProfiler_Week_13_Waiver_Wire_Targets_2026_Top_Fantasy_Football_Pickups.txt  (6,150 words)
+NEW     NFL/transcripts/week-13/BCD9Y9PJBdo_Stokastic_NFL_DFS_First_Look_Week_13_Picks_NFL_DFS_Strategy.txt  (13,023 words)
+UPCOMING Stokastic H1MyRGoTx_k Week 13 NFL DFS: Single Lineup Sim Building | NFL DFS Strate  (not aired yet - scheduled for 12/02/26 10:00AM)
+UPCOMING Stokastic RZgt9l13LVg Chiefs-Rams Showdown Strategy TNF Week 13 DFS Picks | NFL DF  (not aired yet - scheduled for 12/03/26 10:00AM)
+UPCOMING Stokastic jkw5poK602k NFL DFS Showdown Live Before Lock | Chiefs-Rams TNF Week 13   (not aired yet - scheduled for 12/03/26 7:15PM)
+NEW     NFL/transcripts/week-13/hmfuFKSIkKw_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_13_Predictions_2026.txt  (4,502 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-DEFER   FantasyAlarm lv1tusMyX0k Week 13 Waiver Wire Adds For Fantasy Football  (YouTube rate limit hit earlier this run)
+NEW     NFL/transcripts/week-13/lv1tusMyX0k_FantasyAlarm_Week_13_Waiver_Wire_Adds_For_Fantasy_Football.txt  (11,044 words)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NOTE    deferred videos are picked up automatically on the next scheduled run
+NEW     NFL/transcripts/week-13/-91JUPZvxyE_PlayerProfiler_Fantasy_Football_Playoff_Prep_Best_Defenses_QB_Shakeups_Value_Killers.txt  (17,168 words, via Groq)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
