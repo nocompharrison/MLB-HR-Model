@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-02 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-02 18:53 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 Best NBA Player Prop Bets for Wednesday, Dec. 2
 ![FanDuel Staff](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg%3Fw%3D42%26h%3D42&w=100&q=100)
 [FanDuel Staff](https://www.fanduel.com/research/author/fanduel-staff)
-7h
+8h
 Link
 ![NBA Props Today: 3 Best NBA Player Prop Bets for Wednesday, Dec. 2](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbbd3bca848899480676c8ef2016e78b2cd3e6688-5013x3341.jpg%3Frect%3D0%2C117%2C4204%2C2080%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -35,7 +35,7 @@ _Nuggets at 76ers — 7:00 PM ET_
 Tyrese Maxey - Points
 Tyrese Maxey Under
 U 27.5
--115
+-120
 Dec 3 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-philadelphia-76ers-36381656)
 Odds/lines subject to change
 [Tyrese Maxey](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-maxey-2885) has seen his scoring volume decline for the [Philadelphia 76ers](https://sportsbook.fanduel.com/teams/nba/philadelphia-76ers/odds) this season, averaging 25.1 points per game in 2026-27 compared to 28.3 a season ago. His field-goal attempts per 36 minutes have dipped from 20.3 to 17.7, and his usage rate sits at 26.6%. 
@@ -57,7 +57,7 @@ _Kings at Suns — 9:00 PM ET_
 Domantas Sabonis - Assists
 Domantas Sabonis Over
 O 4.5
--120
+-118
 Dec 3 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/sacramento-kings-@-phoenix-suns-36381659)
 Odds/lines subject to change
 [Domantas Sabonis](https://sportsbook.fanduel.com/teams/nba/sacramento-kings/roster) has averaged 5.2 assists per game for the [Sacramento Kings](https://sportsbook.fanduel.com/teams/nba/sacramento-kings/odds) this season, recording at least five dimes in 11 of 19 appearances. Through his first 17 games, Sabonis registered a 24.6% assist rate and averaged 5.9 assists per 36 minutes despite a modest 17.3% usage rate. 
@@ -100,7 +100,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Wednesday, Dec. 2](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
-7h
+8h
 Get today's best NBA prop bets for Wednesday, December 2. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
 [NBA](https://www.fanduel.com/research/nba)
@@ -185,7 +185,7 @@ Nets at Thunder — 8:00 p.m. ET
 Spread
 Oklahoma City Thunder
 -11.5
--114
+-118
 Dec 3 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-oklahoma-city-thunder-36381654)
 Odds/lines subject to change
 The [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/odds) have struggled to get stops this season, surrendering 120.1 points per 100 possessions. That defensive inefficiency is compounded by a 17.6% turnover rate, compared to the [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/stats)’s 12.6% clip. Oklahoma City has a positive net rating (+2.4) while Brooklyn sits near the bottom of the league at -8.6. With the Thunder coming off a 116-98 win over Brooklyn on Monday, I’ll back Oklahoma City to cover at home.
@@ -203,7 +203,7 @@ Raptors at Spurs — 8:00 p.m. ET
 Spread
 Toronto Raptors
 +15.5
--118
+-110
 Dec 3 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/toronto-raptors-@-san-antonio-spurs-36385886)
 Odds/lines subject to change
 The [San Antonio Spurs](https://sportsbook.fanduel.com/teams/nba/san-antonio-spurs/odds) have the league’s best net rating (+10.8), but this is a sizable spread against a [Toronto Raptors](https://sportsbook.fanduel.com/teams/nba/toronto-raptors/odds) team whose underlying numbers are better than its record. Toronto has a +2.2 net rating and scores 115.4 points per 100 possessions. The Raptors also play at a relatively slow pace (97.3 possessions per 48 minutes), which could help limit the number of opportunities San Antonio has to build a sizable lead. Toronto is on a back-to-back and could sit some guys, but I’ll take the double-digit cushion.
@@ -220,8 +220,8 @@ The [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds)
 Knicks at Bucks — 8:00 p.m. ET
 Spread
 New York Knicks
--8.5
--104
+-6.5
+-105
 Dec 3 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-milwaukee-bucks-36381655)
 Odds/lines subject to change
 The [Milwaukee Bucks](https://sportsbook.fanduel.com/teams/nba/milwaukee-bucks/odds) have been outscored by 9.6 points per 100 possessions this season, allowing 118.8 points per 100 possessions. The [New York Knicks](https://sportsbook.fanduel.com/teams/nba/new-york-knicks/odds) have been considerably better on both ends, posting a +3.7 net rating and a 110.2 defensive rating. New York also grabs 52.5% of available rebounds compared to Milwaukee’s 48.8%, giving the Knicks another avenue to create extra scoring opportunities. Even with New York on the second night of a back-to-back, Milwaukee’s defensive struggles make the Knicks appealing.
@@ -272,7 +272,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Wednesday, Dec. 2](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
-7h
+8h
 Get today's best NBA prop bets for Wednesday, December 2. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1084,7 +1084,7 @@ Link
   * **Coverage:** WOAI.2, DAZN-SAS, TSN, and TSN+
 
 
-Victor Wembanyama and the San Antonio Spurs (17-5) are 15.5-point favorites against Scottie Barnes and the Toronto Raptors (8-12) Wednesday, December 2, 2026 at Frost Bank Center. The game starts at 8 p.m. ET on WOAI.2, DAZN-SAS, TSN, and TSN+. The matchup has a point total of 214.5.
+Victor Wembanyama and the San Antonio Spurs (17-5) are 15.5-point favorites against Scottie Barnes and the Toronto Raptors (8-12) Wednesday, December 2, 2026 at Frost Bank Center. The matchup begins at 8 p.m. ET on WOAI.2, DAZN-SAS, TSN, and TSN+. The over/under for the matchup is set at 214.5.
 ## Spurs vs. Raptors Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1094,30 +1094,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Spurs win (81.7%)
 ## Spurs vs. Raptors Betting Trends
-  * The Spurs are 9-13-0 against the spread this season.
-  * In the Raptors' 20 games this year, they have 10 wins against the spread.
-  * This season, nine of the Spurs' games have gone over the point total out of 20 chances.
-  * The Raptors have gone over the point total 50% of the time this year (10 of 20 games with a set point total).
-  * San Antonio has covered the spread in a higher percentage of its home games than road games. It has covered five times in 12 opportunities when playing at home, and it has covered four times in 10 opportunities on the road.
-  * The Spurs have eclipsed the total in four of 12 home games (33.3%). They've fared better in away games, going over the total in five of 10 matchups (50%).
-  * In 2026-27 against the spread, Toronto has a lower winning percentage at home (.455, 5-6-0 record) than on the road (.556, 5-4-0).
-  * Looking at the over/under, Raptors games have finished over less often at home (five of 11, 45.5%) than away (five of nine, 55.6%).
+  * The Spurs have covered the spread nine times this season (9-13-0).
+  * The Raptors have played 20 games, with 10 wins against the spread.
+  * This season, Spurs games have hit the over nine times out of 20 chances.
+  * Raptors games this year have hit the over 10 times in 20 opportunities (50%).
+  * Against the spread, San Antonio has fared better at home, covering five times in 12 home games, and four times in 10 road games.
+  * The Spurs have exceeded the over/under in a lower percentage of games at home (33.3%) than road tilts (50%).
+  * Toronto's winning percentage against the spread at home is .455 (5-6-0). On the road, it is .556 (5-4-0).
+  * Looking at the over/under, Raptors games have gone over five of 11 times at home (45.5%), and five of nine on the road (55.6%).
 
 
 ## Spurs Leaders
-  * Wembanyama is averaging 30.9 points, 12.6 boards and 3.1 assists. Defensively, he averages 1.5 steals and 3.9 blocked shots (first in NBA).
-  * Dylan Harper is averaging 18.3 points, 4.5 assists and 5.3 rebounds.
-  * Devin Vassell is averaging 11.7 points, 4 rebounds and 3.1 assists. At the other end, he averages 1.8 steals (seventh in NBA) and 0.5 blocked shots.
-  * De'Aaron Fox is averaging 12.1 points, 3.8 rebounds and 5.4 assists.
-  * Julian Champagnie's numbers on the season are 11.7 points, 4.5 boards and 1.6 assists per game, shooting 46% from the field and 41.6% from beyond the arc, with an average of 2.9 made treys.
+  * Wembanyama is averaging 30.9 points, 12.6 boards and 3.1 assists. Defensively, he averages 1.5 steals and 3.9 blocked shots (first in league).
+  * Dylan Harper averages 18.3 points, 5.3 boards and 4.5 assists, shooting 51.3% from the field and 33.9% from downtown, with 1.2 made 3-pointers per contest.
+  * Devin Vassell averages 11.7 points, 4.0 boards and 3.1 assists, shooting 39.2% from the field and 35.6% from downtown, with 1.8 made treys per game.
+  * De'Aaron Fox averages 12.1 points, 3.8 boards and 5.4 assists, shooting 45.0% from the floor.
+  * Julian Champagnie is averaging 11.7 points, 4.5 boards and 1.6 assists. Defensively, he averages 0.7 steals and 0.5 blocked shots.
 
 
 ## Raptors Leaders
-  * Per game, Barnes provides the Raptors 27.5 points, 6.6 rebounds and 5.2 assists. He also averages 1.7 steals (10th in league) and 1.2 blocks.
-  * Immanuel Quickley's numbers on the season are 17.7 points, 3.7 boards and 7.1 assists per game. He is making 42.5% of his shots from the floor and 35.8% from 3-point range, with an average of 2.7 treys.
-  * The Raptors are getting 11.8 points, 3.9 rebounds and 2.2 assists per game from Ja'Kobe Walter.
-  * Jakob Poeltl averages 9.1 points, 7.2 rebounds and 1.9 assists. He is sinking 58% of his shots from the floor.
-  * Per game, Jamal Shead gets the Raptors 7.6 points, 1.9 boards and 6.2 assists, plus 0.9 steals and 0.3 blocks.
+  * Per game, Barnes gets the Raptors 27.5 points, 6.6 rebounds and 5.2 assists. He also averages 1.7 steals (10th in league) and 1.2 blocks.
+  * Immanuel Quickley's numbers on the season are 17.7 points, 3.7 rebounds and 7.1 assists per game. He is sinking 42.5% of his shots from the field and 35.8% from 3-point range, with an average of 2.7 treys.
+  * The Raptors get 11.8 points per game from Ja'Kobe Walter, plus 3.9 boards and 2.2 assists.
+  * Per game, Jakob Poeltl gives the Raptors 9.1 points, 7.2 rebounds and 1.9 assists, plus 1.1 steals and 0.8 blocks.
+  * Jamal Shead's numbers on the season are 7.6 points, 1.9 rebounds and 6.2 assists per game. He is sinking 38.6% of his shots from the field and 30.8% from 3-point range, with an average of 1.0 triples.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1127,7 +1127,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Wednesday, Dec. 2](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
-7h
+8h
 Get today's best NBA prop bets for Wednesday, December 2. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1172,7 +1172,7 @@ Link
   * **Coverage:**
 
 
-Jamal Murray and the Denver Nuggets (11-8) are 7.5-point favorites against Tyrese Maxey and the Philadelphia 76ers (17-5) Wednesday, December 2, 2026 at Xfinity Mobile Arena. The game begins at 7 p.m. ET on Philadelphia 76ers. The matchup has an over/under set at 227.5 points.
+Jamal Murray and the Denver Nuggets (11-8) are 8.5-point favorites against Tyrese Maxey and the Philadelphia 76ers (17-5) Wednesday, December 2, 2026 at Xfinity Mobile Arena. The matchup tips off at 7 p.m. ET on Philadelphia 76ers. The point total for the matchup is set at 227.5.
 ## 76ers vs. Nuggets Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1183,29 +1183,29 @@ _All NBA win probability predictions and picks are according to numberFire._
 **Prediction:** Nuggets win (55.1%)
 ## 76ers vs. Nuggets Betting Trends
   * The Nuggets have covered the spread eight times in 19 games with a set spread.
-  * The 76ers are 12-10-0 against the spread this season.
+  * The 76ers have 12 wins against the spread in 22 games this year.
   * Nuggets games have finished with a final combined score above the over/under seven times out of 22 chances this season.
-  * 76ers games this year have hit the over on 11 of 22 set point totals (50%).
-  * Denver has covered the spread in a lower percentage of its home games than away games. It has covered three times in eight games when playing at home, and it has covered five times in 11 games on the road.
-  * The Nuggets have exceeded the total in four of eight home games (50%), compared to three of 11 road games (27.3%).
-  * In 2026-27 against the spread, Philadelphia has a lower winning percentage at home (.500, 6-6-0 record) than on the road (.600, 6-4-0).
-  * Both at home (six of 12) and on the road (five of 10), the 76ers' games have finished over (in terms of the over/under) 50% of the time.
+  * 76ers games this season have eclipsed the over/under 11 times in 22 opportunities (50%).
+  * Denver has done a better job covering the spread in road games (5-6-0) than it has at home (3-5-0).
+  * The Nuggets have gone over the over/under in a higher percentage of games at home (50%) than road tilts (27.3%).
+  * In 2026-27 against the spread, Philadelphia has a lower winning percentage at home (.500, 6-6-0 record) than away (.600, 6-4-0).
+  * Both at home (six of 12) and away (five of 10), the 76ers' games have finished over (in terms of the over/under) 50% of the time.
 
 
 ## Nuggets Leaders
-  * Nikola Jokic is averaging 24.4 points, 8.8 assists and 11.1 boards.
-  * Murray is averaging 25.9 points, 5.3 assists and 4.7 boards.
-  * Christian Braun averages 14 points, 4.7 rebounds and 2.7 assists.
-  * Aaron Gordon is averaging 11.3 points, 4.9 boards and 2.2 assists. Defensively, he averages 0.8 steals and 0.4 blocked shots.
-  * Cameron Johnson is averaging 13 points, 2.4 assists and 3.4 boards.
+  * Nikola Jokic is averaging 24.4 points, 11.1 boards and 8.8 assists. Defensively, he averages 1.6 steals and 0.8 blocked shots.
+  * Murray averages 25.9 points, 4.7 boards and 5.3 assists.
+  * Christian Braun is averaging 14.0 points, 4.7 rebounds and 2.7 assists. At the other end, he averages 1.9 steals (fifth in league) and 0.4 blocked shots.
+  * Aaron Gordon is averaging 11.3 points, 4.9 boards and 2.2 assists.
+  * Cameron Johnson is averaging 13.0 points, 3.4 boards and 2.4 assists.
 
 
 ## 76ers Leaders
-  * Maxey is averaging 25.1 points, 3 rebounds and 5.7 assists for the 76ers.
-  * The 76ers get 13.5 points per game from VJ Edgecombe, plus 6.1 boards and 4.6 assists.
-  * The 76ers are receiving 17.5 points, 6.9 rebounds and 6.8 assists per game from LeBron James.
+  * Maxey averages 25.1 points, 3.0 rebounds and 5.7 assists. He is also draining 48.1% of his shots from the field and 35.2% from 3-point range, with 2.4 triples per game.
+  * VJ Edgecombe's numbers on the season are 13.5 points, 6.1 rebounds and 4.6 assists per contest. He is sinking 45.8% of his shots from the floor and 33.0% from beyond the arc, with an average of 1.5 triples.
+  * The 76ers are getting 17.5 points, 6.9 boards and 6.8 assists per game from LeBron James.
   * Per game, Joel Embiid gets the 76ers 19.6 points, 9.2 boards and 4.3 assists, plus 0.9 steals and 1.1 blocks.
-  * Per game, Jaylen Brown gives the 76ers 21.4 points, 6 boards and 3.4 assists, plus 1.3 steals and 0.4 blocks.
+  * Per game, Jaylen Brown provides the 76ers 21.4 points, 6.0 boards and 3.4 assists, plus 1.3 steals and 0.4 blocks.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1215,7 +1215,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Wednesday, Dec. 2](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
-7h
+8h
 Get today's best NBA prop bets for Wednesday, December 2. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1260,7 +1260,7 @@ Link
   * **Coverage:**
 
 
-The Los Angeles Lakers (16-5) are favored by 8.5 points against the New Orleans Pelicans (7-15) on Wednesday, December 2, 2026 at 8 p.m. ET. The matchup airs on New Orleans Pelicans. The matchup's over/under is 229.5.
+The Los Angeles Lakers (16-5) are favored by 8.5 points against the New Orleans Pelicans (7-15) on Wednesday, December 2, 2026 at 8 p.m. ET. The matchup airs on New Orleans Pelicans. The over/under is 230.5 in the matchup.
 ## Pelicans vs. Lakers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1270,30 +1270,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Lakers win (71.4%)
 ## Pelicans vs. Lakers Betting Trends
-  * The Lakers have covered the spread 14 times this season (14-7-0).
-  * The Pelicans are 12-10-0 against the spread this season.
-  * Lakers games have finished with a final combined score above the over/under 11 times out of 22 chances this season.
-  * Pelicans games this year have hit the over on 11 of 22 set point totals (50%).
-  * Los Angeles has done a better job covering the spread in road games (9-2-0) than it has in home games (5-5-0).
-  * At home, the Lakers exceed the over/under 60% of the time (six of 10 games). They've hit the over in 45.5% of games on the road (five of 11 contests).
-  * Against the spread, New Orleans has had better results away (7-3-0) than at home (5-7-0).
-  * Pelicans games have finished above the over/under 58.3% of the time at home (seven of 12), and 40% of the time on the road (four of 10).
+  * The Lakers have put together a record of 14-7-0 against the spread this season.
+  * The Pelicans have played 22 games, with 12 wins against the spread.
+  * This season, 11 of the Lakers' games have gone over the point total out of 22 chances.
+  * Pelicans games this year have hit the over 11 times in 22 opportunities (50%).
+  * Los Angeles has done a better job covering the spread in road games (9-2-0) than it has at home (5-5-0).
+  * The Lakers have eclipsed the total more consistently at home, hitting the over in six of 10 home matchups (60%). In road games, they have hit the over in five of 11 games (45.5%).
+  * New Orleans has been better against the spread on the road (7-3-0) than at home (5-7-0) this year.
+  * In terms of the over/under, Pelicans games have gone over seven of 12 times at home (58.3%), and four of 10 on the road (40%).
 
 
 ## Lakers Leaders
-  * Luka Doncic's numbers on the season are 35.8 points, 6.3 boards and 7.7 assists per game, shooting 45.5% from the field and 34.8% from downtown, with an average of 4.5 made treys (first in league).
-  * Walker Kessler averages 13.5 points, 11.2 rebounds and 1.8 assists, shooting 65.9% from the floor (first in NBA).
-  * Austin Reaves' numbers on the season are 24.1 points, 3.7 rebounds and 4.5 assists per game, shooting 49.2% from the floor and 41.8% from beyond the arc, with an average of 2.5 made treys.
-  * Quentin Grimes is averaging 11.6 points, 2.9 assists and 3 rebounds.
-  * Sandro Mamukelashvili averages 8.9 points, 4.3 rebounds and 1.6 assists, shooting 42.9% from the field and 34.6% from beyond the arc, with 1.3 made treys per game.
+  * Luka Doncic averages 35.8 points, 6.3 boards and 7.7 assists.
+  * Walker Kessler's numbers on the season are 13.5 points, 11.2 rebounds and 1.8 assists per game, shooting 65.9% from the floor (first in NBA).
+  * Austin Reaves is averaging 24.1 points, 3.7 boards and 4.5 assists. At the other end, he averages 1.0 steal and 0.3 blocked shots.
+  * Quentin Grimes is averaging 11.6 points, 3.0 rebounds and 2.9 assists. At the other end, he averages 0.7 steals and 0.3 blocked shots.
+  * Sandro Mamukelashvili is averaging 8.9 points, 4.3 rebounds and 1.6 assists. At the other end, he averages 0.8 steals and 0.5 blocked shots.
 
 
 ## Pelicans Leaders
-  * Zion Williamson averages 22.7 points for the Pelicans, plus 5.8 boards and 2.9 assists.
-  * Jeremiah Fears' numbers on the season are 15.9 points, 4.6 rebounds and 5.5 assists per game. He is sinking 41.4% of his shots from the field and 25.8% from beyond the arc, with an average of 1.1 triples.
-  * The Pelicans are receiving 15.2 points, 4.6 boards and 2.6 assists per game from Saddiq Bey.
-  * Per game, Derik Queen provides the Pelicans 12.2 points, 7.1 rebounds and 2 assists, plus 0.9 steals and 0.9 blocks.
-  * Per game, Trey Murphy III provides the Pelicans 17 points, 4.8 rebounds and 2.9 assists, plus 1.5 steals and 0.2 blocks.
+  * Zion Williamson averages 22.7 points, 5.8 boards and 2.9 assists. He is also sinking 60.2% of his shots from the floor (fifth in league).
+  * Jeremiah Fears averages 15.9 points, 4.6 boards and 5.5 assists. He is also draining 41.4% of his shots from the floor and 25.8% from beyond the arc, with 1.1 treys per contest.
+  * Per game, Saddiq Bey gives the Pelicans 15.2 points, 4.6 boards and 2.6 assists, plus 0.7 steals and 0.2 blocks.
+  * Per game, Derik Queen provides the Pelicans 12.2 points, 7.1 boards and 2.0 assists, plus 0.9 steals and 0.9 blocks.
+  * The Pelicans get 17.0 points per game from Trey Murphy III, plus 4.8 rebounds and 2.9 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1303,7 +1303,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Wednesday, Dec. 2](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
-7h
+8h
 Get today's best NBA prop bets for Wednesday, December 2. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-2)
 [NBA](https://www.fanduel.com/research/nba)
