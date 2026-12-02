@@ -1,6 +1,6 @@
-# NBA transcripts | 2026-12-02 | updated 2026-12-02 18:36 ET
+# NBA transcripts | 2026-12-02 | updated 2026-12-02 18:51 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 21 files in NBA/transcripts/2026-12-02:
+# 22 files in NBA/transcripts/2026-12-02:
 NBA/transcripts/2026-12-02/5q3_boNidkc_FantasyAces_Best_NBA_Picks_Bets_for_Wednesday_12_02.txt
 NBA/transcripts/2026-12-02/7ZCRQF9t9eo_ActionNetwork_Top_NBA_Sides_Totals_Player_Props_for_Wednesday_Buckets_Podcast.txt
 NBA/transcripts/2026-12-02/ByhDBrdt2FU_CallingOurShot_Kansas_City_Chiefs_vs_Los_Angeles_Rams_Best_Picks_Predictions.txt
@@ -21,6 +21,7 @@ NBA/transcripts/2026-12-02/l3jaS66D9dw_LandYourBets_My_3_Best_NBA_Player_Prop_Be
 NBA/transcripts/2026-12-02/lHQxTHed4q8_WagerTalk_WEDNESDAY_NBA_BEST_Bets_Pistons_vs_Grizzlies_Knicks_vs_Bucks_NBA_Picks.txt
 NBA/transcripts/2026-12-02/qzXjLLap-tM_CallingOurShot_Wednesday_s_NBA_Best_Picks_and_Predictions_for_December_2nd.txt
 NBA/transcripts/2026-12-02/sSxOxhP_y48_WagerTalk_BEST_NBA_Picks_TODAY_Nuggets_vs_76ers_Grizzlies_vs_Pistons_Predictions.txt
+NBA/transcripts/2026-12-02/uuifL62jLgo_FantasyAlarm_NBA_DFS_Picks_Today_12_2_DraftKings_Lineup_Strategy_Top_Values.txt
 NBA/transcripts/2026-12-02/ziBgQ9WSAFU_JayMoney_Want_to_Profit_on_the_NBA_Here_Are_Our_Best_Bets_for_Tonight.txt
 
 # this run:
@@ -48,7 +49,7 @@ UPCOMING SportsLine WPP8TXa6B-s Thursday Night Football Bets + NBA Picks | Early
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm uuifL62jLgo NBA DFS Picks Today 12/2 | DraftKings Lineup Strategy & Top   (no captions; Groq skipped this run (not enough Groq allowance left today (35 min left)))
+NEW     NBA/transcripts/2026-12-02/uuifL62jLgo_FantasyAlarm_NBA_DFS_Picks_Today_12_2_DraftKings_Lineup_Strategy_Top_Values.txt  (10,777 words)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
