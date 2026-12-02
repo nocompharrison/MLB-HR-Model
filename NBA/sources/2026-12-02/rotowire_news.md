@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-02 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-02 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,55 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Trevon Brazile](https://www.rotowire.com/basketball/player/trevon-brazile-6999)[Not starting Wednesday](https://www.rotowire.com/basketball/headlines/trevon-brazile-news-not-starting-wednesday-542125)
+**F** Denver Nuggets
+December 2, 2026
+Brazile is [not listed](https://x.com/nuggets/status/2128270626561331432?a=z9gmHW0oNdQjtlqv6fg&s=20) in the starting lineup for Wednesday's game against Philadelphia.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)[Entering starting lineup Wednesday](https://www.rotowire.com/basketball/headlines/kentavious-caldwell-pope-news-entering-starting-lineup-wednesday-542124)
+**G** Philadelphia 76ers
+December 2, 2026
+Caldwell-Pope is [listed](https://x.com/sixers/status/2128271047325814902?s=20) in the starting lineup for Wednesday's game against the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Josh Hart](https://www.rotowire.com/basketball/player/josh-hart-4136)[Will play Wednesday](https://www.rotowire.com/basketball/headlines/josh-hart-news-will-play-wednesday-542123)
+**F** New York Knicks
+December 2, 2026
+Hart (calf) will play in Wednesday's game against Milwaukee, per [Jared Schwartz of the New York Post](https://x.com/jschwartz115/status/2128272207176724924).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Julian Strawther](https://www.rotowire.com/basketball/player/julian-strawther-5915)[Back to bench Wednesday](https://www.rotowire.com/basketball/headlines/julian-strawther-news-back-to-bench-wednesday-542121)
+**F** Denver Nuggets
+December 2, 2026
+Strawther is [on the bench](https://x.com/nuggets/status/2128270626561331432) for Wednesday's game against the 76ers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)[Starting sans Embiid](https://www.rotowire.com/basketball/headlines/adem-bona-news-starting-sans-embiid-542120)
+**C** Philadelphia 76ers
+December 2, 2026
+Bona will [start](https://x.com/sixers/status/2128271047325814902?s=20) Wednesday's game against the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Jabari Walker](https://www.rotowire.com/basketball/player/jabari-walker-5675)[Starting Wednesday](https://www.rotowire.com/basketball/headlines/jabari-walker-news-starting-wednesday-542119)
+**F** Philadelphia 76ers
+December 2, 2026
+Walker [is in the starting lineup](https://x.com/sixers/status/2128271047325814902?a=Hv0rVF7E3VPk1JXDVKw&s=20) for Wednesday's game against the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Isaiah Stewart](https://www.rotowire.com/basketball/player/isaiah-stewart-5137)[Not starting Wednesday](https://www.rotowire.com/basketball/headlines/isaiah-stewart-news-not-starting-wednesday-542118)
+**C** Memphis Grizzlies
+December 2, 2026
+Stewart is not in the [starting lineup](https://x.com/memgrizz/status/2128270679409926193?s=46) for Wednesday's game against Detroit.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Caleb Martin](https://www.rotowire.com/basketball/player/caleb-martin-4931)[Not playing Wednesday](https://www.rotowire.com/basketball/headlines/caleb-martin-injury-not-playing-wednesday-542117)
 **F** Dallas Mavericks
@@ -150,61 +199,6 @@ Green (illness) is [listed as questionable](https://ak-static.cms.nba.com/refere
 Hamstring
 December 2, 2026
 Miller (hamstring) is [probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_15PM.pdf) for Thursday's game against the Cavaliers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)[Not ready to return](https://www.rotowire.com/basketball/headlines/norman-powell-injury-not-ready-to-return-542099)
-**G** Chicago Bulls
-Hamstring
-December 2, 2026
-Powell (hamstring) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_15PM.pdf) for Thursday's game against the Cavaliers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Out at least one more week](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-out-at-least-one-more-week-542098)
-**C** Detroit Pistons
-Hamstring
-December 2, 2026
-Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, [Brett Siegel of ClutchPoints.com](https://x.com/BrettSiegelNBA/status/2128217313220419864) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
-[Matisse Thybulle](https://www.rotowire.com/basketball/player/matisse-thybulle-4802)[Available Wednesday](https://www.rotowire.com/basketball/headlines/matisse-thybulle-news-available-wednesday-542096)
-**F** Los Angeles Lakers
-December 2, 2026
-Thybulle (back) is available for Wednesday's game against New Orleans, [Ryan Ward of SI.com](https://x.com/RyanWardLA/status/2128202890825359776) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)[Ruled out for Wednesday](https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-ruled-out-for-wednesday-542094)
-**G** New York Knicks
-Foot
-December 2, 2026
-Clarkson (foot) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf) for Wednesday's game against Milwaukee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[Yves Missi](https://www.rotowire.com/basketball/player/yves-missi-6268)[Upgraded to probable](https://www.rotowire.com/basketball/headlines/yves-missi-injury-upgraded-to-probable-542093)
-**C** New Orleans Pelicans
-Knee
-December 2, 2026
-Missi (knee) has been [upgraded to probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf) for Wednesday's game against the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Andre Drummond](https://www.rotowire.com/basketball/player/andre-drummond-3300)[Remains sidelined Wednesday](https://www.rotowire.com/basketball/headlines/andre-drummond-injury-remains-sidelined-wednesday-542092)
-**C** New York Knicks
-Concussion
-December 2, 2026
-Drummond (concussion) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf) for Wednesday's game against Milwaukee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[Bennedict Mathurin](https://www.rotowire.com/basketball/player/bennedict-mathurin-5698)[Ruled out Wednesday](https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-ruled-out-wednesday-542091)
-**F** New Orleans Pelicans
-Foot
-December 2, 2026
-Mathurin (foot) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf) for Wednesday's game against the Lakers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

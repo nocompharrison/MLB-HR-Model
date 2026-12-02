@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-02 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-02 18:49 ET -->
 
 # NBA DFS Picks Today
 December 2, 2026
@@ -23,37 +23,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Wednesday, December 2 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (22) All NBA news Atlanta Hawks (IND @ ATL) Boston Celtics (CHA @ BOS) Brooklyn Nets (BKN @ OKC) Charlotte Hornets (CHA @ BOS) Dallas Mavericks (ORL @ DAL) Denver Nuggets (DEN @ PHI) Detroit Pistons (MEM @ DET) Indiana Pacers (IND @ ATL) Los Angeles Clippers (MIN @ LAC) Los Angeles Lakers (LAL @ NOP) Memphis Grizzlies (MEM @ DET) Milwaukee Bucks (NYK @ MIL) Minnesota Timberwolves (MIN @ LAC) New Orleans Pelicans (LAL @ NOP) New York Knicks (NYK @ MIL) Oklahoma City Thunder (BKN @ OKC) Orlando Magic (ORL @ DAL) Philadelphia 76ers (DEN @ PHI) Phoenix Suns (SAC @ PHX) Sacramento Kings (SAC @ PHX) San Antonio Spurs (TOR @ SAN) Toronto Raptors (TOR @ SAN)
-Detroit PistonsMEM @ DET - 7:00 PM ET
-**[Kevin Huerter](https://www.rotowire.com/basketball/player/kevin-huerter-4449)** _G_ 6:18 PM ET
-#### Available Wednesday
-Huerter (calf) is available for Wednesday's game against the Grizzlies.
-Analysis
-Huerter was carrying a questionable tag due to a left calf contusion, but the sharpshooter is ready to return to the hardwood after a one-game absence. Huerter had been starting in each of his previous seven appearances before missing Monday's win over Denver, averaging 10.4 points, 3.4 rebounds and 3.6 assists per game over that stretch.
-Dallas MavericksORL @ DAL - 8:00 PM ET
-**[Caleb Martin](https://www.rotowire.com/basketball/player/caleb-martin-4931)** _F_ OUT6:18 PM ET
-#### Not playing Wednesday
-Martin (ankle) has been ruled out for Wednesday's game against the Magic.
-Analysis
-It's not much of a surprise for Dallas to rule Martin out, as he was listed as doubtful to play earlier Wednesday due to a sprained left ankle. He'll miss a second straight game with the balky ankle, leaving Max Christie as the likely candidate to earn consecutive starts in Martin's absence. Walter Clayton should also see an uptick in minutes off the bench.
-Detroit PistonsMEM @ DET - 7:00 PM ET
-**[Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124)** _C_ 6:17 PM ET
-#### Available Wednesday
-Reed (wrist) is available for Wednesday's game against the Grizzlies.
-Analysis
-Reed is back from a one-game absence with a wrist sprain. Over his last 10 outings, Redd has averaged 11.6 points, 7.2 rebounds, 2.2 assists, 1.3 steals and 1.0 blocks in 25.4 minutes per game.
-Atlanta HawksIND @ ATL - 8:00 PM ET
-**[Jock Landale](https://www.rotowire.com/basketball/player/jock-landale-4562)** _C_ 6:14 PM ET
-#### Available to suit up Wednesday
-Landale (toe) is listed as available for Wednesday's game versus Indiana.
-Analysis
-After missing the last seven contests because of a right great toe sprain, Landale will be on the floor Wednesday against the Pacers. Although he could see limited minutes in his first game back from the layoff, his return will presumably mean less work for Zuby Ejiofor.
 Denver NuggetsDEN @ PHI - 7:00 PM ET
-**[Christian Braun](https://www.rotowire.com/basketball/player/christian-braun-5710)** _G_ _Top_ 6:08 PM ET
-#### Confirmed available
-Braun (illness) will play in Wednesday's game against the 76ers.
+**[Trevon Brazile](https://www.rotowire.com/basketball/player/trevon-brazile-6999)** _F_ 6:43 PM ET
+#### Not starting Wednesday
+Brazile is not listed in the starting lineup for Wednesday's game against Philadelphia.
 Analysis
-The Nuggets are confirming Braun's availability after head coach Rick Adelman said earlier Wednesday the forward was expected to play. Over his last nine outings, Braun has averaged 15.6 points, 5.3 rebounds, 3.1 assists and 1.8 steals in 32.8 minutes per game.
-Show 5 more (72 remaining)
+Brazile made his second career start in Monday's 112-99 loss to Detroit, finishing with seven points, 11 rebounds, one steal and two blocks over 28 minutes. With Aaron Gordon (knee) back in the lineup, Brazile will return to the bench.
+Philadelphia 76ersDEN @ PHI - 7:00 PM ET
+**[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)** _G_ _Top_ 6:42 PM ET
+#### Entering starting lineup Wednesday
+Caldwell-Pope is listed in the starting lineup for Wednesday's game against the Nuggets.
+Analysis
+Caldwell-Pope earns his fifth start of the season with LeBron James (back), Joel Embiid (foot), Jaylen Brown (hamstring), Dean Wade (hamstring) and Dominick Barlow (back) all sidelined for the second leg of Philadelphia's back-to-back set.
+New York KnicksNYK @ MIL - 8:00 PM ET
+**[Josh Hart](https://www.rotowire.com/basketball/player/josh-hart-4136)** _F_ _Top_ 6:41 PM ET
+#### Will play Wednesday
+Hart (calf) will play in Wednesday's game against Milwaukee, per Jared Schwartz of the New York Post.
+Analysis
+With Hart back after missing New York's last two games, he should reclaim his usual role in the starting lineup Wednesday. His availability puts the Knicks at full strength in the first unit and should cut into the minutes of Landry Shamet, who benefited during his absence.
+Denver NuggetsDEN @ PHI - 7:00 PM ET
+**[Ryan Nembhard](https://www.rotowire.com/basketball/player/ryan-nembhard-6614)** _G_ 6:40 PM ET
+#### Returning to bench Wednesday
+Nembhard is not listed in the starting lineup for Wednesday's game versus Philadelphia.
+Analysis
+Nembhard started in Monday's 112-99 loss to Detroit. However, with Jamal Murray (rest) back in the lineup, Nembhard will return to the bench.
+Denver NuggetsDEN @ PHI - 7:00 PM ET
+**[Julian Strawther](https://www.rotowire.com/basketball/player/julian-strawther-5915)** _F_ 6:40 PM ET
+#### Back to bench Wednesday
+Strawther is on the bench for Wednesday's game against the 76ers.
+Analysis
+The Nuggets will have their usual starting five for this game, meaning Strawther will return to his regular second-unit role. He's averaging 15.5 minutes in his two appearances off the bench this season after making his season debut Nov. 27.
+Show 5 more (80 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -64,7 +64,7 @@ Main Slate - 9 games - 7:00 PM Dec 3 - Main Slate - 3 games - 7:30 PM (lineups p
 Implied total vs. the slate _Lowest_ _Highest_
 **MEM @ DET**
 O/U 215.57:00 PM ET
-GrizzliesExpectedAway
+GrizzliesConfirmedAway
 _Implied_**106.0** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -73,7 +73,7 @@ _Implied_**106.0** _Spread_**+3.5**
 | PG  | Ty Jerome  | $8,000  | 33.1  |  
 | SF  | Jaylen Wells  | $4,300  | 19.3  |  
 | SG  | Cedric Coward  | $7,300  | 33.0  |  
-PistonsExpectedHome
+PistonsConfirmedHome
 _Implied_**109.5** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -84,7 +84,7 @@ _Implied_**109.5** _Spread_**-3.5**
 | SG  | Isaiah Joe  | $5,700  | 28.5  |  
 **DEN @ PHI**
 O/U 228.57:00 PM ET
-NuggetsExpectedAway
+NuggetsConfirmedAway
 _Implied_**118.5** _Spread_**-8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -93,7 +93,7 @@ _Implied_**118.5** _Spread_**-8.5**
 | PG  | Jamal Murray  | $8,700  | 42.3  |  
 | SF  | Cameron Johnson  | $5,500  | 24.5  |  
 | SG  | Christian Braun  | $5,900  | 26.0  |  
-76ersExpectedHome
+76ersConfirmedHome
 _Implied_**110.0** _Spread_**+8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -172,7 +172,7 @@ _Implied_**115.5** _Spread_**-7.5**
 | PF  | OG Anunoby  | $6,300  | 28.6  |  
 | PG  | Jalen Brunson  | $8,700  | 41.3  |  
 | SF  | Mikal Bridges  | $5,000  | 22.7  |  
-| SG  | Josh HartP  | $6,400  | 22.4  |  
+| SG  | Josh Hart  | $6,400  | 22.4  |  
 BucksExpectedHome
 _Implied_**108.0** _Spread_**+7.5**  
 | Pos  | Player  | Salary  | Proj  |  
@@ -225,7 +225,7 @@ _Implied_**118.0** _Spread_**-12.5**
 **TOR @ SAS**
 O/U 214.58:00 PM ET
 RaptorsExpectedAway
-_Implied_**100.0** _Spread_**+14.5**  
+_Implied_**99.5** _Spread_**+15.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jakob Poeltl  | $5,900  | 25.0  |  
@@ -234,7 +234,7 @@ _Implied_**100.0** _Spread_**+14.5**
 | SF  | Allen Graves  | $5,000  | 23.1  |  
 | SG  | Ja'Kobe Walter  | $5,400  | 26.5  |  
 SpursExpectedHome
-_Implied_**114.5** _Spread_**-14.5**  
+_Implied_**115.0** _Spread_**-15.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Victor Wembanyama  | $12,000  | 59.3  |  
