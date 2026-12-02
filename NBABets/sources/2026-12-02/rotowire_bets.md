@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-player-props-today-picks-predictions-dec-2-149665 | fetched: 2026-12-02 18:09 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-player-props-today-picks-predictions-dec-2-149665 | fetched: 2026-12-02 18:38 ET -->
 
 # Best NBA Player Props Today: Expert Picks, Odds and Prop Bets, Dec. 2
 Find the best NBA bets today, including PRA, points under and plus-money rebounds props, with odds, matchup analysis and injury news for Wednesday's Dec. 2 NBA games.
@@ -25,11 +25,11 @@ _DraftKings Sportsbook, 2pm ET_
 **Nick Whalen:** McDaniels is coming off of a few down games, but he's still averaging closer to 29 PRA/G since [Anthony Edwards](https://www.rotowire.com/basketball/player/anthony-edwards-5110) went out — a stretch in which he has a 22% usage rate. The Clippers should be a plus matchup as a below-average defensive team. In one previous matchup, McDaniels went for 23-6-7 in 33 minutes.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | MIN @ LAC
-Jaden McDaniels Over 27.5 Pts+Reb+Ast-107
+Jaden McDaniels Over 27.5 Pts+Reb+Ast-104
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.67](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.81](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:06 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:36 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [Coby White](https://www.rotowire.com/basketball/player/coby-white-4801) under 16.5 points (-110) at Boston Celtics
 _FanDuel, 2:50 PM ET_
 **Alex Barutha:** I've gone to this well a few times -- taking the under on point guards facing the Celtics -- and I'm coming right back. Not only are the Celtics allowing the fewest points per 48 minutes (102.6), but no guard has scored more than 25 points against them all season. White has been hot lately, scoring 69 combined points over the past two games, but that doesn't matter much to me considering he was facing Washington and Brooklyn.
@@ -39,17 +39,17 @@ Coby White Under 16.5 Points-104
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
 [Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $4.81](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:06 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:36 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Isaiah Stewart**](https://www.rotowire.com/basketball/player/isaiah-stewart-5137)**over 4.5 rebounds vs. Detroit Pistons (+131)**
 _DraftKings Sportsbook, 2pm ET_
 **Nick Whalen:** Memphis' rotation has been a tough one to crack so far, but the Grizzlies are down several frontcourt pieces again tonight so Stewart could be looking at a second straight start. He's posted seven boards in back-to-back games and matches up with a Pistons team that ranks dead last in TRB%, rebounds allowed and offensive rebounds allowed. Stewart is averaging 2.5 _offensive_ boards alone over his last six games. Against the Nuggets on Monday, Detroit gave up 18 boards to [Nikola Jokic](https://www.rotowire.com/basketball/player/nikola-jokic-3612), 11 to [Trevon Brazile](https://www.rotowire.com/basketball/player/trevon-brazile-6999) and 7 to [Marvin Bagley](https://www.rotowire.com/basketball/player/marvin-bagley-4397).
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | MEM @ DET
-Isaiah Stewart Over 4.5 Rebounds+116
+Isaiah Stewart Over 4.5 Rebounds+117
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $5.80](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $5.85](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:06 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:36 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)
@@ -80,16 +80,16 @@ Green Bay Packers
 Sits out practice Wednesday
 NFL
 New York Giants
-  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
-[DeVonta Smith](https://www.rotowire.com/football/player/devonta-smith-15406)
-Sidelined to kick off Week 13 prep
+  * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)
+Out at least one more week
+NBA
+Detroit Pistons
+  * ![Los Angeles Rams](https://assets.rotowire.com/images/teamlogo/football/LAR.svg?v=12)
+[Kyren Williams](https://www.rotowire.com/football/player/kyren-williams-15807)
+Cleared for Thursday
 NFL
-Philadelphia Eagles
-  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
-[Saquon Barkley](https://www.rotowire.com/football/player/saquon-barkley-12507)
-Back at practice Wednesday
-NFL
-Philadelphia Eagles
+Los Angeles Rams
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -137,14 +137,14 @@ NBA
 Detroit Pistons
   * ![Denver Nuggets](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
 [Christian Braun](https://www.rotowire.com/basketball/player/christian-braun-5710)
-Expected to play Wednesday
+Confirmed available
 NBA
 Denver Nuggets
-  * ![Sacramento Kings](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[Zach LaVine](https://www.rotowire.com/basketball/player/zach-lavine-3597)
-Out at least two more weeks
+  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[James Harden](https://www.rotowire.com/basketball/player/james-harden-3018)
+Questionable for Thursday
 NBA
-Sacramento Kings
+Cleveland Cavaliers
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -163,16 +163,16 @@ Green Bay Packers
 Sits out practice Wednesday
 NFL
 New York Giants
-  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
-[DeVonta Smith](https://www.rotowire.com/football/player/devonta-smith-15406)
-Sidelined to kick off Week 13 prep
+  * ![Los Angeles Rams](https://assets.rotowire.com/images/teamlogo/football/LAR.svg?v=12)
+[Kyren Williams](https://www.rotowire.com/football/player/kyren-williams-15807)
+Cleared for Thursday
 NFL
-Philadelphia Eagles
-  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
-[Saquon Barkley](https://www.rotowire.com/football/player/saquon-barkley-12507)
-Back at practice Wednesday
+Los Angeles Rams
+  * ![Cleveland Browns](https://assets.rotowire.com/images/teamlogo/football/CLE.svg?v=12)
+[Harold Fannin](https://www.rotowire.com/football/player/harold-fannin-18472)
+In concussion protocol, not practicing
 NFL
-Philadelphia Eagles
+Cleveland Browns
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
