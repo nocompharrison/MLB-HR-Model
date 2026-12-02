@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-02 11:15 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-02 16:12 ET -->
 
 
 ---
@@ -42,7 +42,7 @@ The Pelicans like to play fast, averaging 105.5 possessions per game, the second
 * * *
 [![Sharp money is the action professional bettors put down on a game. Here's what it means, how to spot it, and how to follow the sharps to better prices.](https://www.bettingpros.com/img/smart_money_billboard_2.jpg/0x0.webp)](https://www.bettingpros.com/smart-money/)
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his_[ _archive_](https://www.bettingpros.com/articles/author/philip-wood/) _and follow him_[ _@Phil_Wood_Jr_](https://twitter.com/phil_wood_jr) _._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65999c9e989a9a99989a9e66uokewi0e0y666i6m646e6e66646e6m)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a65999c9e989a9a99989a9e66uokewi0e0y666i6m646e6e66646e6m&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001795108161-4LBAS5XA-X9W4&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65999c9e989a9a99989a9e66uokewi0e0y666i6m646e6e66646e6m)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -773,25 +773,25 @@ Join
 
 [NBA Picks & Predictions: Wednesday (12/2)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-2-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
 [![Image 28: Article image](https://www.bettingpros.com/img/rudy_gobert_timberwolves_5-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-timberwolves-vs-clippers-nba-props-picks-wednesday-december-2-2026/)
 
 [Best Timberwolves vs. Clippers NBA Props & Picks (Wednesday)](https://www.bettingpros.com/articles/best-timberwolves-vs-clippers-nba-props-picks-wednesday-december-2-2026/)
 
-[7 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[12 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 [![Image 29: Article image](https://www.bettingpros.com/img/jaylen_warren_steelers_9-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/how-much-does-the-spread-matter-when-betting-nfl-football-moneyline-underdog/)
 
 [NFL Spread vs. Moneyline: Which Bet Is Better?](https://www.bettingpros.com/articles/how-much-does-the-spread-matter-when-betting-nfl-football-moneyline-underdog/)
 
-[18 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
+[23 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
 
 [![Image 30: Article image](https://www.bettingpros.com/img/Goal_Posts_1470x650_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
 
 [Which NFL Betting Trends Should You Trust? (Stats That Matter)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
 
-[22 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
+[1 day ago](https://www.bettingpros.com/articles/author/bpstaff/)
 
 [![Image 31: Article image](https://www.bettingpros.com/img/Justin-Jefferson_Vikings_1470_647-160x96.jpg/160x96.webp)](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
 
@@ -813,7 +813,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 Fading the Public](https://www.bettingpros.com/articles/fading-the-public-in-sports-betting/)
+*   [Betting 101 10 Mistakes to Avoid](https://www.bettingpros.com/articles/top-10-mistakes-that-sports-bettors-should-avoid/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -871,7 +871,7 @@ BettingPros App Betting Systems![Image 33: Line alert example image](https://www
  Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
 
-![Image 35](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001796228073-OZSZNUPG-XICX&halo_id=060ixfkju6a6599969d9966666666666666uooywi0e0y66606k66000000000000)![Image 36](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001796228073-OZSZNUPG-XICX)![Image 37](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001796228073-OZSZNUPG-XICX&adnxs_id=$UID&gdpr=0)![Image 38](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001796228073-OZSZNUPG-XICX%26auid%3DAU1D-0100-001796228073-OZSZNUPG-XICX&gdpr=0)![Image 39](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001796228073-OZSZNUPG-XICX&gdpr=0)![Image 40](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001796228073-OZSZNUPG-XICX&gdpr=0)![Image 41](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001796228073-OZSZNUPG-XICX&gdpr=0)![Image 42](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001796228073-OZSZNUPG-XICX&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001796228073-OZSZNUPG-XICX%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 43](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NjIyODA3My1PWlNaTlVQRy1YSUNY&id=AU1D-0100-001796228073-OZSZNUPG-XICX&gdpr=0)![Image 44](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001796228073-OZSZNUPG-XICX)![Image 45](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001796228073-OZSZNUPG-XICX&uid=[UID]&gdpr=0)![Image 46](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001796228073-OZSZNUPG-XICX%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 35](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001796245907-1D7CPL1A-BQ99&halo_id=060ixfkju6a659899969b66666666666666uooywi0e0y6466606g000000000000)![Image 36](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001796245907-1D7CPL1A-BQ99)![Image 37](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001796245907-1D7CPL1A-BQ99&adnxs_id=$UID&gdpr=0)![Image 38](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001796245907-1D7CPL1A-BQ99%26auid%3DAU1D-0100-001796245907-1D7CPL1A-BQ99&gdpr=0)![Image 39](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001796245907-1D7CPL1A-BQ99&gdpr=0)![Image 40](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001796245907-1D7CPL1A-BQ99&gdpr=0)![Image 41](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001796245907-1D7CPL1A-BQ99&gdpr=0)![Image 42](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001796245907-1D7CPL1A-BQ99&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001796245907-1D7CPL1A-BQ99%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 43](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NjI0NTkwNy0xRDdDUEwxQS1CUTk5&id=AU1D-0100-001796245907-1D7CPL1A-BQ99&gdpr=0)![Image 44](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001796245907-1D7CPL1A-BQ99)![Image 45](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001796245907-1D7CPL1A-BQ99&uid=[UID]&gdpr=0)![Image 46](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001796245907-1D7CPL1A-BQ99%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 
@@ -1592,25 +1592,25 @@ Join
 
 [NBA Picks & Predictions: Wednesday (12/2)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-2-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
 [![Image 28: Article image](https://www.bettingpros.com/img/Jamal_Murray_Nuggets-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-nuggets-vs-76ers-nba-props-picks-wednesday-december-2-2026/)
 
 [Best Nuggets vs. 76ers NBA Props & Picks (Wednesday)](https://www.bettingpros.com/articles/best-nuggets-vs-76ers-nba-props-picks-wednesday-december-2-2026/)
 
-[7 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[12 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 [![Image 29: Article image](https://www.bettingpros.com/img/jaylen_warren_steelers_9-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/how-much-does-the-spread-matter-when-betting-nfl-football-moneyline-underdog/)
 
 [NFL Spread vs. Moneyline: Which Bet Is Better?](https://www.bettingpros.com/articles/how-much-does-the-spread-matter-when-betting-nfl-football-moneyline-underdog/)
 
-[18 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
+[23 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
 
 [![Image 30: Article image](https://www.bettingpros.com/img/Goal_Posts_1470x650_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
 
 [Which NFL Betting Trends Should You Trust? (Stats That Matter)](https://www.bettingpros.com/articles/which-nfl-betting-trends-should-you-trust/)
 
-[22 hours ago](https://www.bettingpros.com/articles/author/bpstaff/)
+[1 day ago](https://www.bettingpros.com/articles/author/bpstaff/)
 
 [![Image 31: Article image](https://www.bettingpros.com/img/Justin-Jefferson_Vikings_1470_647-160x96.jpg/160x96.webp)](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
 
@@ -1632,7 +1632,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 Fading the Public](https://www.bettingpros.com/articles/fading-the-public-in-sports-betting/)
+*   [Betting 101 10 Mistakes to Avoid](https://www.bettingpros.com/articles/top-10-mistakes-that-sports-bettors-should-avoid/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -1687,6 +1687,71 @@ BettingPros App Betting Systems![Image 33: Line alert example image](https://www
 
 © 2018–2026 BettingPros.com. All rights reserved.BettingPros® and the BettingPros logo are registered trademarks of Marzen Media LLC
 
- Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
+Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
+
+This website uses cookies to provide basic functionality, enhance user experience, and to analyze performance and traffic. We also share information about your use of our site with our social media, advertising, and analytics partners. 
+
+Do Not Sell My Personal Information Accept Cookies
+
+![Image 35: Company Logo](https://cdn.cookielaw.org/logos/42fd97d3-dd28-403b-945b-ebd369451aee/6fbf7f8d-67e5-4e31-b3a8-b196f6bf5169/bb712602-76b4-466f-926d-4b11182865e0/bp-wordmark.png)
+
+## Do Not Sell My Personal Information
+
+## Do Not Sell My Personal Information
+
+*   ### Your Privacy 
+*   ### Strictly Necessary Cookies 
+*   ### Sale of Personal Data 
+
+#### Your Privacy
+
+When you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.   
+[Privacy Policy](https://www.bettingpros.com/privacy-policy/)
+
+#### Strictly Necessary Cookies
+
+Always Active
+
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.
+
+#### Sale of Personal Data
+
+- [x] Sale of Personal Data 
+
+Under the California Consumer Privacy Act, you have the right to opt-out of the sale of your personal information to third parties. These cookies collect information for analytics and to personalize your experience with targeted ads. You may exercise your right to opt out of the sale of personal information by using this toggle switch. If you opt out we will not be able to offer you personalised ads and will not hand over your personal information to any third parties. Additionally, you may contact our legal department for further clarification about your rights as a California consumer by using this Exercise My Rights link. If you have enabled privacy controls on your browser (such as a plugin), we have to take that as a valid request to opt-out. Therefore we would not be able to track your activity through the web. This may affect our ability to personalize ads according to your preferences.
+
+*   ##### Performance Cookies
+
+- [x] Switch Label label  
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.
+
+*   ##### Targeting Cookies
+
+- [x] Switch Label label  
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+
+### Cookie List
+
+Consent Leg.Interest
+
+- [x] checkbox label label
+
+- [x] checkbox label label
+
+- [x] checkbox label label
+
+Clear
+
+*   - [x] checkbox label label 
+
+Apply Cancel
+
+Confirm My Choices
+
+Allow All
+
+[![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
+
+![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001796245931-XD934A1C-CTE0&halo_id=060ixfkju6a659b9e9e9f66666666666666uooywi0e0y6g6m6m6o000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001796245931-XD934A1C-CTE0)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001796245931-XD934A1C-CTE0&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001796245931-XD934A1C-CTE0%26auid%3DAU1D-0100-001796245931-XD934A1C-CTE0&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001796245931-XD934A1C-CTE0&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001796245931-XD934A1C-CTE0&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001796245931-XD934A1C-CTE0&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001796245931-XD934A1C-CTE0&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001796245931-XD934A1C-CTE0%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NjI0NTkzMS1YRDkzNEExQy1DVEUw&id=AU1D-0100-001796245931-XD934A1C-CTE0&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001796245931-XD934A1C-CTE0)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001796245931-XD934A1C-CTE0&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001796245931-XD934A1C-CTE0%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
