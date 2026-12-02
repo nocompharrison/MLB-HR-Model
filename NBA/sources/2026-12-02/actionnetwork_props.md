@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-3-bets-for-wednesday-december-2 | fetched: 2026-12-02 18:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-3-bets-for-wednesday-december-2 | fetched: 2026-12-02 18:35 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -133,11 +133,11 @@ Knicks vs. Bucks
 Right Arrow
 Kel'el Ware Over 22.5 Points & Rebounds (-115)
 ### Top Stories
-[![NBA Best Bets for Celtics vs Hornets, Thunder vs Nets, More \(Wednesday, December 2\)](https://images.actionnetwork.com/blog/2026/11/NBABestBets122262.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-hornets-thunder-vs-nets-more-wednesday-december-2)
+[![NBA Best Bets for Hornets vs Celtics, Nets vs Thunder, More \(Wednesday, Dec. 2\)](https://images.actionnetwork.com/blog/2026/11/NBABestBets122262.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-hornets-thunder-vs-nets-more-wednesday-december-2)
 NBA
-[NBA Best Bets for Celtics vs Hornets, Thunder vs Nets, More (Wednesday, December 2)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-hornets-thunder-vs-nets-more-wednesday-december-2)
+[NBA Best Bets for Hornets vs Celtics, Nets vs Thunder, More (Wednesday, Dec. 2)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-hornets-thunder-vs-nets-more-wednesday-december-2)
 Action Network Staff
-7 hours ago
+22 mins ago
 [![NBA Prop Ladders, Escalator Picks for Jalen Johnson, Scottie Barnes \(Wednesday, Dec. 2\)](https://images.actionnetwork.com/blog/2026/12/NBA-Prop-Ladders-1222026.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-jalen-johnson-scottie-barnes-wednesday-dec-2)
 NBA
 [NBA Prop Ladders, Escalator Picks for Jalen Johnson, Scottie Barnes (Wednesday, Dec. 2)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-jalen-johnson-scottie-barnes-wednesday-dec-2)
@@ -147,7 +147,7 @@ Ameer Tyree
 NBA
 [Hornets vs Celtics Prediction, Pick, NBA Odds for Wednesday, December 2](https://www.actionnetwork.com/nba/charlotte-hornets-vs-boston-celtics-prediction-pick-nba-odds-wednesday-december-2)
 Brandon Kravitz
-8 hours ago
+9 hours ago
 [![Nuggets vs 76ers Prediction, Pick, NBA Odds for Wednesday, December 2](https://images.actionnetwork.com/blog/2026/12/Nuggets-76ers-NBA-12_02.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-philadelphia-76ers-prediction-pick-nba-odds-wednesday-december-2)
 NBA
 [Nuggets vs 76ers Prediction, Pick, NBA Odds for Wednesday, December 2](https://www.actionnetwork.com/nba/denver-nuggets-vs-philadelphia-76ers-prediction-pick-nba-odds-wednesday-december-2)
@@ -162,22 +162,22 @@ Brandon Kravitz
 NBA
 [Grizzlies vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 2](https://www.actionnetwork.com/nba/memphis-grizzlies-vs-detroit-pistons-prediction-pick-nba-odds-wednesday-december-2)
 Matt Moore
-2 hours ago
+3 hours ago
 [![NBA Prop Bet for Thunder vs Nets on Wednesday, December 2](https://images.actionnetwork.com/blog/2026/12/NBAPropBomb122.jpg)](https://www.actionnetwork.com/nba/nba-prop-bet-for-thunder-vs-nets-on-wednesday-december-2)
 NBA
 [NBA Prop Bet for Thunder vs Nets on Wednesday, December 2](https://www.actionnetwork.com/nba/nba-prop-bet-for-thunder-vs-nets-on-wednesday-december-2)
 Prop Bomb
-3 hours ago
+4 hours ago
 [![Knicks vs Bucks Prediction, Pick, NBA Odds for Wednesday, December 2](https://images.actionnetwork.com/blog/2026/12/brunso.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-milwaukee-bucks-prediction-pick-nba-odds-wednesday-december-2)
 NBA
 [Knicks vs Bucks Prediction, Pick, NBA Odds for Wednesday, December 2](https://www.actionnetwork.com/nba/new-york-knicks-vs-milwaukee-bucks-prediction-pick-nba-odds-wednesday-december-2)
 Bryan Fonseca
-6 hours ago
+7 hours ago
 [![NBA Parlay Picks: +415 Prediction for Wednesday, December 2](https://images.actionnetwork.com/blog/2026/11/NBA-Moneyline-Parlay-12_02.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-415-prediction-for-wednesday-december-2)
 NBA
 [NBA Parlay Picks: +415 Prediction for Wednesday, December 2](https://www.actionnetwork.com/nba/nba-parlay-picks-415-prediction-for-wednesday-december-2)
 Ryan Minion
-7 hours ago
+8 hours ago
 [![Pacers vs Hawks Prediction, Pick, NBA Odds for Wednesday, December 2](https://images.actionnetwork.com/blog/2026/12/Pacers-vs-Hawks-12_02_26.jpg)](https://www.actionnetwork.com/nba/pacers-vs-hawks-prediction-pick-nba-odds-for-wednesday-december-2)
 NBA
 [Pacers vs Hawks Prediction, Pick, NBA Odds for Wednesday, December 2](https://www.actionnetwork.com/nba/pacers-vs-hawks-prediction-pick-nba-odds-for-wednesday-december-2)
@@ -190,5 +190,5 @@ Ameer Tyree
 4 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=922bd031-ed2b-45e7-a650-7d1b409c76b9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=636d9de3-ef70-4fd0-a3d8-1c499733cd4f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-bets-for-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=164&tw_session_id=1796252574010-493204076&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=922bd031-ed2b-45e7-a650-7d1b409c76b9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=636d9de3-ef70-4fd0-a3d8-1c499733cd4f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-bets-for-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=164&tw_session_id=1796252574010-493204076&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1946e353-8ad7-4240-b34d-6dc9bd238d82&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=636d9de3-ef70-4fd0-a3d8-1c499733cd4f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-bets-for-wednesday-december-2&tw_engaged_ms=7391&tw_iframe_status=0&tw_pid_src=2&tw_session_count=164&tw_session_id=1796252574010-493204076&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1946e353-8ad7-4240-b34d-6dc9bd238d82&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=636d9de3-ef70-4fd0-a3d8-1c499733cd4f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-bets-for-wednesday-december-2&tw_engaged_ms=7391&tw_iframe_status=0&tw_pid_src=2&tw_session_count=164&tw_session_id=1796252574010-493204076&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=d8f07a44-1a85-4cfb-a943-040905f9b175&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7dd5a18c-0933-40ed-b841-8648900c0d20&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-bets-for-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=164&tw_session_id=1796252574010-493204076&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=d8f07a44-1a85-4cfb-a943-040905f9b175&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7dd5a18c-0933-40ed-b841-8648900c0d20&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-bets-for-wednesday-december-2&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=164&tw_session_id=1796252574010-493204076&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=a9ad482e-1732-47a0-8ebd-0d50c73cf476&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7dd5a18c-0933-40ed-b841-8648900c0d20&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-bets-for-wednesday-december-2&tw_engaged_ms=7273&tw_iframe_status=0&tw_pid_src=2&tw_session_count=164&tw_session_id=1796252574010-493204076&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=a9ad482e-1732-47a0-8ebd-0d50c73cf476&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7dd5a18c-0933-40ed-b841-8648900c0d20&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-bets-for-wednesday-december-2&tw_engaged_ms=7273&tw_iframe_status=0&tw_pid_src=2&tw_session_count=164&tw_session_id=1796252574010-493204076&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-02 18:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-02 18:35 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jordan Clarkson](https://images.fantasypros.com/images/players/nba/2837/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-clarkson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jordan-clarkson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jordan-clarkson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jordan-clarkson.php)
+[Jordan Clarkson (foot) ruled out Wednesday ](https://www.fantasypros.com/nba/news/624188/jordan-clarkson-foot-ruled-out-wednesday.php)  
+
+Wed, Dec 2nd 5:54pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jordan Clarkson has been ruled out for Wednesday’s game against the Bucks. 
+**_Fantasy Impact:_** Clarkson remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Andre Drummond](https://images.fantasypros.com/images/players/nba/2718/headshot/100x100.png)](https://www.fantasypros.com/nba/players/andre-drummond.php)
+C - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/andre-drummond.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/andre-drummond.php)  
+[» More News](https://www.fantasypros.com/nba/news/andre-drummond.php)
+[Andre Drummond (concussion) ruled out Wednesday ](https://www.fantasypros.com/nba/news/624187/andre-drummond-concussion-ruled-out-wednesday.php)  
+
+Wed, Dec 2nd 5:54pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Andre Drummond has been ruled out for Wednesday’s game against the Bucks. 
+**_Fantasy Impact:_** Drummond will remain sidelined in the concussion protocol. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Matisse Thybulle](https://images.fantasypros.com/images/players/nba/4487/headshot/100x100.png)](https://www.fantasypros.com/nba/players/matisse-thybulle.php)
 G - LAL
 [» Rankings](https://www.fantasypros.com/nba/players/matisse-thybulle.php)  
@@ -256,34 +284,6 @@ Wed, Dec 2nd 1:53pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Dean Wade has been ruled out for Wednesday’s game against the Nuggets. 
 **_Fantasy Impact:_** Wade will sit the second game of the back-to-back for the 76ers. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jock Landale](https://images.fantasypros.com/images/players/nba/5386/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jock-landale.php)
-C - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/jock-landale.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jock-landale.php)  
-[» More News](https://www.fantasypros.com/nba/news/jock-landale.php)
-[Jock Landale (toe) listed questionable Wednesday ](https://www.fantasypros.com/nba/news/624102/jock-landale-toe-listed-questionable-wednesday.php)  
-
-Wed, Dec 2nd 1:52pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jock Landale is listed as questionable for Wednesday’s game against the Pacers. 
-**_Fantasy Impact:_** Landale is looking to return from a lengthy absence due to a toe injury. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Scottie Barnes](https://images.fantasypros.com/images/players/nba/5318/headshot/100x100.png)](https://www.fantasypros.com/nba/players/scottie-barnes.php)
-F - TOR
-[» Rankings](https://www.fantasypros.com/nba/players/scottie-barnes.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/scottie-barnes.php)  
-[» More News](https://www.fantasypros.com/nba/news/scottie-barnes.php)
-[Scottie Barnes (knee) listed questionable Wednesday ](https://www.fantasypros.com/nba/news/624101/scottie-barnes-knee-listed-questionable-wednesday.php)  
-
-Wed, Dec 2nd 1:51pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Scottie Barnes is listed as questionable for Wednesday’s game against the Spurs. 
-**_Fantasy Impact:_** Barnes is coming off a huge four-game stretch. His status will need to be monitored closer to tip-off. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

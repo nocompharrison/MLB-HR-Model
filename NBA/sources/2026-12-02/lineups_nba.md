@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-02 18:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-02 18:35 ET -->
 
 
 ---
@@ -3466,16 +3466,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
- Loading notifications... 
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)12 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3483,23 +3483,23 @@ Your command centre for offers
 
  Our NBA player prop picks and best bets for today’s action with plays on Wendell Carter Jr. and Amen Thompson from Lineups.com. 
 
-![Image 24: amen thompson](https://www.lineups.com/wp-content/uploads/2026/11/amenthompson-760x400.jpg)
+![Image 26: amen thompson](https://www.lineups.com/wp-content/uploads/2026/11/amenthompson-760x400.jpg)
 
-![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+![Image 27: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
 3 mins read Published: Nov. 28, 2026 Updated: Nov. 28, 2026
 
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/&title=NBA%20Player%20Props%20Today:%20Wendell%20Carter%20Jr.%20and%20Amen%20Thompson%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Wendell%20Carter%20Jr.%20and%20Amen%20Thompson%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/)
+[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/&title=NBA%20Player%20Props%20Today:%20Wendell%20Carter%20Jr.%20and%20Amen%20Thompson%20Best%20Bets)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Wendell%20Carter%20Jr.%20and%20Amen%20Thompson%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-wendell-carter-jr-lebron-james-and-amen-thompson-best-bets/)
 
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 35: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
 
 We’ve got a compact five-game slate beginning at 5 p.m. ET Saturday, one highlighted by a 76ers-Rockets clash that caps off the night. Now that our bellies are full from Thanksgiving meals and leftovers, we can get back into the grind!
 
-[![Image 34: Fliff](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/bf9e97ba-6a51-4a6a-3a32-1ff8c5c89300/public)](https://www.lineups.com/claim/fliff-swsc/?cid=fliff-dfs&tag=operator-column-logo&aid=fliff&geo=US-SC)
+[![Image 36: Fliff](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/bf9e97ba-6a51-4a6a-3a32-1ff8c5c89300/public)](https://www.lineups.com/claim/fliff-swsc/?cid=fliff-dfs&tag=operator-column-logo&aid=fliff&geo=US-SC)
 
 4.6/5 Rating
 
@@ -3526,6 +3526,18 @@ Let’s dive into three player props that catch our eye for Saturday’s action.
 
 ### **Wendell Carter Jr. (Magic vs. Wizards) Over Rebounds**
 
+[](https://www.lineups.com/)
+
+![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10213.png)Wendell Carter Jr.
+
+[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/661989/kalshi_sc)[O/U Points Scored (@ DAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/661989/kalshi_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/661989/kalshi_sc)
+
+[![Image 39: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661989/kalshi_sc)[O/U Total Rebounds (@ DAL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661989/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/661989/kalshi_sc)
+
+[![Image 40: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661989/kalshi_sc)[O/U Total Assists (@ DAL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/661989/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/661989/kalshi_sc)
+
+[![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/wendell_carter_jr./player_104945 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 Carter has always been an above-average rebounder, and thanks in no small part to playing a significant chunk of this season to date without Paolo Banchero (ankle), the big man’s 8.8 boards per game are his highest since the 2021-22 season. Carter has picked it up on the offensive glass in particular, where his 2.6 offensive rebounds per contest qualify as his highest figure since the 2019-20 campaign.
 
 Carter has recorded at least eight rebounds in 12 of 17 games so far, and he’s finished right on the hook with seven boards on three of the four occasions he’s failed to get there. Carter pulled down nine boards the last time he saw the Wizards as well, and Washington checks in allowing the fourth-most rebounds per game to centers (16.0). Additionally, Carter is averaging 10.0 rebounds per 36 minutes with Banchero off the floor, and the 31.8% offensive rebounding rate the Wizards concede at home dovetails well with Carter’s aforementioned success on that end of the floor.
@@ -3533,6 +3545,18 @@ Carter has recorded at least eight rebounds in 12 of 17 games so far, and he’s
 **Original Line Publish:** 7.5
 
 ### **Amen Thompson (Rockets vs. 76ers) Over Points + Rebounds**
+
+[](https://www.lineups.com/)
+
+![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10200.png)Amen Thompson
+
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/188709/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/188709/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/188709/kalshi_sc)
+
+[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/188709/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/188709/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/188709/kalshi_sc)
+
+[![Image 45: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/188709/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/188709/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/188709/kalshi_sc)
+
+[![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/amen_thompson/player_188709 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Thompson is putting together a third consecutive productive season, averaging 16.4 points, 7.1 rebounds and 3.3 assists per contest while shooting a career-high 56.3% overall, including a career-best 35.3% from three-point range. The 2023 fourth overall pick has been cooking during the latter portion of November as well, averaging 27.4 points + rebounds across 30.0 minutes per contest over the last five games, a stretch where he’s shot a blistering 68.3% while going 4-for-6 from behind the arc.
 
@@ -3568,27 +3592,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Cooper Flagg](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-01T015128Z_1260755905_MT1USATODAY30483501_RTRMADP_3_NBA-BOSTON-CELTICS-AT-DALLAS-MAVERICKS-1-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)
+[![Image 47: Cooper Flagg](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-01T015128Z_1260755905_MT1USATODAY30483501_RTRMADP_3_NBA-BOSTON-CELTICS-AT-DALLAS-MAVERICKS-1-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)
 
 [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)
 #### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)[NBA First Basket Picks Today (12/2/26): Cooper Flagg +700](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)
 
-[![Image 36: Chris Gotterup](https://www.lineups.com/wp-content/uploads/2026/12/Chris-Gotterup-150x150.jpg)](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
+[![Image 48: Chris Gotterup](https://www.lineups.com/wp-content/uploads/2026/12/Chris-Gotterup-150x150.jpg)](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
 
 [](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
 #### [](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)[2026 Hero World Challenge Odds, Picks, Predictions: Best Bets](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
 
-[![Image 37: Von Miller](https://www.lineups.com/wp-content/uploads/2026/12/vonmiller-150x150.jpg)](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
+[![Image 49: Von Miller](https://www.lineups.com/wp-content/uploads/2026/12/vonmiller-150x150.jpg)](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
 
 [](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
 #### [](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)[Cowboys Release Von Miller After 12 Games, Activate Devin Moore](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
 
-[![Image 38: Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Jokic-150x150.jpg)](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
+[![Image 50: Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Jokic-150x150.jpg)](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
 
 [](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
 #### [](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)[Nuggets-76ers NBA Picks, Predictions & Odds for Wednesday, December 2, 2026](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
 
-[![Image 39: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
+[![Image 51: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)[NBA Player Props Today: Tyrese Maxey, Paul George and Shai Gilgeous-Alexander Best Bets](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
@@ -3599,7 +3623,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 52: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 53: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -3614,7 +3638,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Cooper Flagg](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-01T015128Z_1260755905_MT1USATODAY30483501_RTRMADP_3_NBA-BOSTON-CELTICS-AT-DALLAS-MAVERICKS-1-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)
+[![Image 54: Cooper Flagg](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-01T015128Z_1260755905_MT1USATODAY30483501_RTRMADP_3_NBA-BOSTON-CELTICS-AT-DALLAS-MAVERICKS-1-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3624,7 +3648,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 02, 2026
 
-[![Image 43: Chris Gotterup](https://www.lineups.com/wp-content/uploads/2026/12/Chris-Gotterup-390x230.jpg)](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
+[![Image 55: Chris Gotterup](https://www.lineups.com/wp-content/uploads/2026/12/Chris-Gotterup-390x230.jpg)](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
 
 [Golf Articles](https://www.lineups.com/golf-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3634,7 +3658,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [John Haslbauer](https://www.lineups.com/author/john-haslbauer/)December 02, 2026
 
-[![Image 44: Von Miller](https://www.lineups.com/wp-content/uploads/2026/12/vonmiller-390x230.jpg)](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
+[![Image 56: Von Miller](https://www.lineups.com/wp-content/uploads/2026/12/vonmiller-390x230.jpg)](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3644,7 +3668,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Lineups Newsroom](https://www.lineups.com/author/lineups-staff/)December 02, 2026
 
-[![Image 45: Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Jokic-390x230.jpg)](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
+[![Image 57: Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Jokic-390x230.jpg)](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3654,7 +3678,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 02, 2026
 
-[![Image 46: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
+[![Image 58: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3664,7 +3688,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 02, 2026
 
-[![Image 47: Brayden Point](https://www.lineups.com/wp-content/uploads/2026/12/Brayden-Point-390x230.jpg)](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)
+[![Image 59: Brayden Point](https://www.lineups.com/wp-content/uploads/2026/12/Brayden-Point-390x230.jpg)](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4054,16 +4078,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
- Loading notifications... 
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)12 hours ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4071,19 +4095,19 @@ Your command centre for offers
 
  Our NBA first basket pick for Magic vs. Mavericks on 12/2 is Cooper Flagg. See the opening tip strategy, his first basket stats and the latest odds. 
 
-![Image 24: Cooper Flagg](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-01T015128Z_1260755905_MT1USATODAY30483501_RTRMADP_3_NBA-BOSTON-CELTICS-AT-DALLAS-MAVERICKS-1-760x400.jpg)
+![Image 26: Cooper Flagg](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-01T015128Z_1260755905_MT1USATODAY30483501_RTRMADP_3_NBA-BOSTON-CELTICS-AT-DALLAS-MAVERICKS-1-760x400.jpg)
 
-![Image 25: Patrick Monnin Avatar](https://www.lineups.com/wp-content/uploads/2026/10/Patrick-Monnin-Lineups-Author-500x500-1-120x120.webp)
+![Image 27: Patrick Monnin Avatar](https://www.lineups.com/wp-content/uploads/2026/10/Patrick-Monnin-Lineups-Author-500x500-1-120x120.webp)
 
 [Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)
 
 2 mins read Published: Dec. 2, 2026 Updated: Dec. 2, 2026
 
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/&title=NBA%20First%20Basket%20Picks%20Today%20(12/2/26):%20Cooper%20Flagg%20+700)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20First%20Basket%20Picks%20Today%20(12/2/26):%20Cooper%20Flagg%20+700&body=https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)
+[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/&title=NBA%20First%20Basket%20Picks%20Today%20(12/2/26):%20Cooper%20Flagg%20+700)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20First%20Basket%20Picks%20Today%20(12/2/26):%20Cooper%20Flagg%20+700&body=https://www.lineups.com/articles/nba-first-basket-picks-today-12-2-26-cooper-flagg-600/)
 
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/pmonnin21)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:patrick.monnin@catenamedia.com)
+[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/pmonnin21)[![Image 35: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:patrick.monnin@catenamedia.com)
 
 We. Are. Back.
 
@@ -4159,27 +4183,27 @@ For more on how the market works, plus jump ball and opening-play strategy, see 
 
 ## Latest Betting News
 
-[![Image 34: Chris Gotterup](https://www.lineups.com/wp-content/uploads/2026/12/Chris-Gotterup-150x150.jpg)](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
+[![Image 36: Chris Gotterup](https://www.lineups.com/wp-content/uploads/2026/12/Chris-Gotterup-150x150.jpg)](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
 
 [](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
 #### [](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)[2026 Hero World Challenge Odds, Picks, Predictions: Best Bets](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
 
-[![Image 35: Von Miller](https://www.lineups.com/wp-content/uploads/2026/12/vonmiller-150x150.jpg)](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
+[![Image 37: Von Miller](https://www.lineups.com/wp-content/uploads/2026/12/vonmiller-150x150.jpg)](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
 
 [](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
 #### [](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)[Cowboys Release Von Miller After 12 Games, Activate Devin Moore](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
 
-[![Image 36: Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Jokic-150x150.jpg)](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
+[![Image 38: Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Jokic-150x150.jpg)](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
 
 [](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
 #### [](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)[Nuggets-76ers NBA Picks, Predictions & Odds for Wednesday, December 2, 2026](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
 
-[![Image 37: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
+[![Image 39: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)[NBA Player Props Today: Tyrese Maxey, Paul George and Shai Gilgeous-Alexander Best Bets](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
 
-[![Image 38: Brayden Point](https://www.lineups.com/wp-content/uploads/2026/12/Brayden-Point-150x150.jpg)](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)
+[![Image 40: Brayden Point](https://www.lineups.com/wp-content/uploads/2026/12/Brayden-Point-150x150.jpg)](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)
 
 [](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)
 #### [](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)[Lightning-Canadiens NHL Picks, Predictions & Odds for Wednesday, December 2, 2026](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)
@@ -4190,7 +4214,7 @@ About the Author
 
 [Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)
 
-[![Image 39: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/pmonnin21)[![Image 40: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:patrick.monnin@catenamedia.com)
+[![Image 41: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/pmonnin21)[![Image 42: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:patrick.monnin@catenamedia.com)
 
 With over a half-decade of editorial experience, Patrick has built his career covering the online gambling industry. From sports betting and iGaming to the rise of sweepstakes casinos and prediction markets, his industry analysis has been featured on outlets such as Legal Sports Report, Bonus.com, Gaming Today, Lineups, and more. He currently serves as an editor at Lineups, where he focuses on tracking the industry's continued expansion into new markets and emerging verticals.
 
@@ -4202,7 +4226,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
  Related Stories 
 
-[![Image 41: Chris Gotterup](https://www.lineups.com/wp-content/uploads/2026/12/Chris-Gotterup-390x230.jpg)](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
+[![Image 43: Chris Gotterup](https://www.lineups.com/wp-content/uploads/2026/12/Chris-Gotterup-390x230.jpg)](https://www.lineups.com/articles/2026-hero-world-challenge-odds-picks-predictions-best-bets/)
 
 [Golf Articles](https://www.lineups.com/golf-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4212,7 +4236,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [John Haslbauer](https://www.lineups.com/author/john-haslbauer/)December 02, 2026
 
-[![Image 42: Von Miller](https://www.lineups.com/wp-content/uploads/2026/12/vonmiller-390x230.jpg)](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
+[![Image 44: Von Miller](https://www.lineups.com/wp-content/uploads/2026/12/vonmiller-390x230.jpg)](https://www.lineups.com/articles/cowboys-release-von-miller-after-12-games-activate-devin-moore/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4222,7 +4246,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Lineups Newsroom](https://www.lineups.com/author/lineups-staff/)December 02, 2026
 
-[![Image 43: Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Jokic-390x230.jpg)](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
+[![Image 45: Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Jokic-390x230.jpg)](https://www.lineups.com/articles/nuggets-76ers-nba-picks-predictions-odds-for-wednesday-december-2-2026/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4232,7 +4256,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 02, 2026
 
-[![Image 44: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
+[![Image 46: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-tyrese-maxey-paul-george-and-shai-gilgeous-alexander-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4242,7 +4266,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 02, 2026
 
-[![Image 45: Brayden Point](https://www.lineups.com/wp-content/uploads/2026/12/Brayden-Point-390x230.jpg)](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)
+[![Image 47: Brayden Point](https://www.lineups.com/wp-content/uploads/2026/12/Brayden-Point-390x230.jpg)](https://www.lineups.com/articles/lightning-canadiens-nhl-picks-predictions-odds-for-wednesday-december-2-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4252,7 +4276,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 02, 2026
 
-[![Image 46: Mason McTavish](https://www.lineups.com/wp-content/uploads/2026/12/Mason-McTavish-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brayden-point-mason-mctavish-anders-lee-best-bets/)
+[![Image 48: Mason McTavish](https://www.lineups.com/wp-content/uploads/2026/12/Mason-McTavish-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-brayden-point-mason-mctavish-anders-lee-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 

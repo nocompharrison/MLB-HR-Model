@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-02 18:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-02 18:35 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -16,7 +16,7 @@ Skip to main content Skip to navigation
 *   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  15-7  
 *   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET  13-7  
 
-4:00 PM
+7:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910077/nuggets-76ers)
 
@@ -25,7 +25,7 @@ Skip to main content Skip to navigation
 *   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/den.png&w=32&h=32&scale=crop&cquality=40&location=origin)DEN  11-8  
 *   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phi.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHI  17-5  
 
-4:00 PM
+7:00 PM
 
 NBA TV
 
@@ -36,7 +36,7 @@ NBA TV
 *   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cha.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHA  5-14  
 *   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS  13-8  
 
-4:30 PM
+7:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910079/magic-mavericks)
 
@@ -45,7 +45,7 @@ NBA TV
 *   ![Image 8](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/orl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ORL  9-10  
 *   ![Image 9](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/dal.png&w=32&h=32&scale=crop&cquality=40&location=origin)DAL  12-8  
 
-5:00 PM
+8:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910080/knicks-bucks)
 
@@ -54,7 +54,7 @@ NBA TV
 *   ![Image 10](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ny.png&w=32&h=32&scale=crop&cquality=40&location=origin)NY  12-9  
 *   ![Image 11](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mil.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIL  4-18  
 
-5:00 PM
+8:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910081/lakers-pelicans)
 
@@ -63,7 +63,7 @@ NBA TV
 *   ![Image 12](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lal.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAL  16-5  
 *   ![Image 13](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/no.png&w=32&h=32&scale=crop&cquality=40&location=origin)NO  7-15  
 
-5:00 PM
+8:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910082/nets-thunder)
 
@@ -72,7 +72,7 @@ NBA TV
 *   ![Image 14](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN  5-15  
 *   ![Image 15](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/okc.png&w=32&h=32&scale=crop&cquality=40&location=origin)OKC  11-10  
 
-5:00 PM
+8:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910085/pacers-hawks)
 
@@ -81,7 +81,7 @@ NBA TV
 *   ![Image 16](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ind.png&w=32&h=32&scale=crop&cquality=40&location=origin)IND  7-14  
 *   ![Image 17](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/atl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ATL  13-7  
 
-5:00 PM
+8:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs)
 
@@ -90,7 +90,7 @@ NBA TV
 *   ![Image 18](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  8-12  
 *   ![Image 19](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sa.png&w=32&h=32&scale=crop&cquality=40&location=origin)SA  17-5  
 
-5:00 PM
+8:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910083/kings-suns)
 
@@ -99,7 +99,7 @@ NBA TV
 *   ![Image 20](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sac.png&w=32&h=32&scale=crop&cquality=40&location=origin)SAC  2-18  
 *   ![Image 21](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  9-11  
 
-6:00 PM
+9:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910084/timberwolves-clippers)
 
@@ -108,7 +108,7 @@ NBA TV
 *   ![Image 22](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/min.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIN  16-6  
 *   ![Image 23](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lac.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAC  5-15  
 
-7:30 PM
+10:30 PM
 
 NBA TV
 
@@ -150,7 +150,6 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Jock Landale](https://www.espn.com/nba/player/_/id/3146557/jock-landale) | C | Dec 2 | Out | Dec 2: Landale (toe) is listed as questionable for Wednesday's game against Indiana. |
 | [Asa Newell](https://www.espn.com/nba/player/_/id/4873201/asa-newell) | F | Mar 17 | Out | Nov 17: Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports. |
 | [CJ McCollum](https://www.espn.com/nba/player/_/id/2490149/cj-mccollum) | G | Dec 19 | Out | Nov 17: McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network. |
 | [Mouhamed Gueye](https://www.espn.com/nba/player/_/id/4712863/mouhamed-gueye) | F | Dec 12 | Out | Nov 12: Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports. |
@@ -182,7 +181,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [James Harden](https://www.espn.com/nba/player/_/id/3992/james-harden) | G | Dec 3 | Day-To-Day | Dec 2: Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports. |
+| [James Harden](https://www.espn.com/nba/player/_/id/3992/james-harden) | G | Dec 3 | Day-To-Day | Dec 2: Harden (illness) is questionable for Thursday's game against Chicago. |
 | [Norchad Omier](https://www.espn.com/nba/player/_/id/4702134/norchad-omier) | C | Jan 13 | Out | Dec 1: Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports. |
 | [Nae'Qwan Tomlin](https://www.espn.com/nba/player/_/id/5106268/naeqwan-tomlin) | F | Dec 15 | Out | Nov 30: Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury. |
 | [Evan Mobley](https://www.espn.com/nba/player/_/id/4432158/evan-mobley) | C | Dec 10 | Out | Nov 30: Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks. |
@@ -194,7 +193,7 @@ NBA TV
 | [Tobi Lawal](https://www.espn.com/nba/player/_/id/5106040/tobi-lawal) | F | Dec 14 | Out | Dec 1: Lawal (groin) won't play Wednesday versus the Magic. |
 | [Marcus Sasser](https://www.espn.com/nba/player/_/id/4432107/marcus-sasser) | G | Dec 4 | Out | Dec 1: Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy. |
 | [Tarik Biberovic](https://www.espn.com/nba/player/_/id/5148538/tarik-biberovic) | F | Dec 19 | Out | Dec 1: Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic. |
-| [Caleb Martin](https://www.espn.com/nba/player/_/id/3138160/caleb-martin) | F | Dec 2 | Day-To-Day | Dec 1: Martin (ankle) is doubtful for Wednesday's game against the Magic. |
+| [Caleb Martin](https://www.espn.com/nba/player/_/id/3138160/caleb-martin) | F | Dec 4 | Day-To-Day | Dec 1: Martin (ankle) is doubtful for Wednesday's game against the Magic. |
 | [Dereck Lively II](https://www.espn.com/nba/player/_/id/4683688/dereck-lively-ii) | C | Dec 14 | Out | Nov 29: Lively (foot) has been ruled out for Monday's game against Boston. |
 | [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 14 | Out | Nov 26: De Larrea (knee) is out for Friday's game against the Suns. |
 
@@ -202,8 +201,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Christian Braun](https://www.espn.com/nba/player/_/id/4431767/christian-braun) | G | Dec 2 | Day-To-Day | Dec 1: Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia. |
-| [Spencer Jones](https://www.espn.com/nba/player/_/id/4592427/spencer-jones) | F | Dec 6 | Out | Dec 1: Jones (thumb) has been ruled out for Wednesday's game against the 76ers. |
+| [Spencer Jones](https://www.espn.com/nba/player/_/id/4592427/spencer-jones) | F | Dec 17 | Out | Dec 2: Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports. |
 
 ![Image 34: Detroit Pistons](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/det.png&h=40&w=40)Detroit Pistons
 
@@ -211,7 +209,6 @@ NBA TV
 | --- | --- | --- | --- | --- |
 | [Jalen Duren](https://www.espn.com/nba/player/_/id/4433621/jalen-duren) | C | Dec 13 | Out | Dec 2: Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports. |
 | [Cade Cunningham](https://www.espn.com/nba/player/_/id/4432166/cade-cunningham) | G | Dec 5 | Out | Dec 2: Cunningham (knee) is listed as out for Wednesday's game versus Memphis. |
-| [Paul Reed](https://www.espn.com/nba/player/_/id/4278562/paul-reed) | F | Dec 2 | Day-To-Day | Dec 1: Reed (wrist) is questionable for Wednesday's game against the Grizzlies. |
 | [Kevin Huerter](https://www.espn.com/nba/player/_/id/4066372/kevin-huerter) | G | Dec 2 | Day-To-Day | Dec 1: Huerter (calf) is questionable for Wednesday's game against the Grizzlies. |
 | [Ebuka Okorie](https://www.espn.com/nba/player/_/id/5258459/ebuka-okorie) | G | Dec 13 | Out | Nov 24: The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com. |
 | [Taurean Prince](https://www.espn.com/nba/player/_/id/2990962/taurean-prince) | F | Dec 26 | Out | Nov 24: Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports. |
@@ -296,9 +293,9 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Josh Hart](https://www.espn.com/nba/player/_/id/3062679/josh-hart) | G | Dec 2 | Day-To-Day | Dec 2: Hart (calf) is listed as probable for Wednesday's game versus Milwaukee. |
 | [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 6 | Out | Dec 2: Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee. |
 | [Andre Drummond](https://www.espn.com/nba/player/_/id/6585/andre-drummond) | C | Dec 6 | Out | Dec 2: Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee. |
-| [Josh Hart](https://www.espn.com/nba/player/_/id/3062679/josh-hart) | G | Dec 2 | Day-To-Day | Dec 2: Hart (calf) is listed as questionable for Wednesday's game against the Bucks. |
 
 ![Image 44: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
 
@@ -323,11 +320,11 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [LeBron James](https://www.espn.com/nba/player/_/id/1966/lebron-james) | F | Dec 4 | Out | Dec 2: James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports. |
 | [Dominick Barlow](https://www.espn.com/nba/player/_/id/4870562/dominick-barlow) | F | Dec 4 | Out | Dec 2: Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports. |
 | [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 4 | Out | Dec 2: Wade (hamstring) has been ruled out for Wednesday's game against Denver. |
 | [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 4 | Out | Dec 2: Brown (hamstring) has been ruled out for Wednesday's game against Denver, |
 | [Joel Embiid](https://www.espn.com/nba/player/_/id/3059318/joel-embiid) | C | Dec 4 | Out | Dec 2: Embiid (foot) is listed as out for Wednesday's game versus Denver. |
-| [LeBron James](https://www.espn.com/nba/player/_/id/1966/lebron-james) | F | Dec 2 | Day-To-Day | Dec 2: James (back) is doubtful for Wednesday's game against Denver. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
 
 ![Image 47: Phoenix Suns](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phx.png&h=40&w=40)Phoenix Suns
@@ -352,7 +349,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Zach LaVine](https://www.espn.com/nba/player/_/id/3064440/zach-lavine) | G | Dec 6 | Out | Dec 1: LaVine (knee) is listed as out for Wednesday's game versus Phoenix. |
+| [Zach LaVine](https://www.espn.com/nba/player/_/id/3064440/zach-lavine) | G | Dec 16 | Out | Dec 2: LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports. |
 | [Ben Simmons](https://www.espn.com/nba/player/_/id/3907387/ben-simmons) | G | Oct 1 | Out | Oct 21: Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports. |
 
 ![Image 50: San Antonio Spurs](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sa.png&h=40&w=40)San Antonio Spurs
@@ -395,65 +392,41 @@ Data Provided by Rotowire
 
 Sponsored Headlines
 
-[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[Oregon: Worst ZIP Codes For Car Insurance (Is Yours On The List?)The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "Oregon: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
 
-Undo
+[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
 
-[](https://l.ottoinsurance.com/n)[Most Expensive Zip Codes for Insurance in Oregon (Is Yours On The List?)OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://l.ottoinsurance.com/n "Most Expensive Zip Codes for Insurance in Oregon (Is Yours On The List?)")
+[](https://healthylife-mag.com/nv-pv-tb-letter-v3)[Men Over 60: If You're Up More Than Twice a Night, Read This WithinMag | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://healthylife-mag.com/nv-pv-tb-letter-v3 "Men Over 60: If You're Up More Than Twice a Night, Read This")
 
-Undo
+[](https://try.takeprofittrader.com/5daycourse-t)[Day Trading for Beginners: Free 5 Day Email Course A free 5 day email course for beginners: how day trading works, one short lesson a day. No card needed. Test and PRO accounts are simulated.Take Profit Trader | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://try.takeprofittrader.com/5daycourse-t "Day Trading for Beginners: Free 5 Day Email Course")
 
-[](https://try.takeprofittrader.com/5daycourse-t)[Free 5 Day Course: How Day Traders Get Started Take Profit Trader | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://try.takeprofittrader.com/5daycourse-t "Free 5 Day Course: How Day Traders Get Started")
+[](https://www.homes.com/news/donnie-wahlberg-jenny-mccarthy-sell-chicago-area-home-for-2-65-million/304377740)[Donnie Wahlberg, Jenny McCarthy sell Chicago-area home for $2.65 million Homes.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.homes.com/news/donnie-wahlberg-jenny-mccarthy-sell-chicago-area-home-for-2-65-million/304377740 "Donnie Wahlberg, Jenny McCarthy sell Chicago-area home for $2.65 million")
 
-Undo
+[](https://magazine.thewearabletech.com/feeling-older-after-50)[Same Birth Year. One Body Was 30 Years Older. Researchers Didn’t Expect What Made the Difference Aging Science | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://magazine.thewearabletech.com/feeling-older-after-50 "Same Birth Year. One Body Was 30 Years Older. Researchers Didn’t Expect What Made the Difference")
 
-[](https://seniorautoquotes.com/usa-tab-1)[Oregon: Senior Drivers Did Not See This Coming Senior Auto Quotes | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://seniorautoquotes.com/usa-tab-1 "Oregon: Senior Drivers Did Not See This Coming")
+[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[Who Charges The Most For Car Insurance In South Carolina? (Check Your ZIP Code)Check rates now—many drivers are paying more than they need to.The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "Who Charges The Most For Car Insurance In South Carolina? (Check Your ZIP Code)")
 
-Undo
+[](https://www.weeklyfinancialsolutions.com/a/open-program-fdr-5)[Residents In South Carolina With Credit Card Debt Could Be In For A Big Surprise There's a way to pay off credit card debt without getting a loan. See if you are eligible for the program.Weekly Financial Solutions | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.weeklyfinancialsolutions.com/a/open-program-fdr-5 "Residents In South Carolina With Credit Card Debt Could Be In For A Big Surprise")
 
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Isn't Healing (It’s Not Just Age)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Isn't Healing (It’s Not Just Age)")
-
-Undo
-
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials Oregon Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials Oregon Officials Are Banning From Kitchens")
-
-Undo
-
-[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are A newer online application process has lowered costs for many people in their 50s and 60s. Takes about 10 minutes to check your rate.Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
-
-Undo
-
-[](https://get.thetradingpub.com/rs-day-trading-cheat-sheet-lp-ext-adn)[Avoid Bad Day Trades: The 23-Point Pre-Market Checklist The TradingPub | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Get Offer](https://get.thetradingpub.com/rs-day-trading-cheat-sheet-lp-ext-adn "Avoid Bad Day Trades: The 23-Point Pre-Market Checklist")
-
-Undo
-
-[](https://lp.nuviasmiles.com/denver-eval-native-2)[The Dalles: 24 Hour Dental Implants Take our 1-minute quiz to find out if you're eligible for our revolutionary 24-hour dental implants. Get a new smile in just 24 Hrs Nuvia Dental Implant Center | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://lp.nuviasmiles.com/denver-eval-native-2 "The Dalles: 24 Hour Dental Implants")
-
-Undo
+[](https://go.toptrendingnewstoday.com/ece0cac1-9716-4187-86eb-0f9a8e0fa6ed)[If You See This 250th Anniversary Whisky Bottle in Your State, Grab It Immediately Trending | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://go.toptrendingnewstoday.com/ece0cac1-9716-4187-86eb-0f9a8e0fa6ed "If You See This 250th Anniversary Whisky Bottle in Your State, Grab It Immediately")
 
 ### NBA News
 
-[![Image 54: Kendrick Perkins: Knicks are too 'complacent' right now](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/ss_20261202_160349321_3772453970/ss_20261202_160349321_3772453970.jpg) ## Kendrick Perkins: Knicks are too 'complacent' right now Kendrick Perkins: Knicks are too 'complacent' right now * 42m](https://www.espn.com/video/clip/_/id/50667125/knicks-too-complacent-right-now)
+[![Image 54: Kings' Zach LaVine out at least 2 more weeks due to knee pain](https://a.espncdn.com/combiner/i?img=/photo/2025/1208/r1586771_600x600_1-1.jpg&w=220) ## Kings' Zach LaVine out at least 2 more weeks due to knee pain Kings guard Zach LaVine will miss at least two more weeks due to pain around the patellar tendon in his right knee, * 15m * Anthony Slater](https://www.espn.com/nba/story/_/id/50668386/kings-zach-lavine-least-2-more-weeks-due-knee)
 
-[![Image 55: Pistons' Jalen Duren sprains ankle while rehabbing hamstring, out another week](https://a.espncdn.com/combiner/i?img=/photo/2025/1023/r1564924_600x400_3-2.jpg&w=220) ## Pistons' Jalen Duren sprains ankle while rehabbing hamstring, out another week The Pistons' Jalen Duren, who was rehabbing his hamstring, sprained his ankle during a workout Monday and is out at least another week. * 44m * Vincent Goodwill](https://www.espn.com/nba/story/_/id/50666789/pistons-duren-sprains-ankle-rehabbing-hamstring)
+[![Image 55: Kendrick Perkins: Knicks are too 'complacent' right now](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/ss_20261202_160349321_3772453970/ss_20261202_160349321_3772453970.jpg) ## Kendrick Perkins: Knicks are too 'complacent' right now Kendrick Perkins: Knicks are too 'complacent' right now * 2h](https://www.espn.com/video/clip/_/id/50667125/knicks-too-complacent-right-now)
 
-[![Image 56: Sixers' Joel Embiid, Jaylen Brown out, LeBron James doubtful against Nuggets](https://a.espncdn.com/combiner/i?img=/photo/2026/1124/r1750731_600x400_3-2.jpg&w=220) ## Sixers' Joel Embiid, Jaylen Brown out, LeBron James doubtful against Nuggets The Sixers will be without Joel Embiid and Jaylen Brown, and LeBron James is doubtful for tonight against the Nuggets. * 2h * Kris Rhim](https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets)
+[![Image 56: Pistons' Jalen Duren sprains ankle while rehabbing hamstring, out another week](https://a.espncdn.com/combiner/i?img=/photo/2025/1023/r1564924_600x400_3-2.jpg&w=220) ## Pistons' Jalen Duren sprains ankle while rehabbing hamstring, out another week The Pistons' Jalen Duren, who was rehabbing his hamstring, sprained his ankle during a workout Monday and is out at least another week. * 2h * Vincent Goodwill](https://www.espn.com/nba/story/_/id/50666789/pistons-duren-sprains-ankle-rehabbing-hamstring)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[](https://healthylife-mag.com/nv-pv-tb-letter-v3)[Men Over 60: If You're Up More Than Twice a Night, Read This Two things keep calling you back before morning. Most men only work on one.WithinMag | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://healthylife-mag.com/nv-pv-tb-letter-v3 "Men Over 60: If You're Up More Than Twice a Night, Read This")
+[](https://l.ottoinsurance.com/n)[Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)Car insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://l.ottoinsurance.com/n "Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)")
 
-Undo
+[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are A newer online application process has lowered costs for many people in their 50s and 60s. Takes about 10 minutes to check your rate.Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
 
-[](https://silentroomreview.com/)[Persistent tinnitus linked to a habit most people over 50 share Heart.Health | News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://silentroomreview.com/ "Persistent tinnitus linked to a habit most people over 50 share")
-
-Undo
-
-[](https://trk.vitalhealthscout.com/cf/r/6aff252a1c7972e72e138661)[While Her Friends Shopped For Walkers, She Signed Up For Dance Class At 81 Health Report | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://trk.vitalhealthscout.com/cf/r/6aff252a1c7972e72e138661 "While Her Friends Shopped For Walkers, She Signed Up For Dance Class At 81")
-
-Undo
+[](https://abndaily.com/f3a1438f-ba51-4bb4-b6d7-a39a7086d42f)[New Peptide Pill Ignites Rapid Muscle Growth In Men And Women Over 40 Advanced Muscle Plus | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Read More](https://abndaily.com/f3a1438f-ba51-4bb4-b6d7-a39a7086d42f "New Peptide Pill Ignites Rapid Muscle Growth In Men And Women Over 40")
 
 ![Image 57: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
@@ -472,44 +445,4 @@ Undo
 GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL.
 
 Copyright: © 2026 ESPN Enterprises, LLC. All rights reserved.
-
-![Image 58: Company Logo](https://cdn.cookielaw.org/logos/static/ot_company_logo.png)
-
-## Notice of Right to Opt Out of Sale/Sharing
-
-Some US states provide residents (or their [authorized agents](https://privacyportal-de.onetrust.com/webform/64f077b5-2f93-429f-a005-c0206ec0738e/b65ffa0c-9019-4d84-b1a8-1965ba7c989f)) with the right to opt out of “targeted advertising,” “selling,” or “sharing” of personal information, as defined by applicable laws. You can move the toggle to the left and click “Submit” to opt out of such activities occurring through this digital property. If you are logged in, we may be able to associate your choice with your account and apply it to data sharing occurring through this digital property (across your browsers and devices) as well as other digital properties of The Walt Disney Family of Companies. You can confirm the status of your choice or opt out or in by clicking “Do Not Sell or Share My Personal Information” or “Your Privacy Choices” on each property.
-
-### Manage Consent Preferences
-
-#### Selling, Sharing, Targeted Advertising
-
-- [x] Selling, Sharing, Targeted Advertising 
-
-If you are not logged in, your opt-out will be specific to this property and device or browser. For our other digital properties, to opt out, select “Do Not Sell or Share My Personal Information” or “Your Privacy Choices” on each. If you clear your tracking history or use another browser or device, you’ll need to opt out again.  
-  
-You can also submit this [opt-out form](https://usprivacy.disney.com/dnssmpi), which may enable us to apply your opt-out more broadly, for example, to stop data sharing in connection with advertising intended to reach you on platforms not operated by Disney (e.g., social media platforms).   
-  
-You may enable online, where available, a universal tool that automatically communicates your opt-out, such as Global Privacy Control (“GPC”), which we’ll process as if you had opted out through the toggle.  
-  
-Even if you opt out, you may continue to see advertising, including ads that may be based on personal information processed before you opted out. Please visit [Your US State Privacy Rights](https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/your-us-state-privacy-rights/) for more information about your rights and how to exercise them.
-
-### Cookie List
-
-Clear
-
-*   - [x] checkbox label label 
-
-Apply Cancel
-
-Consent Leg.Interest
-
-- [x] checkbox label label
-
-- [x] checkbox label label
-
-- [x] checkbox label label
-
-Submit
-
-[![Image 59: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
