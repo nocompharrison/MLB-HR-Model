@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-03 18:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-03 18:34 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -16,7 +16,7 @@ Skip to main content Skip to navigation
 *   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/wsh.png&w=32&h=32&scale=crop&cquality=40&location=origin)WSH  7-14  
 *   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mia.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIA  13-7  
 
-7:30 PM
+4:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910087/cavaliers-bulls)
 
@@ -25,7 +25,7 @@ Skip to main content Skip to navigation
 *   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cle.png&w=32&h=32&scale=crop&cquality=40&location=origin)CLE  9-12  
 *   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/chi.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHI  8-12  
 
-8:00 PM
+5:00 PM
 
 NBA TV
 
@@ -36,7 +36,7 @@ NBA TV
 *   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/utah.png&w=32&h=32&scale=crop&cquality=40&location=origin)UTAH  5-17  
 *   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/por.png&w=32&h=32&scale=crop&cquality=40&location=origin)POR  14-7  
 
-10:00 PM
+7:00 PM
 
 [Full Scoreboard »](https://www.espn.com/nba/scoreboard)
 
@@ -116,9 +116,9 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Marcus Sasser](https://www.espn.com/nba/player/_/id/4432107/marcus-sasser) | G | Dec 4 | Day-To-Day | Dec 3: Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy. |
-| [Caleb Martin](https://www.espn.com/nba/player/_/id/3138160/caleb-martin) | F | Dec 4 | Day-To-Day | Dec 3: Martin (ankle) has been ruled out for Wednesday's game against the Magic. |
-| [Tobi Lawal](https://www.espn.com/nba/player/_/id/5106040/tobi-lawal) | F | Dec 14 | Out | Dec 1: Lawal (groin) won't play Wednesday versus the Magic. |
+| [Marcus Sasser](https://www.espn.com/nba/player/_/id/4432107/marcus-sasser) | G | Dec 4 | Day-To-Day | Dec 3: Sasser (leg) is listed as doubtful for Friday's game against the Spurs. |
+| [Caleb Martin](https://www.espn.com/nba/player/_/id/3138160/caleb-martin) | F | Dec 4 | Day-To-Day | Dec 3: Martin (ankle) is doubtful for Friday's game against the Spurs. |
+| [Tobi Lawal](https://www.espn.com/nba/player/_/id/5106040/tobi-lawal) | F | Dec 4 | Out | Dec 3: Lawal (groin) is questionable for Friday's game against San Antonio. |
 | [Tarik Biberovic](https://www.espn.com/nba/player/_/id/5148538/tarik-biberovic) | F | Dec 19 | Out | Dec 1: Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic. |
 | [Dereck Lively II](https://www.espn.com/nba/player/_/id/4683688/dereck-lively-ii) | C | Dec 14 | Out | Nov 29: Lively (foot) has been ruled out for Monday's game against Boston. |
 | [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 14 | Out | Nov 26: De Larrea (knee) is out for Friday's game against the Suns. |
@@ -250,9 +250,8 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Dominick Barlow](https://www.espn.com/nba/player/_/id/4870562/dominick-barlow) | F | Dec 4 | Day-To-Day | Dec 3: Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports. |
-| [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 4 | Out | Dec 2: Wade (hamstring) has been ruled out for Wednesday's game against Denver. |
-| [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 4 | Out | Dec 2: Brown (hamstring) has been ruled out for Wednesday's game against Denver, |
+| [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 8 | Out | Dec 3: Wade (hamstring) has been ruled out for Friday's game against Atlanta. |
+| [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 8 | Out | Dec 3: Brown (hamstring) is out for Friday's game against Atlanta. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
 
 ![Image 32: Phoenix Suns](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phx.png&h=40&w=40)Phoenix Suns
@@ -283,9 +282,9 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Stephon Castle](https://www.espn.com/nba/player/_/id/4845367/stephon-castle) | G | Dec 4 | Day-To-Day | Dec 3: Castle (hip) is listed as out for Wednesday's game against the Raptors. |
+| [Stephon Castle](https://www.espn.com/nba/player/_/id/4845367/stephon-castle) | G | Dec 3 | Day-To-Day | Dec 3: Castle (hip) is listed as out for Wednesday's game against the Raptors. |
 | [Tobias Harris](https://www.espn.com/nba/player/_/id/6440/tobias-harris) | F | Dec 4 | Out | Nov 29: Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action "soon," NBA reporter Matthew Tynan reports. |
-| [Jayden Quaintance](https://www.espn.com/nba/player/_/id/5101845/jayden-quaintance) | F | Dec 4 | Out | Oct 5: Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports. |
+| [Jayden Quaintance](https://www.espn.com/nba/player/_/id/5101845/jayden-quaintance) | F | Dec 13 | Out | Oct 5: Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports. |
 
 ![Image 36: Toronto Raptors](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/tor.png&h=40&w=40)Toronto Raptors
 
@@ -317,45 +316,51 @@ NBA TV
 
 Data Provided by Rotowire
 
-You May Like
+Sponsored Headlines
 
-[](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement)[Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told Adjustable compression, side stabilizers and a gel pad to support your knee on stairs and long walks. Over 20,000 happy customers, HSA/FSA eligible, with a 90-day money-back guarantee.PeakFlex | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement "Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told")
-
-Undo
-
-[](https://l.ottoinsurance.com/n)[Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)Car insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://l.ottoinsurance.com/n "Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)")
+[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
 
 Undo
 
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Pain May Never Go Away Unless You Do This One Thing Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Pain May Never Go Away Unless You Do This One Thing")
+[](https://tracking.smartestlifestyletrends.com/fe7de892-86e1-421c-b4ca-1d3d705d5da6)[Oregon Service Helps Get New Bathroom If You Live In These Zip Codes Smart Lifestyle Trends | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://tracking.smartestlifestyletrends.com/fe7de892-86e1-421c-b4ca-1d3d705d5da6 "Oregon Service Helps Get New Bathroom If You Live In These Zip Codes")
 
 Undo
 
-[](https://articles.usautoinsurancenow.com/)[North Charleston, South Carolina: Notice for cars used less than 30 miles/day Auto insurance rates can differ widely depending on your zip code. A quick check can show you which companies are offering attractive rates in your area right now. Spend a minute comparing options and see what’s available near you.US Auto Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://articles.usautoinsurancenow.com/ "North Charleston, South Carolina: Notice for cars used less than 30 miles/day")
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
 
 Undo
 
-[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are A newer online application process has lowered costs for many people in their 50s and 60s. Takes about 10 minutes to check your rate.Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
+[](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement)[Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told Adjustable compression, side stabilizers and a gel pad to support your knee on stairs and long walks. Over 20,000 happy customers, HSA/FSA eligible, with a 90-day money-back guarantee.PeakFlex | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement "Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told")
 
 Undo
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative A doctor threw out her non-stick pans, then spent six months failing to replace them. The answer came from a lab that can't risk contamination.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
+[](https://go.crediblereviews.org/cf/r/6a31fe1dd596e50012d91282)[Seniors In Heavy Credit Card Debt Should Do This (Try It Today)Struggling with high debt? - Use this tool to get real help this month Credible Reviews | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://go.crediblereviews.org/cf/r/6a31fe1dd596e50012d91282 "Seniors In Heavy Credit Card Debt Should Do This (Try It Today)")
 
-[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)Check rates now—many drivers are paying more than they need to.The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
+Undo
 
-[](https://policyquail.com/articles/auto-insurance-shopping-shift-2)[Why More Drivers Stopped Auto-Renewing Their Car Insurance Auto insurance got much more expensive much faster than most household costs, and drivers changed how they shop.Policy Quail | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Read More](https://policyquail.com/articles/auto-insurance-shopping-shift-2 "Why More Drivers Stopped Auto-Renewing Their Car Insurance")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials Oregon Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials Oregon Officials Are Banning From Kitchens")
 
-[](https://l.ottoinsurance.com/n)[Which State Pays the Most for Car Insurance? (See Where Yours Ranks)Compare Average Car Insurance Costs by State OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Click Here](https://l.ottoinsurance.com/n "Which State Pays the Most for Car Insurance? (See Where Yours Ranks)")
+Undo
 
-[](https://try.takeprofittrader.com/5daycourse-t)[Free 5 Day Course: How Day Traders Get Started A free 5 day email course for beginners: how day trading works, one short lesson a day. No card needed. Test and PRO accounts are simulated.Take Profit Trader | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Learn More](https://try.takeprofittrader.com/5daycourse-t "Free 5 Day Course: How Day Traders Get Started")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative A doctor threw out her non-stick pans, then spent six months failing to replace them. The answer came from a lab that can't risk contamination.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
+
+Undo
+
+[](https://artpix3d.com/lp/personalized-photo-gifts)[Watch What Happens When Your Dog’s Photo Becomes a 3D Crystal See your pet’s photo come alive in 3D ArtPix 3D | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Shop Now](https://artpix3d.com/lp/personalized-photo-gifts "Watch What Happens When Your Dog’s Photo Becomes a 3D Crystal")
+
+Undo
+
+[](https://artpix3d.com/lp/personalized-photo-gifts)[Watch What Happens When Your Photo Becomes a 3D Crystal Free smiles! Christmas Gift → Upload your photo → See it in 3D ArtPix 3D | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Shop Now](https://artpix3d.com/lp/personalized-photo-gifts "Watch What Happens When Your Photo Becomes a 3D Crystal")
+
+Undo
 
 ### NBA News
 
-[![Image 39: Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160407287_3774371/ss_20261203_160407287_3774371.jpg) ## Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft * 1h](https://www.espn.com/video/clip/_/id/50678104/why-jeremy-woo-tyran-stokes-no-1-pick-2027-nba-draft)
+[![Image 39: Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160407287_3774371/ss_20261203_160407287_3774371.jpg) ## Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft Why Jeremy Woo has Tyran Stokes as his No. 1 pick in the 2027 NBA draft * 2h](https://www.espn.com/video/clip/_/id/50678104/why-jeremy-woo-tyran-stokes-no-1-pick-2027-nba-draft)
 
-[![Image 40: Why Perk believes both sides won in Green-Murray trade](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160206790_3774368972/ss_20261203_160206790_3774368972.jpg) ## Why Perk believes both sides won in Green-Murray trade Why Perk believes both sides won in Green-Murray trade * 1h](https://www.espn.com/video/clip/_/id/50678101/why-perk-believes-sides-won-green-murray-trade)
+[![Image 40: Why Perk believes both sides won in Green-Murray trade](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160206790_3774368972/ss_20261203_160206790_3774368972.jpg) ## Why Perk believes both sides won in Green-Murray trade Why Perk believes both sides won in Green-Murray trade * 2h](https://www.espn.com/video/clip/_/id/50678101/why-perk-believes-sides-won-green-murray-trade)
 
-[![Image 41: Shams Charania details what's next for Kings after Doug Christie's firing](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_151836596_3774293/ss_20261203_151836596_3774293.jpg) ## Shams Charania details what's next for Kings after Doug Christie's firing Shams Charania details what's next for Kings after Doug Christie's firing * 2h](https://www.espn.com/video/clip/_/id/50677838/shams-charania-details-next-kings-doug-christie-firing)
+[![Image 41: Shams Charania details what's next for Kings after Doug Christie's firing](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_151836596_3774293/ss_20261203_151836596_3774293.jpg) ## Shams Charania details what's next for Kings after Doug Christie's firing Shams Charania details what's next for Kings after Doug Christie's firing * 3h](https://www.espn.com/video/clip/_/id/50677838/shams-charania-details-next-kings-doug-christie-firing)
 
 [All NBA News](https://www.espn.com/nba/)
 
@@ -387,11 +392,13 @@ Read More
 
 Undo
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[The 3 Materials US Officials Want Out of Kitchens for Thanksgiving Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "The 3 Materials US Officials Want Out of Kitchens for Thanksgiving")
+[](https://healthylife-mag.com/nv-pv-tb-letter-v3)[Men Over 60: If You're Up More Than Twice a Night, Read This Two things keep calling you back before morning. Most men only work on one.WithinMag | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://healthylife-mag.com/nv-pv-tb-letter-v3 "Men Over 60: If You're Up More Than Twice a Night, Read This")
 
 Undo
 
-[](https://articles.usautoinsurancenow.com/)[Your South Carolina Zip Code Could Be the Key to Reduced Auto Insurance Auto insurance rates can differ widely depending on your zip code. A quick check can show you which companies are offering attractive rates in your area right now. Spend a minute comparing options and see what’s available near you.US Auto Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://articles.usautoinsurancenow.com/ "Your South Carolina Zip Code Could Be the Key to Reduced Auto Insurance")
+[](https://my.practicalhealthadvice.com/83976211-b530-4547-9e81-2b8c78f00d70)[Fighting Nеuropathy? This New Device Is Leaving Doctors Amazed!RejuvaFlow | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://my.practicalhealthadvice.com/83976211-b530-4547-9e81-2b8c78f00d70 "Fighting Nеuropathy? This New Device Is Leaving Doctors Amazed!")
+
+Undo
 
 ![Image 42: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

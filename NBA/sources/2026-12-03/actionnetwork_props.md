@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-3-predictions-for-thursday-december-3 | fetched: 2026-12-03 18:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-3-predictions-for-thursday-december-3 | fetched: 2026-12-03 18:34 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -49,17 +49,6 @@ _**If you want more picks for this game, read our full[Cavaliers vs Bulls bettin
 [Doug Kezirian](https://www.actionnetwork.com/picks/profile/DougKezirian)
 Last 30d: 11-12-0 (-2.5u)
 Follow
-![CLE](https://assets.actionnetwork.com/408598_cleveland1.png)
-![CHI](https://static.sprtactn.co/teamlogos/nba/100/chi.png)
-Cavaliers @ Bulls Picks
-Today
-/
-8:00 PM on NBA TV
-•
-12.2k bets
-Over 238.5
--108 (0.75u)
-Copy Bet
 ![WAS](https://static.sprtactn.co/teamlogos/nba/100/wsh.png)
 ![MIA](https://static.sprtactn.co/teamlogos/nba/100/mia.png)
 Wizards @ Heat Picks
@@ -67,9 +56,20 @@ Today
 /
 7:30 PM on WPLG
 •
-12.2k bets
+13.5k bets
 MIA o120.5
 -112 (0.25u)
+Copy Bet
+![CLE](https://assets.actionnetwork.com/408598_cleveland1.png)
+![CHI](https://static.sprtactn.co/teamlogos/nba/100/chi.png)
+Cavaliers @ Bulls Picks
+Today
+/
+8:00 PM on NBA TV
+•
+13.5k bets
+Over 238.5
+-108 (0.75u)
 Copy Bet
 See All
 ## Jazz vs Trail Blazers Player Prop Bet
@@ -147,7 +147,7 @@ Brandon Kravitz
 NBA
 [Cavaliers vs Bulls Predictions, Odds, Picks: Don’t Be Scared Of The High Total](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-chicago-bulls-prediction-pick-odds-nba-thursday-december-3)
 Doug Kezirian
-59 mins ago
+1 hour ago
 [![Jazz vs Trail Blazers Prediction, Pick, NBA Odds for Thursday, December 3](https://images.actionnetwork.com/blog/2026/12/Jazz-Blazers-NBA-12_03.jpg)](https://www.actionnetwork.com/nba/utah-jazz-vs-portland-trail-blazers-prediction-pick-nba-odds-thursday-december-3)
 NBA
 [Jazz vs Trail Blazers Prediction, Pick, NBA Odds for Thursday, December 3](https://www.actionnetwork.com/nba/utah-jazz-vs-portland-trail-blazers-prediction-pick-nba-odds-thursday-december-3)
@@ -157,7 +157,7 @@ Doug Kezirian
 NBA
 [NBA Props Thursday: Top Picks, Odds for December 3](https://www.actionnetwork.com/nba/nba-props-thursday-top-picks-odds-for-december-3)
 Charles White
-5 hours ago
+6 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -165,5 +165,5 @@ Evan Abrams
 Dec 2, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=34e7a77a-27d2-4d4b-9041-7c7f47ba85d0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5c20d72e-22d4-42c0-bdf5-bebeedc61916&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-thursday-december-3&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=168&tw_session_id=1796338979968-632146120&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=34e7a77a-27d2-4d4b-9041-7c7f47ba85d0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5c20d72e-22d4-42c0-bdf5-bebeedc61916&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-thursday-december-3&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=168&tw_session_id=1796338979968-632146120&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=be26584d-33e6-406a-9cd6-644bac4ce7a2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5c20d72e-22d4-42c0-bdf5-bebeedc61916&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-thursday-december-3&tw_engaged_ms=7463&tw_iframe_status=0&tw_pid_src=2&tw_session_count=168&tw_session_id=1796338979968-632146120&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=be26584d-33e6-406a-9cd6-644bac4ce7a2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5c20d72e-22d4-42c0-bdf5-bebeedc61916&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-thursday-december-3&tw_engaged_ms=7463&tw_iframe_status=0&tw_pid_src=2&tw_session_count=168&tw_session_id=1796338979968-632146120&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fab51c79-333b-421e-8259-56cece7c765b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ebb24f24-a37c-4969-930d-0117d871a789&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-thursday-december-3&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=168&tw_session_id=1796338979968-632146120&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fab51c79-333b-421e-8259-56cece7c765b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ebb24f24-a37c-4969-930d-0117d871a789&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-thursday-december-3&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=168&tw_session_id=1796338979968-632146120&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=990948e4-c75d-417d-8227-b23234dc9eef&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ebb24f24-a37c-4969-930d-0117d871a789&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-thursday-december-3&tw_engaged_ms=7322&tw_iframe_status=0&tw_pid_src=2&tw_session_count=168&tw_session_id=1796338979968-632146120&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=990948e4-c75d-417d-8227-b23234dc9eef&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ebb24f24-a37c-4969-930d-0117d871a789&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-thursday-december-3&tw_engaged_ms=7322&tw_iframe_status=0&tw_pid_src=2&tw_session_count=168&tw_session_id=1796338979968-632146120&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

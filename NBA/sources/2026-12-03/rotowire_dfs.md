@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-thursday-dec-3-149827 | fetched: 2026-12-03 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-thursday-dec-3-149827 | fetched: 2026-12-03 18:34 ET -->
 
 # NBA Best Bets Today: Player Props, Odds and Predictions for Dec. 3
 Find the best NBA bets today, including an assists over and a plus-money steals prop, with odds, matchup analysis and injury news for Thursday's Dec. 3 NBA games.
@@ -29,7 +29,7 @@ Davion Mitchell Over 8.5 Assists-111
 **New user offer** Get up to $1,000 Back in Bonus Bets Over your first 10 Days
 **ROTOBG1K** _Click to copy code_[Claim Offer](https://bet.rotowire.com/betmgm/offer/12198)[Bet $10 to win $9.01](https://bet.rotowire.com/betmgm/offer/12198)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:01 PM EST. $10 deposit minimum. One no sweat token per day for ten days, each returning up to $100 in bonus bets. Offers vary by state. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:30 PM EST. $10 deposit minimum. One no sweat token per day for ten days, each returning up to $100 in bonus bets. Offers vary by state. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Jrue Holiday**](https://www.rotowire.com/basketball/player/jrue-holiday-3029)**2+ steals vs. Utah Jazz (+158)**
 _DraftKings Sportsbook, 2pm ET_
 **Nick Whalen:** While the Blazers have [Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761) back, [Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304) will miss another game tonight, so the coast should be clear for Holiday to continue seeing his usual 30-to-35 minutes. The veteran has multiple steals in five of his last eight games and matches up against a Jazz team that leads the NBA in both turnover rate and opponent steals per game over the last 10.
@@ -53,16 +53,16 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
+Limited again Thursday
+NFL
+San Francisco 49ers
   * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
 [DeVonta Smith](https://www.rotowire.com/football/player/devonta-smith-15406)
 Limited in return to practice Thursday
 NFL
 Philadelphia Eagles
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
-Tracking toward playing Sunday
-NFL
-San Francisco 49ers
   * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
 [Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
 Upgrades to limited practice Thursday
@@ -132,16 +132,16 @@ Indiana Pacers
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
+Limited again Thursday
+NFL
+San Francisco 49ers
   * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
 [DeVonta Smith](https://www.rotowire.com/football/player/devonta-smith-15406)
 Limited in return to practice Thursday
 NFL
 Philadelphia Eagles
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
-Tracking toward playing Sunday
-NFL
-San Francisco 49ers
   * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
 [Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
 Upgrades to limited practice Thursday
@@ -170,6 +170,11 @@ Vegas Golden Knights
 Playing against Kings
 NHL
 Minnesota Wild
+  * ![Anaheim Ducks](https://assets.rotowire.com/images/teamlogo/hockey/100ANA.png?v=5)
+[Laurent Brossoit](https://www.rotowire.com/hockey/player/laurent-brossoit-4334)
+Sent to AHL
+NHL
+Anaheim Ducks
   * ![Los Angeles Kings](https://assets.rotowire.com/images/teamlogo/hockey/100LAK.png?v=5)
 [Darcy Kuemper](https://www.rotowire.com/hockey/player/darcy-kuemper-3739)
 Slated to start against Minnesota
@@ -180,11 +185,6 @@ Los Angeles Kings
 Defending road crease Thursday
 NHL
 Dallas Stars
-  * ![Vegas Golden Knights](https://assets.rotowire.com/images/teamlogo/hockey/100VGK.png?v=5)
-[Trevor Connelly](https://www.rotowire.com/hockey/player/trevor-connelly-7146)
-Slated to return Thursday
-NHL
-Vegas Golden Knights
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

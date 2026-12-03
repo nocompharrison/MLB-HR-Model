@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-03 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-03 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,29 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Jayden Quaintance](https://www.rotowire.com/basketball/player/jayden-quaintance-6985)[Remains out indefinitely](https://www.rotowire.com/basketball/headlines/jayden-quaintance-injury-remains-out-indefinitely-542312)
+**C** San Antonio Spurs
+Knee
+December 3, 2026
+Quaintance (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_15PM.pdf) for Friday's game against the Mavericks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Not ready to return](https://www.rotowire.com/basketball/headlines/tobias-harris-injury-not-ready-to-return-542311)
+**F** San Antonio Spurs
+Calf
+December 3, 2026
+Harris (calf) is [out](https://www.nba.com/players/injury-report) for Friday's game against the Mavericks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Stephon Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250)[Available to play vs. Mavs](https://www.rotowire.com/basketball/headlines/stephon-castle-news-available-to-play-vs-mavs-542310)
+**G** San Antonio Spurs
+December 3, 2026
+Castle (hip) [isn't listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_15PM.pdf) on the injury report ahead of Friday's game against Dallas.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Marcus Sasser](https://www.rotowire.com/basketball/player/marcus-sasser-5962)[Doubtful for Friday](https://www.rotowire.com/basketball/headlines/marcus-sasser-injury-doubtful-for-friday-542309)
 **G** Dallas Mavericks
@@ -170,27 +193,6 @@ Martin produced 12 points (5-11 FG, 0-2 3Pt, 2-5 FT), three rebounds, three assi
 **C** Phoenix Suns
 December 3, 2026
 Maluach closed with 11 points (4-8 FG, 0-1 3Pt, 3-3 FT), 11 rebounds and two blocks in 26 minutes during Wednesday's 116-101 victory over the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Collin Gillespie](https://www.rotowire.com/basketball/player/collin-gillespie-5732)[Flirts with double-double in first start](https://www.rotowire.com/basketball/headlines/collin-gillespie-news-flirts-with-double-double-in-first-start-542279)
-**G** Phoenix Suns
-December 3, 2026
-Gillespie chipped in 17 points (7-12 FG, 3-7 3Pt), eight rebounds and four assists across 29 minutes during Wednesday's 116-101 victory over the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Dillon Brooks](https://www.rotowire.com/basketball/player/dillon-brooks-4125)[Efficient scoring effort in victory](https://www.rotowire.com/basketball/headlines/dillon-brooks-news-efficient-scoring-effort-in-victory-542278)
-**F** Phoenix Suns
-December 3, 2026
-Brooks contributed 20 points (9-14 FG, 2-4 3Pt), three rebounds and two assists across 27 minutes during Wednesday's 116-101 victory over Sacramento.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Joan Beringer](https://www.rotowire.com/basketball/player/joan-beringer-6576)[Delivers double-double in spot start](https://www.rotowire.com/basketball/headlines/joan-beringer-news-delivers-double-double-in-spot-start-542276)
-**C** Minnesota Timberwolves
-December 3, 2026
-Beringer notched 21 points (7-10 FG, 7-7 FT), 12 rebounds, four assists, two blocks and one steal in 40 minutes during Wednesday's 124-122 win over the Clippers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
