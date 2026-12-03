@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/picks/ncaab | fetched: 2026-12-03 11:17 ET -->
+<!-- source: https://www.covers.com/picks/ncaab | fetched: 2026-12-03 17:02 ET -->
 
 Filters 
 Reset
@@ -39,12 +39,12 @@ Click odds to add to your betslip
 Computer PicksTrends
 Predicted Score
 [ ![WIU logo](https://img.covers.com/covers/data/svg_logos/ncaab/wiu.svg) WIU ](https://www.covers.com/sport/basketball/ncaab/teams/main/western-illinois-leathernecks)
-54.63  @ 90.00 
+54.63  @ 90.40 
 [ IND  ![IND logo](https://img.covers.com/covers/data/svg_logos/ncaab/ind.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/indiana-hoosiers)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![WIU logo](https://img.covers.com/covers/data/svg_logos/ncaab/wiu.svg) WIU ](https://www.covers.com/sport/basketball/ncaab/teams/main/western-illinois-leathernecks)  | 54.63  |  +37.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o142.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  +9000 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
-|  [ ![IND logo](https://img.covers.com/covers/data/svg_logos/ncaab/ind.svg) IND ](https://www.covers.com/sport/basketball/ncaab/teams/main/indiana-hoosiers)  | 90.00  |  -37.5 -103 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u143.5 -110 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -10000 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
+|  [ ![WIU logo](https://img.covers.com/covers/data/svg_logos/ncaab/wiu.svg) WIU ](https://www.covers.com/sport/basketball/ncaab/teams/main/western-illinois-leathernecks)  | 54.63  |  +38.5 -114 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  o143.0 -115 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  +9000 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
+|  [ ![IND logo](https://img.covers.com/covers/data/svg_logos/ncaab/ind.svg) IND ](https://www.covers.com/sport/basketball/ncaab/teams/main/indiana-hoosiers)  | 90.40  |  -38.5 -108 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u144.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  -20000 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/wiu.svg) Western Illinois![](https://img.covers.com/covers/data/svg_logos/ncaab/ind.svg) Indiana
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/wiu.svg) Western Illinois 
   * WILL has covered the spread in 4 of their last 5 games.
@@ -63,12 +63,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![PRIN logo](https://img.covers.com/covers/data/svg_logos/ncaab/prin.svg) PRIN ](https://www.covers.com/sport/basketball/ncaab/teams/main/princeton-tigers)
-68.78  @ 67.05 
+69.25  @ 67.29 
 [ UVM  ![UVM logo](https://img.covers.com/covers/data/svg_logos/ncaab/uvm.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/vermont-catamounts)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![PRIN logo](https://img.covers.com/covers/data/svg_logos/ncaab/prin.svg) PRIN ](https://www.covers.com/sport/basketball/ncaab/teams/main/princeton-tigers)  | 68.78  |  -1.5 -115 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o136.5 -109 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  -120 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  
-|  [ ![UVM logo](https://img.covers.com/covers/data/svg_logos/ncaab/uvm.svg) UVM ](https://www.covers.com/sport/basketball/ncaab/teams/main/vermont-catamounts)  | 67.05  |  +1.5 +105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  u137.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +120 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
+|  [ ![PRIN logo](https://img.covers.com/covers/data/svg_logos/ncaab/prin.svg) PRIN ](https://www.covers.com/sport/basketball/ncaab/teams/main/princeton-tigers)  | 69.25  |  -2.5 -107 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  o137.5 -105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  -135 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  
+|  [ ![UVM logo](https://img.covers.com/covers/data/svg_logos/ncaab/uvm.svg) UVM ](https://www.covers.com/sport/basketball/ncaab/teams/main/vermont-catamounts)  | 67.29  |  +2.5 -105 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  u138.0 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  +150 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/prin.svg) Princeton![](https://img.covers.com/covers/data/svg_logos/ncaab/uvm.svg) Vermont
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/prin.svg) Princeton 
   * PRNCE has covered the spread in 5 of their last 5 games.
@@ -91,8 +91,8 @@ Predicted Score
 [ ELON  ![ELON logo](https://img.covers.com/covers/data/svg_logos/ncaab/elon.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/elon-phoenix)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![JMU logo](https://img.covers.com/covers/data/svg_logos/ncaab/jmu.svg) JMU ](https://www.covers.com/sport/basketball/ncaab/teams/main/james-madison-dukes)  | 74.43  |  -2.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o148.0 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  -138 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![ELON logo](https://img.covers.com/covers/data/svg_logos/ncaab/elon.svg) ELON ](https://www.covers.com/sport/basketball/ncaab/teams/main/elon-phoenix)  | 71.87  |  +2.5 +100 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  u148.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +130 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
+|  [ ![JMU logo](https://img.covers.com/covers/data/svg_logos/ncaab/jmu.svg) JMU ](https://www.covers.com/sport/basketball/ncaab/teams/main/james-madison-dukes)  | 74.43  |  -2.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o147.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -148 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
+|  [ ![ELON logo](https://img.covers.com/covers/data/svg_logos/ncaab/elon.svg) ELON ](https://www.covers.com/sport/basketball/ncaab/teams/main/elon-phoenix)  | 71.87  |  +2.5 +100 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  u148.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +155 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/jmu.svg) James Madison![](https://img.covers.com/covers/data/svg_logos/ncaab/elon.svg) Elon University
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/jmu.svg) James Madison 
   * JMAD has covered the spread in 4 of their last 5 away games.
@@ -111,12 +111,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![BING logo](https://img.covers.com/covers/data/svg_logos/ncaab/bing.svg) BING ](https://www.covers.com/sport/basketball/ncaab/teams/main/binghamton-bearcats)
-71.56  @ 74.84 
+71.56  @ 75.43 
 [ LMC  ![LMC logo](https://img.covers.com/covers/data/svg_logos/ncaab/lmc.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/le-moyne-dolphins)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![BING logo](https://img.covers.com/covers/data/svg_logos/ncaab/bing.svg) BING ](https://www.covers.com/sport/basketball/ncaab/teams/main/binghamton-bearcats)  | 71.56  |  +2.5 -115 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o145.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![LMC logo](https://img.covers.com/covers/data/svg_logos/ncaab/lmc.svg) LMC ](https://www.covers.com/sport/basketball/ncaab/teams/main/le-moyne-dolphins)  | 74.84  |  -2.5 -105 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  u147.5 -105 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -125 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
+|  [ ![BING logo](https://img.covers.com/covers/data/svg_logos/ncaab/bing.svg) BING ](https://www.covers.com/sport/basketball/ncaab/teams/main/binghamton-bearcats)  | 71.56  |  +2.5 -102 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o146.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +126 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![LMC logo](https://img.covers.com/covers/data/svg_logos/ncaab/lmc.svg) LMC ](https://www.covers.com/sport/basketball/ncaab/teams/main/le-moyne-dolphins)  | 75.43  |  -2.5 -105 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  u148.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -135 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/bing.svg) Binghamton![](https://img.covers.com/covers/data/svg_logos/ncaab/lmc.svg) Le Moyne
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/bing.svg) Binghamton 
   * Bearcats are 4-1 ATS in their last 5 games overall.
@@ -135,12 +135,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![SDAK logo](https://img.covers.com/covers/data/svg_logos/ncaab/sdak.svg) SDAK ](https://www.covers.com/sport/basketball/ncaab/teams/main/south-dakota-coyotes)
-80.34  @ 81.13 
+80.67  @ 81.13 
 [ UNF  ![UNF logo](https://img.covers.com/covers/data/svg_logos/ncaab/unf.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/north-florida-ospreys)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![SDAK logo](https://img.covers.com/covers/data/svg_logos/ncaab/sdak.svg) SDAK ](https://www.covers.com/sport/basketball/ncaab/teams/main/south-dakota-coyotes)  | 80.34  |  +1.5 -103 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  o161.5 -115 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  +110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
-|  [ ![UNF logo](https://img.covers.com/covers/data/svg_logos/ncaab/unf.svg) UNF ](https://www.covers.com/sport/basketball/ncaab/teams/main/north-florida-ospreys)  | 81.13  |  -1.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u163.5 -117 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -125 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  
+|  [ ![SDAK logo](https://img.covers.com/covers/data/svg_logos/ncaab/sdak.svg) SDAK ](https://www.covers.com/sport/basketball/ncaab/teams/main/south-dakota-coyotes)  | 80.67  |  +1.5 -115 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o162.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  -102 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![UNF logo](https://img.covers.com/covers/data/svg_logos/ncaab/unf.svg) UNF ](https://www.covers.com/sport/basketball/ncaab/teams/main/north-florida-ospreys)  | 81.13  |  -1.5 +106 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  u163.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/sdak.svg) South Dakota![](https://img.covers.com/covers/data/svg_logos/ncaab/unf.svg) North Florida
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/sdak.svg) South Dakota 
   * The UNDER has hit in 5 of SDAK's last 5 away games.
@@ -163,8 +163,8 @@ Predicted Score
 [ VCU  ![VCU logo](https://img.covers.com/covers/data/svg_logos/ncaab/vcu.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/vcu-rams)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![COPP logo](https://img.covers.com/covers/data/svg_logos/ncaab/copp.svg) COPP ](https://www.covers.com/sport/basketball/ncaab/teams/main/coppin-state-eagles)  | 53.30  |  +31.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  o137.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +4500 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
-|  [ ![VCU logo](https://img.covers.com/covers/data/svg_logos/ncaab/vcu.svg) VCU ](https://www.covers.com/sport/basketball/ncaab/teams/main/vcu-rams)  | 84.97  |  -31.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u138.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  -15000 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
+|  [ ![COPP logo](https://img.covers.com/covers/data/svg_logos/ncaab/copp.svg) COPP ](https://www.covers.com/sport/basketball/ncaab/teams/main/coppin-state-eagles)  | 53.30  |  +30.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  o138.5 -105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +8000 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
+|  [ ![VCU logo](https://img.covers.com/covers/data/svg_logos/ncaab/vcu.svg) VCU ](https://www.covers.com/sport/basketball/ncaab/teams/main/vcu-rams)  | 84.97  |  -30.5 -108 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  u138.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  -15000 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/copp.svg) Coppin St.![](https://img.covers.com/covers/data/svg_logos/ncaab/vcu.svg) VCU
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/copp.svg) Coppin St. 
   * COPPST has covered the spread in 4 of their last 5 away games.
@@ -187,8 +187,8 @@ Predicted Score
 [ GB  ![GB logo](https://img.covers.com/covers/data/svg_logos/ncaab/gb.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/green-bay-phoenix)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![NIU logo](https://img.covers.com/covers/data/svg_logos/ncaab/niu.svg) NIU ](https://www.covers.com/sport/basketball/ncaab/teams/main/northern-illinois-huskies)  | 70.41  |  +1.5 -105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  o141.5 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  +110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
-|  [ ![GB logo](https://img.covers.com/covers/data/svg_logos/ncaab/gb.svg) GB ](https://www.covers.com/sport/basketball/ncaab/teams/main/green-bay-phoenix)  | 71.51  |  -1.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u142.5 -115 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -122 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
+|  [ ![NIU logo](https://img.covers.com/covers/data/svg_logos/ncaab/niu.svg) NIU ](https://www.covers.com/sport/basketball/ncaab/teams/main/northern-illinois-huskies)  | 70.41  |  +1.5 -105 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o141.5 -113 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  +112 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
+|  [ ![GB logo](https://img.covers.com/covers/data/svg_logos/ncaab/gb.svg) GB ](https://www.covers.com/sport/basketball/ncaab/teams/main/green-bay-phoenix)  | 71.51  |  -1.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u142.5 -110 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -125 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/niu.svg) NIU![](https://img.covers.com/covers/data/svg_logos/ncaab/gb.svg) Green Bay
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/niu.svg) NIU 
   * NILL has won 4 of their last 5 away games.
@@ -207,12 +207,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![WSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/wsu.svg) WSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/washington-state-cougars)
-77.20  @ 75.05 
+77.65  @ 75.71 
 [ SIU  ![SIU logo](https://img.covers.com/covers/data/svg_logos/ncaab/siu.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/southern-illinois-salukis)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![WSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/wsu.svg) WSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/washington-state-cougars)  | 77.20  |  -1.5 +100 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  o150.5 -118 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -115 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
-|  [ ![SIU logo](https://img.covers.com/covers/data/svg_logos/ncaab/siu.svg) SIU ](https://www.covers.com/sport/basketball/ncaab/teams/main/southern-illinois-salukis)  | 75.05  |  +1.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u151.5 -105 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  +100 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  
+|  [ ![WSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/wsu.svg) WSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/washington-state-cougars)  | 77.65  |  -1.5 -114 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o152.5 -108 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -125 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
+|  [ ![SIU logo](https://img.covers.com/covers/data/svg_logos/ncaab/siu.svg) SIU ](https://www.covers.com/sport/basketball/ncaab/teams/main/southern-illinois-salukis)  | 75.71  |  +1.5 +100 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  u153.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  +120 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/wsu.svg) Washington St.![](https://img.covers.com/covers/data/svg_logos/ncaab/siu.svg) Southern IL
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/wsu.svg) Washington St. 
   * WASHST has covered the spread in 5 of their last 5 away games.
@@ -235,8 +235,8 @@ Predicted Score
 [ NICH  ![NICH logo](https://img.covers.com/covers/data/svg_logos/ncaab/nich.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/nicholls-state-colonels)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![UTRGV logo](https://img.covers.com/covers/data/svg_logos/ncaab/utrgv.svg) UTRGV ](https://www.covers.com/sport/basketball/ncaab/teams/main/ut-rio-grande-valley-vaqueros)  | 71.37  |  -2.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  o140.0 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  -138 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![NICH logo](https://img.covers.com/covers/data/svg_logos/ncaab/nich.svg) NICH ](https://www.covers.com/sport/basketball/ncaab/teams/main/nicholls-state-colonels)  | 69.00  |  +2.5 -108 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  u141.0 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  +125 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
+|  [ ![UTRGV logo](https://img.covers.com/covers/data/svg_logos/ncaab/utrgv.svg) UTRGV ](https://www.covers.com/sport/basketball/ncaab/teams/main/ut-rio-grande-valley-vaqueros)  | 71.37  |  -2.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o140.5 -108 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  -137 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![NICH logo](https://img.covers.com/covers/data/svg_logos/ncaab/nich.svg) NICH ](https://www.covers.com/sport/basketball/ncaab/teams/main/nicholls-state-colonels)  | 69.00  |  +2.5 -105 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u140.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  +130 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/utrgv.svg) Texas R-G Valley![](https://img.covers.com/covers/data/svg_logos/ncaab/nich.svg) Nicholls State
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/utrgv.svg) Texas R-G Valley 
   * UTRGV has covered the spread in 8 of their last 10 away games.
@@ -259,8 +259,8 @@ Predicted Score
 [ NAU  ![NAU logo](https://img.covers.com/covers/data/svg_logos/ncaab/nau.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/northern-arizona-lumberjacks)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![MONT logo](https://img.covers.com/covers/data/svg_logos/ncaab/mont.svg) MONT ](https://www.covers.com/sport/basketball/ncaab/teams/main/montana-grizzlies)  | 67.47  |  +1.5 -110 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  o136.5 -115 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  +106 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
-|  [ ![NAU logo](https://img.covers.com/covers/data/svg_logos/ncaab/nau.svg) NAU ](https://www.covers.com/sport/basketball/ncaab/teams/main/northern-arizona-lumberjacks)  | 73.11  |  -1.5 +100 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  u137.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  -115 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
+|  [ ![MONT logo](https://img.covers.com/covers/data/svg_logos/ncaab/mont.svg) MONT ](https://www.covers.com/sport/basketball/ncaab/teams/main/montana-grizzlies)  | 67.47  |  +2.5 -140 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o136.5 -115 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  +100 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
+|  [ ![NAU logo](https://img.covers.com/covers/data/svg_logos/ncaab/nau.svg) NAU ](https://www.covers.com/sport/basketball/ncaab/teams/main/northern-arizona-lumberjacks)  | 73.11  |  -2.5 +110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u138.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -115 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/mont.svg) Montana![](https://img.covers.com/covers/data/svg_logos/ncaab/nau.svg) Northern Arizona
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/mont.svg) Montana 
   * MONT has covered the spread in 4 of their last 5 away games.
@@ -283,8 +283,8 @@ Predicted Score
 [ UNCO  ![UNCO logo](https://img.covers.com/covers/data/svg_logos/ncaab/unco.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/northern-colorado-bears)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![IDHO logo](https://img.covers.com/covers/data/svg_logos/ncaab/idho.svg) IDHO ](https://www.covers.com/sport/basketball/ncaab/teams/main/idaho-vandals)  | 73.58  |  +1.5 -120 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  o148.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -104 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
-|  [ ![UNCO logo](https://img.covers.com/covers/data/svg_logos/ncaab/unco.svg) UNCO ](https://www.covers.com/sport/basketball/ncaab/teams/main/northern-colorado-bears)  | 73.97  |  -1.5 +101 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u149.5 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
+|  [ ![IDHO logo](https://img.covers.com/covers/data/svg_logos/ncaab/idho.svg) IDHO ](https://www.covers.com/sport/basketball/ncaab/teams/main/idaho-vandals)  | 73.58  |  +1.5 -116 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  o148.5 -105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +100 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
+|  [ ![UNCO logo](https://img.covers.com/covers/data/svg_logos/ncaab/unco.svg) UNCO ](https://www.covers.com/sport/basketball/ncaab/teams/main/northern-colorado-bears)  | 73.97  |  -1.5 +100 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u149.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/idho.svg) Idaho![](https://img.covers.com/covers/data/svg_logos/ncaab/unco.svg) Northern CO
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/idho.svg) Idaho 
   * IDAHO has covered the spread in 8 of their last 10 away games.
@@ -303,12 +303,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![MOSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/mosu.svg) MOSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/missouri-state-bears)
-73.11  @ 83.15 
+72.82  @ 83.15 
 [ ARST  ![ARST logo](https://img.covers.com/covers/data/svg_logos/ncaab/arst.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/arkansas-state-red-wolves)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![MOSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/mosu.svg) MOSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/missouri-state-bears)  | 73.11  |  +11.5 -130 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o158.5 -114 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  +430 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![ARST logo](https://img.covers.com/covers/data/svg_logos/ncaab/arst.svg) ARST ](https://www.covers.com/sport/basketball/ncaab/teams/main/arkansas-state-red-wolves)  | 83.15  |  -11.5 +100 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u159.5 -107 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  -549 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  
+|  [ ![MOSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/mosu.svg) MOSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/missouri-state-bears)  | 72.82  |  +10.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  o158.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  +430 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![ARST logo](https://img.covers.com/covers/data/svg_logos/ncaab/arst.svg) ARST ](https://www.covers.com/sport/basketball/ncaab/teams/main/arkansas-state-red-wolves)  | 83.15  |  -10.5 -109 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u158.5 -105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  -549 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/mosu.svg) Missouri St.![](https://img.covers.com/covers/data/svg_logos/ncaab/arst.svg) Arkansas St.
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/mosu.svg) Missouri St. 
   * Bears are 4-1 ATS in their last 5 games overall.
@@ -327,12 +327,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![UCD logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucd.svg) UCD ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-davis-aggies)
-68.86  @ 71.99 
+68.86  @ 72.68 
 [ NDSU  ![NDSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/ndsu.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/north-dakota-state-bison)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![UCD logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucd.svg) UCD ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-davis-aggies)  | 68.86  |  +5.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o141.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  +188 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![NDSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/ndsu.svg) NDSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/north-dakota-state-bison)  | 71.99  |  -5.5 -105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  u141.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  -192 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
+|  [ ![UCD logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucd.svg) UCD ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-davis-aggies)  | 68.86  |  +5.5 -108 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o142.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  +195 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
+|  [ ![NDSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/ndsu.svg) NDSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/north-dakota-state-bison)  | 72.68  |  -5.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u143.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  -210 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/ucd.svg) UC Davis![](https://img.covers.com/covers/data/svg_logos/ncaab/ndsu.svg) ND State
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/ucd.svg) UC Davis 
   * UCDV has failed to cover the spread in 4 of their last 5 games.
@@ -355,8 +355,8 @@ Predicted Score
 [ MILW  ![MILW logo](https://img.covers.com/covers/data/svg_logos/ncaab/milw.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/milwaukee-panthers)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![WRST logo](https://img.covers.com/covers/data/svg_logos/ncaab/wrst.svg) WRST ](https://www.covers.com/sport/basketball/ncaab/teams/main/wright-state-raiders)  | 74.71  |  -3.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  o147.5 -112 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  -172 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
-|  [ ![MILW logo](https://img.covers.com/covers/data/svg_logos/ncaab/milw.svg) MILW ](https://www.covers.com/sport/basketball/ncaab/teams/main/milwaukee-panthers)  | 70.81  |  +3.5 +100 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  u148.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  +155 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
+|  [ ![WRST logo](https://img.covers.com/covers/data/svg_logos/ncaab/wrst.svg) WRST ](https://www.covers.com/sport/basketball/ncaab/teams/main/wright-state-raiders)  | 74.71  |  -3.5 -105 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  o146.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -160 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![MILW logo](https://img.covers.com/covers/data/svg_logos/ncaab/milw.svg) MILW ](https://www.covers.com/sport/basketball/ncaab/teams/main/milwaukee-panthers)  | 70.81  |  +3.5 -105 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  u147.5 -105 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  +155 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/wrst.svg) Wright St.![](https://img.covers.com/covers/data/svg_logos/ncaab/milw.svg) Milwaukee
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/wrst.svg) Wright St. 
   * WRGHT has covered the spread in 9 of their last 10 away games.
@@ -375,12 +375,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![GRAM logo](https://img.covers.com/covers/data/svg_logos/ncaab/gram.svg) GRAM ](https://www.covers.com/sport/basketball/ncaab/teams/main/grambling-state-tigers)
-66.40  @ 76.90 
+66.71  @ 76.90 
 [ HOW  ![HOW logo](https://img.covers.com/covers/data/svg_logos/ncaab/how.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/howard-bison)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![GRAM logo](https://img.covers.com/covers/data/svg_logos/ncaab/gram.svg) GRAM ](https://www.covers.com/sport/basketball/ncaab/teams/main/grambling-state-tigers)  | 66.40  |  +9.5 -105 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  o144.5 -115 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +375 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
-|  [ ![HOW logo](https://img.covers.com/covers/data/svg_logos/ncaab/how.svg) HOW ](https://www.covers.com/sport/basketball/ncaab/teams/main/howard-bison)  | 76.90  |  -9.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u146.5 -130 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  -465 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![GRAM logo](https://img.covers.com/covers/data/svg_logos/ncaab/gram.svg) GRAM ](https://www.covers.com/sport/basketball/ncaab/teams/main/grambling-state-tigers)  | 66.71  |  +9.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  o144.5 -115 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +375 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
+|  [ ![HOW logo](https://img.covers.com/covers/data/svg_logos/ncaab/how.svg) HOW ](https://www.covers.com/sport/basketball/ncaab/teams/main/howard-bison)  | 76.90  |  -9.5 +100 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u145.5 -115 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  -430 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/gram.svg) Grambling State![](https://img.covers.com/covers/data/svg_logos/ncaab/how.svg) Howard
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/gram.svg) Grambling State 
   * GRMBST has covered the spread in 4 of their last 5 away games.
@@ -403,8 +403,8 @@ Predicted Score
 [ SUU  ![SUU logo](https://img.covers.com/covers/data/svg_logos/ncaab/suu.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/southern-utah-thunderbirds)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![IDST logo](https://img.covers.com/covers/data/svg_logos/ncaab/idst.svg) IDST ](https://www.covers.com/sport/basketball/ncaab/teams/main/idaho-state-bengals)  | 74.39  |  +3.5 -115 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  o151.5 -108 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  +125 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
-|  [ ![SUU logo](https://img.covers.com/covers/data/svg_logos/ncaab/suu.svg) SUU ](https://www.covers.com/sport/basketball/ncaab/teams/main/southern-utah-thunderbirds)  | 76.03  |  -3.5 +100 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u152.5 -110 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -142 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![IDST logo](https://img.covers.com/covers/data/svg_logos/ncaab/idst.svg) IDST ](https://www.covers.com/sport/basketball/ncaab/teams/main/idaho-state-bengals)  | 74.39  |  +2.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o151.0 -115 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  +125 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
+|  [ ![SUU logo](https://img.covers.com/covers/data/svg_logos/ncaab/suu.svg) SUU ](https://www.covers.com/sport/basketball/ncaab/teams/main/southern-utah-thunderbirds)  | 76.03  |  -2.5 -105 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u151.5 -105 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -142 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/idst.svg) Idaho State![](https://img.covers.com/covers/data/svg_logos/ncaab/suu.svg) Southern Utah
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/idst.svg) Idaho State 
   * IDHST has failed to cover the spread in 8 of their last 10 away games.
@@ -423,12 +423,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![WEB logo](https://img.covers.com/covers/data/svg_logos/ncaab/web.svg) WEB ](https://www.covers.com/sport/basketball/ncaab/teams/main/weber-state-wildcats)
-75.37  @ 80.29 
+75.37  @ 80.67 
 [ UTECH  ![UTECH logo](https://img.covers.com/covers/data/svg_logos/ncaab/utech.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/utah-tech-trailblazers)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![WEB logo](https://img.covers.com/covers/data/svg_logos/ncaab/web.svg) WEB ](https://www.covers.com/sport/basketball/ncaab/teams/main/weber-state-wildcats)  | 75.37  |  +6.5 -115 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  o157.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  +210 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
-|  [ ![UTECH logo](https://img.covers.com/covers/data/svg_logos/ncaab/utech.svg) UTECH ](https://www.covers.com/sport/basketball/ncaab/teams/main/utah-tech-trailblazers)  | 80.29  |  -6.5 -102 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u158.5 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  -235 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
+|  [ ![WEB logo](https://img.covers.com/covers/data/svg_logos/ncaab/web.svg) WEB ](https://www.covers.com/sport/basketball/ncaab/teams/main/weber-state-wildcats)  | 75.37  |  +6.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o157.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +225 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![UTECH logo](https://img.covers.com/covers/data/svg_logos/ncaab/utech.svg) UTECH ](https://www.covers.com/sport/basketball/ncaab/teams/main/utah-tech-trailblazers)  | 80.67  |  -6.5 -105 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  u158.5 -115 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  -258 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/web.svg) Weber St.![](https://img.covers.com/covers/data/svg_logos/ncaab/utech.svg) Utah Tech
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/web.svg) Weber St. 
   * WEBST has failed to cover the spread in 8 of their last 9 games.
@@ -447,12 +447,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![UCSB logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucsb.svg) UCSB ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-santa-barbara-gauchos)
-80.57  @ 69.64 
+80.57  @ 69.40 
 [ CSB  ![CSB logo](https://img.covers.com/covers/data/svg_logos/ncaab/csb.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-bakersfield-roadrunners)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![UCSB logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucsb.svg) UCSB ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-santa-barbara-gauchos)  | 80.57  |  -7.5 -135 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o147.0 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  -385 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![CSB logo](https://img.covers.com/covers/data/svg_logos/ncaab/csb.svg) CSB ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-bakersfield-roadrunners)  | 69.64  |  +7.5 +105 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u148.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  +360 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
+|  [ ![UCSB logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucsb.svg) UCSB ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-santa-barbara-gauchos)  | 80.57  |  -9.5 -104 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o147.5 -114 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  -450 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![CSB logo](https://img.covers.com/covers/data/svg_logos/ncaab/csb.svg) CSB ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-bakersfield-roadrunners)  | 69.40  |  +9.5 -105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  u148.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  +375 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/ucsb.svg) UC Santa Barbara![](https://img.covers.com/covers/data/svg_logos/ncaab/csb.svg) CSU Bakersfield
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/ucsb.svg) UC Santa Barbara 
   * USCB has covered the spread in 4 of their last 4 games.
@@ -471,12 +471,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![EWU logo](https://img.covers.com/covers/data/svg_logos/ncaab/ewu.svg) EWU ](https://www.covers.com/sport/basketball/ncaab/teams/main/eastern-washington-eagles)
-73.31  @ 79.22 
+73.76  @ 79.22 
 [ PRST  ![PRST logo](https://img.covers.com/covers/data/svg_logos/ncaab/prst.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/portland-state-vikings)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![EWU logo](https://img.covers.com/covers/data/svg_logos/ncaab/ewu.svg) EWU ](https://www.covers.com/sport/basketball/ncaab/teams/main/eastern-washington-eagles)  | 73.31  |  +5.5 -108 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o153.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  +195 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![PRST logo](https://img.covers.com/covers/data/svg_logos/ncaab/prst.svg) PRST ](https://www.covers.com/sport/basketball/ncaab/teams/main/portland-state-vikings)  | 79.22  |  -5.5 +108 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u155.5 -115 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  -200 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
+|  [ ![EWU logo](https://img.covers.com/covers/data/svg_logos/ncaab/ewu.svg) EWU ](https://www.covers.com/sport/basketball/ncaab/teams/main/eastern-washington-eagles)  | 73.76  |  +5.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o154.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  +190 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![PRST logo](https://img.covers.com/covers/data/svg_logos/ncaab/prst.svg) PRST ](https://www.covers.com/sport/basketball/ncaab/teams/main/portland-state-vikings)  | 79.22  |  -5.5 -104 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u155.5 -115 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -200 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/ewu.svg) Eastern WA![](https://img.covers.com/covers/data/svg_logos/ncaab/prst.svg) Portland St.
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/ewu.svg) Eastern WA 
   * EWASH has lost 4 of their last 5 away games.
@@ -499,8 +499,8 @@ Predicted Score
 [ LBSU  ![LBSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/lbsu.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/long-beach-state-beach)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![UVU logo](https://img.covers.com/covers/data/svg_logos/ncaab/uvu.svg) UVU ](https://www.covers.com/sport/basketball/ncaab/teams/main/utah-valley-wolverines)  | 76.40  |  -6.5 -105 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  o142.5 -110 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -275 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![LBSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/lbsu.svg) LBSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/long-beach-state-beach)  | 70.53  |  +6.5 -105 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  u143.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +240 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
+|  [ ![UVU logo](https://img.covers.com/covers/data/svg_logos/ncaab/uvu.svg) UVU ](https://www.covers.com/sport/basketball/ncaab/teams/main/utah-valley-wolverines)  | 76.40  |  -5.5 -130 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o144.5 -114 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -265 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![LBSU logo](https://img.covers.com/covers/data/svg_logos/ncaab/lbsu.svg) LBSU ](https://www.covers.com/sport/basketball/ncaab/teams/main/long-beach-state-beach)  | 70.53  |  +5.5 +100 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u146.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  +250 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/uvu.svg) Utah Valley![](https://img.covers.com/covers/data/svg_logos/ncaab/lbsu.svg) Long Beach St.
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/uvu.svg) Utah Valley 
   * UTAHV has failed to cover the spread in 8 of their last 10 games as favorite.
@@ -519,12 +519,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![UCRV logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucrv.svg) UCRV ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-riverside-highlanders)
-66.69  @ 76.00 
+66.25  @ 76.00 
 [ UCI  ![UCI logo](https://img.covers.com/covers/data/svg_logos/ncaab/uci.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-irvine-anteaters)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![UCRV logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucrv.svg) UCRV ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-riverside-highlanders)  | 66.69  |  +9.5 +100 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  o141.5 -115 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  +425 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
-|  [ ![UCI logo](https://img.covers.com/covers/data/svg_logos/ncaab/uci.svg) UCI ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-irvine-anteaters)  | 76.00  |  -9.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  u142.5 -106 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -520 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![UCRV logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucrv.svg) UCRV ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-riverside-highlanders)  | 66.25  |  +9.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  o142.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +390 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
+|  [ ![UCI logo](https://img.covers.com/covers/data/svg_logos/ncaab/uci.svg) UCI ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-irvine-anteaters)  | 76.00  |  -9.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u143.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  -430 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/ucrv.svg) UC Riverside![](https://img.covers.com/covers/data/svg_logos/ncaab/uci.svg) UC Irvine
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/ucrv.svg) UC Riverside 
   * The OVER has hit in 4 of UCRVS's last 5 games as underdog.
@@ -547,8 +547,8 @@ Predicted Score
 [ CSN  ![CSN logo](https://img.covers.com/covers/data/svg_logos/ncaab/csn.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-northridge-matadors)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![CP logo](https://img.covers.com/covers/data/svg_logos/ncaab/cp.svg) CP ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-poly-mustangs)  | 83.94  |  +5.5 -130 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  o170.5 -145 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +176 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![CSN logo](https://img.covers.com/covers/data/svg_logos/ncaab/csn.svg) CSN ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-northridge-matadors)  | 88.26  |  -5.5 +106 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u173.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  -190 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
+|  [ ![CP logo](https://img.covers.com/covers/data/svg_logos/ncaab/cp.svg) CP ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-poly-mustangs)  | 83.94  |  +4.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o173.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  +170 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
+|  [ ![CSN logo](https://img.covers.com/covers/data/svg_logos/ncaab/csn.svg) CSN ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-northridge-matadors)  | 88.26  |  -4.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u175.5 -115 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -185 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/cp.svg) Cal Poly SLO![](https://img.covers.com/covers/data/svg_logos/ncaab/csn.svg) CSU Northridge
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/cp.svg) Cal Poly SLO 
   * The UNDER has hit in 4 of CALPOL's last 5 away games.
@@ -571,8 +571,8 @@ Predicted Score
 [ CSF  ![CSF logo](https://img.covers.com/covers/data/svg_logos/ncaab/csf.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-fullerton-titans)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![SAC logo](https://img.covers.com/covers/data/svg_logos/ncaab/sac.svg) SAC ](https://www.covers.com/sport/basketball/ncaab/teams/main/sacramento-state-hornets)  | 78.62  |  +7.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  o164.5 -130 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +260 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![CSF logo](https://img.covers.com/covers/data/svg_logos/ncaab/csf.svg) CSF ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-fullerton-titans)  | 85.17  |  -7.5 -108 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  u167.5 -115 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -298 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
+|  [ ![SAC logo](https://img.covers.com/covers/data/svg_logos/ncaab/sac.svg) SAC ](https://www.covers.com/sport/basketball/ncaab/teams/main/sacramento-state-hornets)  | 78.62  |  +7.5 -115 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o166.5 -109 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +250 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![CSF logo](https://img.covers.com/covers/data/svg_logos/ncaab/csf.svg) CSF ](https://www.covers.com/sport/basketball/ncaab/teams/main/cal-state-fullerton-titans)  | 85.17  |  -7.5 -105 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  u166.5 -105 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -275 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/sac.svg) Sacramento State![](https://img.covers.com/covers/data/svg_logos/ncaab/csf.svg) CSU Fullerton
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/sac.svg) Sacramento State 
   * The UNDER has hit in 5 of SACST's last 5 games as underdog.
@@ -595,8 +595,8 @@ Predicted Score
 [ UCSD  ![UCSD logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucsd.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-san-diego-tritons)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![CBU logo](https://img.covers.com/covers/data/svg_logos/ncaab/cbu.svg) CBU ](https://www.covers.com/sport/basketball/ncaab/teams/main/california-baptist-lancers)  | 67.86  |  +12.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o147.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  +600 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
-|  [ ![UCSD logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucsd.svg) UCSD ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-san-diego-tritons)  | 80.59  |  -12.5 +100 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  u147.5 -105 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  -800 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![CBU logo](https://img.covers.com/covers/data/svg_logos/ncaab/cbu.svg) CBU ](https://www.covers.com/sport/basketball/ncaab/teams/main/california-baptist-lancers)  | 67.86  |  +12.5 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  o147.0 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  +650 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
+|  [ ![UCSD logo](https://img.covers.com/covers/data/svg_logos/ncaab/ucsd.svg) UCSD ](https://www.covers.com/sport/basketball/ncaab/teams/main/uc-san-diego-tritons)  | 80.59  |  -12.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u147.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -800 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/cbu.svg) CA Baptist![](https://img.covers.com/covers/data/svg_logos/ncaab/ucsd.svg) UC San Diego
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/cbu.svg) CA Baptist 
   * The OVER has hit in 4 of CABAP's last 5 games.
@@ -615,6 +615,11 @@ Predicted Score
 Our experts and prediction models are hard at work analyzing the data. Check back shortly for today's picks, or explore our Computer Picks for inspiration.
 [NCAAB Coverage](https://www.covers.com/ncaab/betting-news) [NCAAB Odds](https://www.covers.com/sport/basketball/ncaab/odds)
 ##  Latest headlines [ Read more ](https://www.covers.com/ncaab)
+![](https://img.covers.com/cms/covers/ec1649d8-064e-433b-ab08-2c0a8c094d27.webp)
+NCAAB
+12/03/2026 01:08 ET
+[College Basketball Predictions and Moneyline Picks: Thursday, Dec. 3](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-3-2026)
+[ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-3-2026)
 ![](https://img.covers.com/cms/covers/b90a5c0e-fdbb-4878-90a3-1433dec24e09.webp)
 NCAAB
 12/02/2026 05:57 ET
@@ -630,16 +635,16 @@ NCAAB
 12/02/2026 01:28 ET
 [Kentucky vs Virginia Prediction, Picks & Odds for Tonight's College Basketball Game](https://www.covers.com/ncaab/kentucky-vs-virginia-prediction-picks-dec-2-2026)
 [ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/kentucky-vs-virginia-prediction-picks-dec-2-2026)
-![](https://img.covers.com/cms/covers/4979e440-5787-4bae-99a8-de969d070f06.webp)
-NCAAB
-12/02/2026 12:19 ET
-[Ohio State vs Nebraska Prediction, Picks & Odds for Tonight's College Basketball Game](https://www.covers.com/ncaab/ohio-state-vs-nebraska-prediction-picks-dec-2-2026)
-[ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/ohio-state-vs-nebraska-prediction-picks-dec-2-2026)
   * Visit all available NCAAB odds [View now ](https://www.covers.com/sport/basketball/ncaab/odds)
   * Visit NCAAB Scores + Matchups [View now ](https://www.covers.com/sports/ncaab/matchups)
 
 
 ##  Latest headlines [ Read more ](https://www.covers.com/ncaab)
+![](https://img.covers.com/cms/covers/ec1649d8-064e-433b-ab08-2c0a8c094d27.webp)
+NCAAB
+12/03/2026 01:08 ET
+[College Basketball Predictions and Moneyline Picks: Thursday, Dec. 3](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-3-2026)
+[ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-3-2026)
 ![](https://img.covers.com/cms/covers/b90a5c0e-fdbb-4878-90a3-1433dec24e09.webp)
 NCAAB
 12/02/2026 05:57 ET
@@ -655,11 +660,6 @@ NCAAB
 12/02/2026 01:28 ET
 [Kentucky vs Virginia Prediction, Picks & Odds for Tonight's College Basketball Game](https://www.covers.com/ncaab/kentucky-vs-virginia-prediction-picks-dec-2-2026)
 [ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/kentucky-vs-virginia-prediction-picks-dec-2-2026)
-![](https://img.covers.com/cms/covers/4979e440-5787-4bae-99a8-de969d070f06.webp)
-NCAAB
-12/02/2026 12:19 ET
-[Ohio State vs Nebraska Prediction, Picks & Odds for Tonight's College Basketball Game](https://www.covers.com/ncaab/ohio-state-vs-nebraska-prediction-picks-dec-2-2026)
-[ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/ohio-state-vs-nebraska-prediction-picks-dec-2-2026)
 ## Free College Basketball Computer Picks & Expert Picks
 Our computer picks table uses a variety of variables such as a team's recent play, home/away splits, injuries and the betting odds for each game for its predictions. The table displays how our computer picks have fared over the past 100 games of the college basketball season. Our computer's algorithm picks the [moneyline](https://www.covers.com/guides/how-to-bet-moneylines), [spread](https://www.covers.com/guides/point-spread-betting), and [total](https://www.covers.com/guides/over-under-totals-betting) winner for each [NCAAB game](https://www.covers.com/ncaab).
 ## How To Use Our College Basketball Picks

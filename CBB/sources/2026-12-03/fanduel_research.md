@@ -1,4 +1,4 @@
-<!-- source: https://fanduel.com/research/ncaab | fetched: 2026-12-03 11:17 ET -->
+<!-- source: https://fanduel.com/research/ncaab | fetched: 2026-12-03 17:02 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 3
 ![Austan Kas](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://fanduel.com/research/author/austan-kas)
-2h
+7h
 Link
 ![College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 3](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fb16e614e657355426159abb4f6ea64caa85d003d-4614x3076.jpg%3Frect%3D0%2C206%2C4614%2C2283%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best College Basketball Picks in Summary**
@@ -34,7 +34,7 @@ _[College basketball odds](https://sportsbook.fanduel.com/navigation/ncaab) via 
 _Princeton vs. Vermont — 6 p.m. ET_
 Moneyline
 Princeton
--132
+-142
 Dec 3 11:00pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/princeton-@-vermont-36392864)
 Odds/lines subject to change
 Despite having to go on the road, the [Princeton Tigers](https://sportsbook.fanduel.com/teams/college-basketball/princeton-tigers/odds) are a viable ML picks against a struggling Vermont squad.
@@ -45,7 +45,7 @@ In my eyes, even accounting for the Catamounts' home-court advantage, Princeton 
 _James Madison vs. Elon — 7 p.m. ET_
 Moneyline
 James Madison
--138
+-152
 Dec 4 12:00am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/james-madison-@-elon-36392865)
 Odds/lines subject to change
 [James Madison](https://sportsbook.fanduel.com/teams/college-basketball/james-madison-dukes/odds) holds an advantage on both ends of the floor in Thursday's road matchup with [Elon](https://sportsbook.fanduel.com/teams/college-basketball/elon-phoenix/odds).
@@ -56,8 +56,8 @@ While Elon's home-court advantage could keep things competitive, JMU’s more ba
 _South Dakota vs. North Florida — 7 p.m. ET_
 Total Points
 Under
-U 161.5
--105
+U 163.5
+-110
 Dec 4 12:00am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/south-dakota-@-north-florida-36392874)
 Odds/lines subject to change
 Given the pace at which [North Florida](https://sportsbook.fanduel.com/teams/college-basketball/north-florida-ospreys/odds) operates, it's understandable that we're getting an elevated total for Thursday's matchup with the [South Dakota Coyotes](https://sportsbook.fanduel.com/teams/college-basketball/south-dakota-coyotes/odds).
@@ -84,17 +84,17 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 3](https://fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-3)
-2h
+7h
 Get today's best college basketball picks and predictions for Wednesday, December 2, including spread bets and expert analysis.
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-3)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Indiana vs Western Illinois College Basketball Prediction, Odds, Picks, Best Bets for Dec. 3](https://fanduel.com/research/indiana-vs-western-illinois-college-basketball-predictions-odds-picks-best-bets-for-12-3-2026)
-8h
+13h
 Find Indiana vs. Western Illinois predictions, betting odds, moneyline, spread, over/under and more for the Dec. 3 college basketball matchup.
 [](https://fanduel.com/research/indiana-vs-western-illinois-college-basketball-predictions-odds-picks-best-bets-for-12-3-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Alabama vs. Miami Prediction Today: Best Bets and Picks (Dec. 2)](https://fanduel.com/research/alabama-miami-prediction-today-best-bets-picks-dec-2)
-15h
+21h
 Alabama vs Miami picks and prediction for Wednesday, Dec. 2. 
 [](https://fanduel.com/research/alabama-miami-prediction-today-best-bets-picks-dec-2)
 [NCAAB](https://fanduel.com/research/ncaab)
@@ -119,10 +119,10 @@ START YOUR OWN WINNING STREAK
 # Indiana vs Western Illinois College Basketball Prediction, Odds, Picks, Best Bets for Dec. 3
 ![Data Skrive](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Indiana vs Western Illinois College Basketball Prediction, Odds, Picks, Best Bets for Dec. 3](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F504596d65d8b2c21a60cbed045c6a03d6ff7c286-4896x2550.jpg%3Frect%3D0%2C64%2C4896%2C2423%26w%3D964%26h%3D477&w=1920&q=100)
-The Indiana Hoosiers (9-0) will try to build on a nine-game winning streak when they host the Western Illinois Leathernecks (2-8) on December 3, 2026 at Simon Skjodt Assembly Hall.
+The Indiana Hoosiers (9-0) will try to extend a nine-game win streak when they host the Western Illinois Leathernecks (2-8) on December 3, 2026 at Simon Skjodt Assembly Hall.
 Before you place your bet on this matchup at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
 ## Indiana vs. Western Illinois Game Info and Odds
   * **Game day:** Thursday, December 3, 2026
@@ -132,26 +132,26 @@ Before you place your bet on this matchup at FanDuel Sportsbook, here are the [N
   * **Arena:** Simon Skjodt Assembly Hall
 
 
-If you are planning on making a wager on Indiana-Western Illinois matchup (in which Indiana is a 37.5-point favorite and the over/under is set at 143.5 points), here are a few betting insights and trends for Thursday's game.
+Here's a look at some betting trends and insights for Indiana (-37.5) versus Western Illinois on Thursday. The total has been set at 143.5 points for this game.
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
 ## Indiana vs. Western Illinois: ATS Betting Stats and Trends
-  * Indiana has won four games against the spread this season, while failing to cover five times.
-  * Western Illinois has compiled a 6-3-0 ATS record so far this season.
-  * Against the spread last season, the Hoosiers fared better when playing at home, covering nine times in 18 home games, and four times in 11 road games.
-  * The Leathernecks' winning percentage against the spread at home was .250 (3-9-0) last season. On the road, it was .500 (8-8-0).
+  * Indiana has put together a 4-5-0 ATS record so far this year.
+  * Western Illinois is 6-3-0 ATS this season.
+  * The Hoosiers covered the spread in a higher percentage of their home games than road games last season. They covered nine times in 18 opportunities when playing at home, and they covered four times in 11 opportunities on the road.
+  * The Leathernecks performed better against the spread away (8-8-0) than at home (3-9-0) last year.
 
 
 ## Indiana vs. Western Illinois Head-to-Head Comparison
-  * Indiana outscores opponents by 19.3 points per game (scoring 86.6 per game to rank 42nd in college basketball while giving up 67.3 per contest to rank 75th in college basketball) and has a +173 scoring differential overall.
-  * Markus Burton ranks 479th in the nation with a team-leading 13.2 points per game.
-  * Western Illinois has a -37 scoring differential, falling short by 3.7 points per game. It is putting up 67.4 points per game, 328th in college basketball, and is giving up 71.1 per contest to rank 155th in college basketball.
-  * Makai Kvamme's 10.7 points per game paces Western Illinois and ranks 912th in the country.
-  * The Hoosiers win the rebound battle by 12.1 boards on average. They collect 35.9 rebounds per game, which ranks 76th in college basketball, while their opponents pull down 23.8 per outing.
-  * Samet Yigitoglu leads the Hoosiers with 7.4 rebounds per game (92nd in college basketball play).
-  * The 30.2 rebounds per game the Leathernecks accumulate rank 292nd in the country. Their opponents grab 29.8.
-  * Jack Riley is 245th in the nation with 6.3 rebounds per game, leading the Leathernecks.
-  * Indiana averages 110.2 points per 100 possessions on offense (17th in college basketball), and allows 85.8 points per 100 possessions (85th in college basketball).
-  * The Leathernecks put up 88.8 points per 100 possessions (310th in college basketball), while conceding 93.7 points per 100 possessions (240th in college basketball).
+  * Indiana outscores opponents by 19.3 points per game (scoring 86.6 per game to rank 42nd in college basketball while allowing 67.3 per contest to rank 75th in college basketball) and has a +173 scoring differential overall.
+  * Markus Burton's 13.2 points per game lead Indiana and are 479th in college basketball.
+  * Western Illinois' -37 scoring differential (being outscored by 3.7 points per game) is a result of putting up 67.4 points per game (328th in college basketball) while allowing 71.1 per outing (155th in college basketball).
+  * Western Illinois' leading scorer, Makai Kvamme, is 912th in the country, scoring 10.7 points per game.
+  * The Hoosiers win the rebound battle by an average of 12.1 boards. They are recording 35.9 rebounds per game (76th in college basketball) compared to their opponents' 23.8 per contest.
+  * Samet Yigitoglu tops the Hoosiers with 7.4 rebounds per game (92nd in college basketball play).
+  * The Leathernecks rank 292nd in the nation at 30.2 rebounds per game. That's similar to the 29.8 their opponents average.
+  * Jack Riley paces the team with 6.3 rebounds per game (245th in college basketball).
+  * Indiana scores 110.2 points per 100 possessions (17th in college basketball), while allowing 85.8 points per 100 possessions (85th in college basketball).
+  * The Leathernecks average 88.8 points per 100 possessions on offense (310th in college basketball), and allow 93.7 points per 100 possessions (240th in college basketball).
 
 
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
@@ -159,17 +159,17 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 3](https://fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-3)
-2h
+7h
 Get today's best college basketball picks and predictions for Wednesday, December 2, including spread bets and expert analysis.
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-3)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Indiana vs Western Illinois College Basketball Prediction, Odds, Picks, Best Bets for Dec. 3](https://fanduel.com/research/indiana-vs-western-illinois-college-basketball-predictions-odds-picks-best-bets-for-12-3-2026)
-8h
+13h
 Find Indiana vs. Western Illinois predictions, betting odds, moneyline, spread, over/under and more for the Dec. 3 college basketball matchup.
 [](https://fanduel.com/research/indiana-vs-western-illinois-college-basketball-predictions-odds-picks-best-bets-for-12-3-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Alabama vs. Miami Prediction Today: Best Bets and Picks (Dec. 2)](https://fanduel.com/research/alabama-miami-prediction-today-best-bets-picks-dec-2)
-15h
+21h
 Alabama vs Miami picks and prediction for Wednesday, Dec. 2. 
 [](https://fanduel.com/research/alabama-miami-prediction-today-best-bets-picks-dec-2)
 [NCAAB](https://fanduel.com/research/ncaab)

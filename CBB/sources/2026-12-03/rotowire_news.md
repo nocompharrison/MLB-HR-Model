@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-03 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-03 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,159 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Duke](https://assets.rotowire.com/images/teamlogo/cbasketball/Duke.png?v=16)
+[Cayden Boozer](https://www.rotowire.com/cbasketball/player/cayden-boozer-26051)
+Makes history Tuesday
+**G** Duke
+December 3, 2026
+Boozer chipped in 25 points (10-12 FG, 1-1 3Pt, 4-5 FT), six rebounds, seven assists and four steals in 38 minutes during Tuesday's 74-63 win over Florida.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Duke](https://assets.rotowire.com/images/teamlogo/cbasketball/Duke.png?v=16)
+[Patrick Ngongba](https://www.rotowire.com/cbasketball/player/patrick-ngongba-23549)
+Dominant stat line
+**C** Duke
+December 3, 2026
+Ngongba chipped in 18 points (6-13 FG, 1-3 3Pt, 5-5 FT), five rebounds, four assists, three blocks and three steals in 38 minutes during Tuesday's 74-63 victory over Florida.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Amarri Monroe](https://www.rotowire.com/cbasketball/player/amarri-monroe-25156)
+Thrives in first start of season
+**F** Syracuse
+December 3, 2026
+Monroe posted 19 points (8-12 FG, 3-7 3Pt, 0-1 FT), six rebounds, two assists and one steal across 32 minutes during Tuesday's 66-62 victory over Oklahoma.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Wake Forest](https://assets.rotowire.com/images/teamlogo/cbasketball/Wake-Forest.png?v=16)
+[Kevair Kennedy](https://www.rotowire.com/cbasketball/player/kevair-kennedy-27035)
+Stuffs stat sheet Tuesday
+**G** Wake Forest
+December 3, 2026
+Kennedy finished Tuesday's 84-80 loss to LSU with 22 points (8-18 FG, 1-3 3Pt, 5-6 FT), seven rebounds, four assists and two steals in 39 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SMU](https://assets.rotowire.com/images/teamlogo/cbasketball/SMU.png?v=16)
+[Jakub Szumert](https://www.rotowire.com/cbasketball/player/jakub-szumert-28033)
+Scores 22, sniffs double-double
+**F** SMU
+December 3, 2026
+Szumert posted 22 points (8-12 FG, 2-3 3Pt, 4-6 FT), eight rebounds, three assists, one block and one steal across 31 minutes before fouling out of Tuesday's 98-92 win over Stephen F. Austin.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![North Carolina](https://assets.rotowire.com/images/teamlogo/cbasketball/North-Carolina.png?v=16)
+[Maximo Adams](https://www.rotowire.com/cbasketball/player/maximo-adams-28206)
+Posts double-double Tuesday
+**F** North Carolina
+December 3, 2026
+Adams logged 18 points (6-16 FG, 4-8 3Pt, 2-4 FT), 10 rebounds, one assist and two steals across 34 minutes during Tuesday's 83-82 loss to Arkansas.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
+[Anthony Robinson](https://www.rotowire.com/cbasketball/player/anthony-robinson-22600)
+Goes for 20 points in loss Tuesday
+**G** Florida State
+December 3, 2026
+Robinson registered 20 points (4-13 FG, 2-5 3Pt, 10-11 FT), four rebounds, four assists and two steals across 34 minutes during Tuesday's 87-75 loss to Tennessee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![North Carolina State](https://assets.rotowire.com/images/teamlogo/cbasketball/North-Carolina-State.png?v=16)
+[Ven-Allen Lubin](https://www.rotowire.com/cbasketball/player/ven-allen-lubin-20493)
+Double-doubles, fill stat sheet
+**F** North Carolina State
+December 3, 2026
+Lubin accumulated 19 points (7-13 FG, 1-2 3Pt, 4-8 FT), 12 rebounds, two assists, one block and one steal in 36 minutes during Tuesday's 72-68 loss to South Carolina.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Pittsburgh](https://assets.rotowire.com/images/teamlogo/cbasketball/Pittsburgh.png?v=16)
+[Chase Foster](https://www.rotowire.com/cbasketball/player/chase-foster-28260)
+Scores 23 points off bench Tuesday
+**F** Pittsburgh
+December 3, 2026
+Foster finished Tuesday's 74-61 victory over Missouri with 23 points (8-14 FG, 3-6 3Pt, 4-5 FT), seven rebounds, two blocks and one steal over 35 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Boston College](https://assets.rotowire.com/images/teamlogo/cbasketball/Boston-College.png?v=16)
+[Money Williams](https://www.rotowire.com/cbasketball/player/money-williams-25157)
+Scores 17 points in loss
+**G** Boston College
+December 3, 2026
+Williams recorded 17 points (5-14 FG, 2-9 3Pt, 5-6 FT), three rebounds, four assists and one steal across 41 minutes during Tuesday's 68-61 OT loss to Georgia.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[David Mirkovic](https://www.rotowire.com/cbasketball/player/david-mirkovic-25731)
+Will try for limited minutes
+**F** Illinois
+December 3, 2026
+Head coach Brad Underwood said that he plans to try to play Mirkovic (foot) for limited minutes during Friday's matchup against UConn, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2128555260092264773?a=T8-IOUjUizbp5rM00D4&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Xavier](https://assets.rotowire.com/images/teamlogo/cbasketball/Xavier.png?v=16)
+[Filip Borovicanin](https://www.rotowire.com/cbasketball/player/filip-borovicanin-20453)
+Scores 11 off bench
+**F** Xavier
+December 3, 2026
+Borovicanin posted 11 points (4-5 FG, 1-1 3Pt, 2-3 FT), four rebounds, three assists and two steals across 20 minutes during Wednesday's 96-68 victory over Texas Southern.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Xavier](https://assets.rotowire.com/images/teamlogo/cbasketball/Xavier.png?v=16)
+[Kalek House](https://www.rotowire.com/cbasketball/player/kalek-house-28234)
+Scores 18 in win
+**G** Xavier
+December 3, 2026
+House closed with 18 points (7-9 FG, 3-4 3Pt, 1-3 FT), three rebounds, six assists, one block and four steals across 24 minutes during Wednesday's 96-68 victory over Texas Southern.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Butler](https://assets.rotowire.com/images/teamlogo/cbasketball/Butler.png?v=16)
+[Drayton Jones](https://www.rotowire.com/cbasketball/player/drayton-jones-25545)
+12 rebounds in Wednesday's win
+**C** Butler
+December 3, 2026
+Jones posted six points (3-4 FG, 0-1 FT), 12 rebounds, one assist and three blocks across 34 minutes during Wednesday's 74-70 victory over Presbyterian.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Butler](https://assets.rotowire.com/images/teamlogo/cbasketball/Butler.png?v=16)
+[Samu Adler](https://www.rotowire.com/cbasketball/player/samu-adler-27868)
+Double-double in Wednesday's win
+**G** Butler
+December 3, 2026
+Adler finished Wednesday's 74-70 victory over Presbyterian with 11 points (5-13 FG, 1-4 3Pt, 0-2 FT), 10 rebounds, one assist and one steal across 24 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Butler](https://assets.rotowire.com/images/teamlogo/cbasketball/Butler.png?v=16)
+[Jalen Jackson](https://www.rotowire.com/cbasketball/player/jalen-jackson-21396)
+Dominant in Wednesday's close win
+**G** Butler
+December 3, 2026
+Jackson produced 35 points (12-14 FG, 11-13 FT), four rebounds, four assists and one block in 34 minutes during Wednesday's 74-70 win over Presbyterian.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Georgetown](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgetown.png?v=16)
+[Josiah Parker](https://www.rotowire.com/cbasketball/player/josiah-parker-26715)
+Productive in first start
+**F** Georgetown
+December 3, 2026
+Parker supplied 13 points (5-6 FG, 3-5 FT), nine rebounds and five assists across 24 minutes during Wednesday's 93-82 win over UMass Lowell.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Georgetown](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgetown.png?v=16)
+[Jaland Lowe](https://www.rotowire.com/cbasketball/player/jaland-lowe-22348)
+Scores 27 Wednesday
+**G** Georgetown
+December 3, 2026
+Lowe finished with 27 points (11-19 FG, 1-3 3Pt, 4-6 FT), three rebounds and five assists in 32 minutes during Wednesday's 93-82 victory over UMass Lowell.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Utah](https://assets.rotowire.com/images/teamlogo/cbasketball/Utah.png?v=16)
+[Babacar Faye](https://www.rotowire.com/cbasketball/player/babacar-faye-19813)
+Sits against Cal
+**F** Utah
+Undisclosed
+December 3, 2026
+Faye was dressed for Wednesday's game against California, but he did not take the court, and was spotted on an exercise bike instead of participating in warmups, according to [John Leone of the Daily Utah Chronicle](https://x.com/_johnleone/status/2128323494161297755).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Cincinnati](https://assets.rotowire.com/images/teamlogo/cbasketball/Cincinnati.png?v=16)
 [Tylen Riley](https://www.rotowire.com/cbasketball/player/tylen-riley-23075)
 Will be reevaluated for injury
@@ -53,160 +206,6 @@ Gets double-double in win
 **F** Mississippi State
 December 3, 2026
 Reed totaled 12 points (5-7 FG, 2-3 FT), 12 rebounds, two blocks and two steals over 27 minutes during Wednesday's 90-80 win over Georgia Tech.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Tajuan Simpkins](https://www.rotowire.com/cbasketball/player/tajuan-simpkins-24511)
-Starts, scores nine
-**G** Mississippi State
-December 3, 2026
-Simpkins supplied nine points (4-6 FG, 1-2 3Pt), two rebounds, four assists and one steal over 21 minutes during Wednesday's 90-80 win over Georgia Tech.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[King Grace](https://www.rotowire.com/cbasketball/player/king-grace-26123)
-Scores career-high 28 points
-**G** Mississippi State
-December 3, 2026
-Grace contributed 28 points (10-19 FG, 2-7 3Pt, 6-8 FT), eight rebounds, six assists, one block and one steal across 35 minutes during Wednesday's 90-80 win over Georgia Tech.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Qayden Samuels](https://www.rotowire.com/cbasketball/player/qayden-samuels-28310)
-Scores team-high 17
-**G** Alabama
-December 3, 2026
-Samuels accumulated 17 points (6-10 FG, 2-4 3Pt, 3-6 FT), five rebounds, one assist and one steal over 22 minutes during Wednesday's 101-68 loss to Miami (FL).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Tarris Bouie](https://www.rotowire.com/cbasketball/player/tarris-bouie-28312)
-Returns from three-game absence
-**G** Alabama
-December 3, 2026
-Bouie (undisclosed) racked up three points (1-3 FG, 1-2 FT) and two rebounds across 13 minutes during Wednesday's 101-68 loss to Miami (FL).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Cole Cloer](https://www.rotowire.com/cbasketball/player/cole-cloer-27809)
-Starts, scores six
-**G** Alabama
-December 3, 2026
-Cloer closed Wednesday's 101-68 loss to Miami (FL) with six points (2-8 FG, 2-6 3Pt), three rebounds and one steal in 28 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Gonzaga](https://assets.rotowire.com/images/teamlogo/cbasketball/Gonzaga.png?v=16)
-[Xaivian Lee](https://www.rotowire.com/cbasketball/player/xaivian-lee-22083)
-Scores 18, deals nine assists
-**G** Gonzaga
-December 3, 2026
-Lee posted 18 points (9-11 FG, 0-1 3Pt), three rebounds, nine assists and three steals over 27 minutes during Wednesday's 113-70 victory over Eastern Oregon.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Gonzaga](https://assets.rotowire.com/images/teamlogo/cbasketball/Gonzaga.png?v=16)
-[Izan Almansa](https://www.rotowire.com/cbasketball/player/izan-almansa-27948)
-Provides 23 points in win
-**F** Gonzaga
-December 3, 2026
-Almansa supplied a season-high 23 points (10-12 FG, 0-1 3Pt, 3-5 FT), seven rebounds, two assists, one block and one steal over 26 minutes during Wednesday's 113-70 win over Eastern Oregon.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Gonzaga](https://assets.rotowire.com/images/teamlogo/cbasketball/Gonzaga.png?v=16)
-[Chauncey Wiggins](https://www.rotowire.com/cbasketball/player/chauncey-wiggins-20475)
-Starts, scores 11
-**F** Gonzaga
-December 3, 2026
-Wiggins notched 11 points (4-9 FG, 2-6 3Pt, 1-1 FT), three rebounds and one assist across 25 minutes during Wednesday's 113-70 victory over Eastern Oregon.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Fresno State](https://assets.rotowire.com/images/teamlogo/cbasketball/Fresno-State.png?v=16)
-[Dragos Lungu](https://www.rotowire.com/cbasketball/player/dragos-lungu-22655)
-Scores 12, deals five dimes
-**G** Fresno State
-December 3, 2026
-Lungu ended Wednesday's 101-76 loss to Santa Clara with 12 points (5-11 FG, 0-2 3Pt, 2-3 FT), three rebounds, five assists and one block across 29 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Fresno State](https://assets.rotowire.com/images/teamlogo/cbasketball/Fresno-State.png?v=16)
-[Roger Fabrega Urpina](https://www.rotowire.com/cbasketball/player/roger-fabrega-urpina-28001)
-Sits out Wednesday's game
-**G** Fresno State
-Undisclosed
-December 3, 2026
-Urpina did not play in the loss to Santa Clara on Wednesday, [Jackson Moore of 247 Sports](https://x.com/JacksonMoore247/status/2128331092562415815) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Utah](https://assets.rotowire.com/images/teamlogo/cbasketball/Utah.png?v=16)
-[Trey Campbell](https://www.rotowire.com/cbasketball/player/trey-campbell-21399)
-Fills up stat sheet
-**G** Utah
-December 2, 2026
-Campbell provided 19 points (7-15 FG, 3-7 3Pt, 2-2 FT), five rebounds, seven assists, one block and one steal over 37 minutes during Wednesday's 78-74 loss to California.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma-State.png?v=16)
-[Jacob Walker](https://www.rotowire.com/cbasketball/player/jacob-walker-27346)
-Continues scoring binge
-**G** Oklahoma State
-December 2, 2026
-Walker chipped in 20 points (7-15 FG, 1-5 3Pt, 5-6 FT), three rebounds, three assists and three steals in 33 minutes during Wednesday's 77-58 victory over Grand Canyon.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
-[Dedan Thomas](https://www.rotowire.com/cbasketball/player/dedan-thomas-22662)
-Scoring slump continues
-**G** Houston
-December 2, 2026
-Thomas ended with five points (2-10 FG, 0-2 3Pt, 1-2 FT), four rebounds, seven assists and three steals over 32 minutes during Wednesday's 77-38 victory over Central Arkansas.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Cincinnati](https://assets.rotowire.com/images/teamlogo/cbasketball/Cincinnati.png?v=16)
-[Adlan Elamin](https://www.rotowire.com/cbasketball/player/adlan-elamin-27622)
-17 points, six steals off bench
-**F** Cincinnati
-December 2, 2026
-Elamin finished Wednesday's 75-53 win over Monmouth with 17 points (4-8 FG, 2-6 3Pt, 7-8 FT), three rebounds, one assist and six steals across 21 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma-State.png?v=16)
-[Mekhi Ragland](https://www.rotowire.com/cbasketball/player/mekhi-ragland-26226)
-Makes season debut in win
-**F** Oklahoma State
-December 2, 2026
-Ragland (undisclosed) provided no counting stats in two minutes during Wednesday's 77-58 win over Grand Canyon.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma-State.png?v=16)
-[Kanye Clary](https://www.rotowire.com/cbasketball/player/kanye-clary-20443)
-Inactivity continued
-**G** Oklahoma State
-Undisclosed
-December 2, 2026
-Clary (undisclosed) did not play during Wednesday's game with Grand Canyon.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Washington](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington.png?v=16)
-[Steele Venters](https://www.rotowire.com/cbasketball/player/steele-venters-17256)
-Not part of starting lineup
-**G** Washington
-December 2, 2026
-Venters is [not part of the Huskies' starting lineup](https://x.com/UW_MBB/status/2128330887313953115) for Wednesday's tilt at USC.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kentucky](https://assets.rotowire.com/images/teamlogo/cbasketball/Kentucky.png?v=16)
-[Mason Williams](https://www.rotowire.com/cbasketball/player/mason-williams-28114)
-Calmly sinks crucial freebies
-**G** Kentucky
-December 2, 2026
-Williams contributed eight points (0-2 FG, 0-1 3Pt, 8-10 FT), three rebounds, two assists and one block across 20 minutes during Wednesday's 76-73 win over Virginia.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kentucky](https://assets.rotowire.com/images/teamlogo/cbasketball/Kentucky.png?v=16)
-[Milan Momcilovic](https://www.rotowire.com/cbasketball/player/milan-momcilovic-22285)
-Drains seven treys, scores 26
-**F** Kentucky
-December 2, 2026
-Momcilovic provided 26 points (9-13 FG, 7-11 3Pt, 1-2 FT), five rebounds, three assists, one block and one steal over 38 minutes during Wednesday's 76-73 victory over Virginia.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

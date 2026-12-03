@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-03 11:17 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-03 17:02 ET -->
 
 
 ---
@@ -103,11 +103,16 @@ NCAAB
 [College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
 Tanner McGrath
 Dec 1, 2026 EST
+[![College Basketball Combo Picks: James Madison vs Elon Headlines Tonight’s Best Plays](https://images.actionnetwork.com/blog/2026/12/James-Madison-Dukes-guard-Brandon-Lee.jpg)](https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks)
+NCAAB
+[College Basketball Combo Picks: James Madison vs Elon Headlines Tonight’s Best Plays](https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks)
+Pablo Planovsky
+2 hours ago
 [ PRO ![College Basketball Late Slate Picks, Betting Data, Parlay \(12/3\)](https://images.actionnetwork.com/blog/2026/12/triotn-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-tonight-december-3-2026)
 NCAAB
 [College Basketball Late Slate Picks, Betting Data, Parlay (12/3)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-tonight-december-3-2026)
 Alex Kolodziej
-37 mins ago
+6 hours ago
 [![Minnesota vs Michigan State Predictions, Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Minnesota vs Michigan State Predictions, Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
@@ -118,14 +123,119 @@ NCAAB
 [Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
 Dec 2, 2026 EST
-[ PRO ![College Basketball Odds: A-Grade Projections for 7 Games Tonight](https://images.actionnetwork.com/blog/2026/12/CBB-Wednesday_-7-A-Grade-Projections-12_02_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-a-grade-projections-for-7-games-tonight)
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=be0c4bea-8abd-4a95-b59e-9435db6090c8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=15b140d3-024a-48b0-8e27-d51224970274&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-3&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=be0c4bea-8abd-4a95-b59e-9435db6090c8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=15b140d3-024a-48b0-8e27-d51224970274&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-3&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=2e83294c-8391-438f-ba47-faf5f1ddbef6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=15b140d3-024a-48b0-8e27-d51224970274&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-3&tw_engaged_ms=7480&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=2e83294c-8391-438f-ba47-faf5f1ddbef6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=15b140d3-024a-48b0-8e27-d51224970274&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-3&tw_engaged_ms=7480&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# College Basketball Combo Picks: James Madison vs Elon Headlines Tonight’s Best Plays
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Pablo Planovsky](https://www.actionnetwork.com/article/author/pplanovsky)
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 03, 2026, 02:18 PM EST
+Updated:
+Dec 03, 2026, 02:18 PM EST
+Thursday's college hoops card has its projected blowouts, but the fun is further down the menu. These 4 games look close enough to keep you checking the score until the final minute. Our[**college basketball**](https://www.actionnetwork.com/ncaab) combo picks focus on pace, efficiency and home court, with a look at where **Kalshi** traders stand.
+## Thursday, Dec. 3 College Basketball Combo Picks Start With James Madison vs Elon
+##   
+
+Old conference neighbors meet again. This is their first game since **James Madison** left the Coastal Athletic Association, and **Elon** has taken the last 3 in the series.
+The Dukes arrive on a 6-game winning streak. **Brandon Lee** , an Illinois transfer, is averaging 20.3 points and just put up 29 against William & Mary. The Phoenix counter with**Randall Pettus II** , who scored a career-high 28 at NC State and has heated up over the past 5 games.
+Pace matters here. Elon ranks outside the top 250 in adjusted tempo, which could limit James Madison's chances to pull away. The Phoenix are also 2-1 at home. Still, the Dukes grade out better on both ends of the floor.
+_Want to know more about[prediction markets](https://www.actionnetwork.com/prediction-markets)? Grab the _[Kalshi promo code](https://www.actionnetwork.com/prediction-markets/promo-codes/kalshi) _and read our_[Kalshi review](https://www.actionnetwork.com/prediction-markets/kalshi).
+## South Dakota vs North Florida Prediction: Expect a Fast One
+##   
+
+**North Florida** likes to run, ranking among the nation's five quickest teams in adjusted tempo.**South Dakota** plays slower but still averages 80.1 points on 49% shooting behind **Vince Buzelis**. Efficiency numbers are less impressed with both offenses. The Ospreys give up 80.7 points per night, although they lead the ASUN in rebounding. They are 3-2 at home and coming off a 93-89 road win over Columbia, while the Coyotes have dropped both of their true road games.
+_Download the_[Action Network app](https://www.actionnetwork.com/app?af_xp=custom&af_esp=true&af_dp=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads&shortlink=z6p41qid&source_caller=ui&pid=website) _for more College Basketball and[prediction markets](https://www.actionnetwork.com/prediction-markets) analysis._
+## Wright State vs Milwaukee Prediction: Conference Play Begins
+##   
+
+The Horizon League opener pits the preseason favorite against a team that has been tested early. **Wright State** is 6-2, with its two losses both ending 72-70. **Milwaukee** is 2-6 and has lost four straight against a demanding schedule.
+The efficiency gap favors the Raiders, who rank in the top 40 in effective field goal percentage on both ends. Milwaukee sits in the 290s on offense and the 310s on defense. **Andrea Holden** leads Wright State at 15.1 points and nearly 10 rebounds. There are two catches: The Raiders will be without**Dominic Pangonis** and **Noah Lewis** , and winning away from home in league play is, in coach **Clint Sargent** 's words, "about as tough as it gets."
+_[NHL picks and combos](https://www.actionnetwork.com/nhl/thursday-night-nhl-picks-combos) for tonight are live!_
+## UC Davis vs North Dakota State Prediction: Defense Meets Home Court
+##   
+
+On paper, the 5-4 **Aggies** have a better record than the 3-8 Bison.Kalshi traders see it differently, and **North Dakota State** 's 3-1 home mark may be part of the reason. The Bison are also the defending Summit League champions.
+Stops are the Aggies' calling card, with opponents shooting just 39.9% against them. They also crashed the glass for 19 offensive rebounds in Tuesday's loss to Portland.
+North Dakota State takes nearly 27 threes per game, while its defense allows 39.5% from deep. The latter could open the door for Isaiah Chappell, who is making 44.2% of his threes. The Aggies haven't had to face a hostile gym since Nov. 14, which makes Fargo a real test.
+_Read:[Soccer picks and predictions](https://www.actionnetwork.com/soccer/barcelona-real-madrid-chelsea-more-top-soccer-picks-for-the-weekend) for this weekend _
+## How to Build Thursday's College Basketball Combo Picks
+A combo ties several outcomes together, and every one of them has to hit. Games in different arenas have little to do with each other, so the real correlation lives inside a single matchup.
+• Ospreys + Over: A track meet fits North Florida's style, although 162.5 is a high bar.  
+• Raiders + Over 148.5: If Wright State's offense shreds Milwaukee's defense, both legs benefit.  
+• Aggies with the points + Under 141.5: A slow, defensive game is the path for UC Davis to stay close.
+On **Kalshi** , a combo trades as its own market. You choose the outcomes, enter an amount and receive a quote for the whole package. That price may differ from what you'd get by multiplying each game's price, so check the payout before confirming.
+Here is where we're leaning tonight:
+• James Madison to win.  
+• Wright State to win.  
+• North Florida to win.  
+• UC Davis to win.  
+| **Matchup**  | **Date**  | **Time (ET)**  | **Venue**  |  
+| --- | --- | --- | --- |  
+| James Madison at Elon  | Thursday, Dec. 3  | 7 PM  | Schar Center, Elon, N.C.  |  
+| South Dakota at North Florida  | Thursday, Dec. 3  | 7 PM  | UNF Arena, Jacksonville, Fla.  |  
+| Wright State at Milwaukee  | Thursday, Dec. 3  | 8PM  | UW-Milwaukee Panther Arena, Milwaukee  |  
+| UC Davis at North Dakota State  | Thursday, Dec. 3  | 8 PM  | Scheels Center, Fargo, N.D.  |  
+_If you want more_ Action Network _content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fthursday-dec-3-college-basketball-combo-picks)[](https://twitter.com/intent/tweet?text=College%20Basketball%20Combo%20Picks%3A%20James%20Madison%20vs%20Elon%20Headlines%20Tonight%E2%80%99s%20Best%20Plays&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fthursday-dec-3-college-basketball-combo-picks)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fthursday-dec-3-college-basketball-combo-picks)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Pablo Planovsky • Verified Action Expert
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Thursday, Dec. 3 College Basketball Combo Picks Start With James Madison vs Elon
+Right ArrowRight Arrow
+South Dakota vs North Florida Prediction: Expect a Fast One
+Right ArrowRight Arrow
+Wright State vs Milwaukee Prediction: Conference Play Begins
+Right ArrowRight Arrow
+UC Davis vs North Dakota State Prediction: Defense Meets Home Court
+Right ArrowRight Arrow
+How to Build Thursday's College Basketball Combo Picks
+### Top Stories
+[![College Basketball Best Bets: 3 NCAAB Picks for Thursday, Dec. 3](https://images.actionnetwork.com/blog/2026/12/JJ-Utah-tech.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-thursday-december-3)
 NCAAB
-[College Basketball Odds: A-Grade Projections for 7 Games Tonight](https://www.actionnetwork.com/ncaab/college-basketball-odds-a-grade-projections-for-7-games-tonight)
-Carlos Avilan
+[College Basketball Best Bets: 3 NCAAB Picks for Thursday, Dec. 3](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-thursday-december-3)
+Action Network Staff
+10 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
+[![College Basketball Betting Power Ratings for Week 5](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+NCAAB
+[College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+Tanner McGrath
+Dec 1, 2026 EST
+[ PRO ![College Basketball Late Slate Picks, Betting Data, Parlay \(12/3\)](https://images.actionnetwork.com/blog/2026/12/triotn-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-tonight-december-3-2026)
+NCAAB
+[College Basketball Late Slate Picks, Betting Data, Parlay (12/3)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-tonight-december-3-2026)
+Alex Kolodziej
+6 hours ago
+[![Minnesota vs Michigan State Predictions, Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Minnesota vs Michigan State Predictions, Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
+Carter Elliott
+Dec 2, 2026 EST
+[![Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Ohio-State-vs-Nebraska-12_02_26.jpg)](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+NCAAB
+[Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
+Carter Elliott
 Dec 2, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9f5daeae-ff98-4199-938a-6a3b1df125c4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254ae8b2-7585-4dc3-8008-cd151302cb64&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-3&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=165&tw_session_id=1796313787708-200112715&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9f5daeae-ff98-4199-938a-6a3b1df125c4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254ae8b2-7585-4dc3-8008-cd151302cb64&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-3&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=165&tw_session_id=1796313787708-200112715&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8b025cd3-f0b9-4ae0-a70f-9419deeb965d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254ae8b2-7585-4dc3-8008-cd151302cb64&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-3&tw_engaged_ms=7435&tw_iframe_status=0&tw_pid_src=2&tw_session_count=165&tw_session_id=1796313787708-200112715&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8b025cd3-f0b9-4ae0-a70f-9419deeb965d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=254ae8b2-7585-4dc3-8008-cd151302cb64&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-3&tw_engaged_ms=7435&tw_iframe_status=0&tw_pid_src=2&tw_session_count=165&tw_session_id=1796313787708-200112715&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=90e770db-bcbb-4375-99d8-5dee2123999b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a8cfb7e2-2f8b-449e-8c2a-e98226960f48&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fthursday-dec-3-college-basketball-combo-picks&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=90e770db-bcbb-4375-99d8-5dee2123999b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a8cfb7e2-2f8b-449e-8c2a-e98226960f48&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fthursday-dec-3-college-basketball-combo-picks&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e4c54245-4da8-47d7-a2b4-674a22d61b2e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a8cfb7e2-2f8b-449e-8c2a-e98226960f48&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fthursday-dec-3-college-basketball-combo-picks&tw_engaged_ms=7197&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e4c54245-4da8-47d7-a2b4-674a22d61b2e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a8cfb7e2-2f8b-449e-8c2a-e98226960f48&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fthursday-dec-3-college-basketball-combo-picks&tw_engaged_ms=7197&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -178,7 +288,7 @@ Weber State vs. Utah Tech Betting Splits, Pick
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Thursday, Dec. 3](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-thursday-december-3)
 Action Network Staff
-4 hours ago
+10 hours ago
 [![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
 [College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
@@ -189,6 +299,11 @@ NCAAB
 [College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
 Tanner McGrath
 Dec 1, 2026 EST
+[![College Basketball Combo Picks: James Madison vs Elon Headlines Tonight’s Best Plays](https://images.actionnetwork.com/blog/2026/12/James-Madison-Dukes-guard-Brandon-Lee.jpg)](https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks)
+NCAAB
+[College Basketball Combo Picks: James Madison vs Elon Headlines Tonight’s Best Plays](https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks)
+Pablo Planovsky
+2 hours ago
 [![Minnesota vs Michigan State Predictions, Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/fears_jeremy120126.jpg)](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
 NCAAB
 [Minnesota vs Michigan State Predictions, Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/minnesota-golden-gophers-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-wednesday-december-2)
@@ -199,12 +314,7 @@ NCAAB
 [Ohio State vs Nebraska Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/ohio-state-buckeyes-vs-nebraska-cornhuskers-prediction-pick-odds-college-basketball-wednesday-december-2)
 Carter Elliott
 Dec 2, 2026 EST
-[ PRO ![College Basketball Odds: A-Grade Projections for 7 Games Tonight](https://images.actionnetwork.com/blog/2026/12/CBB-Wednesday_-7-A-Grade-Projections-12_02_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-a-grade-projections-for-7-games-tonight)
-NCAAB
-[College Basketball Odds: A-Grade Projections for 7 Games Tonight](https://www.actionnetwork.com/ncaab/college-basketball-odds-a-grade-projections-for-7-games-tonight)
-Carlos Avilan
-Dec 2, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6265b3d3-4d85-4117-86da-7cea2b20759e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7be2f6a9-e918-4f1b-9303-6420649fbaf7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-tonight-december-3-2026&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=165&tw_session_id=1796313787708-200112715&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6265b3d3-4d85-4117-86da-7cea2b20759e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7be2f6a9-e918-4f1b-9303-6420649fbaf7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-tonight-december-3-2026&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=165&tw_session_id=1796313787708-200112715&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0a34346f-cd5f-4f45-8d49-d1f8f0a9f0f8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7be2f6a9-e918-4f1b-9303-6420649fbaf7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-tonight-december-3-2026&tw_engaged_ms=7553&tw_iframe_status=0&tw_pid_src=2&tw_session_count=165&tw_session_id=1796313787708-200112715&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0a34346f-cd5f-4f45-8d49-d1f8f0a9f0f8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7be2f6a9-e918-4f1b-9303-6420649fbaf7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-tonight-december-3-2026&tw_engaged_ms=7553&tw_iframe_status=0&tw_pid_src=2&tw_session_count=165&tw_session_id=1796313787708-200112715&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=bdcbcf06-0085-4d36-bb2b-acfcf75ffeec&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5e5b62c7-b5e4-4e5c-9b75-d38177c79c7f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-tonight-december-3-2026&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=bdcbcf06-0085-4d36-bb2b-acfcf75ffeec&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5e5b62c7-b5e4-4e5c-9b75-d38177c79c7f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-tonight-december-3-2026&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f7e30c89-f41d-46b4-904d-1179c3d87c58&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5e5b62c7-b5e4-4e5c-9b75-d38177c79c7f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-tonight-december-3-2026&tw_engaged_ms=7549&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f7e30c89-f41d-46b4-904d-1179c3d87c58&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5e5b62c7-b5e4-4e5c-9b75-d38177c79c7f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-tonight-december-3-2026&tw_engaged_ms=7549&tw_iframe_status=0&tw_pid_src=2&tw_session_count=167&tw_session_id=1796335266238-897101516&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
