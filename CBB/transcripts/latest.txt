@@ -1,49 +1,41 @@
-# CBB transcripts | 2026-12-03 | updated 2026-12-03 11:22 ET
+# CBB transcripts | 2026-12-03 | updated 2026-12-03 17:04 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 13 files in CBB/transcripts/2026-12-03:
+# 17 files in CBB/transcripts/2026-12-03:
+CBB/transcripts/2026-12-03/4YfPHw4CVE4_TCE_College_Basketball_PICKS_ONLY_Thursday_December_3rd_TCE_Trims.txt
 CBB/transcripts/2026-12-03/7sGlAtHwXxc_PickDawgz_College_Basketball_Picks_Predictions_Today_12_3_26_Ron_s_Bank_Shot_Bre.txt
 CBB/transcripts/2026-12-03/85dboNPQOFc_CBSCollegeBB_Eastern_Oregon_vs_Gonzaga_College_Basketball_Highlights_Condensed_Game.txt
 CBB/transcripts/2026-12-03/EGhVwi4J-k4_WagerTalk_THURSDAY_CBB_Picks_TODAY_UC_Riverside_vs_UC_Irvine_Cal_Baptist_vs_UC_S.txt
 CBB/transcripts/2026-12-03/KM_Da6HYlz8_FieldOf68_PREVIEW_Who_has_the_EDGE_between_UConn_and_Illinois_in_Chicago_AFTER_D.txt
+CBB/transcripts/2026-12-03/PbGqB7Gnysk_CBSCollegeBB_KENTUCKY_IS_BACK_Duke_Takes_Down_Florida_Alabama_in_Trouble_Huge_Weeke.txt
 CBB/transcripts/2026-12-03/Qdez4vruXss_TCE_College_Basketball_Picks_For_December_3rd_NCAA_Basketball_Banter_Best.txt
 CBB/transcripts/2026-12-03/S-WdrDZ0TXU_FieldOf68_Is_LSU_s_record_BETTER_than_they_actually_are_There_are_SO_many_distra.txt
 CBB/transcripts/2026-12-03/Wv1D90Cy-l4_FieldOf68_KENTUCKY_STUNS_VIRGINIA_Season_back_on_track_Plus_MORE_ACC_SEC_and_Big.txt
 CBB/transcripts/2026-12-03/XNdW0CS6-dk_FieldOf68_John_Mobley_Jr_had_the_performance_of_the_YEAR_Ohio_State_UPSETS_Nebr.txt
 CBB/transcripts/2026-12-03/Y_d0n7SwJmQ_FieldOf68_Why_has_Mark_Pope_been_so_INCONSISTENT_at_Kentucky_BIG_wins_and_BAD_lo.txt
 CBB/transcripts/2026-12-03/Z6mCA1fu7l8_WagerTalk_CBB_BEST_Bets_TODAY_Western_Illinois_vs_Indiana_Prediction_Nick_Parson.txt
+CBB/transcripts/2026-12-03/cBKtEUguihI_TCE_College_Basketball_Best_Bets_For_December_3rd_Spread_Moneyline_Betting.txt
+CBB/transcripts/2026-12-03/qc-R2cC9GcQ_CBSCollegeBB_Mark_Pope_and_Kentucky_Got_Their_Season_Back_vs_2_Virginia.txt
 CBB/transcripts/2026-12-03/uSkXku7DfLI_FieldOf68_Vanderbilt_is_a_TRUE_title_threat_and_I_m_TIRED_of_everyone_acting_li.txt
 CBB/transcripts/2026-12-03/y788s4Xelos_PickDawgz_CS_BAKERSFIELD_VS_UCSB_12_3_26_NCAAB_FREE_VALUE_PLAY_OF_THE_DAY_PICKS.txt
 CBB/transcripts/2026-12-03/z_ICatx8kpU_PickDawgz_College_Basketball_Picks_for_Today_12_3_26_Thursday_s_Best_College_Bas.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-02
 
 # this run:
 NOCAPS  LockedOnCBB rKfRWx3lZUc RESURRECTION: Kentucky's MASSIVE Win at Virginia Changes the  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     CBB/transcripts/2026-12-03/85dboNPQOFc_CBSCollegeBB_Eastern_Oregon_vs_Gonzaga_College_Basketball_Highlights_Condensed_Game.txt  (2,070 words)
-NEW     CBB/transcripts/2026-12-03/KM_Da6HYlz8_FieldOf68_PREVIEW_Who_has_the_EDGE_between_UConn_and_Illinois_in_Chicago_AFTER_D.txt  (1,485 words)
-NEW     CBB/transcripts/2026-12-03/S-WdrDZ0TXU_FieldOf68_Is_LSU_s_record_BETTER_than_they_actually_are_There_are_SO_many_distra.txt  (624 words)
-NEW     CBB/transcripts/2026-12-03/Y_d0n7SwJmQ_FieldOf68_Why_has_Mark_Pope_been_so_INCONSISTENT_at_Kentucky_BIG_wins_and_BAD_lo.txt  (1,839 words)
-NEW     CBB/transcripts/2026-12-03/Wv1D90Cy-l4_FieldOf68_KENTUCKY_STUNS_VIRGINIA_Season_back_on_track_Plus_MORE_ACC_SEC_and_Big.txt  (18,450 words)
-NEW     CBB/transcripts/2026-12-03/XNdW0CS6-dk_FieldOf68_John_Mobley_Jr_had_the_performance_of_the_YEAR_Ohio_State_UPSETS_Nebr.txt  (1,150 words)
-NEW     CBB/transcripts/2026-12-03/uSkXku7DfLI_FieldOf68_Vanderbilt_is_a_TRUE_title_threat_and_I_m_TIRED_of_everyone_acting_li.txt  (2,304 words)
-NEW     CBB/transcripts/2026-12-02/S5b5_xRCCLM_FieldOf68_Miami_DESTROYS_Alabama_in_Round_Two_The_Tide_didn_t_even_SHOW_UP_AFTER.txt  (2,235 words)
-NEW     CBB/transcripts/2026-12-02/b1BYPgaxst0_FieldOf68_WHAT_HAPPENED_TO_VIRGINIA_They_COLLAPSED_in_the_second_half_AFTER_DARK.txt  (1,288 words)
-NEW     CBB/transcripts/2026-12-02/HUkI4lIlAns_FieldOf68_This_win_CHANGES_the_trajectory_of_Mark_Pope_s_LEGACY_at_Kentucky_AFT.txt  (2,259 words)
-NEW     CBB/transcripts/2026-12-02/4Qq5AWZeKQQ_FieldOf68_Kentucky_s_STUNNING_win_at_Virginia_This_was_a_SEASON_SAVER_for_the_Wi.txt  (2,206 words)
-NEW     CBB/transcripts/2026-12-02/PrkPh4YFxAw_FieldOf68_EXCLUSIVE_Milan_Momcilovic_breaks_down_Kentucky_s_HUGE_win_at_No_2_Vir.txt  (1,074 words)
+NEW     CBB/transcripts/2026-12-03/qc-R2cC9GcQ_CBSCollegeBB_Mark_Pope_and_Kentucky_Got_Their_Season_Back_vs_2_Virginia.txt  (1,647 words, via Groq)
+NEW     CBB/transcripts/2026-12-03/PbGqB7Gnysk_CBSCollegeBB_KENTUCKY_IS_BACK_Duke_Takes_Down_Florida_Alabama_in_Trouble_Huge_Weeke.txt  (7,163 words)
+NOCAPS  FieldOf68 wSdf9-BjoLs EXCLUSIVE: Wichita State's Paul Mills on the Shockers' BIG w  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  FieldOf68 HPK3v9GdnIw EXCLUSIVE: Oregon State's Justin Joyner on the Beavers' 9-0   (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  FieldOf68 bJF6LF_INvY Feast Week takeaways, first-month awards and conference play  (no captions; Groq: still live - audio not final yet)
+NOCAPS  FieldOf68 eh4ZwSd7wu8 TOP DOGS: UConn-Illinois preview with Mike LaTulip  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-03/Qdez4vruXss_TCE_College_Basketball_Picks_For_December_3rd_NCAA_Basketball_Banter_Best.txt  (16,804 words)
+NEW     CBB/transcripts/2026-12-03/cBKtEUguihI_TCE_College_Basketball_Best_Bets_For_December_3rd_Spread_Moneyline_Betting.txt  (1,051 words)
+NEW     CBB/transcripts/2026-12-03/4YfPHw4CVE4_TCE_College_Basketball_PICKS_ONLY_Thursday_December_3rd_TCE_Trims.txt  (8,404 words)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
-UPCOMING SGPN wdSGRCsrm-Y College Basketball Picks: Fri, Dec 4th & Sat, Dec 5th  (not aired yet - scheduled for 12/03/26 1:00PM)
+NOCAPS  SGPN wdSGRCsrm-Y College Basketball Picks: Fri, Dec 4th & Sat, Dec 5th  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-03/Z6mCA1fu7l8_WagerTalk_CBB_BEST_Bets_TODAY_Western_Illinois_vs_Indiana_Prediction_Nick_Parson.txt  (1,604 words)
-NOCAPS  WagerTalk ZkN-5UfOLvc College Basketball Picks Today: Thursday Best Bets & Betting  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  WagerTalk axmYcOpXKwQ College Basketball Picks Today: Thursday Best Bets & Betting  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     CBB/transcripts/2026-12-03/EGhVwi4J-k4_WagerTalk_THURSDAY_CBB_Picks_TODAY_UC_Riverside_vs_UC_Irvine_Cal_Baptist_vs_UC_S.txt  (1,975 words)
+NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-DEFER   PickDawgz Mg_y3tXNrbQ Free CBB Betting Picks & Predictions Today 12/03/2026 | Bria  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NEW     CBB/transcripts/2026-12-03/y788s4Xelos_PickDawgz_CS_BAKERSFIELD_VS_UCSB_12_3_26_NCAAB_FREE_VALUE_PLAY_OF_THE_DAY_PICKS.txt  (1,469 words)
-NEW     CBB/transcripts/2026-12-03/z_ICatx8kpU_PickDawgz_College_Basketball_Picks_for_Today_12_3_26_Thursday_s_Best_College_Bas.txt  (1,734 words)
-NEW     CBB/transcripts/2026-12-03/7sGlAtHwXxc_PickDawgz_College_Basketball_Picks_Predictions_Today_12_3_26_Ron_s_Bank_Shot_Bre.txt  (1,437 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -51,5 +43,3 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
