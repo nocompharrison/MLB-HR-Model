@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-03 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-03 16:09 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,104 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jayson Tatum](https://images.fantasypros.com/images/players/nba/3316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jayson-tatum.php)
+F - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/jayson-tatum.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jayson-tatum.php)  
+[» More News](https://www.fantasypros.com/nba/news/jayson-tatum.php)
+[Jayson Tatum flirts with triple-double in Wednesday’s win over Hornets](https://www.fantasypros.com/nba/news/624310/jayson-tatum-flirts-with-triple-double-wednesdays-win-over-hornets.php)  
+
+Thu, Dec 3rd 3:11pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jayson Tatum flirted with a triple-double for the Celtics Wednesday night, grabbing 11 rebounds, dishing out seven assists, and chipping in 17 points (5-18 FG, 0-6 3PT, 7-7 FT) in a 105-99 win over the Hornets.
+**_Fantasy Impact:_** Tatum continues an impactful stretch on both ends of the floor, dishing out five or more assists, grabbing six or more rebounds, and scoring 17 or more points in each of his last five contests. The superstar forward remains a dynamic option all over the floor while leading a versatile Boston starting five most nights, averaging 26.0 points, 6.9 assists, and 7.2 rebounds per game while carrying a 32.5% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
+G - LAL
+[» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/luka-doncic.php)  
+[» More News](https://www.fantasypros.com/nba/news/luka-doncic.php)
+[Luka Doncic posts triple-double in Wednesday’s win over Pelicans](https://www.fantasypros.com/nba/news/624309/luka-doncic-posts-triple-double-wednesdays-win-over-pelicans.php)  
+
+Thu, Dec 3rd 3:07pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Luka Doncic posted a triple-double for the Lakers Wednesday night, dishing out 11 assists, grabbing 12 rebounds, and scoring 45 points (13-25 FG, 7-16 3PT, 12-15 FT) while also blocking one shot and recording five steals in a 129-123 win over the Pelicans.
+**_Fantasy Impact:_** Doncic continues an impactful stretch on the offensive end of the floor, dishing out six or more assists and scoring 26 or more points in each of his last five games. The superstar continues to reward fantasy managers with an explosive multiple category option in all formats, averaging 36.3 points, 6.6 rebounds, 7.9 assists, and 2.0 steals per game while also carrying a usage rate of 39.0% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Devin Booker](https://images.fantasypros.com/images/players/nba/3024/headshot/100x100.png)](https://www.fantasypros.com/nba/players/devin-booker.php)
+G - PHO
+[» Rankings](https://www.fantasypros.com/nba/players/devin-booker.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/devin-booker.php)  
+[» More News](https://www.fantasypros.com/nba/news/devin-booker.php)
+[Devin Booker goes for 31 points against hapless Kings](https://www.fantasypros.com/nba/news/624284/devin-booker-goes-31-points-against-hapless-kings.php)  
+
+Thu, Dec 3rd 11:36am EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Devin Booker scored 31 points (10-20 FG, 3-8 3P, 8-10 FT) with five rebounds, four assists, and a steal in the Suns’ 116-101 win over the Kings on Wednesday.
+**_Fantasy Impact:_** Booker bounced back from a 13 point outing the last time he hit the court, getting back to his regularly scheduled high-scoring ways. He’s the engine of the Suns offense and moving forward it will be interesting to see how he meshes with Dejounte Murray.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Emanuel Sharp](https://images.fantasypros.com/images/players/nba/6622/headshot/100x100.png)](https://www.fantasypros.com/nba/players/emanuel-sharp.php)
+G - SAC
+[» Rankings](https://www.fantasypros.com/nba/players/emanuel-sharp.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/emanuel-sharp.php)  
+[» More News](https://www.fantasypros.com/nba/news/emanuel-sharp.php)
+[Emanuel Sharp scores 17 points in loss to Suns](https://www.fantasypros.com/nba/news/624283/emanuel-sharp-scores-17-points-loss-to-suns.php)  
+
+Thu, Dec 3rd 11:26am EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Emanuel Sharp scored 17 points (7-9 FG, 3-5 3P) with four rebounds and an assist in the Kings’ 116-101 loss to the Suns.
+**_Fantasy Impact:_** Sharp had by far his best game of the season in this game, beating his previous career high of 9 points while also going for a career high in rebounds. The rookie second round pick has seen his minutes slowly start to pick up, especially in the last few games. He’s not someone to considering picking up yet, but may hold some value down the stretch.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Aaron Nesmith](https://images.fantasypros.com/images/players/nba/5140/headshot/100x100.png)](https://www.fantasypros.com/nba/players/aaron-nesmith.php)
+F - IND
+[» Rankings](https://www.fantasypros.com/nba/players/aaron-nesmith.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/aaron-nesmith.php)  
+[» More News](https://www.fantasypros.com/nba/news/aaron-nesmith.php)
+[Aaron Nesmith nets 16 points on Wednesday](https://www.fantasypros.com/nba/news/624282/aaron-nesmith-nets-16-points-on-wednesday.php)  
+
+Thu, Dec 3rd 11:16am EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Aaron Nesmith scored 16 points (5-10 FG, 2-5 3P, 4-4 FT) with four rebounds, three assists, and a steal in the Pacers’ 127-119 win over the Hawks.
+**_Fantasy Impact:_** Nesmith bounced back from a six point performance against the Cavs on Tuesday, getting back into double-digits. He’s been a low-ceiling play for a good bit of this season, with many games below the 10 point mark. He’s been making it work, but not reliably.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Andrew Nembhard](https://images.fantasypros.com/images/players/nba/5454/headshot/100x100.png)](https://www.fantasypros.com/nba/players/andrew-nembhard.php)
+G - IND
+[» Rankings](https://www.fantasypros.com/nba/players/andrew-nembhard.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/andrew-nembhard.php)  
+[» More News](https://www.fantasypros.com/nba/news/andrew-nembhard.php)
+[Andrew Nembhard racks up double-double in win](https://www.fantasypros.com/nba/news/624281/andrew-nembhard-racks-up-double-double-win.php)  
+
+Thu, Dec 3rd 11:03am EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Andrew Nembhard scored 10 points (3-13 FG, 2-11 3P, 2-3 FT) with 2 rebounds, 12 assists, and three stocks in the Pacers’ 127-119 win over the Hawks.
+**_Fantasy Impact:_** Nembhard has been a master at dealing assists this season, averaging 7.5 per game. Once Tyrese Haliburton returns, however, those numbers will likely come down and his fantasy appeal will decrease.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Pascal Siakam](https://images.fantasypros.com/images/players/nba/3219/headshot/100x100.png)](https://www.fantasypros.com/nba/players/pascal-siakam.php)
+F - IND
+[» Rankings](https://www.fantasypros.com/nba/players/pascal-siakam.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/pascal-siakam.php)  
+[» More News](https://www.fantasypros.com/nba/news/pascal-siakam.php)
+[Pascal Siakam racks up 24 points in win over Hawks](https://www.fantasypros.com/nba/news/624280/pascal-siakam-racks-up-24-points-win-over-hawks.php)  
+
+Thu, Dec 3rd 11:00am EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Pascal Siakam scored 24 points (10-18 FG, 3-6 3P, 1-2 FT) with eight rebounds, two assists, and a block in the Pacers’ 127-119 win over the Hawks on Wednesday.
+**_Fantasy Impact:_** Siakam has been huge for the Pacers in these back to back wins, averaging 31 points per game. His ceiling will likely come down when Tyrese Haliburton returns, but keep him in your starting lineups as per usual.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Tyler Herro](https://images.fantasypros.com/images/players/nba/4496/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyler-herro.php)
 G - MIL
 [» Rankings](https://www.fantasypros.com/nba/players/tyler-herro.php)  
@@ -186,104 +284,6 @@ Thu, Dec 3rd 1:09am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Mikel Brown Jr. scored 24 points (8-14 FG, 5-7 3PT, 3-3 FT) to go along with six rebounds, three assists and one block in the Nets 119-111 win over the Thunder. 
 **_Fantasy Impact:_** Brown poured in 22 of his season-high 24 points in the first two quarters alone. He has continued to score at a higher rate as of late compared to the start of the season. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Michael Porter Jr.](https://images.fantasypros.com/images/players/nba/3471/headshot/100x100.png)](https://www.fantasypros.com/nba/players/michael-porter.php)
-F - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/michael-porter.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/michael-porter.php)  
-[» More News](https://www.fantasypros.com/nba/news/michael-porter.php)
-[Michael Porter Jr. explodes for 35 points Wednesday ](https://www.fantasypros.com/nba/news/624237/michael-porter-jr-explodes-35-points-wednesday.php)  
-
-Thu, Dec 3rd 1:07am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Michael Porter Jr. scored 35 points (12-23 FG, 6-12 3PT, 5-6 FT) to go along with seven rebounds and two assists in the Nets 119-111 win over the Thunder. 
-**_Fantasy Impact:_** Porter exploded for a season-high in points in a shocking win on the road for Brooklyn. He scored 16 points in the final quarter alone to help Brooklyn hold off Oklahoma City. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![P.J. Washington Jr.](https://images.fantasypros.com/images/players/nba/4480/headshot/100x100.png)](https://www.fantasypros.com/nba/players/pj-washington.php)
-F - DAL
-[» Rankings](https://www.fantasypros.com/nba/players/pj-washington.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/pj-washington.php)  
-[» More News](https://www.fantasypros.com/nba/news/pj-washington.php)
-[P.J. Washington Jr. scores 19 points Wednesday ](https://www.fantasypros.com/nba/news/624236/pj-washington-jr-scores-19-points-wednesday.php)  
-
-Thu, Dec 3rd 1:05am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-P.J. Washington Jr. scored 19 points (6-15 FG, 4-10 3PT, 3-4 FT) to go along with eight rebounds and three steals in the Mavericks 104-96 loss against the Magic. 
-**_Fantasy Impact:_** Washington made his return to the starting lineup for Dallas. He finished second on the team in scoring to maintain his steady value on the season. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Cooper Flagg](https://images.fantasypros.com/images/players/nba/6306/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cooper-flagg.php)
-F - DAL
-[» Rankings](https://www.fantasypros.com/nba/players/cooper-flagg.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/cooper-flagg.php)  
-[» More News](https://www.fantasypros.com/nba/news/cooper-flagg.php)
-[Cooper Flagg fills stat sheet Wednesday ](https://www.fantasypros.com/nba/news/624235/cooper-flagg-fills-stat-sheet-wednesday.php)  
-
-Thu, Dec 3rd 1:03am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Cooper Flagg scored 28 points (10-24 FG, 1-4 3PT, 7-8 FT) to go along with eight rebounds, 10 assists, five steals and two blocks in the Mavericks 104-96 loss against the Magic. 
-**_Fantasy Impact:_** Flagg finished just two rebounds shy of a triple-double. He made a huge impact on both sides of the floor. He continues to deliver elite fantasy value. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tristan da Silva](https://images.fantasypros.com/images/players/nba/6156/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tristan-da-silva.php)
-F - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/tristan-da-silva.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tristan-da-silva.php)  
-[» More News](https://www.fantasypros.com/nba/news/tristan-da-silva.php)
-[Tristan da Silva on fire from deep Wednesday ](https://www.fantasypros.com/nba/news/624234/tristan-da-silva-on-fire-from-deep-wednesday.php)  
-
-Thu, Dec 3rd 1:00am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Tristan da Silva scored 23 points (8-9 FG, 7-7 3PT) to go along with eight rebounds, one assist, one steal and one block in the 104-96 win for the Magic over the Mavericks. 
-**_Fantasy Impact:_** da Silva connected on a career-high seven three-pointers in the win, combining with Desmond Bane to hit a combined 14 shots from deep. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Desmond Bane](https://images.fantasypros.com/images/players/nba/5269/headshot/100x100.png)](https://www.fantasypros.com/nba/players/desmond-bane.php)
-G - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/desmond-bane.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/desmond-bane.php)  
-[» More News](https://www.fantasypros.com/nba/news/desmond-bane.php)
-[Desmond Bane knocks down seven shots from deep Wednesday ](https://www.fantasypros.com/nba/news/624233/desmond-bane-knocks-down-seven-shots-from-deep-wednesday.php)  
-
-Thu, Dec 3rd 12:58am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Desmond Bane scored 22 points (7-18 FG, 7-15 3PT, 1-1 FT) to go along with two rebounds, two assists, two steals and one block in the 104-96 win for the Magic over the Mavericks. 
-**_Fantasy Impact:_** Bane connected on seven shots from the field with all of them coming from deep. It was him and Tristan da Silva combined for 14 of Orlando’s 16 three-pointers in the win. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Franz Wagner](https://images.fantasypros.com/images/players/nba/5340/headshot/100x100.png)](https://www.fantasypros.com/nba/players/franz-wagner.php)
-F - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/franz-wagner.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/franz-wagner.php)  
-[» More News](https://www.fantasypros.com/nba/news/franz-wagner.php)
-[Franz Wagner records double-double Wednesday ](https://www.fantasypros.com/nba/news/624232/franz-wagner-records-double-double-wednesday.php)  
-
-Thu, Dec 3rd 12:55am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Franz Wagner scored 26 points (8-21 FG, 1-3 3PT, 9-10 FT) to go along with 12 rebounds, six assists and one block in the 104-96 win for the Magic over the Mavericks. 
-**_Fantasy Impact:_** Wagner has scored at least 20 points in four straight games to go along with his eighth double-double on the season. He has remained a steady contributor for points, rebounds and assists all season. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Daniss Jenkins](https://images.fantasypros.com/images/players/nba/6186/headshot/100x100.png)](https://www.fantasypros.com/nba/players/daniss-jenkins.php)
-G - DET
-[» Rankings](https://www.fantasypros.com/nba/players/daniss-jenkins.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/daniss-jenkins.php)  
-[» More News](https://www.fantasypros.com/nba/news/daniss-jenkins.php)
-[Daniss Jenkins drops 24 points Wednesday ](https://www.fantasypros.com/nba/news/624231/daniss-jenkins-drops-24-points-wednesday.php)  
-
-Thu, Dec 3rd 12:52am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Daniss Jenkins scored 24 points (6-18 FG, 2-8 3PT, 10-11 FT) to go along with three rebounds and four assists in the Pistons 97-89 win over the Grizzlies. 
-**_Fantasy Impact:_** Jenkins did not have his most efficient shooting night, but he still recorded his fifth game of at least 20 points on the season. He'll continue to see more opportunity with Cade Cunningham sidelined. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

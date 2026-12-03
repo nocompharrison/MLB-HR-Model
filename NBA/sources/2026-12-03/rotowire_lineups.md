@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-03 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-03 16:09 ET -->
 
 [ ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg) ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg)Win your week. Every start/sit, every waiver, every trade, plus NBA and NHL all winter. We make the call. Every start/sit, every waiver, every trade. We make the call. Win my league ](https://www.rotowire.com/subscribe/payment/?plan=fantasy&billing=12)
 Date
@@ -61,12 +61,12 @@ Show Display Settings Add Lineup Alerts
 
 
 **Referees:** [Brian Forte](https://www.rotowire.com/basketball/ref.php?id=305382), [Mark Lindsay](https://www.rotowire.com/basketball/ref.php?id=350431), 
-**LINE** MIA -482 MIA -460 MIA -467 MIA -450
+**LINE** MIA -464 MIA -450 MIA -449 MIA -450
 **SPREAD** MIA -10.5 MIA -10.5 MIA -10.5 MIA -10.5
-**O/U** 231.5 Pts 231.5 Pts 231.5 Pts 230.5 Pts
-[![](https://assets.rotowire.com/images/props/prizepicks.svg)](https://www.rotowire.com/picks/prizepicks/) [Make The Right Picks](https://www.rotowire.com/picks/prizepicks/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/prizepicks/)
-If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
-[ See Our Top Picks For PrizePicks ](https://www.rotowire.com/picks/prizepicks/)
+**O/U** 231.0 Pts 231.5 Pts 231.5 Pts 230.5 Pts
+[![](https://assets.rotowire.com/images/props/underdog.svg)](https://www.rotowire.com/picks/underdog/) [Make The Right Picks](https://www.rotowire.com/picks/underdog/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/underdog/)
+If you play on Underdog, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
+[ See Our Top Picks For Underdog ](https://www.rotowire.com/picks/underdog/)
 8:00 PM ET
 [![](https://assets.rotowire.com/images/tv-icon.png?v=3)Watch Now](https://sling-tv.pxf.io/c/1348772/3368074/14334) [![](https://assets.rotowire.com/images/tickets-icon.png)Tickets](https://seatgeek.com/nba-tickets?aid=16244&pid=integration&rid=3&utm_medium=partnership&utm_source=rotowire&utm_campaign=integration)
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
@@ -108,8 +108,6 @@ If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our
   * Projected Minutes
   * On/Off Court Stats
   * MAY NOT PLAY
-  * F
-[L. Miller](https://www.rotowire.com/basketball/player/leonard-miller-5804 "Leonard Miller") Prob
   * G
 [N. Powell](https://www.rotowire.com/basketball/player/norman-powell-3726 "Norman Powell") Out
   * F
@@ -117,10 +115,10 @@ If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our
 
 
 **Referees:** [Zach Zarba](https://www.rotowire.com/basketball/ref.php?id=240434), [Brent Barnaky](https://www.rotowire.com/basketball/ref.php?id=534510), [Gina Catanzariti](https://www.rotowire.com/basketball/ref.php?id=1619060)
-**LINE** CLE -163 CLE -162 CLE -162 CLE -160
-**SPREAD** CLE -3.5 CLE -3.5 CLE -3.5 CLE -3.5
+**LINE** CLE -178 CLE -172 CLE -179 CLE -175
+**SPREAD** CLE -4.5 CLE -4.5 CLE -4.5 CLE -4.5
 **O/U** 237.0 Pts 237.5 Pts 236.5 Pts 236.5 Pts
-[ ![Fanatics Sport](https://objects.kaxmedia.com/auto/o/259291/3a1a0aa74c.png) ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=c486237a-07b8-4204-925c-971f1cabc1bd&cta_id=c4ae48c1-9aa0-4449-840c-9be74a303e55&pageview_id=1d8cc60a-9b39-4a2d-a8c9-c581a3f1fd9d)
+[ ![Fanatics Sport](https://objects.kaxmedia.com/auto/o/259291/3a1a0aa74c.png) ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=f7d367a3-15ec-47fe-b114-98f6252da5d2&cta_id=ea90af18-654a-4c82-bb0d-e5d80337babe&pageview_id=60da3d31-77c8-417f-b188-25971f83e7e9)
 Sign Up Bonus
 New Customers Get Up To $1,000 Matched In FanCash
 ![Checkmark Icon](https://objects2.kaxmedia.com/partnershipsites/rotowire/assets-4d06a6548ed74e5995fd1df2ac102f94/img/green-tick.svg)
@@ -133,7 +131,7 @@ Accepted Payments:
 [ ![Rollcard](https://objects.kaxmedia.com/auto/o/286427/0735c4f332.png) Best Payment Method ](https://get.rollcard.com/4RQSJ/M2GJW/?sub1=Rotoctaicon&sub2={{tracker}}) ![Visa](https://objects.kaxmedia.com/auto/o/140269/b389c22a72.svg) ![MasterCard](https://objects.kaxmedia.com/auto/o/140245/f42a085bd0.svg) ![PayPal](https://objects.kaxmedia.com/auto/o/140254/b9fb4d8d18.svg)
 ROTOWIRE
 Click to Copy Code
-[ Bet Now ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=c486237a-07b8-4204-925c-971f1cabc1bd&cta_id=bf79b87b-506f-465a-819a-cf364b282fde&pageview_id=1d8cc60a-9b39-4a2d-a8c9-c581a3f1fd9d)
+[ Bet Now ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&operator_item_id=f7d367a3-15ec-47fe-b114-98f6252da5d2&cta_id=4d654eba-064f-4768-9bfa-e5f8c2374e72&pageview_id=60da3d31-77c8-417f-b188-25971f83e7e9)
 * * *
 21+. New customers in AZ, CO, CT, DC, IA, IL, IN, KS, KY, LA, MA, MD, MI, MO, NC, NJ, NY, OH, PA, TN, VA, VT, WV, or WY (excludes NY). Apply promotion in bet slip and place a $1+ cash wager (min odds -200) daily for 10 consecutive days starting day of account creation. FanCash rewards will equal the qualifying wager amount (max $100 FanCash/day). FanCash issued under this promotion expires at 11:59 p.m. ET 7 days from issuance. Terms, incl. FanCash terms, apply—see Fanatics Sportsbook app. Gambling Problem? Call or Text 1-800-GAMBLER, 1-800-NEXT-STEP (AZ), 1-800-9-WITH-IT (IN), 1-888-532-3500 (VA), Call (877-8-HOPENY) or text HOPENY (467369).
 10:00 PM ET
@@ -180,10 +178,6 @@ Click to Copy Code
   * On/Off Court Stats
   * MAY NOT PLAY
   * C
-[R. Williams](https://www.rotowire.com/basketball/player/robert-williams-4382 "Robert Williams") Ques
-  * G
-[C. Youngblood](https://www.rotowire.com/basketball/player/chris-youngblood-6663 "Chris Youngblood") Ques
-  * C
 [Y. Hansen](https://www.rotowire.com/basketball/player/yang-hansen-6617 "Yang Hansen") Out
   * G
 [Vit Krejci](https://www.rotowire.com/basketball/player/vit-krejci-5233 "Vit Krejci") Out
@@ -191,10 +185,12 @@ Click to Copy Code
 [D. Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304 "Damian Lillard") Out
   * G
 [S. Sharpe](https://www.rotowire.com/basketball/player/shaedon-sharpe-5693 "Shaedon Sharpe") Out
+  * C
+[R. Williams](https://www.rotowire.com/basketball/player/robert-williams-4382 "Robert Williams") Out
 
 
 **Referees:** [Jacyn Goble](https://www.rotowire.com/basketball/ref.php?id=719466), [Mousa Dagher](https://www.rotowire.com/basketball/ref.php?id=1089940), [Phenizee Ransom](https://www.rotowire.com/basketball/ref.php?id=957519)
-**LINE** POR -422 POR -430 POR -408 POR -425
+**LINE** POR -425 POR -370 POR -423 POR -400
 **SPREAD** POR -10.5 POR -10.5 POR -10.5 POR -10.5
 **O/U** 225.5 Pts 225.5 Pts 225.5 Pts 225.5 Pts
 You may also be interested in...
