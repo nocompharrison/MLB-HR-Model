@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-03 | updated 2026-12-03 18:09 ET
+# NBABets transcripts | 2026-12-03 | updated 2026-12-03 18:39 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 2 files in NBABets/transcripts/2026-12-03:
 NBABets/transcripts/2026-12-03/WPP8TXa6B-s_SportsLine_Thursday_Night_Football_Bets_NBA_Picks_Early_Edge.txt
