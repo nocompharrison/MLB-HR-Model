@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-03 | updated 2026-12-03 11:13 ET
+# NBABets transcripts | 2026-12-03 | updated 2026-12-03 16:15 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 2 files in NBABets/transcripts/2026-12-03:
 NBABets/transcripts/2026-12-03/WPP8TXa6B-s_SportsLine_Thursday_Night_Football_Bets_NBA_Picks_Early_Edge.txt
@@ -7,8 +7,8 @@ NBABets/transcripts/2026-12-03/klOfvN0hEVo_ChrisBets_Dec_3rd_NBA_Betting_Angles_
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney MVyE8lbJWb4 NBA Talk With Jay Money & The Shark Thursday Free NBA Picks  (not aired yet - scheduled for 12/03/26 1:00PM)
-NEW     NBABets/transcripts/2026-12-03/klOfvN0hEVo_ChrisBets_Dec_3rd_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (3,185 words)
+NONE    channel JayMoney: nothing new in the date window (or everything already saved)
+NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 UPCOMING NBAGamblingPod O1LBo3DpXbU NBA Cup Quarterfinal Picks - 12/3/26 | NBA Bets, Player Prop  (not aired yet - scheduled for 12/03/26 9:00PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
@@ -17,6 +17,5 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 UPCOMING ActionNetwork LO5p242Yg3E NBA Cup Quarterfinals Picks, Player Props & Best Bets for Fr  (not aired yet - scheduled for 12/03/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
-NEW     NBABets/transcripts/2026-12-03/WPP8TXa6B-s_SportsLine_Thursday_Night_Football_Bets_NBA_Picks_Early_Edge.txt  (8,232 words, via Groq)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
