@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-03 | updated 2026-12-03 16:15 ET
+# NBABets transcripts | 2026-12-03 | updated 2026-12-03 18:09 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 2 files in NBABets/transcripts/2026-12-03:
 NBABets/transcripts/2026-12-03/WPP8TXa6B-s_SportsLine_Thursday_Night_Football_Bets_NBA_Picks_Early_Edge.txt
@@ -17,5 +17,5 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 UPCOMING ActionNetwork LO5p242Yg3E NBA Cup Quarterfinals Picks, Player Props & Best Bets for Fr  (not aired yet - scheduled for 12/03/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine JJnRCGoIF9U NFL Picks + College Football Bets + NBA Picks | Early Edge  (not aired yet - scheduled for 12/04/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
