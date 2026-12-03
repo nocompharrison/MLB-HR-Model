@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-03 18:08 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-03 18:38 ET -->
 
 
 ---
@@ -35,7 +35,7 @@ _Wizards at Heat — 7:30 p.m. ET_
 AJ Dybantsa - Rebounds
 AJ Dybantsa Over
 O 6.5
--108
+-106
 Dec 4 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/washington-wizards-@-miami-heat-36385885)
 Odds/lines subject to change
 [AJ Dybantsa](https://sportsbook.fanduel.com/teams/nba/roster/aj-dybantsa-3517) has been productive on the glass for the [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/odds), and his recent rebounding numbers make this an appealing line.
@@ -46,8 +46,8 @@ While Washington's potential to suffer a blowout loss is a concern from a minute
 _Cavaliers at Bulls — 8 p.m. ET_
 Jarrett Allen - Pts + Reb + Ast
 Jarrett Allen Under
-U 27.5
--125
+U 26.5
+-102
 Dec 4 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-chicago-bulls-36385887)
 Odds/lines subject to change
 Even with [Evan Mobley](https://sportsbook.fanduel.com/teams/nba/roster/evan-mobley-2965) sidelined for the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/odds), [Jarrett Allen](https://sportsbook.fanduel.com/teams/nba/roster/jarrett-allen-2533)‘s combined points, rebounds and assists line looks a little high.
@@ -59,7 +59,7 @@ _Jazz at Trail Blazers — 10 p.m. ET_
 Ace Bailey - Reb + Ast
 Ace Bailey Under
 U 7.5
--144
+-138
 Dec 4 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-portland-trail-blazers-36385888)
 Odds/lines subject to change
 I'm looking to fade [Ace Bailey](https://sportsbook.fanduel.com/teams/nba/roster/ace-bailey-3412)‘s peripheral production when the [Utah Jazz](https://sportsbook.fanduel.com/teams/nba/utah-jazz/odds) visit the [Portland Trail Blazers](https://sportsbook.fanduel.com/teams/nba/portland-trail-blazers/odds) tonight.
@@ -110,17 +110,17 @@ Get today's best NBA prop bets for Thursday, December 3. Expert player props pic
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions and Odds for Today: One Best Bet for Every Game (Dec. 3)](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
-8h
+9h
 Get today's best NBA picks and predictions for Thursday, December 3, including spread bets, totals and expert analysis for all three NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Mavericks vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Mavericks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Hawks vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 
@@ -140,7 +140,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks, Predictions and Odds for Today: One Best Bet for Every Game (Dec. 3)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-8h
+9h
 Link
 ![NBA Picks, Predictions and Odds for Today: One Best Bet for Every Game \(Dec. 3\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F1d967605b689e1aa33b7806b22778dba3041376d-4930x3286.jpg%3Frect%3D383%2C0%2C4236%2C2096%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -217,17 +217,17 @@ Get today's best NBA prop bets for Thursday, December 3. Expert player props pic
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions and Odds for Today: One Best Bet for Every Game (Dec. 3)](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
-8h
+9h
 Get today's best NBA picks and predictions for Thursday, December 3, including spread bets, totals and expert analysis for all three NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Mavericks vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Mavericks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Hawks vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 
@@ -250,13 +250,13 @@ START YOUR OWN WINNING STREAK
 21h
 Link
 ![NBA Predictions, Odds and Betting Lines - December 3](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8c893358d7d0526b6ae2dc0a66bc07a4717c8dd5-3048x1770.jpg%3Frect%3D0%2C131%2C3048%2C1508%26w%3D964%26h%3D477&w=1920&q=100)
-The NBA schedule today should provide some fireworks. The outings include the Cleveland Cavaliers taking on the Chicago Bulls at United Center.
-Explore our betting analysis for the NBA's upcoming games today.
+There are several strong matchups on today's NBA schedule, including the Cleveland Cavaliers taking on the Chicago Bulls.
+Ahead of today's NBA games, get a sneak peek at the odds right here.
 ### Miami Heat vs. Washington Wizards
   * **Projected Favorite:** Heat (83.41% win probability)
   * **Spread:** Heat (-10.5)
   * **Total:** 231.5
-  * **Moneyline:** Heat -461, Wizards +360
+  * **Moneyline:** Heat -429, Wizards +340
   * **Time:** 7:30 PM ET
   * **TV Channel:** WPLG, Local10+, MNMT, Monumental+
 
@@ -265,8 +265,8 @@ Explore our betting analysis for the NBA's upcoming games today.
 ### Chicago Bulls vs. Cleveland Cavaliers
   * **Projected Favorite:** Cavaliers (67.83% win probability)
   * **Spread:** Cavaliers (-4.5)
-  * **Total:** 238.5
-  * **Moneyline:** Cavaliers -184, Bulls +154
+  * **Total:** 235.5
+  * **Moneyline:** Cavaliers -172, Bulls +144
   * **Time:** 8:00 PM ET
   * **TV Channel:** NBA TV, CHSN, CHSN App, DAZN-CLE
 
@@ -276,7 +276,7 @@ Explore our betting analysis for the NBA's upcoming games today.
   * **Projected Favorite:** Trail Blazers (82.52% win probability)
   * **Spread:** Trail Blazers (-10.5)
   * **Total:** 225.5
-  * **Moneyline:** Trail Blazers -405, Jazz +315
+  * **Moneyline:** Trail Blazers -420, Jazz +330
   * **Time:** 10:00 PM ET
   * **TV Channel:** KUNP, BlazerVision, KJZZ, Jazz+
 
@@ -295,17 +295,17 @@ Get today's best NBA prop bets for Thursday, December 3. Expert player props pic
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions and Odds for Today: One Best Bet for Every Game (Dec. 3)](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
-8h
+9h
 Get today's best NBA picks and predictions for Thursday, December 3, including spread bets, totals and expert analysis for all three NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Mavericks vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Mavericks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Hawks vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 
@@ -325,7 +325,7 @@ START YOUR OWN WINNING STREAK
 # Bulls vs. Cavaliers Prediction, Odds, Picks, Best Bets for Dec. 3
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Bulls vs. Cavaliers Prediction, Odds, Picks, Best Bets for Dec. 3](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F722fa53df86d6fb1890cbdcfb2e5c3a9b2eb280b-5472x3648.jpg%3Frect%3D0%2C470%2C5472%2C2708%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bulls vs. Cavaliers Game Info
@@ -383,17 +383,17 @@ Get today's best NBA prop bets for Thursday, December 3. Expert player props pic
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions and Odds for Today: One Best Bet for Every Game (Dec. 3)](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
-8h
+9h
 Get today's best NBA picks and predictions for Thursday, December 3, including spread bets, totals and expert analysis for all three NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Mavericks vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Mavericks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Hawks vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 
@@ -413,7 +413,7 @@ START YOUR OWN WINNING STREAK
 # Heat vs. Wizards Prediction, Odds, Picks, Best Bets for Dec. 3
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Heat vs. Wizards Prediction, Odds, Picks, Best Bets for Dec. 3](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F315edcdfdcc4aa7234c28ef987116198fa503583-3787x2130.jpg%3Frect%3D0%2C128%2C3787%2C1874%26w%3D964%26h%3D477&w=1920&q=100)
 ## Heat vs. Wizards Game Info
@@ -471,17 +471,17 @@ Get today's best NBA prop bets for Thursday, December 3. Expert player props pic
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions and Odds for Today: One Best Bet for Every Game (Dec. 3)](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
-8h
+9h
 Get today's best NBA picks and predictions for Thursday, December 3, including spread bets, totals and expert analysis for all three NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Mavericks vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Mavericks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Hawks vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 
@@ -501,7 +501,7 @@ START YOUR OWN WINNING STREAK
 # Trail Blazers vs. Jazz Prediction, Odds, Picks, Best Bets for Dec. 3
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Trail Blazers vs. Jazz Prediction, Odds, Picks, Best Bets for Dec. 3](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbd8ca33b0e4de00fb72e4259a74203feb0aae355-5616x3744.jpg%3Frect%3D0%2C483%2C5616%2C2779%26w%3D964%26h%3D477&w=1920&q=100)
 ## Trail Blazers vs. Jazz Game Info
@@ -559,17 +559,17 @@ Get today's best NBA prop bets for Thursday, December 3. Expert player props pic
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions and Odds for Today: One Best Bet for Every Game (Dec. 3)](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
-8h
+9h
 Get today's best NBA picks and predictions for Thursday, December 3, including spread bets, totals and expert analysis for all three NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-odds-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Mavericks vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Mavericks vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/mavericks-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 4](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
-15h
+16h
 Find Hawks vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-4-2026)
 
