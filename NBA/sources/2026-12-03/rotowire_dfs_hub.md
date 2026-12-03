@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-03 16:09 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-03 18:05 ET -->
 
 # NBA DFS Picks Today
 December 3, 2026
@@ -23,6 +23,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 3 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (6) All NBA news Chicago Bulls (CLE @ CHI) Cleveland Cavaliers (CLE @ CHI) Miami Heat (WSH @ MIA) Portland Trail Blazers (UTA @ POR) Utah Jazz (UTA @ POR) Washington Wizards (WSH @ MIA)
+Portland Trail BlazersUTA @ POR - 10:00 PM ET
+**[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)** _C_ OUT4:05 PM ET
+#### Ruled out Thursday
+Williams (illness) has been ruled out for Thursday's game against the Jazz.
+Analysis
+Williams will miss a third consecutive contest due to an illness, and his next opportunity to play will come Saturday against Memphis. Branden Carlson and Micah Potter are candidates for increased playing time behind Donovan Clingan in Williams' stead.
+Portland Trail BlazersUTA @ POR - 10:00 PM ET
+**[Chris Youngblood](https://www.rotowire.com/basketball/player/chris-youngblood-6663)** _G_ 4:04 PM ET
+#### Ready to return
+Youngblood (heel) is listed as available for Thursday's game against the Jazz.
+Analysis
+Young is ready to finish an 11-game absence due to a bruised right heel. The swingman offers Portland depth on the wing, but he isn't guaranteed meaningful minutes off the bench going forward.
 Chicago BullsCLE @ CHI - 8:00 PM ET
 **[Leonard Miller](https://www.rotowire.com/basketball/player/leonard-miller-5804)** _F_ 1:18 PM ET
 #### Upgraded to available
@@ -58,29 +70,29 @@ _Implied_**121.0** _Spread_**-10.5**
 | SF  | Pelle Larsson  | $4,600  | 23.4  |  
 | SG  | Klay Thompson  | $5,000  | 26.1  |  
 **CLE @ CHI**
-O/U 236.58:00 PM ET
+O/U 235.58:00 PM ET
 CavaliersExpectedAway
-_Implied_**120.5** _Spread_**-4.5**  
+_Implied_**120.0** _Spread_**-4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jarrett Allen  | $6,400  | 34.7  |  
-| PF  | Peyton Watson  | $5,600  | 25.5  |  
-| PG  | James HardenQ  | $7,500  | 40.6  |  
+| PF  | Peyton Watson  | $5,600  | 25.4  |  
+| PG  | James HardenQ  | $7,500  | 40.5  |  
 | SF  | Jaylon Tyson  | $4,600  | 20.7  |  
-| SG  | Donovan Mitchell  | $8,800  | 46.2  |  
+| SG  | Donovan Mitchell  | $8,800  | 46.1  |  
 BullsExpectedHome
-_Implied_**116.0** _Spread_**+4.5**  
+_Implied_**115.5** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Jalen Smith  | $5,800  | 38.1  |  
-| PF  | Matas Buzelis  | $6,000  | 33.7  |  
-| PG  | Josh Giddey  | $7,400  | 39.8  |  
-| SF  | Isaac Okoro  | $4,400  | 18.9  |  
+| C  | Jalen Smith  | $5,800  | 38.0  |  
+| PF  | Matas Buzelis  | $6,000  | 33.6  |  
+| PG  | Josh Giddey  | $7,400  | 39.6  |  
+| SF  | Isaac Okoro  | $4,400  | 18.8  |  
 | SG  | Buddy Hield  | $5,400  | 25.6  |  
 **UTA @ POR**
-O/U 225.510:00 PM ET
+O/U 226.510:00 PM ET
 JazzExpectedAway
-_Implied_**107.5** _Spread_**+10.5**  
+_Implied_**108.0** _Spread_**+10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jusuf Nurkic  | $6,100  | 24.4  |  
@@ -89,14 +101,14 @@ _Implied_**107.5** _Spread_**+10.5**
 | SF  | Brice Sensabaugh  | $5,300  | 27.1  |  
 | SG  | Darryn Peterson  | $7,300  | 33.3  |  
 Trail BlazersExpectedHome
-_Implied_**118.0** _Spread_**-10.5**  
+_Implied_**118.5** _Spread_**-10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Donovan Clingan  | $7,800  | 40.8  |  
-| PF  | Deni Avdija  | $9,500  | 47.2  |  
-| PG  | Ja Morant  | $5,900  | 30.3  |  
-| SF  | Toumani Camara  | $5,700  | 25.1  |  
-| SG  | Sidy Cissoko  | $4,500  | 17.6  |  
+| C  | Donovan Clingan  | $7,800  | 39.3  |  
+| PF  | Deni Avdija  | $9,500  | 46.6  |  
+| PG  | Ja Morant  | $5,900  | 29.9  |  
+| SF  | Toumani Camara  | $5,700  | 24.8  |  
+| SG  | Sidy Cissoko  | $4,500  | 17.4  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
 Explore the top value play options by salary tier, plus use the data to build value stacks. Don't forget to take what you learn here to our [DraftKings NBA Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php) and put your top plays to the test. Data is powered by the RotoWire [NBA daily projections](https://www.rotowire.com/basketball/projections.php?type=today). 
@@ -108,16 +120,16 @@ Main slatesMain - 3 games - 7:30 PMMain - 2 games - 8:00 PMShowdownsShowdown - U
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Jalen SmithCHI - PF  | vs CLE  | $5,800  | 30  | 38.1  | **6.57**  |  
-| 2  |  Matas BuzelisCHI - PF  | vs CLE  | $6,000  | 32  | 33.7  | **5.62**  |  
+| 1  |  Jalen SmithCHI - PF  | vs CLE  | $5,800  | 30  | 38.0  | **6.55**  |  
+| 2  |  Matas BuzelisCHI - PF  | vs CLE  | $6,000  | 32  | 33.6  | **5.60**  |  
 | 3  |  Davion MitchellMIA - PG  | vs WSH  | $6,600  | 36  | 36.6  | **5.54**  |  
-| 4  |  Jarrett AllenCLE - C  | @ CHI  | $6,400  | 31  | 34.7  | **5.43**  |  
-| 5  |  James HardenQCLE - PG  | @ CHI  | $7,500  | 35  | 40.6  | **5.41**  |  
-| 6  |  Tre JonesCHI - PG  | vs CLE  | $5,500  | 24  | 29.6  | **5.39**  |  
-| 7  |  Josh GiddeyCHI - PG  | vs CLE  | $7,400  | 30  | 39.8  | **5.37**  |  
-| 8  |  Bam AdebayoMIA - C  | vs WSH  | $8,100  | 36  | 43.5  | **5.37**  |  
+| 4  |  Jarrett AllenCLE - C  | @ CHI  | $6,400  | 31  | 34.7  | **5.42**  |  
+| 5  |  James HardenQCLE - PG  | @ CHI  | $7,500  | 35  | 40.5  | **5.40**  |  
+| 6  |  Bam AdebayoMIA - C  | vs WSH  | $8,100  | 36  | 43.5  | **5.37**  |  
+| 7  |  Tre JonesCHI - PG  | vs CLE  | $5,500  | 24  | 29.5  | **5.37**  |  
+| 8  |  Josh GiddeyCHI - PG  | vs CLE  | $7,400  | 30  | 39.6  | **5.35**  |  
 | 9  |  Anthony DavisWSH - PF  | @ MIA  | $8,700  | 35  | 46.2  | **5.31**  |  
-| 10  |  Donovan MitchellCLE - SG  | @ CHI  | $8,800  | 35  | 46.2  | **5.25**  |  
+| 10  |  Donovan MitchellCLE - SG  | @ CHI  | $8,800  | 35  | 46.1  | **5.24**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -126,7 +138,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 7:30 PM ET · 3 games — 64 players projected Night · Today · 8:00 PM ET · 2 games — 41 players projected Main · Fri 12/4 · 7:00 PM ET · 2 games — projections not yet available Today · 7:30 PM ET · WAS@MIA single game — 23 players projected Today · 8:00 PM ET · CLE@CHI single game — 20 players projected Today · 10:00 PM ET · UTA@POR single game — 21 players projected Fri 12/4 · 7:00 PM ET · PHI@ATL single game — projections not yet available Fri 12/4 · 9:30 PM ET · SAS@DAL single game — projections not yet available
+Slate Main · Today · 7:30 PM ET · 3 games — 66 players projected Night · Today · 8:00 PM ET · 2 games — 43 players projected Main · Fri 12/4 · 7:00 PM ET · 2 games — projections not yet available Today · 7:30 PM ET · WAS@MIA single game — 23 players projected Today · 8:00 PM ET · CLE@CHI single game — 20 players projected Today · 10:00 PM ET · UTA@POR single game — 23 players projected Fri 12/4 · 7:00 PM ET · PHI@ATL single game — projections not yet available Fri 12/4 · 9:30 PM ET · SAS@DAL single game — projections not yet available
 TeamAll CHI CLE MIA POR UTA WAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -135,28 +147,28 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−50+5+10+15+20CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)SmithLarssonGiddeySarrMorantConwellOkoro
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−50+5+10+15+20CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)SmithSensabaughLarssonGiddeyMorantSarrConwellOkoro
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** CLE@CHI, WAS@MIA, UTA@POR  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Jalen SmithCHI · PF/C · CLE@CHI  | $5,800  | 15.9  | 38.1  | **57.2**  |   | +17.7  | +13  | 96  |  
-| 2  |  Pelle LarssonMIA · SG/SF · WAS@MIA  | $4,600  | 5.8  | 23.4  | **38.3**  |   | +6.6  | +15  | 91  |  
-| 3  |  Josh GiddeyCHI · PG · CLE@CHI  | $7,400  | 18.4  | 39.8  | **58.2**  |   | +8.4  | +7  | 89  |  
-| 4  |  Alex SarrWAS · C · WAS@MIA  | $5,100  | 3.7  | 23.4  | **37.7**  |   | +2.7  | +21  | 87  |  
-| 5  |  Ja MorantPOR · PG/SG · UTA@POR  | $5,900  | 12.0  | 30.3  | **47.0**  |   | +6.9  | +7  | 84  |  
-| 6  |  Donovan ClinganPOR · C · UTA@POR  | $7,800  | 21.7  | 40.8  | **61.4**  |   | +9.1  | +6  | 84  |  
-| 7  |  Ryan ConwellMIA · PG/SG · WAS@MIA  | $3,700  | 3.0  | 17.9  | **29.3**  |   | +3.3  | +7  | 77  |  
-| 8  |  Bobby PortisMIA · PF/C · WAS@MIA  | $3,600  | 2.1  | 17.2  | **27.9**  |   | +2.6  | +8  | 77  |  
-| 9  |  Isaac OkoroCHI · SG/SF · CLE@CHI  | $4,400  | 2.3  | 18.9  | **31.0**  |   | +0.6  | +15  | 75  |  
-| 10  |  Kyle FilipowskiUTA · PF/C · UTA@POR  | $3,600  | 0.3  | 14.9  | **25.3**  |   | 0.0  | +17  | 74  |  
-| 11  |  Peyton WatsonCLE · SF/PF · CLE@CHI  | $5,600  | 5.8  | 25.5  | **38.8**  |   | +0.7  | +10  | 73  |  
-| 12  |  Jordan HawkinsCHI · SG · CLE@CHI  | $4,000  | 3.0  | 16.8  | **28.5**  |   | +0.6  | +8  | 71  |  
-| 13  |  Andrew WigginsMIA · SF/PF · WAS@MIA  | $3,900  | 2.8  | 17.2  | **28.5**  |   | +1.3  | +7  | 71  |  
-| 14  |  Tre JonesCHI · PG · CLE@CHI  | $5,500  | 13.0  | 29.6  | **45.3**  |   | +7.8  | −1  | 70  |  
-| 15  |  Brice SensabaughUTA · PF · UTA@POR  | $5,300  | 11.1  | 27.1  | **42.4**  |   | +6.1  | 0  | 68  |  
-Show all 51 players
+| 1  |  Jalen SmithCHI · PF/C · CLE@CHI  | $5,800  | 15.9  | 38.0  | **57.2**  |   | +17.7  | +14  | 96  |  
+| 2  |  Brice SensabaughUTA · PF · UTA@POR  | $5,300  | 11.1  | 27.1  | **45.9**  |   | +9.6  | +14  | 94  |  
+| 3  |  Pelle LarssonMIA · SG/SF · WAS@MIA  | $4,600  | 5.8  | 23.4  | **38.3**  |   | +6.7  | +16  | 93  |  
+| 4  |  Josh GiddeyCHI · PG · CLE@CHI  | $7,400  | 17.9  | 39.6  | **58.2**  |   | +8.2  | +9  | 89  |  
+| 5  |  Ja MorantPOR · PG/SG · UTA@POR  | $5,900  | 10.0  | 29.9  | **46.0**  |   | +5.8  | +12  | 88  |  
+| 6  |  Alex SarrWAS · C · WAS@MIA  | $5,100  | 3.7  | 23.4  | **37.7**  |   | +2.8  | +22  | 87  |  
+| 7  |  Ryan ConwellMIA · PG/SG · WAS@MIA  | $3,700  | 3.0  | 17.9  | **29.3**  |   | +3.5  | +8  | 80  |  
+| 8  |  Isaac OkoroCHI · SG/SF · CLE@CHI  | $4,400  | 2.3  | 18.8  | **31.3**  |   | +0.9  | +18  | 77  |  
+| 9  |  Bobby PortisMIA · PF/C · WAS@MIA  | $3,600  | 2.1  | 17.2  | **27.9**  |   | +2.8  | +9  | 76  |  
+| 10  |  Kyle FilipowskiUTA · PF/C · UTA@POR  | $3,600  | 0.3  | 14.9  | **25.3**  |   | +0.2  | +19  | 75  |  
+| 11  |  Anthony DavisWAS · PF/C · WAS@MIA  | $8,700  | 20.3  | 46.2  | **61.5**  |   | +3.0  | +6  | 74  |  
+| 12  |  Buddy HieldCHI · SG/SF · CLE@CHI  | $5,400  | 7.3  | 25.6  | **39.3**  |   | +2.4  | +7  | 73  |  
+| 13  |  Jordan HawkinsCHI · SG · CLE@CHI  | $4,000  | 3.0  | 16.7  | **28.5**  |   | +0.8  | +10  | 71  |  
+| 14  |  Klay ThompsonMIA · SG/SF · WAS@MIA  | $5,000  | 9.3  | 26.1  | **39.8**  |   | +5.5  | 0  | 70  |  
+| 15  |  Donovan MitchellCLE · SG · CLE@CHI  | $8,800  | 18.8  | 46.1  | **59.8**  |   | +0.6  | +5  | 62  |  
+Show all 52 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:30 PM ET · 3 games slate · 2026-12-03.
 ## **NBA Injury Report**
 Stay on top of who may be out on today's NBA slate, and who could be the next man up to earn extra minutes in a player's absence. For the full list of injured players and their estimated return dates, visit our [NBA injury report](https://www.rotowire.com/basketball/injury-report.php).

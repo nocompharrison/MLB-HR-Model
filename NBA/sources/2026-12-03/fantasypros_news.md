@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-03 16:09 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-03 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,62 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Paul George](https://images.fantasypros.com/images/players/nba/2169/headshot/100x100.png)](https://www.fantasypros.com/nba/players/paul-george.php)
+F - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/paul-george.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/paul-george.php)  
+[» More News](https://www.fantasypros.com/nba/news/paul-george.php)
+[Paul George leads offense Wednesday against Hornets](https://www.fantasypros.com/nba/news/624342/paul-george-leads-offense-wednesday-against-hornets.php)  
+
+Thu, Dec 3rd 5:29pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Paul George led the Celtics offense Wednesday night, scoring 21 points (8-18 FG, 3-8 3PT, 2-2 FT) while also recording one steal, dishing out five assists, and grabbing one rebound in a 105-99 win over the Hornets.
+**_Fantasy Impact:_** George continues a solid stretch on the offensive end of the floor, finishing with four or more assists and 12 or more points in four of his last five contests. The veteran has offered head coach Joe Mazzulla another stable option as part of a versatile Celtics starting five, averaging 19.3 points, 2.0 steals, 4.0 assists, and 5.0 rebounds per game to go along with a usage rate of 26.9% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Chris Youngblood](https://images.fantasypros.com/images/players/nba/6420/headshot/100x100.png)](https://www.fantasypros.com/nba/players/chris-youngblood.php)
+G - POR
+[» Rankings](https://www.fantasypros.com/nba/players/chris-youngblood.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/chris-youngblood.php)  
+[» More News](https://www.fantasypros.com/nba/news/chris-youngblood.php)
+[Chris Youngblood (foot) available Thursday ](https://www.fantasypros.com/nba/news/624335/chris-youngblood-foot-available-thursday.php)  
+
+Thu, Dec 3rd 5:05pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Chris Youngblood is available for Thursday’s game against the Jazz. 
+**_Fantasy Impact:_** Youngblood remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Robert Williams III](https://images.fantasypros.com/images/players/nba/3546/headshot/100x100.png)](https://www.fantasypros.com/nba/players/robert-williams-c.php)
+C - POR
+[» Rankings](https://www.fantasypros.com/nba/players/robert-williams-c.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/robert-williams-c.php)  
+[» More News](https://www.fantasypros.com/nba/news/robert-williams-c.php)
+[Robert Williams III (illness) ruled out Thursday ](https://www.fantasypros.com/nba/news/624334/robert-williams-iii-illness-ruled-out-thursday.php)  
+
+Thu, Dec 3rd 5:04pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Robert Williams III has been ruled out for Thursday’s game against the Jazz. 
+**_Fantasy Impact:_** Williams will remain sidelined for a third straight game. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Leonard Miller](https://images.fantasypros.com/images/players/nba/5926/headshot/100x100.png)](https://www.fantasypros.com/nba/players/leonard-miller.php)
+F - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/leonard-miller.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/leonard-miller.php)  
+[» More News](https://www.fantasypros.com/nba/news/leonard-miller.php)
+[Leonard Miller (hamstring) available Thursday ](https://www.fantasypros.com/nba/news/624332/leonard-miller-hamstring-available-thursday.php)  
+
+Thu, Dec 3rd 5:03pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Leonard Miller is available for Thursday’s game against the Cavaliers.
+**_Fantasy Impact:_** Miller is good to go as expected after being listed as probable. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jayson Tatum](https://images.fantasypros.com/images/players/nba/3316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jayson-tatum.php)
 F - BOS
 [» Rankings](https://www.fantasypros.com/nba/players/jayson-tatum.php)  
@@ -228,62 +284,6 @@ Thu, Dec 3rd 1:19am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Victor Wembanyama scored 34 points (11-19 FG, 3-5 3PT, 9-10 FT) to go along with 11 rebounds, five assists, two steals and two blocks in the Spurs 120-109 win over the Raptors. 
 **_Fantasy Impact:_** Wembanyama recorded his eighth straight game scoring at least 25 points and ninth straight game recording a double-double. He remains a MVP favorite this season. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jamal Shead](https://images.fantasypros.com/images/players/nba/6201/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamal-shead.php)
-G - TOR
-[» Rankings](https://www.fantasypros.com/nba/players/jamal-shead.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jamal-shead.php)  
-[» More News](https://www.fantasypros.com/nba/news/jamal-shead.php)
-[Jamal Shead scores 23 points Wednesday ](https://www.fantasypros.com/nba/news/624241/jamal-shead-scores-23-points-wednesday.php)  
-
-Thu, Dec 3rd 1:16am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jamal Shead scored 23 points (7-18 FG, 2-5 3PT, 7-8 FT) to go along with one rebound, nine assists, two steals and one block in the Raptors 120-109 loss against the Spurs. 
-**_Fantasy Impact:_** Shead was able to take advantage of the absence of Immanuel Quickley with a season-high in shot attempts. He remains on the streaming radar when in the starting lineup. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Allen Graves](https://images.fantasypros.com/images/players/nba/6539/headshot/100x100.png)](https://www.fantasypros.com/nba/players/allen-graves.php)
-F - TOR
-[» Rankings](https://www.fantasypros.com/nba/players/allen-graves.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/allen-graves.php)  
-[» More News](https://www.fantasypros.com/nba/news/allen-graves.php)
-[Allen Graves drops 25 points Wednesday ](https://www.fantasypros.com/nba/news/624240/allen-graves-drops-25-points-wednesday.php)  
-
-Thu, Dec 3rd 1:14am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Allen Graves scored 25 points (9-17 FG, 3-5 3PT, 4-4 FT) to go along with eight rebounds, three assists and three steals in the Raptors 120-109 loss against the Spurs. 
-**_Fantasy Impact:_** Graves took advantage of the spot start with a season-high in points. It was his second time scoring at least 20 points this season. The rookie remains on the streaming radar when in the starting lineup. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Alex Caruso](https://images.fantasypros.com/images/players/nba/3389/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alex-caruso.php)
-G - OKC
-[» Rankings](https://www.fantasypros.com/nba/players/alex-caruso.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/alex-caruso.php)  
-[» More News](https://www.fantasypros.com/nba/news/alex-caruso.php)
-[Alex Caruso chips in 19 points Wednesday ](https://www.fantasypros.com/nba/news/624239/alex-caruso-chips-19-points-wednesday.php)  
-
-Thu, Dec 3rd 1:12am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Alex Caruso scored 19 points (7-9 FG, 2-4 3PT, 3-4 FT) to go along with four rebounds and four assists in the 119-111 loss for the Thunder against the Nets. 
-**_Fantasy Impact:_** Shai Gilgeous-Alexander led Oklahoma City in scoring as he always does with 33 points. It was Caruso who led the second unit and was second on the team in scoring on the night. He remains in his consistent bench role. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Mikel Brown Jr.](https://images.fantasypros.com/images/players/nba/6613/headshot/100x100.png)](https://www.fantasypros.com/nba/players/mikel-brown.php)
-G - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/mikel-brown.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/mikel-brown.php)  
-[» More News](https://www.fantasypros.com/nba/news/mikel-brown.php)
-[Mikel Brown Jr. drops 24 points Wednesday ](https://www.fantasypros.com/nba/news/624238/mikel-brown-jr-drops-24-points-wednesday.php)  
-
-Thu, Dec 3rd 1:09am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Mikel Brown Jr. scored 24 points (8-14 FG, 5-7 3PT, 3-3 FT) to go along with six rebounds, three assists and one block in the Nets 119-111 win over the Thunder. 
-**_Fantasy Impact:_** Brown poured in 22 of his season-high 24 points in the first two quarters alone. He has continued to score at a higher rate as of late compared to the start of the season. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
