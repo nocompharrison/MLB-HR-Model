@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-03 | updated 2026-12-03 18:36 ET
+# NBA transcripts | 2026-12-03 | updated 2026-12-03 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 18 files in NBA/transcripts/2026-12-03:
 NBA/transcripts/2026-12-03/3DSohbvlU-I_WagerTalk_NBA_Picks_Today_Thursday_Best_Bets_Betting_Odds_Profit_Picks_12_3.txt
@@ -43,7 +43,7 @@ UPCOMING SportsLine JJnRCGoIF9U NFL Picks + College Football Bets + NBA Picks | 
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-03/SmVq2MADwEo_FantasyAlarm_NBA_DFS_Picks_Today_12_3_DraftKings_Lineup_Strategy_Top_Values.txt  (9,109 words, via Groq)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
