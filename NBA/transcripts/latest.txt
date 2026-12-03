@@ -1,6 +1,6 @@
-# NBA transcripts | 2026-12-03 | updated 2026-12-03 18:06 ET
+# NBA transcripts | 2026-12-03 | updated 2026-12-03 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 17 files in NBA/transcripts/2026-12-03:
+# 18 files in NBA/transcripts/2026-12-03:
 NBA/transcripts/2026-12-03/3DSohbvlU-I_WagerTalk_NBA_Picks_Today_Thursday_Best_Bets_Betting_Odds_Profit_Picks_12_3.txt
 NBA/transcripts/2026-12-03/5YEcFK8n_GM_LandYourBets_My_3_Best_NBA_Player_Prop_Bets_For_Thursday_6_Strong_Leans_Free_NBA_Be.txt
 NBA/transcripts/2026-12-03/7UdF9i5Dtrg_LockedOnNBA_Sacramento_Kings_FIRE_Doug_Christie_What_s_Next_as_Sabonis_LaVine_Face.txt
@@ -11,6 +11,7 @@ NBA/transcripts/2026-12-03/NIoVXF447LQ_ActionNetwork_Top_NBA_Picks_Player_Props_
 NBA/transcripts/2026-12-03/Oa1D6GmQUrA_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_December_3rd.txt
 NBA/transcripts/2026-12-03/PirML1AAqIg_WagerTalk_NBA_Picks_For_ALL_GAMES_TODAY_THURSDAY_NBA_Predictions_and_Player_Prop.txt
 NBA/transcripts/2026-12-03/RhD6kG-9uj0_CallingOurShot_6_0_Sweep_a_5000_Cash_Yesterday_Thursday_s_NBA_Best_Picks_and_Predicti.txt
+NBA/transcripts/2026-12-03/SmVq2MADwEo_FantasyAlarm_NBA_DFS_Picks_Today_12_3_DraftKings_Lineup_Strategy_Top_Values.txt
 NBA/transcripts/2026-12-03/VCBHpE29UL0_FantasyAces_Best_NBA_Picks_Bets_for_Thursday_12_03.txt
 NBA/transcripts/2026-12-03/WPP8TXa6B-s_SportsLine_Thursday_Night_Football_Bets_NBA_Picks_Early_Edge.txt
 NBA/transcripts/2026-12-03/e_Ct6lLyXVA_WagerTalk_NBA_Picks_Today_Thursday_Best_Bets_Betting_Odds_Profit_Picks_12_3.txt
@@ -42,7 +43,7 @@ UPCOMING SportsLine JJnRCGoIF9U NFL Picks + College Football Bets + NBA Picks | 
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm SmVq2MADwEo NBA DFS Picks Today 12/3 | DraftKings Lineup Strategy & Top   (no captions; Groq: still live - audio not final yet)
+NEW     NBA/transcripts/2026-12-03/SmVq2MADwEo_FantasyAlarm_NBA_DFS_Picks_Today_12_3_DraftKings_Lineup_Strategy_Top_Values.txt  (9,109 words, via Groq)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
