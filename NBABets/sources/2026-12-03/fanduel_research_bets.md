@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-03 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-03 18:52 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-8h
+9h
 Link
 ![NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fcb0040b47a18a646f5208dfa7a686154447f1452-5757x3238.jpg%3Frect%3D0%2C38%2C5757%2C2849%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -47,7 +47,7 @@ _Cavaliers at Bulls — 8 p.m. ET_
 Jarrett Allen - Pts + Reb + Ast
 Jarrett Allen Under
 U 26.5
--102
++100
 Dec 4 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-chicago-bulls-36385887)
 Odds/lines subject to change
 Even with [Evan Mobley](https://sportsbook.fanduel.com/teams/nba/roster/evan-mobley-2965) sidelined for the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/odds), [Jarrett Allen](https://sportsbook.fanduel.com/teams/nba/roster/jarrett-allen-2533)‘s combined points, rebounds and assists line looks a little high.
@@ -105,7 +105,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3](https://www.fanduel.com/research/nba-props-today-dec-3)
-8h
+9h
 Get today's best NBA prop bets for Thursday, December 3. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
@@ -172,7 +172,7 @@ _Cavaliers at Bulls — 8 p.m. ET_
 Spread
 Chicago Bulls
 +4.5
--114
+-105
 Dec 4 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-chicago-bulls-36385887)
 Odds/lines subject to change
 The [Chicago Bulls](https://sportsbook.fanduel.com/teams/nba/chicago-bulls/odds) have won four straight while the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/roster) have dropped four in a row and are just 2-7 on the road. 
@@ -212,7 +212,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3](https://www.fanduel.com/research/nba-props-today-dec-3)
-8h
+9h
 Get today's best NBA prop bets for Thursday, December 3. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
@@ -247,7 +247,7 @@ START YOUR OWN WINNING STREAK
 # NBA Predictions, Odds and Betting Lines - December 3
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-21h
+22h
 Link
 ![NBA Predictions, Odds and Betting Lines - December 3](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8c893358d7d0526b6ae2dc0a66bc07a4717c8dd5-3048x1770.jpg%3Frect%3D0%2C131%2C3048%2C1508%26w%3D964%26h%3D477&w=1920&q=100)
 There are several strong matchups on today's NBA schedule, including the Cleveland Cavaliers taking on the Chicago Bulls.
@@ -290,7 +290,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3](https://www.fanduel.com/research/nba-props-today-dec-3)
-8h
+9h
 Get today's best NBA prop bets for Thursday, December 3. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
@@ -335,7 +335,7 @@ Link
   * **Coverage:** NBA TV, CHSN, CHSN App, and DAZN-CLE
 
 
-The Chicago Bulls (8-12) are underdogs (by 4.5 points) to extend a three-game home win streak when they host the Cleveland Cavaliers (9-12) on Thursday, December 3, 2026 at 8 p.m. ET. The matchup's point total is 238.5.
+The Chicago Bulls (8-12) host the Cleveland Cavaliers (9-12) after winning three home games in a row. The Cavaliers are favored by 4.5 points in the contest, which tips at 8 p.m. ET on Thursday, December 3, 2026. The over/under is 235.5 for the matchup.
 ## Bulls vs. Cavaliers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -345,30 +345,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Cavaliers win (67.8%)
 ## Bulls vs. Cavaliers Betting Trends
-  * The Cavaliers are 7-14-0 against the spread this season.
-  * Against the spread, the Bulls are 13-7-0 this season.
-  * Games involving the Cavaliers have hit the over 12 times out of 20 chances this season.
-  * Bulls games this season have gone over the total in 10 of 20 opportunities (50%).
-  * Cleveland owns a better record against the spread in home games (5-7-0) than it does on the road (2-7-0).
-  * When it comes to over/unders, the Cavaliers hit the over less often in home games, as they've gone over the total six times in 12 opportunities this season (50%). In away games, they have hit the over six times in nine opportunities (66.7%).
-  * Chicago has performed better against the spread at home (8-2-0) than away (5-5-0) this year.
-  * Both at home (five of 10) and away (five of 10), the Bulls' games have gone over (in terms of the over/under) 50% of the time.
+  * The Cavaliers have covered the spread in a game seven times this season (7-14-0).
+  * The Bulls have played 20 games, with 13 wins against the spread.
+  * This season, 12 of the Cavaliers' games have gone over the point total out of 20 chances.
+  * Bulls games this year have hit the over on 10 of 20 set point totals (50%).
+  * Cleveland has done a better job covering the spread in home games (5-7-0) than it has in road tilts (2-7-0).
+  * The Cavaliers have gone over the total less consistently at home, hitting the over in six of 12 home matchups (50%). In away games, they have hit the over in six of nine games (66.7%).
+  * Chicago has been better against the spread at home (8-2-0) than away (5-5-0) this season.
+  * Bulls games have gone above the over/under 50% of the time both at home (five of 10) and away (five of 10) this year.
 
 
 ## Cavaliers Leaders
-  * Donovan Mitchell's numbers on the season are 25.2 points, 4.4 boards and 5.2 assists per contest, shooting 48.8% from the floor and 33.8% from beyond the arc, with an average of 2.4 made 3-pointers.
-  * James Harden's numbers on the season are 19.1 points, 4.6 boards and 6.3 assists per game, shooting 40.3% from the field and 38% from downtown, with an average of 2.7 made 3-pointers.
-  * Jarrett Allen averages 12.9 points, 8.6 rebounds and 1.8 assists, shooting 63.6% from the floor (second in NBA).
-  * Peyton Watson averages 11 points, 4.5 rebounds and 2.5 assists, shooting 41.4% from the floor and 30% from downtown, with 1.2 made 3-pointers per contest.
+  * Donovan Mitchell averages 25.2 points, 4.4 rebounds and 5.2 assists.
+  * James Harden's numbers on the season are 19.1 points, 4.6 boards and 6.3 assists per game, shooting 40.3% from the field and 38.0% from downtown, with an average of 2.7 made 3-pointers.
+  * Jarrett Allen is averaging 12.9 points, 8.6 rebounds and 1.8 assists. At the other end, he averages 0.8 steals and 1.2 blocked shots.
+  * Peyton Watson is averaging 11.0 points, 4.5 boards and 2.5 assists.
   * Meleek Thomas is averaging 12.7 points, 2.6 rebounds and 1.9 assists.
 
 
 ## Bulls Leaders
-  * Josh Giddey is averaging 10.2 points, 6.3 rebounds and 9.4 assists for the Bulls.
-  * Matas Buzelis' numbers on the season are 16.5 points, 5 rebounds and 1.8 assists per contest. He is sinking 47% of his shots from the floor and 36.8% from beyond the arc, with an average of 2.2 triples.
-  * Per game, Jalen Smith gets the Bulls 14.5 points, 7.4 rebounds and 2.4 assists, plus 0.6 steals and 0.9 blocks.
-  * The Bulls get 11.7 points per game from Tre Jones, plus 2.3 boards and 4.6 assists.
-  * Buddy Hield averages 10.5 points, 2.9 boards and 2.2 assists. He is draining 49.7% of his shots from the field and 44% from beyond the arc, with 2.4 triples per contest.
+  * Josh Giddey averages 10.2 points for the Bulls, plus 6.3 boards and 9.4 assists.
+  * Per game, Matas Buzelis gives the Bulls 16.5 points, 5.0 boards and 1.8 assists. He also averages 0.5 steals and 0.8 blocks.
+  * Per game, Jalen Smith provides the Bulls 14.5 points, 7.4 boards and 2.4 assists, plus 0.6 steals and 0.9 blocks.
+  * The Bulls get 11.7 points per game from Tre Jones, plus 2.3 rebounds and 4.6 assists.
+  * The Bulls are getting 10.5 points, 2.9 rebounds and 2.2 assists per game from Buddy Hield.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -378,7 +378,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3](https://www.fanduel.com/research/nba-props-today-dec-3)
-8h
+9h
 Get today's best NBA prop bets for Thursday, December 3. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
@@ -423,7 +423,7 @@ Link
   * **Coverage:** WPLG, Local10+, MNMT, and Monumental+
 
 
-The Miami Heat (13-7) will look to Giannis Antetokounmpo (fourth in the league scoring 28.4 points per game) when they try to hold off Anthony Davis (eighth in the NBA with 25.3 PPG) and the Washington Wizards (7-14) on Thursday, December 3, 2026 at Kaseya Center. The Heat are 10.5-point home favorites in the game, which begins at 7:30 p.m. ET on WPLG, Local10+, MNMT, and Monumental+. The point total in the matchup is set at 231.5.
+Giannis Antetokounmpo and the Miami Heat (13-7) are 10.5-point favorites against Anthony Davis and the Washington Wizards (7-14) Thursday, December 3, 2026 at Kaseya Center. The game begins at 7:30 p.m. ET on WPLG, Local10+, MNMT, and Monumental+. The point total is 231.5 for the matchup.
 ## Heat vs. Wizards Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -434,29 +434,29 @@ _All NBA win probability predictions and picks are according to numberFire._
 **Prediction:** Heat win (83.4%)
 ## Heat vs. Wizards Betting Trends
   * The Heat are 9-11-0 against the spread this season.
-  * The Wizards have played 21 games, with nine wins against the spread.
-  * This season, Heat games have hit the over 10 times out of 21 chances.
-  * Wizards games this year have hit the over 38.1% of the time (eight out of 21 games with a set point total).
-  * When playing at home, Miami has a better record against the spread (6-4-0) compared to its ATS record in road games (3-7-0).
-  * In home games, the Heat go over the total 70% of the time (seven of 10 games). They've hit the over in 30% of away games (three of 10 contests).
-  * Against the spread, Washington has had better results on the road (5-6-0) than at home (4-6-0).
-  * In terms of the over/under, Wizards games have finished over more often at home (five of 10, 50%) than away (three of 11, 27.3%).
+  * In the Wizards' 21 games this season, they have nine wins against the spread.
+  * Heat games have finished with a final combined score above the over/under 10 times out of 21 chances this season.
+  * Wizards games this year have gone over the total in eight of 21 opportunities (38.1%).
+  * Miami has covered the spread in a higher percentage of its home games than road games. It has covered six times in 10 opportunities when playing at home, and it has covered three times in 10 opportunities in away games.
+  * The Heat have exceeded the over/under in a higher percentage of home games (70%) than away games (30%).
+  * In 2026-27 against the spread, Washington has a lower winning percentage at home (.400, 4-6-0 record) than away (.455, 5-6-0).
+  * In terms of the over/under, Wizards games have finished over more often at home (five of 10, 50%) than on the road (three of 11, 27.3%).
 
 
 ## Heat Leaders
-  * Antetokounmpo's numbers on the season are 28.4 points, 12.8 rebounds and 5.2 assists per game, shooting 60.2% from the floor (sixth in NBA).
-  * Bam Adebayo is averaging 18.8 points, 3.5 assists and 8.4 boards.
-  * Davion Mitchell averages 16.7 points, 2.4 rebounds and 8.8 assists.
-  * Klay Thompson is averaging 14.7 points, 2.2 assists and 1.7 boards.
-  * Pelle Larsson averages 11.4 points, 3.1 rebounds and 3.4 assists, shooting 49.2% from the floor and 42.9% from downtown, with 1.4 made 3-pointers per contest.
+  * Antetokounmpo is averaging 28.4 points, 12.8 boards and 5.2 assists. At the other end, he averages 0.9 steals and 1.1 blocked shots.
+  * Bam Adebayo is averaging 18.8 points, 8.4 rebounds and 3.5 assists. Defensively, he averages 1.9 steals (sixth in NBA) and 0.7 blocked shots.
+  * Davion Mitchell is averaging 16.7 points, 2.4 boards and 8.8 assists. At the other end, he averages 1.3 steals and 0.6 blocked shots.
+  * Klay Thompson's numbers on the season are 14.7 points, 1.7 rebounds and 2.2 assists per contest, shooting 42.2% from the field and 41.5% from beyond the arc, with an average of 3.8 made 3-pointers (third in league).
+  * Pelle Larsson is averaging 11.4 points, 3.1 rebounds and 3.4 assists. At the other end, he averages 1.1 steals and 0.1 blocked shots.
 
 
 ## Wizards Leaders
-  * Davis averages 25.3 points, 10.1 boards and 2.3 assists. He is also sinking 53.1% of his shots from the field.
-  * Trae Young's numbers on the season are 17.6 points, 2.6 rebounds and 8.8 assists per contest. He is making 38.7% of his shots from the floor and 35.8% from 3-point range, with an average of 2.3 triples.
-  * The Wizards receive 17.6 points per game from Kyshawn George, plus 4.6 rebounds and 4.4 assists.
-  * The Wizards receive 16.7 points per game from AJ Dybantsa, plus 7.1 rebounds and 3.1 assists.
-  * Alex Sarr averages 10.8 points, 6.4 rebounds and 1.5 assists. He is sinking 52.2% of his shots from the floor and 34.3% from beyond the arc, with 1.2 triples per contest.
+  * Davis is averaging 25.3 points, 10.1 boards and 2.3 assists for the Wizards.
+  * Per game, Trae Young provides the Wizards 17.6 points, 2.6 rebounds and 8.8 assists. He also averages 1.4 steals and 0.1 blocks.
+  * Kyshawn George averages 17.6 points, 4.6 boards and 4.4 assists. He is draining 46.9% of his shots from the field and 39.2% from 3-point range, with 2.4 triples per game.
+  * The Wizards get 16.7 points per game from AJ Dybantsa, plus 7.1 boards and 3.1 assists.
+  * Alex Sarr averages 10.8 points, 6.4 boards and 1.5 assists. He is draining 52.2% of his shots from the floor and 34.3% from 3-point range, with 1.2 triples per contest.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -466,7 +466,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3](https://www.fanduel.com/research/nba-props-today-dec-3)
-8h
+9h
 Get today's best NBA prop bets for Thursday, December 3. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
@@ -511,7 +511,7 @@ Link
   * **Coverage:** KUNP, BlazerVision, KJZZ, and Jazz+
 
 
-The Portland Trail Blazers (14-7) are at home in Northwest Division play against the Utah Jazz (5-17) on Thursday, December 3, 2026 at 10 p.m. ET. The Trail Blazers are double-digit favorites by 10.5 points in the game, the second matchup between the teams this season. The over/under in the matchup is 225.5.
+The Portland Trail Blazers (14-7) host the Utah Jazz (5-17) in a matchup of Northwest Division teams at Moda Center, starting at 10 p.m. ET on Thursday, December 3, 2026. The Jazz are 10.5-point underdogs in the game, the second matchup between the teams this season. The matchup's over/under is 225.5.
 ## Trail Blazers vs. Jazz Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -521,30 +521,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Trail Blazers win (82.5%)
 ## Trail Blazers vs. Jazz Betting Trends
-  * The Trail Blazers have gone 13-8-0 against the spread this season.
-  * Against the spread, the Jazz are 9-13-0 this year.
-  * This season, eight of the Trail Blazers' games have gone over the point total out of 22 chances.
-  * Jazz games this year have hit the over 31.8% of the time (seven out of 22 games with a set point total).
-  * Portland sports a worse record against the spread at home (5-4-0) than it does in away games (8-4-0).
-  * Looking at point totals, the Trail Blazers hit the over less consistently in home games, as they've eclipsed the total two times in nine opportunities this season (22.2%). In road games, they have hit the over six times in 12 opportunities (50%).
-  * This season, Utah is 5-7-0 at home against the spread (.417 winning percentage). Away, it is 4-6-0 ATS (.400).
-  * In terms of the over/under, Jazz games have gone over three of 12 times at home (25%), and four of 10 on the road (40%).
+  * The Trail Blazers are 13-8-0 against the spread this season.
+  * The Jazz are 9-13-0 against the spread this year.
+  * Games involving the Trail Blazers have hit the over eight times out of 22 chances this season.
+  * Jazz games this season have hit the over on seven of 22 set point totals (31.8%).
+  * Against the spread, Portland has performed worse at home, covering five times in nine home games, and eight times in 12 road games.
+  * The Trail Blazers have gone over the total in a lower percentage of home games (22.2%) than road tilts (50%).
+  * In 2026-27 against the spread, Utah has a better winning percentage at home (.417, 5-7-0 record) than away (.400, 4-6-0).
+  * Looking at the over/under, Jazz games have finished over less often at home (three of 12, 25%) than away (four of 10, 40%).
 
 
 ## Trail Blazers Leaders
-  * Deni Avdija's numbers on the season are 23.7 points, 7.1 rebounds and 5.9 assists per contest, shooting 50% from the field and 37.5% from beyond the arc, with an average of 2.1 made 3-pointers.
-  * Donovan Clingan's numbers on the season are 11.5 points, 11.3 rebounds and 2.1 assists per game, shooting 56.4% from the floor (10th in league) and 38.5% from downtown, with an average of 1 made 3-pointers.
-  * Jrue Holiday averages 13.9 points, 3.8 boards and 4.6 assists.
-  * Toumani Camara is averaging 12.4 points, 4 rebounds and 1.4 assists.
-  * Sidy Cissoko is averaging 8.4 points, 1.7 assists and 3.8 rebounds.
+  * Deni Avdija is averaging 23.7 points, 7.1 boards and 5.9 assists. Defensively, he averages 1.1 steals and 0.5 blocked shots.
+  * Donovan Clingan averages 11.5 points, 11.3 rebounds and 2.1 assists, shooting 56.4% from the field (10th in NBA) and 38.5% from beyond the arc, with 1.0 made 3-pointers per contest.
+  * Jrue Holiday is averaging 13.9 points, 4.6 assists and 3.8 boards.
+  * Toumani Camara is averaging 12.4 points, 1.4 assists and 4.0 rebounds.
+  * Sidy Cissoko averages 8.4 points, 3.8 boards and 1.7 assists, shooting 44.5% from the floor and 34.5% from downtown, with 1.4 made treys per contest.
 
 
 ## Jazz Leaders
-  * Keyonte George averages 21 points, 4 rebounds and 6.5 assists. He is also sinking 44.7% of his shots from the floor and 36.1% from beyond the arc, with 2.5 triples per contest.
-  * The Jazz are receiving 16.4 points, 4.5 boards and 3.9 assists per game from Darryn Peterson.
-  * Ace Bailey's numbers on the season are 13.9 points, 6 boards and 2 assists per contest. He is sinking 45.9% of his shots from the floor and 28.9% from 3-point range, with an average of 1.7 treys.
-  * Per game, Brice Sensabaugh provides the Jazz 11 points, 3.5 boards and 1.9 assists, plus 0.5 steals and 0.3 blocks.
-  * Jaxson Hayes averages 8.7 points, 6.5 boards and 1.6 assists. He is draining 62.5% of his shots from the field.
+  * Keyonte George's numbers on the season are 21.0 points, 4.0 boards and 6.5 assists per game. He is also draining 44.7% of his shots from the field and 36.1% from beyond the arc, with an average of 2.5 triples.
+  * Per game, Darryn Peterson gives the Jazz 16.4 points, 4.5 boards and 3.9 assists. He also averages 1.1 steals and 0.7 blocks.
+  * Ace Bailey's numbers on the season are 13.9 points, 6.0 boards and 2.0 assists per game. He is sinking 45.9% of his shots from the floor and 28.9% from beyond the arc, with an average of 1.7 treys.
+  * Brice Sensabaugh's numbers on the season are 11.0 points, 3.5 boards and 1.9 assists per game. He is sinking 46.9% of his shots from the field and 41.6% from beyond the arc, with an average of 1.9 treys.
+  * The Jazz receive 8.7 points per game from Jaxson Hayes, plus 6.5 boards and 1.6 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -554,7 +554,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3](https://www.fanduel.com/research/nba-props-today-dec-3)
-8h
+9h
 Get today's best NBA prop bets for Thursday, December 3. Expert player props picks for tonight.
 [](https://www.fanduel.com/research/nba-props-today-dec-3)
 [NBA](https://www.fanduel.com/research/nba)
