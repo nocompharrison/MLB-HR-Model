@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-thursday-dec-3-149827 | fetched: 2026-12-03 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-thursday-dec-3-149827 | fetched: 2026-12-03 18:49 ET -->
 
 # NBA Best Bets Today: Player Props, Odds and Predictions for Dec. 3
 Find the best NBA bets today, including an assists over and a plus-money steals prop, with odds, matchup analysis and injury news for Thursday's Dec. 3 NBA games.
@@ -29,7 +29,7 @@ Davion Mitchell Over 8.5 Assists-111
 **New user offer** Get up to $1,000 Back in Bonus Bets Over your first 10 Days
 **ROTOBG1K** _Click to copy code_[Claim Offer](https://bet.rotowire.com/betmgm/offer/12198)[Bet $10 to win $9.01](https://bet.rotowire.com/betmgm/offer/12198)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:30 PM EST. $10 deposit minimum. One no sweat token per day for ten days, each returning up to $100 in bonus bets. Offers vary by state. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:45 PM EST. $10 deposit minimum. One no sweat token per day for ten days, each returning up to $100 in bonus bets. Offers vary by state. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Jrue Holiday**](https://www.rotowire.com/basketball/player/jrue-holiday-3029)**2+ steals vs. Utah Jazz (+158)**
 _DraftKings Sportsbook, 2pm ET_
 **Nick Whalen:** While the Blazers have [Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761) back, [Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304) will miss another game tonight, so the coast should be clear for Holiday to continue seeing his usual 30-to-35 minutes. The veteran has multiple steals in five of his last eight games and matches up against a Jazz team that leads the NBA in both turnover rate and opponent steals per game over the last 10.
@@ -104,6 +104,11 @@ MLB
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Stephon Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250)
+Available to play vs. Mavs
+NBA
+San Antonio Spurs
   * ![Philadelphia 76ers](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
 [Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572)
 Removed from injury report
@@ -124,11 +129,6 @@ Philadelphia 76ers
 Modest production in defeat
 NBA
 Atlanta Hawks
-  * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Pascal Siakam](https://www.rotowire.com/basketball/player/pascal-siakam-3922)
-Leads Indiana in scoring
-NBA
-Indiana Pacers
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -160,6 +160,11 @@ New York Giants
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
+[Andrei Svechnikov](https://www.rotowire.com/hockey/player/andrei-svechnikov-5607)
+Out due to lower-body injury
+NHL
+Carolina Hurricanes
   * ![Vegas Golden Knights](https://assets.rotowire.com/images/teamlogo/hockey/100VGK.png?v=5)
 [Mark Stone](https://www.rotowire.com/hockey/player/mark-stone-3566)
 Slated to miss Thursday's game
@@ -170,21 +175,16 @@ Vegas Golden Knights
 Playing against Kings
 NHL
 Minnesota Wild
+  * ![New York Rangers](https://assets.rotowire.com/images/teamlogo/hockey/100NYR.png?v=5)
+[Pavel Dorofeyev](https://www.rotowire.com/hockey/player/pavel-dorofeyev-6034)
+Battling lower-body injury
+NHL
+New York Rangers
   * ![Anaheim Ducks](https://assets.rotowire.com/images/teamlogo/hockey/100ANA.png?v=5)
 [Laurent Brossoit](https://www.rotowire.com/hockey/player/laurent-brossoit-4334)
 Sent to AHL
 NHL
 Anaheim Ducks
-  * ![Los Angeles Kings](https://assets.rotowire.com/images/teamlogo/hockey/100LAK.png?v=5)
-[Darcy Kuemper](https://www.rotowire.com/hockey/player/darcy-kuemper-3739)
-Slated to start against Minnesota
-NHL
-Los Angeles Kings
-  * ![Dallas Stars](https://assets.rotowire.com/images/teamlogo/hockey/100DAL.png?v=5)
-[Casey DeSmith](https://www.rotowire.com/hockey/player/casey-desmith-5398)
-Defending road crease Thursday
-NHL
-Dallas Stars
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
