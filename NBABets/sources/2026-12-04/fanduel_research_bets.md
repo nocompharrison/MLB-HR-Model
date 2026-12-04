@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-04 11:12 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-04 16:11 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks, Predictions Today: Best Bets for Friday's NBA Cup Games (Dec. 4)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+7h
 Link
 ![NBA Picks, Predictions Today: Best Bets for Friday's NBA Cup Games \(Dec. 4\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F227e3277750b56e80450c177a3ce1d2c57c2c114-3980x2654.jpg%3Frect%3D0%2C264%2C2719%2C1345%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -37,7 +37,7 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 _76ers vs. Hawks, 7 p.m. ET_
 Moneyline
 Atlanta Hawks
--102
+-106
 Dec 5 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-atlanta-hawks-36372157)
 Odds/lines subject to change
 Despite the [Philadelphia 76ers](https://sportsbook.fanduel.com/teams/nba/philadelphia-76ers/odds)’ 18-5 record, the [Atlanta Hawks](https://sportsbook.fanduel.com/teams/nba/atlanta-hawks/odds) have a chance to pull off an upset at home — and going by the market, it wouldn’t be much of an upset.
@@ -48,7 +48,7 @@ _Spurs vs. Mavericks, 9:30 p.m. ET_
 Total Points
 Under
 U 224.5
--118
+-108
 Dec 5 2:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-dallas-mavericks-36372524)
 Odds/lines subject to change
 The under is an intriguing bet in Friday's second NBA Cup quarterfinal matchup, especially given the defensive prowess of the [San Antonio Spurs](https://sportsbook.fanduel.com/teams/nba/san-antonio-spurs/odds). 
@@ -83,22 +83,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions Today: Best Bets for Friday's NBA Cup Games (Dec. 4)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
-2h
+7h
 NBA predictions and best bets. Expert picks with analysis and odds for Friday's NBA Cup games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
-2h
+7h
 NBA player prop bets to target on Friday. What are the top NBA props for today's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Spurs vs. Mavericks Prediction: NBA Cup Picks and Player Props (Dec. 4)](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
-3h
+8h
 Mavericks vs. Spurs NBA picks and best bets for today's NBA Cup game.
 [](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [76ers vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 4)](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
-3h
+8h
 NBA best bets and expert picks for 76ers vs. Hawks. Odds and analysis for tonight's NBA Cup matchup.
 [](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
 
@@ -118,7 +118,7 @@ START YOUR OWN WINNING STREAK
 # Best NBA Props Today: NBA Cup Player Prop Bets for Friday, Dec. 4
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+7h
 Link
 ![Best NBA Props Today: NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F40782cfccca18b2485d543187a8273a036de1f48-4701x3134.jpg%3Frect%3D93%2C0%2C4248%2C2102%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -139,7 +139,7 @@ _76ers vs. Hawks, 7 p.m. ET_
 Jalen Johnson - Assists
 Jalen Johnson Under
 U 6.5
-+106
++102
 Dec 5 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-atlanta-hawks-36372157)
 Odds/lines subject to change
 While [Jalen Johnson](https://sportsbook.fanduel.com/teams/nba/roster/jalen-johnson-2980/player-props) has taken on considerable playmaking responsibilities for the [Atlanta Hawks](https://sportsbook.fanduel.com/teams/nba/atlanta-hawks/odds), his recent production offers a reason to consider the under.
@@ -150,7 +150,7 @@ Although the knockout-stage environment could lead to extended minutes for Johns
 _Spurs vs. Mavericks, 9:30 p.m. ET_
 2+ Threes
 [Devin Vassell](https://sportsbook.fanduel.com/teams/nba/roster/devin-vassell-2875)
--154
+-160
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-dallas-mavericks-36372524)
 Odds/lines subject to change
@@ -162,7 +162,7 @@ _Spurs vs. Mavericks, 9:30 p.m. ET_
 Kyrie Irving - Points
 Kyrie Irving Under
 U 22.5
--120
+-130
 Dec 5 2:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-dallas-mavericks-36372524)
 Odds/lines subject to change
 [Kyrie Irving](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) is averaging 20.5 points per game this season and has stayed below 23 points in seven of his last 10 appearances. He has managed just 15, 15 and 11 points in his three most recent outings, shooting a combined 13-for-43 from the floor.
@@ -212,22 +212,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions Today: Best Bets for Friday's NBA Cup Games (Dec. 4)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
-2h
+7h
 NBA predictions and best bets. Expert picks with analysis and odds for Friday's NBA Cup games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
-2h
+7h
 NBA player prop bets to target on Friday. What are the top NBA props for today's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Spurs vs. Mavericks Prediction: NBA Cup Picks and Player Props (Dec. 4)](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
-3h
+8h
 Mavericks vs. Spurs NBA picks and best bets for today's NBA Cup game.
 [](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [76ers vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 4)](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
-3h
+8h
 NBA best bets and expert picks for 76ers vs. Hawks. Odds and analysis for tonight's NBA Cup matchup.
 [](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
 
@@ -247,7 +247,7 @@ START YOUR OWN WINNING STREAK
 # Spurs vs. Mavericks Prediction: NBA Cup Picks and Player Props (Dec. 4)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-3h
+8h
 Link
 ![Spurs vs. Mavericks Prediction: NBA Cup Picks and Player Props \(Dec. 4\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdb49533faa3cb84004041b4234a45fcb6c1cc154-6000x4000.jpg%3Frect%3D602%2C185%2C5398%2C2671%26w%3D964%26h%3D477&w=1920&q=100)
 **Spurs vs. Mavs Top Bets at a Glance**
@@ -269,7 +269,7 @@ Get a [50% Profit Boost Token](https://sportsbook.fanduel.com/promotions/LONBAPP
 ### [Devin Vassell 2+ Made Threes (-130)](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-atlanta-hawks-36372157)
 2+ Threes
 [Devin Vassell](https://sportsbook.fanduel.com/teams/nba/roster/devin-vassell-2875)
--154
+-160
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-dallas-mavericks-36372524)
 Odds/lines subject to change
@@ -280,7 +280,7 @@ The [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks
 Kyrie Irving - Points
 Kyrie Irving Under
 U 22.5
--120
+-130
 Dec 5 2:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-dallas-mavericks-36372524)
 Odds/lines subject to change
 [Kyrie Irving](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) is averaging 20.5 points per game this season and has stayed below 23 points in seven of his last 10 appearances. He has managed just 15, 15 and 11 points in his three most recent outings, shooting a combined 13-for-43 from the floor.
@@ -310,22 +310,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions Today: Best Bets for Friday's NBA Cup Games (Dec. 4)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
-2h
+7h
 NBA predictions and best bets. Expert picks with analysis and odds for Friday's NBA Cup games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
-2h
+7h
 NBA player prop bets to target on Friday. What are the top NBA props for today's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Spurs vs. Mavericks Prediction: NBA Cup Picks and Player Props (Dec. 4)](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
-3h
+8h
 Mavericks vs. Spurs NBA picks and best bets for today's NBA Cup game.
 [](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [76ers vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 4)](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
-3h
+8h
 NBA best bets and expert picks for 76ers vs. Hawks. Odds and analysis for tonight's NBA Cup matchup.
 [](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
 
@@ -345,7 +345,7 @@ START YOUR OWN WINNING STREAK
 # 76ers vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 4)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-3h
+8h
 Link
 ![76ers vs. Hawks Prediction: NBA Cup Picks and Prop Bets \(Dec. 4\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9dc3289bb1ce31f3b029211fd362f68a76222835-6214x3496.jpg%3Frect%3D112%2C0%2C5808%2C2874%26w%3D964%26h%3D477&w=1920&q=100)
 **76ers vs. Hawks Top Bets at a Glance**
@@ -368,7 +368,7 @@ Get a [50% Profit Boost Token](https://sportsbook.fanduel.com/promotions/LONBAPP
 ### [Hawks Moneyline (+102)](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-atlanta-hawks-36372157)
 Moneyline
 Atlanta Hawks
--102
+-106
 Dec 5 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-atlanta-hawks-36372157)
 Odds/lines subject to change
 Despite the [Philadelphia 76ers](https://sportsbook.fanduel.com/teams/nba/philadelphia-76ers/odds)’ 18-5 record, the [Atlanta Hawks](https://sportsbook.fanduel.com/teams/nba/atlanta-hawks/odds) have a chance to pull off an upset at home.
@@ -378,7 +378,7 @@ Both teams last played Wednesday night, but Atlanta has the benefit of remaining
 Jalen Johnson - Assists
 Jalen Johnson Under
 U 6.5
-+106
++102
 Dec 5 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-atlanta-hawks-36372157)
 Odds/lines subject to change
 [Jalen Johnson](https://sportsbook.fanduel.com/teams/nba/roster/jalen-johnson-2980/player-props) has taken on considerable playmaking responsibilities for Atlanta, but his recent production offers a reason to consider the under.
@@ -409,22 +409,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions Today: Best Bets for Friday's NBA Cup Games (Dec. 4)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
-2h
+7h
 NBA predictions and best bets. Expert picks with analysis and odds for Friday's NBA Cup games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
-2h
+7h
 NBA player prop bets to target on Friday. What are the top NBA props for today's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Spurs vs. Mavericks Prediction: NBA Cup Picks and Player Props (Dec. 4)](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
-3h
+8h
 Mavericks vs. Spurs NBA picks and best bets for today's NBA Cup game.
 [](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [76ers vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 4)](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
-3h
+8h
 NBA best bets and expert picks for 76ers vs. Hawks. Odds and analysis for tonight's NBA Cup matchup.
 [](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
 
@@ -447,13 +447,13 @@ START YOUR OWN WINNING STREAK
 6d
 Link
 ![NBA Predictions, Odds and Betting Lines - December 4](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fea8b5b0631e34184271ff1cceb82bb1e25bee2a6-3600x2400.jpg%3Frect%3D0%2C310%2C3600%2C1781%26w%3D964%26h%3D477&w=1920&q=100)
-Today's NBA schedule features plenty of excitement, including the matchup between the Philadelphia 76ers and the Atlanta Hawks.
-Explore our betting guide for the NBA's upcoming games today.
+The NBA slate today is not one to miss. The matchups include the Philadelphia 76ers playing the Atlanta Hawks at State Farm Arena.
+Explore our odds analysis for the NBA's upcoming games today.
 ### Atlanta Hawks vs. Philadelphia 76ers
   * **Projected Favorite:** Hawks (69.65% win probability)
   * **Spread:** 76ers (-1.5)
-  * **Total:** 227.5
-  * **Moneyline:** 76ers -118, Hawks +100
+  * **Total:** 226.5
+  * **Moneyline:** 76ers -112, Hawks -104
   * **Time:** 7:00 PM ET
   * **TV Channel:** Amazon Prime Video, NBCS-PH, PCK-PHI
 
@@ -463,7 +463,7 @@ Explore our betting guide for the NBA's upcoming games today.
   * **Projected Favorite:** Spurs (79.11% win probability)
   * **Spread:** Spurs (-8.5)
   * **Total:** 224.5
-  * **Moneyline:** Spurs -355, Mavericks +285
+  * **Moneyline:** Spurs -334, Mavericks +270
   * **Time:** 9:30 PM ET
   * **TV Channel:** Amazon Prime Video, DAZN-SAS
 
@@ -477,22 +477,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions Today: Best Bets for Friday's NBA Cup Games (Dec. 4)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
-2h
+7h
 NBA predictions and best bets. Expert picks with analysis and odds for Friday's NBA Cup games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
-2h
+7h
 NBA player prop bets to target on Friday. What are the top NBA props for today's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-cup-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Spurs vs. Mavericks Prediction: NBA Cup Picks and Player Props (Dec. 4)](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
-3h
+8h
 Mavericks vs. Spurs NBA picks and best bets for today's NBA Cup game.
 [](https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [76ers vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 4)](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
-3h
+8h
 NBA best bets and expert picks for 76ers vs. Hawks. Odds and analysis for tonight's NBA Cup matchup.
 [](https://www.fanduel.com/research/76ers-vs-hawks-prediction-nba-cup-picks-prop-bets-dec-4)
 
