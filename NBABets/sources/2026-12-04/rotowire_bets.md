@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-friday-dec-4-149982 | fetched: 2026-12-04 18:38 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-friday-dec-4-149982 | fetched: 2026-12-04 18:52 ET -->
 
 # Best NBA Bets Today: Player Props and Picks for Friday, Dec. 4
 Get the best NBA bets today, with expert player prop picks on rebounds and points + assists, plus odds from top sportsbooks and betting apps for Friday's Dec. 4 NBA slate.
@@ -25,11 +25,11 @@ _BetMGM, 12:11 PM ET_
 **Alex Barutha:** Embiid is averaging 9.1 rebounds since Nov. 1, and he's grabbed double-digit boards in each of his past three appearances. The Hawks are mediocre on the glass, allowing the 10th-most rebounds per 48 minutes to opponents over the past 10 games. Over the whole season, they've allowed 21 performances of 10+ rebounds and four performances of 15+ rebounds.
 ![BetMGM](https://objects.kaxmedia.com/auto/o/253594/615e175813.png)
 NBA Player Prop | PHI @ ATL
-Joel Embiid Over 9.5 Rebounds-135
+Joel Embiid Over 9.5 Rebounds-125
 **New user offer** Get up to $1,000 Back in Bonus Bets Over your first 10 Days
-**ROTOBG1K** _Click to copy code_[Claim Offer](https://bet.rotowire.com/betmgm/offer/12198)[Bet $10 to win $7.41](https://bet.rotowire.com/betmgm/offer/12198)
+**ROTOBG1K** _Click to copy code_[Claim Offer](https://bet.rotowire.com/betmgm/offer/12198)[Bet $10 to win $8](https://bet.rotowire.com/betmgm/offer/12198)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:35 PM EST. $10 deposit minimum. One no sweat token per day for ten days, each returning up to $100 in bonus bets. Offers vary by state. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:49 PM EST. $10 deposit minimum. One no sweat token per day for ten days, each returning up to $100 in bonus bets. Offers vary by state. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Tyrese Maxey**](https://www.rotowire.com/basketball/player/tyrese-maxey-5158)**over 30.5 points + assists vs. Atlanta Hawks (-114)**
 _DraftKings Sportsbook, 2:30pm ET_
 **Nick Whalen:** As expected, Maxey's overall numbers have taken a slight dip this season, but he's still putting up over 25 points per game and just short of 6.0 assists. With [Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894) continuing to sit out, Maxey should again be set to operate as the clear No. 1 option for Philly, which faces a Hawks team that plays at one of the fastest paces in the NBA. Assuming we get a relatively close game — the Sixers are 1.5-point road dogs — this should also be a high-minute spot for Maxey, whose workload is down close to 3.0 MPG compared to last season. It is the NBA Cup, after all.

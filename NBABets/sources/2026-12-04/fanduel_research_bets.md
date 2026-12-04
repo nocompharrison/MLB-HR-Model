@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-04 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-04 18:52 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-1h
+2h
 Link
 ![NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe379a05f87287922c4cad1aa082f04720faf4ebd-6489x4326.jpg%3Frect%3D0%2C297%2C5791%2C2865%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -109,12 +109,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 6](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
-17m
+31m
 Preview NBA games for Sunday, December 6, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
-1h
+2h
 NBA prop bets to target on Friday. What are the top NBA player props for tonight's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
@@ -212,12 +212,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 6](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
-17m
+31m
 Preview NBA games for Sunday, December 6, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
-1h
+2h
 NBA prop bets to target on Friday. What are the top NBA player props for tonight's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
@@ -310,12 +310,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 6](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
-17m
+31m
 Preview NBA games for Sunday, December 6, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
-1h
+2h
 NBA prop bets to target on Friday. What are the top NBA player props for tonight's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
@@ -413,12 +413,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 6](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
-17m
+31m
 Preview NBA games for Sunday, December 6, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
-1h
+2h
 NBA prop bets to target on Friday. What are the top NBA player props for tonight's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
@@ -542,12 +542,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 6](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
-17m
+31m
 Preview NBA games for Sunday, December 6, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
-1h
+2h
 NBA prop bets to target on Friday. What are the top NBA player props for tonight's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
@@ -640,12 +640,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 6](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
-17m
+31m
 Preview NBA games for Sunday, December 6, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
-1h
+2h
 NBA prop bets to target on Friday. What are the top NBA player props for tonight's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
@@ -739,12 +739,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 6](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
-18m
+32m
 Preview NBA games for Sunday, December 6, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
-1h
+2h
 NBA prop bets to target on Friday. What are the top NBA player props for tonight's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
