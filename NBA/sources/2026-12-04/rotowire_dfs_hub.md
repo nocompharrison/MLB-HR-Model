@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-04 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-04 18:34 ET -->
 
 # NBA DFS Picks Today
 December 4, 2026
@@ -49,9 +49,9 @@ O/U 226.57:00 PM ET
 _Implied_**114.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Joel Embiid  | $8,200  | 42.5  |  
-| PF  | LeBron James  | $7,700  | 38.0  |  
-| PG  | Tyrese Maxey  | $8,800  | 41.8  |  
+| C  | Joel Embiid  | $8,200  | 42.4  |  
+| PF  | LeBron James  | $7,700  | 37.9  |  
+| PG  | Tyrese Maxey  | $8,800  | 41.7  |  
 | SF  | Kentavious Caldwell-Pope  | $4,000  | 15.7  |  
 | SG  | VJ Edgecombe  | $7,000  | 32.2  |  
 HawksExpectedHome
@@ -59,8 +59,8 @@ _Implied_**112.5** _Spread_**+1.5**
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,300  | 32.9  |  
-| PF  | Jalen Johnson  | $8,500  | 49.6  |  
-| PG  | Kingston Flemings  | $4,100  | 22.0  |  
+| PF  | Jalen Johnson  | $8,500  | 49.5  |  
+| PG  | Kingston Flemings  | $4,100  | 21.9  |  
 | SF  | Dyson Daniels  | $6,800  | 37.6  |  
 | SG  | Nickeil Alexander-Walker  | $6,500  | 34.0  |  
 **SAS @ DAL**
@@ -94,15 +94,15 @@ Main slatesMain - 2 games - 7:00 PMShowdownsShowdown - SAS @ DAL - 10:30 PMShowd
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Dominick BarlowPHI - PF  | @ ATL  | $3,100  | 19  | 18.1  | **5.85**  |  
-| 2  |  Jalen JohnsonATL - PF  | vs PHI  | $8,500  | 35  | 49.6  | **5.83**  |  
-| 3  |  Dyson DanielsATL - SG  | vs PHI  | $6,800  | 35  | 37.7  | **5.54**  |  
-| 4  |  Aaron WigginsATL - PG  | vs PHI  | $4,400  | 25  | 23.7  | **5.38**  |  
-| 5  |  Kingston FlemingsATL - PG  | vs PHI  | $4,100  | 25  | 22.0  | **5.36**  |  
+| 1  |  Dominick BarlowPHI - PF  | @ ATL  | $3,100  | 19  | 18.1  | **5.84**  |  
+| 2  |  Jalen JohnsonATL - PF  | vs PHI  | $8,500  | 35  | 49.5  | **5.82**  |  
+| 3  |  Dyson DanielsATL - SG  | vs PHI  | $6,800  | 35  | 37.6  | **5.53**  |  
+| 4  |  Aaron WigginsATL - PG  | vs PHI  | $4,400  | 25  | 23.6  | **5.37**  |  
+| 5  |  Kingston FlemingsATL - PG  | vs PHI  | $4,100  | 25  | 21.9  | **5.35**  |  
 | 6  |  PJ WashingtonDAL - PF  | vs SAS  | $5,000  | 30  | 26.4  | **5.28**  |  
 | 7  |  Daniel GaffordDAL - C  | vs SAS  | $4,500  | 25  | 23.6  | **5.24**  |  
-| 8  |  Nickeil Alexander-WalkerATL - PG  | vs PHI  | $6,500  | 32  | 34.0  | **5.23**  |  
-| 9  |  Onyeka OkongwuATL - C  | vs PHI  | $6,300  | 31  | 32.9  | **5.23**  |  
+| 8  |  Nickeil Alexander-WalkerATL - PG  | vs PHI  | $6,500  | 32  | 34.0  | **5.22**  |  
+| 9  |  Onyeka OkongwuATL - C  | vs PHI  | $6,300  | 31  | 32.9  | **5.22**  |  
 | 10  |  Morez JohnsonDAL - PF  | vs SAS  | $3,500  | 22  | 18.2  | **5.19**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
@@ -121,27 +121,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)Alexander-WalkerFoxRisacherJohnsonOkongwuWembanyamaIrvingJames
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)Alexander-WalkerRisacherFoxWembanyamaJohnsonIrvingChristie
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** PHI@ATL, SAS@DAL  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Nickeil Alexander-WalkerATL · PG/SG · PHI@ATL  | $6,500  | 14.3  | 34.0  | **55.6**  |   | +10.5  | +14  | 100  |  
-| 2  |  De'Aaron FoxSAS · PG · SAS@DAL  | $5,800  | 9.0  | 29.4  | **46.2**  |   | +5.6  | +12  | 94  |  
-| 3  |  Zaccharie RisacherDAL · SF · SAS@DAL  | $4,100  | 4.1  | 20.6  | **33.8**  |   | +4.0  | +10  | 86  |  
-| 4  |  Jalen JohnsonATL · PF · PHI@ATL  | $8,500  | 21.4  | 49.6  | **66.1**  |   | +8.4  | +5  | 83  |  
-| 5  |  Onyeka OkongwuATL · C · PHI@ATL  | $6,300  | 15.7  | 32.9  | **51.7**  |   | +8.0  | +1  | 77  |  
-| 6  |  Victor WembanyamaSAS · C · SAS@DAL  | $11,700  | 28.3  | 60.3  | **79.5**  |   | +1.5  | +10  | 74  |  
-| 7  |  Kyrie IrvingDAL · PG/SG · SAS@DAL  | $7,200  | 11.9  | 35.7  | **51.4**  |   | +1.9  | +7  | 71  |  
-| 8  |  Kingston FlemingsATL · PG · PHI@ATL  | $4,100  | 4.9  | 22.0  | **33.9**  |   | +4.1  | +1  | 71  |  
-| 9  |  LeBron JamesPHI · PF · PHI@ATL  | $7,700  | 16.7  | 38.0  | **56.0**  |   | +3.3  | +3  | 70  |  
-| 10  |  P.J. WashingtonDAL · PF/C · SAS@DAL  | $5,000  | 9.5  | 26.4  | **40.0**  |   | +4.5  | −5  | 64  |  
-| 11  |  Zuby EjioforATL · PF/C · PHI@ATL  | $3,300  | 0.8  | 13.2  | **23.0**  |   | −1.7  | +9  | 64  |  
-| 12  |  Luguentz DortATL · SF/PF · PHI@ATL  | $4,000  | 5.8  | 20.3  | **33.0**  |   | +3.9  | −1  | 62  |  
-| 13  |  Devin VassellSAS · PF · SAS@DAL  | $5,500  | 9.1  | 25.6  | **40.6**  |   | +1.9  | 0  | 56  |  
-| 14  |  Kentavious Caldwell-PopePHI · SG/SF · PHI@ATL  | $4,000  | 0.8  | 15.7  | **25.5**  |   | −3.7  | +7  | 53  |  
-| 15  |  Max ChristieDAL · SG · SAS@DAL  | $3,300  | 0.3  | 13.2  | **22.0**  |   | −2.7  | +5  | 52  |  
+| 1  |  Nickeil Alexander-WalkerATL · PG/SG · PHI@ATL  | $6,500  | 14.3  | 34.0  | **53.6**  |   | +7.5  | +11  | 94  |  
+| 2  |  Zaccharie RisacherDAL · SF · SAS@DAL  | $4,100  | 4.1  | 20.6  | **33.8**  |   | +2.7  | +11  | 89  |  
+| 3  |  De'Aaron FoxSAS · PG · SAS@DAL  | $5,800  | 10.2  | 29.4  | **46.2**  |   | +4.6  | +9  | 88  |  
+| 4  |  Victor WembanyamaSAS · C · SAS@DAL  | $11,700  | 27.0  | 60.3  | **79.5**  |   | +1.2  | +15  | 85  |  
+| 5  |  Jalen JohnsonATL · PF · PHI@ATL  | $8,500  | 21.4  | 49.5  | **66.1**  |   | +7.7  | +7  | 85  |  
+| 6  |  Onyeka OkongwuATL · C · PHI@ATL  | $6,300  | 15.7  | 32.9  | **51.7**  |   | +6.9  | +3  | 80  |  
+| 7  |  Kyrie IrvingDAL · PG/SG · SAS@DAL  | $7,200  | 11.9  | 35.7  | **51.4**  |   | +1.0  | +9  | 74  |  
+| 8  |  Max ChristieDAL · SG · SAS@DAL  | $3,300  | 0.3  | 13.2  | **24.0**  |   | −2.1  | +21  | 73  |  
+| 9  |  Luguentz DortATL · SF/PF · PHI@ATL  | $4,000  | 5.8  | 20.3  | **33.0**  |   | +2.5  | 0  | 67  |  
+| 10  |  P.J. WashingtonDAL · PF/C · SAS@DAL  | $5,000  | 9.5  | 26.4  | **40.0**  |   | +3.3  | −4  | 64  |  
+| 11  |  Zuby EjioforATL · PF/C · PHI@ATL  | $3,300  | 0.8  | 13.2  | **23.0**  |   | −3.1  | +10  | 62  |  
+| 12  |  Devin VassellSAS · PF · SAS@DAL  | $5,500  | 9.1  | 25.7  | **40.6**  |   | +0.7  | +2  | 61  |  
+| 13  |  Daniel GaffordDAL · C · SAS@DAL  | $4,500  | 6.9  | 23.6  | **35.2**  |   | +1.6  | −6  | 56  |  
+| 14  |  Joel EmbiidPHI · C · PHI@ATL  | $8,200  | 16.7  | 42.4  | **56.7**  |   | +0.1  | +2  | 56  |  
+| 15  |  LeBron JamesPHI · PF · PHI@ATL  | $7,700  | 16.7  | 37.9  | **54.0**  |   | +0.5  | 0  | 53  |  
 Show all 34 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 2 games slate · 2026-12-04.
 ## **NBA Injury Report**
