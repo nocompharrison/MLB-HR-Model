@@ -1,21 +1,21 @@
-# NBABets transcripts | 2026-12-03 | updated 2026-12-03 18:53 ET
+# NBABets transcripts | 2026-12-04 | updated 2026-12-04 11:13 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 2 files in NBABets/transcripts/2026-12-03:
-NBABets/transcripts/2026-12-03/WPP8TXa6B-s_SportsLine_Thursday_Night_Football_Bets_NBA_Picks_Early_Edge.txt
-NBABets/transcripts/2026-12-03/klOfvN0hEVo_ChrisBets_Dec_3rd_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
+# 1 files in NBABets/transcripts/2026-12-04:
+NBABets/transcripts/2026-12-04/4Gbk8ykoMTc_ChrisBets_Dec_4th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod O1LBo3DpXbU NBA Cup Quarterfinal Picks - 12/3/26 | NBA Bets, Player Prop  (not aired yet - scheduled for 12/03/26 9:00PM)
+UPCOMING JayMoney txR6e4cBI34 NBA Talk With Jay Money & The Shark Friday Free NBA Picks  (not aired yet - scheduled for 12/04/26 1:00PM)
+NEW     NBABets/transcripts/2026-12-04/4Gbk8ykoMTc_ChrisBets_Dec_4th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (2,593 words)
+NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork LO5p242Yg3E NBA Cup Quarterfinals Picks, Player Props & Best Bets for Fr  (not aired yet - scheduled for 12/03/26 11:00PM)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine JJnRCGoIF9U NFL Picks + College Football Bets + NBA Picks | Early Edge  (not aired yet - scheduled for 12/04/26 10:00AM)
+NOCAPS  SportsLine JJnRCGoIF9U College Football Bets + NBA Cup Picks + NFL Picks | Early Ed  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
