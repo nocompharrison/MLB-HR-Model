@@ -1,29 +1,29 @@
 0,PLAYER,SALARY,PROJ,POS,PG,SG,SF,PF,PG/SG,SG/SF,SF/PF,PF/C,C,Team,,,,,Total,,Max,Min,,All (Exclude?),Count,,Locks?,Skip Google,Today's Schedule
 1,Giannis Antetokounmpo,11600,55.37,PF,,46165,,1,,,,,,MIA,,Salary,Score,Players,PG,2,2,2,,ATL,0,,,,Indiana Pacers vs Atlanta Hawks 7:00p
-0,Deni Avdija,9400,47.3,PF/SF,,,,,,,0,,,POR,,60000,330.9,24442,SG,46166,2,2,,BKN,0,,,,Washington Wizards vs Miami Heat 7:30p
-0,Anthony Davis,10000,49.33,PF/C,,,,,,,,0,,WAS,,,,,SF,0,2,2,,BOS,0,2,,,Cleveland Cavaliers vs Chicago Bulls 8:00p
-0,Donovan Mitchell,9000,44.61,SG,,0,,,,,,,,CLE,,60000,,9,PF,1,2,2,,CHA,0,2,,,Toronto Raptors vs San Antonio Spurs 8:00p
-1,Josh Giddey,6900,37.09,PG,1,,,,,,,,,CHI,,,,,C,1,1,1,,CHI,2,46171,,,Utah Jazz vs Portland Trail Blazers 10:00p
-0,Bam Adebayo,8300,40.06,C,,,,,,,,,0,MIA,,,,,PG/SG,4,4,2,,CLE,0,46169,,,
-0,James Harden,7300,38.64,PG,0,,,,,,,,,CLE,,,,,SG/SF,46167,4,1,,DAL,0,1,,,
-0,Peyton Watson,5300,27.34,SF/PF,,,,,,,0,,,CLE,,,,,SF/PF,2,4,1,,DEN,0,2,,,
-0,Jarrett Allen,6800,35.81,C/PF,,,,,,,p,0,,CLE,,,,,PF/C,1,3,1,,DET,0,46169,,,
-0,Matas Buzelis,6200,29.52,SF/PF,,,,,,,0,,,CHI,,,,,Total,46174,46170,,,GSW,0,2,,,
-0,Keyonte George,7400,37.08,PG,0,,,,,,,,,UTA,Optimal Lineup - Sims Optimal,Pos,Salary,Projection,12/3/26 7:45 PM,,,,,HOU,0,,,,
-0,AJ Dybantsa,7100,32.72,SF/PF,,,,,,,0,,,WAS,Josh Giddey,PG,6900,37.09,Locks:,,,,,IND,0,,,,
+0,Deni Avdija,9400,47.3,PF/SF,,,,,,,0,,,POR,,59800,329.91,24442,SG,46166,2,2,,BKN,0,,,,Washington Wizards vs Miami Heat 7:30p
+0,Anthony Davis,10000,49.33,PF/C,,,,,,,,0,,WAS,,,,,SF,0,2,2,,BOS,0,3,,,Cleveland Cavaliers vs Chicago Bulls 8:00p
+0,Donovan Mitchell,9000,44.61,SG,,0,,,,,,,,CLE,,60000,,9,PF,1,2,2,,CHA,0,3,,,Toronto Raptors vs San Antonio Spurs 8:00p
+1,Josh Giddey,6900,37.09,PG,1,,,,,,,,,CHI,,,,,C,1,1,1,,CHI,2,46170,,,Utah Jazz vs Portland Trail Blazers 10:00p
+0,Bam Adebayo,8300,40.06,C,,,,,,,,,0,MIA,,,,,PG/SG,3,4,2,,CLE,2,46168,,,
+1,James Harden,7300,38.64,PG,1,,,,,,,,,CLE,,,,,SG/SF,46167,4,1,,DAL,0,1,,,
+1,Peyton Watson,5300,27.34,SF/PF,,,,,,,1,,,CLE,,,,,SF/PF,3,4,1,,DEN,0,2,,,
+0,Jarrett Allen,6800,35.81,C/PF,,,,,,,p,0,,CLE,,,,,PF/C,1,3,1,,DET,0,46168,,,
+0,Matas Buzelis,6200,29.52,SF/PF,,,,,,,0,,,CHI,,,,,Total,46174,46169,,,GSW,0,3,,,
+0,Keyonte George,7400,37.08,PG,0,,,,,,,,,UTA,Optimal Lineup - Sims Optimal,Pos,Salary,Projection,12/3/26 7:48 PM,,,,,HOU,0,,,,
+0,AJ Dybantsa,7100,32.72,SF/PF,,,,,,,0,,,WAS,James Harden,PG,7300,38.64,Locks:,,,,,IND,0,,,,
 1,Ja Morant,6500,36.02,PG/SG,,,,,1,,,,,POR,Darryn Peterson,SG,6500,36.47,Giannis Antetokounmpo,,,,,LAC,0,,,,
 0,Trae Young,7200,35.98,PG,0,,,,,,,,,WAS,Ace Bailey,SF,5600,31.48,,,,,,LAL,0,,,,
-1,Darryn Peterson,6500,36.47,SG,,1,,,,,,,,UTA,Giannis Antetokounmpo,PF,11600,55.37,,,,,,MEM,0,,,,
-0,Jusuf Nurkic,6400,32.63,C,,,,,,,,,0,UTA,Jalen Smith,C,5800,32.84,,,,,,MIA,2,,,,
-1,Jalen Smith,5800,32.84,C,,,,,,,,,1,CHI,Davion Mitchell,G/F,6700,36.05,,,,,,MIL,0,,,,
-0,Donovan Clingan,8000,41.31,C,,,,,,,,,0,POR,Brice Sensabaugh,F/C,4300,34.66,,,,,,MIN,0,,,,
-1,Davion Mitchell,6700,36.05,PG,1,,,,,,,,,MIA,Ja Morant,UTIL,6500,36.02,,,,,,NO,0,,,,
-0,Meleek Thomas,4200,20.08,SG/SF,,,,,,0,,,,CLE,Jrue Holiday,UTIL,6100,30.92,,,,,,NY,0,,,,
-0,Tre Jones,5500,26.21,PG/SG,,,,,0,,,,,CHI,Total,,60000,330.9,,,,,,OKC,0,,,,
+1,Darryn Peterson,6500,36.47,SG,,1,,,,,,,,UTA,Giannis Antetokounmpo,PF,11600,55.37,Excluded Teams:,,,,,MEM,0,,,,
+0,Jusuf Nurkic,6400,32.63,C,,,,,,,,,0,UTA,Jalen Smith,C,5800,32.84,"MIA, WAS",,,,,MIA,1,,,,
+1,Jalen Smith,5800,32.84,C,,,,,,,,,1,CHI,Josh Giddey,G/F,6900,37.09,,,,,,MIL,0,,,,
+0,Donovan Clingan,8000,41.31,C,,,,,,,,,0,POR,Peyton Watson,F/C,5300,27.34,,,,,,MIN,0,,,,
+0,Davion Mitchell,6700,36.05,PG,0,,,,,,,,,MIA,Ja Morant,UTIL,6500,36.02,,,,,,NO,0,,,,
+0,Meleek Thomas,4200,20.08,SG/SF,,,,,,0,,,,CLE,Brice Sensabaugh,UTIL,4300,34.66,,,,,,NY,0,,,,
+0,Tre Jones,5500,26.21,PG/SG,,,,,0,,,,,CHI,Total,,59800,329.91,,,,,,OKC,0,,,,
 1,Ace Bailey,5600,31.48,SF/SG,,,,,,1,,,,UTA,,,,,,,,,,ORL,0,,,,
 0,Kyshawn George,6600,32.71,SG/SF,,,,,,0,,,,WAS,,,,,,,,,,PHI,0,,,,
-1,Jrue Holiday,6100,30.92,SG/PG,,,,,1,,,,,POR,,,,,,,,,,PHO,0,,,,
-1,Brice Sensabaugh,4300,34.66,SF/PF,,,,,,,1,,,UTA,,,,,,,,,,POR,2,,,,
+0,Jrue Holiday,6100,30.92,SG/PG,,,,,0,,,,,POR,,,,,,,,,,PHO,0,,,,
+1,Brice Sensabaugh,4300,34.66,SF/PF,,,,,,,1,,,UTA,,,,,,,,,,POR,1,,,,
 0,Jaylon Tyson,4400,20.71,SF/PF,,,,,,,0,,,CLE,,,,,,,,,,SAC,0,,,,
 0,Pelle Larsson,4100,19.84,SG/SF,,,,,,0,,,,MIA,,,,,,,,,,SA,0,,,,
 0,Klay Thompson,4400,23.01,SG,,0,,,,,,,,MIA,,,,,,,,,,TOR,0,,,,
