@@ -1,4 +1,4 @@
-<!-- source: https://fanduel.com/research/ncaab | fetched: 2026-12-04 11:17 ET -->
+<!-- source: https://fanduel.com/research/ncaab | fetched: 2026-12-04 17:02 ET -->
 
 
 ---
@@ -15,11 +15,11 @@ START YOUR OWN WINNING STREAK
 # Duke vs Harvard College Basketball Prediction, Odds, Picks, Best Bets for Dec. 4
 ![Data Skrive](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Duke vs Harvard College Basketball Prediction, Odds, Picks, Best Bets for Dec. 4](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F83c7fd1ea64901aaf3294f57b6366644cb2a9bf8-5906x3940.jpg%3Frect%3D0%2C509%2C5906%2C2922%26w%3D964%26h%3D477&w=1920&q=100)
-The Duke Blue Devils (6-2) hope to build on a three-game win streak when they host the Harvard Crimson (3-7) on December 4, 2026 at Cameron Indoor Stadium.
-Before you place your bet on this game at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
+The Duke Blue Devils (6-2) will look to continue a three-game winning streak when they host the Harvard Crimson (3-7) on December 4, 2026 at Cameron Indoor Stadium.
+Before you place your bet on this matchup at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
 ## Duke vs. Harvard Game Info and Odds
   * **Game day:** Friday, December 4, 2026
   * **Game time:** 7 p.m. ET
@@ -28,32 +28,34 @@ Before you place your bet on this game at FanDuel Sportsbook, here are the [NCAA
   * **Arena:** Cameron Indoor Stadium
 
 
-Duke is a 32.5-point favorite over Harvard on Friday and the total is set at 141.5 points. Here's a few betting insights and trends to help you make an informed wager on the game.
+Before making a wager on Friday's Duke-Harvard spread (Duke -31.5) or over/under (139.5 points), read the betting insights and trends below.
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
 ## Duke vs. Harvard: ATS Betting Stats and Trends
-  * Duke is 4-4-0 ATS this season.
-  * Harvard has a record of just 1-7-0 against the spread this season.
-  * The Blue Devils did a better job covering the spread on the road (8-3-0) than they did in home games (6-9-0) last season.
-  * In 2026-27 against the spread, the Crimson have a lower winning percentage at home (.000, 0-3-0 record) than away (.200, 1-4-0).
+  * Duke has won four games against the spread this season, while failing to cover four times.
+  * Harvard has won just one game against the spread this season.
+  * The Blue Devils covered the spread in a lower percentage of their home games than away games last year. They covered six times in 15 games when playing at home, and they covered eight times in 11 games when playing on the road.
+  * Against the spread, the Crimson have had better results on the road (1-4-0) than at home (0-3-0).
 
 
 ## Duke vs. Harvard: Moneyline Betting Stats
   * Duke has come away with two wins in the four contests it has been listed as the moneyline favorite in this season.
   * The Blue Devils have played as a favorite of -100000 or more just one time this year and came away with a win in that game.
-  * Harvard has not yet won as the moneyline underdog this season, going 2-0.
-  * The Crimson have not yet played a game with moneyline odds of +3500 or longer.
-  * Duke has an implied victory probability of 99.9% according to the moneyline set by sportsbooks for this matchup.
+  * Harvard has yet to win when playing as the moneyline underdog this season, going 2-0.
+  * The Crimson have not yet played as a moneyline underdog of +3500 or longer.
+  * Duke has an implied victory probability of 99.9% according to the moneyline set by oddsmakers for this matchup.
 
 
 ## Duke vs. Harvard Head-to-Head Comparison
-  * Duke was 51st in the country in points scored (81.6 per game) and fourth-best in points allowed (63.6) last year.
-  * Duke was the eighth-best squad in the nation in rebounds per game (37.3) and fourth-best in rebounds allowed (26.3) last season.
-  * With 16.5 assists per game last season, Duke was 40th in the nation.
-  * Last season, Duke was 115th in the nation in turnovers committed (10.3 per game) and 203rd in turnovers forced (10.8).
-  * Harvard had a top-25 defense last season, ranking 24th-best in college basketball with 66.7 points allowed per game. Offensively, it ranked 307th with 70.1 points scored per contest.
-  * Last season Harvard pulled down 29.3 boards per game (309th-ranked in college basketball) and ceded 28.7 rebounds per contest (43rd-ranked).
-  * Harvard put up 13.7 dimes per game, which ranked them 185th in the nation.
-  * Harvard was 121st in the country with 10.4 turnovers per game last year. Meanwhile, it ranked 203rd with 10.8 forced turnovers per contest.
+  * Duke averages 83.4 points per game (83rd in college basketball) while giving up 65.9 per contest (55th in college basketball). It has a +140 scoring differential overall and outscores opponents by 17.5 points per game.
+  * Duke's leading scorer, Patrick Ngongba II, is 199th in the country scoring 16 points per game.
+  * Harvard scores 65.3 points per game (340th in college basketball) and allows 65.9 (55th in college basketball) for a -6 scoring differential overall.
+  * Harvard's leading scorer, Tey Barbour, ranks 430th in the nation, averaging 13.6 points per game.
+  * The Blue Devils record 36.1 rebounds per game (71st in college basketball) while conceding 31.3 per outing to their opponents. They outrebound opponents by 4.8 boards per game.
+  * Ngongba paces the Blue Devils with 7.6 rebounds per game (79th in college basketball play).
+  * The Crimson lose the rebound battle by 1.5 boards on average. They collect 28 rebounds per game, 337th in college basketball, while their opponents grab 29.5.
+  * Luca Ace-Nasteski's 4.4 rebounds per game lead the Crimson and rank 791st in college basketball.
+  * Duke ranks 107th in college basketball by averaging 101.6 points per 100 possessions on offense, and defensively is 18th in college basketball, allowing 80.3 points per 100 possessions.
+  * The Crimson average 89.7 points per 100 possessions (300th in college basketball), while giving up 90.6 points per 100 possessions (169th in college basketball).
 
 
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
@@ -61,17 +63,17 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [UConn vs. Illinois Prediction and Picks: Best Bets and Player Props (Dec. 4)](https://fanduel.com/research/uconn-illinois-prediction-picks-dec-4)
-2h
+8h
 UConn vs. Illinois picks and prediction for tonight. Expert college basketball picks with odds and analysis. 
 [](https://fanduel.com/research/uconn-illinois-prediction-picks-dec-4)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Illinois vs UConn College Basketball Prediction, Odds, Picks, Best Bets for Dec. 4](https://fanduel.com/research/illinois-vs-uconn-college-basketball-predictions-odds-picks-best-bets-for-12-4-2026)
-8h
+13h
 Find Illinois vs. UConn predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 college basketball matchup.
 [](https://fanduel.com/research/illinois-vs-uconn-college-basketball-predictions-odds-picks-best-bets-for-12-4-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Duke vs Harvard College Basketball Prediction, Odds, Picks, Best Bets for Dec. 4](https://fanduel.com/research/duke-vs-harvard-college-basketball-predictions-odds-picks-best-bets-for-12-4-2026)
-8h
+13h
 Find Duke vs. Harvard predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 college basketball matchup.
 [](https://fanduel.com/research/duke-vs-harvard-college-basketball-predictions-odds-picks-best-bets-for-12-4-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
@@ -96,10 +98,10 @@ START YOUR OWN WINNING STREAK
 # Illinois vs UConn College Basketball Prediction, Odds, Picks, Best Bets for Dec. 4
 ![Data Skrive](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Illinois vs UConn College Basketball Prediction, Odds, Picks, Best Bets for Dec. 4](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd50d21d8794271ccef7d6a2bd2000bbc1d1b7f86-4343x2896.jpg%3Frect%3D0%2C374%2C4343%2C2149%26w%3D964%26h%3D477&w=1920&q=100)
-The Illinois Fighting Illini (7-1) will try to extend a six-game home win streak when they host the UConn Huskies (5-2) on December 4, 2026 at United Center.
+The Illinois Fighting Illini (7-1) will attempt to continue a five-game winning streak when they host the UConn Huskies (5-2) on December 4, 2026 at United Center.
 Before you place your bet on this game at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
 ## Illinois vs. UConn Game Info and Odds
   * **Game day:** Friday, December 4, 2026
@@ -109,34 +111,32 @@ Before you place your bet on this game at FanDuel Sportsbook, here are the [NCAA
   * **Arena:** United Center
 
 
-Before you wager on Friday's Illinois-UConn spread (Illinois -4.5) or total (162.5 points), see the betting insights and trends below.
+Before making a wager on Friday's Illinois-UConn spread (Illinois -4.5) or total (163.5 points), read the betting insights and trends below.
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
 ## Illinois vs. UConn: ATS Betting Stats and Trends
-  * Illinois has won six games against the spread this season, while failing to cover twice.
-  * UConn has compiled a 4-3-0 record against the spread this year.
-  * In home games last season, the Fighting Illini sported a worse record against the spread (10-7-0) compared to their ATS record in road games (6-4-0).
-  * Against the spread last year, the Huskies had better results on the road (5-6-0) than at home (4-13-0).
+  * Illinois has covered six times in eight matchups with a spread this season.
+  * UConn has won four games against the spread this season, while failing to cover three times.
+  * At home last season, the Fighting Illini sported a worse record against the spread (10-7-0) compared to their ATS record in road games (6-4-0).
+  * In 2025-26 against the spread, the Huskies had a lower winning percentage at home (.235, 4-13-0 record) than on the road (.455, 5-6-0).
 
 
 ## Illinois vs. UConn: Moneyline Betting Stats
-  * Illinois has been chosen as the moneyline favorite in three games this year and has walked away with the win two times (66.7%) in those games.
-  * The Fighting Illini have been listed as a favorite of -205 or more on two occasions this season and won both games.
-  * UConn has been the moneyline underdog just one other time so far this season, a game it lost.
-  * The Huskies have yet to play as a moneyline underdog of +168 or longer.
-  * Oddsmakers have implied with the moneyline set for this matchup that Illinois has a 67.2% chance of pulling out a win.
+  * Illinois has won in two of the three contests it has been named as the moneyline favorite in this year.
+  * The Fighting Illini have been listed as a favorite of -182 or more on two occasions this season and won both games.
+  * UConn has been listed as the moneyline underdog only one other time so far this season, a game it lost.
+  * The Huskies have not played a game this season with moneyline odds of +150 or longer.
+  * Illinois has an implied victory probability of 64.5% according to the moneyline set by sportsbooks for this matchup.
 
 
 ## Illinois vs. UConn Head-to-Head Comparison
-  * Illinois outscores opponents by 38.2 points per game (scoring 110 per game to rank first in college basketball while giving up 71.8 per outing to rank 167th in college basketball) and has a +306 scoring differential overall.
-  * Andrej Stojakovic's team-leading 23.5 points per game ranks sixth in the nation.
-  * UConn outscores opponents by 20 points per game (posting 83.3 points per game, 84th in college basketball, and conceding 63.3 per outing, 27th in college basketball) and has a +140 scoring differential.
-  * Braylon Mullins' 18.3 points per game paces UConn and ranks 79th in the country.
-  * The Fighting Illini win the rebound battle by an average of 19.5 boards. They are grabbing 45.8 rebounds per game (first in college basketball) compared to their opponents' 26.3 per outing.
-  * Quentin Coleman averages 6.6 rebounds per game (ranking 203rd in college basketball) to lead the Fighting Illini.
-  * The Huskies record 32.3 rebounds per game (219th in college basketball) while allowing 26.7 per contest to opponents. They outrebound opponents by 5.6 boards per game.
-  * Najai Hines is 192nd in the nation with 6.7 rebounds per game, leading the Huskies.
-  * Illinois scores 121.5 points per 100 possessions (first in college basketball), while allowing 79.3 points per 100 possessions (14th in college basketball).
-  * The Huskies average 107 points per 100 possessions on offense (41st in college basketball), and concede 81.3 points per 100 possessions (35th in college basketball).
+  * Illinois put up 83.2 points per game and gave up 68.8 last year, making them 28th in college basketball offensively and 51st defensively.
+  * On the glass, Illinois was sixth-best in the nation in rebounds (37.8 per game) last year. It was 17th-best in rebounds allowed (27.6 per game).
+  * Last season Illinois was ranked 143rd in the country in assists with 14.2 per game.
+  * Last season, Illinois was seventh-best in the nation in turnovers committed (8.5 per game) but -6-worst in turnovers forced (7.2).
+  * UConn was carried by its defense last season, as it ranked 10th-best in the nation by giving up just 65.2 points per game. It ranked 153rd in college basketball in points scored (76.6 per contest).
+  * UConn ranked 25th-best in the nation by allowing just 28.1 rebounds per game. It ranked 103rd in college basketball by grabbing 33.3 rebounds per contest.
+  * With 18.1 assists per game, UConn was 11th-best in college basketball in the category.
+  * UConn committed 10 turnovers per game (84th-ranked in college basketball). It forced 11.3 turnovers per contest (149th-ranked).
 
 
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
@@ -144,17 +144,17 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [UConn vs. Illinois Prediction and Picks: Best Bets and Player Props (Dec. 4)](https://fanduel.com/research/uconn-illinois-prediction-picks-dec-4)
-2h
+8h
 UConn vs. Illinois picks and prediction for tonight. Expert college basketball picks with odds and analysis. 
 [](https://fanduel.com/research/uconn-illinois-prediction-picks-dec-4)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Illinois vs UConn College Basketball Prediction, Odds, Picks, Best Bets for Dec. 4](https://fanduel.com/research/illinois-vs-uconn-college-basketball-predictions-odds-picks-best-bets-for-12-4-2026)
-8h
+13h
 Find Illinois vs. UConn predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 college basketball matchup.
 [](https://fanduel.com/research/illinois-vs-uconn-college-basketball-predictions-odds-picks-best-bets-for-12-4-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Duke vs Harvard College Basketball Prediction, Odds, Picks, Best Bets for Dec. 4](https://fanduel.com/research/duke-vs-harvard-college-basketball-predictions-odds-picks-best-bets-for-12-4-2026)
-8h
+13h
 Find Duke vs. Harvard predictions, betting odds, moneyline, spread, over/under and more for the Dec. 4 college basketball matchup.
 [](https://fanduel.com/research/duke-vs-harvard-college-basketball-predictions-odds-picks-best-bets-for-12-4-2026)
 [NCAAB](https://fanduel.com/research/ncaab)

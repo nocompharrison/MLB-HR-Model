@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261204 | fetched: 2026-12-04 11:17 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261204 | fetched: 2026-12-04 17:02 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -9,8 +9,8 @@ Conf.:  ALL NCAA-T Conf. Trny H.Maj. Mid Maj. A10 ACC AE ASun Amer B10 B12 BE BS
 | [Time](https://barttorvik.com/schedule.php?sort=time&date=20261204&conlimit=)  | Matchup  | [T-Rank Line](https://barttorvik.com/schedule.php?sort=close&date=20261204&conlimit=)  | [TTQ](https://barttorvik.com/schedule.php?date=20261204&conlimit=)  | Result  |  
 | --- | --- | --- | --- | --- |  
 |  07:00 PM  |  15 [Connecticut](https://barttorvik.com/team.php?team=Connecticut&year=2027)   
-vs 2 [Illinois](https://barttorvik.com/team.php?team=Illinois&year=2027) Fox  | [Illinois -6.0,  
-84-78 (70%)](https://barttorvik.com/matchup.php?year=2027&t1l=Connecticut&t2l=Illinois&)  | 89  | [](https://barttorvik.com/box.php?muid=ConnecticutIllinois12-4&year=2027)  |  
+at 2 [Illinois](https://barttorvik.com/team.php?team=Illinois&year=2027) Fox  | [Illinois -10.0,  
+86-76 (81%)](https://barttorvik.com/matchup.php?year=2027&t1l=Connecticut&t2l=Illinois&)  | 82  | [](https://barttorvik.com/box.php?muid=ConnecticutIllinois12-4&year=2027)  |  
 |  08:00 PM  |  119 [Sam Houston St.](https://barttorvik.com/team.php?team=Sam+Houston+St.&year=2027)   
 at 178 [Rice](https://barttorvik.com/team.php?team=Rice&year=2027) ESPN+  | [Sam Houston St. -2.4,  
 80-77 (59%)](https://barttorvik.com/matchup.php?year=2027&t1l=Sam+Houston+St.&t2l=Rice&)  | 59  | [](https://barttorvik.com/box.php?muid=Sam+Houston+St.Rice12-4&year=2027)  |  
@@ -35,7 +35,7 @@ at 266 [Iona](https://barttorvik.com/team.php?team=Iona&year=2027) ESPN+  | [Ion
 |  06:00 PM  |  281 [Brown](https://barttorvik.com/team.php?team=Brown&year=2027)   
 at 305 [Bryant](https://barttorvik.com/team.php?team=Bryant&year=2027) ESPN+  | [Bryant -1.8,  
 66-64 (58%)](https://barttorvik.com/matchup.php?year=2027&t1l=Brown&t2l=Bryant&)  | 39  | [](https://barttorvik.com/box.php?muid=BrownBryant12-4&year=2027)  |  
-|  06:00 PM  |  294 [Grambling St.](https://barttorvik.com/team.php?team=Grambling+St.&year=2027)   
+|  05:00 PM  |  294 [Grambling St.](https://barttorvik.com/team.php?team=Grambling+St.&year=2027)   
 vs 183 [Tennessee St.](https://barttorvik.com/team.php?team=Tennessee+St.&year=2027) ESPNU  | [Tennessee St. -9.2,  
 80-71 (80%)](https://barttorvik.com/matchup.php?year=2027&t1l=Grambling+St.&t2l=Tennessee+St.&)  | 34  | [](https://barttorvik.com/box.php?muid=Grambling+St.Tennessee+St.12-4&year=2027)  |  
 |  08:00 PM  |  247 [Bradley](https://barttorvik.com/team.php?team=Bradley&year=2027)   

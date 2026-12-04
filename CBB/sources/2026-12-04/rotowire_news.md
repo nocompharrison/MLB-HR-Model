@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-04 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-04 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,95 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
+[Tae Davis](https://www.rotowire.com/cbasketball/player/tae-davis-20532)
+Could return later this month
+**F** Oklahoma
+Not Injury Related
+December 4, 2026
+Davis is on track to complete his remaining coursework and graduate in December, which would put the Oklahoma forward in position to regain academic eligibility and return as early as Dec. 22 against SMU, [Brody Lusk of 247Sports reports](https://x.com/BrodyLusk247/status/2128967247624626472).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DePaul](https://assets.rotowire.com/images/teamlogo/cbasketball/DePaul.png?v=16)
+[Kruz McClure](https://www.rotowire.com/cbasketball/player/kruz-mcclure-26310)
+Sitting out practice
+**G** DePaul
+Toe
+December 4, 2026
+McClure (toe/foot) hasn't been able to practice as of late, per [247Sports.com](https://x.com/WeAreDePaul/status/2128958126061662227?a=dQ2F5JIHgOzSkwA9dLU&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Connecticut](https://assets.rotowire.com/images/teamlogo/cbasketball/Connecticut.png?v=16)
+[Solo Ball](https://www.rotowire.com/cbasketball/player/solo-ball-22332)
+Won't play vs. Illinois
+**G** Connecticut
+Leg
+December 4, 2026
+Ball (leg) is set to miss UConn's clash with Illinois on Friday night, per [David Borges of CTInsider](https://x.com/DaveBorges/status/2128958119724118118?a=-vc8-5OCpHiCBuGE2D8&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Connecticut](https://assets.rotowire.com/images/teamlogo/cbasketball/Connecticut.png?v=16)
+[Jayden Ross](https://www.rotowire.com/cbasketball/player/jayden-ross-22333)
+Game-time call vs. Illini
+**F** Connecticut
+Ankle
+December 4, 2026
+Ross (ankle) is a game-time decision for the Huskies' tilt with Illinois, per [David Borges of CTInsider](https://x.com/DaveBorges/status/2128958119724118118?a=-vc8-5OCpHiCBuGE2D8&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
+[Collin Paul](https://www.rotowire.com/cbasketball/player/collin-paul-28247)
+Suffers foot injury, will be re-evaluated
+**F** Florida State
+Foot
+December 4, 2026
+Paul suffered a foot injury in practice and will be re-evaluated in four weeks, per [Chris Nee of 247Sports](https://247sports.com/college/florida-state/article/fsu-basketball-freshman-forward-collin-paul-suffers-an-additional-injury-293810379/).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
+[AJ Swinton](https://www.rotowire.com/cbasketball/player/aj-swinton-23598)
+Suspension lifted, January return expected
+**F** Florida State
+Knee
+December 4, 2026
+Swinton's suspension has been lifted, and the forward is now expected to return to action in January as he continues to recover from a torn ACL, per [Matt LaSerre Warchant.com](https://www.on3.com/teams/florida-state-seminoles/news/fsu-veteran-guard-aj-swinton-returns-from-team-suspension/).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Taylor Bol Bowen](https://www.rotowire.com/cbasketball/player/taylor-bol-bowen-22344)
+Set to be sidelined
+**F** Oregon
+Undisclosed
+December 4, 2026
+Bol Bowen (undisclosed) is set to miss some time for Oregon, per [Super West Sports](https://x.com/SuperWestSports/status/2128939840947536088).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Jasper Johnson](https://www.rotowire.com/cbasketball/player/jasper-johnson-26014)
+Set to miss time
+**G** Oregon
+Undisclosed
+December 4, 2026
+Johnson (undisclosed) is set to miss time for the Ducks, per [Super West Sports](https://x.com/SuperWestSports/status/2128939840947536088).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
+[Chase McCarty](https://www.rotowire.com/cbasketball/player/chase-mccarty-23488)
+Will play Saturday
+**F** Houston
+December 4, 2026
+McCarty (knee) will play against Texas State on Saturday, [Joseph Duarte of the Houston Chronicle](https://x.com/Joseph_Duarte/status/2128905859157913696) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Iowa](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa.png?v=16)
+[Trevin Jirak](https://www.rotowire.com/cbasketball/player/trevin-jirak-25756)
+Status up in air
+**C** Iowa
+Ankle
+December 4, 2026
+Jirak's status is uncertain for Monday's game against Indiana, according to [Tyler Tachman of The Des Moines Register](https://x.com/Tyler_T15/status/2128877767508824278).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Rutgers](https://assets.rotowire.com/images/teamlogo/cbasketball/Rutgers.png?v=16)
 [Christian Gurdak](https://www.rotowire.com/cbasketball/player/christian-gurdak-26303)
 Suffers broken nose
@@ -129,86 +218,6 @@ Solid output in good win
 **G** Ohio State
 December 3, 2026
 Pippen amassed nine points (3-6 FG, 3-5 3Pt), five rebounds, five assists and one steal over 34 minutes during Wednesday's 85-75 win over Nebraska.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Nebraska](https://assets.rotowire.com/images/teamlogo/cbasketball/Nebraska.png?v=16)
-[Cale Jacobsen](https://www.rotowire.com/cbasketball/player/cale-jacobsen-21232)
-Stays quiet in loss
-**G** Nebraska
-December 3, 2026
-Jacobsen recorded five points (2-5 FG, 0-1 3Pt, 1-2 FT), two rebounds and three assists across 26 minutes during Wednesday's 85-75 loss to Ohio State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Nebraska](https://assets.rotowire.com/images/teamlogo/cbasketball/Nebraska.png?v=16)
-[Boden Kapke](https://www.rotowire.com/cbasketball/player/boden-kapke-22538)
-Another solid outing in loss
-**F** Nebraska
-December 3, 2026
-Kapke notched 13 points (6-10 FG, 1-2 3Pt), eight rebounds, one assist, one block and two steals over 25 minutes during Wednesday's 85-75 loss to Ohio State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Nebraska](https://assets.rotowire.com/images/teamlogo/cbasketball/Nebraska.png?v=16)
-[Pryce Sandfort](https://www.rotowire.com/cbasketball/player/pryce-sandfort-22508)
-Leading scorer in loss
-**F** Nebraska
-December 3, 2026
-Sandfort totaled 19 points (5-12 FG, 2-6 3Pt, 7-7 FT), five rebounds, four assists and one block over 36 minutes during Wednesday's 85-75 loss to Ohio State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
-[John Mobley](https://www.rotowire.com/cbasketball/player/john-mobley-23357)
-Erupts for 35 in win
-**G** Ohio State
-December 3, 2026
-Mobley finished Wednesday's 85-75 victory over Nebraska with 35 points (13-21 FG, 9-14 3Pt), four rebounds and seven assists across 37 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Maryland](https://assets.rotowire.com/images/teamlogo/cbasketball/Maryland.png?v=16)
-[Andre Mills](https://www.rotowire.com/cbasketball/player/andre-mills-25721)
-Season-high 23 points in win
-**G** Maryland
-December 3, 2026
-Mills provided 23 points (9-18 FG, 2-9 3Pt, 3-3 FT) and two rebounds in 24 minutes during Wednesday's 89-81 win over American University.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Maryland](https://assets.rotowire.com/images/teamlogo/cbasketball/Maryland.png?v=16)
-[Pharrel Payne](https://www.rotowire.com/cbasketball/player/pharrel-payne-20427)
-Double-double in win
-**F** Maryland
-December 3, 2026
-Payne accumulated 20 points (7-10 FG, 6-8 FT) and 10 rebounds over 34 minutes during Wednesday's 89-81 victory over American University.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
-[Jaylen Crocker-Johnson](https://www.rotowire.com/cbasketball/player/jaylen-crocker-johnson-23087)
-Stays scorching hot from deep
-**F** Minnesota
-December 3, 2026
-Crocker-Johnson had 27 points (9-15 FG, 5-8 3Pt, 4-6 FT), eight rebounds and one steal over 35 minutes before fouling out of Wednesday's 81-67 loss to Michigan State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Duke](https://assets.rotowire.com/images/teamlogo/cbasketball/Duke.png?v=16)
-[Cayden Boozer](https://www.rotowire.com/cbasketball/player/cayden-boozer-26051)
-Makes history Tuesday
-**G** Duke
-December 3, 2026
-Boozer chipped in 25 points (10-12 FG, 1-1 3Pt, 4-5 FT), six rebounds, seven assists and four steals in 38 minutes during Tuesday's 74-63 win over Florida.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Duke](https://assets.rotowire.com/images/teamlogo/cbasketball/Duke.png?v=16)
-[Patrick Ngongba](https://www.rotowire.com/cbasketball/player/patrick-ngongba-23549)
-Dominant stat line
-**C** Duke
-December 3, 2026
-Ngongba chipped in 18 points (6-13 FG, 1-3 3Pt, 5-5 FT), five rebounds, four assists, three blocks and three steals in 38 minutes during Tuesday's 74-63 victory over Florida.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
-[Amarri Monroe](https://www.rotowire.com/cbasketball/player/amarri-monroe-25156)
-Thrives in first start of season
-**F** Syracuse
-December 3, 2026
-Monroe posted 19 points (8-12 FG, 3-7 3Pt, 0-1 FT), six rebounds, two assists and one steal across 32 minutes during Tuesday's 66-62 victory over Oklahoma.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
