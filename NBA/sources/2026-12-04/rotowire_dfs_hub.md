@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-04 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-04 18:49 ET -->
 
 # NBA DFS Picks Today
 December 4, 2026
@@ -23,6 +23,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Friday, December 4 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (4) All NBA news Atlanta Hawks (PHI @ ATL) Dallas Mavericks (SAN @ DAL) Philadelphia 76ers (PHI @ ATL) San Antonio Spurs (SAN @ DAL)
+Philadelphia 76ersPHI @ ATL - 7:00 PM ET
+**[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)** _G_ 6:40 PM ET
+#### Headed to bench
+Caldwell-Pope will come off the bench in Friday's matchup with the Hawks.
+Analysis
+LeBron James (back) is set to return from a rest day, which will result in Caldwell-Pope heading back to the second unit. As a reserve this season, Caldwell-Pope is averaging 5.5 points and 1.3 triples in 21.9 minutes per game.
+Philadelphia 76ersPHI @ ATL - 7:00 PM ET
+**[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)** _C_ 6:39 PM ET
+#### Starting sans Brown
+Barlow is in the starting lineup for Friday's game against the Hawks, Ky Carlin of USA Today reports.
+Analysis
+Barlow has earned a promotion to the starting lineup amid Jaylen Brown's (hamstring) absence. The big man has been effective in limited action when healthy, averaging 11.0 points, 6.2 rebounds, 1.2 steals and 1.2 blocks in 18.2 minutes per game this season (five appearances).
 San Antonio SpursSAN @ DAL - 9:30 PM ET
 **[Tarris Reed](https://www.rotowire.com/basketball/player/tarris-reed-6993)** _C_ 10:23 AM ET
 #### Returns to San Antonio
@@ -44,18 +56,18 @@ DraftKings FanDuel
 Main Slate - 2 games - 7:00 PM Dec 5 - Main Slate - 2 games - 7:30 PM (lineups pending) Dec 5 - Showdown - MEM @ POR - 11:00 PM (lineups pending) Showdown - SAS @ DAL - 10:30 PM Dec 5 - Showdown - BOS @ DET - 7:30 PM (lineups pending) Dec 5 - Showdown - MEM @ POR - 10:00 PM (lineups pending) Showdown - PHI @ ATL - 7:00 PM Showdown - SAS @ DAL - 9:30 PM Main Slate - 2 games - 7:00 PM Dec 5 - Main Slate - 2 games - 7:30 PM (lineups pending) All games (2) PHI @ ATL - 7:00 PM ET SAS @ DAL - 9:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **PHI @ ATL**
-O/U 226.57:00 PM ET
-76ersExpectedAway
-_Implied_**114.0** _Spread_**-1.5**  
+O/U 225.57:00 PM ET
+76ersConfirmedAway
+_Implied_**113.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,200  | 42.4  |  
-| PF  | LeBron James  | $7,700  | 37.9  |  
+| PF  | Dominick Barlow  | $3,100  | 18.1  |  
 | PG  | Tyrese Maxey  | $8,800  | 41.7  |  
-| SF  | Kentavious Caldwell-Pope  | $4,000  | 15.7  |  
+| SF  | LeBron James  | $7,700  | 37.9  |  
 | SG  | VJ Edgecombe  | $7,000  | 32.2  |  
-HawksExpectedHome
-_Implied_**112.5** _Spread_**+1.5**  
+HawksConfirmedHome
+_Implied_**112.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,300  | 32.9  |  

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-04 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-04 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,20 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)[Headed to bench](https://www.rotowire.com/basketball/headlines/kentavious-caldwell-pope-news-headed-to-bench-542381)
+**G** Philadelphia 76ers
+December 4, 2026
+Caldwell-Pope will [come off the bench](https://x.com/sixers/status/2128995503081947593?s=46) in Friday's matchup with the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)[Starting sans Brown](https://www.rotowire.com/basketball/headlines/dominick-barlow-news-starting-sans-brown-542380)
+**C** Philadelphia 76ers
+December 4, 2026
+Barlow is in the starting lineup for Friday's game against the Hawks, [Ky Carlin of USA Today](https://x.com/Ky_Carlin/status/2128995729406632325?a=UCsYlNDtVu0aa2QcwHw&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
 [Ebuka Okorie](https://www.rotowire.com/basketball/player/ebuka-okorie-6990)[Questionable for Saturday](https://www.rotowire.com/basketball/headlines/ebuka-okorie-injury-questionable-for-saturday-542379)
 **G** Detroit Pistons
@@ -177,20 +191,6 @@ Watson posted 18 points (7-15 FG, 1-6 3Pt, 3-3 FT), four rebounds, two assists, 
 **G** Cleveland Cavaliers
 December 4, 2026
 Mitchell amassed 22 points (9-21 FG, 2-6 3Pt, 2-2 FT), six rebounds, four assists, one block and three steals in 36 minutes during Thursday's 116-104 win over the Bulls.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Myron Gardner](https://www.rotowire.com/basketball/player/myron-gardner-6067)[Scores 10 points off bench](https://www.rotowire.com/basketball/headlines/myron-gardner-news-scores-10-points-off-bench-542345)
-**F** Miami Heat
-December 4, 2026
-Gardner finished with 10 points (4-6 FG, 2-4 3Pt) and one steal in 15 minutes during Thursday's 125-121 victory over the Wizards.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[James Harden](https://www.rotowire.com/basketball/player/james-harden-3018)[Flirts with double-double in return](https://www.rotowire.com/basketball/headlines/james-harden-news-flirts-with-double-double-in-return-542344)
-**G** Cleveland Cavaliers
-December 4, 2026
-Harden accumulated 19 points (5-10 FG, 4-7 3Pt, 5-7 FT), five rebounds, nine assists and one steal over 32 minutes during Thursday's 116-104 victory over the Bulls.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4 | fetched: 2026-12-04 18:34 ET -->
+<!-- source: https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4 | fetched: 2026-12-04 18:49 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -74,17 +74,17 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 6](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
-12m
+27m
 Preview NBA games for Sunday, December 6, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 NBA Cup Player Prop Bets for Friday, Dec. 4](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
-1h
+2h
 NBA prop bets to target on Friday. What are the top NBA player props for tonight's Cup quarterfinals?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks, Predictions: Best Bets for Tonight's NBA Cup Games (Friday, Dec. 4)](https://www.fanduel.com/research/nba-picks-predictions-cup-friday-dec-4)
-1h
+2h
 NBA best bets and predictions for today. Expert picks with analysis and odds for Friday's NBA Cup games.
 [](https://www.fanduel.com/research/nba-picks-predictions-cup-friday-dec-4)
 [NBA](https://www.fanduel.com/research/nba)

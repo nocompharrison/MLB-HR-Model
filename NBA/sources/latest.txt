@@ -1,18 +1,18 @@
-# NBA sources | Fri 12/04/2026 | updated 2026-12-04 18:34 ET
+# NBA sources | Fri 12/04/2026 | updated 2026-12-04 18:49 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NBA/sources/2026-12-04/rotowire_news.md              no changes since 2026-12-04 18:05  https://www.rotowire.com/basketball/news.php
+OK      NBA/sources/2026-12-04/rotowire_news.md              UPDATED (changed since 2026-12-04 18:05) 18,211 chars https://www.rotowire.com/basketball/news.php
 OK      NBA/sources/2026-12-04/fantasypros_news.md           no changes since 2026-12-04 18:05  https://www.fantasypros.com/nba/player-news.php
-OK      NBA/sources/2026-12-04/rotowire_lineups.md           UPDATED (changed since 2026-12-04 18:05) 12,552 chars https://www.rotowire.com/basketball/nba-lineups.php
-OK      NBA/sources/2026-12-04/rotogrinders_lineups.md       UPDATED (changed since 2026-12-04 18:05) 22,975 chars https://rotogrinders.com/lineups/nba
-OK      NBA/sources/2026-12-04/espn_injuries.md              UPDATED (changed since 2026-12-04 18:05) 47,158 chars (via Jina) https://www.espn.com/nba/injuries
+OK      NBA/sources/2026-12-04/rotowire_lineups.md           UPDATED (changed since 2026-12-04 18:34) 12,529 chars https://www.rotowire.com/basketball/nba-lineups.php
+OK      NBA/sources/2026-12-04/rotogrinders_lineups.md       UPDATED (changed since 2026-12-04 18:34) 22,930 chars https://rotogrinders.com/lineups/nba
+OK      NBA/sources/2026-12-04/espn_injuries.md              no changes since 2026-12-04 18:34  https://www.espn.com/nba/injuries
 OK      NBA/sources/2026-12-04/cbs_injuries.md               no changes since 2026-12-04 18:05  https://www.cbssports.com/nba/injuries/
-OK      NBA/sources/2026-12-04/dff_fanduel_projections.md    UPDATED (changed since 2026-12-04 18:05) 12,034 chars https://www.dailyfantasyfuel.com/nba/projections/fanduel
-OK      NBA/sources/2026-12-04/rotowire_dfs_hub.md           UPDATED (changed since 2026-12-04 18:05) 16,617 chars https://www.rotowire.com/basketball/nba-dfs-picks-today.php
-OK      NBA/sources/2026-12-04/rotowire_dfs.md               UPDATED (changed since 2026-12-04 18:05) 22,950 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-friday-dec-4-149982
+OK      NBA/sources/2026-12-04/dff_fanduel_projections.md    UPDATED (changed since 2026-12-04 18:34) 12,028 chars https://www.dailyfantasyfuel.com/nba/projections/fanduel
+OK      NBA/sources/2026-12-04/rotowire_dfs_hub.md           UPDATED (changed since 2026-12-04 18:34) 17,659 chars https://www.rotowire.com/basketball/nba-dfs-picks-today.php
+OK      NBA/sources/2026-12-04/rotowire_dfs.md               UPDATED (changed since 2026-12-04 18:34) 22,947 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-friday-dec-4-149982
 FAILED  NBA/sources/2026-12-04/fantasypros_dfs.md            no article dated today yet (browser saw 137 links; Jina failed: HTTPError) https://www.fantasypros.com/content/nba/nba-dfs/
 FAILED  NBA/sources/2026-12-04/rotoballer_dfs.md             no article dated today yet (browser saw 1159 links, Jina 1630) https://www.rotoballer.com/tag/nba-dfs-articles
-OK      NBA/sources/2026-12-04/fanduel_research_props.md     UPDATED (changed since 2026-12-04 18:05) 11,442 chars [today's article] https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4
-OK      NBA/sources/2026-12-04/actionnetwork_props.md        UPDATED (changed since 2026-12-04 18:05) 20,641 chars [today's article] https://www.actionnetwork.com/nba/nba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4
+OK      NBA/sources/2026-12-04/fanduel_research_props.md     UPDATED (changed since 2026-12-04 18:34) 11,442 chars [today's article] https://www.fanduel.com/research/spurs-vs-mavericks-prediction-nba-cup-picks-player-props-dec-4
+OK      NBA/sources/2026-12-04/actionnetwork_props.md        UPDATED (changed since 2026-12-04 18:34) 20,641 chars [today's article] https://www.actionnetwork.com/nba/nba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4
 KEPT    NBA/sources/2026-12-04/rotoballer_betting.md         kept fuller copy from 2026-12-04 16:05 https://www.rotoballer.com/nba-props-tool
-OK      NBA/sources/2026-12-04/lineups_nba.md                UPDATED (changed since 2026-12-04 18:05) 251,782 chars [6 of 6 articles combined] https://www.lineups.com/nba-articles/
+OK      NBA/sources/2026-12-04/lineups_nba.md                no changes since 2026-12-04 18:34  https://www.lineups.com/nba-articles/
