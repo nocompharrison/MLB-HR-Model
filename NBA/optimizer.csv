@@ -1,6 +1,6 @@
 0,PLAYER,SALARY,PROJ,POS,PG,SG,SF,PF,PG/SG,SG/SF,SF/PF,PF/C,C,Team,,,,,Total,,Max,Min,,All (Exclude?),Count,,Locks?,Skip Google,Today's Schedule
 1,Giannis Antetokounmpo,11600,55.37,PF,,46165,,1,,,,,,MIA,,Salary,Score,Players,PG,2,2,2,,ATL,0,,,,Indiana Pacers vs Atlanta Hawks 7:00p
-0,Deni Avdija,9400,47.3,PF/SF,,,,,,,0,,,POR,,59800,329.91,24442,SG,46166,2,2,,BKN,0,,,,Washington Wizards vs Miami Heat 7:30p
+0,Deni Avdija,9400,47.3,PF/SF,,,,,,,0,,,POR,,59800,329.90999999999997,24442,SG,46166,2,2,,BKN,0,,,,Washington Wizards vs Miami Heat 7:30p
 0,Anthony Davis,10000,49.33,PF/C,,,,,,,,0,,WAS,,,,,SF,0,2,2,,BOS,0,3,,,Cleveland Cavaliers vs Chicago Bulls 8:00p
 0,Donovan Mitchell,9000,44.61,SG,,0,,,,,,,,CLE,,60000,,9,PF,1,2,2,,CHA,0,3,,,Toronto Raptors vs San Antonio Spurs 8:00p
 1,Josh Giddey,6900,37.09,PG,1,,,,,,,,,CHI,,,,,C,1,1,1,,CHI,2,46170,,,Utah Jazz vs Portland Trail Blazers 10:00p
@@ -19,7 +19,7 @@
 0,Donovan Clingan,8000,41.31,C,,,,,,,,,0,POR,Peyton Watson,F/C,5300,27.34,,,,,,MIN,0,,,,
 0,Davion Mitchell,6700,36.05,PG,0,,,,,,,,,MIA,Ja Morant,UTIL,6500,36.02,,,,,,NO,0,,,,
 0,Meleek Thomas,4200,20.08,SG/SF,,,,,,0,,,,CLE,Brice Sensabaugh,UTIL,4300,34.66,,,,,,NY,0,,,,
-0,Tre Jones,5500,26.21,PG/SG,,,,,0,,,,,CHI,Total,,59800,329.91,,,,,,OKC,0,,,,
+0,Tre Jones,5500,26.21,PG/SG,,,,,0,,,,,CHI,Total,,59800,329.90999999999997,,,,,,OKC,0,,,,
 1,Ace Bailey,5600,31.48,SF/SG,,,,,,1,,,,UTA,,,,,,,,,,ORL,0,,,,
 0,Kyshawn George,6600,32.71,SG/SF,,,,,,0,,,,WAS,,,,,,,,,,PHI,0,,,,
 0,Jrue Holiday,6100,30.92,SG/PG,,,,,0,,,,,POR,,,,,,,,,,PHO,0,,,,
