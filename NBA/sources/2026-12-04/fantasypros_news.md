@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-04 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-04 16:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Buddy Hield](https://images.fantasypros.com/images/players/nba/3173/headshot/100x100.png)](https://www.fantasypros.com/nba/players/buddy-hield.php)
+G - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/buddy-hield.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/buddy-hield.php)  
+[» More News](https://www.fantasypros.com/nba/news/buddy-hield.php)
+[Buddy Hield sinks five threes in loss to Cavs](https://www.fantasypros.com/nba/news/624423/buddy-hield-sinks-five-threes-loss-to-cavs.php)  
+
+Fri, Dec 4th 2:43pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Buddy Hield scored 17 points (5-7 FG, 5-6 3P, 2-3 FT) with eight rebounds, an assist, and a steal in the Bulls’ 116-104 loss to the Cavs on Thursday.
+**_Fantasy Impact:_** Hield has been a rollercoaster over his last five games, scoring 17, 9, 19, 6, and now 17. It makes sense given that he lives on the three ball, and he will continue to have hot and cold streaks. He’s certainly worth a start if you need to shoot for upside, but is not a safe play.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Matas Buzelis](https://images.fantasypros.com/images/players/nba/6114/headshot/100x100.png)](https://www.fantasypros.com/nba/players/matas-buzelis.php)
+F - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/matas-buzelis.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/matas-buzelis.php)  
+[» More News](https://www.fantasypros.com/nba/news/matas-buzelis.php)
+[Matas Buzelis scores 16 points in loss to Cavs](https://www.fantasypros.com/nba/news/624419/matas-buzelis-scores-16-points-loss-to-cavs.php)  
+
+Fri, Dec 4th 2:07pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Matas Buzelis scored 16 points (4-15 FG, 1-5 3P, 7-7 FT) with four rebounds, three assists, and two steals in the Bulls’ 116-104 loss to the Cavs on Thursday.
+**_Fantasy Impact:_** Buzelis struggled from the field in this contest, barely making over 25% of his shots. His seven free throw attempts saved him from what would otherwise be a bad outing. It’s certainly not the ceiling we've seen from him recently, but it wasn’t bad. He should bounce back sooner rather than later.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jarrett Allen](https://images.fantasypros.com/images/players/nba/3323/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jarrett-allen.php)
 C - CLE
 [» Rankings](https://www.fantasypros.com/nba/players/jarrett-allen.php)  
@@ -259,34 +287,6 @@ Luka Doncic posted a triple-double for the Lakers Wednesday night, dishing out 1
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Devin Booker](https://images.fantasypros.com/images/players/nba/3024/headshot/100x100.png)](https://www.fantasypros.com/nba/players/devin-booker.php)
-G - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/devin-booker.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/devin-booker.php)  
-[» More News](https://www.fantasypros.com/nba/news/devin-booker.php)
-[Devin Booker goes for 31 points against hapless Kings](https://www.fantasypros.com/nba/news/624284/devin-booker-goes-31-points-against-hapless-kings.php)  
-
-Thu, Dec 3rd 11:36am EST  
-By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
-Devin Booker scored 31 points (10-20 FG, 3-8 3P, 8-10 FT) with five rebounds, four assists, and a steal in the Suns’ 116-101 win over the Kings on Wednesday.
-**_Fantasy Impact:_** Booker bounced back from a 13 point outing the last time he hit the court, getting back to his regularly scheduled high-scoring ways. He’s the engine of the Suns offense and moving forward it will be interesting to see how he meshes with Dejounte Murray.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Emanuel Sharp](https://images.fantasypros.com/images/players/nba/6622/headshot/100x100.png)](https://www.fantasypros.com/nba/players/emanuel-sharp.php)
-G - SAC
-[» Rankings](https://www.fantasypros.com/nba/players/emanuel-sharp.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/emanuel-sharp.php)  
-[» More News](https://www.fantasypros.com/nba/news/emanuel-sharp.php)
-[Emanuel Sharp scores 17 points in loss to Suns](https://www.fantasypros.com/nba/news/624283/emanuel-sharp-scores-17-points-loss-to-suns.php)  
-
-Thu, Dec 3rd 11:26am EST  
-By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
-Emanuel Sharp scored 17 points (7-9 FG, 3-5 3P) with four rebounds and an assist in the Kings’ 116-101 loss to the Suns.
-**_Fantasy Impact:_** Sharp had by far his best game of the season in this game, beating his previous career high of 9 points while also going for a career high in rebounds. The rookie second round pick has seen his minutes slowly start to pick up, especially in the last few games. He’s not someone to considering picking up yet, but may hold some value down the stretch.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)[ FantasyDraft Portal ](https://page.fantasydraft.com/nba/?m=fantasypros_pxvhhybg&r=fantasypros&utm_source=fantasypros&utm_m)[ DraftKings Platform ](https://www.draftkings.com/gateway?s=459044022)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659796999a9f999b9d9a6666uokewi0e0y6260666e6o666g6k6e00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659796999a9f999b9d9a6666uokewi0e0y6260666e6o666g6k6e00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 

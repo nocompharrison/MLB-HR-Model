@@ -1,22 +1,22 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-04 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-04 16:05 ET -->
 
 # NBA DFS Picks Today
-December 3, 2026
+December 4, 2026
 By:
-![Author Image](https://assets.rotowire.com/images/authorpic-sample.png)
-[Bryan Randles](https://www.rotowire.com/writer/bryan-randles-1184)
-[ X logo @PandaDFS](https://twitter.com/PandaDFS)
-December 3, 2026
-**NBA DraftKings Picks for Thursday, Dec. 3**
+![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
+[Joe Mayo](https://www.rotowire.com/writer/joe-mayo-1366)
+[ X logo @WiscoMayo](https://twitter.com/WiscoMayo)
+December 4, 2026
+**NBA DraftKings Picks for Friday, Dec. 4**
 All the tools you need for building winning NBA DFS lineups, starting with the top plays of the day. 
 **Top NBA DFS Plays Today**
-Thursday's slate has just three games, with the first being a matchup between the Wizards and Heat at 7:30 p.m. ET. Shortly thereafter, the Cavaliers face off against the Bulls in Chicago. Closing out the night, the Jazz play the [Damian Lillard](https://www.rotowire.com/basketball/player.php?id=3304)-less Trail Blazers in Portland. Below, I'll highlight three players who could deliver strong returns and help you finish in the green. 
-[**Donovan Clingan**](https://www.rotowire.com/basketball/player.php?id=6254)**, Trail Blazers![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10) ($7,800) vs. Jazz**
-Clingan supplied just 17.3 DK points in his last game against Utah, though he was limited to 15 minutes due to foul trouble. The big man has been producing at a high level of late, logging 43.3-plus DK points in four of his last six appearances while averaging 13.3 points, 12.8 rebounds, 3.0 assists and 2.5 blocks in 30.5 minutes per contest over that stretch. 
-[**Davion Mitchell**](https://www.rotowire.com/basketball/player.php?id=5354)**, Heat![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10) ($6,600) vs. Wizards **
-Mitchell enters a favorable matchup Thursday and offers a relatively safe floor, as he has notched 36.5 or more DK points in 10 of his last 13 appearances. During that period, he's averaged 17.1 points, 9.2 assists, 2.9 rebounds and 1.9 combined steals-plus-blocks in 37.2 minutes per showing. Moreover, the Wizards rank 24th in the league in defensive rating and have allowed a league-high 29.2 assists per game. 
-[**Jalen Smith**](https://www.rotowire.com/basketball/player.php?id=5169)**, Bulls![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10) ($5,800) vs. Cavaliers **
-Smith is coming off a 26-point performance in Tuesday's win over New York and has recorded between 28.0 and 45.8 DK points in eight of his last nine outings, averaging 17.6 points, 7.1 rebounds, 2.9 assists and 1.9 combined steals-plus-blocks in 29.0 minutes per tilt during that span. The big man supplied just 25.0 DK points in his last game against Cleveland but had 45.8 when these teams first met this season. The Cavaliers rank 25th in the league in defensive rating.
+Friday's slate features two NBA Cup quarterfinal matchups and plenty of star power. The [Jaylen Brown](https://www.rotowire.com/basketball/player.php?id=3894)-less 76ers open the night against [Jalen Johnson](https://www.rotowire.com/basketball/player.php?id=5329) and the Hawks in Atlanta at 7:00 p.m. ET, with [Victor Wembanyama](https://www.rotowire.com/basketball/player.php?id=5809) and the Spurs going up against [Cooper Flagg](https://www.rotowire.com/basketball/player.php?id=6548) and the Mavericks afterward. Below, I'll highlight three players who could deliver strong returns Friday. 
+[**Stephon Castle**](https://www.rotowire.com/basketball/player.php?id=6250)**, Spurs![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10) ($8,000) at Mavericks **
+Castle is set to return from a one-game absence and will look to continue his productive ways. The 22-year-old guard has finished with 39.0-plus DK points in six of his last seven appearances, averaging 22.6 points, 9.1 assists, 6.0 rebounds and 1.6 combined steals-plus-blocks across 33.7 minutes per showing over that stretch. He's produced 42.0 and 35.5 DK points against Dallas this season. 
+[**Dyson Daniels**](https://www.rotowire.com/basketball/player.php?id=5385)**, Hawks![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10) ($6,800) vs. 76ers**
+Daniels has been productive on both ends of the floor, supplying multiple steals in 12 straight games while chipping in at least 33.5 DK points in eight of those outings. During that span, the 23-year-old guard has averaged 9.3 points, 9.0 rebounds, 6.7 assists and 3.2 steals in 33.9 minutes per contest.
+[**Dominick Barlow**](https://www.rotowire.com/basketball/player.php?id=5670)**, 76ers![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10) ($3,100) at Hawks **
+The 76ers will remain without [Jaylen Brown](https://www.rotowire.com/basketball/player.php?id=3894) (hamstring) and [Dean Wade](https://www.rotowire.com/basketball/player.php?id=4893) (hamstring), leaving additional minutes available for Barlow. The 23-year-old figures to see meaningful burn Friday and has posted at least 18.5 DK points in four of his five regular-season appearances, averaging 11.0 points, 6.2 rebounds and 2.2 combined steals-plus-blocks while shooting 66.7 percent from the field in 18.2 minutes per tilt.
 ## **Latest NBA News**
 Stay on top of the most important news impacting today's slate with our live news feed. For the full set of NBA player news, including all teams, news types & G-League players, visit our [NBA breaking news](https://www.rotowire.com/basketball/news.php) home.
 ### NBA News: Teams Playing Today
@@ -28,7 +28,7 @@ San Antonio SpursSAN @ DAL - 9:30 PM ET
 #### Returns to San Antonio
 San Antonio recalled Reed from the G League's Austin Spurs on Thursday.
 Analysis
-Reed is back with the NBA side after practicing with the G League team for a short period. However, his playing time is expected to remain low as long as he has Victor Wembanyama and Luke Kornet ahead of him in the center rotation. Reed has made 13 NBA appearances this season, with his most outstanding contributions coming in a couple of seven-rebound performances in November.
+Reed is back with the parent club after practicing with the G League team for a short period. However, his playing time is expected to remain low as long as he has Victor Wembanyama and Luke Kornet ahead of him in the center rotation. Reed has made 13 NBA appearances this season, with his most outstanding contributions coming in a couple of seven-rebound performances in November.
 San Antonio SpursSAN @ DAL - 9:30 PM ET
 **[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)** _F_ OUT10:06 AM ET
 #### Assigned to G League, recalled Thursday
@@ -44,25 +44,25 @@ DraftKings FanDuel
 Main Slate - 2 games - 7:00 PM Dec 5 - Main Slate - 2 games - 7:30 PM (lineups pending) Dec 5 - Showdown - MEM @ POR - 11:00 PM (lineups pending) Showdown - SAS @ DAL - 10:30 PM Dec 5 - Showdown - BOS @ DET - 7:30 PM (lineups pending) Dec 5 - Showdown - MEM @ POR - 10:00 PM (lineups pending) Showdown - PHI @ ATL - 7:00 PM Showdown - SAS @ DAL - 9:30 PM Main Slate - 2 games - 7:00 PM Dec 5 - Main Slate - 2 games - 7:30 PM (lineups pending) All games (2) PHI @ ATL - 7:00 PM ET SAS @ DAL - 9:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **PHI @ ATL**
-O/U 227.57:00 PM ET
+O/U 226.57:00 PM ET
 76ersExpectedAway
-_Implied_**114.5** _Spread_**-1.5**  
+_Implied_**112.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,200  | 42.5  |  
-| PF  | LeBron James  | $7,700  | 38.1  |  
+| PF  | LeBron James  | $7,700  | 38.0  |  
 | PG  | Tyrese Maxey  | $8,800  | 41.9  |  
 | SF  | Kentavious Caldwell-Pope  | $4,000  | 15.8  |  
 | SG  | VJ Edgecombe  | $7,000  | 32.3  |  
 HawksExpectedHome
-_Implied_**113.0** _Spread_**+1.5**  
+_Implied_**114.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Onyeka Okongwu  | $6,300  | 32.9  |  
+| C  | Onyeka Okongwu  | $6,300  | 33.0  |  
 | PF  | Jalen Johnson  | $8,500  | 49.6  |  
 | PG  | Kingston Flemings  | $4,100  | 22.0  |  
 | SF  | Dyson Daniels  | $6,800  | 37.7  |  
-| SG  | Nickeil Alexander-Walker  | $6,500  | 34.0  |  
+| SG  | Nickeil Alexander-Walker  | $6,500  | 34.1  |  
 **SAS @ DAL**
 O/U 223.59:30 PM ET
 SpursExpectedAway
@@ -94,14 +94,14 @@ Main slatesMain - 2 games - 7:00 PMShowdownsShowdown - SAS @ DAL - 10:30 PMShowd
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Dominick BarlowPHI - PF  | @ ATL  | $3,100  | 20  | 18.8  | **6.05**  |  
-| 2  |  Jalen JohnsonATL - PF  | vs PHI  | $8,500  | 35  | 49.6  | **5.83**  |  
+| 1  |  Dominick BarlowPHI - PF  | @ ATL  | $3,100  | 19  | 18.2  | **5.86**  |  
+| 2  |  Jalen JohnsonATL - PF  | vs PHI  | $8,500  | 35  | 49.6  | **5.84**  |  
 | 3  |  Dyson DanielsATL - SG  | vs PHI  | $6,800  | 35  | 37.7  | **5.54**  |  
 | 4  |  Aaron WigginsATL - PG  | vs PHI  | $4,400  | 25  | 23.7  | **5.38**  |  
-| 5  |  Kingston FlemingsATL - PG  | vs PHI  | $4,100  | 25  | 22.0  | **5.36**  |  
-| 6  |  PJ WashingtonDAL - PF  | vs SAS  | $5,000  | 30  | 26.4  | **5.27**  |  
+| 5  |  Kingston FlemingsATL - PG  | vs PHI  | $4,100  | 25  | 22.0  | **5.37**  |  
+| 6  |  PJ WashingtonDAL - PF  | vs SAS  | $5,000  | 30  | 26.4  | **5.28**  |  
 | 7  |  Daniel GaffordDAL - C  | vs SAS  | $4,500  | 25  | 23.6  | **5.24**  |  
-| 8  |  Nickeil Alexander-WalkerATL - PG  | vs PHI  | $6,500  | 32  | 34.0  | **5.24**  |  
+| 8  |  Nickeil Alexander-WalkerATL - PG  | vs PHI  | $6,500  | 32  | 34.1  | **5.24**  |  
 | 9  |  Onyeka OkongwuATL - C  | vs PHI  | $6,300  | 31  | 32.9  | **5.23**  |  
 | 10  |  Morez JohnsonDAL - PF  | vs SAS  | $3,500  | 22  | 18.2  | **5.19**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
@@ -121,27 +121,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)Alexander-WalkerRisacherFoxJohnsonIrvingJohnsonOkongwuJamesChristie
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)Alexander-WalkerRisacherFoxJohnsonEjioforWembanyamaBarlow
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** PHI@ATL, SAS@DAL  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Nickeil Alexander-WalkerATL · PG/SG · PHI@ATL  | $6,500  | 14.3  | 34.0  | **55.6**  |   | +9.6  | +14  | 97  |  
-| 2  |  Zaccharie RisacherDAL · SF · SAS@DAL  | $4,100  | 4.1  | 20.6  | **35.1**  |   | +3.5  | +15  | 92  |  
-| 3  |  De'Aaron FoxSAS · PG · SAS@DAL  | $5,800  | 9.0  | 29.4  | **46.2**  |   | +4.5  | +12  | 91  |  
-| 4  |  Jalen JohnsonATL · PF · PHI@ATL  | $8,500  | 21.4  | 49.6  | **66.1**  |   | +8.2  | +5  | 83  |  
-| 5  |  Kyrie IrvingDAL · PG/SG · SAS@DAL  | $7,200  | 11.9  | 35.7  | **51.4**  |   | +1.3  | +7  | 76  |  
-| 6  |  Morez JohnsonDAL · PF/C · SAS@DAL  | $3,500  | 4.9  | 18.2  | **31.4**  |   | +3.4  | +3  | 76  |  
-| 7  |  Onyeka OkongwuATL · C · PHI@ATL  | $6,300  | 15.7  | 32.9  | **51.7**  |   | +7.0  | +1  | 76  |  
-| 8  |  LeBron JamesPHI · PF · PHI@ATL  | $7,700  | 16.7  | 38.1  | **56.0**  |   | +2.9  | +3  | 71  |  
-| 9  |  Max ChristieDAL · SG · SAS@DAL  | $3,300  | 0.3  | 13.2  | **24.0**  |   | −2.8  | +19  | 70  |  
-| 10  |  Victor WembanyamaSAS · C · SAS@DAL  | $11,700  | 28.2  | 60.3  | **76.7**  |   | −0.3  | +6  | 62  |  
-| 11  |  Zuby EjioforATL · PF/C · PHI@ATL  | $3,300  | 0.8  | 13.2  | **23.0**  |   | −3.8  | +8  | 59  |  
-| 12  |  P.J. WashingtonDAL · PF/C · SAS@DAL  | $5,000  | 9.5  | 26.4  | **40.0**  |   | +3.0  | −6  | 58  |  
-| 13  |  Luguentz DortATL · SF/PF · PHI@ATL  | $4,000  | 5.8  | 20.3  | **33.0**  |   | +2.0  | −2  | 58  |  
-| 14  |  Joel EmbiidPHI · C · PHI@ATL  | $8,200  | 16.7  | 42.5  | **56.7**  |   | +0.6  | 0  | 53  |  
-| 15  |  Devin VassellSAS · PF · SAS@DAL  | $5,500  | 9.1  | 25.7  | **40.6**  |   | +0.6  | 0  | 52  |  
+| 1  |  Nickeil Alexander-WalkerATL · PG/SG · PHI@ATL  | $6,500  | 14.3  | 34.1  | **53.6**  |   | +7.4  | +8  | 88  |  
+| 2  |  Zaccharie RisacherDAL · SF · SAS@DAL  | $4,100  | 4.1  | 20.6  | **33.8**  |   | +2.5  | +10  | 88  |  
+| 3  |  Onyeka OkongwuATL · C · PHI@ATL  | $6,300  | 15.7  | 32.9  | **53.0**  |   | +8.1  | +4  | 85  |  
+| 4  |  De'Aaron FoxSAS · PG · SAS@DAL  | $5,800  | 9.0  | 29.4  | **45.0**  |   | +3.1  | +7  | 83  |  
+| 5  |  Jalen JohnsonATL · PF · PHI@ATL  | $8,500  | 21.4  | 49.6  | **66.1**  |   | +7.6  | +3  | 80  |  
+| 6  |  Kingston FlemingsATL · PG · PHI@ATL  | $4,100  | 4.9  | 22.0  | **34.4**  |   | +3.0  | +3  | 74  |  
+| 7  |  Zuby EjioforATL · PF/C · PHI@ATL  | $3,300  | 0.8  | 13.2  | **23.0**  |   | −3.4  | +10  | 70  |  
+| 8  |  Victor WembanyamaSAS · C · SAS@DAL  | $11,700  | 27.0  | 60.3  | **78.3**  |   | 0.0  | +8  | 68  |  
+| 9  |  Dominick BarlowPHI · PF/C · PHI@ATL  | $3,100  | 2.8  | 18.2  | **28.3**  |   | +3.2  | −1  | 68  |  
+| 10  |  Kyrie IrvingDAL · PG/SG · SAS@DAL  | $7,200  | 11.9  | 35.7  | **51.4**  |   | +0.9  | +6  | 67  |  
+| 11  |  LeBron JamesPHI · PF · PHI@ATL  | $7,700  | 16.7  | 38.0  | **56.0**  |   | +2.4  | +2  | 67  |  
+| 12  |  Morez JohnsonDAL · PF/C · SAS@DAL  | $3,500  | 3.6  | 18.2  | **29.4**  |   | +1.7  | +1  | 61  |  
+| 13  |  P.J. WashingtonDAL · PF/C · SAS@DAL  | $5,000  | 9.5  | 26.4  | **40.0**  |   | +3.1  | −5  | 59  |  
+| 14  |  Luguentz DortATL · SF/PF · PHI@ATL  | $4,000  | 5.8  | 20.3  | **33.0**  |   | +2.3  | −1  | 56  |  
+| 15  |  Kentavious Caldwell-PopePHI · SG/SF · PHI@ATL  | $4,000  | 0.8  | 15.7  | **25.5**  |   | −5.2  | +8  | 56  |  
 Show all 34 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 2 games slate · 2026-12-04.
 ## **NBA Injury Report**
