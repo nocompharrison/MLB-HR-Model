@@ -1,6 +1,6 @@
-# NFL transcripts | week 13 | updated 2026-12-03 20:19 ET
+# NFL transcripts | week 13 | updated 2026-12-04 06:48 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 51 files in NFL/transcripts/week-13:
+# 61 files in NFL/transcripts/week-13:
 NFL/transcripts/week-13/-91JUPZvxyE_PlayerProfiler_Fantasy_Football_Playoff_Prep_Best_Defenses_QB_Shakeups_Value_Killers.txt
 NFL/transcripts/week-13/-_y3xVUu8bE_ActionNetwork_Top_Week_13_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
 NFL/transcripts/week-13/1wZpbDQf08A_Footballers_Starts_of_the_Week_Week_13_Games_BIG_TARP_Fantasy_Football_2026_Ep_202.txt
@@ -20,7 +20,9 @@ NFL/transcripts/week-13/G7nfdE2WbTE_ActionNetwork_Chiefs_vs_Rams_Picks_Tonight_B
 NFL/transcripts/week-13/H1MyRGoTx_k_Stokastic_Week_13_NFL_DFS_Single_Lineup_Sim_Building_NFL_DFS_Strategy.txt
 NFL/transcripts/week-13/H_ZUL-ol7GM_SGPN_Packers_vs_Saints_Prediction_Picks_Best_Bets_NFL_Week_13.txt
 NFL/transcripts/week-13/Ib0sfqBweHA_ActionNetwork_NFL_Expert_Bettors_Build_A_Same_Game_Parlay_For_Chiefs_vs_Rams_On_Thur.txt
+NFL/transcripts/week-13/LuVgvS_Zczc_FantasyAlarm_Week_13_NFL_DFS_Picks_Props_and_YOUR_Start_Sit_Questions.txt
 NFL/transcripts/week-13/MGXgIATaPfE_PlayerProfiler_Week_13_TOP_Kickers_Defenses_High_Upside_Streamers.txt
+NFL/transcripts/week-13/NJZ153Af5Eo_DFSArmy_Chiefs_vs_Rams_Showdown_Breakdown_Thursday_Night_Football_DraftKings_a.txt
 NFL/transcripts/week-13/NwATF5MC1YY_SGPN_Bills_vs_Patriots_Prediction_Picks_Best_Bets_NFL_Week_13.txt
 NFL/transcripts/week-13/PYd2E9Emsuw_BettingPros_10_BEST_BETS_for_NFL_Week_13_Top_Picks_Predictions_to_Make_NOW_2026.txt
 NFL/transcripts/week-13/PohXrYNfcK8_SGPN_Dolphins_vs_Broncos_Prediction_Picks_Best_Bets_NFL_Week_13.txt
@@ -30,19 +32,26 @@ NFL/transcripts/week-13/SykyI_6BQKE_SGPNPropcast_NFL_Week_13_Thursday_Night_Foot
 NFL/transcripts/week-13/UMwvvWaaXmE_DFSArmy_NFL_DFS_Week_13_Fanduel_BobbyWoww_First_Look.txt
 NFL/transcripts/week-13/U_bT88jRfXQ_TheAudible_Rams_Chiefs_thriller_Jaguars_Bears_shootout_Week_13_preview_The_Audibl.txt
 NFL/transcripts/week-13/Uj8dA4Vu5z0_Footballers_Week_13_Start_Sit_TNF_Preview_Magic_Shoes_Fantasy_Football_2026_Ep_202.txt
+NFL/transcripts/week-13/V4RrKXuBE6g_SGPN_Texans_vs_Steelers_Prediction_Picks_Best_Bets_NFL_Week_13.txt
+NFL/transcripts/week-13/VQTaomfEs1c_SGPNPropcast_NFL_Week_13_Player_Props_12_4_26.txt
 NFL/transcripts/week-13/WPbg5Ccd_gk_BettingPros_Top_NFL_Picks_for_Chiefs_vs_Rams_Best_Bets_Props_for_Thursday_Night_Fo.txt
 NFL/transcripts/week-13/Y_57Z7WzRj4_TheAudible_On_the_Hotseat_Fantasy_Football_Playoff_Warning_Signs_You_Can_t_Ignore.txt
 NFL/transcripts/week-13/ZgCy3FI17ng_TheAudible_Who_are_the_must_add_waiver_wire_players_and_who_should_you_drop_The_A.txt
 NFL/transcripts/week-13/aD30vMtlEvw_PickDawgz_NFL_Picks_Predictions_For_Today_Thursday_12_3_26_FREE_NFL_Best_Bets_an.txt
+NFL/transcripts/week-13/b7DcP8S03CY_ActionNetwork_Our_Anytime_Touchdown_Picks_for_Week_13_of_The_NFL_Season.txt
 NFL/transcripts/week-13/bM7na4iN8Zs_SGPN_Thursday_Night_Football_Week_13_Prop_Bets_Best_Bets_Predictions.txt
+NFL/transcripts/week-13/bl5-X_5Bef4_RotoGrinders_Chiefs_vs_Rams_TNF_Showdown_NFL_DFS_Picks_Strategy.txt
+NFL/transcripts/week-13/f_wv7F0Xztw_ActionNetwork_NFL_Week_13_Best_Bets_Player_Props_SGPs_Longshots_Brandon_s_Playground.txt
 NFL/transcripts/week-13/fffoHy2slCc_DFSArmy_NFL_DFS_Week_13_Strategy_for_DraftKings_2026.txt
 NFL/transcripts/week-13/gILTQMn-q4o_SportsLine_NFL_Week_13_Player_Props_and_Bets_to_Make_Now.txt
+NFL/transcripts/week-13/g_ISKmgGNhA_SGPN_Panthers_vs_Vikings_Prediction_Picks_Best_Bets_NFL_Week_13.txt
 NFL/transcripts/week-13/hmfuFKSIkKw_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_13_Predictions_2026.txt
 NFL/transcripts/week-13/jXGprERP_3I_LandYourBets_My_2_NFL_Player_Prop_Best_Bets_For_Thursday_Night_Football_Week_13_Fre.txt
 NFL/transcripts/week-13/jcExFmRdMS0_SGPN_Chargers_vs_Buccaneers_Prediction_Picks_Best_Bets_NFL_Week_13.txt
 NFL/transcripts/week-13/kFA5QnVvKNo_SportsLine_NFL_Picks_Bets_for_Every_Week_13_Game.txt
 NFL/transcripts/week-13/lqYOFzm6Mvs_PickDawgz_KANSAS_CITY_CHIEFS_VS_LOS_ANGLES_RAMS_FREE_NFL_PICK_PREDICTION_The_Yan.txt
 NFL/transcripts/week-13/lv1tusMyX0k_FantasyAlarm_Week_13_Waiver_Wire_Adds_For_Fantasy_Football.txt
+NFL/transcripts/week-13/nBGuXlGPxqk_ActionNetwork_FULL_NFL_WEEK_13_Betting_Preview_Picks_The_Favorites_Podcast.txt
 NFL/transcripts/week-13/oL9DXzQyEW0_SGPN_NFL_Week_13_Picks_Best_Bets_Predictions.txt
 NFL/transcripts/week-13/oY9J8e5ayNk_Footballers_Week_13_Waivers_Streamers_Witch_Targets_Fantasy_Football_2026_Ep_2025.txt
 NFL/transcripts/week-13/onELyZvrKS0_FantasyAlarm_Fantasy_Football_Week_13_Trade_Advice_Buy_Low_Sell_High_Lineup_Starts.txt
@@ -52,42 +61,38 @@ NFL/transcripts/week-13/uD-4Dm2NOug_PlayerProfiler_Top_10_Takeaways_heading_into
 NFL/transcripts/week-13/uHx8Wh8KpKM_SGPN_Jaguars_vs_Bears_Prediction_Picks_Best_Bets_NFL_Week_13.txt
 NFL/transcripts/week-13/uaEIoR8Gfgc_ActionNetwork_NFL_Prediction_Markets_Our_Favorite_Trades_Futures_Right_Now.txt
 NFL/transcripts/week-13/v9VLdeQKe3s_PlayerProfiler_The_Fantasy_Playoff_Push_Who_s_Rising_Who_s_Fading_Paul_Spiteri_joins.txt
+NFL/transcripts/week-13/w-OIVrLZtQg_FootballersDFS_Week_13_DFS_Picks_Becoming_a_Yes_Man_Fantasy_Football_DFS_Betting.txt
 
 # this run:
 NONE    channel Footballers: nothing new in the date window (or everything already saved)
-NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-13/w-OIVrLZtQg_FootballersDFS_Week_13_DFS_Picks_Becoming_a_Yes_Man_Fantasy_Football_DFS_Betting.txt  (14,483 words)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-13/bl5-X_5Bef4_RotoGrinders_Chiefs_vs_Rams_TNF_Showdown_NFL_DFS_Picks_Strategy.txt  (6,969 words)
 UPCOMING RotoGrinders K7WmrOD4qyw Cowboys vs. Seahawks MNF Showdown! - NFL DFS Picks & Strateg  (not aired yet - scheduled for 12/07/26 7:30PM)
 UPCOMING RotoGrinders uWLbwoGKJEI Texans vs. Steelers SNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/06/26 7:30PM)
-NOCAPS  RotoGrinders bl5-X_5Bef4 Chiefs vs.Rams TNF Showdown! - NFL DFS Picks & Strategy  (no captions; Groq: still live - audio not final yet)
-NEW     NFL/transcripts/week-13/Q1nXdLdsnJ8_ShipItNation_Chiefs_vs_Rams_NFL_DFS_Showdown_TNF_Week_13_Showdown_Shippers_Picks_Pl.txt  (7,912 words)
-NEW     NFL/transcripts/week-13/NwATF5MC1YY_SGPN_Bills_vs_Patriots_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,131 words)
-NEW     NFL/transcripts/week-13/6Sl8I2awGMQ_SGPN_Eagles_vs_Cardinals_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,103 words)
-NEW     NFL/transcripts/week-13/PohXrYNfcK8_SGPN_Dolphins_vs_Broncos_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,219 words)
-NEW     NFL/transcripts/week-13/9pS5AbmHgwU_SGPN_Commanders_vs_Titans_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,042 words)
-NEW     NFL/transcripts/week-13/CIdAp-sB-xc_SGPN_Bengals_vs_Browns_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,045 words)
-NEW     NFL/transcripts/week-13/6VLVPcuaIps_SGPN_Lions_vs_Falcons_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,447 words)
-NEW     NFL/transcripts/week-13/H_ZUL-ol7GM_SGPN_Packers_vs_Saints_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,169 words)
-NEW     NFL/transcripts/week-13/oL9DXzQyEW0_SGPN_NFL_Week_13_Picks_Best_Bets_Predictions.txt  (25,391 words)
-NOCAPS  SGPN AmQMPiCAo8o NFL Picks Week 13 w/ @DougStanhope @brendonwalsh @SeanTGreen  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  SGPN X8YCOrGsdOI NFL Week 13 Prop Bets, Best Bets & Predictions  (no captions; Groq: still live - audio not final yet)
-UPCOMING SGPNPropcast VQTaomfEs1c NFL Week 13 Player Props - 12/4/26  (not aired yet - scheduled for 12/04/26 10:05PM)
-NOCAPS  ActionNetwork b7DcP8S03CY Our Anytime Touchdown Picks for Week 13 of The NFL Season!  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 0.9h ago))
-NOCAPS  ActionNetwork nBGuXlGPxqk FULL NFL WEEK 13 Betting Preview & Picks | The Favorites Pod  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  DFSArmy NJZ153Af5Eo Chiefs vs. Rams Showdown Breakdown | Thursday Night Football  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 2.2h ago))
+NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-13/V4RrKXuBE6g_SGPN_Texans_vs_Steelers_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,628 words)
+NEW     NFL/transcripts/week-13/g_ISKmgGNhA_SGPN_Panthers_vs_Vikings_Prediction_Picks_Best_Bets_NFL_Week_13.txt  (1,534 words)
+NOCAPS  SGPN AmQMPiCAo8o NFL Picks Week 13 | Get To The Points  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  SGPN X8YCOrGsdOI NFL Week 13 Prop Bets, Best Bets & Predictions  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-13/VQTaomfEs1c_SGPNPropcast_NFL_Week_13_Player_Props_12_4_26.txt  (3,423 words)
+NEW     NFL/transcripts/week-13/f_wv7F0Xztw_ActionNetwork_NFL_Week_13_Best_Bets_Player_Props_SGPs_Longshots_Brandon_s_Playground.txt  (11,760 words)
+NEW     NFL/transcripts/week-13/nBGuXlGPxqk_ActionNetwork_FULL_NFL_WEEK_13_Betting_Preview_Picks_The_Favorites_Podcast.txt  (12,843 words)
+NEW     NFL/transcripts/week-13/b7DcP8S03CY_ActionNetwork_Our_Anytime_Touchdown_Picks_for_Week_13_of_The_NFL_Season.txt  (8,763 words)
+NEW     NFL/transcripts/week-13/NJZ153Af5Eo_DFSArmy_Chiefs_vs_Rams_Showdown_Breakdown_Thursday_Night_Football_DraftKings_a.txt  (7,716 words)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel TheAudible: nothing new in the date window (or everything already saved)
-NOCAPS  PlayerProfiler CE2dPPPrPo0 Week 13 Fantasy Football Rankings & Tiers (2026) | QB, RB, W  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 1.3h ago))
-NEW     NFL/transcripts/week-13/RZgt9l13LVg_Stokastic_Chiefs_Rams_Showdown_Strategy_TNF_Week_13_DFS_Picks_NFL_DFS_Strategy.txt  (11,847 words)
+UPCOMING TheAudible tvWUKfL4QhQ Week 13 Ask Me Anything Livestream with Bob Harris  (not aired yet - scheduled for 12/05/26 12:00PM)
+NOCAPS  TheAudible -SOxP7YafF8 Join Matt Waldman and Jeff Bell for Week 13 Thursday Night A  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  PlayerProfiler CE2dPPPrPo0 Week 13 Fantasy Football Rankings & Tiers (2026) | QB, RB, W  (no captions; Groq: live stream still processing - audio not final yet)
 SKIPPED Stokastic jkw5poK602k NFL DFS Showdown Live Before Lock | Chiefs-Rams TNF Week 13   (age-restricted on YouTube - needs a signed-in cookie file to pull; no VPN rotation)
-NEW     NFL/transcripts/week-13/PYd2E9Emsuw_BettingPros_10_BEST_BETS_for_NFL_Week_13_Top_Picks_Predictions_to_Make_NOW_2026.txt  (9,016 words)
+NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 UPCOMING SportsLine JJnRCGoIF9U NFL Picks + College Football Bets + NBA Picks | Early Edge  (not aired yet - scheduled for 12/04/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm kubrj3hU69Y Chiefs vs Rams Fantasy Football Start/Sit Advice (NFL Week 1  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 3.2h ago))
-NOCAPS  FantasyAlarm LuVgvS_Zczc Week 13 NFL DFS Picks, Props, and YOUR Start/Sit Questions!  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-13/LuVgvS_Zczc_FantasyAlarm_Week_13_NFL_DFS_Picks_Props_and_YOUR_Start_Sit_Questions.txt  (10,094 words)
+NOCAPS  FantasyAlarm kubrj3hU69Y Chiefs vs Rams Fantasy Football Start/Sit Advice (NFL Week 1  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
