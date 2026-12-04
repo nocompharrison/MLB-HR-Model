@@ -1,66 +1,49 @@
-# CFB transcripts | week 13 | updated 2026-11-28 08:33 ET
+# CFB transcripts | week 14 | updated 2026-12-03 20:04 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 36 files in CFB/transcripts/week-13:
-CFB/transcripts/week-13/-OIN1fOrSIg_HitTheBooks_CFB_Week_13_Full_Breakdown_Best_Bets_Presented_By_FanDuel.txt
-CFB/transcripts/week-13/-a8VpyHVlEA_TCE_Week_13_Preview_Picks_Rivalry_Week_in_CFB.txt
-CFB/transcripts/week-13/0OQP5_iT5gw_Cover3_WEEK_13_LOCKS_Best_Bets_Against_The_Spread_Picks_Moneyline_Sprinkles_M.txt
-CFB/transcripts/week-13/0bh2K6nECcc_PickDawgz_WEST_VIRGINIA_VS_UTAH_11_27_26_NCAAF_FREE_VALUE_PLAY_OF_THE_DAY_PICKS.txt
-CFB/transcripts/week-13/3lmcxNGlvyo_PickDawgz_NCAAF_Picks_and_Predictions_11_28_26_The_Lowdown_With_Jeremy_Conn.txt
-CFB/transcripts/week-13/4KOcFnKuUqw_PickDawgz_College_Football_Picks_Predictions_For_Today_Saturday_11_28_26_FREE_Co.txt
-CFB/transcripts/week-13/4f4jDn-Tw1o_SportsLine_College_Football_Picks_and_Bets_Week_13.txt
-CFB/transcripts/week-13/6E8fO9vqWzQ_BettingPros_4_BEST_BETS_for_Saturday_College_Football_Week_13_Picks_Predictions.txt
-CFB/transcripts/week-13/9ALdQCuMrGQ_PickDawgz_College_Football_Picks_Predictions_For_Today_Friday_11_27_26_FREE_Coll.txt
-CFB/transcripts/week-13/A3j6t3VIzbs_WagerTalk_College_Football_Week_13_Picks_Top_25_Rivalry_Week_Best_Bets_Steve_Mer.txt
-CFB/transcripts/week-13/F62Bh7HJcUI_PickDawgz_College_Football_Picks_For_Today_Friday_11_27_26_Best_Friday_CFB_Bets.txt
-CFB/transcripts/week-13/FXy8q8ll3XE_WagerTalk_College_Football_Week_13_BEST_Bets_Buffalo_vs_Akron_Toledo_vs_Ohio.txt
-CFB/transcripts/week-13/Hta9Y2-6OWk_PickDawgz_TCU_vs_Texas_Tech_Picks_Predictions_College_Football_Week_13_Picks_Bes.txt
-CFB/transcripts/week-13/JmsH010Vzhs_WagerTalk_CFB_Week_13_Predictions_Betting_Tips_Tennessee_vs_Vanderbilt_BEST_Bets.txt
-CFB/transcripts/week-13/L2txall9wdA_Cover3_College_Football_Week_13_Upset_Picks.txt
-CFB/transcripts/week-13/MGgu2rhVjqU_BBOC_Central_Michigan_vs_Ball_State_Week_13_CFB_BETTING_PICKS.txt
-CFB/transcripts/week-13/MXMBi0WE0SE_BBOC_UMASS_vs_Bowling_Green_Week_13_CFB_BETTING_PICKS.txt
-CFB/transcripts/week-13/O_JZkkRQE1k_TCE_FCS_Playoffs_Round_1_Preview_Picks_for_every_game.txt
-CFB/transcripts/week-13/SuRajuQJWE4_SportsLine_Broncos_vs_Steelers_Picks_Black_Friday_NFL_Bets_College_Football_Picks.txt
-CFB/transcripts/week-13/TY6jwLA1ek0_Cover3_Week_13_Preview_Predictions_USC_vs_UCLA.txt
-CFB/transcripts/week-13/TmWcBF9icoE_Cover3_Week_13_Preview_Predictions_Nebraska_vs_Iowa.txt
-CFB/transcripts/week-13/XvHBMNKUDVA_PickDawgz_SOUTH_CAROLINA_VS_CLEMSON_11_28_26_NCAAF_FREE_VALUE_PLAY_OF_THE_DAY_PI.txt
-CFB/transcripts/week-13/ZhJrDhAI0Ys_PickDawgz_CFB_Picks_for_Today_11_28_26_Saturday_Best_CFB_Bets_are_ON_DECK.txt
-CFB/transcripts/week-13/Zr9ZEX0sFM4_SportsLine_College_Football_PICKS_and_BETS_for_Friday.txt
-CFB/transcripts/week-13/_c4JPu8Qyd0_PickDawgz_CFB_Picks_and_Predictions_for_Today_11_28_2026_Dawg_of_the_Day.txt
-CFB/transcripts/week-13/_gaJkKXoC9k_SportsLine_College_Football_PICKS_for_Tuesday.txt
-CFB/transcripts/week-13/aMAb5zzfUWg_Cover3_Who_Wins_The_Iron_Bowl_Auburn_vs_Alabama_Preview.txt
-CFB/transcripts/week-13/ax05YHpitbc_Cover3_Week_13_Preview_Predictions_Michigan_vs_Ohio_State.txt
-CFB/transcripts/week-13/dD8jHLqzwJI_WagerTalk_Nevada_vs_UNLV_Prediction_and_BEST_Bets_Battle_For_Fremont_Cannon_CFB.txt
-CFB/transcripts/week-13/dLI_vK28TLE_SportsLine_College_Football_BEST_BETS_for_12PM_ET_Games.txt
-CFB/transcripts/week-13/eaw3dbyToIc_WagerTalk_College_Football_Week_13_Picks_5004_UNDERDOG_PARLAY_KellyInVegas.txt
-CFB/transcripts/week-13/ge5g6s2XMBU_BBOC_College_Football_Week_13_Best_Bets_Game_Previews_Expert_Analysis_More.txt
-CFB/transcripts/week-13/jYneVGNmQW4_BBOC_College_Football_Week_13_Best_Bets_Picks_Group_of_6_Betting_Preview.txt
-CFB/transcripts/week-13/q1pdpzqZS-I_PickDawgz_LOUISVILLE_CARDINALS_VS_KENTUCKY_WILDCATS_FREE_NCAAF_PICK_PREDICTION_T.txt
-CFB/transcripts/week-13/tjzvdBx5Ux8_CallingOurShot_College_Football_Week_13_Best_Picks_and_Predictions.txt
-CFB/transcripts/week-13/x-wavot8y04_VSiN_College_Football_Week_13_Expert_Picks_Best_Bets_COMPILATION.txt
+# 15 files in CFB/transcripts/week-14:
+CFB/transcripts/week-14/1tKTsKTtddE_Cover3_ACC_Championship_Preview_Predictions_Wake_Forest_vs_Miami.txt
+CFB/transcripts/week-14/CuXAQeGtWJc_WagerTalk_CFB_Conference_Championship_Best_Bets_SEC_SWAC_Picks_and_Predictions_D.txt
+CFB/transcripts/week-14/GwgruPFgGh4_TCE_FCS_Conference_Championships_Playoff_Preview_Picks.txt
+CFB/transcripts/week-14/Onz-huHpjFc_Cover3_CONFERENCE_CHAMPIONSHIP_LOCKS_Best_Bets_Against_The_Spread_Picks_Money.txt
+CFB/transcripts/week-14/Pmj-JAJkHj8_BBOC_Toledo_vs_Buffalo_2026_MAC_Championship_BETTING_PICKS.txt
+CFB/transcripts/week-14/UhhxfAbUoaU_BBOC_2026_College_Football_Conference_Championships_Best_Bets_Game_Previews.txt
+CFB/transcripts/week-14/Y8FANAFLjGs_BBOC_North_Dakota_State_vs_New_Mexico_2026_Mountain_West_Championship_BETTI.txt
+CFB/transcripts/week-14/ZLwxQ863wJ0_HitTheBooks_CFB_Conference_Championship_Week_Best_Bets_Presented_By_FanDuel.txt
+CFB/transcripts/week-14/Zh0x2LDpCJw_Cover3_Big_12_Championship_Preview_Predictions_Texas_Tech_vs_Utah.txt
+CFB/transcripts/week-14/j7iZEsQtYTM_BBOC_Louisiana_Tech_vs_Georgia_Southern_2026_Sun_Belt_Championship_BETTING.txt
+CFB/transcripts/week-14/mfi1Gcr0CTE_SportsLine_College_Football_Picks_and_Bets_Conference_Championships.txt
+CFB/transcripts/week-14/oH11I6g2zSI_WagerTalk_Chiefs_vs_Rams_Texas_Tech_vs_Utah_BEST_Bets_Thursday_Night_Football_CF.txt
+CFB/transcripts/week-14/pGXkD4R3OAo_BBOC_Jacksonville_State_vs_Liberty_2026_Conference_USA_Championship_BETTING.txt
+CFB/transcripts/week-14/r32xWrmZYFI_BBOC_College_Football_Conference_Championships_Best_Bets_Picks_Group_of_6_B.txt
+CFB/transcripts/week-14/tOmf3DH-Biw_VSiN_College_Football_Conference_Championships_Expert_Picks_Best_Bets_COMPI.txt
 
 # this run:
-NONE    channel Cover3: nothing new in the date window (or everything already saved)
-NONE    channel BBOC: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-13/-OIN1fOrSIg_HitTheBooks_CFB_Week_13_Full_Breakdown_Best_Bets_Presented_By_FanDuel.txt  (10,285 words)
-NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel TCE: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
+NEW     CFB/transcripts/week-14/Onz-huHpjFc_Cover3_CONFERENCE_CHAMPIONSHIP_LOCKS_Best_Bets_Against_The_Spread_Picks_Money.txt  (11,533 words)
+NEW     CFB/transcripts/week-14/Zh0x2LDpCJw_Cover3_Big_12_Championship_Preview_Predictions_Texas_Tech_vs_Utah.txt  (2,514 words)
+NEW     CFB/transcripts/week-14/1tKTsKTtddE_Cover3_ACC_Championship_Preview_Predictions_Wake_Forest_vs_Miami.txt  (2,189 words)
+NEW     CFB/transcripts/week-14/UhhxfAbUoaU_BBOC_2026_College_Football_Conference_Championships_Best_Bets_Game_Previews.txt  (16,843 words)
+NEW     CFB/transcripts/week-14/Y8FANAFLjGs_BBOC_North_Dakota_State_vs_New_Mexico_2026_Mountain_West_Championship_BETTI.txt  (762 words)
+NEW     CFB/transcripts/week-14/j7iZEsQtYTM_BBOC_Louisiana_Tech_vs_Georgia_Southern_2026_Sun_Belt_Championship_BETTING.txt  (1,511 words)
+NEW     CFB/transcripts/week-14/pGXkD4R3OAo_BBOC_Jacksonville_State_vs_Liberty_2026_Conference_USA_Championship_BETTING.txt  (817 words)
+NEW     CFB/transcripts/week-14/Pmj-JAJkHj8_BBOC_Toledo_vs_Buffalo_2026_MAC_Championship_BETTING_PICKS.txt  (1,042 words)
+NEW     CFB/transcripts/week-14/r32xWrmZYFI_BBOC_College_Football_Conference_Championships_Best_Bets_Picks_Group_of_6_B.txt  (10,075 words)
+NEW     CFB/transcripts/week-14/ZLwxQ863wJ0_HitTheBooks_CFB_Conference_Championship_Week_Best_Bets_Presented_By_FanDuel.txt  (10,792 words)
+NEW     CFB/transcripts/week-14/tOmf3DH-Biw_VSiN_College_Football_Conference_Championships_Expert_Picks_Best_Bets_COMPI.txt  (2,288 words)
+NOCAPS  TCE t08ITxyKKqE FCS Playoffs Round 2 Preview & Picks  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 3.8h ago))
+NEW     CFB/transcripts/week-14/GwgruPFgGh4_TCE_FCS_Conference_Championships_Playoff_Preview_Picks.txt  (26,194 words)
+NEW     CFB/transcripts/week-14/CuXAQeGtWJc_WagerTalk_CFB_Conference_Championship_Best_Bets_SEC_SWAC_Picks_and_Predictions_D.txt  (1,174 words)
+NEW     CFB/transcripts/week-14/oH11I6g2zSI_WagerTalk_Chiefs_vs_Rams_Texas_Tech_vs_Utah_BEST_Bets_Thursday_Night_Football_CF.txt  (1,774 words)
 NONE    channel SplitZoneDuo: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-13/6E8fO9vqWzQ_BettingPros_4_BEST_BETS_for_Saturday_College_Football_Week_13_Picks_Predictions.txt  (2,375 words)
+NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-13/dLI_vK28TLE_SportsLine_College_Football_BEST_BETS_for_12PM_ET_Games.txt  (1,674 words)
-NEW     CFB/transcripts/week-13/SuRajuQJWE4_SportsLine_Broncos_vs_Steelers_Picks_Black_Friday_NFL_Bets_College_Football_Picks.txt  (8,977 words)
+NEW     CFB/transcripts/week-14/mfi1Gcr0CTE_SportsLine_College_Football_Picks_and_Bets_Conference_Championships.txt  (9,138 words)
+UPCOMING SportsLine JJnRCGoIF9U NFL Picks + College Football Bets + NBA Picks | Early Edge  (not aired yet - scheduled for 12/04/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-13/q1pdpzqZS-I_PickDawgz_LOUISVILLE_CARDINALS_VS_KENTUCKY_WILDCATS_FREE_NCAAF_PICK_PREDICTION_T.txt  (389 words)
-NEW     CFB/transcripts/week-13/4KOcFnKuUqw_PickDawgz_College_Football_Picks_Predictions_For_Today_Saturday_11_28_26_FREE_Co.txt  (2,200 words)
-NEW     CFB/transcripts/week-13/XvHBMNKUDVA_PickDawgz_SOUTH_CAROLINA_VS_CLEMSON_11_28_26_NCAAF_FREE_VALUE_PLAY_OF_THE_DAY_PI.txt  (236 words)
-NEW     CFB/transcripts/week-13/ZhJrDhAI0Ys_PickDawgz_CFB_Picks_for_Today_11_28_26_Saturday_Best_CFB_Bets_are_ON_DECK.txt  (6,865 words)
-NEW     CFB/transcripts/week-13/3lmcxNGlvyo_PickDawgz_NCAAF_Picks_and_Predictions_11_28_26_The_Lowdown_With_Jeremy_Conn.txt  (2,934 words)
-NEW     CFB/transcripts/week-13/_c4JPu8Qyd0_PickDawgz_CFB_Picks_and_Predictions_for_Today_11_28_2026_Dawg_of_the_Day.txt  (762 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-13/tjzvdBx5Ux8_CallingOurShot_College_Football_Week_13_Best_Picks_and_Predictions.txt  (4,879 words)
+NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
