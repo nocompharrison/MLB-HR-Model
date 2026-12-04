@@ -1,24 +1,24 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4 | fetched: 2026-12-04 16:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4 | fetched: 2026-12-04 18:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
-# NBA Cup Player Props for Sixers vs Hawks, Spurs vs Mavericks on Friday, December 4
+# NBA Player Prop Picks for Hawks vs Sixers, Mavericks vs Spurs (Friday, Dec. 4)
 ![Author Profile](https://images.actionnetwork.com/blog/2018/09/mattmoore-1-Matt-Moore-2-1-100x100.png)
 [Matt Moore](https://www.actionnetwork.com/article/author/matt-moore)
 Senior NBA Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 04, 2026, 11:17 AM EST
+Dec 04, 2026, 04:44 PM EST
 1 more Author
 Updated:
-Dec 04, 2026, 11:17 AM EST
+Dec 04, 2026, 04:44 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Aaron Wiggins, Max Christie
 We have an excellent slate on tap in the NBA Cup playoffs today, and the prop market is full of value waiting to be exploited.
 Our Action Network staff has combed through the matchups, rotations, and defensive schemes to find the best angles on the board.
 Continue below for our **NBA player props** for Friday, December 4.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com) and download the [Action Network app](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for more NBA picks and analysis!_
-## NBA Cup Player Props for Friday, December 4  
+## NBA Player Prop Picks for Friday, December 4  
 | Time (ET)  | Player Prop  |  
 | --- | --- |  
 | 7 p.m.  | [![Atlanta Hawks Logo](https://static.sprtactn.co/teamlogos/nba/100/atl.png)Aaron Wiggins](https://www.actionnetwork.com/nba/nba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4#1)  |  
@@ -26,7 +26,7 @@ _If you want more Action Network content, be sure to[add us as a preferred sourc
 | 9:30 p.m.  | [![Dallas Mavericks Logo](https://static.sprtactn.co/teamlogos/nba/100/dal.png)Max Christie](https://www.actionnetwork.com/nba/nba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4#3)  |  
 | _Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our[NBA Odds page](https://www.actionnetwork.com/nba/odds), which automatically surfaces the best lines for every game._ |  
 * * *
-## 76ers vs Hawks Player Prop Pick
+## 76ers vs Hawks Player Prop Prediction
 [![Philadelphia 76ers Logo](https://images.actionnetwork.com/blog/2023/07/philadelphia-76ers-logo-updated-2023.png)](https://www.actionnetwork.com/nba/odds/philadelphia-76ers)
 Friday, Dec. 4
 7 p.m. ET
@@ -82,7 +82,7 @@ Josh Hart MORE assists than Stephon Castle
 +208 (1.1u)
 Copy Bet
 See All
-## 76ers vs Hawks Player Prop Prediction
+## 76ers vs Hawks Player Prop Bet
 [![Philadelphia 76ers Logo](https://images.actionnetwork.com/blog/2023/07/philadelphia-76ers-logo-updated-2023.png)](https://www.actionnetwork.com/nba/odds/philadelphia-76ers)
 Friday, Dec. 4
 7 p.m. ET
@@ -98,7 +98,7 @@ Dominick Barlow has been playing a lot more aggressively at the rim lately, and 
 Barlow's scoring line is sitting very low. I’m happy to take a shot on him breaking double digits here.
 #### **Pick:[Dominick Barlow Over 9.5 Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3290364906&context=playbook-slack-quickslip&sport=basketball) (-104) **
 * * *
-## Spurs vs Mavericks Player Prop Bet
+## Spurs vs Mavericks Player Prop Pick
 [![San Antonio Spurs Logo](https://static.sprtactn.co/teamlogos/nba/100/sas.png)](https://www.actionnetwork.com/nba/odds/san-antonio-spurs)
 Friday, Dec. 4
 9:30 p.m. ET
@@ -118,7 +118,7 @@ I wouldn’t be surprised at all if this drops to 5.5 by the time it settles, an
 #### **Pick:[Max Christie Under 6.5 Points](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3290790041&context=playbook-slack-quickslip&sport=basketball) (-127)**
 _**If you want more picks for this game, read our full[Spurs vs Mavericks betting preview](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-dallas-mavericks-prediction-pick-nba-cup-odds-friday-december-4)!**_
 * * *
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)[](https://twitter.com/intent/tweet?text=NBA%20Cup%20Player%20Props%20for%20Sixers%20vs%20Hawks%2C%20Spurs%20vs%20Mavericks%20on%20Friday%2C%20December%204&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)[](https://twitter.com/intent/tweet?text=NBA%20Player%20Prop%20Picks%20for%20Hawks%20vs%20Sixers%2C%20Mavericks%20vs%20Spurs%20\(Friday%2C%20Dec.%204\)&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)
 ![Author Profile](https://images.actionnetwork.com/blog/2018/09/mattmoore-1-Matt-Moore-2-1-100x100.png)
 About the Author
 Matt Moore has been covering the NBA since 2007, working for AOL FanHouse, NBC Sports and CBS Sports before joining Action Network at its inception.
@@ -132,55 +132,55 @@ Jim Turvey writes about the WNBA, NBA and MLB for The Action Network. He joined 
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-NBA Cup Player Props for Friday, December 4
-Right Arrow
-76ers vs Hawks Player Prop Pick
-Right Arrow
-Aaron Wiggins Over 10.5 Points (-118)
+NBA Player Prop Picks for Friday, December 4
 Right Arrow
 76ers vs Hawks Player Prop Prediction
 Right Arrow
+Aaron Wiggins Over 10.5 Points (-118)
+Right Arrow
+76ers vs Hawks Player Prop Bet
+Right Arrow
 Dominick Barlow Over 9.5 Points (-104)
 Right Arrow
-Spurs vs Mavericks Player Prop Bet
+Spurs vs Mavericks Player Prop Pick
 Right Arrow
 Max Christie Under 6.5 Points (-127)
 ### Top Stories
-[![NBA Cup Quarterfinals Best Bets for Hawks vs 76ers, Mavericks vs Spurs on Friday, December 4](https://images.actionnetwork.com/blog/2026/12/NBABestBets124262.jpg)](https://www.actionnetwork.com/nba/nba-cup-quarterfinals-best-bets-for-hawks-vs-76ers-mavericks-vs-spurs-on-friday-december-4)
+[![NBA Best Bets for 76ers vs Hawks, Spurs vs Mavericks \(Friday, Dec. 4\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets124262.jpg)](https://www.actionnetwork.com/nba/nba-cup-quarterfinals-best-bets-for-hawks-vs-76ers-mavericks-vs-spurs-on-friday-december-4)
 NBA
-[NBA Cup Quarterfinals Best Bets for Hawks vs 76ers, Mavericks vs Spurs on Friday, December 4](https://www.actionnetwork.com/nba/nba-cup-quarterfinals-best-bets-for-hawks-vs-76ers-mavericks-vs-spurs-on-friday-december-4)
+[NBA Best Bets for 76ers vs Hawks, Spurs vs Mavericks (Friday, Dec. 4)](https://www.actionnetwork.com/nba/nba-cup-quarterfinals-best-bets-for-hawks-vs-76ers-mavericks-vs-spurs-on-friday-december-4)
 Action Network Staff
-5 hours ago
-[![NBA Cup Parlay Predictions for 76ers vs Hawks, Spurs vs Mavericks on Friday, December 4](https://images.actionnetwork.com/blog/2026/12/NBA-SGP-Playbook-12.4.26.jpg)](https://www.actionnetwork.com/nba/nba-cup-parlay-predictions-for-76ers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)
+1 hour ago
+[![NBA Parlay Picks for Hawks vs Sixers, Mavericks vs Spurs \(Friday, Dec. 4\)](https://images.actionnetwork.com/blog/2026/12/NBA-SGP-Playbook-12.4.26.jpg)](https://www.actionnetwork.com/nba/nba-cup-parlay-predictions-for-76ers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)
 NBA
-[NBA Cup Parlay Predictions for 76ers vs Hawks, Spurs vs Mavericks on Friday, December 4](https://www.actionnetwork.com/nba/nba-cup-parlay-predictions-for-76ers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)
+[NBA Parlay Picks for Hawks vs Sixers, Mavericks vs Spurs (Friday, Dec. 4)](https://www.actionnetwork.com/nba/nba-cup-parlay-predictions-for-76ers-vs-hawks-spurs-vs-mavericks-on-friday-december-4)
 Alex Hinton
-4 hours ago
-[![76ers vs Hawks Prediction, Pick, NBA Cup Quarterfinals Odds for Friday, December 4](https://images.actionnetwork.com/blog/2026/12/76ersHawks124.jpg)](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-atlanta-hawks-prediction-pick-nba-cup-odds-friday-december-4)
+13 mins ago
+[![76ers vs Hawks Predictions, Odds NBA Cup Quarterfinals Picks: Philly’s Success Is Sustainable](https://images.actionnetwork.com/blog/2026/12/76ersHawks124.jpg)](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-atlanta-hawks-prediction-pick-nba-cup-odds-friday-december-4)
 NBA
-[76ers vs Hawks Prediction, Pick, NBA Cup Quarterfinals Odds for Friday, December 4](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-atlanta-hawks-prediction-pick-nba-cup-odds-friday-december-4)
+[76ers vs Hawks Predictions, Odds NBA Cup Quarterfinals Picks: Philly’s Success Is Sustainable](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-atlanta-hawks-prediction-pick-nba-cup-odds-friday-december-4)
 Matt Moore
-7 hours ago
+2 hours ago
 [![NBA Prop Ladders, Escalator Picks for Friday, December 4](https://images.actionnetwork.com/blog/2026/12/NBACupLadder-1242026.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-friday-december-4)
 NBA
 [NBA Prop Ladders, Escalator Picks for Friday, December 4](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-friday-december-4)
 Ameer Tyree
-3 hours ago
+5 hours ago
 [![Spurs vs Mavericks Prediction, Pick, NBA Cup Quarterfinals Odds for Friday, December 4](https://images.actionnetwork.com/blog/2026/12/SpursMavs124.jpg)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-dallas-mavericks-prediction-pick-nba-cup-odds-friday-december-4)
 NBA
 [Spurs vs Mavericks Prediction, Pick, NBA Cup Quarterfinals Odds for Friday, December 4](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-dallas-mavericks-prediction-pick-nba-cup-odds-friday-december-4)
 Joe Dellera
-6 hours ago
+8 hours ago
 [![NBA Prop Bet for Daniel Gafford in Mavericks vs Spurs on Friday, December 4](https://images.actionnetwork.com/blog/2026/12/PropBomb124.jpg)](https://www.actionnetwork.com/nba/nba-prop-bet-for-daniel-gafford-in-mavericks-vs-spurs-on-friday-december-4)
 NBA
 [NBA Prop Bet for Daniel Gafford in Mavericks vs Spurs on Friday, December 4](https://www.actionnetwork.com/nba/nba-prop-bet-for-daniel-gafford-in-mavericks-vs-spurs-on-friday-december-4)
 Prop Bomb
-4 hours ago
+6 hours ago
 [![NBA Moneyline Parlay Picks: +611 Prediction for Friday, December 4](https://images.actionnetwork.com/blog/2026/12/NBA-Moneyline-Parlay-12_03.jpg)](https://www.actionnetwork.com/nba/nba-moneyline-parlay-picks-611-prediction-for-friday-december-4)
 NBA
 [NBA Moneyline Parlay Picks: +611 Prediction for Friday, December 4](https://www.actionnetwork.com/nba/nba-moneyline-parlay-picks-611-prediction-for-friday-december-4)
 Ryan Minion
-6 hours ago
+8 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -203,5 +203,5 @@ Jim Turvey
 Oct 19, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f56737e6-a24c-4a3d-999f-4bf2162e3895&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=835f9ee2-1978-4b98-a92e-bcf44e4ab7fa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=170&tw_session_id=1796418185782-383266034&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f56737e6-a24c-4a3d-999f-4bf2162e3895&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=835f9ee2-1978-4b98-a92e-bcf44e4ab7fa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=170&tw_session_id=1796418185782-383266034&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4b0ec1f3-0acf-4274-bcf7-2f7832c9004a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=835f9ee2-1978-4b98-a92e-bcf44e4ab7fa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4&tw_engaged_ms=7423&tw_iframe_status=0&tw_pid_src=2&tw_session_count=170&tw_session_id=1796418185782-383266034&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4b0ec1f3-0acf-4274-bcf7-2f7832c9004a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=835f9ee2-1978-4b98-a92e-bcf44e4ab7fa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4&tw_engaged_ms=7423&tw_iframe_status=0&tw_pid_src=2&tw_session_count=170&tw_session_id=1796418185782-383266034&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6ddff193-7f83-42d0-8b3a-d1fdf3aea622&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a84f20e7-5c64-49f7-8d55-e880cc6dbd67&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=172&tw_session_id=1796425388754-754092594&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6ddff193-7f83-42d0-8b3a-d1fdf3aea622&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a84f20e7-5c64-49f7-8d55-e880cc6dbd67&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=172&tw_session_id=1796425388754-754092594&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=49031c09-055b-4c5f-bbd2-596eeb418e12&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a84f20e7-5c64-49f7-8d55-e880cc6dbd67&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4&tw_engaged_ms=7465&tw_iframe_status=0&tw_pid_src=2&tw_session_count=172&tw_session_id=1796425388754-754092594&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=49031c09-055b-4c5f-bbd2-596eeb418e12&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a84f20e7-5c64-49f7-8d55-e880cc6dbd67&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-for-sixers-vs-hawks-spurs-vs-mavericks-on-friday-december-4&tw_engaged_ms=7465&tw_iframe_status=0&tw_pid_src=2&tw_session_count=172&tw_session_id=1796425388754-754092594&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

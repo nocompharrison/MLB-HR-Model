@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-04 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-04 18:05 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,29 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Ebuka Okorie](https://www.rotowire.com/basketball/player/ebuka-okorie-6990)[Questionable for Saturday](https://www.rotowire.com/basketball/headlines/ebuka-okorie-injury-questionable-for-saturday-542379)
+**G** Detroit Pistons
+Oblique
+December 4, 2026
+Okorie (oblique) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_05_15PM.pdf) for Saturday's game versus Boston.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Cade Cunningham](https://www.rotowire.com/basketball/player/cade-cunningham-5336)[Ruled out for Saturday](https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-ruled-out-for-saturday-542378)
+**G** Detroit Pistons
+Knee
+December 4, 2026
+Cunningham (knee) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_05_15PM.pdf) Saturday against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Isaiah Crawford](https://www.rotowire.com/basketball/player/isaiah-crawford-6313)[Ready to return](https://www.rotowire.com/basketball/headlines/isaiah-crawford-news-ready-to-return-542377)
+**F** Houston Rockets
+December 4, 2026
+Crawford (knee) is available for Sunday's game against Phoenix, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2128944538777780262?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
 [Fred VanVleet](https://www.rotowire.com/basketball/player/fred-vanvleet-3935)[Good to go for Sunday](https://www.rotowire.com/basketball/headlines/fred-vanvleet-news-good-to-go-for-sunday-542376)
 **G** Houston Rockets
@@ -168,27 +191,6 @@ Gardner finished with 10 points (4-6 FG, 2-4 3Pt) and one steal in 15 minutes du
 **G** Cleveland Cavaliers
 December 4, 2026
 Harden accumulated 19 points (5-10 FG, 4-7 3Pt, 5-7 FT), five rebounds, nine assists and one steal over 32 minutes during Thursday's 116-104 victory over the Bulls.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Klay Thompson](https://www.rotowire.com/basketball/player/klay-thompson-3197)[Scores 18, makes history Thursday](https://www.rotowire.com/basketball/headlines/klay-thompson-news-scores-18-makes-history-thursday-542343)
-**F** Miami Heat
-December 4, 2026
-Thompson contributed 18 points (5-13 FG, 3-11 3Pt, 5-7 FT), four rebounds and one assist in 29 minutes during Thursday's 125-121 victory over the Wizards.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Davion Mitchell](https://www.rotowire.com/basketball/player/davion-mitchell-5354)[Hands out 12 assists Thursday](https://www.rotowire.com/basketball/headlines/davion-mitchell-news-hands-out-12-assists-thursday-542342)
-**G** Miami Heat
-December 4, 2026
-Mitchell chipped in 16 points (7-9 FG, 2-3 3Pt, 0-1 FT), two rebounds, 12 assists, one block and two steals in 37 minutes during Thursday's 125-121 win over Washington.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Tre Jones](https://www.rotowire.com/basketball/player/tre-jones-5111)[Scores 13 points off bench](https://www.rotowire.com/basketball/headlines/tre-jones-news-scores-13-points-off-bench-542341)
-**G** Chicago Bulls
-December 4, 2026
-Jones totaled 13 points (5-11 FG, 0-4 3Pt, 3-4 FT), four rebounds, one assist and one steal in 19 minutes during Thursday's 116-104 loss to the Cavaliers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

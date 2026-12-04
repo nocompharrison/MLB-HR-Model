@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-04 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-04 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,104 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
+[Jaylen Brown (hamstring) remains out Friday](https://www.fantasypros.com/nba/news/624507/jaylen-brown-hamstring-remains-out-friday.php)  
+
+Fri, Dec 4th 5:31pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jaylen Brown (hamstring) remains out for Friday’s matchup between the Philadelphia 76ers and Atlanta Hawks according to Adam Aaronson. (Source: [Adam Aaronson on Twitter ](https://x.com/sixersadam/status/2128610329232027881?a=842YPcPPl-W2d_EqGao&s=46))
+**_Fantasy Impact:_** Brown will sit for a fifth consecutive contest while counting to work through the nagging hamstring strain, with Anfernee Simons and Kentavious Caldwell-Pope likely to see increased minutes against the Hawks Friday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![LeBron James](https://images.fantasypros.com/images/players/nba/2239/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lebron-james.php)
+F - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/lebron-james.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/lebron-james.php)  
+[» More News](https://www.fantasypros.com/nba/news/lebron-james.php)
+[LeBron James (back) off injury report Friday](https://www.fantasypros.com/nba/news/624506/lebron-james-back-off-injury-report-friday.php)  
+
+Fri, Dec 4th 5:28pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+LeBron James (back) is off of the injury report for Friday’s contest between night’s matchup between the Philadelphia 76ers and Atlanta Hawks according to Adam Aaronson. (Source: [Adam Aaronson on Twitter ](https://x.com/sixersadam/status/2128610329232027881?a=842YPcPPl-W2d_EqGao&s=46))
+**_Fantasy Impact:_** James returns after sitting out Wednesday night for Nick Nurse, boosting a Philadelphia starting five that also has Joel Embiid (foot) returning against the Hawks Friday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Joel Embiid](https://images.fantasypros.com/images/players/nba/2905/headshot/100x100.png)](https://www.fantasypros.com/nba/players/joel-embiid.php)
+C - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/joel-embiid.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/joel-embiid.php)  
+[» More News](https://www.fantasypros.com/nba/news/joel-embiid.php)
+[Joel Embiid (foot) off injury report Friday](https://www.fantasypros.com/nba/news/624485/joel-embiid-foot-off-injury-report-friday.php)  
+
+Fri, Dec 4th 4:42pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Joel Embiid (foot) is off of the injury report for Friday’s contest between the Philadelphia 76ers and Atlanta Hawks according to Adam Aaronson. (Source: [Adam Aaronson on Twitter](https://x.com/sixersadam/status/2128610329232027881?a=-dDts81NnMDAflkEX-4&s=46))
+**_Fantasy Impact:_** Embiid is back in the starting five for head coach Nick Nurse after sitting out Wednesday night due to back soreness, boosting a 76ers lineup looking to advance to the NBA Cup semifinals with a win Friday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tobias Harris](https://images.fantasypros.com/images/players/nba/2252/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tobias-harris.php)
+F - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/tobias-harris.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/tobias-harris.php)  
+[» More News](https://www.fantasypros.com/nba/news/tobias-harris.php)
+[Tobias Harris (calf) participates in shootaround Friday ](https://www.fantasypros.com/nba/news/624449/tobias-harris-calf-participates-shootaround-friday.php)  
+
+Fri, Dec 4th 4:00pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Tobias Harris participated in the Spurs’ shootaround ahead of Friday’s game against the Mavericks. (Source: [San Antonio Express News](https://www.expressnews.com/sports/spurs/article/tobias-harris-spurs-debut-horizon-workout-g-22564915.php))
+**_Fantasy Impact:_** Harris appears to be getting closer to making his season debut. He also participated in a G League practice on Thursday. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Quenton Jackson](https://images.fantasypros.com/images/players/nba/5592/headshot/100x100.png)](https://www.fantasypros.com/nba/players/quenton-jackson.php)
+G - IND
+[» Rankings](https://www.fantasypros.com/nba/players/quenton-jackson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/quenton-jackson.php)  
+[» More News](https://www.fantasypros.com/nba/news/quenton-jackson.php)
+[Quenton Jackson (foot) to miss 10-to-12 weeks](https://www.fantasypros.com/nba/news/624448/quenton-jackson-foot-to-miss-10-to-12-weeks.php)  
+
+Fri, Dec 4th 3:58pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Quenton Jackson has been diagnosed with a Jones fracture and will be sidelined for 10-12 weeks. (Source: [Dustin Dopirak on Twitter](https://x.com/DustinDopirak/status/2128921000276332894))
+**_Fantasy Impact:_** Jackson suffered the injury during Wednesday’s win over the Hawks. Tyrese Haliburton and T.J. McConnell will both see more run when they're on the court. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Caleb Martin](https://images.fantasypros.com/images/players/nba/4776/headshot/100x100.png)](https://www.fantasypros.com/nba/players/caleb-martin.php)
+G - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/caleb-martin.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/caleb-martin.php)  
+[» More News](https://www.fantasypros.com/nba/news/caleb-martin.php)
+[Caleb Martin (ankle) not at shootaround Friday ](https://www.fantasypros.com/nba/news/624447/caleb-martin-ankle-not-shootaround-friday.php)  
+
+Fri, Dec 4th 3:57pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Caleb Martin was not at shootaround ahead of Friday’s game against the Spurs. (Source: [Mike Curtis on Twitter](https://x.com/MikeACurtis2/status/2128900276815864084))
+**_Fantasy Impact:_** Martin remains listed as doubtful and likely to miss a third straight game. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Marcus Sasser](https://images.fantasypros.com/images/players/nba/6002/headshot/100x100.png)](https://www.fantasypros.com/nba/players/marcus-sasser.php)
+G - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/marcus-sasser.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/marcus-sasser.php)  
+[» More News](https://www.fantasypros.com/nba/news/marcus-sasser.php)
+[Marcus Sasser (knee) at shootaround Friday ](https://www.fantasypros.com/nba/news/624446/marcus-sasser-knee-shootaround-friday.php)  
+
+Fri, Dec 4th 3:56pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Marcus Sasser was at the Mavericks’ shootaround ahead of Friday’s game against the Spurs. (Source: [Mike Curtis on Twitter](https://x.com/MikeACurtis2/status/2128900276815864084))
+**_Fantasy Impact:_** Sasser remains listed as doubtful for Friday's game. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Buddy Hield](https://images.fantasypros.com/images/players/nba/3173/headshot/100x100.png)](https://www.fantasypros.com/nba/players/buddy-hield.php)
 G - CHI
 [» Rankings](https://www.fantasypros.com/nba/players/buddy-hield.php)  
@@ -133,34 +231,6 @@ Tobi Lawal is listed as questionable for Friday's game against the Spurs.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Caleb Martin](https://images.fantasypros.com/images/players/nba/4776/headshot/100x100.png)](https://www.fantasypros.com/nba/players/caleb-martin.php)
-G - DAL
-[» Rankings](https://www.fantasypros.com/nba/players/caleb-martin.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/caleb-martin.php)  
-[» More News](https://www.fantasypros.com/nba/news/caleb-martin.php)
-[Caleb Martin (ankle) listed doubtful Friday ](https://www.fantasypros.com/nba/news/624353/caleb-martin-ankle-listed-doubtful-friday.php)  
-
-Thu, Dec 3rd 6:55pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Caleb Martin is listed as doubtful for Friday's game against the Spurs. 
-**_Fantasy Impact:_** Martin is on track to miss a third straight game. Zaccharie Risacher will likely continue to start in his place. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Marcus Sasser](https://images.fantasypros.com/images/players/nba/6002/headshot/100x100.png)](https://www.fantasypros.com/nba/players/marcus-sasser.php)
-G - DAL
-[» Rankings](https://www.fantasypros.com/nba/players/marcus-sasser.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/marcus-sasser.php)  
-[» More News](https://www.fantasypros.com/nba/news/marcus-sasser.php)
-[Marcus Sasser (knee) listed doubtful Friday ](https://www.fantasypros.com/nba/news/624352/marcus-sasser-knee-listed-doubtful-friday.php)  
-
-Thu, Dec 3rd 6:54pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Marcus Sasser is listed as doubtful for Friday's game against the Spurs. 
-**_Fantasy Impact:_** Sasser is likely to miss a second straight game for the Mavericks. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
 [![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
 G - SAS
 [» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
@@ -214,76 +284,6 @@ Thu, Dec 3rd 5:29pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Paul George led the Celtics offense Wednesday night, scoring 21 points (8-18 FG, 3-8 3PT, 2-2 FT) while also recording one steal, dishing out five assists, and grabbing one rebound in a 105-99 win over the Hornets.
 **_Fantasy Impact:_** George continues a solid stretch on the offensive end of the floor, finishing with four or more assists and 12 or more points in four of his last five contests. The veteran has offered head coach Joe Mazzulla another stable option as part of a versatile Celtics starting five, averaging 19.3 points, 2.0 steals, 4.0 assists, and 5.0 rebounds per game to go along with a usage rate of 26.9% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Chris Youngblood](https://images.fantasypros.com/images/players/nba/6420/headshot/100x100.png)](https://www.fantasypros.com/nba/players/chris-youngblood.php)
-G - POR
-[» Rankings](https://www.fantasypros.com/nba/players/chris-youngblood.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/chris-youngblood.php)  
-[» More News](https://www.fantasypros.com/nba/news/chris-youngblood.php)
-[Chris Youngblood (foot) available Thursday ](https://www.fantasypros.com/nba/news/624335/chris-youngblood-foot-available-thursday.php)  
-
-Thu, Dec 3rd 5:05pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Chris Youngblood is available for Thursday’s game against the Jazz. 
-**_Fantasy Impact:_** Youngblood remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Robert Williams III](https://images.fantasypros.com/images/players/nba/3546/headshot/100x100.png)](https://www.fantasypros.com/nba/players/robert-williams-c.php)
-C - POR
-[» Rankings](https://www.fantasypros.com/nba/players/robert-williams-c.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/robert-williams-c.php)  
-[» More News](https://www.fantasypros.com/nba/news/robert-williams-c.php)
-[Robert Williams III (illness) ruled out Thursday ](https://www.fantasypros.com/nba/news/624334/robert-williams-iii-illness-ruled-out-thursday.php)  
-
-Thu, Dec 3rd 5:04pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Robert Williams III has been ruled out for Thursday’s game against the Jazz. 
-**_Fantasy Impact:_** Williams will remain sidelined for a third straight game. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Leonard Miller](https://images.fantasypros.com/images/players/nba/5926/headshot/100x100.png)](https://www.fantasypros.com/nba/players/leonard-miller.php)
-F - CHI
-[» Rankings](https://www.fantasypros.com/nba/players/leonard-miller.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/leonard-miller.php)  
-[» More News](https://www.fantasypros.com/nba/news/leonard-miller.php)
-[Leonard Miller (hamstring) available Thursday ](https://www.fantasypros.com/nba/news/624332/leonard-miller-hamstring-available-thursday.php)  
-
-Thu, Dec 3rd 5:03pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Leonard Miller is available for Thursday’s game against the Cavaliers.
-**_Fantasy Impact:_** Miller is good to go as expected after being listed as probable. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jayson Tatum](https://images.fantasypros.com/images/players/nba/3316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jayson-tatum.php)
-F - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/jayson-tatum.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jayson-tatum.php)  
-[» More News](https://www.fantasypros.com/nba/news/jayson-tatum.php)
-[Jayson Tatum flirts with triple-double in Wednesday’s win over Hornets](https://www.fantasypros.com/nba/news/624310/jayson-tatum-flirts-with-triple-double-wednesdays-win-over-hornets.php)  
-
-Thu, Dec 3rd 3:11pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jayson Tatum flirted with a triple-double for the Celtics Wednesday night, grabbing 11 rebounds, dishing out seven assists, and chipping in 17 points (5-18 FG, 0-6 3PT, 7-7 FT) in a 105-99 win over the Hornets.
-**_Fantasy Impact:_** Tatum continues an impactful stretch on both ends of the floor, dishing out five or more assists, grabbing six or more rebounds, and scoring 17 or more points in each of his last five contests. The superstar forward remains a dynamic option all over the floor while leading a versatile Boston starting five most nights, averaging 26.0 points, 6.9 assists, and 7.2 rebounds per game while carrying a 32.5% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
-G - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/luka-doncic.php)  
-[» More News](https://www.fantasypros.com/nba/news/luka-doncic.php)
-[Luka Doncic posts triple-double in Wednesday’s win over Pelicans](https://www.fantasypros.com/nba/news/624309/luka-doncic-posts-triple-double-wednesdays-win-over-pelicans.php)  
-
-Thu, Dec 3rd 3:07pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Luka Doncic posted a triple-double for the Lakers Wednesday night, dishing out 11 assists, grabbing 12 rebounds, and scoring 45 points (13-25 FG, 7-16 3PT, 12-15 FT) while also blocking one shot and recording five steals in a 129-123 win over the Pelicans.
-**_Fantasy Impact:_** Doncic continues an impactful stretch on the offensive end of the floor, dishing out six or more assists and scoring 26 or more points in each of his last five games. The superstar continues to reward fantasy managers with an explosive multiple category option in all formats, averaging 36.3 points, 6.6 rebounds, 7.9 assists, and 2.0 steals per game while also carrying a usage rate of 39.0% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
