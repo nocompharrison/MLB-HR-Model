@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-04 | updated 2026-12-04 11:13 ET
+# NBABets transcripts | 2026-12-04 | updated 2026-12-04 16:12 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2026-12-04:
 NBABets/transcripts/2026-12-04/4Gbk8ykoMTc_ChrisBets_Dec_4th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
@@ -6,8 +6,8 @@ NBABets/transcripts/2026-12-04/4Gbk8ykoMTc_ChrisBets_Dec_4th_NBA_Betting_Angles_
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney txR6e4cBI34 NBA Talk With Jay Money & The Shark Friday Free NBA Picks  (not aired yet - scheduled for 12/04/26 1:00PM)
-NEW     NBABets/transcripts/2026-12-04/4Gbk8ykoMTc_ChrisBets_Dec_4th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (2,593 words)
+NONE    channel JayMoney: nothing new in the date window (or everything already saved)
+NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
@@ -16,6 +16,5 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NOCAPS  SportsLine JJnRCGoIF9U College Football Bets + NBA Cup Picks + NFL Picks | Early Ed  (no captions; Groq: live stream still processing - audio not final yet)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
