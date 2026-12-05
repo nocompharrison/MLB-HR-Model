@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-05 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-05 17:04 ET -->
 
 # NBA DFS Picks Today
 December 5, 2026
@@ -72,7 +72,7 @@ _Implied_**100.5** _Spread_**+5.5**
 **MEM @ POR**
 O/U 223.510:00 PM ET
 GrizzliesExpectedAway
-_Implied_**109.5** _Spread_**+4.5**  
+_Implied_**110.0** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Zach Edey  | $4,100  | 21.1  |  
@@ -81,7 +81,7 @@ _Implied_**109.5** _Spread_**+4.5**
 | SF  | Jaylen Wells  | $4,000  | 19.9  |  
 | SG  | Cedric Coward  | $7,000  | 34.8  |  
 Trail BlazersExpectedHome
-_Implied_**114.0** _Spread_**-4.5**  
+_Implied_**113.5** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Donovan Clingan  | $7,600  | 41.3  |  

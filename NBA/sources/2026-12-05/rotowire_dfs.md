@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 17:04 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 5
 Get the best NBA bets today, with four expert NBA Cup quarterfinal player prop picks on points, rebounds and three-pointers, plus odds from top sportsbooks for Saturday, Dec. 5.
@@ -138,16 +138,16 @@ Seattle Seahawks
 On track to play Sunday
 NFL
 Green Bay Packers
-  * ![Cleveland Browns](https://assets.rotowire.com/images/teamlogo/football/CLE.svg?v=12)
-[Harold Fannin](https://www.rotowire.com/football/player/harold-fannin-18472)
-Clears concussion protocol
-NFL
-Cleveland Browns
   * ![New England Patriots](https://assets.rotowire.com/images/teamlogo/football/NE.svg?v=12)
 [Romeo Doubs](https://www.rotowire.com/football/player/romeo-doubs-16027)
-Set to return for Week 13
+Officially activated from IR
 NFL
 New England Patriots
+  * ![Denver Broncos](https://assets.rotowire.com/images/teamlogo/football/DEN.svg?v=12)
+[RJ Harvey](https://www.rotowire.com/football/player/rj-harvey-18522)
+Activated from injured reserve
+NFL
+Denver Broncos
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)

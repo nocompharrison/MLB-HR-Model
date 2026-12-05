@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-05 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-05 17:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,22 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Deandre Ayton](https://www.rotowire.com/basketball/player/deandre-ayton-4372)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/deandre-ayton-injury-iffy-for-sunday-542455)
+**C** Washington Wizards
+Illness
+December 5, 2026
+Ayton (illness) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_45PM.pdf) for Sunday's game against the Knicks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
+[Josh Green](https://www.rotowire.com/basketball/player/josh-green-5192)[Facing multi-game absence](https://www.rotowire.com/basketball/headlines/josh-green-injury-facing-multi-game-absence-542454)
+**F** Utah Jazz
+Ankle
+December 5, 2026
+Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, [Eric Spyropoulos of the Jazz's official site](https://x.com/EricSpyroNBA/status/2129325599957356987?a=3130Mz7j_djpnN6ZtrY&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
 [Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)[Questionable for Monday](https://www.rotowire.com/basketball/headlines/stephen-curry-injury-questionable-for-monday-542453)
 **G** Golden State Warriors
@@ -183,20 +199,6 @@ Castle ended with 14 points (4-10 FG, 3-4 3Pt, 3-6 FT), nine rebounds, four assi
 **G** San Antonio Spurs
 December 5, 2026
 Fox recorded 19 points (6-11 FG, 1-4 3Pt, 6-8 FT), 10 rebounds and 13 assists in 34 minutes during Friday's 129-122 victory over the Mavericks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)[Pours in 31 points in Friday's win](https://www.rotowire.com/basketball/headlines/dylan-harper-news-pours-in-31-points-in-fridays-win-542404)
-**G** San Antonio Spurs
-December 5, 2026
-Harper closed Friday's 129-122 win over the Mavericks with 31 points (13-22 FG, 2-6 3Pt, 3-3 FT), three rebounds and four assists over 36 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Dyson Daniels](https://www.rotowire.com/basketball/player/dyson-daniels-5385)[Double-doubles in win](https://www.rotowire.com/basketball/headlines/dyson-daniels-news-double-doubles-in-win-542400)
-**G** Atlanta Hawks
-December 5, 2026
-Daniels supplied 17 points (8-10 FG, 1-3 3Pt), 10 rebounds and three assists across 38 minutes during Friday's 107-98 victory over the 76ers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
