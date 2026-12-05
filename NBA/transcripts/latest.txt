@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-05 | updated 2026-12-05 18:35 ET
+# NBA transcripts | 2026-12-05 | updated 2026-12-05 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 10 files in NBA/transcripts/2026-12-05:
 NBA/transcripts/2026-12-05/22OOnwKOzmY_CallingOurShot_16_1_Run_Saturday_s_NBA_Best_Picks_and_Predictions_for_December_5th.txt
@@ -19,7 +19,7 @@ NONE    channel SGPNPropcast: nothing new in the date window (or everything alre
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 UPCOMING RotoGrinders 7AxdJ7ezRDs NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/7/26  (not aired yet - scheduled for 12/07/26 6:00PM)
-UPCOMING RotoGrinders KL6lqpaGxyo NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/5/26  (not aired yet - scheduled for 12/05/26 6:45PM)
+NOCAPS  RotoGrinders KL6lqpaGxyo NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/5/26  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
