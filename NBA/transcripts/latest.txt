@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-05 | updated 2026-12-05 17:04 ET
+# NBA transcripts | 2026-12-05 | updated 2026-12-05 18:05 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 10 files in NBA/transcripts/2026-12-05:
 NBA/transcripts/2026-12-05/22OOnwKOzmY_CallingOurShot_16_1_Run_Saturday_s_NBA_Best_Picks_and_Predictions_for_December_5th.txt
