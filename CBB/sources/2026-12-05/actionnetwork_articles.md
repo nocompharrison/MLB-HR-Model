@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-05 11:18 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-05 17:10 ET -->
 
 
 ---
@@ -101,619 +101,129 @@ SMU vs. DePaul
 Right Arrow
 Southern Miss vs. Oregon State
 ### Top Stories
-[![Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://images.actionnetwork.com/blog/2026/12/AZ-StJohns-1252026.jpg)](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
+[![Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://images.actionnetwork.com/blog/2026/12/Purdue-IowaSt-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
 NCAAB
-[Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-10 hours ago
-[ PRO ![College Basketball Early Slate Picks, Betting Data, Parlay \(12/5\)](https://images.actionnetwork.com/blog/2026/12/arz-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-NCAAB
-[College Basketball Early Slate Picks, Betting Data, Parlay (12/5)](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-Alex Kolodziej
-3 hours ago
-[![Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Mingoooo.png)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-Charlie Disturco
-6 hours ago
-[![Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://images.actionnetwork.com/blog/2026/12/Louisville-Michigan-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
+[Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
 Greg Waddell
-6 hours ago
-[![Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Nebraska-vs-Creighton-12.5.26.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
+24 mins ago
+[![Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ruben.jpg)](https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
 NCAAB
-[Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-6 hours ago
-[![TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ndfi.jpg)](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
+[Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
+Sean Paul
+9 hours ago
+[![Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/fewer.jpg)](https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
 NCAAB
-[TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
+[Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
 Colby Marchio
-6 hours ago
+5 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
+[![College Basketball Betting Power Ratings for Week 5](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+NCAAB
+[College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+Tanner McGrath
+Dec 1, 2026 EST
+[![Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://images.actionnetwork.com/blog/2026/12/KYYY.png)](https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
+Colby Marchio
+1 hour ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2f01cb31-9296-4afc-828d-fcf41a3a3b58&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=aa237049-8d0a-4670-9202-14dcbd48b13e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2f01cb31-9296-4afc-828d-fcf41a3a3b58&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=aa237049-8d0a-4670-9202-14dcbd48b13e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b684394b-d5b2-4046-b175-88508b1566b3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=aa237049-8d0a-4670-9202-14dcbd48b13e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-saturday-december-5&tw_engaged_ms=7676&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b684394b-d5b2-4046-b175-88508b1566b3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=aa237049-8d0a-4670-9202-14dcbd48b13e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-saturday-december-5&tw_engaged_ms=7676&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=75be1f2a-0f25-455c-9aab-985491bfc476&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a3b2cd8c-cb5e-424e-9446-181302aa680b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=75be1f2a-0f25-455c-9aab-985491bfc476&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a3b2cd8c-cb5e-424e-9446-181302aa680b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=3b393247-d5a5-4d0c-a640-0607b5501b9c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a3b2cd8c-cb5e-424e-9446-181302aa680b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-saturday-december-5&tw_engaged_ms=7746&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=3b393247-d5a5-4d0c-a640-0607b5501b9c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a3b2cd8c-cb5e-424e-9446-181302aa680b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-saturday-december-5&tw_engaged_ms=7746&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
 ---
-## SOURCE: https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5
+## SOURCE: https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
-Betting Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 05, 2026, 10:36 AM EST
-Updated:
-Dec 05, 2026, 10:36 AM EST
-Credit:
-Pictured: St. John’s Red Storm head coach Rick Pitino. (Credit: Wendell Cruz-Imagn Images)
-Starts in 43 minutes
-Odds Updated at Dec 05, 2026, 11:16 AM EST  
-| Matchup - 12/05 12:00pm EST  | Spread  | Total  | Moneyline  |  
-| --- | --- | --- | --- |  
-| [![Arizona logo](https://static.sprtactn.co/teamlogos/ncaab/100/ari.png) ARIZ 8-1 ](https://www.actionnetwork.com/ncaab/odds/arizona-wildcats)  |  +3.5-110  |  o167.5-110  | +135  |  
-| [![St. John's logo](https://static.sprtactn.co/teamlogos/ncaab/100/sju.png) SJU 8-1 ](https://www.actionnetwork.com/ncaab/odds/st-johns-red-storm)  |  -3.5-110  |  u167.5-110  | -163  |  
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Arizona Wildcats take on the St. John's Red Storm in New York, NY. Tip-off is set for 12 p.m. ET on FOX.
-St. John's is favored by -2.5 points on the spread with a moneyline of -150. The total is set at 167.5 points.
-Here’s my **Arizona vs. St. John's prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
-* * *
-## Arizona vs St. John's Prediction
-**Pick:[Over 167.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3291392848&context=playbook-slack-quickslip&sport=basketball) (Play to 168.5)**
-My**Arizona vs St. John's best bet** is on the over. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Arizona vs St. John's Odds: Spread & Total
-[![Arizona Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ari.png)](https://www.actionnetwork.com/ncaab/odds/arizona-wildcats)
-Saturday, Dec 5
-12 p.m. ET
-FOX
-[![St. John's Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sju.png)](https://www.actionnetwork.com/ncaab/odds/st-johns-red-storm)  
-| Arizona Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +2.5 -105  |  167.5 -114o / -106u  | +125  |  
-| St. John's Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -2.5 -115  |  167.5 -114o / -106u  | -150  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Arizona vs St. John's spread:** Arizona +2.5 (-110), St. John's -2.5 (-120)
-  * **Arizona vs St. John's over/under:** 167.5 (-114o / -106u)
-  * **Arizona vs St. John's moneyline:** Arizona +126, St. John's -150
-
-
-* * *
-## Arizona vs St. John's Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ari.png)
-### Arizona Basketball
-Making their way all the way out East, the Arizona Wildcats look to secure their sixth top-100 win of the season at Madison Square Garden against Rick Pitino and the Red Storm.
-This marks just the team's second true road game of the season for the Wildcats.
-The first came at Auburn, where Arizona dominated the Tigers 80-69.
-The only issue? This isn't the Bruce Pearl-led Auburn team the country once feared. Plus, Pitino seems to have his best St. John's team yet.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sju.png)
-### St. John's Basketball
-This could easily be the best St. John's team Pitino has put together since taking over the Red Storm in 2023-24.
-Last season, St. John's ranked 33rd nationally in offensive efficiency but struggled to shoot from beyond the paint. Through nine games this season, the Red Storm boast the nation's 10th-best offense, ranking inside the top 100 in both 3-point and 2-point shooting percentage.
-After suffering a loss to [Louisville](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals), St. John's responded with a win over [Iowa State](https://www.actionnetwork.com/ncaab/odds/iowa-hawkeyes).
-Now, this matchup against Arizona presents a massive opportunity to see just how good this team really is and where it stands among the nation's best.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ari.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sju.png)
-## Arizona vs. St. John's 2026 College Basketball Picks, Best Bet
-In a duel between two teams inside the top 30 in pace, the over is always in my ear. With this game being played at Madison Square Garden, I love it even more.
-This will be the longest road trip the Wildcats have taken all season, but Arizona's offense should still show up. In five games away from home, all against top-100 teams, Arizona boasts the 14th-best offense, per Bart Torvik.
-The Wildcats excel from beyond the arc without relying heavily on the 3-pointer, get to the free-throw line at a very high rate and attack the rim extremely efficiently.
-St. John's offense is fully loaded. Pitino finally has some shooters, and the Red Storm have been lethal offensively. Through nine games this season, this unit ranks 10th overall, dominating the interior while shooting efficiently from deep and protecting the basketball at a high rate.
-I want no part of picking a side. I just want to sit back and root for a chaotic ball game with points, points and more points.
-**Pick:[Over 167.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3291392848&context=playbook-slack-quickslip&sport=basketball) (Play to 168.5)**
-* * *
-### How To Watch Arizona vs St. John's
-Location:
-Madison Square Garden in New York, NY
-Date:
-Sat, Dec 5
-Tipoff Time:
-12:00 PM EST
-TV/Streaming:
-FOX
-Arizona vs St. John's is scheduled for 12:00 PM EST live from Madison Square Garden on Saturday. The game will be broadcast on FOX.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Farizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=Arizona%20vs%20St.%20John%E2%80%99s%20Prediction%2C%20Best%20Bet%2C%20Odds%3A%202026%20College%20Basketball%20Picks%20for%20%E2%80%93%2012%2F5&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Farizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Farizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Colby Marchio • Betting Analyst
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Arizona vs St. John's Prediction
-Right Arrow
-Arizona vs St. John's Odds: Spread & Total
-Right Arrow
-Arizona vs St. John's Preview
-Right Arrow
-Arizona Basketball
-Right Arrow
-St. John's Basketball
-Right Arrow
-Arizona vs. St. John's 2026 College Basketball Picks, Best Bet
-Right Arrow
-How To Watch Arizona vs St. John's
-### Top Stories
-[![College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://images.actionnetwork.com/blog/2026/12/Oregon-State-daniel.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
-NCAAB
-[College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
-Joshua Nunn
-Dec 4, 2026 EST
-[ PRO ![College Basketball Early Slate Picks, Betting Data, Parlay \(12/5\)](https://images.actionnetwork.com/blog/2026/12/arz-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-NCAAB
-[College Basketball Early Slate Picks, Betting Data, Parlay (12/5)](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-Alex Kolodziej
-3 hours ago
-[![Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Mingoooo.png)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-Charlie Disturco
-6 hours ago
-[![Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://images.actionnetwork.com/blog/2026/12/Louisville-Michigan-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
-Greg Waddell
-6 hours ago
-[![Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Nebraska-vs-Creighton-12.5.26.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-6 hours ago
-[![TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ndfi.jpg)](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-6 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=894c0662-ee92-4358-aa25-4508c75f2a23&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cdc8bb1c-9779-4caa-8911-5815a3e5f32b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Farizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=894c0662-ee92-4358-aa25-4508c75f2a23&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cdc8bb1c-9779-4caa-8911-5815a3e5f32b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Farizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b0d771c5-a637-439d-9812-d4a9d26fe5fc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cdc8bb1c-9779-4caa-8911-5815a3e5f32b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Farizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7718&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b0d771c5-a637-439d-9812-d4a9d26fe5fc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cdc8bb1c-9779-4caa-8911-5815a3e5f32b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Farizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7718&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5
-![Author Profile](https://images.actionnetwork.com/blog/2021/11/T7M9A9GT0-U024JC89U87-06ee385641d6-512-100x100.jpeg)
-[Charlie Disturco](https://www.actionnetwork.com/article/author/charlie-disturco)
-Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 05, 2026, 05:06 AM EST
-Updated:
-Dec 05, 2026, 05:06 AM EST
-Credit:
-IMAGN IMAGES via Reuters Connect. Pictured: Kayden Mingo (Baylor)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [Memphis](https://www.actionnetwork.com/ncaab/odds/memphis-tigers) Tigers take on the [Baylor](https://www.actionnetwork.com/ncaab/odds/baylor-bears) Bears in Waco, Texas. Tip-off is set for 12 p.m. ET on ESPN2.
-Baylor is favored by 10.5 points on the spread with a moneyline of -485. The total is set at 158.5 points.
-Here’s my **Memphis vs. Baylor prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
-* * *
-## Memphis vs Baylor Prediction
-**Pick:[ Baylor Team Total Over 84.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3293163460&context=playbook-slack-quickslip&sport=basketball)**
-My**Memphis vs Baylor best bet** is on Baylor team total over. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Memphis vs Baylor Odds
-[![Memphis Logo](https://assets.actionnetwork.com/26320_memphis.png)](https://www.actionnetwork.com/ncaab/odds/memphis-tigers)
-Saturday, Dec 5
-12 p.m. ET
-ESPN2
-[![Baylor Logo](https://static.sprtactn.co/teamlogos/ncaab/100/bay.png)](https://www.actionnetwork.com/ncaab/odds/baylor-bears)  
-| Memphis Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +10.5 -108  |  158.5 -110o / -110u  | +370  |  
-| Baylor Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -10.5 -112  |  158.5 -110o / -110u  | -485  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Memphis vs Baylor spread:** Memphis +10.5 (-108), Baylor -10.5 (-112)
-  * **Memphis vs Baylor over/under:** 158.5 (-110/-110)
-  * **Memphis vs Baylor moneyline:** Memphis +370, Baylor -485
-
-
-* * *
-## Memphis vs Baylor College Basketball Preview
-![Header First Logo](https://assets.actionnetwork.com/26320_memphis.png)
-### Memphis Basketball
-Aside from falling to [Dayton](https://www.actionnetwork.com/ncaab/odds/dayton-flyers) just under a week ago, you couldn't ask for a much better start from Memphis.
-Penny Hardaway’s squad opened the season with a shocking upset over [Iowa State](https://www.actionnetwork.com/ncaab/odds/iowa-hawkeyes) and added a dominant 20-point win over [Louisville](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals) two weeks later. Those Quadrant I wins may loom large come March, as the Tigers have looked the part of a tournament team thus far.
-Like its opponent on Saturday, Memphis completely retooled in the offseason, bringing in an entirely new starting five. The offense is led by [Northwestern](https://www.actionnetwork.com/ncaab/odds/northwestern-wildcats) transfer Jayden Reid, who is averaging 22 points and 5.8 assists per game.
-Luke Almodovar ([Southeast Missouri](https://www.actionnetwork.com/ncaab/odds/southeast-missouri-state-redhawks)) averages 15 points per game as the second-leading scorer, though he could be due for some regression, shooting 46.7% from 3 — nearly 15 percentage points better than his freshman season.
-His status is worth monitoring after leaving the Dayton game with an injury three minutes in. He missed the [Jackson State](https://www.actionnetwork.com/ncaab/odds/jackson-state-tigers) matchup but is expected to return Saturday.
-Memphis’ offensive identity leans heavily into the run-and-gun approach. The Tigers love to push the pace, but that can lead to turnover issues (17.3%, 161st nationally).
-They also average 6.8 feet per 2-point attempt, often settling for mid-range looks instead of attacking the rim, and rank outside the top 200 in creating second-chance opportunities.
-There are some underlying concerns on the defensive end, too. Memphis frequently finds itself in foul trouble and ranks outside the top 160 in both 2-point and 3-point defense. The Tigers don't force many turnovers and struggle on the defensive glass, partly due to their 302nd-ranked average height.
-Another injury to monitor is 6-foot-9 center Maxim Logue, who was sent home with concussion-like symptoms after taking a blow to the head in practice. He missed the Jackson State game, and his status remains unclear.
-![Charlie DiSturco](https://s3.amazonaws.com/tan-user-assets/profile_images/4377546/1780604139713-9e34c5fa7246460db4f347132cdc7462.jpg)
-[Charlie DiSturco](https://www.actionnetwork.com/picks/profile/charliedisturco)
-Last 30d: 102-179-0 (+2.9u)
-Follow
-![WAS](https://assets.actionnetwork.com/698864_Commanders.png)
-![TEN](https://assets.actionnetwork.com/683711_titans.png)
-Commanders @ Titans Picks
-Dec 6th
-/
-1:00 PM on CBS
-•
-19.5k bets
-X.Restrepo o8.5 Rec Yds
--114 (0.57u)
-![FanDuel NY](https://assets.actionnetwork.com/392973_FanDuel.png)
-Bet Now
-Copy Bet
-With Dike going on the IR, we should see a huge uptick in snaps for Restrepo, especially out of the slot. Carmel Tate will still line up there, but Ward + Restrepo have a long standing history together and even on his limited snap count last week bs JAX (4), Restrepo was targeted 2x
-More
-![MEM](https://assets.actionnetwork.com/26320_memphis.png)
-![BAY](https://static.sprtactn.co/teamlogos/ncaab/100/bay.png)
-Memphis @ Baylor Picks
-Today
-/
-12:00 PM on ESPN2
-•
-4.3k bets
-BAY o83.5
--120 (0.3u)
-![FanDuel NY](https://assets.actionnetwork.com/392973_FanDuel.png)
-Bet Now
-Copy Bet
-✍️ https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5?utm_source=action_app&utm_medium=app&utm_campaign=article_share
-More
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/bay.png)
-### Baylor Basketball
-Baylor is off to a rough start in non-conference play, with just one win over an opponent ranked inside KenPom’s top 150 ([Alabama](https://www.actionnetwork.com/ncaab/odds/alabama-crimson-tide)).
-But I believe this is a team to buy low on.
-The Bears have had an extra week to prepare for a home matchup against Memphis, and the talent is certainly there.
-Baylor is led by the Mingo brothers — Kayden and Dylan — on a roster featuring an entirely new starting five. After missing the NCAA Tournament, Scott Drew attacked the transfer portal, bringing in Kayden ([Penn State](https://www.actionnetwork.com/ncaab/odds/penn-state-nittany-lions)), Brett Decker Jr. ([Liberty](https://www.actionnetwork.com/ncaab/odds/liberty-flames)) and Juslin Bodo Bodo ([High Point](https://www.actionnetwork.com/ncaab/odds/high-point-panthers)).
-The Bears also added a pair of top-40 recruits in Elijah Williams and Dylan Mingo, the latter being a five-star prospect ranked No. 11 in ESPN’s freshman rankings.
-Kayden is the engine of this offense, leading the team in scoring (16.2 PPG) and assists (4.2) while taking a team-high 29.3% of shots when on the floor.
-Dylan, meanwhile, is a defensive menace, averaging 2.2 steals per game with a 5.4% steal rate (19th nationally).
-Both are physical downhill attackers who finish through contact and draw nearly six fouls per game each.
-Baylor takes care of the ball and crashes the offensive glass at an elite rate (41.3%, 13th nationally). The biggest concern is its lack of perimeter shooting, ranking outside the top 200 in 3-point rate. But the second-chance opportunities and physicality around the rim have kept the Bears afloat.
-Decker has been the lone reliable option from deep, connecting on 43% of his attempts. Kayden (33%), Dylan (20%) and Williams (28%) have all struggled from 3 thus far.
-On the other end, Baylor has the makings of a disruptive defense. The Bears force turnovers with their aggressive approach and look to funnel opponents into midrange shots. They're averaging 10.6 steals per game and are 32nd in KenPom's defensive efficiency rankings.
-![Header First Logo](https://assets.actionnetwork.com/26320_memphis.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/bay.png)
-## Memphis vs. Baylor Pick, Betting Analysis
-I hinted at it earlier, but this is a great buy-low spot for Baylor, with a chance to pick up a quality home win for its resume.
-The Bears have had more than a week to prepare for a Memphis team entering with injury uncertainty to two starters and hold a few key advantages that I expect to make the difference.
-For starters, Baylor should have a significant edge on the glass. The Bears rank inside the top 15 in offensive rebounding, while Memphis sits 171st in defensive rebounding. If Logue remains out, that could create even more problems for the Tigers.
-Baylor should also create plenty of havoc against a fast-paced Memphis team that struggles with turnovers (17.3%, 161st nationally). The Bears' offense has been the biggest issue, but this is a softer defensive matchup that could create opportunities for live-ball turnovers and transition buckets.
-Rather than laying the 9.5 points. I'd rather take the Bears team total over. They should have no issues breaking down this weakened foul-happy Memphis team, one that will likely be a man down already (Logue).
-With the high-flying pace expected and havoc that should come in transition, I like Baylor to make a statement win on its home court.
-**Pick:[ Baylor Team Total Over 84.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3293163460&context=playbook-slack-quickslip&sport=basketball)**
-* * *
-### How To Watch Memphis vs Baylor
-Location:
-Foster Pavilion in Waco, TX
-Date:
-Sat, Dec 5
-Tipoff Time:
-12:00 PM EST
-TV/Streaming:
-ESPN2
-Memphis vs Baylor is scheduled for 12:00 PM EST live from Foster Pavilion on Saturday. The game will be broadcast on ESPN2.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=Memphis%20vs%20Baylor%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Saturday%2C%20Dec.%205&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-![Author Profile](https://images.actionnetwork.com/blog/2021/11/T7M9A9GT0-U024JC89U87-06ee385641d6-512-100x100.jpeg)
-About the Author
-Charlie Disturco • Analyst
-[Follow @charliedisturco on X](https://x.com/charliedisturco)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Memphis vs Baylor Prediction
-Right Arrow
-Memphis vs Baylor Odds
-Right Arrow
-Memphis vs Baylor College Basketball Preview
-Right Arrow
-Memphis Basketball
-Right Arrow
-Baylor Basketball
-Right Arrow
-Memphis vs. Baylor Pick, Betting Analysis
-Right Arrow
-How To Watch Memphis vs Baylor
-### Top Stories
-[![College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://images.actionnetwork.com/blog/2026/12/Oregon-State-daniel.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
-NCAAB
-[College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
-Joshua Nunn
-Dec 4, 2026 EST
-[![Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://images.actionnetwork.com/blog/2026/12/AZ-StJohns-1252026.jpg)](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-10 hours ago
-[ PRO ![College Basketball Early Slate Picks, Betting Data, Parlay \(12/5\)](https://images.actionnetwork.com/blog/2026/12/arz-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-NCAAB
-[College Basketball Early Slate Picks, Betting Data, Parlay (12/5)](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-Alex Kolodziej
-3 hours ago
-[![Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://images.actionnetwork.com/blog/2026/12/Louisville-Michigan-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
-Greg Waddell
-6 hours ago
-[![Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Nebraska-vs-Creighton-12.5.26.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-6 hours ago
-[![TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ndfi.jpg)](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-6 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=aeb5ca25-9ef5-4d20-ad60-3ba0e4898976&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8fb2689b-ae73-425a-85a1-f97201740cb9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=aeb5ca25-9ef5-4d20-ad60-3ba0e4898976&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8fb2689b-ae73-425a-85a1-f97201740cb9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1db5b1f7-1fa7-44e4-908e-eb528d356569&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8fb2689b-ae73-425a-85a1-f97201740cb9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7651&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1db5b1f7-1fa7-44e4-908e-eb528d356569&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8fb2689b-ae73-425a-85a1-f97201740cb9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7651&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5
+# Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/gwaddell-150x150.jpg)
 [Greg Waddell](https://www.actionnetwork.com/article/author/greg-waddell)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 05, 2026, 10:46 AM EST
+Dec 05, 2026, 04:50 PM EST
 Updated:
-Dec 05, 2026, 10:46 AM EST
+Dec 05, 2026, 04:50 PM EST
 Credit:
-Jamie Rhodes-Imagn Images. Pictured: Adrian Wooley.
-Starts in 43 minutes
-Odds Updated at Dec 05, 2026, 11:16 AM EST  
-| Matchup - 12/05 12:00pm EST  | Spread  | Total  | Moneyline  |  
-| --- | --- | --- | --- |  
-| [![Louisville logo](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png) LOU 7-2 ](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals)  |  -3.5-114  |  o163.5-109  | -185  |  
-| [![Michigan logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png) MICH 5-4 ](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines)  |  +3.5-105  |  u163.5-110  | +154  |  
+Marc Lebryk-Imagn Images. Pictured: Luke Ertel.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Louisville Cardinals take on the Michigan Wolverines in Detroit, MI. Tip-off is set for 12 p.m. ET on Peacock/NBCSN.
-Louisville is favored by -4.5 points on the spread with a moneyline of -188. The total is set at 163.5 points.
-Here’s my **Louisville vs. Michigan prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
+The [Purdue](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers) Boilermakers take on the Iowa State Cyclones in Ames, Iowa. Tip-off is set for 8 p.m. ET on ESPN.
+Iowa State is favored by 9.5 points on the spread with a moneyline of -455. The total is set at 139.5 points.
+Here’s my **Purdue vs.[Iowa State](https://www.actionnetwork.com/ncaab/odds/iowa-hawkeyes) prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
 * * *
-## Louisville vs Michigan Prediction
-**Pick:[Louisville -5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3291617379&context=playbook-slack-quickslip&sport=basketball) (Play to -8)**
-My**Louisville vs Michigan best bet** is on the Cardinals to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+## Purdue vs Iowa State Prediction
+**Pick: Purdue Team Total Under**
+My**Purdue vs Iowa State best bet** is on the Boilermakers to stay under their team total. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Louisville vs Michigan Odds: Spread & Total
-[![Louisville Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals)
+## Purdue vs Iowa State Odds, Spread
+[![Purdue Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers)
 Saturday, Dec 5
-12 p.m. ET
-Peacock/NBCSN
-[![Michigan Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines)  
-| Louisville Odds |  
+8 p.m. ET
+ESPN
+[![Iowa State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/isu.png)](https://www.actionnetwork.com/ncaab/odds/iowa-state-cyclones)  
+| Purdue Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -4.5 -106  |  163.5 -110o / -110u  | -188  |  
-| Michigan Odds |  
+|  +9.5 -117  |  139.5 -104o / -116u  | +350  |  
+| Iowa State Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +4.5 -114  |  163.5 -110o / -110u  | +155  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Louisville vs Michigan spread:** Louisville -4.5 (-110), Michigan +4.5 (-110)
-  * **Louisville vs Michigan over/under:** 163.5 (-110o / -110u)
-  * **Louisville vs Michigan moneyline:** Louisville -188, Michigan +155
+|  -9.5 -103  |  139.5 -104o / -116u  | -455  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Purdue vs Iowa State spread:** Purdue +9.5 (-117), Iowa State -9.5 (-103)
+  * **Purdue vs Iowa State over/under:** 139.5 (-104o / -116u)
+  * **Purdue vs Iowa State moneyline:** Purdue +350, Iowa State -455
 
 
 * * *
-## Louisville vs Michigan Betting Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)
-### Louisville Basketball
-Get your popcorn ready, ladies and gentlemen. After a Feast Week full of "is [Louisville](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals) this season's [Michigan](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines)?" hot takes, this season's Michigan takes on actual Michigan on a "neutral" court in Detroit.
-Louisville should have its legs back underneath it — or at least that's the hope.
-The Cardinals returned home on Tuesday to play their fifth game in eight days after winning the Players Era 16, and ultimately, they fell flat against a very talented Longhorns squad, one that matched their physicality from the jump.
-Assuming Louisville looks a little more fresh here, the Cardinals should love the matchup. In the backcourt, they have three different stars with the ability to exploit mismatches in various ways.
-They will test a Michigan perimeter defense that is floating the idea of schematic changes due to its inability to stop dribble penetration.
-[Adrian Wooley](https://www.actionnetwork.com/ncaab/players/adrian-wooley-283639-g) has really emerged in recent weeks, as he has scored 17 points or more in four of Louisville's last three games. Wooley is a three-level scorer, and his size will be a challenge for Michigan's guards.
-Both [Jackson Shelstad](https://www.actionnetwork.com/ncaab/players/jackson-shelstad-256782-g) and [Seth Trimble](https://www.actionnetwork.com/ncaab/players/seth-trimble-219707-g) present similarly tough assignments here, albeit in different ways. Trimble is a downhill fiend, and arguably the worst matchup for Michigan's switch-happy scheme. Michigan's bigs won't have much of a chance to keep Trimble out of the paint.
-But Shelstad will like the matchup as well. He likes to dance outside and matchup-hunt. He's only hitting 33% from deep this season so far, but he fits the profile of many other shot-happy guards that have torched the Wolverines from outside.
-When their guards don't score, the Cardinals should have success generating second chances. As a team, the Cardinals rebound 39% of their misses, and Michigan has just been okay on the defensive glass.
-It's a tough matchup for a reason.
-![Greg Waddell](https://s3.amazonaws.com/tan-user-assets/profile_images/260262/1755956453634-b3efbd7290eb4375a500d0e50e260e2b.jpg)
-[Greg Waddell](https://www.actionnetwork.com/picks/profile/gwizzy12)
-Last 30d: 4-14-1 (-35.0u)
-Follow
-7-way parlay
-+14137
-Copy Bet
-![Las Vegas Raiders Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/oak.png)
-LV -145
--145
-LV @ JAC
-•
-Nov 6th
-/
-1:00 PM
-![Kansas City Chiefs Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/kc.png)
-KC -610
--610
-TEN @ KC
-•
-Nov 6th
-/
-8:20 PM
-![Los Angeles Rams Team Icon](https://assets.actionnetwork.com/619259_rams4.webp)
-LAR +125
-+125
-LA @ TB
-•
-Nov 6th
-/
-4:25 PM
-![Seattle Seahawks Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/sea.png)
-SEA +110
-+110
-SEA @ ARI
-•
-Nov 6th
-/
-4:05 PM
-![Carolina Panthers Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/car.png)
-CAR +260
-+260
-CAR @ CIN
-•
-Nov 6th
-/
-1:00 PM
-![Detroit Lions Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/det.png)
-DET +165
-+165
-GB @ DET
-•
-Nov 6th
-/
-1:00 PM
-![Minnesota Vikings Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/min.png)
-MIN -165
--165
-MIN @ WAS
-•
-Nov 6th
-/
-1:00 PM
-11-way parlay
-+1929
-Copy Bet
-![Carolina Panthers Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/car.png)
-CAR +17.5
--410
-CAR @ CIN
-•
-Nov 6th
-/
-1:00 PM
-![Los Angeles Chargers Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/sd.png)
-LAC +10.5
--670
-LAC @ ATL
-•
-Nov 6th
-/
-1:00 PM
-![New England Patriots Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/ne.png)
-NE +7.5
--620
-IND @ NE
-•
-Nov 6th
-/
-1:00 PM
-![Kansas City Chiefs Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/kc.png)
-KC -610
--610
-TEN @ KC
-•
-Nov 6th
-/
-8:20 PM
-![Detroit Lions Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/det.png)
-DET +17.5
--780
-GB @ DET
-•
-Nov 6th
-/
-1:00 PM
-![Jacksonville Jaguars Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/jac.png)
-JAX +14.5
--630
-LV @ JAC
-•
-Nov 6th
-/
-1:00 PM
-![Seattle Seahawks Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/sea.png)
-SEA +110
-+110
-SEA @ ARI
-•
-Nov 6th
-/
-4:05 PM
-![Los Angeles Rams Team Icon](https://assets.actionnetwork.com/619259_rams4.webp)
-LAR +10.5
--333
-LA @ TB
-•
-Nov 6th
-/
-4:25 PM
-![Miami Dolphins Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/mia.png)
-MIA -190
--190
-MIA @ CHI
-•
-Nov 6th
-/
-1:00 PM
-![Minnesota Vikings Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/min.png)
-MIN -165
--165
-MIN @ WAS
-•
-Nov 6th
-/
-1:00 PM
-![Buffalo Bills Team Icon](https://static.sprtactn.co/teamlogos/nfl/100/buf.png)
-BUF -500
--500
-BUF @ NYJ
-•
-Nov 6th
-/
-1:00 PM
-See All
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)
-### Michigan Basketball
-It's not going to plan for [Elliot Cadeau](https://www.actionnetwork.com/ncaab/players/elliot-cadeau-256104-g), [Trey McKenney](https://www.actionnetwork.com/ncaab/players/trey-mckenney-320031-g) and new head coach Mike Boynton. The Wolverines are 5-4 on the season, but they have suffered two blowout losses at the Players Era 16 by 26 or more points to [Miami](https://www.actionnetwork.com/ncaab/odds/miami-fl-hurricanes) and [Creighton](https://www.actionnetwork.com/ncaab/odds/creighton-bluejays).
-In many ways, the problems for Michigan feel larger than just on-court failures. The frustration is palpable, frequent and visible in their worst performances, especially from McKenney and Cadeau.
-Most Michigan games this season have followed a similar formula — an early lead that evaporates quickly as Michigan has to turn to its bench, then a snowballing deficit filled with frustration fouls and turnovers from its veteran stars.
-The Wolverines will have their hands full avoiding the same fate against a frantic Louisville offense filled with stars.
-Defensively, Michigan has been a complete mess trying to replicate last season's dominant switch-everything approach that Dusty May's lottery picks mastered. [J.P. Estrella](https://www.actionnetwork.com/ncaab/players/j.p.-estrella-256381-f), who has been Michigan's best player, just can't stay in front of opposing guards, and [Moustapha Thiam](https://www.actionnetwork.com/ncaab/players/moustapha-thiam-282492-c) is a step slow.
-Boynton has recently floated the idea of changing the scheme — which may benefit this group in the long run — but that seems doomed on short prep for a team as talented as Louisville.
-To keep this game from getting out of hand — like it did against the other quality opponents it played during Feast Week — Michigan will need a great offensive performance from two inconsistent and frustrated veterans.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)
-## Louisville vs. Michigan NCAAB Picks, Best Bet
-Add the bounce-back spot nature to this game for the Cardinals, and it's hard not to love the Louisville side in this game.
-The Cards are the more talented roster top to bottom, and Michigan's defensive problems will be on full display against three star guards who can beat you in three different ways.
-Flory Bidunga was Michigan's first frontcourt target in the portal this summer for a reason, and between him and Obinna Ekezie Jr., Michigan doesn't have the personnel to match up.
-They may not be as good as last season's Michigan team, but Louisville doesn't need to match that level to dominate this season's sequel.
-**Pick:[Louisville -5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3291617379&context=playbook-slack-quickslip&sport=basketball) (Play to -8)**
+## Purdue vs Iowa State College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
+### Purdue Basketball
+A lot has changed for Purdue basketball in the last nine months.
+After a Big Ten Tournament championship and a run to the Elite Eight in the final chapter of Braden Smith's career, the Boilermaker offense has been searching for identity, and more importantly, struggling to find one in 2026-27.
+The team sits at 4-5, and it's the first time in program history that Purdue lost five games in the first month of the season.
+The most concerning element of Purdue's start? The mass personnel changes. Matt Painter's opening-day starting backcourt consisted of Omer Mayer, C.J. Cox and Gicarri Harris.
+In recent weeks, all have come off the bench and a youth movement has emerged, featuring Luke Ertel, Antione West Jr. and Jack Benter.
+There have been five different starting lineups in nine games, and even in Purdue's most recent home loss to Iowa, Painter changed the starting group after halftime after Mayer made a few shots from outside.
+It's the classic chicken-or-the-egg debate — is Purdue inconsistent because of these constant changes, or is it constantly changing because everyone is inconsistent?
+One thing is for sure, the Boilers look like a team with no role identity and no clue where to turn against good defenses.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/isu.png)
+### Iowa State Basketball
+On the other side, Iowa State looks like Iowa State. T.J. Otzelberger also lost key veteran stars, with Milan Momcilovic taking his talents to Lexington and Joshua Jefferson moving on to the next level, but Tamin Lipsey returned at the point and plenty of other Cyclones players have improved immensely.
+Like all Otzelberger teams, Iowa State will test opposing backcourts and their comfortability at handling pressure. Iowa State owns the sixth-ranked defense overall, but the Clones are third nationally in forced turnover percentage and steal percentage.
+Purdue's hand-made youth and inexperience problem at the guard spots will be on full display, as this is the toughest assignment of Ertel and West's young careers.
+The only answers opposing offenses have found this season against Iowa State have come from star perimeter performances.
+[Memphis](https://www.actionnetwork.com/ncaab/odds/memphis-tigers)' Jayden Reid and [St. John's](https://www.actionnetwork.com/ncaab/odds/st-john's-red-storm)' Tounde Yessoufou come to mind in Iowa State losses, but unless West elevates his level, it's hard to see anyone on the Boilermakers' roster replicating those games.
+West had six turnovers to two assists last game against Iowa, and that doesn't bode well for this matchup.
+The Iowa State offense is to be trusted less than its loaded defense, and there is some volatility there depending on whether the Clones run hot or cold from downtown.
+I'd rather focus on what they do best, and how Purdue likely won't have the answers to a test they should be well familiar with.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/isu.png)
+## Purdue vs. Iowa State Pick, Betting Analysis
+Returning Purdue players played 83 minutes in last season's blowout loss to Iowa State in Mackey Arena. The Smith/Trey Kaufman-Renn-led offense scored just 58 points and committed 15 turnovers against this Iowa State defense.
+Thus, it's hard to see new-look Purdue faring much better, especially given that this game is being played in Ames.
+I'm staying away from the spread, because two of Purdue's closer losses have come against [Gonzaga](https://www.actionnetwork.com/ncaab/odds/gonzaga-bulldogs) and Iowa, and I'm still a bit skeptical of Iowa State offensively.
+But Purdue's team total under is a strong play.
+**Pick: Purdue Team Total Under**
 * * *
-### How To Watch Louisville vs Michigan
+### How To Watch Purdue vs Iowa State
 Location:
-Little Caesars Arena in Detroit, MI
+James H. Hilton Coliseum in Ames, IA
 Date:
 Sat, Dec 5
 Tipoff Time:
-12:00 PM EST
+8:00 PM EST
 TV/Streaming:
-Peacock/NBCSN
-Louisville vs Michigan is scheduled for 12:00 PM EST live from Little Caesars Arena on Saturday. The game will be broadcast on Peacock/NBCSN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=Louisville%20vs%20Michigan%20College%20Basketball%20Prediction%2C%20Odds%2C%20Time%3A%20NCAAB%20Picks%20for%2012%2F5&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
+ESPN
+Purdue vs Iowa State is scheduled for 8:00 PM EST live from James H. Hilton Coliseum on Saturday. The game will be broadcast on ESPN.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpurdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=Purdue%20vs%20Iowa%20State%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Saturday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpurdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpurdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/gwaddell-150x150.jpg)
 About the Author
 Greg Waddell writes college basketball previews for The Action Network and is a featured guest on the BBOC podcast. He has been betting on sports for 10 years and has worked in sports betting since 2022.
@@ -721,322 +231,503 @@ Greg Waddell writes college basketball previews for The Action Network and is a 
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Louisville vs Michigan Prediction
+Purdue vs Iowa State Prediction
 Right Arrow
-Louisville vs Michigan Odds: Spread & Total
+Purdue vs Iowa State Odds, Spread
 Right Arrow
-Louisville vs Michigan Betting Preview
+Purdue vs Iowa State College Basketball Preview
 Right Arrow
-Louisville Basketball
+Purdue Basketball
 Right Arrow
-Michigan Basketball
+Iowa State Basketball
 Right Arrow
-Louisville vs. Michigan NCAAB Picks, Best Bet
+Purdue vs. Iowa State Pick, Betting Analysis
 Right Arrow
-How To Watch Louisville vs Michigan
+How To Watch Purdue vs Iowa State
 ### Top Stories
 [![College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://images.actionnetwork.com/blog/2026/12/Oregon-State-daniel.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
 Joshua Nunn
 Dec 4, 2026 EST
-[![Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://images.actionnetwork.com/blog/2026/12/AZ-StJohns-1252026.jpg)](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
+[![Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ruben.jpg)](https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
 NCAAB
-[Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
+[Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
+Sean Paul
+9 hours ago
+[![Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/fewer.jpg)](https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
 Colby Marchio
-10 hours ago
-[ PRO ![College Basketball Early Slate Picks, Betting Data, Parlay \(12/5\)](https://images.actionnetwork.com/blog/2026/12/arz-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
+5 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
-[College Basketball Early Slate Picks, Betting Data, Parlay (12/5)](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-Alex Kolodziej
-3 hours ago
-[![Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Mingoooo.png)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
+[![College Basketball Betting Power Ratings for Week 5](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
 NCAAB
-[Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-Charlie Disturco
-6 hours ago
-[![Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Nebraska-vs-Creighton-12.5.26.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
+[College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+Tanner McGrath
+Dec 1, 2026 EST
+[![Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://images.actionnetwork.com/blog/2026/12/KYYY.png)](https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
 NCAAB
-[Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
+[Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
 Colby Marchio
-6 hours ago
-[![TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ndfi.jpg)](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-6 hours ago
+1 hour ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5ca9fc9a-8f52-4dbe-bbe5-f65a23323485&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=82d1469b-4828-442d-98c6-73f78bdbe947&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5ca9fc9a-8f52-4dbe-bbe5-f65a23323485&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=82d1469b-4828-442d-98c6-73f78bdbe947&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4a15b7ce-6c61-4c3f-b47b-300c998a0e25&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=82d1469b-4828-442d-98c6-73f78bdbe947&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7671&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4a15b7ce-6c61-4c3f-b47b-300c998a0e25&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=82d1469b-4828-442d-98c6-73f78bdbe947&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7671&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f1583eb0-fd1f-4f34-af05-086c35eaa4e3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ea0924a4-5ea0-436e-9095-9e1befad7d9f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpurdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f1583eb0-fd1f-4f34-af05-086c35eaa4e3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ea0924a4-5ea0-436e-9095-9e1befad7d9f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpurdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8e803173-3669-4d96-b405-e2c343912c93&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ea0924a4-5ea0-436e-9095-9e1befad7d9f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpurdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7682&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8e803173-3669-4d96-b405-e2c343912c93&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ea0924a4-5ea0-436e-9095-9e1befad7d9f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fpurdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7682&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
 ---
-## SOURCE: https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5
+## SOURCE: https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
-Betting Analyst
+# Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5
+![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
+[Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
+Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 05, 2026, 05:16 AM EST
+Dec 05, 2026, 08:11 AM EST
 Updated:
-Dec 05, 2026, 05:16 AM EST
+Dec 05, 2026, 08:11 AM EST
 Credit:
-Photo Credit: Julia Hansen/Iowa City Press-Citizen / USA TODAY NETWORK via Imagn Images  
-Pictured: Wes Enis celebrates after making a 3-pointer
+USA TODAY Network via Reuters Connect. Xavier Musketeers guard Ruben Dominguez (9) celebrates a basket in the second half of the CareSource Invitational exhibition game between the Xavier Musketeers and the Dayton Flyers at the Lindner Family Tennis Center in Mason, Ohio, Wednesday, Oct. 7, 2026.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Nebraska Cornhuskers take on the Creighton Bluejays in Omaha, NE. Tip-off is set for 1 p.m. ET on TNT.
-Creighton is favored by -1.5 points on the spread with a moneyline of -122. The total is set at 155.5 points.
-Here’s my **Nebraska vs. Creighton prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
+The [Xavier](https://www.actionnetwork.com/ncaab/odds/xavier-musketeers) Musketeers take on the [Cincinnati](https://www.actionnetwork.com/ncaab/odds/cincinnati-bearcats) Bearcats in Cincinnati, Ohio. Tip-off is set for 8 p.m. ET on ESPN2.
+Cincinnati is favored by 5.5 points on the spread with a moneyline of -230. The total is set at 152.5 points.
+Here’s my **Xavier vs. Cincinnati prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
 * * *
-## Nebraska vs Creighton Prediction
-**Pick:[Creighton ML -122](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3291133731&context=playbook-slack-quickslip&sport=basketball)**
-My**Nebraska vs Creighton best bet** is on the Bluejays to win outright. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+## Xavier vs Cincinnati Prediction
+**Pick:[ Xavier +5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3293482638&context=action-articles&sport=basketball)**
+My**Xavier vs Cincinnati best bet** is on the Musketeers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Nebraska vs Creighton Odds
-[![Nebraska Logo](https://static.sprtactn.co/teamlogos/ncaab/100/neb.png)](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers)
+## Xavier vs Cincinnati Odds
+[![Xavier Logo](https://static.sprtactn.co/teamlogos/ncaab/100/xav.png)](https://www.actionnetwork.com/ncaab/odds/xavier-musketeers)
 Saturday, Dec 5
-1 p.m. ET
-TNT
-[![Creighton Logo](https://static.sprtactn.co/teamlogos/ncaab/100/crei.png)](https://www.actionnetwork.com/ncaab/odds/creighton-bluejays)  
-| Nebraska Odds |  
+8 p.m. ET
+ESPN2
+[![Cincinnati Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cind.png)](https://www.actionnetwork.com/ncaab/odds/cincinnati-bearcats)  
+| Xavier Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +1.5 -103  |  155.5 -110o / -110u  | +102  |  
-| Creighton Odds |  
+|  +5.5 -110  |  152.5 -110o / -110u  | +190  |  
+| Cincinnati Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -1.5 -118  |  155.5 -110o / -110u  | -122  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Nebraska vs Creighton spread:** Nebraska +1.5 (-103), Creighton -1.5 (-118)
-  * **Nebraska vs Creighton over/under:** 155.5 (-110o / -110u)
-  * **Nebraska vs Creighton moneyline:** Nebraska +102, Creighton -122
-
-
-* * *
-## Nebraska vs. Creighton College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/neb.png)
-### Nebraska Basketball
-One of my teams to watch this season — [Nebraska](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers) — has yet to disappoint, aside from this past Wednesday, when the Cornhuskers blew a lead to [Ohio State](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes) and suffered their first loss of the season.
-Now, the Cornhuskers have to pack up and head to Omaha to take on their in-state rival — [Creighton](https://www.actionnetwork.com/ncaab/odds/creighton-bluejays) — for their first true road game of the season.
-With the Bluejays being one of the best teams Nebraska has faced to this point, 3-point shooting — which Fred Hoiberg's teams lean heavily on — will be a major key to success.
-On top of that, Nebraska has allowed both Ohio State and [Southern](https://www.actionnetwork.com/ncaab/odds/southern-university-jaguars) to light it up from deep in back-to-back games.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/crei.png)
-### Creighton Basketball
-One of the most battle-tested teams in the country, the Bluejays are coming off a monster week in which they suffered just one loss.
-The Alan Huss era has looked promising, with the team currently ranking 35th in adjusted offensive efficiency and 58th in adjusted defensive efficiency.
-This team's biggest issue has been defending the perimeter, something it will need to lock down against Nebraska. In both losses this season, Creighton's opponents made 14 3-pointers while also getting to the rim at an efficient rate.
-With a week off, Huss should have a solid game plan to stop the Cornhuskers from making it rain from deep.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/neb.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/crei.png)
-## Nebraska vs. Creighton Pick, Betting Analysis
-The break should have been everything this Creighton team needed after enduring an intense stretch, playing [Michigan](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines), [TCU](https://www.actionnetwork.com/ncaab/odds/tcu-horned-frogs), [Gonzaga](https://www.actionnetwork.com/ncaab/odds/gonzaga-bulldogs) — whom they will face again a week from Saturday — and [Louisville](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals), which handed the Bluejays their second loss of the season.
-The Cornhuskers have played three neutral-site games and looked exceptional. However, considering the magnitude of their first true road game, the home 'dog is looking at me like my third helping of dessert.
-Creighton has endured the 22nd-toughest schedule out of the gate, while Nebraska has played the 207th-toughest. The Bluejays' offense ranks 30th on Bart Torvik through their six games against top-100 opponents.
-If Creighton's defense can limit the 3-point success the Cornhuskers are always capable of producing, the Bluejays should come out on top.
-**Pick:[Creighton ML -122](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3291133731&context=playbook-slack-quickslip&sport=basketball)**
-* * *
-### How To Watch Nebraska vs Creighton
-Location:
-CHI Health Center Omaha in Omaha, NE
-Date:
-Sat, Dec 5
-Tipoff Time:
-1:00 PM EST
-TV/Streaming:
-TNT
-Nebraska vs Creighton is scheduled for 1:00 PM EST live from CHI Health Center Omaha on Saturday. The game will be broadcast on TNT.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=Nebraska%20vs%20Creighton%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Saturday%2C%20Dec.%205&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Colby Marchio • Betting Analyst
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Nebraska vs Creighton Prediction
-Right Arrow
-Nebraska vs Creighton Odds
-Right Arrow
-Nebraska vs. Creighton College Basketball Preview
-Right Arrow
-Nebraska Basketball
-Right Arrow
-Creighton Basketball
-Right Arrow
-Nebraska vs. Creighton Pick, Betting Analysis
-Right Arrow
-How To Watch Nebraska vs Creighton
-### Top Stories
-[![College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://images.actionnetwork.com/blog/2026/12/Oregon-State-daniel.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
-NCAAB
-[College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
-Joshua Nunn
-Dec 4, 2026 EST
-[![Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://images.actionnetwork.com/blog/2026/12/AZ-StJohns-1252026.jpg)](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-10 hours ago
-[ PRO ![College Basketball Early Slate Picks, Betting Data, Parlay \(12/5\)](https://images.actionnetwork.com/blog/2026/12/arz-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-NCAAB
-[College Basketball Early Slate Picks, Betting Data, Parlay (12/5)](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-Alex Kolodziej
-3 hours ago
-[![Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Mingoooo.png)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-Charlie Disturco
-6 hours ago
-[![Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://images.actionnetwork.com/blog/2026/12/Louisville-Michigan-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
-Greg Waddell
-6 hours ago
-[![TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ndfi.jpg)](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-6 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=433905ce-81b6-4833-8b08-5554b5142a80&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d586d04-9a13-4e35-9a52-ff3684746e61&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=433905ce-81b6-4833-8b08-5554b5142a80&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d586d04-9a13-4e35-9a52-ff3684746e61&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=312bda80-e5e3-47f2-b72e-5df1e7fe3c7a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d586d04-9a13-4e35-9a52-ff3684746e61&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7740&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=312bda80-e5e3-47f2-b72e-5df1e7fe3c7a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d586d04-9a13-4e35-9a52-ff3684746e61&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7740&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/tcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# TCU vs Notre Dame Prediction, Pick, College Basketball Odds for Saturday, Dec. 5
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
-Betting Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 05, 2026, 05:21 AM EST
-Updated:
-Dec 05, 2026, 05:21 AM EST
-Credit:
-Dec 2, 2026; South Bend, Indiana, USA; Vanderbilt Commodores center Jayden Leverett (34) defends Notre Dame Fighting Irish forward Bryce Ruglass Dortch (4) during the second half at Purcell Pavilion at the Joyce Center. Mandatory Credit: Michael Caterina-Imagn Images
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [TCU](https://www.actionnetwork.com/ncaab/odds/tcu-horned-frogs) Horned Frogs take on the [Notre Dame](https://www.actionnetwork.com/ncaab/odds/notre-dame-fighting-irish) Fighting Irish in South Bend, IN. Tip-off is set for 2 p.m. ET on ESPNU.
-TCU is favored by 1.5 points on the spread with a moneyline of -110. The total is set at 151.5 points.
-Here’s my **TCU vs. Notre Dame prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
-* * *
-## TCU vs Notre Dame Prediction
-**Pick:[ Over 151.5 (Play to 155.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3293194034&context=action-articles&sport=basketball)**
-My**TCU vs Notre Dame best bet** is on the over. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## TCU vs Notre Dame Odds
-[![TCU Logo](https://static.sprtactn.co/teamlogos/ncaab/100/tcud.png)](https://www.actionnetwork.com/ncaab/odds/tcu-horned-frogs)
-Saturday, Dec 5
-2 p.m. ET
-ESPNU
-[![Notre Dame Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nd.png)](https://www.actionnetwork.com/ncaab/odds/notre-dame-fighting-irish)  
-| TCU Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -1.5 +102  |  151.5 -115o / -105u  | -110  |  
-| Notre Dame Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +1.5 -124  |  151.5 -115o / -105u  | -108  |  
+|  -5.5 -110  |  152.5 -110o / -110u  | -230  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **TCU vs Notre Dame spread:** TCU -1.5 (+102), Notre Dame +1.5 (-124)
-  * **TCU vs Notre Dame over/under:** 151.5 (-115o / -105u)
-  * **TCU vs Notre Dame moneyline:** TCU -110, Notre Dame -108
+  * **Xavier vs Cincinnati spread:** Xavier +5.5 (-110), Cincinnati -5.5 (-110)
+  * **Xavier vs Cincinnati over/under:** 152.5 (-110o / -110u)
+  * **Xavier vs Cincinnati moneyline:** Xavier +190, Cincinnati -230
 
 
 * * *
-## TCU vs Notre Dame College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/tcud.png)
-### TCU Basketball
-Believe it or not, the Horned Frogs' offense ranks inside the top five against top-100 teams, per Bart Torvik. Through four games, the Horned Frogs rank in the top 25 in effective field goal percentage, adjusted offensive efficiency, 3-point percentage and 2-point percentage.
-It's a very small sample size, but TCU still ranks 38th overall in adjusted offensive efficiency and is one of the most efficient 3-point shooting teams in the country, while also being one of the best at getting to the line.
-On the defensive side, the team has some flaws, but it should be battle-tested enough to know that the way to attack Notre Dame's offense is to lock down the perimeter.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nd.png)
-### Notre Dame Basketball
-The Fighting Irish's offense is unbelievable, ranking 11th in effective field goal percentage and 31st in adjusted offensive efficiency on Bart Torvik.
-However, Notre Dame's biggest issue is on the defensive end. It ranks 260th in 3-point percentage defense, 171st in close 2-point percentage defense and is one of the worst second-chance defensive teams in the country.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/tcud.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nd.png)
-## TCU vs. Notre Dame Pick, Betting Analysis
-The pace of play in this one should still have some pep in its step, as both teams rank inside the top 200 nationally in pace.
-With both teams possessing defensive flaws, paired with elite offenses, the over is the only play for this writer in this matchup.
-Both offenses are lethal from deep, and with Notre Dame's perimeter defense resembling a revolving door, the Horned Frogs should find plenty of quality looks from beyond the arc.
-TCU's defense also struggles to rebound and defend the mid-range, so if the Fighting Irish attack the rim, they should find a ton of success.
-I do lean with TCU, but this being its first true road game turned me off; just root for points!
-**Pick:[ Over 151.5 (Play to 155.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3293194034&context=action-articles&sport=basketball)**
+## Xavier vs Cincinnati College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/xav.png)
+### Xavier Basketball
+After a rough first season at the helm, Richard Pitino entered year two with a lot of momentum thanks to a strong offseason. The Musketeers are 7-2 right now, but nothing would feel better to the fans than a Crosstown Shootout win.
+The Musketeers didn’t take long to find their identity — defense. They rank 30th in defensive efficiency and are the ninth-tallest team in the country, per KenPom. Height and defense aren’t always mutually exclusive, though it helps.
+In Xavier’s case, the size and athleticism play well into Pitino’s fast-paced system (17th in adjusted tempo). He can deploy some pressure, which is used to force turnovers 23.1% of the time.
+Offense is a bit harder to find for Xavier. The Musketeers rank 88th in offensive efficiency, largely due to shooting a poor 30% from deep.
+I never forecasted Xavier to shoot well this season, but I expected them to be in the 33-34% range. That should be where the Musketeers level out at once guard Ruben Dominguez and forward Jovan Milicevic hit their career averages.
+Plus, freshman Kalek House and wing Gabriel Pozzato add more shooting flavor. Pitino inserted them into the starting five last game.
+Perhaps the best add of Xavier’s offseason is Mike Nwoko. The 6-foot-10 center leads the team with 13.9 points per game and even has a career-high five 3s.
+![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
+[Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
+Last 30d: 27-26-1 (-1.1u)
+Follow
+![LOU](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)
+![MICH](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)
+Louisville @ Michigan Picks
+Today
+/
+12:00 PM on Peacock/NBCSN
+•
+11.5k bets
+MICH +4.5
+-109 (1u)
+Copy Bet
+![MEM](https://assets.actionnetwork.com/26320_memphis.png)
+![BAY](https://static.sprtactn.co/teamlogos/ncaab/100/bay.png)
+Memphis @ Baylor Picks
+Today
+/
+12:00 PM on ESPN2
+•
+6.9k bets
+MEM +10.5
+-112 (1u)
+Copy Bet
+See All
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cind.png)
+### Cincinnati Basketball
+It took Jerrod Calhoun all of a month to earn the trust of Cincinnati fans, but he’ll earn extra goodwill with a win against Xavier.
+The Bearcats are 8-1, with their lone loss coming at home to [Minnesota](https://www.actionnetwork.com/ncaab/odds/minnesota-golden-gophers).
+Thus far, Cincinnati has shown itself to be a defensive-first team, ranking 27th in efficiency on that end of the floor. Similar to Xavier, the Bearcats are exquisite at getting takeaways, forcing turnovers 23% of the time.
+Plus, Cincinnati limits teams to 45% shooting on 2-pointers. In order to crack Calhoun’s defense, teams have to shoot well from 3, as over 46% of opponents' field goals come from downtown.
+I’d consider the interior the weak point of Cincinnati’s lineup. Calhoun primarily relies on Riley Allenspach, who averages 5.3 points per game, and Jayden Hastings, who averages 4.8 points with over three blocks per contest. Hastings will have to play a big role in keeping Nwoko in check.
+Shooting has been a sore spot for the Bearcats this season. They attempt 3s 38% of the time, which is just shy of what [Utah State](https://www.actionnetwork.com/ncaab/odds/utah-state-aggies) attempted under Calhoun last season.
+To me, that’s a result of Tylen Riley and Tyler Tejada — the two with the ball the majority of the time — being more opportunistic shooters. Both are over 40% from 3, but they hoist around three attempts per game.
+Tejada has been phenomenal for the Bearcats. The 6-foot-9 wing is a mismatch with his ability to make plays with the ball in his hands, averaging a team-high 14 points per game.
+The key is MJ Collins Jr. After posting strong numbers for Calhoun at Utah State, he’s dropped to 10 points per game and is shooting just 29% from deep.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/xav.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cind.png)
+## Xavier vs. Cincinnati Pick, Betting Analysis
+I still think the market is too low on Xavier.
+What sets the Musketeers apart is positional length and depth, which matches most of Cincinnati’s strengths.
+Since both teams want to force turnovers, it should lead to a faster tempo, which favors Xavier.
+These teams are closer to even in my view, so I’ll take the +5.5.
+**Pick:[ Xavier +5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3293482638&context=action-articles&sport=basketball)**
 * * *
-### How To Watch TCU vs Notre Dame
+### How To Watch Xavier vs Cincinnati
 Location:
-Purcell Pavilion in South Bend, IN
+Fifth Third Arena (OH) in Cincinnati, OH
 Date:
 Sat, Dec 5
 Tipoff Time:
-2:00 PM EST
+8:00 PM EST
 TV/Streaming:
-ESPNU
-TCU vs Notre Dame is scheduled for 2:00 PM EST live from Purcell Pavilion on Saturday. The game will be broadcast on ESPNU.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=TCU%20vs%20Notre%20Dame%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Saturday%2C%20Dec.%205&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+ESPN2
+Xavier vs Cincinnati is scheduled for 8:00 PM EST live from Fifth Third Arena (OH) on Saturday. The game will be broadcast on ESPN2.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fxavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=Xavier%20vs%20Cincinnati%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Saturday%2C%20Dec.%205&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fxavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fxavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
+![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
-Colby Marchio • Betting Analyst
+Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
+[Follow @seanpaulcbb on X](https://x.com/seanpaulcbb)
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-TCU vs Notre Dame Prediction
+Xavier vs Cincinnati Prediction
 Right Arrow
-TCU vs Notre Dame Odds
+Xavier vs Cincinnati Odds
 Right Arrow
-TCU vs Notre Dame College Basketball Preview
+Xavier vs Cincinnati College Basketball Preview
 Right Arrow
-TCU Basketball
+Xavier Basketball
 Right Arrow
-Notre Dame Basketball
+Cincinnati Basketball
 Right Arrow
-TCU vs. Notre Dame Pick, Betting Analysis
+Xavier vs. Cincinnati Pick, Betting Analysis
 Right Arrow
-How To Watch TCU vs Notre Dame
+How To Watch Xavier vs Cincinnati
 ### Top Stories
 [![College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://images.actionnetwork.com/blog/2026/12/Oregon-State-daniel.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
 Joshua Nunn
 Dec 4, 2026 EST
-[![Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://images.actionnetwork.com/blog/2026/12/AZ-StJohns-1252026.jpg)](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
+[![Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://images.actionnetwork.com/blog/2026/12/Purdue-IowaSt-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
 NCAAB
-[Arizona vs St. John’s Prediction, Best Bet, Odds: 2026 College Basketball Picks for – 12/5](https://www.actionnetwork.com/ncaab/arizona-wildcats-vs-st-johns-red-storm-prediction-pick-odds-college-basketball-saturday-december-5)
-Colby Marchio
-10 hours ago
-[ PRO ![College Basketball Early Slate Picks, Betting Data, Parlay \(12/5\)](https://images.actionnetwork.com/blog/2026/12/arz-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-NCAAB
-[College Basketball Early Slate Picks, Betting Data, Parlay (12/5)](https://www.actionnetwork.com/ncaab/college-basketball-early-slate-picks-betting-data-parlay-12-5)
-Alex Kolodziej
-3 hours ago
-[![Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Mingoooo.png)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Memphis vs Baylor Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-baylor-bears-prediction-pick-odds-college-basketball-saturday-december-5)
-Charlie Disturco
-6 hours ago
-[![Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://images.actionnetwork.com/blog/2026/12/Louisville-Michigan-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
-NCAAB
-[Louisville vs Michigan College Basketball Prediction, Odds, Time: NCAAB Picks for 12/5](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-michigan-wolverines-prediction-pick-odds-college-basketball-saturday-december-5)
+[Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
 Greg Waddell
-6 hours ago
-[![Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/Nebraska-vs-Creighton-12.5.26.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
+24 mins ago
+[![Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/fewer.jpg)](https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
 NCAAB
-[Nebraska vs Creighton Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-creighton-bluejays-prediction-pick-odds-college-basketball-saturday-december-5)
+[Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
 Colby Marchio
-6 hours ago
+5 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
+[![College Basketball Betting Power Ratings for Week 5](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+NCAAB
+[College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+Tanner McGrath
+Dec 1, 2026 EST
+[![Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://images.actionnetwork.com/blog/2026/12/KYYY.png)](https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
+Colby Marchio
+1 hour ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=132b6736-3e72-498e-aba6-db49f18bdaa7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0e233793-5876-46c3-bee3-22624e98d13f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=132b6736-3e72-498e-aba6-db49f18bdaa7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0e233793-5876-46c3-bee3-22624e98d13f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=42c40298-ce7e-468b-a981-965593388087&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0e233793-5876-46c3-bee3-22624e98d13f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7682&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=42c40298-ce7e-468b-a981-965593388087&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0e233793-5876-46c3-bee3-22624e98d13f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftcu-horned-frogs-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7682&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1796486576136-631467442&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b5abf766-9669-4f8b-afba-2d05d06f7eae&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c570d071-019f-4fc4-8d69-b555b17d0db9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fxavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b5abf766-9669-4f8b-afba-2d05d06f7eae&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c570d071-019f-4fc4-8d69-b555b17d0db9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fxavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=188c5acb-0a2e-4f40-a50b-3e608270f275&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c570d071-019f-4fc4-8d69-b555b17d0db9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fxavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7719&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=188c5acb-0a2e-4f40-a50b-3e608270f275&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c570d071-019f-4fc4-8d69-b555b17d0db9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fxavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7719&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 05, 2026, 11:36 AM EST
+Updated:
+Dec 05, 2026, 11:36 AM EST
+Credit:
+Nov 14, 2026; Spokane, WA, USA; Gonzaga Bulldogs head coach Mark Few looks on against the LSU Tigers during the second half at Spokane Arena. Mandatory Credit: James Snook-Imagn Images
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The [Gonzaga](https://www.actionnetwork.com/ncaab/odds/gonzaga-bulldogs) Bulldogs take on the [UCLA](https://www.actionnetwork.com/ncaab/odds/ucla-bruins) Bruins in Anaheim, CA. Tip-off is set for 11:30 p.m. ET on FOX.
+UCLA is favored by 1.5 points on the spread with a moneyline of -115. The total is set at 153.5 points.
+Here’s my **Gonzaga vs. UCLA prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
+* * *
+## Gonzaga vs UCLA Prediction
+**Pick:[Gonzaga +1.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3293015612&context=action-articles&sport=basketball)**
+My**Gonzaga vs UCLA best bet** is on the Bulldogs to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Gonzaga vs UCLA Odds
+[![Gonzaga Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gonz.png)](https://www.actionnetwork.com/ncaab/odds/gonzaga-bulldogs)
+Saturday, Dec 5
+11:30 p.m. ET
+FOX
+[![UCLA Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucla.png)](https://www.actionnetwork.com/ncaab/odds/ucla-bruins)  
+| Gonzaga Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +1.5 -115  |  153.5 -110o / -110u  | -104  |  
+| UCLA Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -1.5 -105  |  153.5 -110o / -110u  | -115  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **Gonzaga vs UCLA spread:** Gonzaga +1.5 (-115), UCLA -1.5 (-105)
+  * **Gonzaga vs UCLA over/under:** 153.5 (-110o / -110u)
+  * **Gonzaga vs UCLA moneyline:** Gonzaga -104, UCLA -115
+
+
+* * *
+## Gonzaga vs UCLA College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gonz.png)
+### Gonzaga Basketball
+Mark Few loaded up his non-conference schedule with one of the toughest in the country to gear his boys up for the season, building a pretty solid resume along the way.
+The Bulldogs may be 2-2 against top-50 teams, but they also have wins over two other teams inside the top 115.
+They've been very dominant on both ends of the floor, excelling at protecting the basketball, rebounding on both ends and attacking the rim.
+Coming off a tough loss to [Creighton](https://www.actionnetwork.com/ncaab/odds/creighton-bluejays), then following it up with a win over a non-Division I opponent to prepare for this matchup, the Bulldogs should be more than ready for the challenge.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucla.png)
+### UCLA Basketball
+Mick Cronin's boys worry me, mainly because they got shown up by [Saint Mary's](https://www.actionnetwork.com/ncaab/odds/saint-marys-gaels) last week.
+Does it make sense why that happened in that spot? Sure.
+But this is a very talented UCLA team that Cronin should have motivated to demolish any team in its path, especially a top-50 opponent. The Bruins have cleaned things up since, by beating [Georgetown](https://www.actionnetwork.com/ncaab/odds/georgetown-hoyas) and [Oregon](https://www.actionnetwork.com/ncaab/odds/oregon-ducks) by 12+ points.
+Could this writer have been too high on the Bruins, or stuck in his old ways of believing teams with this level of talent should demolish everyone in their path? Possibly. But I'm not changing my tune, and I'll get off my soapbox now.
+This matchup against Gonzaga at the Honda Center will be a great showcase of what to expect from the Bruins moving forward.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gonz.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucla.png)
+## Gonzaga vs. UCLA Pick, Betting Analysis
+The Bulldogs have played top-100 opponents extremely tough this season. Despite a 2-2 record against those teams, Gonzaga has lost by a combined two points.
+Coming off an overtime thriller against Creighton, Few's team should be extremely motivated, especially with last week's loss having time to marinate.
+On the other side, UCLA is coming off a demolition of Oregon, which doesn't mean much with Tony Stubblefield running the show.
+Few's team has navigated the seventh-toughest schedule through the first few weeks of the season, per Haslametrics, while UCLA has faced the 118th-toughest. Aside from the Bruins' win over [Arizona](https://www.actionnetwork.com/ncaab/odds/arizona-wildcats), they've taken their foot off the gas against everyone else.
+Losing to a very talented Saint Mary's team after three weeks of playing your little brother's AAU team is understandable. However, they are talented enough to be beating teams like Oregon and Georgetown by 20, not just 12.
+This is going to be a tough test for the Bruins because Few has the Bulldogs playing elite basketball away from home. They're excelling at defending both the interior and perimeter, avoiding unnecessary fouls and attacking the boards.
+If Gonzaga can continue its road-warrior ways, this could easily be the Bulldogs' game for the taking.
+**Pick:[Gonzaga +1.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3293015612&context=action-articles&sport=basketball) (Play to Zags ML -104)**
+* * *
+### How To Watch Gonzaga vs UCLA
+Location:
+Honda Center in Anaheim, CA
+Date:
+Sat, Dec 5
+Tipoff Time:
+11:30 PM EST
+TV/Streaming:
+FOX
+Gonzaga vs UCLA is scheduled for 11:30 PM EST live from Honda Center on Saturday. The game will be broadcast on FOX.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=Gonzaga%20vs%20UCLA%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Saturday%2C%20Dec.%205&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Colby Marchio • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Gonzaga vs UCLA Prediction
+Right Arrow
+Gonzaga vs UCLA Odds
+Right Arrow
+Gonzaga vs UCLA College Basketball Preview
+Right Arrow
+Gonzaga Basketball
+Right Arrow
+UCLA Basketball
+Right Arrow
+Gonzaga vs. UCLA Pick, Betting Analysis
+Right Arrow
+How To Watch Gonzaga vs UCLA
+### Top Stories
+[![College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://images.actionnetwork.com/blog/2026/12/Oregon-State-daniel.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
+NCAAB
+[College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
+Joshua Nunn
+Dec 4, 2026 EST
+[![Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://images.actionnetwork.com/blog/2026/12/Purdue-IowaSt-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
+Greg Waddell
+24 mins ago
+[![Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ruben.jpg)](https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
+Sean Paul
+9 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
+[![College Basketball Betting Power Ratings for Week 5](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+NCAAB
+[College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+Tanner McGrath
+Dec 1, 2026 EST
+[![Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://images.actionnetwork.com/blog/2026/12/KYYY.png)](https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
+Colby Marchio
+1 hour ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a3acc496-a2ad-4bf8-85c2-6ff53028e6dc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f97b685-52b0-4a2a-b610-e230903acf76&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a3acc496-a2ad-4bf8-85c2-6ff53028e6dc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f97b685-52b0-4a2a-b610-e230903acf76&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9da17bee-051f-4141-8f69-622e6422149a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f97b685-52b0-4a2a-b610-e230903acf76&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7689&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9da17bee-051f-4141-8f69-622e6422149a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f97b685-52b0-4a2a-b610-e230903acf76&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7689&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/northwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Northwestern vs BYU Predictions, Start Time, Odds: NCAAB Picks for Saturday
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 05, 2026, 03:15 PM EST
+Updated:
+Dec 05, 2026, 03:15 PM EST
+Credit:
+IMAGN IMAGES via Reuters Connect. Pictured: Kevin Young (BYU)
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The [Northwestern](https://www.actionnetwork.com/ncaab/odds/northwestern-wildcats) Wildcats take on the [BYU](https://www.actionnetwork.com/ncaab/odds/byu-cougars) Cougars in Salt Lake City, Utah. Tip-off is set for 4 p.m. ET on Peacock/NBCSN.
+BYU is favored by 14.5 points on the spread with a moneyline of -1350. The total is set at 149.5 points.
+Here’s my **Northwestern vs. BYU prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 5, 2026.
+* * *
+## Northwestern vs BYU Prediction
+**Pick:[ BYU -15.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3293338076&context=playbook-slack-quickslip&sport=basketball)**
+My**Northwestern vs BYU best bet** is on the Cougars to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Northwestern vs BYU Odds, Spread
+[![Northwestern Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nw.png)](https://www.actionnetwork.com/ncaab/odds/northwestern-wildcats)
+Saturday, Dec 5
+4 p.m. ET
+Peacock/NBCSN
+[![BYU Logo](https://assets.actionnetwork.com/773841_byu.png)](https://www.actionnetwork.com/ncaab/odds/byu-cougars)  
+| Northwestern Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +14.5 -106  |  149.5 -109o / -111u  | +800  |  
+| BYU Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -14.5 -114  |  149.5 -109o / -111u  | -1350  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Northwestern vs BYU spread:** Northwestern +14.5 (-106), BYU -14.5 (-114)
+  * **Northwestern vs BYU over/under:** 149.5 (-109o / -111u)
+  * **Northwestern vs BYU moneyline:** Northwestern +800, BYU -1350
+
+
+* * *
+## Northwestern vs BYU College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nw.png)
+### Northwestern Basketball
+One of the saddest teams in the Big Ten has to be Northwestern.
+With four losses on the season, the now-No. 111 team in Bart Torvik's rankings has endured some tough defeats. A 20-point loss to [DePaul](https://www.actionnetwork.com/ncaab/odds/depaul-blue-demons) was followed by a 22-point defeat to [Columbia](https://www.actionnetwork.com/ncaab/odds/columbia-lions), a 17-point drubbing to [Virginia Tech](https://www.actionnetwork.com/ncaab/odds/virginia-tech-hokies) and, most recently, a nine-point loss to [Wisconsin](https://www.actionnetwork.com/ncaab/odds/wisconsin-badgers).
+This team struggles against top-100 opponents. Did the Wildcats take down No. 109 [Dayton](https://www.actionnetwork.com/ncaab/odds/dayton-flyers) by double digits? Yes, but the Flyers aren't exactly looking sexy either.
+However, this matchup in Salt Lake City is one the Wildcats could keep interesting, that is, if the Cougars are looking ahead.
+I still think this is going to be a tough one for Chris Collins and his team.
+![Header First Logo](https://assets.actionnetwork.com/773841_byu.png)
+### BYU Basketball
+The Cougars have just one loss on the season, sitting at 7-1 after falling to [Ole Miss](https://www.actionnetwork.com/ncaab/odds/ole-miss-rebels) last Tuesday.
+Outside of that defeat, Kevin Young's boys have looked pretty solid, boasting one of the best offenses in the country to go along with a top-75 defense.
+The team's biggest issue at the moment is defending the rim, ranking 35th-worst nationally in close 2-point percentage defense.
+Aside from that, the Cougars are one of the best defensive rebounding teams in the country.
+Drawing a pretty weak Northwestern team shouldn't be a tough game to get through, especially with the location working in BYU's favor.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nw.png)
+![Header Second Logo](https://assets.actionnetwork.com/773841_byu.png)
+## Northwestern vs BYU Pick, Betting Analysis
+It has to be BYU, even with [Utah State](https://www.actionnetwork.com/ncaab/odds/utah-state-aggies) looming for the Cougars following this matchup.
+BYU has all the advantages. Even though this is technically a neutral-site game, it's a home game for the No. 21 team in the country. Not many die-hard Wildcats fans will be in attendance for this one.
+Not to mention, Northwestern has been atrocious against top-100 teams this season, losing by an average of 15.33 points in its three matchups.
+Overall, the Wildcats have struggled to get shots off without having them blocked, rebound on both ends of the floor and draw fouls, ranking in the bottom 100 nationally in all three categories.
+BYU, on the other hand, ranks eighth in defensive rebounding and 38th in free-throw rate defense, so Northwestern is going to have its hands full.
+BYU owns one of the best offenses in the country and has all the talent to demolish the Wildcats. We just have to hope Young has his squad focused on the task at hand.
+**Pick:[ BYU -15.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3293338076&context=playbook-slack-quickslip&sport=basketball)**
+* * *
+### How To Watch Northwestern vs BYU
+Location:
+Delta Center in Salt Lake City, UT
+Date:
+Sat, Dec 5
+Tipoff Time:
+4:00 PM EST
+TV/Streaming:
+Peacock/NBCSN
+Northwestern vs BYU is scheduled for 4:00 PM EST live from Delta Center on Saturday. The game will be broadcast on Peacock/NBCSN.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnorthwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)[](https://twitter.com/intent/tweet?text=Northwestern%20vs%20BYU%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Saturday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnorthwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnorthwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Colby Marchio • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Northwestern vs BYU Prediction
+Right Arrow
+Northwestern vs BYU Odds, Spread
+Right Arrow
+Northwestern vs BYU College Basketball Preview
+Right Arrow
+Northwestern Basketball
+Right Arrow
+BYU Basketball
+Right Arrow
+Northwestern vs BYU Pick, Betting Analysis
+Right Arrow
+How To Watch Northwestern vs BYU
+### Top Stories
+[![College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://images.actionnetwork.com/blog/2026/12/Oregon-State-daniel.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
+NCAAB
+[College Basketball Best Bets: 3 NCAAB Picks for Saturday, December 5](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-saturday-december-5)
+Joshua Nunn
+Dec 4, 2026 EST
+[![Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://images.actionnetwork.com/blog/2026/12/Purdue-IowaSt-NCAAB-12_5.jpg)](https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Purdue vs Iowa State Predictions, Start Time, Odds: NCAAB Picks for Saturday](https://www.actionnetwork.com/ncaab/purdue-boilermakers-vs-iowa-state-cyclones-prediction-pick-odds-college-basketball-saturday-december-5)
+Greg Waddell
+24 mins ago
+[![Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/ruben.jpg)](https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Xavier vs Cincinnati Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-cincinnati-bearcats-prediction-pick-odds-college-basketball-saturday-december-5)
+Sean Paul
+9 hours ago
+[![Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://images.actionnetwork.com/blog/2026/12/fewer.jpg)](https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
+NCAAB
+[Gonzaga vs UCLA Prediction, Pick, College Basketball Odds for Saturday, Dec. 5](https://www.actionnetwork.com/ncaab/gonzaga-bulldogs-vs-ucla-bruins-prediction-pick-odds-college-basketball-saturday-december-5)
+Colby Marchio
+5 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
+[![College Basketball Betting Power Ratings for Week 5](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+NCAAB
+[College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
+Tanner McGrath
+Dec 1, 2026 EST
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1178bd75-9f56-4d1f-9a8e-dad5cd4f66ae&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=03b3fac9-d306-43fe-a4f4-75b3b7f6a4d8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnorthwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1178bd75-9f56-4d1f-9a8e-dad5cd4f66ae&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=03b3fac9-d306-43fe-a4f4-75b3b7f6a4d8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnorthwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cd33eda9-5530-4a6f-b009-711768add3e6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=03b3fac9-d306-43fe-a4f4-75b3b7f6a4d8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnorthwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7710&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cd33eda9-5530-4a6f-b009-711768add3e6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=03b3fac9-d306-43fe-a4f4-75b3b7f6a4d8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnorthwestern-wildcats-vs-byu-cougars-prediction-pick-odds-college-basketball-saturday-december-5&tw_engaged_ms=7710&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1796504585353-245589055&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
