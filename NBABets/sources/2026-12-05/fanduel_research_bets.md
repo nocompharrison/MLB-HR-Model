@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-05 16:37 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-05 17:07 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-6h
+7h
 Link
 ![NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7c7ba9ad5d3a5c72c3f8527869ae5a1a0d406748-2048x1365.jpg%3Frect%3D0%2C177%2C1878%2C929%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -35,7 +35,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 _Celtics at Pistons, 7:30 p.m. ET_
 8+ Rebounds
 [Ausar Thompson](https://sportsbook.fanduel.com/teams/nba/roster/ausar-thompson-3193)
--104
+-106
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-detroit-pistons-36372155)
 Odds/lines subject to change
@@ -96,7 +96,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
-6h
+7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's Cup games?
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -193,7 +193,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
-6h
+7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's Cup games?
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -247,7 +247,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### [Ausar Thompson 8+ Rebounds (-104)](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-detroit-pistons-36372155?tab=player-rebounds)
 8+ Rebounds
 [Ausar Thompson](https://sportsbook.fanduel.com/teams/nba/roster/ausar-thompson-3193)
--104
+-106
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-detroit-pistons-36372155)
 Odds/lines subject to change
@@ -291,7 +291,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
-6h
+7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's Cup games?
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
