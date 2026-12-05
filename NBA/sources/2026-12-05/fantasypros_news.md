@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-05 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-05 18:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Karl-Anthony Towns](https://images.fantasypros.com/images/players/nba/3012/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)
+C - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/karl-anthony-towns.php)  
+[» More News](https://www.fantasypros.com/nba/news/karl-anthony-towns.php)
+[Karl-Anthony Towns (Achilles) off injury report Sunday](https://www.fantasypros.com/nba/news/624607/karl-anthony-towns-achilles-off-injury-report-sunday.php)  
+
+Sat, Dec 5th 6:11pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Karl-Anthony Towns (Achilles) is off of the injury report for Sunday’s matchup between the New York Knicks and Washington Wizards according to Fred Katz. (Source: [Fred Katz on Twitter](https://x.com/fredkatz/status/2129346012087226418?a=iliA8oxYc767sxpewcM&s=46))
+**_Fantasy Impact:_** Towns returns after a one-game absence for head coach Mike Brown, providing the versatile New York starting five with another impactful option against the Wizards Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Rudy Gobert](https://images.fantasypros.com/images/players/nba/2809/headshot/100x100.png)](https://www.fantasypros.com/nba/players/rudy-gobert.php)
+C - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/rudy-gobert.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/rudy-gobert.php)  
+[» More News](https://www.fantasypros.com/nba/news/rudy-gobert.php)
+[Rudy Gobert (foot) off injury report Sunday ](https://www.fantasypros.com/nba/news/624606/rudy-gobert-foot-off-injury-report-sunday.php)  
+
+Sat, Dec 5th 6:08pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Rudy Gobert (foot) is off of the injury report for Sunday’s contest between the Minnesota Timberwolves and Los Angeles Clippers the team announced. (Source: [Minnesota Timberwolves PR on Twitter](https://x.com/twolves_pr/status/2129335215801692478?a=eBRYi7xID7o4CqmYd80&s=46))
+**_Fantasy Impact:_** Gobert is back after sitting out Wednesday for head coach Chris Finch, boosting the Minnesota starting five against the Clippers Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Kyrie Irving](https://images.fantasypros.com/images/players/nba/2074/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kyrie-irving.php)
 G - DAL
 [» Rankings](https://www.fantasypros.com/nba/players/kyrie-irving.php)  
@@ -256,34 +284,6 @@ Fri, Dec 4th 5:31pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Jaylen Brown (hamstring) remains out for Friday’s matchup between the Philadelphia 76ers and Atlanta Hawks according to Adam Aaronson. (Source: [Adam Aaronson on Twitter ](https://x.com/sixersadam/status/2128610329232027881?a=842YPcPPl-W2d_EqGao&s=46))
 **_Fantasy Impact:_** Brown will sit for a fifth consecutive contest while counting to work through the nagging hamstring strain, with Anfernee Simons and Kentavious Caldwell-Pope likely to see increased minutes against the Hawks Friday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tobias Harris](https://images.fantasypros.com/images/players/nba/2252/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tobias-harris.php)
-F - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/tobias-harris.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tobias-harris.php)  
-[» More News](https://www.fantasypros.com/nba/news/tobias-harris.php)
-[Tobias Harris (calf) participates in shootaround Friday ](https://www.fantasypros.com/nba/news/624449/tobias-harris-calf-participates-shootaround-friday.php)  
-
-Fri, Dec 4th 4:00pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Tobias Harris participated in the Spurs’ shootaround ahead of Friday’s game against the Mavericks. (Source: [San Antonio Express News](https://www.expressnews.com/sports/spurs/article/tobias-harris-spurs-debut-horizon-workout-g-22564915.php))
-**_Fantasy Impact:_** Harris appears to be getting closer to making his season debut. He also participated in a G League practice on Thursday. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Quenton Jackson](https://images.fantasypros.com/images/players/nba/5592/headshot/100x100.png)](https://www.fantasypros.com/nba/players/quenton-jackson.php)
-G - IND
-[» Rankings](https://www.fantasypros.com/nba/players/quenton-jackson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/quenton-jackson.php)  
-[» More News](https://www.fantasypros.com/nba/news/quenton-jackson.php)
-[Quenton Jackson (foot) to miss 10-to-12 weeks](https://www.fantasypros.com/nba/news/624448/quenton-jackson-foot-to-miss-10-to-12-weeks.php)  
-
-Fri, Dec 4th 3:58pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Quenton Jackson has been diagnosed with a Jones fracture and will be sidelined for 10-12 weeks. (Source: [Dustin Dopirak on Twitter](https://x.com/DustinDopirak/status/2128921000276332894))
-**_Fantasy Impact:_** Jackson suffered the injury during Wednesday’s win over the Hawks. Tyrese Haliburton and T.J. McConnell will both see more run when they're on the court. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

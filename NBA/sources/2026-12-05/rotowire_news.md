@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-05 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-05 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,30 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
+[Dejounte Murray](https://www.rotowire.com/basketball/player/dejounte-murray-3856)[Questionable Sunday](https://www.rotowire.com/basketball/headlines/dejounte-murray-injury-questionable-sunday-542467)
+**G** Phoenix Suns
+Not Injury Related
+December 5, 2026
+Murray is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_15PM.pdf) for Sunday's game against the Rockets due to return to competition reconditioning.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Tari Eason](https://www.rotowire.com/basketball/player/tari-eason-5704)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/tari-eason-injury-questionable-for-sunday-542466)
+**F** Houston Rockets
+Illness
+December 5, 2026
+Eason (illness) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_00PM.pdf) for Sunday's game against the Suns.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Isaiah Crawford](https://www.rotowire.com/basketball/player/isaiah-crawford-6313)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/isaiah-crawford-injury-questionable-for-sunday-542465)
+**F** Houston Rockets
+Knee
+December 5, 2026
+Crawford (knee) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_00PM.pdf) Sunday's game against Phoenix.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
 [Matisse Thybulle](https://www.rotowire.com/basketball/player/matisse-thybulle-4802)[Available to face Thunder](https://www.rotowire.com/basketball/headlines/matisse-thybulle-news-available-to-face-thunder-542464)
 **F** Los Angeles Lakers
@@ -177,29 +201,6 @@ Murray-Boyles is now fully healthy after getting kicked in the shin during Tuesd
 **F** Toronto Raptors
 December 5, 2026
 Barnes (knee/elbow) will play in Monday's game against the Hornets, [Vivek Jacob of the Raptors' official site](https://x.com/vivekmjacob/status/2129274515016618361?a=LmHGyQBE2QW6ekATJy8&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)[Progressing in recovery](https://www.rotowire.com/basketball/headlines/rj-barrett-injury-progressing-in-recovery-542430)
-**F** Toronto Raptors
-Hamstring
-December 5, 2026
-Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, [Michael Grange of Sportsnet.ca](https://x.com/michaelgrange/status/2129273058946904435?a=HAIcgMcJlBPruW_FUac&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Ebuka Okorie](https://www.rotowire.com/basketball/player/ebuka-okorie-6990)[Available Saturday](https://www.rotowire.com/basketball/headlines/ebuka-okorie-news-available-saturday-542429)
-**G** Detroit Pistons
-December 5, 2026
-Okorie (oblique) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45PM.pdf) for Saturday's game against Boston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)[Limited in Saturday's practice](https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-limited-in-saturdays-practice-542427)
-**F** Miami Heat
-Ankle
-December 5, 2026
-Larsson (ankle) was a limited participant in Saturday's practice, [Eric Nehm of The Athletic](https://x.com/eric_nehm/status/2129268930518904876?a=8PNjUB_2UnloWOyPx8s&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
