@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-05 11:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-05 16:05 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -9,17 +9,27 @@ Markdown Content:
 
 Skip to main content Skip to navigation
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401909450)
+[](https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons)
 
-[* ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phi.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHI 98 * ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/atl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ATL 107](https://www.espn.com/nba/game/_/gameId/401909450/76ers-hawks)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons)[Tickets](https://www.vividseats.com/detroit-pistons-tickets-little-caesars-arena-12-4-2026--sports-nba-basketball/production/7502785?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
 
-Final
+*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS  14-8  
+*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET  14-7  
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401909451)
+7:30 PM
 
-[* ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sa.png&w=32&h=32&scale=crop&cquality=40&location=origin)SA 129 * ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/dal.png&w=32&h=32&scale=crop&cquality=40&location=origin)DAL 122](https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks)
+Prime Video
 
-Final
+[](https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers)
+
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers)[Tickets](https://www.vividseats.com/portland-trail-blazers-tickets-moda-center-12-4-2026--sports-nba-basketball/production/7502849?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
+
+*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  15-8  
+*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/por.png&w=32&h=32&scale=crop&cquality=40&location=origin)POR  15-7  
+
+10:00 PM
+
+Prime Video
 
 [Full Scoreboard »](https://www.espn.com/nba/scoreboard)
 
@@ -84,7 +94,7 @@ Final
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Norman Powell](https://www.espn.com/nba/player/_/id/2595516/norman-powell) | G | Dec 10 | Out | Dec 2: Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers. |
+| [Norman Powell](https://www.espn.com/nba/player/_/id/2595516/norman-powell) | G | Dec 10 | Out | Dec 5: Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago Sports Network reports. |
 | [Caleb Wilson](https://www.espn.com/nba/player/_/id/5095151/caleb-wilson) | F | Dec 13 | Out | Nov 12: Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports. |
 
 ![Image 13: Cleveland Cavaliers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cle.png&h=40&w=40)Cleveland Cavaliers
@@ -115,7 +125,6 @@ Final
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Ebuka Okorie](https://www.espn.com/nba/player/_/id/5258459/ebuka-okorie) | G | Dec 5 | Out | Dec 4: Okorie (oblique) is questionable for Saturday's game versus Boston. |
 | [Cade Cunningham](https://www.espn.com/nba/player/_/id/4432166/cade-cunningham) | G | Dec 13 | Out | Dec 4: Cunningham (knee) won't play Saturday against the Celtics. |
 | [Jalen Duren](https://www.espn.com/nba/player/_/id/4433621/jalen-duren) | C | Dec 13 | Out | Dec 2: Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports. |
 | [Taurean Prince](https://www.espn.com/nba/player/_/id/2990962/taurean-prince) | F | Dec 26 | Out | Nov 24: Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports. |
@@ -136,7 +145,6 @@ Final
 | [Quenton Jackson](https://www.espn.com/nba/player/_/id/4592829/quenton-jackson) | G | Feb 26 | Out | Dec 4: Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star. |
 | [T.J. McConnell](https://www.espn.com/nba/player/_/id/2530530/tj-mcconnell) | G | Dec 7 | Day-To-Day | Dec 3: McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports. |
 | [Tyrese Haliburton](https://www.espn.com/nba/player/_/id/4396993/tyrese-haliburton) | G | Dec 7 | Out | Dec 2: Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks. |
-| [Johnny Furphy](https://www.espn.com/nba/player/_/id/5157066/johnny-furphy) | G | Dec 13 | Out | Dec 2: Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday. |
 | [Ben Sheppard](https://www.espn.com/nba/player/_/id/4433076/ben-sheppard) | G | Jan 2 | Out | Oct 28: Head coach Rick Carlise confirmed Sheppard will miss "months" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports. |
 
 ![Image 19: LA Clippers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/lac.png&h=40&w=40)LA Clippers
@@ -170,7 +178,7 @@ Final
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Pelle Larsson](https://www.espn.com/nba/player/_/id/4601025/pelle-larsson) | G | Dec 7 | Day-To-Day | Dec 3: Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports. |
+| [Pelle Larsson](https://www.espn.com/nba/player/_/id/4601025/pelle-larsson) | G | Dec 7 | Day-To-Day | Dec 5: Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports. |
 
 ![Image 23: Milwaukee Bucks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mil.png&h=40&w=40)Milwaukee Bucks
 
@@ -194,18 +202,19 @@ Final
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Jalen Green](https://www.espn.com/nba/player/_/id/4437244/jalen-green) | G | Dec 7 | Day-To-Day | Dec 5: Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports. |
 | [Herbert Jones](https://www.espn.com/nba/player/_/id/4277813/herbert-jones) | F | Dec 7 | Day-To-Day | Dec 3: Jones (knee) is out for Wednesday's game against the Lakers. |
 | [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Dec 7 | Day-To-Day | Dec 3: Mathurin (foot) is out for Wednesday's game against the Lakers. |
-| [Jalen Green](https://www.espn.com/nba/player/_/id/4437244/jalen-green) | G | Dec 7 | Day-To-Day | Dec 3: Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports. |
 | [Julian Reese](https://www.espn.com/nba/player/_/id/4683742/julian-reese) | F | Dec 6 | Day-To-Day | Nov 25: The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday. |
 
 ![Image 26: New York Knicks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ny.png&h=40&w=40)New York Knicks
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Andre Drummond](https://www.espn.com/nba/player/_/id/6585/andre-drummond) | C | Dec 6 | Out | Dec 4: Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday. |
-| [Karl-Anthony Towns](https://www.espn.com/nba/player/_/id/3136195/karl-anthony-towns) | C | Dec 6 | Day-To-Day | Dec 3: Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports. |
-| [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 6 | Day-To-Day | Dec 3: Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee. |
+| [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 6 | Day-To-Day | Dec 5: Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports. |
+| [Karl-Anthony Towns](https://www.espn.com/nba/player/_/id/3136195/karl-anthony-towns) | C | Dec 6 | Day-To-Day | Dec 5: Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports. |
+| [Andre Drummond](https://www.espn.com/nba/player/_/id/6585/andre-drummond) | C | Dec 6 | Out | Dec 5: Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports. |
+| [Jaden Akins](https://www.espn.com/nba/player/_/id/4683730/jaden-akins) | G | Dec 6 | Day-To-Day |  |
 
 ![Image 27: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
 
@@ -222,10 +231,10 @@ Final
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Izaiyah Nelson](https://www.espn.com/nba/player/_/id/5107251/izaiyah-nelson) | F | Dec 14 | Out | Dec 5: Nelson (ankle) has been ruled out for Sunday's game against Cleveland. |
+| [Noah Penda](https://www.espn.com/nba/player/_/id/5214637/noah-penda) | F | Dec 14 | Out | Dec 5: Penda (hamstring) has been ruled out for Sunday's game at Cleveland. |
+| [Jonathan Isaac](https://www.espn.com/nba/player/_/id/4065654/jonathan-isaac) | F | Dec 14 | Out | Dec 5: Isaac (knee) has been ruled out for Sunday's game against the Cavaliers. |
 | [Paolo Banchero](https://www.espn.com/nba/player/_/id/4432573/paolo-banchero) | F | Dec 14 | Out | Dec 4: Banchero (ankle) is "progressing well" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports. |
-| [Izaiyah Nelson](https://www.espn.com/nba/player/_/id/5107251/izaiyah-nelson) | F | Dec 6 | Out | Nov 29: Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons. |
-| [Jonathan Isaac](https://www.espn.com/nba/player/_/id/4065654/jonathan-isaac) | F | Dec 6 | Out | Nov 29: Isaac (knee) has been ruled out for Sunday's game against the Pistons. |
-| [Noah Penda](https://www.espn.com/nba/player/_/id/5214637/noah-penda) | F | Dec 6 | Out | Nov 29: Penda (hamstring) has been ruled out for Sunday's game against the Pistons. |
 
 ![Image 29: Philadelphia 76ers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phi.png&h=40&w=40)Philadelphia 76ers
 
@@ -248,7 +257,7 @@ Final
 | --- | --- | --- | --- | --- |
 | [Yang Hansen](https://www.espn.com/nba/player/_/id/5217746/yang-hansen) | C | Dec 12 | Out | Dec 4: Hansen (ankle) is out for Saturday's game against the Grizzlies. |
 | [Robert Williams III](https://www.espn.com/nba/player/_/id/4066211/robert-williams-iii) | C | Dec 5 | Out | Dec 4: Williams (illness) is listed as questionable for Saturday's game against the Grizzlies. |
-| [Jrue Holiday](https://www.espn.com/nba/player/_/id/3995/jrue-holiday) | G | Dec 5 | Day-To-Day | Dec 4: Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness. |
+| [Jrue Holiday](https://www.espn.com/nba/player/_/id/3995/jrue-holiday) | G | Dec 12 | Day-To-Day | Dec 4: Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness. |
 | [Damian Lillard](https://www.espn.com/nba/player/_/id/6606/damian-lillard) | G | Dec 12 | Out | Dec 4: Lillard (calf) has been ruled out for Saturday's game against Memphis. |
 | [Vit Krejci](https://www.espn.com/nba/player/_/id/4578893/vit-krejci) | G | Jan 12 | Out | Nov 11: Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports. |
 | [Shaedon Sharpe](https://www.espn.com/nba/player/_/id/4914336/shaedon-sharpe) | G | Mar 2 | Out | Aug 24: Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN. |
@@ -271,12 +280,9 @@ Final
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [RJ Barrett](https://www.espn.com/nba/player/_/id/4395625/rj-barrett) | F | Dec 13 | Out | Dec 5: Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports. |
 | [Kawhi Leonard](https://www.espn.com/nba/player/_/id/6450/kawhi-leonard) | F | Dec 13 | Out | Dec 4: Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN. |
-| [Collin Murray-Boyles](https://www.espn.com/nba/player/_/id/5093267/collin-murray-boyles) | F | Dec 7 | Day-To-Day | Dec 3: Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports. |
 | [Trayce Jackson-Davis](https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis) | F | Dec 7 | Day-To-Day | Dec 3: Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports. |
-| [Scottie Barnes](https://www.espn.com/nba/player/_/id/4433134/scottie-barnes) | F | Dec 7 | Day-To-Day | Dec 3: Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports. |
-| [Immanuel Quickley](https://www.espn.com/nba/player/_/id/4395724/immanuel-quickley) | G | Dec 7 | Day-To-Day | Dec 3: Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic |
-| [RJ Barrett](https://www.espn.com/nba/player/_/id/4395625/rj-barrett) | F | Dec 13 | Out | Dec 1: Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports. |
 
 ![Image 35: Utah Jazz](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/utah.png&h=40&w=40)Utah Jazz
 
@@ -297,89 +303,49 @@ Final
 
 Data Provided by Rotowire
 
-Sponsored Headlines
+You May Like
 
-[](https://www.leaffilterusa.com/lp)[All-in-1 Gutter Cost for 1500 Sq Ft Home All-In-1 Gutter System | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://www.leaffilterusa.com/lp "All-in-1 Gutter Cost for 1500 Sq Ft Home")
+[](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement)[Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told Adjustable compression, side stabilizers and a gel pad to support your knee on stairs and long walks. Over 20,000 happy customers, HSA/FSA eligible, with a 90-day money-back guarantee.PeakFlex | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement "Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told")
 
-Undo
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
 
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
+[](https://financefalcons.com/best-savings-accounts-t)[Where Should Your Emergency Fund Live?Compare online savings accounts for your emergency fund. Check rates, minimums and fees from several banks.Comparisun | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Get Offer](https://financefalcons.com/best-savings-accounts-t "Where Should Your Emergency Fund Live?")
 
-Undo
+[](https://www.beautyskinjournal.com/pages/im-62-strangers-think-im-42-ob-lng)[The Secret Ingredient Koreans Use to Slow Down Aging Try This Korean Cream Before Getting Botox Koriderm | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://www.beautyskinjournal.com/pages/im-62-strangers-think-im-42-ob-lng "The Secret Ingredient Koreans Use to Slow Down Aging")
 
-[](https://www.leaffilterusa.com/lp)[Don't Buy New Gutters. Get A 3-in-1 System Instead All-In-1 Gutter System | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://www.leaffilterusa.com/lp "Don't Buy New Gutters. Get A 3-in-1 System Instead")
-
-Undo
-
-[](https://www.temu.com/ul/kuiper/un1.html)[Temu's Big Holiday Sale is On Discover incredible savings across categories. Your holiday shopping starts here. Shop now on Temu.TEMU | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Shop Now](https://www.temu.com/ul/kuiper/un1.html "Temu's Big Holiday Sale is On")
-
-Undo
-
-[](https://www.grammarly.com/a)[Step Up To Pro And Perfect Your Executive Tone Make every message sound exactly how you intend. Easily adapt your style for different audiences and situations. See how.Grammarly | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://www.grammarly.com/a "Step Up To Pro And Perfect Your Executive Tone")
-
-Undo
-
-[](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement)[Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told Adjustable compression, side stabilizers and a gel pad to support your knee on stairs and long walks. Over 20,000 happy customers, HSA/FSA eligible, with a 90-day money-back guarantee.PeakFlex | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement "Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told")
-
-Undo
-
-[](https://www.weeklyfinancialsolutions.com/a/open-program-fdr-5)[Pay Off Credit Card Debt Without a Loan There's a program designed for people who owe at least $20,000.Weekly Financial Solutions | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.weeklyfinancialsolutions.com/a/open-program-fdr-5 "Pay Off Credit Card Debt Without a Loan")
-
-Undo
-
-[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are A newer online application process has lowered costs for many people in their 50s and 60s. Takes about 10 minutes to check your rate.Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
-
-Undo
-
-[](https://get.thetradingpub.com/rs-day-trading-cheat-sheet-lp-ext-adn)[Stop Losing on False Breakouts: 23 Day Trade Rules The TradingPub | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Get Offer](https://get.thetradingpub.com/rs-day-trading-cheat-sheet-lp-ext-adn "Stop Losing on False Breakouts: 23 Day Trade Rules")
-
-Undo
+[](https://financefalcons.com/best-savings-accounts-t)[See Online Savings Rates From Several Banks Review online savings options from several banks and compare requirements side by side. Rates are variable.Comparisun | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Get Offer](https://financefalcons.com/best-savings-accounts-t "See Online Savings Rates From Several Banks")
 
 ### NBA News
 
-[![Image 37: Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755799_600x400_3-2.jpg&w=220) ## Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win Victor Wembanyama believes the Spurs have "the best lineup in the NBA" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals. * 8h * Tim MacMahon](https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win)
+[![Image 37: Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755910_1296x729_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday Jim McCormick breaks down Saturday's two-game NBA slate, highlighting the fantasy streamers to add and bets to make. * 4h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50692608/fantasy-basketball-tips-nba-betting-picks-today)
 
-[![Image 38: 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755792_608x342_16-9.jpg&w=220) ## 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals. * 9h * ESPN](https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates)
+[![Image 38: Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755799_600x400_3-2.jpg&w=220) ## Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win Victor Wembanyama believes the Spurs have "the best lineup in the NBA" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals. * 4h * Tim MacMahon](https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win)
 
-[![Image 39: Nuggets face the Kings on 3-game slide](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937102.png?templateId=espn.all.awayhome.1x1.1) ## Nuggets face the Kings on 3-game slide Sacramento Kings (2-19, 15th in the Western Conference) vs. Denver Nuggets (11-9, seventh in the Western Conference) * 9h](https://www.espn.com/nba/preview/_/gameId/401937102)
+[![Image 39: 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755792_608x342_16-9.jpg&w=220) ## 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals. * 14h * ESPN](https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)
+[](https://watchlist.wallstaccess.com/emerging-opportunities)[We Think This Stock Could Be The Next Top Gainer Investors are taking a close look at this emerging stock opportunity Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "We Think This Stock Could Be The Next Top Gainer")
+
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)
 
 Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
 Read More
 
-Undo
-
 Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
 Read More
-
-Undo
 
 How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
 Read More
 
-Undo
-
 The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
 Read More
-
-Undo
-
-[](https://zekear.com/products/cordless-mini-rotary-tool-kit)[DIY Lovers Are Taking a Closer Look at This 6-Speed Engraving Pen From personalized wooden gifts to miniature models and jewelry projects, explore more creative possibilities with this rechargeable engraving pen.Zekear | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Shop Now](https://zekear.com/products/cordless-mini-rotary-tool-kit "DIY Lovers Are Taking a Closer Look at This 6-Speed Engraving Pen")
-
-Undo
-
-[](https://www.mnbasd77.com/aff_c)[Here's The Average Price of a 6-Hour Gutter Guards Upgrade In North Charleston HomeBuddy | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.mnbasd77.com/aff_c "Here's The Average Price of a 6-Hour Gutter Guards Upgrade In North Charleston")
-
-Undo
 
 ![Image 40: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
