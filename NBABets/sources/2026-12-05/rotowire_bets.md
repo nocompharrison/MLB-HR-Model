@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 16:09 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 16:37 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 5
 Get the best NBA bets today, with four expert NBA Cup quarterfinal player prop picks on points, rebounds and three-pointers, plus odds from top sportsbooks for Saturday, Dec. 5.
@@ -166,16 +166,16 @@ Tampa Bay Lightning
 Slated to miss Saturday's game
 NHL
 Carolina Hurricanes
+  * ![Minnesota Wild](https://assets.rotowire.com/images/teamlogo/hockey/100MIN.png?v=5)
+[Filip Gustavsson](https://www.rotowire.com/hockey/player/filip-gustavsson-5165)
+Tending twine Saturday
+NHL
+Minnesota Wild
   * ![Utah Mammoth](https://assets.rotowire.com/images/teamlogo/hockey/100UTA.png?v=5)
 [Karel Vejmelka](https://www.rotowire.com/hockey/player/karel-vejmelka-6428)
 Dueling Kings
 NHL
 Utah Mammoth
-  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
-[Brandon Bussi](https://www.rotowire.com/hockey/player/brandon-bussi-6635)
-Slated to face Toronto
-NHL
-Carolina Hurricanes
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
