@@ -1,20 +1,20 @@
-# NBABets transcripts | 2026-12-04 | updated 2026-12-04 18:52 ET
+# NBABets transcripts | 2026-12-05 | updated 2026-12-05 11:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 1 files in NBABets/transcripts/2026-12-04:
-NBABets/transcripts/2026-12-04/4Gbk8ykoMTc_ChrisBets_Dec_4th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
+# 0 files in NBABets/transcripts/2026-12-05:
+
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
+NOCAPS  ChrisBets 7s2_oEpqjVo Dec 5th  NBA Betting Angles | ChrisBeCappinn Show  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork rdzxBz4TpiU NBA Cup Quarterfinals Picks, Player Props & Best Bets for Sa  (not aired yet - scheduled for 12/04/26 11:00PM)
+NOCAPS  ActionNetwork rdzxBz4TpiU NBA Cup Quarterfinals Picks, Player Props & Best Bets for Sa  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
