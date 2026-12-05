@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-05 18:07 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-05 18:37 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-6m
+35m
 Link
 ![Celtics vs. Pistons Prediction Today: Picks and Player Props \(NBA Cup, Dec. 5\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F1d158e97f559790c7675a52e3335b98929dff240-3822x2549.jpg%3Frect%3D131%2C0%2C3589%2C1776%26w%3D964%26h%3D477&w=1920&q=100)
 **Celtics vs. Pistons Top Bets at a Glance**
@@ -78,7 +78,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
-6m
+35m
 Celtics vs. Pistons NBA picks and best bets for the NBA Cup.
 [](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -88,12 +88,12 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Kings Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-11h
+12h
 Find Nuggets vs. Kings predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-11h
+12h
 Find Timberwolves vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 
@@ -145,7 +145,7 @@ _Grizzlies at Blazers, 10 p.m. ET_
 Ty Jerome - Points
 Ty Jerome Under
 U 19.5
--106
+-104
 Dec 6 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-portland-trail-blazers-36372512)
 Odds/lines subject to change
 After a red-hot start to the season, [Ty Jerome](https://sportsbook.fanduel.com/teams/nba/roster/ty-jerome-2773) has cooled off considerably for the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/odds).
@@ -194,7 +194,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
-6m
+35m
 Celtics vs. Pistons NBA picks and best bets for the NBA Cup.
 [](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -204,12 +204,12 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Kings Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-11h
+12h
 Find Nuggets vs. Kings predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-11h
+12h
 Find Timberwolves vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 
@@ -229,7 +229,7 @@ START YOUR OWN WINNING STREAK
 # Grizzlies vs. Trail Blazers NBA Cup Prediction, Picks and Props (Dec. 5)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-19h
+20h
 Link
 ![Grizzlies vs. Trail Blazers NBA Cup Prediction, Picks and Props \(Dec. 5\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9c739da343d10ca78b23d09eea5fdabb154fe450-3648x2433.jpg%3Frect%3D424%2C223%2C3224%2C1595%26w%3D964%26h%3D477&w=1920&q=100)
 **Grizzlies vs. Blazers Top Bets at a Glance**
@@ -249,7 +249,7 @@ _Please note lines are subject to change throughout the day after this article i
 Ty Jerome - Points
 Ty Jerome Under
 U 19.5
--106
+-104
 Dec 6 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-portland-trail-blazers-36372512)
 Odds/lines subject to change
 After a red-hot start to the season, [Ty Jerome](https://sportsbook.fanduel.com/teams/nba/roster/ty-jerome-2773) has cooled off considerably for the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/odds).
@@ -291,7 +291,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
-6m
+36m
 Celtics vs. Pistons NBA picks and best bets for the NBA Cup.
 [](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -301,12 +301,12 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Kings Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-11h
+12h
 Find Nuggets vs. Kings predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-11h
+12h
 Find Timberwolves vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 
@@ -326,7 +326,7 @@ START YOUR OWN WINNING STREAK
 # Celtics vs. Pistons NBA Cup Prediction: Picks and Player Props (Dec. 5)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-20h
+21h
 Link
 ![Celtics vs. Pistons NBA Cup Prediction: Picks and Player Props \(Dec. 5\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe03cc83d063ffa9b451d37bf7784dc7f1650c509-6463x4309.jpg%3Frect%3D0%2C109%2C6463%2C3198%26w%3D964%26h%3D477&w=1920&q=100)
 **Celtics vs. Pistons Top Bets at a Glance**
@@ -389,7 +389,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
-6m
+36m
 Celtics vs. Pistons NBA picks and best bets for the NBA Cup.
 [](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -399,12 +399,12 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Kings Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-11h
+12h
 Find Nuggets vs. Kings predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-11h
+12h
 Find Timberwolves vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 
