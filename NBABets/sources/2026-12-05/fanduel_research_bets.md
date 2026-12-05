@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-05 11:10 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-05 16:09 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-40m
+6h
 Link
 ![NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7c7ba9ad5d3a5c72c3f8527869ae5a1a0d406748-2048x1365.jpg%3Frect%3D0%2C177%2C1878%2C929%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -35,7 +35,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 _Celtics at Pistons, 7:30 p.m. ET_
 8+ Rebounds
 [Ausar Thompson](https://sportsbook.fanduel.com/teams/nba/roster/ausar-thompson-3193)
--106
+-104
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-detroit-pistons-36372155)
 Odds/lines subject to change
@@ -46,8 +46,8 @@ There is some recent volatility — Thompson has not reached eight boards in eac
 _Grizzlies at Blazers, 10 p.m. ET_
 Ty Jerome - Points
 Ty Jerome Under
-U 20.5
--108
+U 19.5
+-106
 Dec 6 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-portland-trail-blazers-36372512)
 Odds/lines subject to change
 After a red-hot start to the season, [Ty Jerome](https://sportsbook.fanduel.com/teams/nba/roster/ty-jerome-2773) has cooled off considerably for the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/odds).
@@ -96,22 +96,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
-42m
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's Cup games?
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Kings Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-4h
+9h
 Find Nuggets vs. Kings predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-4h
+9h
 Find Timberwolves vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Bucks Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/jazz-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-8h
+13h
 Find Jazz vs. Bucks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 
@@ -131,7 +131,7 @@ START YOUR OWN WINNING STREAK
 # Grizzlies vs. Trail Blazers NBA Cup Prediction, Picks and Props (Dec. 5)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-12h
+17h
 Link
 ![Grizzlies vs. Trail Blazers NBA Cup Prediction, Picks and Props \(Dec. 5\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9c739da343d10ca78b23d09eea5fdabb154fe450-3648x2433.jpg%3Frect%3D424%2C223%2C3224%2C1595%26w%3D964%26h%3D477&w=1920&q=100)
 **Grizzlies vs. Blazers Top Bets at a Glance**
@@ -150,8 +150,8 @@ _Please note lines are subject to change throughout the day after this article i
 ### [Ty Jerome Under 21.5 Points (-132)](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-portland-trail-blazers-36372512)
 Ty Jerome - Points
 Ty Jerome Under
-U 20.5
--108
+U 19.5
+-106
 Dec 6 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-portland-trail-blazers-36372512)
 Odds/lines subject to change
 After a red-hot start to the season, [Ty Jerome](https://sportsbook.fanduel.com/teams/nba/roster/ty-jerome-2773) has cooled off considerably for the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/odds).
@@ -162,7 +162,7 @@ Between Jerome’s declining scoring production and the difficult individual mat
 Spread
 Portland Trail Blazers
 -4.5
--112
+-106
 Dec 6 3:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-portland-trail-blazers-36372512)
 Odds/lines subject to change
 This is a good opportunity for Portland to take advantage of a slumping Memphis squad. The Grizzlies have dropped three consecutive games, averaging just 93.7 points per contest in those defeats. Memphis has been held below 100 points in each of those three games, clearly struggling sans the injured [Cameron Boozer](https://sportsbook.fanduel.com/teams/nba/roster/cameron-boozer-3524).
@@ -193,22 +193,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
-42m
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's Cup games?
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Kings Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-4h
+9h
 Find Nuggets vs. Kings predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-4h
+9h
 Find Timberwolves vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Bucks Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/jazz-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-8h
+13h
 Find Jazz vs. Bucks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 
@@ -228,7 +228,7 @@ START YOUR OWN WINNING STREAK
 # Celtics vs. Pistons NBA Cup Prediction: Picks and Player Props (Dec. 5)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-13h
+18h
 Link
 ![Celtics vs. Pistons NBA Cup Prediction: Picks and Player Props \(Dec. 5\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe03cc83d063ffa9b451d37bf7784dc7f1650c509-6463x4309.jpg%3Frect%3D0%2C109%2C6463%2C3198%26w%3D964%26h%3D477&w=1920&q=100)
 **Celtics vs. Pistons Top Bets at a Glance**
@@ -247,7 +247,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### [Ausar Thompson 8+ Rebounds (-104)](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-detroit-pistons-36372155?tab=player-rebounds)
 8+ Rebounds
 [Ausar Thompson](https://sportsbook.fanduel.com/teams/nba/roster/ausar-thompson-3193)
--106
+-104
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-detroit-pistons-36372155)
 Odds/lines subject to change
@@ -257,8 +257,8 @@ There is some recent volatility — Thompson has not reached eight boards in eac
 ### [Under 207.5 Points (-110)](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-detroit-pistons-36372155)
 Total Points
 Under
-U 207.5
--118
+U 206.5
+-105
 Dec 6 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-detroit-pistons-36372155)
 Odds/lines subject to change
 Both teams have the defensive structure to disrupt an opponent's preferred offense, and the numbers support that identity.
@@ -291,22 +291,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Cup Player Prop Bets for Saturday, Dec. 5](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
-42m
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's Cup games?
 [](https://www.fanduel.com/research/nba-props-today-nba-cup-saturday-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Kings Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-4h
+9h
 Find Nuggets vs. Kings predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/nuggets-vs-kings-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Timberwolves vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-4h
+9h
 Find Timberwolves vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/timberwolves-vs-clippers-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Bucks Prediction, Odds, Picks, Best Bets for Dec. 6](https://www.fanduel.com/research/jazz-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-6-2026)
-8h
+13h
 Find Jazz vs. Bucks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 6 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-bucks-prediction-nba-odds-spread-best-bets-for-12-6-2026)
 
