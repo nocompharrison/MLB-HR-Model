@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 16:34 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 5
 Get the best NBA bets today, with four expert NBA Cup quarterfinal player prop picks on points, rebounds and three-pointers, plus odds from top sportsbooks for Saturday, Dec. 5.
@@ -39,6 +39,11 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Golden State Warriors](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)
+Questionable for Monday
+NBA
+Golden State Warriors
   * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
 [Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
 Traveling to New York
@@ -59,11 +64,6 @@ New York Knicks
 On track to play Sunday
 NFL
 Green Bay Packers
-  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
-[David Pastrnak](https://www.rotowire.com/hockey/player/david-pastrnak-4405)
-Set to return Saturday
-NHL
-Boston Bruins
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -95,11 +95,21 @@ Seattle Mariners
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Golden State Warriors](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)
+Questionable for Monday
+NBA
+Golden State Warriors
   * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
 [Karl-Anthony Towns](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741)
 Practices Saturday
 NBA
 New York Knicks
+  * ![Portland Trail Blazers](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
+[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)
+Ruled out Saturday
+NBA
+Portland Trail Blazers
   * ![New Orleans Pelicans](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
 [Jalen Green](https://www.rotowire.com/basketball/player/jalen-green-5230)
 Expected to play Monday
@@ -110,16 +120,6 @@ New Orleans Pelicans
 Practicing but won't play Monday
 NBA
 Chicago Bulls
-  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Immanuel Quickley](https://www.rotowire.com/basketball/player/immanuel-quickley-5201)
-Good to go for Monday
-NBA
-Toronto Raptors
-  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Scottie Barnes](https://www.rotowire.com/basketball/player/scottie-barnes-5390)
-Will play Monday
-NBA
-Toronto Raptors
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -166,16 +166,16 @@ Tampa Bay Lightning
 Slated to miss Saturday's game
 NHL
 Carolina Hurricanes
+  * ![Minnesota Wild](https://assets.rotowire.com/images/teamlogo/hockey/100MIN.png?v=5)
+[Filip Gustavsson](https://www.rotowire.com/hockey/player/filip-gustavsson-5165)
+Tending twine Saturday
+NHL
+Minnesota Wild
   * ![Utah Mammoth](https://assets.rotowire.com/images/teamlogo/hockey/100UTA.png?v=5)
 [Karel Vejmelka](https://www.rotowire.com/hockey/player/karel-vejmelka-6428)
 Dueling Kings
 NHL
 Utah Mammoth
-  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
-[Brandon Bussi](https://www.rotowire.com/hockey/player/brandon-bussi-6635)
-Slated to face Toronto
-NHL
-Carolina Hurricanes
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

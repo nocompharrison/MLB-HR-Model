@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-05 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-05 16:34 ET -->
 
 # NBA DFS Picks Today
 December 5, 2026
@@ -23,6 +23,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, December 5 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (4) All NBA news Boston Celtics (BOS @ DET) Detroit Pistons (BOS @ DET) Memphis Grizzlies (MEM @ POR) Portland Trail Blazers (MEM @ POR)
+Portland Trail BlazersMEM @ POR - 10:00 PM ET
+**[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)** _C_ 4:01 PM ET
+#### Available Saturday
+Williams (illness) is available to play in Saturday's game against the Grizzlies.
+Analysis
+After missing three straight games due to an illness, Williams will be available to serve behind Donovan Clingan as the Blazers' backup center. Over his last five appearances, Williams has averaged 6.4 points and 5.6 rebounds in 17.2 minutes per game.
+Portland Trail BlazersMEM @ POR - 10:00 PM ET
+**[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)** _G_ OUT _Top_ 4:00 PM ET
+#### Ruled out Saturday
+Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.
+Analysis
+Holiday's streak of perfect attendance this season will come to an end due to left shoulder soreness. With the veteran guard sidelined, Scoot Henderson, Chris Youngblood and Jayson Kent are all candidates for increased playing time.
 Detroit PistonsBOS @ DET - 7:30 PM ET
 **[Ebuka Okorie](https://www.rotowire.com/basketball/player/ebuka-okorie-6990)** _G_ 12:49 PM ET
 #### Available Saturday
@@ -52,7 +64,7 @@ PistonsExpectedHome
 _Implied_**100.5** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | John Collins  | $4,800  | 25.8  |  
+| C  | John Collins  | $4,800  | 25.7  |  
 | PF  | Ausar Thompson  | $7,200  | 33.8  |  
 | PG  | Daniss Jenkins  | $6,300  | 26.9  |  
 | SF  | Duncan Robinson  | $4,500  | 23.2  |  
@@ -72,11 +84,11 @@ Trail BlazersExpectedHome
 _Implied_**114.0** _Spread_**-4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Donovan Clingan  | $7,600  | 38.0  |  
-| PF  | Deni Avdija  | $9,200  | 42.2  |  
-| PG  | Ja Morant  | $6,000  | 32.8  |  
-| SF  | Toumani Camara  | $5,500  | 24.5  |  
-| SG  | Sidy Cissoko  | $4,400  | 19.8  |  
+| C  | Donovan Clingan  | $7,600  | 41.3  |  
+| PF  | Deni Avdija  | $9,200  | 46.3  |  
+| PG  | Ja Morant  | $6,000  | 33.5  |  
+| SF  | Toumani Camara  | $5,500  | 26.6  |  
+| SG  | Sidy Cissoko  | $4,400  | 20.3  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
 Explore the top value play options by salary tier, plus use the data to build value stacks. Don't forget to take what you learn here to our [DraftKings NBA Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php) and put your top plays to the test. Data is powered by the RotoWire [NBA daily projections](https://www.rotowire.com/basketball/projections.php?type=today). 
@@ -88,16 +100,16 @@ Main slatesMain - 2 games - 7:30 PMShowdownsShowdown - MEM @ POR - 11:00 PMShowd
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Ja MorantPOR - PG  | vs MEM  | $6,000  | 32  | 32.8  | **5.47**  |  
-| 2  |  John CollinsDET - PF  | vs BOS  | $4,800  | 31  | 25.7  | **5.36**  |  
-| 3  |  Paul ReedDET - C  | vs BOS  | $5,400  | 27  | 28.8  | **5.34**  |  
-| 4  |  Taylor HendricksMEM - SF  | @ POR  | $3,900  | 22  | 20.6  | **5.28**  |  
-| 5  |  Cam SpencerMEM - PG  | @ POR  | $5,300  | 27  | 27.8  | **5.24**  |  
-| 6  |  Duncan RobinsonDET - SG  | vs BOS  | $4,500  | 28  | 23.2  | **5.16**  |  
-| 7  |  Zach EdeyMEM - C  | @ POR  | $4,100  | 20  | 21.1  | **5.14**  |  
-| 8  |  Isaiah StewartMEM - PF  | @ POR  | $3,900  | 20  | 19.8  | **5.07**  |  
-| 9  |  Donovan ClinganPOR - C  | vs MEM  | $7,600  | 30  | 38.0  | **5.00**  |  
-| 10  |  Isaiah JoeDET - SG  | vs BOS  | $5,600  | 31  | 27.9  | **4.99**  |  
+| 1  |  Ja MorantPOR - PG  | vs MEM  | $6,000  | 31  | 33.5  | **5.59**  |  
+| 2  |  Donovan ClinganPOR - C  | vs MEM  | $7,600  | 32  | 41.3  | **5.44**  |  
+| 3  |  John CollinsDET - PF  | vs BOS  | $4,800  | 31  | 25.7  | **5.36**  |  
+| 4  |  Paul ReedDET - C  | vs BOS  | $5,400  | 27  | 28.8  | **5.34**  |  
+| 5  |  Taylor HendricksMEM - SF  | @ POR  | $3,900  | 22  | 20.6  | **5.28**  |  
+| 6  |  Cam SpencerMEM - PG  | @ POR  | $5,300  | 27  | 27.7  | **5.24**  |  
+| 7  |  Duncan RobinsonDET - SG  | vs BOS  | $4,500  | 28  | 23.2  | **5.17**  |  
+| 8  |  Zach EdeyMEM - C  | @ POR  | $4,100  | 20  | 21.1  | **5.13**  |  
+| 9  |  Isaiah StewartMEM - PF  | @ POR  | $3,900  | 20  | 19.8  | **5.07**  |  
+| 10  |  Scoot HendersonPOR - PG  | vs MEM  | $5,200  | 32  | 26.2  | **5.04**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -115,27 +127,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)ReedHendricksMorantHendersonMurrayRobinsonCollinsJoe
+$3K$4K$5K$6K$7K$8K$9K$10K−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MorantCissokoReedRobinsonClinganEdeyWhiteHuerter
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** BOS@DET, MEM@POR  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Paul ReedDET · C · BOS@DET  | $5,400  | 10.4  | 28.8  | **45.1**  |   | +8.8  | +8  | 96  |  
-| 2  |  Taylor HendricksMEM · SF/PF · MEM@POR  | $3,900  | 3.3  | 20.6  | **32.6**  |   | +5.8  | +9  | 90  |  
-| 3  |  Ja MorantPOR · PG/SG · MEM@POR  | $6,000  | 12.0  | 32.8  | **48.0**  |   | +7.9  | +5  | 85  |  
-| 4  |  Scoot HendersonPOR · PG/SG · MEM@POR  | $5,200  | 5.8  | 24.8  | **37.8**  |   | +2.8  | +7  | 82  |  
-| 5  |  Kris MurrayMEM · PF · MEM@POR  | $4,200  | 2.8  | 19.3  | **30.5**  |   | +1.8  | +7  | 76  |  
-| 6  |  Duncan RobinsonDET · SG/SF · BOS@DET  | $4,500  | 7.0  | 23.2  | **36.5**  |   | +5.9  | +2  | 76  |  
-| 7  |  Zach EdeyMEM · C · MEM@POR  | $4,100  | 5.0  | 21.1  | **33.2**  |   | +5.2  | +3  | 75  |  
-| 8  |  John CollinsDET · PF/C · BOS@DET  | $4,800  | 9.7  | 25.7  | **40.4**  |   | +8.0  | 0  | 75  |  
-| 9  |  Isaiah JoeDET · SG/SF · BOS@DET  | $5,600  | 11.8  | 27.9  | **43.8**  |   | +6.2  | 0  | 74  |  
-| 10  |  Sidy CissokoPOR · SG · MEM@POR  | $4,400  | 0.8  | 19.8  | **29.5**  |   | −0.4  | +10  | 69  |  
-| 11  |  Javon SmallMEM · PG · MEM@POR  | $4,300  | 0.5  | 16.9  | **27.5**  |   | −1.8  | +15  | 65  |  
-| 12  |  Paul GeorgeBOS · SF/PF · BOS@DET  | $7,400  | 12.7  | 33.0  | **48.9**  |   | 0.0  | +6  | 65  |  
-| 13  |  Derrick WhiteBOS · PG/SG · BOS@DET  | $5,800  | 8.3  | 24.5  | **39.1**  |   | +0.3  | +3  | 63  |  
-| 14  |  Cedric CowardMEM · SG · MEM@POR  | $7,000  | 13.9  | 34.8  | **48.9**  |   | +2.5  | 0  | 60  |  
-| 15  |  Daniss JenkinsDET · PG/SG · BOS@DET  | $6,300  | 9.4  | 26.9  | **41.6**  |   | −0.3  | +3  | 57  |  
+| 1  |  Ja MorantPOR · PG/SG · MEM@POR  | $6,000  | 13.1  | 33.5  | **52.1**  |   | +11.7  | +10  | 96  |  
+| 2  |  Sidy CissokoPOR · SG · MEM@POR  | $4,400  | 0.8  | 20.3  | **32.0**  |   | +2.5  | +21  | 85  |  
+| 3  |  Paul ReedDET · C · BOS@DET  | $5,400  | 10.4  | 28.8  | **45.1**  |   | +8.8  | +6  | 85  |  
+| 4  |  Duncan RobinsonDET · SG/SF · BOS@DET  | $4,500  | 7.0  | 23.2  | **37.8**  |   | +7.5  | +7  | 84  |  
+| 5  |  Donovan ClinganPOR · C · MEM@POR  | $7,600  | 20.4  | 41.3  | **60.2**  |   | +8.9  | +1  | 78  |  
+| 6  |  Zach EdeyMEM · C · MEM@POR  | $4,100  | 5.0  | 21.1  | **33.2**  |   | +5.7  | +3  | 78  |  
+| 7  |  Kris MurrayMEM · PF · MEM@POR  | $4,200  | 2.8  | 19.3  | **30.5**  |   | +2.3  | +8  | 76  |  
+| 8  |  Derrick WhiteBOS · PG/SG · BOS@DET  | $5,800  | 8.3  | 24.5  | **40.6**  |   | +1.5  | +9  | 75  |  
+| 9  |  Kevin HuerterDET · SG/SF · BOS@DET  | $5,000  | 3.3  | 21.3  | **33.3**  |   | −0.3  | +10  | 69  |  
+| 10  |  John CollinsDET · PF/C · BOS@DET  | $4,800  | 9.7  | 25.7  | **40.4**  |   | +8.2  | −1  | 68  |  
+| 11  |  Taylor HendricksMEM · SF/PF · MEM@POR  | $3,900  | 3.3  | 20.6  | **30.6**  |   | +4.4  | 0  | 65  |  
+| 12  |  Baylor ScheiermanBOS · SG/SF · BOS@DET  | $3,400  | 0.0  | 11.5  | **20.0**  |   | −2.7  | +11  | 59  |  
+| 13  |  Isaiah JoeDET · SG/SF · BOS@DET  | $5,600  | 11.8  | 27.9  | **42.8**  |   | +5.1  | −5  | 59  |  
+| 14  |  Cedric CowardMEM · SG · MEM@POR  | $7,000  | 12.7  | 34.8  | **48.9**  |   | +1.7  | 0  | 57  |  
+| 15  |  Ronald HollandDET · SF/PF · BOS@DET  | $3,700  | 0.8  | 16.5  | **24.8**  |   | 0.0  | +1  | 57  |  
 Show all 35 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:30 PM ET · 2 games slate · 2026-12-05.
 ## **NBA Injury Report**

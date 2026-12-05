@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-05 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-05 16:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,29 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)[Questionable for Monday](https://www.rotowire.com/basketball/headlines/stephen-curry-injury-questionable-for-monday-542453)
+**G** Golden State Warriors
+Abdomen
+December 5, 2026
+Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, [Luca Evans of the San Francisco Chronicle](https://x.com/bylucaevans/status/2129320582177341525?a=iforN_CfQ1Pqw4e_hIU&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
+[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)[Available Saturday](https://www.rotowire.com/basketball/headlines/robert-williams-news-available-saturday-542452)
+**C** Portland Trail Blazers
+December 5, 2026
+Williams (illness) is [available ](https://x.com/TrailBlazersPR/status/2129318412166021382?a=lJ2mkl2MLDbWrqGAbDE&s=20)to play in Saturday's game against the Grizzlies.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
+[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)[Ruled out Saturday](https://www.rotowire.com/basketball/headlines/jrue-holiday-injury-ruled-out-saturday-542451)
+**G** Portland Trail Blazers
+Shoulder
+December 5, 2026
+Holiday (shoulder) has been [ruled out](https://x.com/TrailBlazersPR/status/2129318412166021382?a=5puAmFUBi2NV24MNBcA&s=20) for Saturday's game against the Grizzlies.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
 [Jalen Green](https://www.rotowire.com/basketball/player/jalen-green-5230)[Expected to play Monday](https://www.rotowire.com/basketball/headlines/jalen-green-injury-expected-to-play-monday-542445)
 **G** New Orleans Pelicans
@@ -174,27 +197,6 @@ Harper closed Friday's 129-122 win over the Mavericks with 31 points (13-22 FG, 
 **G** Atlanta Hawks
 December 5, 2026
 Daniels supplied 17 points (8-10 FG, 1-3 3Pt), 10 rebounds and three assists across 38 minutes during Friday's 107-98 victory over the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Aaron Wiggins](https://www.rotowire.com/basketball/player/aaron-wiggins-5412)[Catches fire in win](https://www.rotowire.com/basketball/headlines/aaron-wiggins-news-catches-fire-in-win-542399)
-**F** Atlanta Hawks
-December 5, 2026
-Wiggins closed with 18 points (7-16 FG, 2-6 3Pt, 2-4 FT), seven rebounds, three assists, one block and one steal across 31 minutes during Friday's 107-98 victory over the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Tyrese Maxey](https://www.rotowire.com/basketball/player/tyrese-maxey-5158)[Poor shooting continues](https://www.rotowire.com/basketball/headlines/tyrese-maxey-news-poor-shooting-continues-542398)
-**G** Philadelphia 76ers
-December 5, 2026
-Maxey notched 15 points (5-21 FG, 0-6 3Pt, 5-5 FT), four rebounds, four assists and three steals across 40 minutes during Friday's 107-98 loss to the Hawks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)[Season-high three blocks](https://www.rotowire.com/basketball/headlines/adem-bona-news-season-high-three-blocks-542397)
-**C** Philadelphia 76ers
-December 5, 2026
-Bona logged two rebounds and three blocks in 13 minutes during Friday's 107-98 loss to the Hawks.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
