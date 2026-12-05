@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-05 | updated 2026-12-05 11:10 ET
+# NBABets transcripts | 2026-12-05 | updated 2026-12-05 16:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 0 files in NBABets/transcripts/2026-12-05:
 
@@ -6,7 +6,7 @@
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-NONE    channel JayMoney: nothing new in the date window (or everything already saved)
+UPCOMING JayMoney C3-pYng_qkI Sunday NBA Talk With Jay Money Is Money Members Show  (not aired yet - scheduled for 12/06/26 1:00PM)
 NOCAPS  ChrisBets 7s2_oEpqjVo Dec 5th  NBA Betting Angles | ChrisBeCappinn Show  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
@@ -14,7 +14,7 @@ FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no vid
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-NOCAPS  ActionNetwork rdzxBz4TpiU NBA Cup Quarterfinals Picks, Player Props & Best Bets for Sa  (no captions; Groq: live stream still processing - audio not final yet)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
