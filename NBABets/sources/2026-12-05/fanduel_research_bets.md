@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-05 18:37 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-05 18:52 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-35m
+1h
 Link
 ![Celtics vs. Pistons Prediction Today: Picks and Player Props \(NBA Cup, Dec. 5\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F1d158e97f559790c7675a52e3335b98929dff240-3822x2549.jpg%3Frect%3D131%2C0%2C3589%2C1776%26w%3D964%26h%3D477&w=1920&q=100)
 **Celtics vs. Pistons Top Bets at a Glance**
@@ -78,7 +78,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
-35m
+1h
 Celtics vs. Pistons NBA picks and best bets for the NBA Cup.
 [](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -194,7 +194,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
-35m
+1h
 Celtics vs. Pistons NBA picks and best bets for the NBA Cup.
 [](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -291,7 +291,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
-36m
+1h
 Celtics vs. Pistons NBA picks and best bets for the NBA Cup.
 [](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
 [NBA](https://www.fanduel.com/research/nba)
@@ -389,7 +389,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction Today: Picks and Player Props (NBA Cup, Dec. 5)](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
-36m
+1h
 Celtics vs. Pistons NBA picks and best bets for the NBA Cup.
 [](https://www.fanduel.com/research/celtics-pistons-prediction-picks-props-nba-cup-dec-5)
 [NBA](https://www.fanduel.com/research/nba)

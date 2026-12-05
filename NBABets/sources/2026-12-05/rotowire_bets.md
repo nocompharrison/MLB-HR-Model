@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 18:07 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 18:52 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 5
 Get the best NBA bets today, with four expert NBA Cup quarterfinal player prop picks on points, rebounds and three-pointers, plus odds from top sportsbooks for Saturday, Dec. 5.
@@ -59,11 +59,11 @@ Seattle Seahawks
 On track to play Sunday
 NFL
 Green Bay Packers
-  * ![Philadelphia Flyers](https://assets.rotowire.com/images/teamlogo/hockey/100PHI.png?v=5)
-[Dan Vladar](https://www.rotowire.com/hockey/player/dan-vladar-4817)
-Surfaces on IR
+  * ![New York Rangers](https://assets.rotowire.com/images/teamlogo/hockey/100NYR.png?v=5)
+[Adam Fox](https://www.rotowire.com/hockey/player/adam-fox-5207)
+Not playing Saturday
 NHL
-Philadelphia Flyers
+New York Rangers
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -100,6 +100,11 @@ Seattle Mariners
 Questionable for Monday
 NBA
 Golden State Warriors
+  * ![Phoenix Suns](https://assets.rotowire.com/images/teamlogo/basketball/100PHX.png?v=10)
+[Dejounte Murray](https://www.rotowire.com/basketball/player/dejounte-murray-3856)
+Questionable Sunday
+NBA
+Phoenix Suns
   * ![Minnesota Timberwolves](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
 [Rudy Gobert](https://www.rotowire.com/basketball/player/rudy-gobert-3440)
 Not listed on injury report
@@ -115,11 +120,6 @@ New York Knicks
 Ruled out for Sunday
 NBA
 Minnesota Timberwolves
-  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Jarrett Allen](https://www.rotowire.com/basketball/player/jarrett-allen-4122)
-Questionable to play Sunday
-NBA
-Cleveland Cavaliers
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -151,6 +151,11 @@ Denver Broncos
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![New York Rangers](https://assets.rotowire.com/images/teamlogo/hockey/100NYR.png?v=5)
+[Adam Fox](https://www.rotowire.com/hockey/player/adam-fox-5207)
+Not playing Saturday
+NHL
+New York Rangers
   * ![Philadelphia Flyers](https://assets.rotowire.com/images/teamlogo/hockey/100PHI.png?v=5)
 [Dan Vladar](https://www.rotowire.com/hockey/player/dan-vladar-4817)
 Surfaces on IR
@@ -171,11 +176,6 @@ Colorado Avalanche
 Set to return Saturday
 NHL
 Boston Bruins
-  * ![Tampa Bay Lightning](https://assets.rotowire.com/images/teamlogo/hockey/100TBL.png?v=5)
-[Nikita Kucherov](https://www.rotowire.com/hockey/player/nikita-kucherov-3828)
-Slated to miss Saturday's game
-NHL
-Tampa Bay Lightning
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
