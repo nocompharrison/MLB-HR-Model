@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-05 17:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-05 18:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,73 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
+[Matisse Thybulle](https://www.rotowire.com/basketball/player/matisse-thybulle-4802)[Available to face Thunder](https://www.rotowire.com/basketball/headlines/matisse-thybulle-news-available-to-face-thunder-542464)
+**F** Los Angeles Lakers
+December 5, 2026
+Thybulle (ribs) is listed as [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_45PM.pdf) for Sunday's game against Oklahoma City.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Ajay Mitchell](https://www.rotowire.com/basketball/player/ajay-mitchell-6289)[Left off injury report](https://www.rotowire.com/basketball/headlines/ajay-mitchell-news-left-off-injury-report-542463)
+**G** Oklahoma City Thunder
+December 5, 2026
+Mitchell (undisclosed) isn't listed on the [injury report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_45PM.pdf) for Sunday's game against the Lakers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Rudy Gobert](https://www.rotowire.com/basketball/player/rudy-gobert-3440)[Not listed on injury report](https://www.rotowire.com/basketball/headlines/rudy-gobert-news-not-listed-on-injury-report-542462)
+**C** Minnesota Timberwolves
+December 5, 2026
+Gobert (foot) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_15PM.pdf) on the injury report ahead of Sunday's game versus the Clippers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-wont-play-sunday-542461)
+**G** New York Knicks
+Foot
+December 5, 2026
+Clarkson (foot) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_00PM.pdf) for Sunday's game against Washington.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Andre Drummond](https://www.rotowire.com/basketball/player/andre-drummond-3300)[Cleared to play](https://www.rotowire.com/basketball/headlines/andre-drummond-news-cleared-to-play-542460)
+**C** New York Knicks
+December 5, 2026
+Drummond (concussion) isn't listed on the Knicks' [injury report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_00PM.pdf) ahead of their game Monday against Washington.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Karl-Anthony Towns](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741)[Off injury report for Sunday](https://www.rotowire.com/basketball/headlines/karl-anthony-towns-news-off-injury-report-for-sunday-542459)
+**C** New York Knicks
+December 5, 2026
+Towns (Achilles) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_00PM.pdf) on the injury report ahead of Sunday's game versus the Wizards.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[LaMelo Ball](https://www.rotowire.com/basketball/player/lamelo-ball-5151)[Ruled out for Sunday](https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-ruled-out-for-sunday-542458)
+**G** Minnesota Timberwolves
+Ankle
+December 5, 2026
+Ball (ankle) has been [ruled out](https://x.com/Twolves_PR/status/2129335215801692478?a=RW8A0ZZ2eKAGIYCGopA&s=20) for Sunday's game against the Clippers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Jarrett Allen](https://www.rotowire.com/basketball/player/jarrett-allen-4122)[Questionable to play Sunday](https://www.rotowire.com/basketball/headlines/jarrett-allen-injury-questionable-to-play-sunday-542457)
+**C** Cleveland Cavaliers
+Oblique
+December 5, 2026
+Allen (oblique) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_00PM.pdf) for Sunday's game versus Orlando.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)[Battling hamstring tightness](https://www.rotowire.com/basketball/headlines/og-anunoby-injury-battling-hamstring-tightness-542456)
+**F** New York Knicks
+Hamstring
+December 5, 2026
+Anunoby is [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_00PM.pdf)for Sunday's game against the Wizards due to right hamstring tightness.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Deandre Ayton](https://www.rotowire.com/basketball/player/deandre-ayton-4372)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/deandre-ayton-injury-iffy-for-sunday-542455)
 **C** Washington Wizards
@@ -133,72 +200,6 @@ Okorie (oblique) is [available](https://ak-static.cms.nba.com/referee/injury/Inj
 Ankle
 December 5, 2026
 Larsson (ankle) was a limited participant in Saturday's practice, [Eric Nehm of The Athletic](https://x.com/eric_nehm/status/2129268930518904876?a=8PNjUB_2UnloWOyPx8s&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Izaiyah Nelson](https://www.rotowire.com/basketball/player/izaiyah-nelson-7006)[Return date still unknown](https://www.rotowire.com/basketball/headlines/izaiyah-nelson-injury-return-date-still-unknown-542423)
-**C** Orlando Magic
-Ankle
-December 5, 2026
-Nelson (ankle) has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_00PM.pdf)for Sunday's game against Cleveland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Noah Penda](https://www.rotowire.com/basketball/player/noah-penda-6577)[Remaining out for Sunday](https://www.rotowire.com/basketball/headlines/noah-penda-injury-remaining-out-for-sunday-542422)
-**F** Orlando Magic
-Hamstring
-December 5, 2026
-Penda (hamstring) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_00PM.pdf) for Sunday's game at Cleveland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Jonathan Isaac](https://www.rotowire.com/basketball/player/jonathan-isaac-4103)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/jonathan-isaac-injury-wont-play-sunday-542421)
-**F** Orlando Magic
-Knee
-December 5, 2026
-Isaac (knee) has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_00PM.pdf)for Sunday's game against the Cavaliers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Santi Aldama](https://www.rotowire.com/basketball/player/santi-aldama-5428)[Big night on glass](https://www.rotowire.com/basketball/headlines/santi-aldama-news-big-night-on-glass-542412)
-**F** Dallas Mavericks
-December 5, 2026
-Aldama finished with five points (2-4 FG, 1-1 3Pt), 11 rebounds and three assists in 32 minutes off the bench during Friday's 129-122 loss to the Spurs.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[P.J. Washington](https://www.rotowire.com/basketball/player/pj-washington-4781)[Drains four treys in Friday's loss](https://www.rotowire.com/basketball/headlines/pj-washington-news-drains-four-treys-in-fridays-loss-542410)
-**F** Dallas Mavericks
-December 5, 2026
-Washington closed Friday's 129-122 loss to the Spurs with 18 points (7-12 FG, 4-9 3Pt), eight rebounds and two assists across 39 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Daniel Gafford](https://www.rotowire.com/basketball/player/daniel-gafford-4824)[Big double-double against Spurs](https://www.rotowire.com/basketball/headlines/daniel-gafford-news-big-double-double-against-spurs-542409)
-**C** Dallas Mavericks
-December 5, 2026
-Gafford racked up 32 points (12-17 FG, 3-3 3Pt, 5-8 FT), 11 rebounds, five assists, one block and three steals over 33 minutes during Friday's 129-122 loss to San Antonio.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Dailyn Swain](https://www.rotowire.com/basketball/player/dailyn-swain-6986)[Recalled from G League](https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-542408)
-**F** Chicago Bulls
-December 5, 2026
-Swain was [recalled](https://x.com/chicagobulls/status/2129238353019031997?a=2NVwyEOVlwQpMnG8nmg&s=20) from the G League's Windy City Bulls on Saturday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Stephon Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250)[Just misses double-double Friday](https://www.rotowire.com/basketball/headlines/stephon-castle-news-just-misses-double-double-friday-542406)
-**G** San Antonio Spurs
-December 5, 2026
-Castle ended with 14 points (4-10 FG, 3-4 3Pt, 3-6 FT), nine rebounds, four assists, one block and two steals in 34 minutes during Friday's 129-122 win over Dallas.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[De'Aaron Fox](https://www.rotowire.com/basketball/player/deaaron-fox-4116)[Triple-doubles in Dallas](https://www.rotowire.com/basketball/headlines/deaaron-fox-news-triple-doubles-in-dallas-542405)
-**G** San Antonio Spurs
-December 5, 2026
-Fox recorded 19 points (6-11 FG, 1-4 3Pt, 6-8 FT), 10 rebounds and 13 assists in 34 minutes during Friday's 129-122 victory over the Mavericks.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

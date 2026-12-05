@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 17:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-nba-cup-player-props-picks-saturday-dec-5-150082 | fetched: 2026-12-05 18:04 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 5
 Get the best NBA bets today, with four expert NBA Cup quarterfinal player prop picks on points, rebounds and three-pointers, plus odds from top sportsbooks for Saturday, Dec. 5.
@@ -54,16 +54,16 @@ San Francisco 49ers
 Suffers season-ending ACL tear
 NFL
 Seattle Seahawks
-  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Karl-Anthony Towns](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741)
-Practices Saturday
-NBA
-New York Knicks
   * ![Green Bay Packers](https://assets.rotowire.com/images/teamlogo/football/GB.svg?v=12)
 [Christian Watson](https://www.rotowire.com/football/player/christian-watson-15946)
 On track to play Sunday
 NFL
 Green Bay Packers
+  * ![Philadelphia Flyers](https://assets.rotowire.com/images/teamlogo/hockey/100PHI.png?v=5)
+[Dan Vladar](https://www.rotowire.com/hockey/player/dan-vladar-4817)
+Surfaces on IR
+NHL
+Philadelphia Flyers
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -100,26 +100,26 @@ Seattle Mariners
 Questionable for Monday
 NBA
 Golden State Warriors
+  * ![Minnesota Timberwolves](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Rudy Gobert](https://www.rotowire.com/basketball/player/rudy-gobert-3440)
+Not listed on injury report
+NBA
+Minnesota Timberwolves
   * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
 [Karl-Anthony Towns](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741)
-Practices Saturday
+Off injury report for Sunday
 NBA
 New York Knicks
-  * ![Portland Trail Blazers](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)
-Ruled out Saturday
+  * ![Minnesota Timberwolves](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[LaMelo Ball](https://www.rotowire.com/basketball/player/lamelo-ball-5151)
+Ruled out for Sunday
 NBA
-Portland Trail Blazers
-  * ![New Orleans Pelicans](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[Jalen Green](https://www.rotowire.com/basketball/player/jalen-green-5230)
-Expected to play Monday
+Minnesota Timberwolves
+  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Jarrett Allen](https://www.rotowire.com/basketball/player/jarrett-allen-4122)
+Questionable to play Sunday
 NBA
-New Orleans Pelicans
-  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)
-Practicing but won't play Monday
-NBA
-Chicago Bulls
+Cleveland Cavaliers
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -151,6 +151,21 @@ Denver Broncos
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Philadelphia Flyers](https://assets.rotowire.com/images/teamlogo/hockey/100PHI.png?v=5)
+[Dan Vladar](https://www.rotowire.com/hockey/player/dan-vladar-4817)
+Surfaces on IR
+NHL
+Philadelphia Flyers
+  * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
+[Mackenzie Blackwood](https://www.rotowire.com/hockey/player/mackenzie-blackwood-4804)
+Out for at least one week
+NHL
+Colorado Avalanche
+  * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
+[Martin Necas](https://www.rotowire.com/hockey/player/martin-necas-5412)
+Good to return
+NHL
+Colorado Avalanche
   * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
 [David Pastrnak](https://www.rotowire.com/hockey/player/david-pastrnak-4405)
 Set to return Saturday
@@ -161,21 +176,6 @@ Boston Bruins
 Slated to miss Saturday's game
 NHL
 Tampa Bay Lightning
-  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
-[Andrei Svechnikov](https://www.rotowire.com/hockey/player/andrei-svechnikov-5607)
-Slated to miss Saturday's game
-NHL
-Carolina Hurricanes
-  * ![Minnesota Wild](https://assets.rotowire.com/images/teamlogo/hockey/100MIN.png?v=5)
-[Filip Gustavsson](https://www.rotowire.com/hockey/player/filip-gustavsson-5165)
-Tending twine Saturday
-NHL
-Minnesota Wild
-  * ![Utah Mammoth](https://assets.rotowire.com/images/teamlogo/hockey/100UTA.png?v=5)
-[Karel Vejmelka](https://www.rotowire.com/hockey/player/karel-vejmelka-6428)
-Dueling Kings
-NHL
-Utah Mammoth
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

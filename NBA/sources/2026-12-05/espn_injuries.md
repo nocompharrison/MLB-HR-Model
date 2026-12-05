@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-05 16:34 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-05 18:04 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -101,6 +101,7 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Jarrett Allen](https://www.espn.com/nba/player/_/id/4066328/jarrett-allen) | C | Dec 6 | Day-To-Day | Dec 5: Allen (oblique) is listed as questionable for Sunday's game versus Orlando. |
 | [Norchad Omier](https://www.espn.com/nba/player/_/id/4702134/norchad-omier) | C | Jan 13 | Out | Dec 1: Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports. |
 | [Nae'Qwan Tomlin](https://www.espn.com/nba/player/_/id/5106268/naeqwan-tomlin) | F | Dec 15 | Out | Nov 30: Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury. |
 | [Evan Mobley](https://www.espn.com/nba/player/_/id/4432158/evan-mobley) | C | Dec 10 | Out | Nov 30: Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks. |
@@ -133,7 +134,7 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Stephen Curry](https://www.espn.com/nba/player/_/id/3975/stephen-curry) | G | Dec 7 | Out | Nov 30: Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports. |
+| [Stephen Curry](https://www.espn.com/nba/player/_/id/3975/stephen-curry) | G | Dec 7 | Out | Dec 5: Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports. |
 | [Kristaps Porzingis](https://www.espn.com/nba/player/_/id/3102531/kristaps-porzingis) | C | Jan 2 | Out | Nov 6: Porzingis announced on his social media that he's stepping away from basketball. |
 | [Moses Moody](https://www.espn.com/nba/player/_/id/4432171/moses-moody) | G | Dec 30 | Out | Oct 16: Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports. |
 | [Jimmy Butler III](https://www.espn.com/nba/player/_/id/6430/jimmy-butler-iii) | F | Jan 2 | Out | Oct 16: Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports. |
@@ -192,8 +193,7 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Rudy Gobert](https://www.espn.com/nba/player/_/id/3032976/rudy-gobert) | C | Dec 6 | Day-To-Day | Dec 3: Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports. |
-| [LaMelo Ball](https://www.espn.com/nba/player/_/id/4432816/lamelo-ball) | G | Dec 6 | Out | Dec 2: Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports. |
+| [LaMelo Ball](https://www.espn.com/nba/player/_/id/4432816/lamelo-ball) | G | Dec 10 | Out | Dec 5: Ball (ankle) has been ruled out for Sunday's game against the Clippers. |
 | [Jaylen Clark](https://www.espn.com/nba/player/_/id/4432247/jaylen-clark) | G | Dec 10 | Out | Nov 29: Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days. |
 | [Donte DiVincenzo](https://www.espn.com/nba/player/_/id/3934673/donte-divincenzo) | G | Jan 3 | Out | Nov 24: DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports. |
 | [Anthony Edwards](https://www.espn.com/nba/player/_/id/4594268/anthony-edwards) | G | Dec 21 | Out | Oct 29: Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced. |
@@ -211,9 +211,8 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 6 | Day-To-Day | Dec 5: Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports. |
-| [Karl-Anthony Towns](https://www.espn.com/nba/player/_/id/3136195/karl-anthony-towns) | C | Dec 6 | Day-To-Day | Dec 5: Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports. |
-| [Andre Drummond](https://www.espn.com/nba/player/_/id/6585/andre-drummond) | C | Dec 6 | Out | Dec 5: Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports. |
+| [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 10 | Out | Dec 5: Clarkson (foot) has been ruled out for Sunday's game against Washington. |
+| [OG Anunoby](https://www.espn.com/nba/player/_/id/3934719/og-anunoby) | F | Dec 6 | Day-To-Day | Dec 5: Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness. |
 | [Jaden Akins](https://www.espn.com/nba/player/_/id/4683730/jaden-akins) | G | Dec 6 | Day-To-Day |  |
 
 ![Image 27: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
@@ -255,9 +254,8 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Jrue Holiday](https://www.espn.com/nba/player/_/id/3995/jrue-holiday) | G | Dec 8 | Out | Dec 5: Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies. |
 | [Yang Hansen](https://www.espn.com/nba/player/_/id/5217746/yang-hansen) | C | Dec 12 | Out | Dec 4: Hansen (ankle) is out for Saturday's game against the Grizzlies. |
-| [Robert Williams III](https://www.espn.com/nba/player/_/id/4066211/robert-williams-iii) | C | Dec 5 | Out | Dec 4: Williams (illness) is listed as questionable for Saturday's game against the Grizzlies. |
-| [Jrue Holiday](https://www.espn.com/nba/player/_/id/3995/jrue-holiday) | G | Dec 12 | Day-To-Day | Dec 4: Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness. |
 | [Damian Lillard](https://www.espn.com/nba/player/_/id/6606/damian-lillard) | G | Dec 12 | Out | Dec 4: Lillard (calf) has been ruled out for Saturday's game against Memphis. |
 | [Vit Krejci](https://www.espn.com/nba/player/_/id/4578893/vit-krejci) | G | Jan 12 | Out | Nov 11: Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports. |
 | [Shaedon Sharpe](https://www.espn.com/nba/player/_/id/4914336/shaedon-sharpe) | G | Mar 2 | Out | Aug 24: Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN. |
@@ -288,7 +286,7 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Josh Green](https://www.espn.com/nba/player/_/id/4432811/josh-green) | G | Dec 6 | Day-To-Day | Dec 4: Green (ankle) has been ruled out for Thursday's game against the Trail Blazers. |
+| [Josh Green](https://www.espn.com/nba/player/_/id/4432811/josh-green) | G | Dec 16 | Out | Dec 5: Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports. |
 | [Svi Mykhailiuk](https://www.espn.com/nba/player/_/id/3133602/svi-mykhailiuk) | G | Dec 6 | Out | Dec 2: Mykhailiuk (calf) has been ruled out for Thursday's game against Portland. |
 | [Lauri Markkanen](https://www.espn.com/nba/player/_/id/4066336/lauri-markkanen) | F | Jan 4 | Out | Nov 11: Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports. |
 | [Jaren Jackson Jr.](https://www.espn.com/nba/player/_/id/4277961/jaren-jackson-jr) | F | Dec 14 | Out | Oct 27: Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN. |
@@ -297,61 +295,72 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Deandre Ayton](https://www.espn.com/nba/player/_/id/4278129/deandre-ayton) | C | Dec 6 | Day-To-Day | Dec 5: Ayton (illness) is listed as questionable for Sunday's game against the Knicks. |
 | [Tristan Vukcevic](https://www.espn.com/nba/player/_/id/4997537/tristan-vukcevic) | F | Dec 14 | Out | Dec 2: Vukcevic (hip) has been ruled out for Thursday's game at Miami. |
 | [Justin Champagnie](https://www.espn.com/nba/player/_/id/4432907/justin-champagnie) | F | Feb 25 | Out | Oct 28: Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic. |
 | [Jamir Watkins](https://www.espn.com/nba/player/_/id/4606840/jamir-watkins) | G | Apr 2 | Out | Jul 30: The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL. |
 
 Data Provided by Rotowire
 
-You May Like
+Sponsored Headlines
 
-[](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement)[Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told Adjustable compression, side stabilizers and a gel pad to support your knee on stairs and long walks. Over 20,000 happy customers, HSA/FSA eligible, with a 90-day money-back guarantee.PeakFlex | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement "Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told")
-
-Undo
-
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Pain May Never Go Away Unless You Do This One Thing Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Pain May Never Go Away Unless You Do This One Thing")
 
 Undo
 
-[](https://financefalcons.com/best-savings-accounts-t)[Where Should Your Emergency Fund Live?Compare online savings accounts for your emergency fund. Check rates, minimums and fees from several banks.Comparisun | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Get Offer](https://financefalcons.com/best-savings-accounts-t "Where Should Your Emergency Fund Live?")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
 
 Undo
 
-[](https://www.beautyskinjournal.com/pages/im-62-strangers-think-im-42-ob-lng)[The Secret Ingredient Koreans Use to Slow Down Aging Try This Korean Cream Before Getting Botox Koriderm | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://www.beautyskinjournal.com/pages/im-62-strangers-think-im-42-ob-lng "The Secret Ingredient Koreans Use to Slow Down Aging")
+[](https://watchlist.wallstaccess.com/emerging-opportunities)[We Think This Stock Could Be The Next Top Gainer Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "We Think This Stock Could Be The Next Top Gainer")
 
 Undo
 
-[](https://financefalcons.com/best-savings-accounts-t)[See Online Savings Rates From Several Banks Review online savings options from several banks and compare requirements side by side. Rates are variable.Comparisun | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Get Offer](https://financefalcons.com/best-savings-accounts-t "See Online Savings Rates From Several Banks")
+[](https://www.beautyskinjournal.com/pages/im-62-strangers-think-im-42-ob-lng)[The Secret Ingredient Koreans Use to Slow Down Aging Try This Korean Cream Before Getting Botox Koriderm | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://www.beautyskinjournal.com/pages/im-62-strangers-think-im-42-ob-lng "The Secret Ingredient Koreans Use to Slow Down Aging")
 
 Undo
 
-[](https://brightorigins.fit/ml-ps-01)[The Breakfast Secret Behind Seniors Who Stay Sharp Into Their 90s Healthier Senior | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://brightorigins.fit/ml-ps-01 "The Breakfast Secret Behind Seniors Who Stay Sharp Into Their 90s")
+[](https://watchlist.wallstaccess.com/emerging-opportunities)[We Think This Stock Could Be On Everyone’s Radar Soon Investors are taking a close look at this emerging stock opportunity Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "We Think This Stock Could Be On Everyone’s Radar Soon")
 
-[](https://www.goodrx.com/synthroid/what-is)[What is Synthroid (levothyroxine)?GoodRx is NOT insurance.GoodRx | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.goodrx.com/synthroid/what-is "What is Synthroid (levothyroxine)?")
+Undo
 
-[](https://www.beautyskinjournal.com/native-lp-tb)[Aging Skin? Women Over 50 Do This Instead (It’s Genius)Everyone Uses Expensive Procedures. Insiders Do This Instead Koriderm | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.beautyskinjournal.com/native-lp-tb "Aging Skin? Women Over 50 Do This Instead (It’s Genius)")
+[](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement)[Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told Adjustable compression, side stabilizers and a gel pad to support your knee on stairs and long walks. Over 20,000 happy customers, HSA/FSA eligible, with a 90-day money-back guarantee.PeakFlex | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://themobilityinsider.com/articles/new-knee-sleeve-avoid-knee-replacement "Top Knee Surgeon Reveals What Overweight Knee Patients Are Rarely Told")
 
-[](https://watchlist.wallstaccess.com/emerging-opportunities)[We Think This Stock Could Be On Everyone’s Radar Soon Investors are taking a close look at this emerging stock opportunity Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "We Think This Stock Could Be On Everyone’s Radar Soon")
+Undo
 
-[](https://track.toppickco.com/9f19a503-41ab-4925-8be3-acae0ba474b3)[A Winter Gift for the Dad Who Brushes Off His Car at Dawn A cordless blower for the fresh snow between you and work Home & Living Daily | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Read More](https://track.toppickco.com/9f19a503-41ab-4925-8be3-acae0ba474b3 "A Winter Gift for the Dad Who Brushes Off His Car at Dawn")
+[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are A newer online application process has lowered costs for many people in their 50s and 60s. Takes about 10 minutes to check your rate.Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
+
+Undo
+
+[](https://trk.shopperjournal-us.com/6b0f12dbaf58214cf4bf35cf)[1 Tablet For No More Dirt And Grim In Your Washing Machine Drop one tablet in an empty washer and run a normal cycle. You'll be surprised what happens.Machine Cleaner Pro | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://trk.shopperjournal-us.com/6b0f12dbaf58214cf4bf35cf "1 Tablet For No More Dirt And Grim In Your Washing Machine")
+
+Undo
+
+[](https://www.beautyskinjournal.com/pages/im-62-strangers-think-im-42-ob-lng)[Why Koreans Rely on This Ingredient Instead of Complicated 10-Step Routines Try This Korean Cream Before Getting Botox Koriderm | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.beautyskinjournal.com/pages/im-62-strangers-think-im-42-ob-lng "Why Koreans Rely on This Ingredient Instead of Complicated 10-Step Routines")
+
+Undo
 
 ### NBA News
 
-[![Image 37: Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755910_1296x729_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday Jim McCormick breaks down Saturday's two-game NBA slate, highlighting the fantasy streamers to add and bets to make. * 4h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50692608/fantasy-basketball-tips-nba-betting-picks-today)
+[![Image 37: Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday](https://a.espncdn.com/combiner/i?img=/photo/2026/1116/r1746718_600x400_3-2.jpg&w=220) ## Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday The Warriors expect Stephen Curry back from a nine-game absence on Monday night vs. the Pelicans in New Orleans, sources told ESPN's Shams Charania. * 35m * Anthony Slater](https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans)
 
-[![Image 38: Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755799_600x400_3-2.jpg&w=220) ## Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win Victor Wembanyama believes the Spurs have "the best lineup in the NBA" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals. * 4h * Tim MacMahon](https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win)
+[![Image 38: Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755910_1296x729_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday Jim McCormick breaks down Saturday's two-game NBA slate, highlighting the fantasy streamers to add and bets to make. * 6h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50692608/fantasy-basketball-tips-nba-betting-picks-today)
 
-[![Image 39: 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755792_608x342_16-9.jpg&w=220) ## 2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates Here's everything you need to know about the fourth annual in-season tournament, including which teams are headed to the quarterfinals. * 14h * ESPN](https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates)
+[![Image 39: Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755799_600x400_3-2.jpg&w=220) ## Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win Victor Wembanyama believes the Spurs have "the best lineup in the NBA" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals. * 6h * Tim MacMahon](https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[](https://watchlist.wallstaccess.com/emerging-opportunities)[We Think This Stock Could Be The Next Top Gainer Investors are taking a close look at this emerging stock opportunity Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "We Think This Stock Could Be The Next Top Gainer")
+[](https://www.espn.com/nba/injuries)[Invest with all the control and none of the busywork Meet Custom portfolios. You choose your investments from thousands of stocks and ETFs, and then let Betterment's automation handle the rebalancing, dividend reinvesting, and tax strategies for you.Betterment | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://www.espn.com/nba/injuries "Invest with all the control and none of the busywork")
 
 Undo
 
-[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative A doctor threw out her non-stick pans, then spent six months failing to replace them. The answer came from a lab that can't risk contamination.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
+
+Undo
+
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)
 
 Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
@@ -376,8 +385,6 @@ The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/broc
 Read More
 
 Undo
-
-[](https://rhs.search.yahoo.com/rhs)[Search for phone answering service for law firm Research phone answering service for law firm on Yahoo. View top results now.Yahoo Search | Law Firm Answering Service | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://rhs.search.yahoo.com/rhs "Search for phone answering service for law firm")
 
 ![Image 40: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

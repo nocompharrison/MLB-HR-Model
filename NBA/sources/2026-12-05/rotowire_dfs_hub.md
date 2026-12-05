@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-05 17:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-05 18:04 ET -->
 
 # NBA DFS Picks Today
 December 5, 2026
@@ -50,9 +50,9 @@ DraftKings FanDuel
 Main Slate - 2 games - 7:30 PM Dec 6 - Main Slate - 4 games - 6:00 PM (lineups pending) Dec 6 - Main Slate - 2 games - 3:30 PM (lineups pending) Dec 6 - Main Slate - 3 games - 7:00 PM (lineups pending) Showdown - MEM @ POR - 11:00 PM Dec 6 - Showdown - SAC @ DEN - 10:00 PM (lineups pending) Showdown - BOS @ DET - 7:30 PM Showdown - MEM @ POR - 10:00 PM Dec 6 - Showdown - MIL @ UTA - 5:00 PM (lineups pending) Dec 6 - Showdown - ORL @ CLE - 6:00 PM (lineups pending) Dec 6 - Showdown - PHX @ HOU - 3:30 PM (lineups pending) Dec 6 - Showdown - SAC @ DEN - 9:00 PM (lineups pending) Main Slate - 2 games - 7:30 PM Dec 6 - Main Slate - 4 games - 6:00 PM (lineups pending) All games (2) BOS @ DET - 7:30 PM ET MEM @ POR - 10:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **BOS @ DET**
-O/U 206.57:30 PM ET
+O/U 205.57:30 PM ET
 CelticsExpectedAway
-_Implied_**106.0** _Spread_**-5.5**  
+_Implied_**105.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Neemias Queta  | $5,100  | 23.5  |  
@@ -61,7 +61,7 @@ _Implied_**106.0** _Spread_**-5.5**
 | SF  | Jayson Tatum  | $9,900  | 43.4  |  
 | SG  | Hugo Gonzalez  | $3,300  | 9.5  |  
 PistonsExpectedHome
-_Implied_**100.5** _Spread_**+5.5**  
+_Implied_**100.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | John Collins  | $4,800  | 25.7  |  
@@ -100,14 +100,14 @@ Main slatesMain - 2 games - 7:30 PMShowdownsShowdown - MEM @ POR - 11:00 PMShowd
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Ja MorantPOR - PG  | vs MEM  | $6,000  | 31  | 33.5  | **5.59**  |  
+| 1  |  Ja MorantPOR - PG  | vs MEM  | $6,000  | 31  | 33.5  | **5.58**  |  
 | 2  |  Donovan ClinganPOR - C  | vs MEM  | $7,600  | 32  | 41.3  | **5.44**  |  
 | 3  |  John CollinsDET - PF  | vs BOS  | $4,800  | 31  | 25.7  | **5.36**  |  
 | 4  |  Paul ReedDET - C  | vs BOS  | $5,400  | 27  | 28.8  | **5.34**  |  
 | 5  |  Taylor HendricksMEM - SF  | @ POR  | $3,900  | 22  | 20.6  | **5.28**  |  
-| 6  |  Cam SpencerMEM - PG  | @ POR  | $5,300  | 27  | 27.7  | **5.24**  |  
-| 7  |  Duncan RobinsonDET - SG  | vs BOS  | $4,500  | 28  | 23.2  | **5.17**  |  
-| 8  |  Zach EdeyMEM - C  | @ POR  | $4,100  | 20  | 21.1  | **5.13**  |  
+| 6  |  Cam SpencerMEM - PG  | @ POR  | $5,300  | 27  | 27.8  | **5.24**  |  
+| 7  |  Duncan RobinsonDET - SG  | vs BOS  | $4,500  | 28  | 23.2  | **5.16**  |  
+| 8  |  Zach EdeyMEM - C  | @ POR  | $4,100  | 20  | 21.1  | **5.14**  |  
 | 9  |  Isaiah StewartMEM - PF  | @ POR  | $3,900  | 20  | 19.8  | **5.07**  |  
 | 10  |  Scoot HendersonPOR - PG  | vs MEM  | $5,200  | 32  | 26.2  | **5.04**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
@@ -127,27 +127,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MorantCissokoReedRobinsonClinganEdeyWhiteHuerter
+$3K$4K$5K$6K$7K$8K$9K$10K−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MorantRobinsonCissokoClinganHendricksEdeyWhiteCoward
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** BOS@DET, MEM@POR  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Ja MorantPOR · PG/SG · MEM@POR  | $6,000  | 13.1  | 33.5  | **52.1**  |   | +11.7  | +10  | 96  |  
-| 2  |  Sidy CissokoPOR · SG · MEM@POR  | $4,400  | 0.8  | 20.3  | **32.0**  |   | +2.5  | +21  | 85  |  
-| 3  |  Paul ReedDET · C · BOS@DET  | $5,400  | 10.4  | 28.8  | **45.1**  |   | +8.8  | +6  | 85  |  
-| 4  |  Duncan RobinsonDET · SG/SF · BOS@DET  | $4,500  | 7.0  | 23.2  | **37.8**  |   | +7.5  | +7  | 84  |  
-| 5  |  Donovan ClinganPOR · C · MEM@POR  | $7,600  | 20.4  | 41.3  | **60.2**  |   | +8.9  | +1  | 78  |  
-| 6  |  Zach EdeyMEM · C · MEM@POR  | $4,100  | 5.0  | 21.1  | **33.2**  |   | +5.7  | +3  | 78  |  
-| 7  |  Kris MurrayMEM · PF · MEM@POR  | $4,200  | 2.8  | 19.3  | **30.5**  |   | +2.3  | +8  | 76  |  
-| 8  |  Derrick WhiteBOS · PG/SG · BOS@DET  | $5,800  | 8.3  | 24.5  | **40.6**  |   | +1.5  | +9  | 75  |  
-| 9  |  Kevin HuerterDET · SG/SF · BOS@DET  | $5,000  | 3.3  | 21.3  | **33.3**  |   | −0.3  | +10  | 69  |  
-| 10  |  John CollinsDET · PF/C · BOS@DET  | $4,800  | 9.7  | 25.7  | **40.4**  |   | +8.2  | −1  | 68  |  
-| 11  |  Taylor HendricksMEM · SF/PF · MEM@POR  | $3,900  | 3.3  | 20.6  | **30.6**  |   | +4.4  | 0  | 65  |  
-| 12  |  Baylor ScheiermanBOS · SG/SF · BOS@DET  | $3,400  | 0.0  | 11.5  | **20.0**  |   | −2.7  | +11  | 59  |  
-| 13  |  Isaiah JoeDET · SG/SF · BOS@DET  | $5,600  | 11.8  | 27.9  | **42.8**  |   | +5.1  | −5  | 59  |  
-| 14  |  Cedric CowardMEM · SG · MEM@POR  | $7,000  | 12.7  | 34.8  | **48.9**  |   | +1.7  | 0  | 57  |  
-| 15  |  Ronald HollandDET · SF/PF · BOS@DET  | $3,700  | 0.8  | 16.5  | **24.8**  |   | 0.0  | +1  | 57  |  
+| 1  |  Ja MorantPOR · PG/SG · MEM@POR  | $6,000  | 13.1  | 33.5  | **52.1**  |   | +11.2  | +11  | 96  |  
+| 2  |  Duncan RobinsonDET · SG/SF · BOS@DET  | $4,500  | 7.0  | 23.2  | **37.8**  |   | +7.1  | +8  | 84  |  
+| 3  |  Sidy CissokoPOR · SG · MEM@POR  | $4,400  | 0.8  | 20.3  | **32.0**  |   | +2.1  | +22  | 82  |  
+| 4  |  Donovan ClinganPOR · C · MEM@POR  | $7,600  | 20.4  | 41.3  | **61.4**  |   | +9.7  | +4  | 81  |  
+| 5  |  Taylor HendricksMEM · SF/PF · MEM@POR  | $3,900  | 2.3  | 20.6  | **30.6**  |   | +4.0  | +6  | 76  |  
+| 6  |  Zach EdeyMEM · C · MEM@POR  | $4,100  | 5.0  | 21.1  | **33.2**  |   | +5.3  | +4  | 74  |  
+| 7  |  Kris MurrayMEM · PF · MEM@POR  | $4,200  | 2.8  | 19.3  | **30.5**  |   | +1.9  | +9  | 74  |  
+| 8  |  Derrick WhiteBOS · PG/SG · BOS@DET  | $5,800  | 8.3  | 24.5  | **40.6**  |   | +1.0  | +10  | 72  |  
+| 9  |  Cedric CowardMEM · SG · MEM@POR  | $7,000  | 12.7  | 34.8  | **50.4**  |   | +2.7  | +5  | 71  |  
+| 10  |  Isaiah StewartMEM · PF/C · MEM@POR  | $3,900  | 2.3  | 19.8  | **29.6**  |   | +3.0  | +5  | 71  |  
+| 11  |  John CollinsDET · PF/C · BOS@DET  | $4,800  | 9.7  | 25.7  | **40.4**  |   | +7.7  | 0  | 71  |  
+| 12  |  Paul ReedDET · C · BOS@DET  | $5,400  | 12.3  | 28.8  | **45.1**  |   | +8.3  | 0  | 71  |  
+| 13  |  Kevin HuerterDET · SG/SF · BOS@DET  | $5,000  | 3.3  | 21.3  | **33.3**  |   | −0.8  | +11  | 68  |  
+| 14  |  Baylor ScheiermanBOS · SG/SF · BOS@DET  | $3,400  | 0.0  | 11.5  | **20.0**  |   | −3.2  | +13  | 59  |  
+| 15  |  Isaiah JoeDET · SG/SF · BOS@DET  | $5,600  | 11.8  | 27.9  | **42.8**  |   | +4.6  | −4  | 57  |  
 Show all 35 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:30 PM ET · 2 games slate · 2026-12-05.
 ## **NBA Injury Report**
