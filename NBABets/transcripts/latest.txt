@@ -1,14 +1,15 @@
-# NBABets transcripts | 2026-12-05 | updated 2026-12-05 18:52 ET
+# NBABets transcripts | 2026-12-06 | updated 2026-12-06 11:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-12-05:
+# 0 files in NBABets/transcripts/2026-12-06:
 
+# also filed this run under the slate their titles name: NBABets/transcripts/2026-12-05
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 UPCOMING JayMoney C3-pYng_qkI Sunday NBA Talk With Jay Money Is Money Members Show  (not aired yet - scheduled for 12/06/26 1:00PM)
-NOCAPS  ChrisBets 7s2_oEpqjVo Dec 5th  NBA Betting Angles | ChrisBeCappinn Show  (no captions; Groq: live stream still processing - audio not final yet)
-NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
+NEW     NBABets/transcripts/2026-12-05/7s2_oEpqjVo_ChrisBets_Dec_5th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (5,399 words)
+UPCOMING NBAGamblingPod RoWbFh37CIs NBA Monday Picks - 12/7/26 | NBA Bets, Player Props and Pred  (not aired yet - scheduled for 12/06/26 9:05PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
