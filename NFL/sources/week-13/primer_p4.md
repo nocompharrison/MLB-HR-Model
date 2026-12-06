@@ -1,6 +1,6 @@
-<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/ | fetched: 2026-12-03 10:03 ET -->
+<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/ | fetched: 2026-12-06 09:33 ET -->
 
-![The Primer: Week 13 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/cowboys_dak_prescott/716x316.jpg)
+![The Primer: Week 13 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/primer_week_13_fantasy_football_2026/716x316.jpg)
 [
   * 1](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/1/)[
   * 2](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/)[
@@ -23,7 +23,7 @@ HOU -2.5, O/U 38.5
 | [Tank Dell](https://www.fantasypros.com/nfl/players/nathaniel-dell.php)  | WR  | WR3/4  |  
 | [Marvin Harrison Jr.](https://www.fantasypros.com/nfl/players/marvin-harrison-jr.php)  | WR  | WR4/5  |  
 | [Xavier Hutchinson](https://www.fantasypros.com/nfl/players/xavier-hutchinson.php)  | WR  | WR3/4  |  
-| [Kayshon Boutte](https://www.fantasypros.com/nfl/players/kayshon-boutte.php)  | WR  | TBD  |  
+| [Kayshon Boutte](https://www.fantasypros.com/nfl/players/kayshon-boutte.php)  | WR  | Out  |  
 | [Dalton Schultz](https://www.fantasypros.com/nfl/players/dalton-schultz.php)  | TE  | TE2  |  
 #### Steelers Players & Weekly Rankings  
 | Player  | Position  | Rank  |  
@@ -86,15 +86,14 @@ SEA -6.5, O/U 51.5
 | [CeeDee Lamb](https://www.fantasypros.com/nfl/players/ceedee-lamb.php)  | WR  | WR1  |  
 | [George Pickens](https://www.fantasypros.com/nfl/players/george-pickens.php)  | WR  | WR1  |  
 | [Ryan Flournoy](https://www.fantasypros.com/nfl/players/ryan-flournoy.php)  | WR  | WR4  |  
-| [Jake Ferguson](https://www.fantasypros.com/nfl/players/jake-ferguson.php)  | TE  | TBD  |  
-| [Brevyn Spann-Ford](https://www.fantasypros.com/nfl/players/brevyn-spann-ford.php)  | TE  | TBD  |  
+| [Jake Ferguson](https://www.fantasypros.com/nfl/players/jake-ferguson.php)  | TE  | Out  |  
+| [Brevyn Spann-Ford](https://www.fantasypros.com/nfl/players/brevyn-spann-ford.php)  | TE  | TE2/3  |  
 #### Seahawks Players & Weekly Rankings  
 | Player  | Position  | Rank  |  
 | --- | --- | --- |  
 | [Sam Darnold](https://www.fantasypros.com/nfl/players/sam-darnold.php)  | QB  | QB2  |  
 | [Zach Charbonnet](https://www.fantasypros.com/nfl/players/zach-charbonnet.php)  | RB  | RB2  |  
-| [Jadarian Price](https://www.fantasypros.com/nfl/players/jadarian-price.php)  | RB  | RB4  |  
-| [Emanuel Wilson](https://www.fantasypros.com/nfl/players/emanuel-wilson.php)  | RB  | RB5  |  
+| [Emanuel Wilson](https://www.fantasypros.com/nfl/players/emanuel-wilson.php)  | RB  | RB4  |  
 | [Jaxon Smith-Njigba](https://www.fantasypros.com/nfl/players/jaxon-smith-njigba.php)  | WR  | WR1  |  
 | [Cooper Kupp](https://www.fantasypros.com/nfl/players/cooper-kupp.php)  | WR  | WR3  |  
 | [Rashid Shaheed](https://www.fantasypros.com/nfl/players/rashid-shaheed.php)  | WR  | WR5  |  
@@ -123,8 +122,6 @@ Well, so much for quarterback controversy. [Drew Lock](https://www.fantasypros.c
 Players in consideration for lineups, but temper your expectations this week.
 **[Ryan Flournoy (WR)](https://www.fantasypros.com/nfl/players/ryan-flournoy.php)**
 Last week, [Ryan Flournoy](https://www.fantasypros.com/nfl/players/ryan-flournoy.php) was running wind sprints with an 84.8% route share and zero targets. After being on an absolute heater since Week 5, he has significantly cooled off over the last two games with only one target and 11 receiving yards. This isn’t the game that I want to depend upon him to bounce back. Sit Flournoy this week. Over their last five games, Seattle has allowed the fifth-fewest yards per target and the third-fewest fantasy points per opportunity to slot receivers.
-**[Jake Ferguson (TE)](https://www.fantasypros.com/nfl/players/jake-ferguson.php)**
-[Jake Ferguson](https://www.fantasypros.com/nfl/players/jake-ferguson.php) has been out dealing with knee and ankle injuries. I’ll update his outlook on Saturday.
 [KC vs. LAR](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#kc-lar) | [DET vs. ATL](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#det-atl) | [JAC vs. CHI](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#jac-chi) | [CIN vs. CLE](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#cin-cle) | [WAS vs. TEN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#was-ten) | [GB vs. NO](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#gb-no) | [SF vs. NYG](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#sf-nyg) | [LAC vs. TB](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#lac-tb) | [MIA vs. DEN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/) | [PHI vs. ARI](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#phi-ari) | [CAR vs. MIN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#car-min) | [BUF vs. NE](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#buf-ne) | [HOU vs. PIT](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/) | [DAL vs. SEA](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/#dal-sea)
 [![fantasy football are they playing tool](https://cdn.fantasypros.com/wp-content/uploads/Are-They-Playing-1024x576.jpg)](https://www.fantasypros.com/nfl/myplaybook/are-they-playing)
 **Subscribe:** **[YouTube](https://www.youtube.com/channel/UCZYaxEBdyKDsZfq_JGZwIeQ)** | **[Spotify](https://open.spotify.com/show/1YM5ymt3vWVfdHzVAEzq2w)** | **[Apple Podcasts](https://podcasts.apple.com/us/podcast/fantasypros-fantasy-football-podcast/id1138942145)** | **[iHeart](https://www.iheart.com/podcast/1119-fantasypros-fantasy-footb-28423591/)** | **[Castbox](https://castbox.fm/channel/FantasyPros---Fantasy-Football-Podcast-id5443624)** | **[Amazon Music](https://music.amazon.com/podcasts/e6bbcddf-27c7-452e-a449-abd62efbb836/fantasypros---fantasy-football-podcast)** | **[Podcast Addict](https://podcastaddict.com/podcast/fantasypros-fantasy-football-podcast/4474638)** | **[Player FM](https://player.fm/series/fantasypros-fantasy-football-podcast-1424138)** | **[TuneIn](https://tunein.com/podcasts/Sports--Recreation-Podcasts/FantasyPros---Fantasy-Football-Podcast-p909095/)**
@@ -142,7 +139,7 @@ Rate this article
 BoomBust
 [ ![](https://www.fantasypros.com/assets/images/google-icon-mono.svg) Add FantasyPros on Google ](https://www.google.com/preferences/source?q=fantasypros.com)
 ## More Articles
-[ ![6 Fantasy Football Smash Starts: Week 13 \(2026\)](https://cdn.fantasypros.com/wp-content/images/sam_darnold_seahawks_11-1/265x117.jpg) 6 Fantasy Football Smash Starts: Week 13 (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/mike-fanelli-20220210.jpg) by **Mike Fanelli** | 3 min read ](https://www.fantasypros.com/2026/12/6-fantasy-football-smash-starts-week-13-2026/) [ ![6 Fantasy Football Lineup Landmines: Start/Sit Advice \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/CALEB_DOUGLAS_DOLPHINS_5-1/265x117.jpg) 6 Fantasy Football Lineup Landmines: Start/Sit Advice (Week 13) ![fp-headshot](https://images.fantasypros.com/images/experts/mike-fanelli-20220210.jpg) by **Mike Fanelli** | 3 min read ](https://www.fantasypros.com/2026/12/6-fantasy-football-lineup-landmines-start-sit-advice-week-13-2026/) [ ![NFL DFS Lineup Advice: Picks & Predictions \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/greg_dulcich_dolphins_4/265x117.jpg) NFL DFS Lineup Advice: Picks & Predictions (Week 13) ![fp-headshot](https://images.fantasypros.com/images/experts/josh-shepardson-20170426.jpg) by **Josh Shepardson** | 7 min read ](https://www.fantasypros.com/2026/12/nfl-dfs-lineup-advice-picks-predictions-week-13-2026/) [ ![Fantasy Football Rankings: Most Accurate Experts \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/seahawks_jaxon_smith_njigba_wide_receiver/265x117.jpg) Fantasy Football Rankings: Most Accurate Experts (Week 13) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 4 min read ](https://www.fantasypros.com/2026/12/fantasy-football-rankings-most-accurate-experts-week-13-2026/)
+[ ![Fantasy Football Week 13 Player Grades & Start/Sit Advice \(2026\)](https://cdn.fantasypros.com/wp-content/images/Jaxon_Smith_Njigba_Seahawks_15/265x117.jpg) Fantasy Football Week 13 Player Grades & Start/Sit Advice (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 5 min read ](https://www.fantasypros.com/2026/12/fantasy-football-week-13-player-grades-start-sit-advice-2026/) [ ![5 Fantasy Football Waiver Wire Stashes: Week 13 \(2026\)](https://cdn.fantasypros.com/wp-content/images/jonathon_brooks_panthers-1/265x117.jpg) 5 Fantasy Football Waiver Wire Stashes: Week 13 (2026) ![fp-headshot](https://pbs.twimg.com/profile_images/1590203434426310661/sFkRSYrI.jpg) by **Frank Ammirante** | 2 min read ](https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-13-2026/) [ ![Fantasy Football Rankings, Tiers & Start/Sit Advice \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/Malachi_Fields_Giants_4/265x117.jpg) Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 13) ![fp-headshot](https://cdn.fantasypros.com/wp-content/uploads/fitz_avatar.png) by **Pat Fitzmaurice** | 7 min read ](https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-13-2026/) [ ![6 Fantasy Football Waiver Wire Pickups & Injury Replacements \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/michael_penix_falcons_4-1/265x117.jpg) 6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 13) ![fp-headshot](https://images.fantasypros.com/images/experts/mike-fanelli-20220210.jpg) by **Mike Fanelli** | 3 min read ](https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-13-2026/)
 ## About Author
 ![fp-headshot](https://wordpress.fantasypros.com/wp-content/uploads/dbro_avatar.png)
 [Derek Brown ](https://www.fantasypros.com/news/correspondents/derek-brown.php)
@@ -156,5 +153,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ Week 13 Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-rb.php)[ Rest of Season Rankings ](https://www.fantasypros.com/nfl/rankings/ros-half-point-ppr-overall.php)[ Rest of Season Rankings ](https://www.fantasypros.com/nfl/rankings/ros-overall.php)[ Half-PPR Cheatsheet ](https://www.fantasypros.com/nfl/cheatsheets/half-ppr.php)[ Draft Half PPR RB Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-rb-cheatsheets.php)[ Half PPR Tight End Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-te-cheatsheets.php)[ Half PPR Wide Receiver Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-wr-cheatsheets.php)[ Individual Defensive Player Cheat Sheet Rankings ](https://www.fantasypros.com/nfl/rankings/idp.php)[ Kicker Rankings Cheat Sheet ](https://www.fantasypros.com/nfl/rankings/k.php)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65979a9c96999f9897989866uokewi0e0y626e6i60666o64626464)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659899969d9b9e979d989a66uokewi0e0y6466606k6g6m626k646e)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 

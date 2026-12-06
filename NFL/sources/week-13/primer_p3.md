@@ -1,6 +1,6 @@
-<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/ | fetched: 2026-12-03 10:03 ET -->
+<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/ | fetched: 2026-12-06 09:33 ET -->
 
-![The Primer: Week 13 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/cowboys_dak_prescott/716x316.jpg)
+![The Primer: Week 13 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/primer_week_13_fantasy_football_2026/716x316.jpg)
 [
   * 1](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/1/)[
   * 2](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/)
@@ -28,6 +28,7 @@ DEN -16.5, O/U 36.5
 | --- | --- | --- |  
 | [Bo Nix](https://www.fantasypros.com/nfl/players/bo-nix.php)  | QB  | QB2  |  
 | [Jonah Coleman](https://www.fantasypros.com/nfl/players/jonah-coleman.php)  | RB  | RB1  |  
+| [RJ Harvey](https://www.fantasypros.com/nfl/players/rj-harvey.php)  | RB  | RB4  |  
 | [Tyler Badie](https://www.fantasypros.com/nfl/players/tyler-badie.php)  | RB  | RB4  |  
 | [Jaylen Waddle](https://www.fantasypros.com/nfl/players/jaylen-waddle.php)  | WR  | WR3  |  
 | [Courtland Sutton](https://www.fantasypros.com/nfl/players/courtland-sutton.php)  | WR  | WR4/5  |  
@@ -70,10 +71,10 @@ PHI -4.5, O/U 38.5
 | Player  | Position  | Rank  |  
 | --- | --- | --- |  
 | [Joe Milton](https://www.fantasypros.com/nfl/players/joe-milton.php)  | QB  | QB2  |  
-| [Saquon Barkley](https://www.fantasypros.com/nfl/players/saquon-barkley.php)  | RB  | TBD  |  
-| [Will Shipley](https://www.fantasypros.com/nfl/players/will-shipley.php)  | RB  | TBD  |  
-| [Tank Bigsby](https://www.fantasypros.com/nfl/players/tank-bigsby.php)  | RB  | TBD  |  
-| [DeVonta Smith](https://www.fantasypros.com/nfl/players/devonta-smith.php)  | WR  | TBD  |  
+| [Saquon Barkley](https://www.fantasypros.com/nfl/players/saquon-barkley.php)  | RB  | RB2/3  |  
+| [Will Shipley](https://www.fantasypros.com/nfl/players/will-shipley.php)  | RB  | RB3/4  |  
+| [Tank Bigsby](https://www.fantasypros.com/nfl/players/tank-bigsby.php)  | RB  | Out  |  
+| [DeVonta Smith](https://www.fantasypros.com/nfl/players/devonta-smith.php)  | WR  | WR1/2  |  
 | [Makai Lemon](https://www.fantasypros.com/nfl/players/makai-lemon.php)  | WR  | WR3  |  
 | [Darius Cooper](https://www.fantasypros.com/nfl/players/darius-cooper.php)  | WR  | WR5/6  |  
 | [Zach Ertz](https://www.fantasypros.com/nfl/players/zach-ertz.php)  | TE  | TE2  |  
@@ -81,19 +82,21 @@ PHI -4.5, O/U 38.5
 #### Cardinals Players & Weekly Rankings  
 | Player  | Position  | Rank  |  
 | --- | --- | --- |  
-| [Kedon Slovis](https://www.fantasypros.com/nfl/players/kedon-slovis.php)  | QB  | TBD  |  
+| [Kedon Slovis](https://www.fantasypros.com/nfl/players/kedon-slovis.php)  | QB  | QB2  |  
 | [Tyler Allgeier](https://www.fantasypros.com/nfl/players/tyler-allgeier.php)  | RB  | RB2  |  
-| [Bam Knight](https://www.fantasypros.com/nfl/players/zonovan-bam-knight.php)  | RB  | Doubtful  |  
+| [Bam Knight](https://www.fantasypros.com/nfl/players/zonovan-bam-knight.php)  | RB  | Out  |  
 | [Evan Hull](https://www.fantasypros.com/nfl/players/evan-hull.php)  | RB  | RB5  |  
-| [Harrison Wallace](https://www.fantasypros.com/nfl/players/harrison-wallace-iii.php)  | WR  | TBD  |  
+| [Harrison Wallace](https://www.fantasypros.com/nfl/players/harrison-wallace-iii.php)  | WR  | WR5  |  
 | [Zay Jones](https://www.fantasypros.com/nfl/players/zay-jones.php)  | WR  | WR6  |  
 | [Simi Fehoko](https://www.fantasypros.com/nfl/players/simi-fehoko.php)  | WR  | WR6  |  
 | [Trey McBride](https://www.fantasypros.com/nfl/players/trey-mcbride.php)  | TE  | TE1  |  
 #### Must-Start
 These are no-brainer MUST starts.
   * [Trey McBride](https://www.fantasypros.com/nfl/players/trey-mcbride.php)
+  * [DeVonta Smith](https://www.fantasypros.com/nfl/players/devonta-smith.php)*
 
 
+_*DeVonta Smith should automatically be in your lineups if he plays this week. Smith is dealing with glute and elbow injuries. He managed limited practices on Thursday and Friday this week. He has been listed as questionable.*_
 #### Strong Starts
 Here are players that should be in starting consideration for most fantasy teams.
 **[Joe Milton (QB)](https://www.fantasypros.com/nfl/players/joe-milton.php)**
@@ -107,13 +110,9 @@ With [Joe Milton](https://www.fantasypros.com/nfl/players/joe-milton.php) under 
 #### Concerning Starts & Players to Fade
 Players in consideration for lineups, but temper your expectations this week.
 **[Kedon Slovis (QB)](https://www.fantasypros.com/nfl/players/kedon-slovis.php)**
-[Kedon Slovis](https://www.fantasypros.com/nfl/players/kedon-slovis.php) could draw the start for Arizona this week if [Carson Beck](https://www.fantasypros.com/nfl/players/carson-beck.php) is unable to go. Arizona sounds like they are preparing for him to start this week. I’ll update this situation on Friday.
+Kedon Slovis will draw the start for Arizona this week. Last week, in mop-up duty, he completed eight of 11 passes with 8.9 yards per attempt and a score. I’m not expecting much from Slovis this week. If you’re desperate in a Superflex format for a QB2, I get it, but he’s not in discussion for any lineup this week outside of those parameters. Outside of Trey McBride, his weapons are underwhelming. At least, Philly’s struggling pass defense offers some hope for Slovis. Over their last five games, Philly has allowed the 11th-highest passing touchdown rate, the seventh-most EPA per dropback, and the ninth-most fantasy points per dropback.
 **[Saquon Barkley (RB)](https://www.fantasypros.com/nfl/players/saquon-barkley.php)**
-The Philly backfield is unsettled for Week 13. [Saquon Barkley](https://www.fantasypros.com/nfl/players/saquon-barkley.php) is dealing with a stinger (again). [Will Shipley](https://www.fantasypros.com/nfl/players/will-shipley.php) could lead the way this week if Barkley misses, but [Tank Bigsby](https://www.fantasypros.com/nfl/players/tank-bigsby.php) also is set to have his practice window open this week in his bid to return from the IR. I’ll update this situation on Friday when we know more about all of these players’ health and practice participation.
-**[DeVonta Smith (WR)](https://www.fantasypros.com/nfl/players/devonta-smith.php)**
-[DeVonta Smith](https://www.fantasypros.com/nfl/players/devonta-smith.php) is dealing with a glute and elbow injury. He opened the week with a DNP. I’ll update his outlook on Friday.
-**[Harrison Wallace (WR)](https://www.fantasypros.com/nfl/players/harrison-wallace-iii.php)**
-[Harrison Wallace](https://www.fantasypros.com/nfl/players/harrison-wallace-iii.php) opened this week with a limited practice (quad). I’ll update his outlook on Friday.
+Saquon Barkley is dealing with a stinger (again). Barkley has stated that he likely won’t be 100% healthy for the rest of the season. He had limited practices all week before logging a full session on Friday. I don’t expect Barkley to shoulder a workhorse workload this week. He should lead the backfield in touches, but I expect that we’ll see plenty of Will Shipley this week. Barkley has managed 2.15 yards after contact per attempt and a 15% missed tackle rate this season. He hasn’t logged a reception in a game since Week 8 and has only one game this season with more than one catch, so we can’t depend on any passing game usage for Barkley. He’ll have to get it done on early downs and in the red zone. Arizona’s run defense has massively improved, which hurts Barkley’s outlook this week. Over their last five games, Arizona has allowed the fifth-lowest explosive run rate, the sixth-fewest rushing yards over expectation per attempt, and the fourth-fewest yards before contact per attempt. Barkley could get into the end zone this week and flirt with RB2 production, but he’s best viewed as a touchdown-dependent middling flex play.
 [KC vs. LAR](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#kc-lar) | [DET vs. ATL](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#det-atl) | [JAC vs. CHI](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#jac-chi) | [CIN vs. CLE](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#cin-cle) | [WAS vs. TEN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#was-ten) | [GB vs. NO](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#gb-no) | [SF vs. NYG](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#sf-nyg) | [LAC vs. TB](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#lac-tb) | [MIA vs. DEN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/) | [PHI vs. ARI](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#phi-ari) | [CAR vs. MIN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#car-min) | [BUF vs. NE](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#buf-ne) | [HOU vs. PIT](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/) | [DAL vs. SEA](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/#dal-sea)
 [![FantasyPros Fantasy Football Trade Finder](https://cdn.fantasypros.com/wp-content/uploads/Stat-Category-Leader-1.jpg)](https://www.fantasypros.com/nfl/myplaybook/trade-finder.php)  
 
@@ -128,8 +127,8 @@ MIN -7, O/U 44.5
 | [Jonathon Brooks](https://www.fantasypros.com/nfl/players/jonathon-brooks.php)  | RB  | RB4  |  
 | [Tetairoa McMillan](https://www.fantasypros.com/nfl/players/tetairoa-mcmillan.php)  | WR  | WR2  |  
 | [Jalen Coker](https://www.fantasypros.com/nfl/players/jalen-coker.php)  | WR  | WR3  |  
-| [Darren Waller](https://www.fantasypros.com/nfl/players/darren-waller.php)  | TE  | TBD  |  
-| [Tommy Tremble](https://www.fantasypros.com/nfl/players/tommy-tremble.php)  | TE  | TBD  |  
+| [Darren Waller](https://www.fantasypros.com/nfl/players/darren-waller.php)  | TE  | TE1/2  |  
+| [Tommy Tremble](https://www.fantasypros.com/nfl/players/tommy-tremble.php)  | TE  | TE2/3  |  
 #### Vikings Players & Weekly Rankings  
 | Player  | Position  | Rank  |  
 | --- | --- | --- |  
@@ -137,7 +136,7 @@ MIN -7, O/U 44.5
 | [Aaron Jones](https://www.fantasypros.com/nfl/players/aaron-jones.php)  | RB  | RB3  |  
 | [Jordan Mason](https://www.fantasypros.com/nfl/players/jordan-mason.php)  | RB  | RB3  |  
 | [Justin Jefferson](https://www.fantasypros.com/nfl/players/justin-jefferson.php)  | WR  | WR1  |  
-| [Jordan Addison](https://www.fantasypros.com/nfl/players/jordan-addison.php)  | WR  | TBD  |  
+| [Jordan Addison](https://www.fantasypros.com/nfl/players/jordan-addison.php)  | WR  | WR4  |  
 | [Tai Felton](https://www.fantasypros.com/nfl/players/tai-felton.php)  | WR  | WR6  |  
 | [T.J. Hockenson](https://www.fantasypros.com/nfl/players/tj-hockenson.php)  | TE  | TE1  |  
 #### Must-Start
@@ -149,10 +148,7 @@ These are no-brainer MUST starts.
 
 #### Strong Starts
 Here are players that should be in starting consideration for most fantasy teams.
-**[Tetairoa McMillan (WR)](https://www.fantasypros.com/nfl/players/tetairoa-mcmillan.php)**
-[Tetairoa McMillan](https://www.fantasypros.com/nfl/players/tetairoa-mcmillan.php) is the WR17 in fantasy points per game with a 21.9% target share with 2.11 YPRR, ten red zone targets, 11 deep targets, and a 29.7% first-read share. This week, he’ll face a Minny pass defense that has the highest two-high rate in the NFL (68%). Against two-high, McMillan leads the team with a 21% TPRR and 1.98 YPRR. Another key factor this week is who [Bryce Young](https://www.fantasypros.com/nfl/players/bryce-young.php) will look to when he’s blitzed because we know Brian Flores will send the blitz all game. Against the blitz, McMillan has a strong 23% TPRR with 1.59 YPRR. McMillan should have a decent game this week if Young can navigate the blitz. Over their last five games, Minnesota has ranked 18th in yards per target and receiving fantasy points per opportunity allowed to perimeter wide receivers.
-**[Jalen Coker (WR)](https://www.fantasypros.com/nfl/players/jalen-coker.php)**
-Cokeheads REJOICE!!! [Jalen Coker](https://www.fantasypros.com/nfl/players/jalen-coker.php) crushed last week as the WR2 in weekly scoring. That helped bring him all the way up to WR28 in fantasy points per game for the season. Coker has a 17.5% target share with 2.02 YPRR, 11 red zone targets, 15 deep targets, and a 25.4% first-read share. This week, he’ll face a Minny pass defense that has the highest two-high rate in the NFL (68%). Against two-high, Coker has a 20% TPRR with 1.85 YPRR. Another key factor this week is who [Bryce Young](https://www.fantasypros.com/nfl/players/bryce-young.php) will look to when he’s blitzed because we know Brian Flores will send the blitz all game. Against the blitz, Coker has a 21% TPRR and 1.70 YPRR. Those are all solid usage and efficiency marks. Coker is a solid flex play this week. Over their last five games, Minnesota has ranked 18th in yards per target and receiving fantasy points per opportunity allowed to perimeter wide receivers.
+N/A
 #### Fantasy Football Flex & Deep Plays to Consider
 Let’s fill out those flex spots.
 **[Bryce Young (QB)](https://www.fantasypros.com/nfl/players/bryce-young.php)**
@@ -163,12 +159,16 @@ Let’s fill out those flex spots.
 Since Week 7, [Aaron Jones](https://www.fantasypros.com/nfl/players/aaron-jones.php) has averaged 9.2 touches and 39.2 total yards in a committee with [Jordan Mason](https://www.fantasypros.com/nfl/players/jordan-mason.php). He has had a 38.1% snap rate, a 33.3% rushing share, and a 25.2% route share. Since Week 7, Jones has had eight of the team’s 15 red zone rushing attempts. Jones is still lackluster in per-touch efficiency with only 2.00 yards after contact per attempt and a 12% missed tackle rate. Jones is a touchdown-dependent flex with a nice matchup this week. Over their last five games, Carolina has allowed the 11th-highest explosive run rate, the fifth-most yards after contact per attempt, and the tenth-highest missed tackle rate.
 **[Jordan Mason (RB)](https://www.fantasypros.com/nfl/players/jordan-mason.php)**
 Since Week 7, [Jordan Mason](https://www.fantasypros.com/nfl/players/jordan-mason.php) has operated as the committee lead for Minnesota, averaging 12 touches and 48.5 total yards. During that span, he has had a 47.2% snap rate, 49.3% of the rushing work, and a 26.7% route share. Since Week 7, Mason has had seven of the team’s 15 red zone rushing attempts. Mason’s per-touch numbers have improved some with a 13% explosive run rate and a 17% missed tackle rate. Mason is a touchdown-dependent flex with a nice matchup this week. Over their last five games, Carolina has allowed the 11th-highest explosive run rate, the fifth-most yards after contact per attempt, and the tenth-highest missed tackle rate.
+**[Tetairoa McMillan (WR)](https://www.fantasypros.com/nfl/players/tetairoa-mcmillan.php)**
+[Tetairoa McMillan](https://www.fantasypros.com/nfl/players/tetairoa-mcmillan.php) is the WR17 in fantasy points per game with a 21.9% target share with 2.11 YPRR, ten red zone targets, 11 deep targets, and a 29.7% first-read share. This week, he’ll face a Minny pass defense that has the highest two-high rate in the NFL (68%). Against two-high, McMillan leads the team with a 21% TPRR and 1.98 YPRR. Another key factor this week is who [Bryce Young](https://www.fantasypros.com/nfl/players/bryce-young.php) will look to when he’s blitzed because we know Brian Flores will send the blitz all game. Against the blitz, McMillan has a strong 23% TPRR with 1.59 YPRR. McMillan should have a decent game this week if Young can navigate the blitz. Over their last five games, Minnesota has ranked 18th in yards per target and receiving fantasy points per opportunity allowed to perimeter wide receivers.
+**[Jalen Coker (WR)](https://www.fantasypros.com/nfl/players/jalen-coker.php)**
+Cokeheads REJOICE!!! [Jalen Coker](https://www.fantasypros.com/nfl/players/jalen-coker.php) crushed last week as the WR2 in weekly scoring. That helped bring him all the way up to WR28 in fantasy points per game for the season. Coker has a 17.5% target share with 2.02 YPRR, 11 red zone targets, 15 deep targets, and a 25.4% first-read share. This week, he’ll face a Minny pass defense that has the highest two-high rate in the NFL (68%). Against two-high, Coker has a 20% TPRR with 1.85 YPRR. Another key factor this week is who [Bryce Young](https://www.fantasypros.com/nfl/players/bryce-young.php) will look to when he’s blitzed because we know Brian Flores will send the blitz all game. Against the blitz, Coker has a 21% TPRR and 1.70 YPRR. Those are all solid usage and efficiency marks. Coker is a solid flex play this week. Over their last five games, Minnesota has ranked 18th in yards per target and receiving fantasy points per opportunity allowed to perimeter wide receivers.
+**[Darren Waller (TE)](https://www.fantasypros.com/nfl/players/darren-waller.php)**
+Darren Waller (knee) didn’t practice on Wednesday, but he had limited sessions on Thursday and Friday. He doesn’t carry an injury designation into Week 13. Waller is the TE21 in fantasy points per game with two TE1 finishes this season in weekly scoring. Waller has a 54.9% route share, a 10% target share, 1.55 YPRR, five red zone targets, seven deep targets, and an 11% first-read share. Waller is a streaming option this week. Over their last five games, Minnesota has allowed the tenth-most receiving fantasy points per game and the 11th-most fantasy points per opportunity to tight ends.
 #### Concerning Starts & Players to Fade
 Players in consideration for lineups, but temper your expectations this week.
 **[Jordan Addison (WR)](https://www.fantasypros.com/nfl/players/jordan-addison.php)**
-[Jordan Addison](https://www.fantasypros.com/nfl/players/jordan-addison.php) opened this week with a limited practice (thumb). I’ll update his outlook on Friday, but he might be a week away from returning to the field.
-**[Darren Waller (TE)](https://www.fantasypros.com/nfl/players/darren-waller.php)**
-[Darren Waller](https://www.fantasypros.com/nfl/players/darren-waller.php) opened this week with a DNP (knee). I’ll update his outlook on Friday.
+Jordan Addison is still working his way back from a thumb injury. He has been listed as questionable for Week 13 after a week of limited practices. In the five games he has played this season with Justin Jefferson playing a full-time role, Addison has had a 16.3% target share, 1.03 YPRR, 27 receiving yards per game, one red zone target, five deep targets, and a 20.9% first-read share. Addison is an uninspiring flex option this week. Over their last five games, Carolina has ranked 15th in yards per target against perimeter wide receivers while giving up the eighth-fewest fantasy points per opportunity.
 [KC vs. LAR](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#kc-lar) | [DET vs. ATL](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#det-atl) | [JAC vs. CHI](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#jac-chi) | [CIN vs. CLE](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/#cin-cle) | [WAS vs. TEN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#was-ten) | [GB vs. NO](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#gb-no) | [SF vs. NYG](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#sf-nyg) | [LAC vs. TB](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/#lac-tb) | [MIA vs. DEN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/) | [PHI vs. ARI](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#phi-ari) | [CAR vs. MIN](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#car-min) | [BUF vs. NE](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/#buf-ne) | [HOU vs. PIT](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/) | [DAL vs. SEA](https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/#dal-sea)
 [![](https://cdn.fantasypros.com/wp-content/uploads/leaguebase_decade_leagues_primer.jpg)](http://leaguebase.com/primer)  
 
@@ -194,7 +194,7 @@ BUF -9.5, O/U 42.5
 | [Tommy DeVito](https://www.fantasypros.com/nfl/players/tommy-devito.php)  | QB  | QB2  |  
 | [Rhamondre Stevenson](https://www.fantasypros.com/nfl/players/rhamondre-stevenson.php)  | RB  | RB2  |  
 | [Corey Kiner](https://www.fantasypros.com/nfl/players/corey-kiner.php)  | RB  | RB4  |  
-| [Romeo Doubs](https://www.fantasypros.com/nfl/players/romeo-doubs.php)  | WR  | TBD  |  
+| [Romeo Doubs](https://www.fantasypros.com/nfl/players/romeo-doubs.php)  | WR  | WR4/5  |  
 | [DeMario Douglas](https://www.fantasypros.com/nfl/players/demario-douglas.php)  | WR  | WR4/5  |  
 | [Mack Hollins](https://www.fantasypros.com/nfl/players/mack-hollins.php)  | WR  | WR5  |  
 | [Efton Chism](https://www.fantasypros.com/nfl/players/efton-chismi.php)  | WR  | WR6  |  
@@ -224,7 +224,7 @@ Last week, Tommy Cutlets took advantage of a pitiful Bolts’ pass defense and f
 **[DeMario Douglas (WR)](https://www.fantasypros.com/nfl/players/demario-douglas.php)**
 Since Week 10, with [Tommy DeVito](https://www.fantasypros.com/nfl/players/tommy-devito.php) under center for most of the snaps, [DeMario Douglas](https://www.fantasypros.com/nfl/players/demario-douglas.php) has had a 10% target share with 0.50 YPRR, 11 receiving yards per game, and an 8% first-read share. He’s an easy sit this week. I think DeVito struggles this week, and Buffalo has been quite good against slot receivers. Over their last five games, Buffalo has allowed the fewest yards per target, the second-fewest receiving yards, and the fewest fantasy points per opportunity to slot receivers.
 **[Romeo Doubs (WR)](https://www.fantasypros.com/nfl/players/romeo-doubs.php)**
-[Romeo Doubs](https://www.fantasypros.com/nfl/players/romeo-doubs.php) might return from the IR this week. I’ll update his outlook on Friday.
+Romeo Doubs has been working his way back from a shoulder injury. He had limited practices this week until Friday when he had a full session. He will be back this week, but I have zero interest in flexing him against Buffalo. I expect Tommy DeVito to struggle this week, and Buffalo has allowed little production to perimeter wide receivers in recent weeks. Over their last five games, Buffalo has allowed the fourth-fewest yards per target and the second-fewest fantasy points per opportunity to the position.
 **[Hunter Henry (TE)](https://www.fantasypros.com/nfl/players/hunter-henry.php)**
 Sit [Hunter Henry](https://www.fantasypros.com/nfl/players/hunter-henry.php) this week. Since Week 10, Henry has had a 16% target share with 1.71 YPRR, 30 receiving yards per game, two red zone targets, and a 16% first-read share. Buffalo has been elite against tight ends. Over their last five games, they have allowed the third-fewest yards per target and the fewest fantasy points per opportunity to the position.
 **[Dalton Kincaid (TE)](https://www.fantasypros.com/nfl/players/dalton-kincaid.php)**
@@ -244,7 +244,7 @@ Rate this article
 BoomBust
 [ ![](https://www.fantasypros.com/assets/images/google-icon-mono.svg) Add FantasyPros on Google ](https://www.google.com/preferences/source?q=fantasypros.com)
 ## More Articles
-[ ![6 Fantasy Football Smash Starts: Week 13 \(2026\)](https://cdn.fantasypros.com/wp-content/images/sam_darnold_seahawks_11-1/265x117.jpg) 6 Fantasy Football Smash Starts: Week 13 (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/mike-fanelli-20220210.jpg) by **Mike Fanelli** | 3 min read ](https://www.fantasypros.com/2026/12/6-fantasy-football-smash-starts-week-13-2026/) [ ![6 Fantasy Football Lineup Landmines: Start/Sit Advice \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/CALEB_DOUGLAS_DOLPHINS_5-1/265x117.jpg) 6 Fantasy Football Lineup Landmines: Start/Sit Advice (Week 13) ![fp-headshot](https://images.fantasypros.com/images/experts/mike-fanelli-20220210.jpg) by **Mike Fanelli** | 3 min read ](https://www.fantasypros.com/2026/12/6-fantasy-football-lineup-landmines-start-sit-advice-week-13-2026/) [ ![NFL DFS Lineup Advice: Picks & Predictions \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/greg_dulcich_dolphins_4/265x117.jpg) NFL DFS Lineup Advice: Picks & Predictions (Week 13) ![fp-headshot](https://images.fantasypros.com/images/experts/josh-shepardson-20170426.jpg) by **Josh Shepardson** | 7 min read ](https://www.fantasypros.com/2026/12/nfl-dfs-lineup-advice-picks-predictions-week-13-2026/) [ ![Fantasy Football Rankings: Most Accurate Experts \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/seahawks_jaxon_smith_njigba_wide_receiver/265x117.jpg) Fantasy Football Rankings: Most Accurate Experts (Week 13) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 4 min read ](https://www.fantasypros.com/2026/12/fantasy-football-rankings-most-accurate-experts-week-13-2026/)
+[ ![Fantasy Football Week 13 Player Grades & Start/Sit Advice \(2026\)](https://cdn.fantasypros.com/wp-content/images/Jaxon_Smith_Njigba_Seahawks_15/265x117.jpg) Fantasy Football Week 13 Player Grades & Start/Sit Advice (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 5 min read ](https://www.fantasypros.com/2026/12/fantasy-football-week-13-player-grades-start-sit-advice-2026/) [ ![5 Fantasy Football Waiver Wire Stashes: Week 13 \(2026\)](https://cdn.fantasypros.com/wp-content/images/jonathon_brooks_panthers-1/265x117.jpg) 5 Fantasy Football Waiver Wire Stashes: Week 13 (2026) ![fp-headshot](https://pbs.twimg.com/profile_images/1590203434426310661/sFkRSYrI.jpg) by **Frank Ammirante** | 2 min read ](https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-13-2026/) [ ![Fantasy Football Rankings, Tiers & Start/Sit Advice \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/Malachi_Fields_Giants_4/265x117.jpg) Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 13) ![fp-headshot](https://cdn.fantasypros.com/wp-content/uploads/fitz_avatar.png) by **Pat Fitzmaurice** | 7 min read ](https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-13-2026/) [ ![6 Fantasy Football Waiver Wire Pickups & Injury Replacements \(Week 13\)](https://cdn.fantasypros.com/wp-content/images/michael_penix_falcons_4-1/265x117.jpg) 6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 13) ![fp-headshot](https://images.fantasypros.com/images/experts/mike-fanelli-20220210.jpg) by **Mike Fanelli** | 3 min read ](https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-13-2026/)
 ## About Author
 ![fp-headshot](https://wordpress.fantasypros.com/wp-content/uploads/dbro_avatar.png)
 [Derek Brown ](https://www.fantasypros.com/news/correspondents/derek-brown.php)
@@ -258,5 +258,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ Week 13 Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-rb.php)[ Rest of Season Rankings ](https://www.fantasypros.com/nfl/rankings/ros-half-point-ppr-overall.php)[ Rest of Season Rankings ](https://www.fantasypros.com/nfl/rankings/ros-overall.php)[ Half-PPR Cheatsheet ](https://www.fantasypros.com/nfl/cheatsheets/half-ppr.php)[ Draft Half PPR RB Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-rb-cheatsheets.php)[ Half PPR Tight End Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-te-cheatsheets.php)[ Half PPR Wide Receiver Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-wr-cheatsheets.php)[ Individual Defensive Player Cheat Sheet Rankings ](https://www.fantasypros.com/nfl/rankings/idp.php)[ Kicker Rankings Cheat Sheet ](https://www.fantasypros.com/nfl/rankings/k.php)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65979a9c96999f9897989866uokewi0e0y626e6i60666o64626464)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659899969d9b9e979d989a66uokewi0e0y6466606k6g6m626k646e)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
