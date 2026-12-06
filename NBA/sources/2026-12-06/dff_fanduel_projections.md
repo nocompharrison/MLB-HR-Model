@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-06 16:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-06 16:33 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sun, Dec 6, 2026, 4:01 PM ET
+_Updated At:_ Sun, Dec 6, 2026, 4:02 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 5 GAME SLATE:
 SUN 6:00PM ET · Main
@@ -31,8 +31,8 @@ Main · 5 Game Slate · 6:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) W. Kessler  C · $7500 FPTS 37.3 VALUE 5.0x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Walker Kessler   |  $7.5k  | EXP.  | LAL  | OKC  | 13  |  37.3  | 4.97  |   | 33.6  | 34.2  | 36.9  | 222.5  | 110.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SAC.svg) D. Sabonis  C · $7700 FPTS 35.7 VALUE 4.6x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SAC.svg) Domantas Sabonis   |  $7.7k  | EXP.  | SAC  | DEN  | 3  |  35.7  | 4.64  |   | 37.5  | 36.9  | 37.5  | 230.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) J. McDaniels  Q SF · $7300 FPTS 35.4 VALUE 4.8x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Jaden McDaniels  Q  |  $7.3k  | EXP.  | MIN  | LAC  | 26  |  35.4  | 4.85  |   | 35.8  | 38.7  | 35.7  | 217.5  | 113  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu  SG/PG · $7400 FPTS 34.2 VALUE 4.6x  | SG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu   |  $7.4k  | EXP.  | MIN  | LAC  | 24  |  34.2  | 4.62  |   | 33.6  | 30.2  | 31.6  | 217.5  | 113  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) A. Reaves  PG · $7200 FPTS 34.2 VALUE 4.8x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Austin Reaves   |  $7.2k  | EXP.  | LAL  | OKC  | 13  |  34.2  | 4.75  |   | 31.9  | 34.3  | 35.2  | 222.5  | 110.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu  SG/PG · $7400 FPTS 34.2 VALUE 4.6x  | SG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu   |  $7.4k  | EXP.  | MIN  | LAC  | 24  |  34.2  | 4.62  |   | 33.6  | 30.2  | 31.6  | 217.5  | 113  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) J. Harden  PG · $7300 FPTS 34.1 VALUE 4.7x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) James Harden   |  $7.3k  | EXP.  | CLE  | ORL  | 5  |  34.1  | 4.67  |   | 41.1  | 38.5  | 34.9  | 222.5  | 112  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) AJ Dybantsa  SF/PF · $7400 FPTS 33.2 VALUE 4.5x  | SF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) AJ Dybantsa   |  $7.4k  | EXP.  | WAS  | NY  | 2  |  33.2  | 4.49  |   | 36.9  | 36.2  | 32.9  | 216.5  | 103  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) J. Allen  Q C/PF · $7000 FPTS 32.2 VALUE 4.6x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) Jarrett Allen  Q  |  $7.0k  | EXP.  | CLE  | ORL  | 5  |  32.2  | 4.60  |   | 33.3  | 32.7  | 31.1  | 222.5  | 112  |  

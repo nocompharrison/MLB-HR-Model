@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-06 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-06 16:33 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,59 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Bennedict Mathurin](https://www.rotowire.com/basketball/player/bennedict-mathurin-5698)[Listed questionable for Monday](https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-listed-questionable-for-monday-542539)
+**F** New Orleans Pelicans
+Foot
+December 6, 2026
+Mathurin (foot) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf) to play in Monday's game against the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Karlo Matkovic](https://www.rotowire.com/basketball/player/karlo-matkovic-5737)[Probable for Monday](https://www.rotowire.com/basketball/headlines/karlo-matkovic-injury-probable-for-monday-542538)
+**C** New Orleans Pelicans
+Achilles
+December 6, 2026
+Matkovic (Achilles) is [listed as probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf) for Monday's game against the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Herbert Jones](https://www.rotowire.com/basketball/player/herbert-jones-5414)[Off injury report for Monday](https://www.rotowire.com/basketball/headlines/herbert-jones-news-off-injury-report-for-monday-542537)
+**F** New Orleans Pelicans
+December 6, 2026
+Jones (knee) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf) on the injury report for Monday's game against the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Jalen Green](https://www.rotowire.com/basketball/player/jalen-green-5230)[Will make Pelicans' debut Monday](https://www.rotowire.com/basketball/headlines/jalen-green-news-will-make-pelicans-debut-monday-542536)
+**G** New Orleans Pelicans
+December 6, 2026
+Green (illness) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf) on the injury report for Monday's game against the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Trayce Jackson-Davis](https://www.rotowire.com/basketball/player/trayce-jackson-davis-5944)[Ruled out for Monday](https://www.rotowire.com/basketball/headlines/trayce-jackson-davis-injury-ruled-out-for-monday-542535)
+**C** Toronto Raptors
+Ankle
+December 6, 2026
+Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, [Blake Murphy of Sportsnet.ca](https://x.com/BlakeMurphyODC/status/2129684025581429007?a=t-wwMCa5zXVV42EnGyk&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)[Iffy for Monday](https://www.rotowire.com/basketball/headlines/rj-barrett-injury-iffy-for-monday-542534)
+**F** Toronto Raptors
+Hamstring
+December 6, 2026
+Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, [Blake Murphy of Sportsnet.ca](https://x.com/BlakeMurphyODC/status/2129684025581429007?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Kasparas Jakucionis](https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557)[Good to go Sunday](https://www.rotowire.com/basketball/headlines/kasparas-jakucionis-news-good-to-go-sunday-542533)
+**G** Milwaukee Bucks
+December 6, 2026
+Jakucionis (ankle) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf) for Sunday's game against Utah.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)[Questionable for Monday](https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-questionable-for-monday-542532)
 **F** Miami Heat
@@ -146,55 +199,6 @@ Henderson finished Saturday's 102-88 loss to the Grizzlies with 15 points (5-12 
 **F** Portland Trail Blazers
 December 6, 2026
 Avdija provided 23 points (9-20 FG, 4-7 3Pt, 1-6 FT), nine rebounds, five assists and one steal in 39 minutes during Saturday's 102-88 loss to Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Isaiah Stewart](https://www.rotowire.com/basketball/player/isaiah-stewart-5137)[Three rejections in Portland](https://www.rotowire.com/basketball/headlines/isaiah-stewart-news-three-rejections-in-portland-542492)
-**C** Memphis Grizzlies
-December 6, 2026
-Stewart accumulated 13 points (5-12 FG, 0-3 3Pt, 3-4 FT), seven rebounds, two assists and three blocks over 21 minutes off the bench during Saturday's 102-88 win over the Trail Blazers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Ty Jerome](https://www.rotowire.com/basketball/player/ty-jerome-4774)[Chips in 15 in Saturday's win](https://www.rotowire.com/basketball/headlines/ty-jerome-news-chips-in-15-in-saturdays-win-542490)
-**G** Memphis Grizzlies
-December 6, 2026
-Jerome contributed 15 points (7-17 FG, 1-5 3Pt), three rebounds and three assists across 27 minutes during Saturday's 102-88 victory over Portland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Nique Clifford](https://www.rotowire.com/basketball/player/nique-clifford-6547)[Recalled Sunday](https://www.rotowire.com/basketball/headlines/nique-clifford-news-recalled-sunday-542489)
-**G** Oklahoma City Thunder
-December 6, 2026
-Clifford was [recalled](https://gleague.nba.com/transactions) from the G League's Oklahoma City Blue on Saturday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)[Plays well against former club](https://www.rotowire.com/basketball/headlines/ja-morant-news-plays-well-against-former-club-542487)
-**G** Portland Trail Blazers
-December 5, 2026
-Morant finished with 26 points (10-21 FG, 4-8 3Pt, 2-3 FT), three rebounds, one assist and one steal over 33 minutes in Saturday's 102-88 loss to Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Cam Spencer](https://www.rotowire.com/basketball/player/cam-spencer-6297)[Leads Memphis in scoring Saturday](https://www.rotowire.com/basketball/headlines/cam-spencer-news-leads-memphis-in-scoring-saturday-542486)
-**G** Memphis Grizzlies
-December 5, 2026
-Spencer finished with 24 points (8-16 FG, 5-8 3Pt, 3-3 FT), five rebounds and seven assists across 32 minutes off the bench in Saturday's 102-88 win over Portland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)[Records double-double](https://www.rotowire.com/basketball/headlines/paul-george-news-records-double-double-542485)
-**F** Boston Celtics
-December 5, 2026
-George posted 16 points (5-12 FG, 0-5 3Pt, 6-7 FT), 10 rebounds and three assists across 34 minutes during Saturday's 117-103 win over Detroit.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Jordan Walsh](https://www.rotowire.com/basketball/player/jordan-walsh-5942)[Scores 17 points in 19 minutes](https://www.rotowire.com/basketball/headlines/jordan-walsh-news-scores-17-points-in-19-minutes-542484)
-**F** Boston Celtics
-December 5, 2026
-Walsh supplied 17 points (7-9 FG, 3-3 3Pt), five rebounds, a steal and two blocks across 19 minutes during Saturday's 117-103 win over the Pistons.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

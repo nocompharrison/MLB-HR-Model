@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-06 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-06 16:33 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Pelle Larsson](https://images.fantasypros.com/images/players/nba/6182/headshot/100x100.png)](https://www.fantasypros.com/nba/players/pelle-larsson.php)
+G - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/pelle-larsson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/pelle-larsson.php)  
+[» More News](https://www.fantasypros.com/nba/news/pelle-larsson.php)
+[Pelle Larsson (ankle) listed questionable Monday ](https://www.fantasypros.com/nba/news/624728/pelle-larsson-ankle-listed-questionable-monday.php)  
+
+Sun, Dec 6th 4:09pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Pelle Larsson is listed as questionable for Monday’s game against the Pacers.
+**_Fantasy Impact:_** Larsson is up in the air for Monday after he injured his ankle in Thursday’s game against the Wizards. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
+F - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
+[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
+[Giannis Antetokounmpo (toe) listed questionable Monday ](https://www.fantasypros.com/nba/news/624727/giannis-antetokounmpo-toe-listed-questionable-monday.php)  
+
+Sun, Dec 6th 4:08pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Giannis Antetokounmpo is listed as questionable for Monday's game against the Pacers. 
+**_Fantasy Impact:_** Antetokounmpo lands on the injury report with left toe soreness. He will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Isaiah Crawford](https://images.fantasypros.com/images/players/nba/6189/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-crawford.php)
+F - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/isaiah-crawford.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/isaiah-crawford.php)  
+[» More News](https://www.fantasypros.com/nba/news/isaiah-crawford.php)
+[Isaiah Crawford (knee) available Sunday ](https://www.fantasypros.com/nba/news/624726/isaiah-crawford-knee-available-sunday.php)  
+
+Sun, Dec 6th 4:05pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Isaiah Crawford is available for Sunday’s game against the Suns. 
+**_Fantasy Impact:_** Crawford remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Tari Eason](https://images.fantasypros.com/images/players/nba/5528/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tari-eason.php)
 F - HOU
 [» Rankings](https://www.fantasypros.com/nba/players/tari-eason.php)  
@@ -242,48 +284,6 @@ Sat, Dec 5th 11:11pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Andre Drummond is available for Sunday’s game against the Wizards. 
 **_Fantasy Impact:_** Drummond is available after missing four games while in the NBAs concussion protocol. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jordan Clarkson](https://images.fantasypros.com/images/players/nba/2837/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-clarkson.php)
-G - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/jordan-clarkson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jordan-clarkson.php)  
-[» More News](https://www.fantasypros.com/nba/news/jordan-clarkson.php)
-[Jordan Clarkson (foot) ruled out Sunday ](https://www.fantasypros.com/nba/news/624632/jordan-clarkson-foot-ruled-out-sunday.php)  
-
-Sat, Dec 5th 11:09pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jordan Clarkson has been ruled out for Sunday's game against the Wizards. 
-**_Fantasy Impact:_** Clarkson remains off the fantasy radar when he is healthy. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![OG Anunoby](https://images.fantasypros.com/images/players/nba/3325/headshot/100x100.png)](https://www.fantasypros.com/nba/players/og-anunoby.php)
-F - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/og-anunoby.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/og-anunoby.php)  
-[» More News](https://www.fantasypros.com/nba/news/og-anunoby.php)
-[OG Anunoby (hamstring) listed questionable Sunday ](https://www.fantasypros.com/nba/news/624631/og-anunoby-hamstring-listed-questionable-sunday.php)  
-
-Sat, Dec 5th 11:08pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-OG Anunoby is listed as questionable for Sunday’s game against the Wizards. 
-**_Fantasy Impact:_** Anunoby will need to be monitored closer to tip-off as he deals with a sore right hamstring.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Isaiah Crawford](https://images.fantasypros.com/images/players/nba/6189/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-crawford.php)
-F - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/isaiah-crawford.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/isaiah-crawford.php)  
-[» More News](https://www.fantasypros.com/nba/news/isaiah-crawford.php)
-[Isaiah Crawford (knee) listed questionable Sunday ](https://www.fantasypros.com/nba/news/624630/isaiah-crawford-knee-listed-questionable-sunday.php)  
-
-Sat, Dec 5th 11:06pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Isaiah Crawford is listed as questionable for Sunday’s game against the Suns. 
-**_Fantasy Impact:_** Crawford remains off the fantasy radar in his current role if he is cleared. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

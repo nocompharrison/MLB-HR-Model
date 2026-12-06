@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-06 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-06 16:33 ET -->
 
 # NBA DFS Picks Today
 December 6, 2026
@@ -23,6 +23,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, December 6 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (14) All NBA news Cleveland Cavaliers (ORL @ CLE) Denver Nuggets (SAC @ DEN) Houston Rockets (PHX @ HOU) Los Angeles Clippers (LAC @ MIN) Los Angeles Lakers (LAL @ OKC) Milwaukee Bucks (MIL @ UTA) Minnesota Timberwolves (LAC @ MIN) New York Knicks (WSH @ NYK) Oklahoma City Thunder (LAL @ OKC) Orlando Magic (ORL @ CLE) Phoenix Suns (PHX @ HOU) Sacramento Kings (SAC @ DEN) Utah Jazz (MIL @ UTA) Washington Wizards (WSH @ NYK)
+Milwaukee BucksMIL @ UTA - 5:00 PM ET
+**[Kasparas Jakucionis](https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557)** _G_ 4:04 PM ET
+#### Good to go Sunday
+Jakucionis (ankle) is available for Sunday's game against Utah.
+Analysis
+As expected, Jakucionis will ditch his probable tag due to a lingering ankle issue. The second-year guard's return figures to leave fewer minutes for guys like AJ Green and Gary Trent. Over his last five outings, Jakucionis has averaged 8.8 points, 3.2 assists and 2.6 rebounds across 15.4 minutes per contest.
 Houston RocketsPHX @ HOU - 3:30 PM ET
 **[Marcus Smart](https://www.rotowire.com/basketball/player/marcus-smart-3575)** _G_ 3:05 PM ET
 #### Not starting Sunday
@@ -47,13 +53,7 @@ Phoenix SunsPHX @ HOU - 3:30 PM ET
 Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.
 Analysis
 The veteran point guard is not yet ready to make his Suns debut after being traded to the team Wednesday. Collin Gillespie figures to draw another start in Murray's stead, while Luke Kennard and Jordan Goodwin could see increased playing time off the bench. Murray's next opportunity to play will come Thursday against the Thunder.
-Cleveland CavaliersORL @ CLE - 6:00 PM ET
-**[Meleek Thomas](https://www.rotowire.com/basketball/player/meleek-thomas-6989)** _G_ Q12:49 PM ET
-#### Downgraded to questionable Sunday
-Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.
-Analysis
-Thomas was a late addition to the injury report and could miss his first game since Oct. 29. If the rookie swingman is ultimately ruled out, Jaylon Tyson, Sam Merrill and Tyrese Proctor would be candidates for increased playing time.
-Show 3 more (3 remaining)
+Show 4 more (4 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -77,7 +77,7 @@ CavaliersExpectedHome
 _Implied_**111.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Jarrett AllenQ  | $6,500  | 32.2  |  
+| C  | Jarrett AllenQ  | $6,500  | 32.1  |  
 | PF  | Peyton Watson  | $5,600  | 23.8  |  
 | PG  | James Harden  | $7,700  | 37.3  |  
 | SF  | Jaylon Tyson  | $4,800  | 19.2  |  
@@ -85,23 +85,23 @@ _Implied_**111.5** _Spread_**-1.5**
 **WSH @ NYK**
 O/U 216.56:00 PM ET
 WizardsExpectedAway
-_Implied_**103.0** _Spread_**+10.5**  
+_Implied_**103.5** _Spread_**+9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 24.8  |  
-| PF  | Anthony Davis  | $8,700  | 44.4  |  
-| PG  | Trae Young  | $7,300  | 32.0  |  
+| PF  | Anthony Davis  | $8,700  | 44.5  |  
+| PG  | Trae Young  | $7,300  | 32.1  |  
 | SF  | AJ Dybantsa  | $7,000  | 31.0  |  
 | SG  | Kyshawn George  | $6,600  | 31.8  |  
 KnicksExpectedHome
-_Implied_**113.5** _Spread_**-10.5**  
+_Implied_**113.0** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Karl-Anthony Towns  | $9,800  | 49.0  |  
-| PF  | OG AnunobyQ  | $6,400  | 30.2  |  
+| PF  | Josh Hart  | $6,300  | 28.9  |  
 | PG  | Jalen Brunson  | $8,800  | 41.0  |  
 | SF  | Mikal Bridges  | $5,200  | 24.2  |  
-| SG  | Josh Hart  | $6,300  | 28.9  |  
+| SG  | Landry Shamet  | $4,600  | 17.8  |  
 **LAC @ MIN**
 O/U 217.57:00 PM ET
 ClippersExpectedAway
@@ -154,15 +154,15 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Keaton WaglerLAC - PG  | @ MIN  | $4,200  | 26  | 23.2  | **5.52**  |  
-| 2  |  Bones HylandMIN - PG  | vs LAC  | $5,300  | 24  | 29.2  | **5.50**  |  
+| 2  |  Bones HylandMIN - PG  | vs LAC  | $5,300  | 24  | 29.1  | **5.50**  |  
 | 3  |  Ajay MitchellOKC - PG  | vs LAL  | $6,100  | 33  | 32.9  | **5.40**  |  
-| 4  |  Isaiah JacksonLAC - C  | @ MIN  | $3,400  | 17  | 17.9  | **5.27**  |  
+| 4  |  Isaiah JacksonLAC - C  | @ MIN  | $3,400  | 17  | 17.9  | **5.28**  |  
 | 5  |  Isaiah HartensteinOKC - C  | vs LAL  | $6,400  | 30  | 32.9  | **5.14**  |  
-| 6  |  Anthony BlackORL - PG  | @ CLE  | $5,400  | 28  | 27.6  | **5.12**  |  
-| 7  |  Anthony DavisWSH - PF  | @ NYK  | $8,700  | 36  | 44.4  | **5.11**  |  
+| 6  |  Anthony BlackORL - PG  | @ CLE  | $5,400  | 28  | 27.7  | **5.12**  |  
+| 7  |  Anthony DavisWSH - PF  | @ NYK  | $8,700  | 36  | 44.5  | **5.12**  |  
 | 8  |  Walker KesslerLAL - C  | @ OKC  | $7,200  | 33  | 36.8  | **5.11**  |  
-| 9  |  Karl-Anthony TownsNYK - PF  | vs WSH  | $9,800  | 34  | 49.0  | **5.00**  |  
-| 10  |  Jake LaRaviaLAL - SF  | @ OKC  | $4,000  | 28  | 20.0  | **5.00**  |  
+| 9  |  Jake LaRaviaLAL - SF  | @ OKC  | $4,000  | 28  | 20.0  | **5.00**  |  
+| 10  |  Karl-Anthony TownsNYK - PF  | vs WSH  | $9,800  | 34  | 49.0  | **5.00**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -180,27 +180,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)SarrLaRaviaLylesJacksonHylandCarusoJones
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)LaRaviaHylandSarrPorterJacksonLylesCarusoDoncic
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** ORL@CLE, LAC@MIN, LAL@OKC, WAS@NYK  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Alex SarrWAS · C · WAS@NYK  | $5,100  | 4.9  | 24.8  | **40.2**  |   | +7.5  | +23  | 97  |  
-| 2  |  Jake LaRaviaLAL · SF/PF · LAL@OKC  | $4,000  | 3.6  | 20.0  | **33.6**  |   | +7.8  | +19  | 96  |  
-| 3  |  Anthony BlackORL · PG/SG · ORL@CLE  | $5,400  | 5.9  | 27.6  | **41.1**  |   | +6.6  | +14  | 91  |  
-| 4  |  Trey LylesMIN · PF/C · LAC@MIN  | $4,000  | 2.1  | 17.6  | **29.6**  |   | +3.8  | +18  | 89  |  
-| 5  |  Isaiah JacksonLAC · C · LAC@MIN  | $3,400  | 2.3  | 17.9  | **29.1**  |   | +7.1  | +12  | 88  |  
-| 6  |  Bones HylandMIN · PG/SG · LAC@MIN  | $5,300  | 10.9  | 29.2  | **44.7**  |   | +10.8  | +5  | 85  |  
-| 7  |  Keaton WaglerLAC · PG/SG · LAC@MIN  | $4,200  | 5.3  | 23.2  | **35.1**  |   | +8.1  | +5  | 82  |  
-| 8  |  Alex CarusoOKC · SG/SF · LAL@OKC  | $5,000  | 1.8  | 21.8  | **33.3**  |   | +1.3  | +18  | 81  |  
-| 9  |  Derrick JonesLAC · SF · LAC@MIN  | $4,600  | 2.3  | 20.4  | **31.5**  |   | +2.0  | +13  | 79  |  
-| 10  |  Jalen SuggsORL · PG · ORL@CLE  | $5,700  | 4.9  | 26.5  | **38.6**  |   | +2.2  | +12  | 78  |  
-| 11  |  Brandon IngramLAC · SG · LAC@MIN  | $6,300  | 9.2  | 28.7  | **42.9**  |   | +2.8  | +6  | 77  |  
-| 12  |  Luka DoncicLAL · PG · LAL@OKC  | $11,600  | 24.4  | 57.7  | **74.4**  |   | +1.1  | +14  | 76  |  
-| 13  |  Isaiah HartensteinOKC · C · LAL@OKC  | $6,400  | 14.9  | 32.9  | **49.1**  |   | +8.4  | 0  | 75  |  
-| 14  |  Tyrese ProctorCLE · PG/SG · ORL@CLE  | $3,800  | 1.0  | 14.7  | **25.0**  |   | +0.5  | +15  | 74  |  
-| 15  |  Ajay MitchellOKC · PG/SF · LAL@OKC  | $6,100  | 9.9  | 32.9  | **44.4**  |   | +5.5  | +1  | 73  |  
+| 1  |  Jake LaRaviaLAL · SF/PF · LAL@OKC  | $4,000  | 3.6  | 20.0  | **33.6**  |   | +7.9  | +18  | 96  |  
+| 2  |  Bones HylandMIN · PG/SG · LAC@MIN  | $5,300  | 10.9  | 29.1  | **46.7**  |   | +12.8  | +12  | 94  |  
+| 3  |  Alex SarrWAS · C · WAS@NYK  | $5,100  | 4.9  | 24.8  | **38.9**  |   | +6.4  | +17  | 92  |  
+| 4  |  Kevin PorterORL · PG/SG · ORL@CLE  | $3,100  | 0.0  | 13.3  | **23.3**  |   | +3.3  | +21  | 90  |  
+| 5  |  Isaiah JacksonLAC · C · LAC@MIN  | $3,400  | 2.4  | 17.9  | **29.1**  |   | +7.2  | +12  | 90  |  
+| 6  |  Trey LylesMIN · PF/C · LAC@MIN  | $4,000  | 2.1  | 17.6  | **29.6**  |   | +3.9  | +17  | 90  |  
+| 7  |  Alex CarusoOKC · SG/SF · LAL@OKC  | $5,000  | 1.8  | 21.8  | **34.8**  |   | +2.8  | +25  | 89  |  
+| 8  |  Luka DoncicLAL · PG · LAL@OKC  | $11,600  | 24.4  | 57.7  | **76.4**  |   | +2.9  | +17  | 85  |  
+| 9  |  Anthony BlackORL · PG/SG · ORL@CLE  | $5,400  | 7.9  | 27.7  | **41.1**  |   | +6.7  | +7  | 85  |  
+| 10  |  Goga BitadzeORL · C · ORL@CLE  | $4,100  | 4.1  | 18.5  | **30.4**  |   | +4.1  | +6  | 81  |  
+| 11  |  Derrick JonesLAC · SF · LAC@MIN  | $4,600  | 2.3  | 20.4  | **31.5**  |   | +2.1  | +13  | 79  |  
+| 12  |  Mikal BridgesNYK · SF · WAS@NYK  | $5,200  | 3.8  | 24.2  | **35.5**  |   | +2.3  | +10  | 77  |  
+| 13  |  Keaton WaglerLAC · PG/SG · LAC@MIN  | $4,200  | 6.3  | 23.2  | **35.1**  |   | +8.2  | +1  | 75  |  
+| 14  |  Isaiah HartensteinOKC · C · LAL@OKC  | $6,400  | 14.9  | 32.9  | **49.1**  |   | +8.4  | 0  | 75  |  
+| 15  |  Jalen SuggsORL · PG · ORL@CLE  | $5,700  | 6.1  | 26.5  | **38.6**  |   | +2.3  | +7  | 74  |  
 Show all 72 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 6:00 PM ET · 4 games slate · 2026-12-06.
 ## **NBA Injury Report**
