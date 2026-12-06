@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-6-150233 | fetched: 2026-12-06 17:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-6-150233 | fetched: 2026-12-06 18:08 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 6
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and PRA, plus odds from top sportsbooks for Sunday's seven-game Dec. 6 NBA slate.
@@ -40,31 +40,31 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Los Angeles Chargers](https://assets.rotowire.com/images/teamlogo/football/LAC.svg?v=12)
+[Ladd McConkey](https://www.rotowire.com/football/player/ladd-mcconkey-17724)
+Tops century mark in Week 13 loss
+NFL
+Los Angeles Chargers
+  * ![Los Angeles Chargers](https://assets.rotowire.com/images/teamlogo/football/LAC.svg?v=12)
+[Omarion Hampton](https://www.rotowire.com/football/player/omarion-hampton-18445)
+Held in check by Bucs
+NFL
+Los Angeles Chargers
+  * ![Chicago Bears](https://assets.rotowire.com/images/teamlogo/football/CHI.svg?v=12)
+[Caleb Williams](https://www.rotowire.com/football/player/caleb-williams-17695)
+Finger injury isn't concerning
+NFL
+Chicago Bears
+  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
+[Malik Nabers](https://www.rotowire.com/football/player/malik-nabers-17704)
+Limited to 27 yards in loss
+NFL
+New York Giants
   * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
-Tosses four TDs in return
+[Keenan Allen](https://www.rotowire.com/football/player/keenan-allen-8627)
+Turns back clock with 99 yards, TD
 NFL
 San Francisco 49ers
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Christian McCaffrey](https://www.rotowire.com/football/player/christian-mccaffrey-11690)
-Runs for 95 yards as TD streak hits 11
-NFL
-San Francisco 49ers
-  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Amon-Ra St. Brown](https://www.rotowire.com/football/player/amon-ra-st-brown-15332)
-Six grabs in Week 13 win
-NFL
-Detroit Lions
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Drake London](https://www.rotowire.com/football/player/drake-london-15868)
-Stays busy despite Penix injury
-NFL
-Atlanta Falcons
-  * ![Washington Commanders](https://assets.rotowire.com/images/teamlogo/football/WAS.svg?v=12)
-[Jayden Daniels](https://www.rotowire.com/football/player/jayden-daniels-17692)
-Seen in walking boot
-NFL
-Washington Commanders
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -106,49 +106,49 @@ New Orleans Pelicans
 Iffy for Monday
 NBA
 Miami Heat
-  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
+  * ![Minnesota Timberwolves](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Jaden McDaniels](https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221)
 Won't play Sunday
 NBA
-New York Knicks
-  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)
-Iffy for Monday
+Minnesota Timberwolves
+  * ![Charlotte Hornets](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Coby White](https://www.rotowire.com/basketball/player/coby-white-4801)
+Might not play Monday
 NBA
-Toronto Raptors
-  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)
-Questionable for Monday
+Charlotte Hornets
+  * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
+Off injury report for Monday
 NBA
-Miami Heat
+Indiana Pacers
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Los Angeles Chargers](https://assets.rotowire.com/images/teamlogo/football/LAC.svg?v=12)
+[Ladd McConkey](https://www.rotowire.com/football/player/ladd-mcconkey-17724)
+Tops century mark in Week 13 loss
+NFL
+Los Angeles Chargers
+  * ![Los Angeles Chargers](https://assets.rotowire.com/images/teamlogo/football/LAC.svg?v=12)
+[Omarion Hampton](https://www.rotowire.com/football/player/omarion-hampton-18445)
+Held in check by Bucs
+NFL
+Los Angeles Chargers
+  * ![Chicago Bears](https://assets.rotowire.com/images/teamlogo/football/CHI.svg?v=12)
+[Caleb Williams](https://www.rotowire.com/football/player/caleb-williams-17695)
+Finger injury isn't concerning
+NFL
+Chicago Bears
+  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
+[Malik Nabers](https://www.rotowire.com/football/player/malik-nabers-17704)
+Limited to 27 yards in loss
+NFL
+New York Giants
   * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
-Tosses four TDs in return
+[Keenan Allen](https://www.rotowire.com/football/player/keenan-allen-8627)
+Turns back clock with 99 yards, TD
 NFL
 San Francisco 49ers
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Christian McCaffrey](https://www.rotowire.com/football/player/christian-mccaffrey-11690)
-Runs for 95 yards as TD streak hits 11
-NFL
-San Francisco 49ers
-  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Amon-Ra St. Brown](https://www.rotowire.com/football/player/amon-ra-st-brown-15332)
-Six grabs in Week 13 win
-NFL
-Detroit Lions
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Drake London](https://www.rotowire.com/football/player/drake-london-15868)
-Stays busy despite Penix injury
-NFL
-Atlanta Falcons
-  * ![Washington Commanders](https://assets.rotowire.com/images/teamlogo/football/WAS.svg?v=12)
-[Jayden Daniels](https://www.rotowire.com/football/player/jayden-daniels-17692)
-Seen in walking boot
-NFL
-Washington Commanders
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
@@ -157,6 +157,11 @@ Washington Commanders
 Blanks Lightning on Saturday
 NHL
 Ottawa Senators
+  * ![Detroit Red Wings](https://assets.rotowire.com/images/teamlogo/hockey/100DET.png?v=5)
+[Simon Edvinsson](https://www.rotowire.com/hockey/player/simon-edvinsson-6455)
+Back on Detroit's roster
+NHL
+Detroit Red Wings
   * ![Nashville Predators](https://assets.rotowire.com/images/teamlogo/hockey/100NSH.png?v=5)
 [Justus Annunen](https://www.rotowire.com/hockey/player/justus-annunen-5794)
 Starting against Blues
@@ -172,11 +177,6 @@ St. Louis Blues
 Facing Sharks
 NHL
 Pittsburgh Penguins
-  * ![Edmonton Oilers](https://assets.rotowire.com/images/teamlogo/hockey/100EDM.png?v=5)
-[Devon Levi](https://www.rotowire.com/hockey/player/devon-levi-6575)
-Drawing fourth straight start
-NHL
-Edmonton Oilers
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
