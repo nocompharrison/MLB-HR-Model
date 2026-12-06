@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-06 16:33 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-06 17:04 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sun, Dec 6, 2026, 4:02 PM ET
+_Updated At:_ Sun, Dec 6, 2026, 4:59 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 5 GAME SLATE:
 SUN 6:00PM ET · Main
@@ -23,7 +23,7 @@ Main · 5 Game Slate · 6:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Shai Gilgeous-Alexander  PG · $10600 FPTS 49.1 VALUE 4.6x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Shai Gilgeous-Alexander   |  $10.6k  | EXP.  | OKC  | LAL  | 29  |  49.1  | 4.63  |   | 50.4  | 49.5  | 47.4  | 222.5  | 112  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) K. Towns  PF · $9700 FPTS 44.5 VALUE 4.6x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Karl-Anthony Towns   |  $9.7k  | EXP.  | NY  | WAS  | 12  |  44.5  | 4.59  |   | 49.2  | 49.7  | 46.2  | 216.5  | 113.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ORL.svg) F. Wagner  SF/PF · $9500 FPTS 43.3 VALUE 4.6x  | SF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ORL.svg) Franz Wagner   |  $9.5k  | EXP.  | ORL  | CLE  | 1  |  43.3  | 4.56  |   | 42.9  | 48.9  | 45.6  | 222.5  | 110.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) A. Davis  PF/C · $10000 FPTS 42.5 VALUE 4.3x  | PF/C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) Anthony Davis   |  $10.0k  | EXP.  | WAS  | NY  | 8  |  42.5  | 4.25  |   | 50.0  | 47.4  | 46.3  | 216.5  | 103  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) A. Davis  PF/C · $10000 FPTS 43.0 VALUE 4.3x  | PF/C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) Anthony Davis   |  $10.0k  | EXP.  | WAS  | NY  | 8  |  43.0  | 4.30  |   | 50.0  | 47.4  | 46.3  | 216.5  | 103  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) J. Murray  PG · $8800 FPTS 41.5 VALUE 4.7x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Jamal Murray   |  $8.8k  | EXP.  | DEN  | SAC  | 17  |  41.5  | 4.71  |   | 47.5  | 45.0  | 44.2  | 230.5  | 122  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) D. Mitchell  SG · $9000 FPTS 41.3 VALUE 4.6x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) Donovan Mitchell   |  $9.0k  | EXP.  | CLE  | ORL  | 16  |  41.3  | 4.59  |   | 47.2  | 44.4  | 41.6  | 222.5  | 112  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SAC.svg) D. Acuff  PG · $8000 FPTS 40.7 VALUE 5.1x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SAC.svg) Darius Acuff   |  $8.0k  | EXP.  | SAC  | DEN  | 18  |  40.7  | 5.08  |   | 36.7  | 37.0  | 39.2  | 230.5  | 108.5  |  
@@ -36,13 +36,13 @@ Main · 5 Game Slate · 6:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) J. Harden  PG · $7300 FPTS 34.1 VALUE 4.7x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) James Harden   |  $7.3k  | EXP.  | CLE  | ORL  | 5  |  34.1  | 4.67  |   | 41.1  | 38.5  | 34.9  | 222.5  | 112  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) AJ Dybantsa  SF/PF · $7400 FPTS 33.2 VALUE 4.5x  | SF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) AJ Dybantsa   |  $7.4k  | EXP.  | WAS  | NY  | 2  |  33.2  | 4.49  |   | 36.9  | 36.2  | 32.9  | 216.5  | 103  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) J. Allen  Q C/PF · $7000 FPTS 32.2 VALUE 4.6x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) Jarrett Allen  Q  |  $7.0k  | EXP.  | CLE  | ORL  | 5  |  32.2  | 4.60  |   | 33.3  | 32.7  | 31.1  | 222.5  | 112  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Ajay Mitchell  PG/PG · $6300 FPTS 31.5 VALUE 5.0x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Ajay Mitchell   |  $6.3k  | EXP.  | OKC  | LAL  | 29  |  31.5  | 5.00  |   | 29.9  | 27.8  | 29.9  | 222.5  | 112  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Josh Hart  SG/PF · $5800 FPTS 32.0 VALUE 5.5x  | SG/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Josh Hart   |  $5.8k  | EXP.  | NY  | WAS  | 21  |  32.0  | 5.52  |   | 34.0  | 24.9  | 26.4  | 216.5  | 113.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) Trae Young  PG · $7100 FPTS 31.5 VALUE 4.4x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) Trae Young   |  $7.1k  | EXP.  | WAS  | NY  | 6  |  31.5  | 4.44  |   | 35.9  | 34.8  | 35.2  | 216.5  | 103  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Ajay Mitchell  PG/PG · $6300 FPTS 31.5 VALUE 5.0x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Ajay Mitchell   |  $6.3k  | EXP.  | OKC  | LAL  | 29  |  31.5  | 5.00  |   | 29.9  | 27.8  | 29.9  | 222.5  | 112  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) J. Kuminga  SF/SF · $6000 FPTS 31.4 VALUE 5.2x  | SF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Jonathan Kuminga   |  $6.0k  | EXP.  | MIN  | LAC  | 26  |  31.4  | 5.23  |   | 28.8  | 27.6  | 27.8  | 217.5  | 113  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) OG Anunoby  Q PF/SF · $6400 FPTS 31.3 VALUE 4.9x  | PF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) OG Anunoby  Q  |  $6.4k  | EXP.  | NY  | WAS  | 12  |  31.3  | 4.90  |   | 37.1  | 32.7  | 31.4  | 216.5  | 113.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) I. Hartenstein  C/PF · $6000 FPTS 31.3 VALUE 5.2x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Isaiah Hartenstein   |  $6.0k  | EXP.  | OKC  | LAL  | 1  |  31.3  | 5.21  |   | 29.5  | 29.8  | 29.0  | 222.5  | 112  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAC.svg) D. Garland  PG · $6600 FPTS 30.4 VALUE 4.6x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAC.svg) Darius Garland   |  $6.6k  | EXP.  | LAC  | MIN  | 15  |  30.4  | 4.61  |   | 28.3  | 32.2  | 31.4  | 217.5  | 104.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAC.svg) B. Ingram  SG · $6900 FPTS 30.4 VALUE 4.4x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAC.svg) Brandon Ingram   |  $6.9k  | EXP.  | LAC  | MIN  | 10  |  30.4  | 4.40  |   | 33.2  | 27.3  | 33.2  | 217.5  | 104.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAC.svg) D. Garland  PG · $6600 FPTS 30.4 VALUE 4.6x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAC.svg) Darius Garland   |  $6.6k  | EXP.  | LAC  | MIN  | 15  |  30.4  | 4.61  |   | 28.3  | 32.2  | 31.4  | 217.5  | 104.5  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
 ## Industry Leading NBA DFS Projections 

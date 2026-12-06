@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-06 16:33 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-06 17:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,20 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![OG Anunoby](https://images.fantasypros.com/images/players/nba/3325/headshot/100x100.png)](https://www.fantasypros.com/nba/players/og-anunoby.php)
+F - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/og-anunoby.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/og-anunoby.php)  
+[» More News](https://www.fantasypros.com/nba/news/og-anunoby.php)
+[OG Anunoby (hamstring) ruled out Sunday ](https://www.fantasypros.com/nba/news/624729/og-anunoby-hamstring-ruled-out-sunday.php)  
+
+Sun, Dec 6th 4:46pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+OG Anunoby (hamstring) has been ruled out for Sunday’s matchup between the New York Knicks and Washington Wizards according to James Edwards. (Source: [James Edwards on Twitter](https://x.com/jledwardsiii/status/2129688197080690737?a=1iP0c-xF0qVwkR3E8Ks&s=46))
+**_Fantasy Impact:_** Anunoby will miss a fifth consecutive contest with the hamstring injury for head coach Mike Brown, with Landry Shamet likely to slot into the Knicks starting five against the Wizards Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Pelle Larsson](https://images.fantasypros.com/images/players/nba/6182/headshot/100x100.png)](https://www.fantasypros.com/nba/players/pelle-larsson.php)
 G - MIA
 [» Rankings](https://www.fantasypros.com/nba/players/pelle-larsson.php)  
@@ -270,20 +284,6 @@ Sat, Dec 5th 11:14pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Stephen Curry will be listed as questionable for Monday's game against the Pelicans. (Source: [Danny Emerman on Twitter](https://x.com/DannyEmerman/status/2129320908053782712))
 **_Fantasy Impact:_** Curry fully participated in Friday and Saturday practices. He will have a chance to return on Monday. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Andre Drummond](https://images.fantasypros.com/images/players/nba/2718/headshot/100x100.png)](https://www.fantasypros.com/nba/players/andre-drummond.php)
-C - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/andre-drummond.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/andre-drummond.php)  
-[» More News](https://www.fantasypros.com/nba/news/andre-drummond.php)
-[Andre Drummond (concussion) available Sunday ](https://www.fantasypros.com/nba/news/624633/andre-drummond-concussion-available-sunday.php)  
-
-Sat, Dec 5th 11:11pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Andre Drummond is available for Sunday’s game against the Wizards. 
-**_Fantasy Impact:_** Drummond is available after missing four games while in the NBAs concussion protocol. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

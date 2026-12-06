@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-06 16:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-06 17:04 ET -->
 
 # NBA DFS Picks Today
 December 6, 2026
@@ -23,6 +23,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, December 6 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (14) All NBA news Cleveland Cavaliers (ORL @ CLE) Denver Nuggets (SAC @ DEN) Houston Rockets (PHX @ HOU) Los Angeles Clippers (LAC @ MIN) Los Angeles Lakers (LAL @ OKC) Milwaukee Bucks (MIL @ UTA) Minnesota Timberwolves (LAC @ MIN) New York Knicks (WSH @ NYK) Oklahoma City Thunder (LAL @ OKC) Orlando Magic (ORL @ CLE) Phoenix Suns (PHX @ HOU) Sacramento Kings (SAC @ DEN) Utah Jazz (MIL @ UTA) Washington Wizards (WSH @ NYK)
+New York KnicksWSH @ NYK - 6:00 PM ET
+**[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)** _F_ OUT _Top_ 4:31 PM ET
+#### Won't play Sunday
+Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.
+Analysis
+After appearing in each of New York's last three games, Anunoby will be held out of Sunday's contest due to right hamstring tightness. Landry Shamet and Mohamed Diawara are candidates to see increased playing time in Anunoby's stead. His next opportunity to suit up will come Thursday at Charlotte.
 Milwaukee BucksMIL @ UTA - 5:00 PM ET
 **[Kasparas Jakucionis](https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557)** _G_ 4:04 PM ET
 #### Good to go Sunday
@@ -47,13 +53,7 @@ Houston RocketsPHX @ HOU - 3:30 PM ET
 Crawford (knee) is available for Sunday's game against the Suns.
 Analysis
 Crawford will shed his questionable tag following a two-game absence due to a left knee hyperextension. However, the forward isn't guaranteed to see the floor Sunday.
-Phoenix SunsPHX @ HOU - 3:30 PM ET
-**[Dejounte Murray](https://www.rotowire.com/basketball/player/dejounte-murray-3856)** _G_ OUT _Top_ 2:12 PM ET
-#### Won't suit up Sunday
-Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.
-Analysis
-The veteran point guard is not yet ready to make his Suns debut after being traded to the team Wednesday. Collin Gillespie figures to draw another start in Murray's stead, while Luke Kennard and Jordan Goodwin could see increased playing time off the bench. Murray's next opportunity to play will come Thursday against the Thunder.
-Show 4 more (4 remaining)
+Show 5 more (5 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.

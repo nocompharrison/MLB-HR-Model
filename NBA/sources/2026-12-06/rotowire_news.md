@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-06 16:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-06 17:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/og-anunoby-injury-wont-play-sunday-542540)
+**F** New York Knicks
+Hamstring
+December 6, 2026
+Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, [Stefan Bondy of The New York Post](https://x.com/SbondyNBA/status/2129688698816201198?a=Cjgwqf2KgNdr89vf23M&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
 [Bennedict Mathurin](https://www.rotowire.com/basketball/player/bennedict-mathurin-5698)[Listed questionable for Monday](https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-listed-questionable-for-monday-542539)
 **F** New Orleans Pelicans
@@ -192,13 +200,6 @@ Hauser finished with two points (1-3 FG, 0-2 3Pt) and two rebounds in 15 minutes
 **G** Portland Trail Blazers
 December 6, 2026
 Henderson finished Saturday's 102-88 loss to the Grizzlies with 15 points (5-12 FG, 3-7 3Pt, 2-3 FT), three rebounds and three assists over 34 minutes off the bench.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Deni Avdija](https://www.rotowire.com/basketball/player/deni-avdija-5152)[Drops 23 in Saturday's loss](https://www.rotowire.com/basketball/headlines/deni-avdija-news-drops-23-in-saturdays-loss-542493)
-**F** Portland Trail Blazers
-December 6, 2026
-Avdija provided 23 points (9-20 FG, 4-7 3Pt, 1-6 FT), nine rebounds, five assists and one steal in 39 minutes during Saturday's 102-88 loss to Memphis.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

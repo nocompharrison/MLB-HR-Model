@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-6-150233 | fetched: 2026-12-06 16:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-6-150233 | fetched: 2026-12-06 17:04 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 6
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and PRA, plus odds from top sportsbooks for Sunday's seven-game Dec. 6 NBA slate.
@@ -40,31 +40,31 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
-  * ![Green Bay Packers](https://assets.rotowire.com/images/teamlogo/football/GB.svg?v=12)
-[Matthew Golden](https://www.rotowire.com/football/player/matthew-golden-18500)
-Back in Sunday's contest
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
+Tosses four TDs in return
 NFL
-Green Bay Packers
+San Francisco 49ers
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Christian McCaffrey](https://www.rotowire.com/football/player/christian-mccaffrey-11690)
+Runs for 95 yards as TD streak hits 11
+NFL
+San Francisco 49ers
   * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
-Could re-enter Sunday's game
+[Amon-Ra St. Brown](https://www.rotowire.com/football/player/amon-ra-st-brown-15332)
+Six grabs in Week 13 win
 NFL
 Detroit Lions
-  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
-Iffy for Monday
-NBA
-Miami Heat
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Drake London](https://www.rotowire.com/football/player/drake-london-15868)
+Stays busy despite Penix injury
+NFL
+Atlanta Falcons
   * ![Washington Commanders](https://assets.rotowire.com/images/teamlogo/football/WAS.svg?v=12)
 [Jayden Daniels](https://www.rotowire.com/football/player/jayden-daniels-17692)
-Out for remainder of Week 13
+Seen in walking boot
 NFL
 Washington Commanders
-  * ![Denver Broncos](https://assets.rotowire.com/images/teamlogo/football/DEN.svg?v=12)
-[RJ Harvey](https://www.rotowire.com/football/player/rj-harvey-18522)
-Returns to Denver backfield Sunday
-NFL
-Denver Broncos
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -96,11 +96,21 @@ Seattle Mariners
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![New Orleans Pelicans](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Jalen Green](https://www.rotowire.com/basketball/player/jalen-green-5230)
+Will make Pelicans' debut Monday
+NBA
+New Orleans Pelicans
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
 Iffy for Monday
 NBA
 Miami Heat
+  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
+Won't play Sunday
+NBA
+New York Knicks
   * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
 [RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)
 Iffy for Monday
@@ -111,44 +121,34 @@ Toronto Raptors
 Questionable for Monday
 NBA
 Miami Heat
-  * ![Phoenix Suns](https://assets.rotowire.com/images/teamlogo/basketball/100PHX.png?v=10)
-[Dejounte Murray](https://www.rotowire.com/basketball/player/dejounte-murray-3856)
-Won't suit up Sunday
-NBA
-Phoenix Suns
-  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)
-Officially doubtful for Monday
-NBA
-Chicago Bulls
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
-  * ![Green Bay Packers](https://assets.rotowire.com/images/teamlogo/football/GB.svg?v=12)
-[Matthew Golden](https://www.rotowire.com/football/player/matthew-golden-18500)
-Back in Sunday's contest
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Brock Purdy](https://www.rotowire.com/football/player/brock-purdy-15834)
+Tosses four TDs in return
 NFL
-Green Bay Packers
+San Francisco 49ers
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Christian McCaffrey](https://www.rotowire.com/football/player/christian-mccaffrey-11690)
+Runs for 95 yards as TD streak hits 11
+NFL
+San Francisco 49ers
   * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
-Could re-enter Sunday's game
+[Amon-Ra St. Brown](https://www.rotowire.com/football/player/amon-ra-st-brown-15332)
+Six grabs in Week 13 win
 NFL
 Detroit Lions
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Drake London](https://www.rotowire.com/football/player/drake-london-15868)
+Stays busy despite Penix injury
+NFL
+Atlanta Falcons
   * ![Washington Commanders](https://assets.rotowire.com/images/teamlogo/football/WAS.svg?v=12)
 [Jayden Daniels](https://www.rotowire.com/football/player/jayden-daniels-17692)
-Out for remainder of Week 13
+Seen in walking boot
 NFL
 Washington Commanders
-  * ![Denver Broncos](https://assets.rotowire.com/images/teamlogo/football/DEN.svg?v=12)
-[RJ Harvey](https://www.rotowire.com/football/player/rj-harvey-18522)
-Returns to Denver backfield Sunday
-NFL
-Denver Broncos
-  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
-[DeVonta Smith](https://www.rotowire.com/football/player/devonta-smith-15406)
-Active for Week 13
-NFL
-Philadelphia Eagles
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
@@ -157,6 +157,11 @@ Philadelphia Eagles
 Blanks Lightning on Saturday
 NHL
 Ottawa Senators
+  * ![Nashville Predators](https://assets.rotowire.com/images/teamlogo/hockey/100NSH.png?v=5)
+[Justus Annunen](https://www.rotowire.com/hockey/player/justus-annunen-5794)
+Starting against Blues
+NHL
+Nashville Predators
   * ![St. Louis Blues](https://assets.rotowire.com/images/teamlogo/hockey/100STL.png?v=5)
 [Jordan Binnington](https://www.rotowire.com/hockey/player/jordan-binnington-3851)
 Between pipes Sunday
@@ -172,11 +177,6 @@ Pittsburgh Penguins
 Drawing fourth straight start
 NHL
 Edmonton Oilers
-  * ![San Jose Sharks](https://assets.rotowire.com/images/teamlogo/hockey/100SJS.png?v=5)
-[Yaroslav Askarov](https://www.rotowire.com/hockey/player/yaroslav-askarov-6187)
-Starting in Pittsburgh
-NHL
-San Jose Sharks
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
