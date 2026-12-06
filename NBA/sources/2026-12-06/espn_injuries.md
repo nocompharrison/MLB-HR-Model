@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-06 16:33 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-06 18:04 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -9,23 +9,23 @@ Markdown Content:
 
 Skip to main content Skip to navigation
 
-[](https://www.espn.com/nba/game/_/gameId/401937096)
+[](https://www.espn.com/nba/game/_/gameId/401937097)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401937096)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401937096)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401937097)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401937097)
 
-*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  27  
-*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/hou.png&w=32&h=32&scale=crop&cquality=40&location=origin)HOU  37  
+*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mil.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIL  49  
+*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/utah.png&w=32&h=32&scale=crop&cquality=40&location=origin)UTAH  51  
 
-8:30 - 2nd
+3:48 - 2nd
 
-[](https://www.espn.com/nba/game/_/gameId/401937097/bucks-jazz)
+[](https://www.espn.com/nba/game/_/gameId/401937096/suns-rockets)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401937097/bucks-jazz)[Tickets](https://www.vividseats.com/houston-rockets-tickets-delta-center-12-6-2026--sports-nba-basketball/production/7942692?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401937096/suns-rockets)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401937096)
 
-*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mil.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIL  5-18  
-*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/utah.png&w=32&h=32&scale=crop&cquality=40&location=origin)UTAH  5-18  
+*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  110  
+*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/hou.png&w=32&h=32&scale=crop&cquality=40&location=origin)HOU  121  
 
-5:00 PM
+Final
 
 [](https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers)
 
@@ -121,7 +121,7 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Egor Demin](https://www.espn.com/nba/player/_/id/5175643/egor-demin) | G | Dec 7 | Day-To-Day | Dec 6: Demin produced 16 points (5-11 FG, 4-8 3Pt, 2-2 FT), two rebounds, three assists and one steal across 22 minutes during Saturday's 118-116 win over the Hornets. |
+| [Egor Demin](https://www.espn.com/nba/player/_/id/5175643/egor-demin) | G | Dec 7 | Day-To-Day | Dec 6: Demin (back) is listed as probable for Monday's game against the Bulls. |
 | [Moritz Wagner](https://www.espn.com/nba/player/_/id/3150844/moritz-wagner) | C | Dec 10 | Out | Dec 6: Wagner (knee) has been ruled out for Monday's game against the Bulls. |
 | [Nolan Traore](https://www.espn.com/nba/player/_/id/5279130/nolan-traore) | G | Jan 27 | Out | Nov 23: Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports. |
 
@@ -143,7 +143,7 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Meleek Thomas](https://www.espn.com/nba/player/_/id/5041951/meleek-thomas) | G | Dec 6 | Day-To-Day | Dec 6: Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando. |
+| [Meleek Thomas](https://www.espn.com/nba/player/_/id/5041951/meleek-thomas) | G | Dec 10 | Day-To-Day | Dec 6: Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando. |
 | [Jarrett Allen](https://www.espn.com/nba/player/_/id/4066328/jarrett-allen) | C | Dec 6 | Day-To-Day | Dec 5: Allen (oblique) is listed as questionable for Sunday's game versus Orlando. |
 | [Norchad Omier](https://www.espn.com/nba/player/_/id/4702134/norchad-omier) | C | Jan 13 | Out | Dec 1: Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports. |
 | [Nae'Qwan Tomlin](https://www.espn.com/nba/player/_/id/5106268/naeqwan-tomlin) | F | Dec 15 | Out | Nov 30: Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury. |
@@ -215,13 +215,13 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Pelle Larsson](https://www.espn.com/nba/player/_/id/4601025/pelle-larsson) | G | Dec 7 | Day-To-Day | Dec 5: Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports. |
+| [Pelle Larsson](https://www.espn.com/nba/player/_/id/4601025/pelle-larsson) | G | Dec 7 | Day-To-Day | Dec 6: Larsson (ankle) is questionable for Monday's game against the Pacers. |
+| [Giannis Antetokounmpo](https://www.espn.com/nba/player/_/id/3032977/giannis-antetokounmpo) | F | Dec 7 | Day-To-Day | Dec 6: Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers. |
 
 ![Image 32: Milwaukee Bucks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mil.png&h=40&w=40)Milwaukee Bucks
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Kasparas Jakucionis](https://www.espn.com/nba/player/_/id/5214640/kasparas-jakucionis) | G | Dec 6 | Out | Dec 5: Jakucionis (ankle) is listed as probable for Sunday's game against Utah. |
 | [Myles Turner](https://www.espn.com/nba/player/_/id/3133628/myles-turner) | C | Jan 12 | Out | Nov 30: The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks. |
 
 ![Image 33: Minnesota Timberwolves](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/min.png&h=40&w=40)Minnesota Timberwolves
@@ -238,8 +238,7 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Jalen Green](https://www.espn.com/nba/player/_/id/4437244/jalen-green) | G | Dec 7 | Day-To-Day | Dec 5: Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site reports. |
-| [Herbert Jones](https://www.espn.com/nba/player/_/id/4277813/herbert-jones) | F | Dec 7 | Day-To-Day | Dec 3: Jones (knee) is out for Wednesday's game against the Lakers. |
+| [Karlo Matkovic](https://www.espn.com/nba/player/_/id/4997538/karlo-matkovic) | F | Dec 7 | Day-To-Day | Dec 6: Matkovic notched five points (2-3 FG, 1-2 3Pt), four rebounds, one assist and one steal in 13 minutes during Monday's 123-119 overtime loss to the Suns. |
 | [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Dec 7 | Day-To-Day | Dec 3: Mathurin (foot) is out for Wednesday's game against the Lakers. |
 | [Julian Reese](https://www.espn.com/nba/player/_/id/4683742/julian-reese) | F | Dec 6 | Day-To-Day | Nov 25: The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday. |
 
@@ -247,8 +246,8 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [OG Anunoby](https://www.espn.com/nba/player/_/id/3934719/og-anunoby) | F | Dec 10 | Out | Dec 6: Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports. |
 | [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 10 | Out | Dec 5: Clarkson (foot) has been ruled out for Sunday's game against Washington. |
-| [OG Anunoby](https://www.espn.com/nba/player/_/id/3934719/og-anunoby) | F | Dec 6 | Day-To-Day | Dec 5: Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness. |
 | [Jaden Akins](https://www.espn.com/nba/player/_/id/4683730/jaden-akins) | G | Dec 6 | Day-To-Day |  |
 
 ![Image 36: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
@@ -313,9 +312,9 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [RJ Barrett](https://www.espn.com/nba/player/_/id/4395625/rj-barrett) | F | Dec 13 | Out | Dec 5: Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports. |
+| [Trayce Jackson-Davis](https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis) | F | Dec 10 | Out | Dec 6: Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports. |
+| [RJ Barrett](https://www.espn.com/nba/player/_/id/4395625/rj-barrett) | F | Dec 7 | Out | Dec 6: Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports. |
 | [Kawhi Leonard](https://www.espn.com/nba/player/_/id/6450/kawhi-leonard) | F | Dec 13 | Out | Dec 4: Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN. |
-| [Trayce Jackson-Davis](https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis) | F | Dec 7 | Day-To-Day | Dec 3: Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports. |
 
 ![Image 44: Utah Jazz](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/utah.png&h=40&w=40)Utah Jazz
 
@@ -339,87 +338,49 @@ Data Provided by Rotowire
 
 Sponsored Headlines
 
-[](https://www.espn.com/nba/injuries)[Invest with all the control and none of the busywork Betterment | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://www.espn.com/nba/injuries "Invest with all the control and none of the busywork")
+[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
 
-Undo
-
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Pain May Never Go Away Unless You Do This One Thing Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Pain May Never Go Away Unless You Do This One Thing")
-
-Undo
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
 
 [](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
 
-Undo
+[](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0)[No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Tap Into Your Equity (Won't Affect Your Mortgage Rate)Top Loans Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0 "No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC")
 
-[](https://www.nobleliftna.com/compare-and-win-start)[Before You Buy Your Next Forklift, Check This Out!Shopping for material handling equipment? See how NOBLELIFT is making your next forklift search more rewarding!NobelLift North America | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Click Here](https://www.nobleliftna.com/compare-and-win-start "Before You Buy Your Next Forklift, Check This Out!")
+[](https://americancareperspective.com/us-adv-aff-01)[That "mucus" stuck in your throat may not be mucus at all Out of Breath Too Easily? | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://americancareperspective.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
 
-Undo
-
-[](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153)[North Charleston: Unsold Rings Are Almost Given Away [Closing Sale]Maggie Jewelry | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "North Charleston: Unsold Rings Are Almost Given Away [Closing Sale]")
-
-Undo
-
-[](https://my.practicalhealthadvice.com/83976211-b530-4547-9e81-2b8c78f00d70)[Fighting Nеuropathy? This New Device Is Leaving Doctors Amazed!RejuvaFlow | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://my.practicalhealthadvice.com/83976211-b530-4547-9e81-2b8c78f00d70 "Fighting Nеuropathy? This New Device Is Leaving Doctors Amazed!")
-
-Undo
-
-[](https://watchlist.wallstaccess.com/emerging-opportunities)[We Think This Stock Could Be The Next Top Gainer Investors are taking a close look at this emerging stock opportunity Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "We Think This Stock Could Be The Next Top Gainer")
-
-Undo
-
-[](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0)[No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Tap Into Your Equity (Won't Affect Your Mortgage Rate)Top Loans Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0 "No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC")
-
-Undo
-
-[](https://track.hevrock.com/99250edb-5ea3-47c0-892f-550e8e585dd5)[The Secret to Clearing Car Ice in Seconds Frostblaze | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://track.hevrock.com/99250edb-5ea3-47c0-892f-550e8e585dd5 "The Secret to Clearing Car Ice in Seconds")
-
-Undo
+[](https://watchlist.wallstaccess.com/emerging-opportunities)[America's Next Spending Surge: Could This Stock Benefit?Investors are taking a close look at this emerging stock opportunity Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "America's Next Spending Surge: Could This Stock Benefit?")
 
 ### NBA News
 
-[![Image 46: Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups](https://a.espncdn.com/combiner/i?img=/photo/2026/1206/r1756333_576x324_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 5h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today)
+[![Image 46: Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups](https://a.espncdn.com/combiner/i?img=/photo/2026/1206/r1756333_576x324_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: Get Hyland and da Silva into lineups Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 7h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50701117/fantasy-basketball-tips-nba-betting-picks-today)
 
-[![Image 47: Randle, Nets to visit Giddey, Bulls](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937105.png?templateId=espn.all.awayhome.1x1.1) ## Randle, Nets to visit Giddey, Bulls Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference) * 14h](https://www.espn.com/nba/preview/_/gameId/401937105)
+[![Image 47: Randle, Nets to visit Giddey, Bulls](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937105.png?templateId=espn.all.awayhome.1x1.1) ## Randle, Nets to visit Giddey, Bulls Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference) * 16h](https://www.espn.com/nba/preview/_/gameId/401937105)
 
-[![Image 48: Charlotte faces Toronto, looks to stop road losing streak](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.all.awayhome.1x1.1) ## Charlotte faces Toronto, looks to stop road losing streak Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference) * 14h](https://www.espn.com/nba/preview/_/gameId/401937104)
+[![Image 48: Charlotte faces Toronto, looks to stop road losing streak](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937104.png?templateId=espn.all.awayhome.1x1.1) ## Charlotte faces Toronto, looks to stop road losing streak Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference) * 16h](https://www.espn.com/nba/preview/_/gameId/401937104)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)
+[](https://get.thetradingpub.com/rs-day-trading-cheat-sheet-lp-ext-adn)[The 23 Day Trading Rules That Prevent Costly Mistakes The TradingPub | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Get Offer](https://get.thetradingpub.com/rs-day-trading-cheat-sheet-lp-ext-adn "The 23 Day Trading Rules That Prevent Costly Mistakes")
+
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)
 
 Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
 Read More
 
-Undo
-
 Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
 Read More
-
-Undo
 
 How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
 Read More
 
-Undo
-
 The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
 Read More
-
-Undo
-
-[](https://americancareperspective.com/us-adv-aff-01)[That "mucus" stuck in your throat may not be mucus at all Out of Breath Too Easily? | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://americancareperspective.com/us-adv-aff-01 "That \"mucus\" stuck in your throat may not be mucus at all")
-
-Undo
-
-[](https://seniordealtoday.com/3r6kH22J)[Seniors Born 1941-1970 Receive Benefits This Month If They Ask Senior Discount Club | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://seniordealtoday.com/3r6kH22J "Seniors Born 1941-1970 Receive Benefits This Month If They Ask")
-
-Undo
 
 ![Image 49: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
