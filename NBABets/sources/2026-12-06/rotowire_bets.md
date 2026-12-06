@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-6-150233 | fetched: 2026-12-06 16:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-6-150233 | fetched: 2026-12-06 16:37 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 6
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and PRA, plus odds from top sportsbooks for Sunday's seven-game Dec. 6 NBA slate.
@@ -42,19 +42,19 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 All MLB NBA NFL NHL
   * ![Green Bay Packers](https://assets.rotowire.com/images/teamlogo/football/GB.svg?v=12)
 [Matthew Golden](https://www.rotowire.com/football/player/matthew-golden-18500)
-Exits Sunday's game with ankle injury
+Back in Sunday's contest
 NFL
 Green Bay Packers
+  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
+[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
+Could re-enter Sunday's game
+NFL
+Detroit Lions
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
 Iffy for Monday
 NBA
 Miami Heat
-  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
-Injures ankle, iffy to return Sunday
-NFL
-Detroit Lions
   * ![Washington Commanders](https://assets.rotowire.com/images/teamlogo/football/WAS.svg?v=12)
 [Jayden Daniels](https://www.rotowire.com/football/player/jayden-daniels-17692)
 Out for remainder of Week 13
@@ -101,6 +101,11 @@ Seattle Mariners
 Iffy for Monday
 NBA
 Miami Heat
+  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)
+Iffy for Monday
+NBA
+Toronto Raptors
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)
 Questionable for Monday
@@ -116,22 +121,17 @@ Phoenix Suns
 Officially doubtful for Monday
 NBA
 Chicago Bulls
-  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)
-Practices in full Sunday
-NBA
-San Antonio Spurs
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
   * ![Green Bay Packers](https://assets.rotowire.com/images/teamlogo/football/GB.svg?v=12)
 [Matthew Golden](https://www.rotowire.com/football/player/matthew-golden-18500)
-Exits Sunday's game with ankle injury
+Back in Sunday's contest
 NFL
 Green Bay Packers
   * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
 [Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
-Injures ankle, iffy to return Sunday
+Could re-enter Sunday's game
 NFL
 Detroit Lions
   * ![Washington Commanders](https://assets.rotowire.com/images/teamlogo/football/WAS.svg?v=12)
