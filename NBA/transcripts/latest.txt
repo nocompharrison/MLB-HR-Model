@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-06 | updated 2026-12-06 17:05 ET
+# NBA transcripts | 2026-12-06 | updated 2026-12-06 18:06 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in NBA/transcripts/2026-12-06:
 NBA/transcripts/2026-12-06/-h6lrjDVH7U_LockedOnNBA_GAME_NIGHT_Jayson_Tatum_s_THIRD_Quarter_FURY_sends_Boston_Celtics_to_N.txt
@@ -27,13 +27,11 @@ NONE    channel CallingOurShot: nothing new in the date window (or everything al
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine FDTMyFB5WaY Monday Night Football Picks + NBA Bets + NHL | Early Edge  (not aired yet - scheduled for 12/07/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-06/fzmFghykny0_PickDawgz_NBA_Picks_Sunday_12_6_26_Jay_s_NBA_Jam_Session.txt  (1,997 words)
-NEW     NBA/transcripts/2026-12-06/0Y_7729ppyE_PickDawgz_NBA_Alternate_Line_Prediction_12_06_26_The_Extendo_Clip.txt  (885 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
