@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-sunday-december-6 | fetched: 2026-12-06 11:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-sunday-december-6 | fetched: 2026-12-06 16:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -90,33 +90,33 @@ Domantas Sabonis Escalator
 NBA
 [NBA Best Bets for Suns vs Rockets, Lakers vs Thunder, More (Sunday, Dec. 6)](https://www.actionnetwork.com/nba/nba-best-bets-for-suns-vs-rockets-lakers-vs-thunder-more-sunday-dec-6)
 Joe Dellera
-2 hours ago
-[![Suns vs Rockets Prediction, Pick, NBA Odds for Sunday, December 6](https://images.actionnetwork.com/blog/2026/12/Suns-Rockets-1262026.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-houston-rockets-prediction-pick-nba-odds-for-sunday-december-6)
-NBA
-[Suns vs Rockets Prediction, Pick, NBA Odds for Sunday, December 6](https://www.actionnetwork.com/nba/phoenix-suns-vs-houston-rockets-prediction-pick-nba-odds-for-sunday-december-6)
-Matt Moore
-3 hours ago
+7 hours ago
 [![Magic vs Cavaliers Prediction, Pick, NBA Odds for Sunday, December 6](https://images.actionnetwork.com/blog/2026/12/Magic-Cavaliers-1262026.jpg)](https://www.actionnetwork.com/nba/orlando-magic-vs-cleveland-cavaliers-prediction-pick-nba-odds-for-sunday-december-6)
 NBA
 [Magic vs Cavaliers Prediction, Pick, NBA Odds for Sunday, December 6](https://www.actionnetwork.com/nba/orlando-magic-vs-cleveland-cavaliers-prediction-pick-nba-odds-for-sunday-december-6)
 Matt Moore
-3 hours ago
+8 hours ago
 [![Clippers vs Timberwolves Prediction, Pick, NBA Odds for Sunday, December 6](https://images.actionnetwork.com/blog/2026/12/clipstwolves126.jpg)](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-minnesota-timberwolves-prediction-pick-nba-odds-for-sunday-december-6)
 NBA
 [Clippers vs Timberwolves Prediction, Pick, NBA Odds for Sunday, December 6](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-minnesota-timberwolves-prediction-pick-nba-odds-for-sunday-december-6)
 Matt Moore
-3 hours ago
+8 hours ago
 [![Lakers vs Thunder Prediction, Pick, NBA Odds for Sunday, December 6](https://images.actionnetwork.com/blog/2026/12/lakersthunder126.jpg)](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-oklahoma-city-thunder-prediction-pick-nba-odds-sunday-december-6)
 NBA
 [Lakers vs Thunder Prediction, Pick, NBA Odds for Sunday, December 6](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-oklahoma-city-thunder-prediction-pick-nba-odds-sunday-december-6)
 Matt Moore
-2 hours ago
+7 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 Evan Abrams
-11 hours ago
+Dec 5, 2026 EST
+[![Suns vs Rockets Prediction, Pick, NBA Odds for Sunday, December 6](https://images.actionnetwork.com/blog/2026/12/Suns-Rockets-1262026.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-houston-rockets-prediction-pick-nba-odds-for-sunday-december-6)
+NBA
+[Suns vs Rockets Prediction, Pick, NBA Odds for Sunday, December 6](https://www.actionnetwork.com/nba/phoenix-suns-vs-houston-rockets-prediction-pick-nba-odds-for-sunday-december-6)
+Matt Moore
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ce1647e7-0140-47b9-b135-8f02d52f2d03&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=450c73c3-cb43-4e36-ab81-0121680dae4b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-6&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ce1647e7-0140-47b9-b135-8f02d52f2d03&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=450c73c3-cb43-4e36-ab81-0121680dae4b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-6&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1a079480-6ab4-4b07-b85e-2a0593ede097&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=450c73c3-cb43-4e36-ab81-0121680dae4b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-6&tw_engaged_ms=7398&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1a079480-6ab4-4b07-b85e-2a0593ede097&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=450c73c3-cb43-4e36-ab81-0121680dae4b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-6&tw_engaged_ms=7398&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ec71daf3-cad9-47a6-b706-6c1468e6de40&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=64f19c07-e709-47b8-babd-5aac23969d73&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ec71daf3-cad9-47a6-b706-6c1468e6de40&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=64f19c07-e709-47b8-babd-5aac23969d73&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=dda608c5-4b0c-44f3-9544-130585065db1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=64f19c07-e709-47b8-babd-5aac23969d73&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-6&tw_engaged_ms=7538&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=dda608c5-4b0c-44f3-9544-130585065db1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=64f19c07-e709-47b8-babd-5aac23969d73&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-6&tw_engaged_ms=7538&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

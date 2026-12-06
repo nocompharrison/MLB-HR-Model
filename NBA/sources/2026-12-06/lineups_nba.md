@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-06 11:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-06 16:05 ET -->
 
 
 ---
@@ -406,7 +406,7 @@ George’s production has had its share of fluctuations this season, but he’s 
 
 ![Image 46](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/15673.png)Shai Gilgeous-Alexander
 
-[![Image 47: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/polymarket_sc)[O/U Points Scored (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/polymarket_sc)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/polymarket_sc)
+[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/kalshi_sc)[O/U Points Scored (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/kalshi_sc)[29.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/kalshi_sc)
 
 [![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680973/kalshi_sc)[O/U Total Rebounds (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680973/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680973/kalshi_sc)
 
@@ -1011,7 +1011,7 @@ Let’s dive into three player props that catch our eye for Tuesday’s action. 
 
 ![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10187.png)Nickeil Alexander-Walker
 
-[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/132835/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/132835/kalshi_sc)[9¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/132835/kalshi_sc)
+[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/132835/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/132835/kalshi_sc)[5¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/132835/kalshi_sc)
 
 [![Image 39: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/132835/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/132835/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/132835/kalshi_sc)
 
@@ -1676,7 +1676,7 @@ The Hornets have allowed the eighth-highest offensive efficiency rating to point
 
 ![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/15673.png)Shai Gilgeous-Alexander
 
-[![Image 43: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/polymarket_sc)[O/U Points Scored (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/polymarket_sc)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/polymarket_sc)
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/kalshi_sc)[O/U Points Scored (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/kalshi_sc)[29.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680973/kalshi_sc)
 
 [![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680973/kalshi_sc)[O/U Total Rebounds (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680973/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680973/kalshi_sc)
 
@@ -2301,7 +2301,7 @@ Let’s dive into three player props that catch our eye for Sunday’s action. B
 
 [![Image 39: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680970/kalshi_sc)[O/U Total Rebounds (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680970/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680970/kalshi_sc)
 
-[![Image 40: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680970/underdog_sc)[O/U Total Assists (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680970/underdog_sc)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680970/underdog_sc)
+[![Image 40: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680970/polymarket_sc)[O/U Total Assists (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680970/polymarket_sc)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680970/polymarket_sc)
 
 [![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/donovan_mitchell/player_69921 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -2333,11 +2333,11 @@ Coward has recorded at least 17 points in nine of his first 19 games, and six of
 
 ![Image 45](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10221.png)Darryn Peterson
 
-[![Image 46: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680969/underdog_sc)[O/U Points Scored (vs. MIL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680969/underdog_sc)[18.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680969/underdog_sc)
+[![Image 46: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680969/polymarket_sc)[O/U Points Scored (vs. MIL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680969/polymarket_sc)[18.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680969/polymarket_sc)
 
 [![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680969/kalshi_sc)[O/U Total Rebounds (vs. MIL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680969/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680969/kalshi_sc)
 
-[![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680969/kalshi_sc)[O/U Total Assists (vs. MIL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680969/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680969/kalshi_sc)
+[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680969/polymarket_sc)[O/U Total Assists (vs. MIL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680969/polymarket_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680969/polymarket_sc)
 
 [![Image 49](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/darryn_peterson/player_276494 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
