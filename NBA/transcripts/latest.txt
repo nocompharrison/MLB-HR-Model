@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-06 | updated 2026-12-06 18:35 ET
+# NBA transcripts | 2026-12-06 | updated 2026-12-06 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in NBA/transcripts/2026-12-06:
 NBA/transcripts/2026-12-06/-h6lrjDVH7U_LockedOnNBA_GAME_NIGHT_Jayson_Tatum_s_THIRD_Quarter_FURY_sends_Boston_Celtics_to_N.txt
