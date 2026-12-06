@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-06 18:37 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-06 18:52 ET -->
 
 
 ---
@@ -25,7 +25,7 @@ Link
   * **Coverage:** KSBI, Thunder+, Spectrum SportsNet, and Spectrum SportsNet+
 
 
-Two of the NBA's best scorers match up when Shai Gilgeous-Alexander (second, 32 PPG) and the Oklahoma City Thunder (11-11) host Luka Doncic (first, 36.3 PPG) and the Los Angeles Lakers (17-5) on Sunday, December 6, 2026 at 7 p.m. ET on KSBI, Thunder+, Spectrum SportsNet, and Spectrum SportsNet+. The Thunder are 1.5-point favorites. The matchup's over/under is set at 222.5.
+Luka Doncic and the Los Angeles Lakers (17-5) are 1.5-point underdogs against Shai Gilgeous-Alexander and the Oklahoma City Thunder (11-11) Sunday, December 6, 2026 at Paycom Center. The game starts at 7 p.m. ET on KSBI, Thunder+, Spectrum SportsNet, and Spectrum SportsNet+. The matchup has an over/under of 222.5.
 ## Thunder vs. Lakers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -35,30 +35,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Thunder win (64.3%)
 ## Thunder vs. Lakers Betting Trends
-  * The Thunder have put together an 8-14-0 record against the spread this season.
-  * The Lakers are 14-8-0 against the spread this season.
-  * This season, 12 of the Thunder's games have gone over the point total.
-  * The Lakers have eclipsed the over/under 54.5% of the time this year (12 of 22 games with a set point total).
-  * Oklahoma City owns a better record against the spread when playing at home (4-5-0) than it does in road games (4-9-0).
-  * The Thunder have gone over the total in five of nine home games (55.6%), compared to seven of 13 road games (53.8%).
+  * The Thunder have compiled an 8-14-0 record against the spread this season.
+  * In the Lakers' 22 games this season, they have 14 wins against the spread.
+  * Games involving the Thunder have hit the over 12 times this season.
+  * Lakers games this season have hit the over 54.5% of the time (12 out of 22 games with a set point total).
+  * When playing at home, Oklahoma City has a better record against the spread (4-5-0) compared to its ATS record in road games (4-9-0).
+  * When it comes to over/unders, the Thunder hit the over more consistently at home, as they've gone over the total five times in nine opportunities this season (55.6%). In away games, they have hit the over seven times in 13 opportunities (53.8%).
   * Los Angeles' winning percentage against the spread at home is .500 (5-5-0). Away, it is .750 (9-3-0).
-  * Looking at the over/under, Lakers games have gone over six of 10 times at home (60%), and six of 12 on the road (50%).
+  * Looking at the over/under, Lakers games have finished over more frequently at home (six of 10, 60%) than on the road (six of 12, 50%).
 
 
 ## Thunder Leaders
-  * Gilgeous-Alexander averages 32 points, 4.1 rebounds and 5 assists.
-  * Isaiah Hartenstein is averaging 7.7 points, 11 rebounds and 3.8 assists. Defensively, he averages 1 steal and 0.4 blocked shots.
-  * Ajay Mitchell's numbers on the season are 17.3 points, 3.7 boards and 3.9 assists per game, shooting 48.8% from the field and 31.8% from beyond the arc, with an average of 1.1 made treys.
-  * Jared McCain is averaging 13.9 points, 3.2 rebounds and 1.5 assists. Defensively, he averages 0.8 steals and 0.3 blocked shots.
-  * Aday Mara is averaging 10.1 points, 1.9 assists and 7.1 boards.
+  * Gilgeous-Alexander's numbers on the season are 32.0 points, 4.1 boards and 5.0 assists per contest, shooting 47.4% from the floor and 37.0% from downtown, with an average of 2.4 made treys.
+  * Isaiah Hartenstein is averaging 7.7 points, 11.0 rebounds and 3.8 assists. Defensively, he averages 1.0 steal and 0.4 blocked shots.
+  * Ajay Mitchell's numbers on the season are 17.3 points, 3.7 rebounds and 3.9 assists per contest, shooting 48.8% from the field and 31.8% from downtown, with an average of 1.1 made treys.
+  * Jared McCain averages 13.9 points, 3.2 rebounds and 1.5 assists, shooting 41.1% from the field and 30.7% from beyond the arc, with 2.1 made 3-pointers per game.
+  * Aday Mara averages 10.1 points, 7.1 boards and 1.9 assists, shooting 64.4% from the floor.
 
 
 ## Lakers Leaders
-  * Doncic is averaging 36.3 points, 6.6 boards and 7.9 assists for the Lakers.
-  * The Lakers are receiving 13.3 points, 11.1 boards and 1.7 assists per game from Walker Kessler.
-  * Per game, Austin Reaves provides the Lakers 23.8 points, 3.8 rebounds and 4.4 assists, plus 0.9 steals and 0.3 blocks.
-  * Quentin Grimes' numbers on the season are 11.8 points, 3 boards and 3 assists per contest. He is sinking 45.1% of his shots from the floor and 39.3% from 3-point range, with an average of 1.8 treys.
-  * Sandro Mamukelashvili averages 8.8 points, 4.2 rebounds and 1.6 assists. He is making 43.2% of his shots from the floor and 34.1% from beyond the arc, with 1.3 triples per contest.
+  * Doncic's numbers on the season are 36.3 points, 6.6 boards and 7.9 assists per contest. He is also draining 45.8% of his shots from the field and 35.4% from 3-point range, with an average of 4.7 triples (first in NBA).
+  * The Lakers are getting 13.3 points, 11.1 rebounds and 1.7 assists per game from Walker Kessler.
+  * Per game, Austin Reaves gives the Lakers 23.8 points, 3.8 rebounds and 4.4 assists, plus 0.9 steals and 0.3 blocks.
+  * The Lakers are getting 11.8 points, 3.0 boards and 3.0 assists per game from Quentin Grimes.
+  * The Lakers are receiving 8.8 points, 4.2 boards and 1.6 assists per game from Sandro Mamukelashvili.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -836,7 +836,7 @@ Link
   * **Coverage:** DAZN-MIN and ClipperVision
 
 
-The Minnesota Timberwolves (17-6) are favored (-8.5) to continue a three-game winning streak when they host the Los Angeles Clippers (5-16) at 7 p.m. ET on Sunday, December 6, 2026 at Target Center. The contest airs on DAZN-MIN and ClipperVision. The matchup has an over/under of 217.5 points.
+The Minnesota Timberwolves (17-6) are favored (-7.5) to build on a three-game winning streak when they host the Los Angeles Clippers (5-16) at 7 p.m. ET on Sunday, December 6, 2026 at Target Center. The contest airs on DAZN-MIN and ClipperVision. The matchup has a point total of 216.5.
 ## Timberwolves vs. Clippers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -847,29 +847,29 @@ _All NBA win probability predictions and picks are according to numberFire._
 **Prediction:** Timberwolves win (78.7%)
 ## Timberwolves vs. Clippers Betting Trends
   * The Timberwolves are 17-6-0 against the spread this season.
-  * The Clippers have 12 wins against the spread in 21 games this year.
-  * Games involving the Timberwolves have hit the over nine times out of 21 chances this season.
+  * In the Clippers' 21 games this season, they have 12 wins against the spread.
+  * Timberwolves games have finished with a final combined score above the over/under nine times out of 21 chances this season.
   * Clippers games this year have gone over the total in 11 of 21 opportunities (52.4%).
-  * At home, Minnesota has a worse record against the spread (8-5-0) compared to its ATS record in away games (9-1-0).
-  * The Timberwolves have gone over the over/under in a lower percentage of home games (38.5%) than away games (40%).
-  * Against the spread, Los Angeles has been better at home (6-4-0) than on the road (6-5-0).
-  * In terms of the over/under, Clippers games have finished over more frequently at home (six of 10, 60%) than on the road (five of 11, 45.5%).
+  * Against the spread, Minnesota has fared worse when playing at home, covering eight times in 13 home games, and nine times in 10 road games.
+  * The Timberwolves have exceeded the total in five of 13 home games (38.5%). They've done better on the road, going over the total in four of 10 matchups (40%).
+  * This year, Los Angeles is 6-4-0 at home against the spread (.600 winning percentage). On the road, it is 6-5-0 ATS (.545).
+  * Clippers games have finished above the over/under 60% of the time at home (six of 10), and 45.5% of the time away (five of 11).
 
 
 ## Timberwolves Leaders
-  * Jaden McDaniels is averaging 17.9 points, 6.6 boards and 3.7 assists. Defensively, he averages 1.3 steals and 0.9 blocked shots.
-  * Ayo Dosunmu averages 18.3 points, 4.2 rebounds and 3.6 assists.
-  * Jonathan Kuminga averages 13.8 points, 5.6 rebounds and 2.8 assists.
-  * Rudy Gobert averages 8.5 points, 10.2 rebounds and 1.9 assists, shooting 50.8% from the floor.
-  * Bones Hyland is averaging 11.4 points, 3.3 assists and 1.7 boards.
+  * Jaden McDaniels is averaging 17.9 points, 3.7 assists and 6.6 rebounds.
+  * Ayo Dosunmu is averaging 18.3 points, 4.2 rebounds and 3.6 assists. At the other end, he averages 1.4 steals and 0.3 blocked shots.
+  * Jonathan Kuminga is averaging 13.8 points, 2.8 assists and 5.6 boards.
+  * Rudy Gobert averages 8.5 points, 10.2 boards and 1.9 assists, shooting 50.8% from the field.
+  * Bones Hyland is averaging 11.4 points, 1.7 boards and 3.3 assists.
 
 
 ## Clippers Leaders
-  * Per game, Darius Garland provides the Clippers 19.9 points, 2.1 rebounds and 6.7 assists. He also averages 0.6 steals and 0.2 blocks.
-  * Per game, Brook Lopez gives the Clippers 14.7 points, 5.4 boards and 1.8 assists. He also averages 0.5 steals and 0.8 blocks.
-  * Per game, Rui Hachimura provides the Clippers 14.7 points, 6.2 boards and 1.9 assists, plus 0.8 steals and 0.3 blocks.
-  * Kris Dunn's numbers on the season are 6.9 points, 4 boards and 3.9 assists per contest. He is sinking 47.4% of his shots from the floor.
-  * Derrick Jones Jr. averages 11.1 points, 4.5 boards and 1.2 assists. He is sinking 53% of his shots from the field and 43.2% from 3-point range, with 1.6 treys per game.
+  * Darius Garland's numbers on the season are 19.9 points, 2.1 boards and 6.7 assists per contest. He is also draining 46.1% of his shots from the field and 37.6% from beyond the arc, with an average of 2.5 triples.
+  * The Clippers are getting 14.7 points, 5.4 boards and 1.8 assists per game from Brook Lopez.
+  * The Clippers are receiving 14.7 points, 6.2 boards and 1.9 assists per game from Rui Hachimura.
+  * Per game, Kris Dunn provides the Clippers 6.9 points, 4.0 boards and 3.9 assists, plus 1.8 steals (sixth in league) and 0.5 blocks.
+  * The Clippers are receiving 11.1 points, 4.5 boards and 1.2 assists per game from Derrick Jones Jr.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1012,7 +1012,7 @@ Link
   * **Coverage:** MSG, DAZN-MSG, MNMT, and Monumental+
 
 
-A pair of struggling teams hit the court when the New York Knicks (12-10) host the Washington Wizards (7-15) on Sunday, December 6, 2026 at 6 p.m. ET. The Wizards are big, 10.5-point underdogs as they look to halt a four-game losing streak against the Knicks, losers of four straight. The over/under for the matchup is set at 216.5.
+The Washington Wizards (7-15) will attempt to break a four-game losing streak when they visit the New York Knicks (12-10) at 6 p.m. ET on Sunday, December 6, 2026 as 9.5-point underdogs. The Knicks have also lost four games in a row. The matchup has an over/under set at 216.5 points.
 ## Knicks vs. Wizards Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1020,32 +1020,32 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
  |  
 ## Knicks vs. Wizards Prediction & Pick
 _All NBA win probability predictions and picks are according to numberFire._  
-**Prediction:** Knicks win (87.7%)
+**Prediction:**
 ## Knicks vs. Wizards Betting Trends
-  * The Knicks have covered the spread 10 times this season (10-12-0).
+  * The Knicks have covered the spread 10 times over 22 games with a set spread.
   * In the Wizards' 22 games this season, they have 10 wins against the spread.
-  * Knicks games have gone over the total eight times this season.
-  * Wizards games this year have hit the over 40.9% of the time (nine out of 22 games with a set point total).
-  * When playing at home, New York sports a better record against the spread (6-6-0) compared to its ATS record in road games (4-6-0).
-  * The Knicks have eclipsed the over/under in a higher percentage of games at home (41.7%) than road games (30%).
-  * This season, Washington is 4-6-0 at home against the spread (.400 winning percentage). Away, it is 6-6-0 ATS (.500).
-  * In 2026-27, a higher percentage of the Wizards' games have finished above the over/under at home (50%, five of 10) compared to on the road (33.3%, four of 12).
+  * Games involving the Knicks have hit the over eight times this season.
+  * Wizards games this season have eclipsed the over/under nine times in 22 opportunities (40.9%).
+  * In home games, New York sports a better record against the spread (6-6-0) compared to its ATS record in away games (4-6-0).
+  * In terms of over/unders, the Knicks hit the over more often when playing at home, as they've gone over the total five times in 12 opportunities this season (41.7%). In away games, they have hit the over three times in 10 opportunities (30%).
+  * In 2026-27 against the spread, Washington has a lower winning percentage at home (.400, 4-6-0 record) than on the road (.500, 6-6-0).
+  * In terms of the over/under, Wizards games have finished over more frequently at home (five of 10, 50%) than away (four of 12, 33.3%).
 
 
 ## Knicks Leaders
-  * Karl-Anthony Towns' numbers on the season are 21.5 points, 13.3 rebounds and 4.3 assists per contest, shooting 54% from the field and 38.8% from beyond the arc, with an average of 2 made treys.
-  * Jalen Brunson averages 25.3 points, 3.1 rebounds and 6 assists.
-  * OG Anunoby is averaging 16.2 points, 5.5 rebounds and 2.2 assists. Defensively, he averages 1.4 steals and 1 block.
-  * Mikal Bridges is averaging 9.6 points, 3.7 boards and 2.5 assists.
-  * Josh Hart is averaging 7.6 points, 6.8 rebounds and 4.6 assists. At the other end, he averages 1.5 steals and 0.3 blocked shots.
+  * Karl-Anthony Towns averages 21.5 points, 13.3 boards and 4.3 assists.
+  * Jalen Brunson averages 25.3 points, 3.1 rebounds and 6.0 assists, shooting 42.5% from the floor and 37.2% from downtown, with 2.6 made 3-pointers per contest.
+  * OG Anunoby's numbers on the season are 16.2 points, 5.5 boards and 2.2 assists per game, shooting 40.1% from the floor and 31.8% from downtown, with an average of 1.9 made 3-pointers.
+  * Mikal Bridges is averaging 9.6 points, 3.7 rebounds and 2.5 assists. Defensively, he averages 1.0 steal and 0.6 blocked shots.
+  * Josh Hart is averaging 7.6 points, 6.8 rebounds and 4.6 assists.
 
 
 ## Wizards Leaders
-  * Per game, Anthony Davis gets the Wizards 24.9 points, 10.3 rebounds and 2.4 assists. He also averages 1.2 steals and 1.3 blocks (ninth in NBA).
+  * Anthony Davis is averaging 24.9 points, 10.3 rebounds and 2.4 assists for the Wizards.
   * The Wizards are getting 17.3 points, 2.6 boards and 8.8 assists per game from Trae Young.
-  * Kyshawn George's numbers on the season are 18.1 points, 4.6 boards and 4.5 assists per contest. He is making 47.4% of his shots from the floor and 40% from beyond the arc, with an average of 2.5 treys.
-  * Per game, AJ Dybantsa gets the Wizards 17.2 points, 7.4 rebounds and 3.1 assists, plus 1.1 steals and 0.3 blocks.
-  * Alex Sarr's numbers on the season are 10.5 points, 6.3 boards and 1.5 assists per contest. He is making 51.9% of his shots from the field and 35.2% from 3-point range, with an average of 1.2 triples.
+  * Kyshawn George averages 18.1 points, 4.6 rebounds and 4.5 assists. He is draining 47.4% of his shots from the field and 40.0% from beyond the arc, with 2.5 treys per game.
+  * AJ Dybantsa's numbers on the season are 17.2 points, 7.4 rebounds and 3.1 assists per contest. He is sinking 42.8% of his shots from the field and 28.4% from 3-point range, with an average of 1.1 treys.
+  * Alex Sarr averages 10.5 points, 6.3 boards and 1.5 assists. He is draining 51.9% of his shots from the field and 35.2% from beyond the arc, with 1.2 treys per game.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1188,7 +1188,7 @@ Link
   * **Coverage:** DAZN-CLE, DAZN-ORL, and WRDQ
 
 
-The Orlando Magic (10-10) are underdogs (+1.5) as they try to build on a three-game winning streak when they visit the Cleveland Cavaliers (10-12) at 6 p.m. ET on Sunday, December 6, 2026 at Rocket Arena. The contest airs on DAZN-CLE, DAZN-ORL, and WRDQ. The matchup has an over/under set at 221.5 points.
+The Orlando Magic (10-10) are underdogs (+1.5) as they try to extend a three-game win streak when they visit the Cleveland Cavaliers (10-12) at 6 p.m. ET on Sunday, December 6, 2026 at Rocket Arena. The matchup airs on DAZN-CLE, DAZN-ORL, and WRDQ. The matchup has an over/under of 221.5.
 ## Cavaliers vs. Magic Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1196,32 +1196,32 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
  |  
 ## Cavaliers vs. Magic Prediction & Pick
 _All NBA win probability predictions and picks are according to numberFire._  
-**Prediction:** Cavaliers win (67.4%)
+**Prediction:**
 ## Cavaliers vs. Magic Betting Trends
   * The Cavaliers have put together an 8-14-0 record against the spread this season.
-  * The Magic have nine wins against the spread in 20 games this season.
+  * Against the spread, the Magic are 9-11-0 this year.
   * Cavaliers games have finished with a final combined score above the over/under 12 times out of 20 chances this season.
-  * The Magic have eclipsed the over/under 45% of the time this season (nine of 20 games with a set point total).
-  * Against the spread, Cleveland has played better when playing at home, covering five times in 12 home games, and three times in 10 road games.
-  * The Cavaliers have exceeded the total in six of 12 home games (50%). They've fared better in away games, topping the total in six of 10 matchups (60%).
-  * Orlando has been better against the spread on the road (9-4-0) than at home (0-7-0) this season.
-  * Looking at the over/under, Magic games have gone over less frequently at home (two of seven, 28.6%) than away (seven of 13, 53.8%).
+  * The Magic have eclipsed the over/under 45% of the time this year (nine of 20 games with a set point total).
+  * Cleveland has done a better job covering the spread when playing at home (5-7-0) than it has in road affairs (3-7-0).
+  * The Cavaliers have gone over the over/under less often when playing at home, hitting the over in six of 12 home matchups (50%). In away games, they have hit the over in six of 10 games (60%).
+  * This season, Orlando is 0-7-0 at home against the spread (.000 winning percentage). On the road, it is 9-4-0 ATS (.692).
+  * In 2026-27 a lower percentage of the Magic's games have finished above the over/under at home (28.6%, two of seven) compared to away (53.8%, seven of 13).
 
 
 ## Cavaliers Leaders
-  * Donovan Mitchell averages 25 points, 4.4 boards and 5.1 assists, shooting 48.5% from the field and 33.8% from beyond the arc, with 2.4 made 3-pointers per contest.
-  * James Harden is averaging 19.1 points, 4.7 boards and 6.4 assists. At the other end, he averages 0.8 steals and 0.5 blocked shots.
-  * Jarrett Allen averages 13.4 points, 8.7 boards and 1.7 assists, shooting 64.5% from the field (third in league).
-  * Peyton Watson is averaging 11.4 points, 4.5 rebounds and 2.4 assists. At the other end, he averages 0.7 steals and 1.7 blocked shots (fifth in league).
-  * Meleek Thomas' numbers on the season are 12.3 points, 2.6 boards and 1.8 assists per contest, shooting 47.6% from the field and 44% from beyond the arc, with an average of 2.3 made 3-pointers.
+  * Donovan Mitchell is averaging 25.0 points, 4.4 boards and 5.1 assists. Defensively, he averages 1.6 steals and 0.5 blocked shots.
+  * James Harden averages 19.1 points, 4.7 boards and 6.4 assists.
+  * Jarrett Allen's numbers on the season are 13.4 points, 8.7 boards and 1.7 assists per game, shooting 64.5% from the floor (third in league).
+  * Peyton Watson is averaging 11.4 points, 2.4 assists and 4.5 rebounds.
+  * Meleek Thomas is averaging 12.3 points, 2.6 boards and 1.8 assists.
 
 
 ## Magic Leaders
-  * Franz Wagner averages 24.6 points for the Magic, plus 7.1 boards and 7.9 assists.
-  * Per game, Wendell Carter Jr. gets the Magic 12.4 points, 8.8 boards and 1.6 assists. He also averages 1.1 steals and 0.8 blocks.
-  * Desmond Bane averages 18.7 points, 3.7 boards and 3 assists. He is making 43.3% of his shots from the field and 42.5% from beyond the arc, with 4.2 triples per contest (second in NBA).
-  * Anthony Black's numbers on the season are 14.5 points, 5 rebounds and 5.3 assists per game. He is making 42.6% of his shots from the floor and 37.5% from 3-point range, with an average of 1.7 treys.
-  * Tristan da Silva averages 14.8 points, 3.9 boards and 1.6 assists. He is sinking 49.2% of his shots from the field and 44.5% from 3-point range, with 3.6 treys per contest (fourth in league).
+  * Franz Wagner is averaging 24.6 points, 7.1 rebounds and 7.9 assists for the Magic.
+  * Wendell Carter Jr.'s numbers on the season are 12.4 points, 8.8 boards and 1.6 assists per contest. He is sinking 56.3% of his shots from the field and 37.3% from 3-point range, with an average of 1.0 treys.
+  * Per game, Desmond Bane gets the Magic 18.7 points, 3.7 boards and 3.0 assists, plus 1.1 steals and 0.4 blocks.
+  * The Magic receive 14.5 points per game from Anthony Black, plus 5.0 boards and 5.3 assists.
+  * The Magic receive 14.8 points per game from Tristan da Silva, plus 3.9 rebounds and 1.6 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1304,10 +1304,10 @@ Toronto Raptors
 +2700
 Denver Nuggets
 +3000
+Miami Heat
++3000
 Portland Trail Blazers
 +3000
-Miami Heat
-+3300
 Cleveland Cavaliers
 +4000
 Golden State Warriors
@@ -1323,9 +1323,9 @@ Dallas Mavericks
 Memphis Grizzlies
 +20000
 Phoenix Suns
-+35000
++40000
 Charlotte Hornets
-+60000
++50000
 Brooklyn Nets
 +200000
 Utah Jazz
