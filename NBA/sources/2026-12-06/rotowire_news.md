@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-06 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-06 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,20 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
+[Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711)[Drops 31 points again Sunday](https://www.rotowire.com/basketball/headlines/devin-booker-news-drops-31-points-again-sunday-542552)
+**G** Phoenix Suns
+December 6, 2026
+Booker tallied 31 points (8-17 FG, 1-6 3Pt, 14-15 FT) and five assists across 35 minutes during Sunday's 121-110 loss to the Rockets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)[Sniffs triple-double in win](https://www.rotowire.com/basketball/headlines/alperen-sengun-news-sniffs-triple-double-in-win-542551)
+**C** Houston Rockets
+December 6, 2026
+Sengun supplied 35 points (15-25 FG, 1-5 3Pt, 4-4 FT), 13 rebounds, eight assists and one steal across 37 minutes in Sunday's 121-110 win over the Suns.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
 [James Wiseman](https://www.rotowire.com/basketball/player/james-wiseman-5100)[Sliding to second unit](https://www.rotowire.com/basketball/headlines/james-wiseman-news-sliding-to-second-unit-542550)
 **C** New York Knicks
@@ -184,20 +198,6 @@ Wagner (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/
 **G** Houston Rockets
 December 6, 2026
 Smart won't start Sunday's game against the Suns, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2129667802202075591?a=rM1ZE55c7gU8k1BZ5DA&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Tari Eason](https://www.rotowire.com/basketball/player/tari-eason-5704)[Good to go Sunday](https://www.rotowire.com/basketball/headlines/tari-eason-news-good-to-go-sunday-542527)
-**F** Houston Rockets
-December 6, 2026
-Eason (illness) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_00PM.pdf) for Sunday's game against the Suns.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Isaiah Crawford](https://www.rotowire.com/basketball/player/isaiah-crawford-6313)[Available Sunday](https://www.rotowire.com/basketball/headlines/isaiah-crawford-news-available-sunday-542526)
-**F** Houston Rockets
-December 6, 2026
-Crawford (knee) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_00PM.pdf) for Sunday's game against the Suns.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
