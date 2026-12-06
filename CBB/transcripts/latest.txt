@@ -1,4 +1,4 @@
-# CBB transcripts | 2026-12-06 | updated 2026-12-06 11:22 ET
+# CBB transcripts | 2026-12-06 | updated 2026-12-06 17:12 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in CBB/transcripts/2026-12-06:
 CBB/transcripts/2026-12-06/-lUVvjE4JFc_TCE_College_Basketball_PICKS_ONLY_Sunday_December_6th_TCE_Trims.txt
@@ -6,34 +6,23 @@ CBB/transcripts/2026-12-06/8FdkHPUxDfU_PickDawgz_College_Basketball_Picks_Predic
 CBB/transcripts/2026-12-06/Gbm3-5fo82s_TCE_College_Basketball_Best_Bets_For_December_6th_Spread_Moneyline_Betting.txt
 CBB/transcripts/2026-12-06/gkwZCR6X754_PickDawgz_College_Basketball_Picks_for_Today_12_6_26_Sunday_Best_College_Basketb.txt
 CBB/transcripts/2026-12-06/lqToVfzbcoo_TCE_College_Basketball_Picks_For_December_6th_NCAA_Basketball_Banter_Best.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-05
 
 # this run:
 UPCOMING LockedOnCBB 4C8Fga4kFs8 JIMMY V CLASSIC: ESPN's Seth Greenberg Previews Duke-Georgia  (not aired yet - scheduled for 12/08/26 9:00AM)
-NEW     CBB/transcripts/2026-12-05/DnR7u1t_3pE_CBSCollegeBB_Providence_vs_Rhode_Island_College_Basketball_Highlights_Condensed_Gam.txt  (1,343 words)
-NOCAPS  FieldOf68 78DZahIJhMo EXCLUSIVE: Coleman Hawkins on Illinois' BIG win over UConn a  (no captions; Groq: still live - audio not final yet)
-NEW     CBB/transcripts/2026-12-05/9zb2ox8I3u4_FieldOf68_St_John_s_beats_Arizona_Michigan_HAMMERS_Louisville_Saturday_reaction.txt  (20,363 words)
-NEW     CBB/transcripts/2026-12-05/NavjJFd7TzQ_FieldOf68_Kentucky_has_UNLOCKED_something_Malachi_Moreno_s_return_has_led_to_tw.txt  (1,132 words)
-NEW     CBB/transcripts/2026-12-05/rX_Aw3p5qoQ_FieldOf68_Micah_Shrewsberry_goes_OFF_on_eligibility_chaos_We_re_not_playing_by_t.txt  (1,286 words)
-NEW     CBB/transcripts/2026-12-05/30JPQJkw8hA_FieldOf68_Will_Wade_SUSPENDED_for_three_games_Why_LSU_s_FORFEITED_win_will_matte.txt  (1,033 words)
-NEW     CBB/transcripts/2026-12-05/F2QDnAct8N8_FieldOf68_Will_this_be_Bill_Self_s_LAST_season_Another_health_scare_for_the_Kans.txt  (1,268 words)
-NEW     CBB/transcripts/2026-12-05/HatrEnSYPm4_FieldOf68_Marquette_wins_BIG_over_Wisconsin_This_team_can_STILL_compete_in_the_B.txt  (1,273 words)
-NEW     CBB/transcripts/2026-12-05/fu6mmyvZZ7w_FieldOf68_This_is_ROCK_BOTTOM_for_Purdue_Boilermakers_EMBARRASSED_at_Iowa_State.txt  (1,705 words)
-NEW     CBB/transcripts/2026-12-05/7idQb7g2U54_FieldOf68_Nebraska_SURVIVES_at_Creighton_Fred_Hoiberg_with_another_MASTERCLASS_c.txt  (1,786 words)
-NEW     CBB/transcripts/2026-12-05/s_VluAwKKfg_FieldOf68_Will_the_REAL_Louisville_please_stand_up_Pat_Kelsey_LOSES_IT_against_M.txt  (2,347 words)
-NEW     CBB/transcripts/2026-12-05/JOE1TkhtwQw_FieldOf68_Arizona_s_DEPTH_will_be_their_ONE_fatal_flaw_Wildcats_lose_steam_at_S.txt  (1,554 words)
-NEW     CBB/transcripts/2026-12-05/uujf6dOqU5w_FieldOf68_St_John_s_wins_a_THRILLER_Rick_Pitino_has_this_team_RIGHT_where_he_wan.txt  (2,094 words)
+UPCOMING CBSCollegeBB 5Qzo2Dy3SV8 Eye on College Basketball Podcast | 12/6/26  (not aired yet - scheduled for 12/06/26 9:00PM)
+UPCOMING FieldOf68 VA8vsLs_JsQ REACTION TO ALL OF SUNDAY'S ACTION! Butler-UNC, Kansas-Misso  (not aired yet - scheduled for 12/06/26 9:00PM)
+DEFER   FieldOf68 78DZahIJhMo EXCLUSIVE: Coleman Hawkins on Illinois' BIG win over UConn a  (YouTube rate limit - stopping transcript pulls this run)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-06/Gbm3-5fo82s_TCE_College_Basketball_Best_Bets_For_December_6th_Spread_Moneyline_Betting.txt  (1,152 words)
-NEW     CBB/transcripts/2026-12-06/-lUVvjE4JFc_TCE_College_Basketball_PICKS_ONLY_Sunday_December_6th_TCE_Trims.txt  (28,912 words)
-NEW     CBB/transcripts/2026-12-06/lqToVfzbcoo_TCE_College_Basketball_Picks_For_December_6th_NCAA_Basketball_Banter_Best.txt  (35,798 words)
+DEFER   TCE iwDCsAR0-r4 College Basketball Best Bets For December 5th - Spread & Mon  (YouTube rate limit hit earlier this run)
+DEFER   TCE 9PGm15zp2yg College Basketball Best Bets For December 4th - Spread & Mon  (YouTube rate limit hit earlier this run)
+DEFER   TCE mx0boeohyJU College Basketball PICKS ONLY - Saturday, December 5th | TCE  (YouTube rate limit hit earlier this run)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
-DEFER   SGPN DpEahRHQ0m8 Gonzaga vs UCLA Prediction, Picks & Best Bets | College Bask  (still rate-limited after a new IP - will retry next run)
+DEFER   SGPN DpEahRHQ0m8 Gonzaga vs UCLA Prediction, Picks & Best Bets | College Bask  (YouTube rate limit hit earlier this run)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
+DEFER   WagerTalk jpEYVcD_xgU College Basketball Picks Today: Monday Best Bets & Betting O  (YouTube rate limit hit earlier this run)
+DEFER   WagerTalk ldZqZgfKvRs College Basketball Picks Today: Monday Best Bets & Betting O  (YouTube rate limit hit earlier this run)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-06/gkwZCR6X754_PickDawgz_College_Basketball_Picks_for_Today_12_6_26_Sunday_Best_College_Basketb.txt  (2,943 words)
-NEW     CBB/transcripts/2026-12-06/8FdkHPUxDfU_PickDawgz_College_Basketball_Picks_Predictions_Today_12_6_26_Ron_s_Bank_Shot_Bre.txt  (1,798 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -41,5 +30,4 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
