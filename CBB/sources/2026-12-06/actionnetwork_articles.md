@@ -1,140 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-06 11:18 ET -->
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6
-![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
-[Action Network Staff](https://www.actionnetwork.com/article/author/action-network)
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 06, 2026, 10:08 AM EST
-Updated:
-Dec 06, 2026, 10:08 AM EST
-Credit:
-IMAGN IMAGES via Reuters Connect. Pictured: Buzz Williams (Maryland)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [Maryland](https://www.actionnetwork.com/ncaab/odds/maryland-terrapins) Terrapins take on the Ohio State Buckeyes in Columbus, Ohio. Tip-off is set for 12 p.m. ET on BTN.
-[Ohio State](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes) is favored by -7.5 points on the spread with a moneyline of -310. The total is set at 153.5 points.
-Here’s my **Maryland vs. Ohio State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 6, 2026.
-* * *
-## Maryland vs Ohio State Prediction
-**Pick:[ Maryland +7.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3297778195&context=playbook-slack-quickslip&sport=basketball)**
-My**Maryland vs Ohio State best bet** is on the Terps to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Maryland vs Ohio State Odds, Spread, Total
-[![Maryland Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mar.png)](https://www.actionnetwork.com/ncaab/odds/maryland-terrapins)
-Sunday, Dec 6
-12 p.m. ET
-BTN
-[![Ohio State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/osu.png)](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes)  
-| Maryland Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +7.5 -114  |  153.5 -115o / -105u  | +250  |  
-| Ohio State Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -7.5 -106  |  153.5 -115o / -105u  | -310  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Maryland vs Ohio State spread:** Maryland +7.5 (-114), Ohio State -7.5 (-106)
-  * **Maryland vs Ohio State over/under:** 153.5 (-115o / -105u)
-  * **Maryland vs Ohio State moneyline:** Maryland +250, Ohio State -310
-
-
-* * *
-## Maryland vs Ohio State Expert College Basketball Picks, Best Bet
-This Big Ten game pits two struggling teams up against one another.
-Actually, both of these squads had high preseason hopes.
-With Buzz Williams in his second season and Pharrel Payne back healthy, Maryland was expected to be a potential sleeper in the Big Ten. Instead, the Terps have struggled mightily in non-conference play, earning no quality wins while sitting under .500 overall.
-On the flip side, Ohio State had high hopes thanks to the return of John Mobley Jr. But the Buckeyes had been considered one of the more disappointing power-conference teams before beating [Nebraska](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers).
-When we look deeper at this game, it's much closer than this spread indicates. And that's exactly what [Evan Abrams](https://www.actionnetwork.com/article/author/evan-abrams)' system — "Dog in Bad ATS Conf Games" — at [Bet Labs Sports Insights](https://www.sportsinsights.com/get-bet-labs/) suggests.
-The play is on Maryland to cover the 7.5-point spread (the number at the time of writing), and it helps that this system owns a 5% return on investment (ROI) all-time, including a 54% hit rate.
-![NCAAB Icon](https://assets.actionnetwork.com/689493_NBA@3x.png)
-Evan Abrams – Dog in Bad ATS Conf Games
-the game is played during the Postseason or Regular season
-the team's ATS win % is between 0% and 30%
-the opposing team's ATS win % is between 0% and 30%
-the game is a Conference game
-the team is the Dog
-$1,651
-WON
-199-170-5
-RECORD
-54%
-WIN%
-[View System](https://www.actionnetwork.com/pro-systems/system/1521835)
-Here's the full theory behind this system:
-> In college basketball, when two struggling teams meet in conference play, the market often overvalues the favorite and overlooks the underdog’s familiarity and motivation.
-> Teams with poor records against the spread are typically undervalued due to public bias, especially when both sides have failed to cover consistently.
-> Conference games tighten the gap since teams know each other’s systems and tendencies, leading to closer outcomes than expected.
-> By backing the underdog in these matchups, this system capitalizes on inflated lines driven by perception rather than performance, as desperation and parity within the conference tend to create more competitive games than oddsmakers project.
-**Pick:[ Maryland +7.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3297778195&context=playbook-slack-quickslip&sport=basketball)**
-* * *
-### How To Watch Maryland vs Ohio State
-Location:
-Value City Arena in Columbus, OH
-Date:
-Sun, Dec 6
-Tipoff Time:
-12:00 PM EST
-TV/Streaming:
-BTN
-Maryland vs Ohio State is scheduled for 12:00 PM EST live from Value City Arena on Sunday. The game will be broadcast on BTN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmaryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)[](https://twitter.com/intent/tweet?text=Maryland%20vs%20Ohio%20State%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Sunday%2C%20Dec.%206&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmaryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmaryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
-About the Author
-Action Network is a team of seasoned sports betting experts specializing in a broad range of sports, from the NFL and NBA to less mainstream options like cricket and darts. Their staff includes well-known analysts like Sean Koerner and Stuckey, recognized for their accurate predictions and deep sports knowledge. The team is dedicated to delivering expert analysis and daily best bets, ensuring bettors are well-informed across all major sports.
-[Follow @ActionNetworkHQ on X](https://x.com/ActionNetworkHQ)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Maryland vs Ohio State Prediction
-Right Arrow
-Maryland vs Ohio State Odds, Spread, Total
-Right Arrow
-Maryland vs Ohio State Expert College Basketball Picks, Best Bet
-Right Arrow
-How To Watch Maryland vs Ohio State
-### Top Stories
-[![Butler vs UNC Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Butler-UNC-12_6.jpg)](https://www.actionnetwork.com/ncaab/butler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6)
-NCAAB
-[Butler vs UNC Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/butler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6)
-Sean Paul
-6 hours ago
-[![Kansas vs Missouri Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Kansas-Missouri-.jpg)](https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6)
-NCAAB
-[Kansas vs Missouri Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6)
-Sean Paul
-Dec 5, 2026 EST
-[![NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Volssss.png)](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
-NCAAB
-[NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
-Jonathan Jorcin
-4 hours ago
-[![Vanderbilt vs Cal Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Vandy-Cal.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6)
-NCAAB
-[Vanderbilt vs Cal Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6)
-Sean Paul
-3 hours ago
-[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
-NCAAB
-[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
-Kody Malstrom
-Dec 1, 2026 EST
-[![College Basketball Betting Power Ratings for Week 5](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
-NCAAB
-[College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
-Tanner McGrath
-Dec 1, 2026 EST
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fcc25237-4945-46c5-aa7b-e79714743ef4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=679746eb-511e-49b3-a32d-e7f2db6d9f7b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmaryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fcc25237-4945-46c5-aa7b-e79714743ef4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=679746eb-511e-49b3-a32d-e7f2db6d9f7b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmaryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=628d9a3c-ee1f-4c21-91bb-9bfe2dacdd2e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=679746eb-511e-49b3-a32d-e7f2db6d9f7b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmaryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7444&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=628d9a3c-ee1f-4c21-91bb-9bfe2dacdd2e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=679746eb-511e-49b3-a32d-e7f2db6d9f7b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmaryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7444&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
-
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-06 17:11 ET -->
 
 
 ---
@@ -196,7 +60,7 @@ I'm curious to see how Butler looks on the defensive end in this one. So far, th
 I'm less sold, though. If you look at their matchups with high-major teams, [Nebraska](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers) and Pitt shot better than 50% on their 2-pointers, which changes Butler's defensive outlook.
 ![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
 [Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
-Last 30d: 27-25-1 (-0.1u)
+Last 30d: 27-26-1 (-1.1u)
 Follow
 ![KU](https://static.sprtactn.co/teamlogos/ncaab/100/kan.png)
 ![MIZZ](https://static.sprtactn.co/teamlogos/ncaab/100/miz.png)
@@ -205,7 +69,7 @@ Today
 /
 5:00 PM on ESPN
 •
-2.1k bets
+6.7k bets
 MIZZ +6.5
 -116 (1u)
 Copy Bet
@@ -217,7 +81,7 @@ Today
 /
 3:00 PM on ESPN2
 •
-1.4k bets
+3.5k bets
 UNC -6.5
 -113 (1u)
 Copy Bet
@@ -273,26 +137,21 @@ Butler vs. UNC Pick, Betting Analysis
 Right Arrow
 How To Watch Butler vs UNC
 ### Top Stories
-[![Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Buzz-Wi.png)](https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-NCAAB
-[Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-Action Network Staff
-10 hours ago
 [![Kansas vs Missouri Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Kansas-Missouri-.jpg)](https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
 [Kansas vs Missouri Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6)
 Sean Paul
 Dec 5, 2026 EST
-[![NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Volssss.png)](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
+[![NC State vs Tennessee Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Volssss.png)](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
-[NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
+[NC State vs Tennessee Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
 Jonathan Jorcin
-4 hours ago
+10 hours ago
 [![Vanderbilt vs Cal Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Vandy-Cal.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
 [Vanderbilt vs Cal Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6)
 Sean Paul
-3 hours ago
+9 hours ago
 [![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
 [College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
@@ -303,9 +162,14 @@ NCAAB
 [College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
 Tanner McGrath
 Dec 1, 2026 EST
+[ PRO ![College Basketball Late Slate Picks, Betting Data, Parlay \(12/6\)](https://images.actionnetwork.com/blog/2026/12/rcoss.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-late-slate-picks-betting-data-parlay-12-6)
+NCAAB
+[College Basketball Late Slate Picks, Betting Data, Parlay (12/6)](https://www.actionnetwork.com/ncaab/college-basketball-late-slate-picks-betting-data-parlay-12-6)
+Alex Kolodziej
+4 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c73c48ec-989a-4f6d-8121-afa7acb5f815&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c3bfce03-6b26-4fe5-8796-c1f58fb34396&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fbutler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c73c48ec-989a-4f6d-8121-afa7acb5f815&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c3bfce03-6b26-4fe5-8796-c1f58fb34396&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fbutler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bba7e3ea-68fb-4945-a218-9edd5ac7c3a3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c3bfce03-6b26-4fe5-8796-c1f58fb34396&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fbutler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7459&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bba7e3ea-68fb-4945-a218-9edd5ac7c3a3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c3bfce03-6b26-4fe5-8796-c1f58fb34396&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fbutler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7459&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4574b64f-ea9a-4513-9c71-fa25f3f4eb20&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=60ec82a4-beef-4e44-9a67-994328a25113&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fbutler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4574b64f-ea9a-4513-9c71-fa25f3f4eb20&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=60ec82a4-beef-4e44-9a67-994328a25113&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fbutler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=10783f4d-923f-40b5-8a0f-ef153fc6666b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=60ec82a4-beef-4e44-9a67-994328a25113&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fbutler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7406&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=10783f4d-923f-40b5-8a0f-ef153fc6666b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=60ec82a4-beef-4e44-9a67-994328a25113&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fbutler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7406&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -410,26 +274,21 @@ Kansas vs. Missouri Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch Kansas vs Missouri
 ### Top Stories
-[![Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Buzz-Wi.png)](https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-NCAAB
-[Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-Action Network Staff
-10 hours ago
 [![Butler vs UNC Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Butler-UNC-12_6.jpg)](https://www.actionnetwork.com/ncaab/butler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
 [Butler vs UNC Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/butler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6)
 Sean Paul
-6 hours ago
-[![NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Volssss.png)](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
+TODAY / 5:00 AM EST
+[![NC State vs Tennessee Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Volssss.png)](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
-[NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
+[NC State vs Tennessee Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
 Jonathan Jorcin
-4 hours ago
+10 hours ago
 [![Vanderbilt vs Cal Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Vandy-Cal.jpg)](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
 [Vanderbilt vs Cal Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6)
 Sean Paul
-3 hours ago
+9 hours ago
 [![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
 [College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
@@ -440,9 +299,14 @@ NCAAB
 [College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
 Tanner McGrath
 Dec 1, 2026 EST
+[ PRO ![College Basketball Late Slate Picks, Betting Data, Parlay \(12/6\)](https://images.actionnetwork.com/blog/2026/12/rcoss.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-late-slate-picks-betting-data-parlay-12-6)
+NCAAB
+[College Basketball Late Slate Picks, Betting Data, Parlay (12/6)](https://www.actionnetwork.com/ncaab/college-basketball-late-slate-picks-betting-data-parlay-12-6)
+Alex Kolodziej
+4 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4d132d71-cf26-4e97-808b-ddf55610f36d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=80793596-3688-4d98-ac7f-4f9d03be70d9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4d132d71-cf26-4e97-808b-ddf55610f36d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=80793596-3688-4d98-ac7f-4f9d03be70d9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=63ce2b90-5c70-4938-a050-055390953eea&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=80793596-3688-4d98-ac7f-4f9d03be70d9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7486&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=63ce2b90-5c70-4938-a050-055390953eea&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=80793596-3688-4d98-ac7f-4f9d03be70d9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7486&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=19eebe97-45cb-4dac-8400-1c518ef2ad73&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=284e30cc-b57d-452f-a6bd-2d8c09748046&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=19eebe97-45cb-4dac-8400-1c518ef2ad73&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=284e30cc-b57d-452f-a6bd-2d8c09748046&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=fe438f56-b37a-410b-b4b0-ee50b663949b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=284e30cc-b57d-452f-a6bd-2d8c09748046&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7518&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=fe438f56-b37a-410b-b4b0-ee50b663949b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=284e30cc-b57d-452f-a6bd-2d8c09748046&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fkansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7518&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -451,26 +315,26 @@ Dec 1, 2026 EST
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6
+# NC State vs Tennessee Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Jonathan Jorcin](https://www.actionnetwork.com/article/author/jjorcin)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 06, 2026, 07:06 AM EST
+Dec 06, 2026, 11:54 AM EST
 Updated:
-Dec 06, 2026, 07:06 AM EST
+Dec 06, 2026, 11:54 AM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: DeWayne Brown II (Tennessee)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [NC State](https://www.actionnetwork.com/ncaab/odds/north-carolina-state-wolfpack) Wolfpack take on the [Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers) Volunteers in Nashville, TN. Tip-off is set for 7 p.m. ET on ESPN.
-Tennessee is favored by 4.5 points on the spread with a moneyline of -205. The total is set at 146.5 points.
+Tennessee is favored by 5.5 points on the spread with a moneyline of -215. The total is set at 146.5 points.
 Here’s my **NC State vs. Tennessee prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 6, 2026.
 * * *
 ## NC State vs Tennessee Prediction
 **Pick:[Under 146.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3297905696&context=playbook-slack-quickslip&sport=basketball) (Play to 144.5)**
 My**NC State vs Tennessee best bet** is on the under. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## NC State vs Tennessee Odds
+## NC State vs Tennessee Odds, Spread, Total
 [![NC State Logo](https://assets.actionnetwork.com/2272_ncst.png)](https://www.actionnetwork.com/ncaab/odds/north-carolina-state-wolfpack)
 Sunday, Dec 6
 7 p.m. ET
@@ -479,20 +343,20 @@ ESPN
 | NC State Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +4.5 -104  |  146.5 -110o / -110u  | +168  |  
+|  +5.5 -118  |  146.5 -110o / -110u  | +176  |  
 | Tennessee Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -4.5 -118  |  146.5 -110o / -110u  | -205  |  
+|  -5.5 -104  |  146.5 -110o / -110u  | -215  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **NC State vs Tennessee spread:** NC State +4.5 (-104), Tennessee -4.5 (-118)
+  * **NC State vs Tennessee spread:** NC State +5.5 (-118), Tennessee -5.5 (-104)
   * **NC State vs Tennessee over/under:** 146.5 (-110o / -110u)
-  * **NC State vs Tennessee moneyline:** NC State +168, Tennessee -205
+  * **NC State vs Tennessee moneyline:** NC State +176, Tennessee -215
 
 
 * * *
-## NC State vs Tennessee College Basketball Preview
+## NC State vs Tennessee Preview
 ![Header First Logo](https://assets.actionnetwork.com/2272_ncst.png)
 ### NC State Basketball
 NC State is 6-2, but the Wolfpack's losses are to eventual bubble teams, Seton Hall and [South Carolina](https://www.actionnetwork.com/ncaab/odds/south-carolina-gamecocks).
@@ -507,10 +371,10 @@ Senior Jalen Washington just scored 11 in his season debut, but Tennessee also h
 While the Vols have had a ton of defensive success, their offense has been wildly inconsistent. They struggle with turnovers, ranking 304th in offensive turnovers. This is something NC State will look to take advantage of.
 ![Header First Logo](https://assets.actionnetwork.com/2272_ncst.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)
-## NC State vs Tennessee Pick, Betting Analysis
+## NC State vs Tennessee Expert College Basketball Picks, Best Bet
 This is a hard read, as Tennessee is the better team without a doubt. And the Vols are the more talented squad. But their offense has consistently been untrustworthy.
 I can’t really get behind laying -4.5.
-However, NC State and Tennessee play a similar offensive style, and both sit out side the top 230 in adjusted tempo. I expect a game with limited possessions, especially down the stretch.
+However, NC State and Tennessee play a similar offensive style, and both sit outside the top 230 in adjusted tempo. I expect a game with limited possessions, especially down the stretch.
 The number 146.5 makes sense, considering both the Volunteers and Wolfpack have been in higher-scoring games.
 But I think the pace plays a factor, and I like this game to go under.
 **Pick:[Under 146.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3297905696&context=playbook-slack-quickslip&sport=basketball) (Play to 144.5)**
@@ -525,7 +389,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN
 NC State vs Tennessee is scheduled for 7:00 PM EST live from Bridgestone Arena on Sunday. The game will be broadcast on ESPN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)[](https://twitter.com/intent/tweet?text=NC%20State%20vs%20Tennessee%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Sunday%2C%20Dec.%206&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)[](https://twitter.com/intent/tweet?text=NC%20State%20vs%20Tennessee%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Sunday%2C%20Dec.%206&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Jonathan Jorcin • Verified Action Expert
@@ -534,28 +398,23 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 NC State vs Tennessee Prediction
 Right Arrow
-NC State vs Tennessee Odds
+NC State vs Tennessee Odds, Spread, Total
 Right Arrow
-NC State vs Tennessee College Basketball Preview
+NC State vs Tennessee Preview
 Right Arrow
 NC State Basketball
 Right Arrow
 Tennessee Basketball
 Right Arrow
-NC State vs Tennessee Pick, Betting Analysis
+NC State vs Tennessee Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch NC State vs Tennessee
 ### Top Stories
-[![Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Buzz-Wi.png)](https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-NCAAB
-[Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-Action Network Staff
-10 hours ago
 [![Butler vs UNC Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Butler-UNC-12_6.jpg)](https://www.actionnetwork.com/ncaab/butler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
 [Butler vs UNC Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/butler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6)
 Sean Paul
-6 hours ago
+TODAY / 5:00 AM EST
 [![Kansas vs Missouri Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Kansas-Missouri-.jpg)](https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
 [Kansas vs Missouri Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6)
@@ -565,7 +424,7 @@ Dec 5, 2026 EST
 NCAAB
 [Vanderbilt vs Cal Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/vanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6)
 Sean Paul
-3 hours ago
+9 hours ago
 [![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
 [College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
@@ -576,9 +435,14 @@ NCAAB
 [College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
 Tanner McGrath
 Dec 1, 2026 EST
+[ PRO ![College Basketball Late Slate Picks, Betting Data, Parlay \(12/6\)](https://images.actionnetwork.com/blog/2026/12/rcoss.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-late-slate-picks-betting-data-parlay-12-6)
+NCAAB
+[College Basketball Late Slate Picks, Betting Data, Parlay (12/6)](https://www.actionnetwork.com/ncaab/college-basketball-late-slate-picks-betting-data-parlay-12-6)
+Alex Kolodziej
+4 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b22eb267-5943-4893-b1a2-99933de56086&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=87d7a06f-bbfd-4f88-b8de-ae4bc31fc1dd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b22eb267-5943-4893-b1a2-99933de56086&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=87d7a06f-bbfd-4f88-b8de-ae4bc31fc1dd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=99a0857d-3903-413d-8cf2-49ea443070f1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=87d7a06f-bbfd-4f88-b8de-ae4bc31fc1dd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7497&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=99a0857d-3903-413d-8cf2-49ea443070f1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=87d7a06f-bbfd-4f88-b8de-ae4bc31fc1dd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7497&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8dff9397-8966-44ef-b23a-187ebef013e1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4b2710da-8130-4c1d-ac51-ab90db54020b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8dff9397-8966-44ef-b23a-187ebef013e1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4b2710da-8130-4c1d-ac51-ab90db54020b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=25146f08-4832-41a4-b696-641b67f3b47f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4b2710da-8130-4c1d-ac51-ab90db54020b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7490&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=25146f08-4832-41a4-b696-641b67f3b47f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4b2710da-8130-4c1d-ac51-ab90db54020b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7490&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -672,26 +536,21 @@ Vanderbilt vs Cal College Basketball Preview
 Right Arrow
 How To Watch Vanderbilt vs California
 ### Top Stories
-[![Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Buzz-Wi.png)](https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-NCAAB
-[Maryland vs Ohio State Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/maryland-terrapins-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-sunday-december-6)
-Action Network Staff
-10 hours ago
 [![Butler vs UNC Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Butler-UNC-12_6.jpg)](https://www.actionnetwork.com/ncaab/butler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
 [Butler vs UNC Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/butler-bulldogs-vs-unc-tar-heels-prediction-pick-odds-college-basketball-sunday-december-6)
 Sean Paul
-6 hours ago
+TODAY / 5:00 AM EST
 [![Kansas vs Missouri Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Kansas-Missouri-.jpg)](https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
 [Kansas vs Missouri Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/kansas-jayhawks-vs-missouri-tigers-prediction-pick-odds-college-basketball-sunday-december-6)
 Sean Paul
 Dec 5, 2026 EST
-[![NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Volssss.png)](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
+[![NC State vs Tennessee Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://images.actionnetwork.com/blog/2026/12/Volssss.png)](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
 NCAAB
-[NC State vs Tennessee Prediction, Pick, College Basketball Odds for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
+[NC State vs Tennessee Prediction, Odds, Start Time: Expert College Basketball Picks for Sunday, Dec. 6](https://www.actionnetwork.com/ncaab/nc-state-wolfpack-vs-tennessee-volunteers-prediction-pick-odds-college-basketball-sunday-december-6)
 Jonathan Jorcin
-4 hours ago
+10 hours ago
 [![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
 [College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
@@ -702,7 +561,12 @@ NCAAB
 [College Basketball Betting Power Ratings for Week 5](https://www.actionnetwork.com/ncaab/ncaab-betting-power-ratings)
 Tanner McGrath
 Dec 1, 2026 EST
+[ PRO ![College Basketball Late Slate Picks, Betting Data, Parlay \(12/6\)](https://images.actionnetwork.com/blog/2026/12/rcoss.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-late-slate-picks-betting-data-parlay-12-6)
+NCAAB
+[College Basketball Late Slate Picks, Betting Data, Parlay (12/6)](https://www.actionnetwork.com/ncaab/college-basketball-late-slate-picks-betting-data-parlay-12-6)
+Alex Kolodziej
+4 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9021abd0-99ec-43d8-927b-98110a72fbd6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ff51daf7-3a8f-4c0c-91c9-9b1f62ddc4e5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9021abd0-99ec-43d8-927b-98110a72fbd6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ff51daf7-3a8f-4c0c-91c9-9b1f62ddc4e5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d98bf8e9-3f51-4378-93a3-ca88c1ddbed0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ff51daf7-3a8f-4c0c-91c9-9b1f62ddc4e5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7513&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d98bf8e9-3f51-4378-93a3-ca88c1ddbed0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ff51daf7-3a8f-4c0c-91c9-9b1f62ddc4e5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7513&tw_iframe_status=0&tw_pid_src=2&tw_session_count=176&tw_session_id=1796572973230-669109571&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=564491c4-fdc4-4e06-906e-18829d99f23a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=334b426f-591d-49fa-b85d-ab10e3548a4a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=564491c4-fdc4-4e06-906e-18829d99f23a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=334b426f-591d-49fa-b85d-ab10e3548a4a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=eab65323-a660-4678-8c48-e255a4f4d67f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=334b426f-591d-49fa-b85d-ab10e3548a4a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7482&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=eab65323-a660-4678-8c48-e255a4f4d67f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=334b426f-591d-49fa-b85d-ab10e3548a4a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fvanderbilt-commodores-vs-cal-golden-bears-prediction-pick-odds-college-basketball-sunday-december-6&tw_engaged_ms=7482&tw_iframe_status=0&tw_pid_src=2&tw_session_count=177&tw_session_id=1796590980511-943344608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

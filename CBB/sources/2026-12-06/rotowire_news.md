@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-06 11:18 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-06 17:11 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,104 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Keanu Dawes](https://www.rotowire.com/cbasketball/player/keanu-dawes-22438)
+Back to bench
+**F** Kansas
+December 6, 2026
+Dawes will come off the bench during Sunday's matchup against Missouri, per [Michael Swain of 247Sports.com](https://x.com/MSwain247/status/2129693043863203949?a=3q215vl3Fkc4ibsMnvg&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Tyran Stokes](https://www.rotowire.com/cbasketball/player/tyran-stokes-28068)
+Starting Sunday
+**G** Kansas
+December 6, 2026
+Stokes (lower body) is in the starting lineup for Sunday's matchup against Missouri, per [Michael Swain of 247Sports.com](https://x.com/MSwain247/status/2129693043863203949?a=3q215vl3Fkc4ibsMnvg&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Texas A&M](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-A&M.png?v=16)
+[PJ Haggerty](https://www.rotowire.com/cbasketball/player/pj-haggerty-20436)
+Out vs. APB
+**G** Texas A&M
+Undisclosed
+December 6, 2026
+Haggerty (undisclosed) is out for Sunday's matchup against Arkansas Pine Bluff, per [Luke Evangelist of TexAgs](https://x.com/lukeevangelist_/status/2129680406848934323?a=xZucn7e-3R1t7TaCCt0&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![South Carolina](https://assets.rotowire.com/images/teamlogo/cbasketball/South-Carolina.png?v=16)
+[Jakub Necas](https://www.rotowire.com/cbasketball/player/jakub-necas-22714)
+Gets 12 points in win
+**F** South Carolina
+December 6, 2026
+Necas logged 12 points (3-6 FG, 0-3 3Pt, 6-6 FT), three rebounds, three assists and one steal over 28 minutes during Sunday's 64-57 win over UT Martin.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![South Carolina](https://assets.rotowire.com/images/teamlogo/cbasketball/South-Carolina.png?v=16)
+[Marcus Johnson](https://www.rotowire.com/cbasketball/player/marcus-johnson-28278)
+Goes for team-high 16 points
+**G** South Carolina
+December 6, 2026
+Johnson logged 16 points (6-13 FG, 2-3 3Pt, 2-3 FT), four rebounds and one steal across 29 minutes during Sunday's 64-57 victory over UT Martin.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
+[Rueben Chinyelu](https://www.rotowire.com/cbasketball/player/rueben-chinyelu-22388)
+Gets third straight dub-dub
+**F** Florida
+December 6, 2026
+Chinyelu recorded 14 points (7-7 FG), 13 rebounds and two assists over 26 minutes during Sunday's 87-47 victory over Vermont.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
+[Alex Lloyd](https://www.rotowire.com/cbasketball/player/alex-lloyd-26010)
+Provides 14 points
+**G** Florida
+December 6, 2026
+Lloyd ended with a season-high 14 points (5-9 FG, 1-3 3Pt, 3-3 FT), two rebounds, two assists, one block and one steal across 23 minutes during Sunday's 87-47 victory over Vermont.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
+[Urban Klavzar](https://www.rotowire.com/cbasketball/player/urban-klavzar-23644)
+Starts again, scores 20
+**G** Florida
+December 6, 2026
+Klavzar totaled 20 points (7-12 FG, 6-11 3Pt), three rebounds, one assist and one steal in 28 minutes during Sunday's 87-47 win over Vermont.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Maryland](https://assets.rotowire.com/images/teamlogo/cbasketball/Maryland.png?v=16)
+[Tomislav Buljan](https://www.rotowire.com/cbasketball/player/tomislav-buljan-26002)
+Not in starting lineup
+**F** Maryland
+December 6, 2026
+Buljan is not part of [the Terrapins' starting lineup](https://x.com/TerrapinHoops/status/2129619236892868859) for their upcoming game Sunday with Ohio State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Maryland](https://assets.rotowire.com/images/teamlogo/cbasketball/Maryland.png?v=16)
+[D.J. Wagner](https://www.rotowire.com/cbasketball/player/dj-wagner-22191)
+Not part of starting lineup
+**G** Maryland
+December 6, 2026
+Wagner is not part of [the Terrapins' starting lineup](https://x.com/TerrapinHoops/status/2129619236892868859) for their upcoming game Sunday with Ohio State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Belmont](https://assets.rotowire.com/images/teamlogo/cbasketball/Belmont.png?v=16)
+[Jack Smiley](https://www.rotowire.com/cbasketball/player/jack-smiley-26430)
+DNP vs. MTSU
+**G** Belmont
+Foot
+December 6, 2026
+Smiley (foot) did not play during Belmont's latest game Saturday against Middle Tennessee State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Michigan State](https://assets.rotowire.com/images/teamlogo/cbasketball/Michigan-State.png?v=16)
+[Jeremy Fears](https://www.rotowire.com/cbasketball/player/jeremy-fears-22205)
+Rare triple-double against Drake
+**G** Michigan State
+December 6, 2026
+Fears posted 19 points (5-10 FG, 1-1 3Pt, 8-10 FT), 12 assists, 10 rebounds and two steals across 32 minutes during Saturday's 77-67 win over Drake.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Gonzaga](https://assets.rotowire.com/images/teamlogo/cbasketball/Gonzaga.png?v=16)
 [Braden Huff](https://www.rotowire.com/cbasketball/player/braden-huff-20591)
 Scores 13, grabs seven boards
@@ -108,103 +206,6 @@ Harwell (undisclosed) is available to face UCLA on Saturday night, per [Theo Law
 **G** Baylor
 December 5, 2026
 Mingo contributed 18 points (6-13 FG, 3-7 3Pt, 3-6 FT), six rebounds, nine assists and two steals across 35 minutes during Saturday's 90-76 win over Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado State](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado-State.png?v=16)
-[Jaden Ghoreishi](https://www.rotowire.com/cbasketball/player/jaden-ghoreishi-28726)
-Out indefinitely for CSU
-**F** Colorado State
-Undisclosed
-December 5, 2026
-Ghoreishi (undisclosed) is out indefinitely for the Rams, per [Kevin Lytle of the Fort Collins Coloradoan](https://x.com/Kevin_Lytle/status/2129406087766147078).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Boise State](https://assets.rotowire.com/images/teamlogo/cbasketball/Boise-State.png?v=16)
-[Spencer Ahrens](https://www.rotowire.com/cbasketball/player/spencer-ahrens-26440)
-Scores 15 in loss
-**F** Boise State
-December 5, 2026
-Ahrens provided 15 points (5-13 FG, 1-5 3Pt, 4-5 FT) and six rebounds over 30 minutes before fouling out of Saturday's 93-75 loss to Wichita State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Boston College](https://assets.rotowire.com/images/teamlogo/cbasketball/Boston-College.png?v=16)
-[Brandon Benjamin](https://www.rotowire.com/cbasketball/player/brandon-benjamin-27981)
-Explodes for 25 points Saturday
-**F** Boston College
-December 5, 2026
-Benjamin notched 25 points (10-10 FG, 5-9 FT), six rebounds, two blocks and one steal in 26 minutes during Saturday's 75-59 victory over UMass Lowell.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SMU](https://assets.rotowire.com/images/teamlogo/cbasketball/SMU.png?v=16)
-[Oziyah Sellers](https://www.rotowire.com/cbasketball/player/oziyah-sellers-20560)
-Leads SMU in scoring
-**G** SMU
-December 5, 2026
-Sellers racked up 17 points (7-11 FG, 3-4 3Pt, 0-1 FT), seven rebounds, one assist and one steal over 35 minutes during Saturday's 61-57 win over DePaul.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SMU](https://assets.rotowire.com/images/teamlogo/cbasketball/SMU.png?v=16)
-[Jaden Toombs](https://www.rotowire.com/cbasketball/player/jaden-toombs-26294)
-Strong stat line in win
-**F** SMU
-December 5, 2026
-Toombs ended with 16 points (8-13 FG), six rebounds, two assists, three blocks and one steal in 24 minutes during Saturday's 61-57 win over DePaul.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Miami](https://assets.rotowire.com/images/teamlogo/cbasketball/Miami.png?v=16)
-[Shelton Henderson](https://www.rotowire.com/cbasketball/player/shelton-henderson-26282)
-Scores team-high 19 points
-**F** Miami
-December 5, 2026
-Henderson notched 19 points (8-9 FG, 1-1 3Pt, 2-2 FT), four rebounds and four assists across 25 minutes during Saturday's 102-61 victory over Stetson.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Virginia Tech](https://assets.rotowire.com/images/teamlogo/cbasketball/Virginia-Tech.png?v=16)
-[Butta Johnson](https://www.rotowire.com/cbasketball/player/butta-johnson-21563)
-Scores 18 points off bench in loss
-**G** Virginia Tech
-December 5, 2026
-Johnson amassed 18 points (7-13 FG, 3-7 3Pt, 1-1 FT), three rebounds, one assist and one block over 26 minutes during Saturday's 64-59 loss to West Virginia.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Pittsburgh](https://assets.rotowire.com/images/teamlogo/cbasketball/Pittsburgh.png?v=16)
-[Naithan George](https://www.rotowire.com/cbasketball/player/naithan-george-23006)
-Scores 15, hands out nine assists
-**G** Pittsburgh
-December 5, 2026
-George finished Saturday's 70-50 victory over Tarleton St. with 15 points (6-11 FG, 2-6 3Pt, 1-2 FT), four rebounds, nine assists and two steals over 39 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Pittsburgh](https://assets.rotowire.com/images/teamlogo/cbasketball/Pittsburgh.png?v=16)
-[Baye Ndongo](https://www.rotowire.com/cbasketball/player/baye-ndongo-22525)
-Records dominant double-double
-**F** Pittsburgh
-December 5, 2026
-Ndongo ended with 16 points (8-11 FG, 0-2 3Pt, 0-3 FT), 10 rebounds and three blocks across 29 minutes during Saturday's 70-50 win over Tarleton State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Notre Dame](https://assets.rotowire.com/images/teamlogo/cbasketball/Notre-Dame.png?v=16)
-[Jonathan Sanderson](https://www.rotowire.com/cbasketball/player/jonathan-sanderson-28257)
-Solid numbers off bench Saturday
-**G** Notre Dame
-December 5, 2026
-Sanderson closed with 14 points (5-9 FG, 4-8 3Pt), one rebound and one assist over 17 minutes during Saturday's 76-73 loss to TCU.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Notre Dame](https://assets.rotowire.com/images/teamlogo/cbasketball/Notre-Dame.png?v=16)
-[Brady Koehler](https://www.rotowire.com/cbasketball/player/brady-koehler-26108)
-Fills stat sheet Saturday
-**F** Notre Dame
-December 5, 2026
-Koehler produced 15 points (5-10 FG, 2-4 3Pt, 3-3 FT), six rebounds, four assists, three blocks and one steal in 32 minutes during Saturday's 76-73 loss to TCU.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisville](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisville.png?v=16)
-[Karter Knox](https://www.rotowire.com/cbasketball/player/karter-knox-23641)
-Scores 15 points in double-digit loss
-**G** Louisville
-December 5, 2026
-Knox ended Saturday's 91-74 loss to Michigan with 15 points (5-12 FG, 2-6 3Pt, 3-4 FT), seven rebounds, one assist, one block and one steal in 33 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

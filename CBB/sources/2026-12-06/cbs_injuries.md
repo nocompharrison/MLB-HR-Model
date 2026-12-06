@@ -1,4 +1,4 @@
-<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-06 11:18 ET -->
+<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-06 17:11 ET -->
 
 Title: COLLEGEBASKETBALL Injury Report and Status 2026-27
 
@@ -147,10 +147,11 @@ NFL Teams
     *   [Standings](https://www.cbssports.com/college-football/standings/)
     *   [Expert Picks](https://www.cbssports.com/college-football/picks/experts/)
     *   [Odds](https://www.cbssports.com/college-football/odds/)
-    *   [Bowl Projections](https://www.cbssports.com/college-football/bowls/predictions/)
     *   [Playoff Bracket](https://www.cbssports.com/college-football/playoff/bracket/)
-    *   [Teams](https://www.cbssports.com/collegefootball/teams/)
+    *   [Bowl Projections](https://www.cbssports.com/college-football/bowls/predictions/)
+    *   [Bowl Schedule](https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/)
 
+    *   [Teams](https://www.cbssports.com/collegefootball/teams/)
     *   [Stats](https://www.cbssports.com/college-football/stats/)
     *   [Watch CFB Live](https://www.cbssports.com/watch/college-football?ftag=CBS-04-10ada2f)
     *   [Transfer Portal](https://247sports.com/season/2026-football/transferportal/)
@@ -664,9 +665,9 @@ Shows & Podcasts
     *   [![Image 203: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
     *   [![Image 204: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
-[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=298860)
+[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=130801)
 
-[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=298860&login=confirmed)
+[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=130801&login=confirmed)
 
 Fantasy & Games
 
@@ -714,5 +715,5 @@ The content on this site is for entertainment purposes only and CBS Sports makes
 
 Images by Getty Images and Imagn
 
-Your Privacy Choices![Image 208](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)![Image 209](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=74dd77fb-8061-4d04-82ac-be3aa2e66955&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=469c8b7a-91d7-4307-beaf-3cc6074a69ab&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796573753887-695769737&tw_session_start=1&twpid=tw.1796573753886.427137236701668388&txn_id=o0cq4&type=javascript&version=2.4.12)![Image 210](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=74dd77fb-8061-4d04-82ac-be3aa2e66955&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=469c8b7a-91d7-4307-beaf-3cc6074a69ab&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796573753887-695769737&tw_session_start=1&twpid=tw.1796573753886.427137236701668388&txn_id=o0cq4&type=javascript&version=2.4.12)
+Your Privacy Choices![Image 208](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)![Image 209](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=76903dde-1131-43e1-ac17-7cf51e7ea5c6&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1d9284b4-1ae6-4cf4-b663-0fa5285e8aa6&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796594992529-440491520&tw_session_start=1&twpid=tw.1796594992528.388272490914394759&txn_id=o0cq4&type=javascript&version=2.4.12)![Image 210](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=76903dde-1131-43e1-ac17-7cf51e7ea5c6&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1d9284b4-1ae6-4cf4-b663-0fa5285e8aa6&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=2&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796594992529-440491520&tw_session_start=1&twpid=tw.1796594992528.388272490914394759&txn_id=o0cq4&type=javascript&version=2.4.12)
 
