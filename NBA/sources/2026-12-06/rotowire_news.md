@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-06 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-06 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,34 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Jared McCain](https://www.rotowire.com/basketball/player/jared-mccain-6266)[Starting versus Lakers](https://www.rotowire.com/basketball/headlines/jared-mccain-news-starting-versus-lakers-542556)
+**G** Oklahoma City Thunder
+December 6, 2026
+McCain will start in Sunday's game versus the Lakers, [Clemente Almanza of USA Today](https://x.com/CAlmanza1007/status/2129720754199736754?a=o-IYo1Z7fHdLfjAMXgQ&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Bennett Stirtz](https://www.rotowire.com/basketball/player/bennett-stirtz-6982)[Reverting to bench role Sunday](https://www.rotowire.com/basketball/headlines/bennett-stirtz-news-reverting-to-bench-role-sunday-542555)
+**G** Oklahoma City Thunder
+December 6, 2026
+Stirtz is not listed in the starting lineup for Sunday's game against the Lakers, [Clemente Almanza of USA Today](https://x.com/CAlmanza1007/status/2129720754199736754?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Alex Caruso](https://www.rotowire.com/basketball/player/alex-caruso-3952)[Starting vs. Lakers Sunday](https://www.rotowire.com/basketball/headlines/alex-caruso-news-starting-vs-lakers-sunday-542554)
+**F** Oklahoma City Thunder
+December 6, 2026
+Caruso is listed in the starting lineup for Sunday's game against the Lakers, [Clemente Almanza of USA Today](https://x.com/CAlmanza1007/status/2129720754199736754?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Kenrich Williams](https://www.rotowire.com/basketball/player/kenrich-williams-4462)[Coming off bench Sunday](https://www.rotowire.com/basketball/headlines/kenrich-williams-news-coming-off-bench-sunday-542553)
+**F** Oklahoma City Thunder
+December 6, 2026
+Williams is not listed in the starting lineup for Sunday's game against the Lakers, [Clemente Almanza of USA Today](https://x.com/CAlmanza1007/status/2129720754199736754?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
 [Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711)[Drops 31 points again Sunday](https://www.rotowire.com/basketball/headlines/devin-booker-news-drops-31-points-again-sunday-542552)
 **G** Phoenix Suns
@@ -167,37 +195,6 @@ Jakucionis (ankle) is [available](https://ak-static.cms.nba.com/referee/injury/I
 Ankle
 December 6, 2026
 Larsson (ankle) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_45PM.pdf) for Monday's game against the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)[Iffy for Monday](https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-iffy-for-monday-542531)
-**F** Miami Heat
-Toe
-December 6, 2026
-Antetokounmpo (toe) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_45PM.pdf) for Monday's game against the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Egor Demin](https://www.rotowire.com/basketball/player/egor-demin-6559)[Probable for Monday](https://www.rotowire.com/basketball/headlines/egor-demin-injury-probable-for-monday-542530)
-**G** Brooklyn Nets
-Back
-December 6, 2026
-Demin (back) is listed as [probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_30PM.pdf) for Monday's game against the Bulls.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Moritz Wagner](https://www.rotowire.com/basketball/player/moritz-wagner-4389)[Remains out Monday](https://www.rotowire.com/basketball/headlines/moritz-wagner-injury-remains-out-monday-542529)
-**C** Brooklyn Nets
-Knee
-December 6, 2026
-Wagner (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_30PM.pdf) for Monday's game against the Bulls.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Marcus Smart](https://www.rotowire.com/basketball/player/marcus-smart-3575)[Not starting Sunday](https://www.rotowire.com/basketball/headlines/marcus-smart-news-not-starting-sunday-542528)
-**G** Houston Rockets
-December 6, 2026
-Smart won't start Sunday's game against the Suns, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2129667802202075591?a=rM1ZE55c7gU8k1BZ5DA&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

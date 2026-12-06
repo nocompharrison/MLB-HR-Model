@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-06 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-06 18:49 ET -->
 
 # NBA DFS Picks Today
 December 6, 2026
@@ -23,6 +23,24 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, December 6 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (14) All NBA news Cleveland Cavaliers (ORL @ CLE) Denver Nuggets (SAC @ DEN) Houston Rockets (PHX @ HOU) Los Angeles Clippers (LAC @ MIN) Los Angeles Lakers (LAL @ OKC) Milwaukee Bucks (MIL @ UTA) Minnesota Timberwolves (LAC @ MIN) New York Knicks (WSH @ NYK) Oklahoma City Thunder (LAL @ OKC) Orlando Magic (ORL @ CLE) Phoenix Suns (PHX @ HOU) Sacramento Kings (SAC @ DEN) Utah Jazz (MIL @ UTA) Washington Wizards (WSH @ NYK)
+Oklahoma City ThunderLAL @ OKC - 7:00 PM ET
+**[Bennett Stirtz](https://www.rotowire.com/basketball/player/bennett-stirtz-6982)** _G_ 6:43 PM ET
+#### Reverting to bench role Sunday
+Stirtz is not listed in the starting lineup for Sunday's game against the Lakers, Clemente Almanza of USA Today reports.
+Analysis
+Stirtz will head to the bench after struggling in his four consecutive starts prior to Sunday's home tilt. Across that four-game stretch, he averaged 6.8 points, 1.5 rebounds, 1.5 assists, 1.3 steals and 1.5 three-pointers on 34.6/33.3/75.0 shooting splits in 21.9 minutes.
+Oklahoma City ThunderLAL @ OKC - 7:00 PM ET
+**[Alex Caruso](https://www.rotowire.com/basketball/player/alex-caruso-3952)** _F_ _Top_ 6:40 PM ET
+#### Starting vs. Lakers Sunday
+Caruso is listed in the starting lineup for Sunday's game against the Lakers, Clemente Almanza of USA Today reports.
+Analysis
+Caruso will earn his second start of the 2026-27 campaign Sunday. During his first start against Portland on Nov. 11, he posted 14 points, seven rebounds, two assists and three steals in 29 minutes.
+Oklahoma City ThunderLAL @ OKC - 7:00 PM ET
+**[Kenrich Williams](https://www.rotowire.com/basketball/player/kenrich-williams-4462)** _F_ 6:38 PM ET
+#### Coming off bench Sunday
+Williams is not listed in the starting lineup for Sunday's game against the Lakers, Clemente Almanza of USA Today reports.
+Analysis
+Williams got the start during Wednesday's loss to Brooklyn, but he'll slide back to the second unit with Alex Caruso joining Oklahoma City's first five on the court.
 Phoenix SunsPHX @ HOU - 3:30 PM ET
 **[Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711)** _G_ _Top_ 6:02 PM ET
 #### Drops 31 points again Sunday
@@ -35,25 +53,7 @@ Houston RocketsPHX @ HOU - 3:30 PM ET
 Sengun supplied 35 points (15-25 FG, 1-5 3Pt, 4-4 FT), 13 rebounds, eight assists and one steal across 37 minutes in Sunday's 121-110 win over the Suns.
 Analysis
 Sengun delivered a career-high 23 first-half points en route to a game-best scoring total. The star big man also tied for the game high in assists and led all players in rebounds, securing his second straight double-double with eight assists. He's dished out at least eight dimes in five of his last seven appearances, racking up two double-doubles and two triple-doubles during that span.
-New York KnicksWSH @ NYK - 6:00 PM ET
-**[James Wiseman](https://www.rotowire.com/basketball/player/james-wiseman-5100)** _C_ 5:45 PM ET
-#### Sliding to second unit
-Wiseman won't start Sunday's game against the Wizards.
-Analysis
-With Karl-Anthony Towns (Achilles) back in the lineup, Wiseman will come off the bench. The 25-year-old center could drop out of the rotation entirely with Andre Drummond (concussion) returning from a four-game absence.
-New York KnicksWSH @ NYK - 6:00 PM ET
-**[Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)** _F_ 5:41 PM ET
-#### Starting versus Wizards
-Diawara will start in Sunday's game against Washington, James L. Edwards III of The Athletic reports.
-Analysis
-With OG Anunoby (hamstring) ruled out, Diawara will make his first start of the 2026-27 campaign. The 2025 No. 51 overall pick started seven games in 2025-26, averaging 6.6 points, 2.9 rebounds and 1.7 assists over 17.9 minutes per outing in those appearances.
-Minnesota TimberwolvesLAC @ MIN - 7:00 PM ET
-**[Jaden McDaniels](https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221)** _F_ OUT _Top_ 5:25 PM ET
-#### Won't play Sunday
-McDaniels (illness) has been ruled out for Sunday's game against the Clippers.
-Analysis
-McDaniels will miss his first game of the season after being a late addition to the injury report due to an illness. His next chance to play will come Thursday at Sacramento. With the 26-year-old forward sidelined, Trey Lyles, Cody Williams and Terrence Shannon could all see increased playing time.
-Show 5 more (12 remaining)
+Show 5 more (15 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -99,9 +99,9 @@ KnicksConfirmedHome
 | SF  | Mikal Bridges  | $5,200  | 24.9  |  
 | SG  | Josh Hart  | $6,300  | 29.1  |  
 **LAC @ MIN**
-O/U 217.57:00 PM ET
-ClippersExpectedAway
-_Implied_**105.5** _Spread_**+6.5**  
+O/U 219.57:00 PM ET
+ClippersConfirmedAway
+_Implied_**107.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Brook Lopez  | $5,700  | 24.2  |  
@@ -109,19 +109,19 @@ _Implied_**105.5** _Spread_**+6.5**
 | PG  | Darius Garland  | $7,900  | 31.9  |  
 | SF  | Derrick Jones  | $4,600  | 20.4  |  
 | SG  | Brandon Ingram  | $6,300  | 28.7  |  
-TimberwolvesExpectedHome
-_Implied_**112.0** _Spread_**-6.5**  
+TimberwolvesConfirmedHome
+_Implied_**112.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Rudy Gobert  | $6,200  | 28.7  |  
-| PF  | Jonathan Kuminga  | $6,800  | 35.7  |  
-| PG  | Bones Hyland  | $5,300  | 33.7  |  
-| SF  | Terrence Shannon  | $6,000  | 31.0  |  
-| SG  | Ayo Dosunmu  | $8,100  | 36.6  |  
+| PF  | Trey Lyles  | $4,000  | 21.8  |  
+| PG  | Ayo Dosunmu  | $8,100  | 36.6  |  
+| SF  | Jonathan Kuminga  | $6,800  | 35.7  |  
+| SG  | Terrence Shannon  | $6,000  | 31.0  |  
 **LAL @ OKC**
-O/U 223.57:00 PM ET
-LakersExpectedAway
-_Implied_**111.0** _Spread_**+1.5**  
+O/U 224.57:00 PM ET
+LakersConfirmedAway
+_Implied_**111.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Walker Kessler  | $7,200  | 36.8  |  
@@ -129,15 +129,15 @@ _Implied_**111.0** _Spread_**+1.5**
 | PG  | Luka Doncic  | $11,600  | 57.7  |  
 | SF  | Matisse Thybulle  | $3,900  | 17.0  |  
 | SG  | Austin Reaves  | $7,500  | 36.7  |  
-ThunderExpectedHome
-_Implied_**112.5** _Spread_**-1.5**  
+ThunderConfirmedHome
+_Implied_**113.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Isaiah Hartenstein  | $6,400  | 32.9  |  
-| PF  | Kenrich Williams  | $4,300  | 18.1  |  
+| PF  | Alex Caruso  | $5,000  | 21.8  |  
 | PG  | Shai Gilgeous-Alexander  | $10,300  | 49.1  |  
 | SF  | Ajay Mitchell  | $6,100  | 32.9  |  
-| SG  | Bennett Stirtz  | $4,000  | 13.6  |  
+| SG  | Jared McCain  | $5,500  | 22.1  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
 Explore the top value play options by salary tier, plus use the data to build value stacks. Don't forget to take what you learn here to our [DraftKings NBA Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php) and put your top plays to the test. Data is powered by the RotoWire [NBA daily projections](https://www.rotowire.com/basketball/projections.php?type=today). 
