@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-06 09:33 ET -->
+<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-06 11:48 ET -->
 
 # Fantasy Football News
 ##  Latest Player Updates 
@@ -7,6 +7,90 @@
 All News Breaking News Rumors NFL Draft Game Recaps Injuries Transactions
 Teams Arizona Cardinals Atlanta Falcons Baltimore Ravens Buffalo Bills Carolina Panthers Chicago Bears Cincinnati Bengals Cleveland Browns Dallas Cowboys Denver Broncos Detroit Lions Green Bay Packers Houston Texans Indianapolis Colts Jacksonville Jaguars Kansas City Chiefs Las Vegas Raiders Los Angeles Chargers Los Angeles Rams Miami Dolphins Minnesota Vikings New England Patriots New Orleans Saints New York Giants New York Jets Philadelphia Eagles Pittsburgh Steelers San Francisco 49ers Seattle Seahawks Tampa Bay Buccaneers Tennessee Titans Washington Commanders
 Positions Quarterbacks Running Backs Wide Receivers Tight Ends Kickers Defensive Linemen Linebackers Defensive Backs
+[![Malik Nabers](https://images.fantasypros.com/images/players/nfl/25409/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/malik-nabers.php)
+WR - NYG
+[» Rankings](https://www.fantasypros.com/nfl/players/malik-nabers.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/malik-nabers.php)  
+[» More News](https://www.fantasypros.com/nfl/news/malik-nabers.php)
+[Malik Nabers (heel) officially active for Week 13 ](https://www.fantasypros.com/nfl/news/624690/malik-nabers-heel-officially-active-week-13.php)  
+
+Sun, Dec 6th 11:40am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Giants WR Malik Nabers (heel) is officially active for a Week 13 matchup with the 49ers.
+**_Fantasy Impact:_** Nabers was unable to practice this week but will suit up for the Giants in a matchup with the 49ers. J.J. McCarthy will have his top pass-catching option against a tough 49ers' defense in a matchup with potential playoff seeding implications. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tee Higgins](https://images.fantasypros.com/images/players/nfl/19211/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tee-higgins.php)
+WR - CIN
+[» Rankings](https://www.fantasypros.com/nfl/players/tee-higgins.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tee-higgins.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tee-higgins.php)
+[Tee Higgins (hamstring) officially inactive for Week 13 ](https://www.fantasypros.com/nfl/news/624689/tee-higgins-hamstring-officially-inactive-week-13.php)  
+
+Sun, Dec 6th 11:36am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Bengals WR Tee Higgins (hamstring) is officially inactive for a Week 13 matchup with the Browns.
+**_Fantasy Impact:_** Higgins was expected to play per earlier reports, but apparently was not cleared after pregame warmups. His absence should open up additional targets for Andrei Iosivas in a divisional matchup with the Browns.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Denzel Boston](https://images.fantasypros.com/images/players/nfl/27339/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/denzel-boston.php)
+WR - CLE
+[» Rankings](https://www.fantasypros.com/nfl/players/denzel-boston.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/denzel-boston.php)  
+[» More News](https://www.fantasypros.com/nfl/news/denzel-boston.php)
+[Denzel Boston (quad) officially active for Week 13 ](https://www.fantasypros.com/nfl/news/624688/denzel-boston-quad-officially-active-week-13.php)  
+
+Sun, Dec 6th 11:34am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Browns WR Denzel Boston (quad) is officially active for a Week 13 matchup with the Bengals.
+**_Fantasy Impact:_** Boston was listed questionable to play, but will suit up after missing just one game with a quad injury. He will provide new starting QB Shedeur Sanders with another weapon against the division rival Bengals. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Carnell Tate](https://images.fantasypros.com/images/players/nfl/26009/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/carnell-tate.php)
+WR - TEN
+[» Rankings](https://www.fantasypros.com/nfl/players/carnell-tate.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/carnell-tate.php)  
+[» More News](https://www.fantasypros.com/nfl/news/carnell-tate.php)
+[Carnell Tate (shoulder/neck) officially active for Week 13 ](https://www.fantasypros.com/nfl/news/624687/carnell-tate-shoulderneck-officially-active-week-13.php)  
+
+Sun, Dec 6th 11:32am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Titans WR Carnell Tate (shoulder/neck) is officially active for a Week 13 matchup with Washington. 
+**_Fantasy Impact:_** Tate was listed as questionable to play, but was able to log a full practice Friday. Tate should enter the game with no limitations as the top pass catcher for Cam Ward and the Titans. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Mike Evans](https://images.fantasypros.com/images/players/nfl/12119/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/mike-evans.php)
+WR - SF
+[» Rankings](https://www.fantasypros.com/nfl/players/mike-evans.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/mike-evans.php)  
+[» More News](https://www.fantasypros.com/nfl/news/mike-evans.php)
+[Mike Evans (Achilles) will play Sunday](https://www.fantasypros.com/nfl/news/624686/mike-evans-achilles-will-play-sunday.php)  
+
+Sun, Dec 6th 10:01am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Mike Evans (Achilles) will play Sunday for the San Francisco 49ers against the New York Giants according to Adam Schefter. (Source: [Adam Schefter on Twitter](https://x.com/adamschefter/status/2129579426513866809?a=465cYHlnBi7LMJ-Uj6I&s=46))
+**_Fantasy Impact:_** Evans will take the field after entering the weekend carrying a questionable designation, boosting a San Francisco passing attack that will be without Deebo Samuel Sr. for head coach Kyle Shanahan against the Giants Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Pat Freiermuth](https://images.fantasypros.com/images/players/nfl/20163/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/pat-freiermuth.php)
+TE - PIT
+[» Rankings](https://www.fantasypros.com/nfl/players/pat-freiermuth.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/pat-freiermuth.php)  
+[» More News](https://www.fantasypros.com/nfl/news/pat-freiermuth.php)
+[Pat Freiermuth (illness) expected to play Sunday](https://www.fantasypros.com/nfl/news/624685/pat-freiermuth-illness-expected-to-play-sunday.php)  
+
+Sun, Dec 6th 9:29am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Pat Freiermuth (illness) is expected to play Sunday for the Pittsburgh Steelers against the Houston Texans according to Ian Rapoport. (Source: [Ian Rapoport on Twitter](https://x.com/rapsheet/status/2129552678195810506?a=Bxj_BaKGngoWmM_sCc0&s=46))
+**_Fantasy Impact:_** Freiermuth seems poised to suit up for head coach Mike McCarthy after entering the weekend with a questionable designation due to the illness, offering quarterback Mason Rudolph an intermediate pass-catching option if cleared against the Texans Sunday night.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Michael Pittman Jr.](https://images.fantasypros.com/images/players/nfl/19278/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/michael-pittman.php)
 WR - PIT
 [» Rankings](https://www.fantasypros.com/nfl/players/michael-pittman.php)  
@@ -46,34 +130,6 @@ Sun, Dec 6th 8:53am EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Michael Penix Jr. (back) is expected to play Sunday for the Atlanta Falcons against the Detroit Lions according to Ian Rapoport. (Source: [Ian Rapoport on Twitter](https://x.com/rapsheet/status/2129550332740927850?a=7LiZad_8JkFeepd7JqY&s=46))
 **_Fantasy Impact:_** Penix Jr. seems poised to start behind center barring any setbacks during pregame tests on his back after entering the weekend with a questionable designation due to being unable to practice Friday, facing a resurgent Lions defense Sunday.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Malik Nabers](https://images.fantasypros.com/images/players/nfl/25409/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/malik-nabers.php)
-WR - NYG
-[» Rankings](https://www.fantasypros.com/nfl/players/malik-nabers.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/malik-nabers.php)  
-[» More News](https://www.fantasypros.com/nfl/news/malik-nabers.php)
-[Malik Nabers (heel) likely to play Sunday](https://www.fantasypros.com/nfl/news/624681/malik-nabers-heel-likely-to-play-sunday.php)  
-
-Sun, Dec 6th 8:50am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Malik Nabers (heel) is likely to play Sunday for the New York Giants against the San Francisco 49ers according to Ian Rapoport. (Source: [Ian Rapoport on Twitter ](https://x.com/rapsheet/status/2129551836625723520?a=F6UAjnSXexbPmzFz8zM&s=46))
-**_Fantasy Impact:_** Nabers was unable to practice all week due to the heel injury, but seems determined to suit up and take the field for head coach John Harbaugh while offering quarterback J.J. McCarthy another dynamic pass-catching option and explosive WR1 option against a physical San Francisco defense Sunday.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tee Higgins](https://images.fantasypros.com/images/players/nfl/19211/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tee-higgins.php)
-WR - CIN
-[» Rankings](https://www.fantasypros.com/nfl/players/tee-higgins.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/tee-higgins.php)  
-[» More News](https://www.fantasypros.com/nfl/news/tee-higgins.php)
-[Tee Higgins (hamstring) expected to play Sunday](https://www.fantasypros.com/nfl/news/624680/tee-higgins-hamstring-expected-to-play-sunday.php)  
-
-Sun, Dec 6th 8:46am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Tee Higgins (hamstring) is expected to play Sunday for the Cincinnati Bengals against the Cleveland Browns according to Ian Rapoport. (Source: [Ian Rapoport on Twitter](https://x.com/rapsheet/status/2129553812730134584?a=OJgQ9g66fDwRX6wG0iE&s=46))
-**_Fantasy Impact:_** Higgins looks poised to take the field after entering the weekend with a questionable designation due to a nagging hamstring issue for head coach Zac Taylor, potentially boosting a high-powered Cincinnati passing attack against the Browns Sunday.
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -228,62 +284,6 @@ Sun, Dec 6th 3:15am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 The Commanders released DT Ricky Barber. (Source: [Nicki Jhabvala on Twitter](https://x.com/NickiJhabvala/status/2129320304820515120))
 **_Fantasy Impact:_** Barber will figure to seek another opportunity. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Esa Pole](https://images.fantasypros.com/images/players/nfl/27611/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/esa-pole.php)
-OT - WAS
-[» Rankings](https://www.fantasypros.com/nfl/players/esa-pole.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/esa-pole.php)  
-[» More News](https://www.fantasypros.com/nfl/news/esa-pole.php)
-[Esa Pole signs with Commanders ](https://www.fantasypros.com/nfl/news/624663/esa-pole-signs-with-commanders.php)  
-
-Sun, Dec 6th 3:15am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Commanders signed OL Esa Pole to their practice squad. (Source: [Nicki Jhabvala on Twitter](https://x.com/NickiJhabvala/status/2129320304820515120))
-**_Fantasy Impact:_** Pole will add depth at tackle for Washington. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Austin Keys](https://images.fantasypros.com/images/players/nfl/27720/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/austin-keys.php)
-LB - WAS
-[» Rankings](https://www.fantasypros.com/nfl/players/austin-keys.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/austin-keys.php)  
-[» More News](https://www.fantasypros.com/nfl/news/austin-keys.php)
-[Austin Keys elevated by Commanders ](https://www.fantasypros.com/nfl/news/624662/austin-keys-elevated-by-commanders.php)  
-
-Sun, Dec 6th 3:14am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Commanders elevated LB Austin Keys for Sunday's game against the Titans. (Source: [Nicki Jhabvala on Twitter](https://x.com/NickiJhabvala/status/2129320304820515120))
-**_Fantasy Impact:_** Keys will add depth in the linebacker room for Washington. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Nick DeGennaro](https://images.fantasypros.com/images/players/nfl/28821/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/nick-degennaro.php)
-WR - WAS
-[» Rankings](https://www.fantasypros.com/nfl/players/nick-degennaro.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/nick-degennaro.php)  
-[» More News](https://www.fantasypros.com/nfl/news/nick-degennaro.php)
-[Nick DeGennaro elevated by Commanders ](https://www.fantasypros.com/nfl/news/624661/nick-degennaro-elevated-by-commanders.php)  
-
-Sun, Dec 6th 3:13am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Commanders elevated WR Nick DeGennaro for Sunday's game against the Titans. (Source: [Nicki Jhabvala on Twitter](https://x.com/NickiJhabvala/status/2129320304820515120))
-**_Fantasy Impact:_** DeGennaro will add depth in the wide receiver room for Washington. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![A.J. Dillon](https://images.fantasypros.com/images/players/nfl/19358/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/aj-dillon.php)
-RB - PHI
-[» Rankings](https://www.fantasypros.com/nfl/players/aj-dillon.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/aj-dillon.php)  
-[» More News](https://www.fantasypros.com/nfl/news/aj-dillon.php)
-[A.J. Dillon elevated by Eagles ](https://www.fantasypros.com/nfl/news/624660/aj-dillon-elevated-by-eagles.php)  
-
-Sun, Dec 6th 3:12am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Eagles elevated RB A.J. Dillon for Sunday's game against the Cardinals. (Source: [Adam Schefter on Twitter](https://x.com/AdamSchefter/status/2129320599583600984))
-**_Fantasy Impact:_** Dillon will add depth in the backfield for Philadelphia. 
 Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

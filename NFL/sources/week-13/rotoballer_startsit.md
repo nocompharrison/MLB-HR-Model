@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-13-2026 | fetched: 2026-12-06 09:33 ET -->
+<!-- source: https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-13-2026 | fetched: 2026-12-06 11:48 ET -->
 
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
@@ -867,113 +867,125 @@ Like what you see? Download our updated fantasy football app for [iPhone](https:
   * [NHL](https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-13-2026)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Daniel Jones1 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrowjust now   
+Active for Bengals](https://www.rotoballer.com/player-news/joe-burrow-tee-higgins-active-for-bengals/2014130)
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston8 min ago   
+Active vs. Bengals](https://www.rotoballer.com/player-news/denzel-boston-quad-active-vs-bengals/2014122)
+[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk11 min ago   
+Could Make Commanders Debut Against Texans](https://www.rotoballer.com/player-news/brandon-aiyuk-expected-to-debut-next-week-vs-texans/2014117)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Emil Lilleberg14 min ago   
+Expected to Miss Time After Being Hurt Saturday](https://www.rotoballer.com/player-news/emil-lilleberg-expected-to-miss-time-after-being-hurt-saturday/2014129)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Warren Foegele18 min ago   
+Suffers Another Injury Blow](https://www.rotoballer.com/player-news/warren-foegele-suffers-another-injury-blow/2014120)
+[![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate22 min ago   
+Active vs. Commanders](https://www.rotoballer.com/player-news/carnell-tate-active-vs-commanders/2014111)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jake DeBrusk24 min ago   
+Exits Lineup Due to Lower-Body Injury](https://www.rotoballer.com/player-news/jake-debrusk-exits-lineup-due-to-lower-body-injury/2014114)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mackenzie Blackwood30 min ago   
+to Miss One Week](https://www.rotoballer.com/player-news/mackenzie-blackwood-to-miss-one-week/2014109)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Dan Vladar35 min ago   
+Flyers Place Dan Vladar on Injured Reserve](https://www.rotoballer.com/player-news/flyers-place-dan-vladar-on-injured-reserve/2014107)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brett Pesce38 min ago   
+Taken to Hospital with Throat Injury](https://www.rotoballer.com/player-news/brett-pesce-taken-to-hospital-with-throat-injury/2014105)
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Daniel Jones2 h ago   
 Staying with Falcons After Seahawks Pursuit](https://www.rotoballer.com/player-news/daniel-jones-staying-with-falcons-after-seahawks-pursuit/2013957)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.42 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans2 h ago   
+Expected to Be Active Against Giants](https://www.rotoballer.com/player-news/mike-evans-achilles-will-play-vs-giants/2014027)
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Tank Dell2 h ago   
+Expected to Play in Week 13](https://www.rotoballer.com/player-news/tank-dell-expected-to-play-in-week-13/2014022)
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.2 h ago   
 Expected to Play in Week 13](https://www.rotoballer.com/player-news/tank-dell-shoulder-and-wr-marvin-harrison-jr-hamstring-are-both-expected-to-play-sunday/2013982)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow48 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow3 h ago   
 Will Start Against Browns](https://www.rotoballer.com/player-news/joe-burrow-ankle-questionable-will-start-vs-browns/2014015)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson58 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson3 h ago   
 To Be Officially Released by Browns in March](https://www.rotoballer.com/player-news/deshaun-watson-to-be-officially-released-by-browns-in-march-after-another-surgery/2013987)
-[![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jordan Addison1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jordan Addison3 h ago   
 Considered a Game-Time Decision in Week 13](https://www.rotoballer.com/player-news/jordan-addison-thumb-game-time-decision-sunday/2013962)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Tari Eason1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Tari Eason3 h ago   
 Questionable Against Phoenix](https://www.rotoballer.com/player-news/tari-eason-questionable-against-phoenix/2014008)
-[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Rui Hachimura1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Michael Penix Jr.3 h ago   
+Expected to Play Against Lions](https://www.rotoballer.com/player-news/michael-penix-jr-back-questionable-expected-to-play-vs-lions/2013953)
+[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Rui Hachimura3 h ago   
 Good to Go Against Minnesota](https://www.rotoballer.com/player-news/rui-hachimura-good-to-go-against-minnesota/2014003)
-[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Darius Garland1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins3 h ago   
+Expected to Play in Week 13](https://www.rotoballer.com/player-news/tee-higgins-hamstring-questionable-expected-to-play/2013974)
+[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Darius Garland3 h ago   
 Cleared to Face Timberwolves on Sunday](https://www.rotoballer.com/player-news/darius-garland-cleared-to-face-timberwolves-on-sunday/2013999)
-[![](https://upload.wikimedia.org/wikipedia/en/d/dc/Phoenix_Suns_logo.svg) Dejounte Murray1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/dc/Phoenix_Suns_logo.svg) Dejounte Murray3 h ago   
 Iffy for Sunday](https://www.rotoballer.com/player-news/dejounte-murray-iffy-for-sunday/2013997)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) DeVonta Smith1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) DeVonta Smith3 h ago   
 Trending to Play Sunday](https://www.rotoballer.com/player-news/devonta-smith-glute-elbow-likely-to-play-sunday/2013972)
-[![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Cleveland_Cavaliers_logo.svg) Jarrett Allen1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Cleveland_Cavaliers_logo.svg) Jarrett Allen4 h ago   
 Questionable for Sunday](https://www.rotoballer.com/player-news/jarrett-allen-questionable-for-sunday/2013994)
-[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers4 h ago   
 Likely to Play vs. 49ers](https://www.rotoballer.com/player-news/malik-nabers-heel-likely-to-play-vs-49ers/2013965)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Matisse Thybulle1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Matisse Thybulle4 h ago   
 Good to Go Sunday](https://www.rotoballer.com/player-news/matisse-thybulle-good-to-go-sunday/2013990)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks4 h ago   
 Expected to Return Sunday](https://www.rotoballer.com/player-news/jonathon-brooks-groin-expected-to-return-in-week-13/2013940)
-[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Ajay Mitchell2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Ajay Mitchell4 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/ajay-mitchell-off-the-injury-report-for-sunday/2013970)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Matthew Golden2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Matthew Golden4 h ago   
 Expected to Play in Week 13](https://www.rotoballer.com/player-news/matthew-golden-expected-to-play-in-week-13/2013968)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Josh Jacobs2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Josh Jacobs4 h ago   
 Good to Go for Sunday](https://www.rotoballer.com/player-news/josh-jacobs-matthew-golden-both-questionable-are-good-to-go-against-the-saints/2013944)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy11 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy13 h ago   
 is Cleared to Play in Week 13](https://www.rotoballer.com/player-news/brock-purdy-will-play-vs-giants-off-injury-report/2013798)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Cooper Kupp11 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Cooper Kupp14 h ago   
 is Cleared for Monday's Contest](https://www.rotoballer.com/player-news/cooper-kupp-off-the-injury-report/2013777)
-[![](https://upload.wikimedia.org/wikipedia/commons/1/15/Dallas_Cowboys.svg) Jake Ferguson11 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/1/15/Dallas_Cowboys.svg) Jake Ferguson14 h ago   
 is Ruled Out for Week 13](https://www.rotoballer.com/player-news/jake-ferguson-ruled-out-for-week-13/2013728)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Scottie Barnes13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Scottie Barnes15 h ago   
 Cleared to Play Monday](https://www.rotoballer.com/player-news/scottie-barnes-cleared-to-play-monday/2013847)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Jalen Green13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Jalen Green15 h ago   
 Expected to Suit Up for New Orleans Monday](https://www.rotoballer.com/player-news/jalen-green-expected-to-suit-up-for-new-orleans-monday/2013830)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert15 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/rudy-gobert-off-the-injury-report-for-sunday/2013826)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball15 h ago   
 Stays on the Shelf Sunday](https://www.rotoballer.com/player-news/lamelo-ball-stays-on-the-shelf-sunday/2013819)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby16 h ago   
 Questionable for Sunday](https://www.rotoballer.com/player-news/og-anunoby-questionable-for-sunday/2013813)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Karl-Anthony Towns13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Karl-Anthony Towns16 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/karl-anthony-towns-off-the-injury-report-for-sunday/2013806)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Josh Green14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Josh Green16 h ago   
 to be Re-Evaluated in 10 Days](https://www.rotoballer.com/player-news/josh-green-to-be-re-evaluated-in-10-days/2013801)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry16 h ago   
 Expected to Return Monday](https://www.rotoballer.com/player-news/stephen-curry-expected-to-return-monday/2013796)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III16 h ago   
 Upgraded to Available Saturday](https://www.rotoballer.com/player-news/robert-williams-iii-upgraded-to-available-saturday/2013788)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Jrue Holiday14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Jrue Holiday16 h ago   
 Downgraded to Out Versus Grizzlies](https://www.rotoballer.com/player-news/jrue-holiday-downgraded-to-out-versus-grizzlies/2013785)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie16 h ago   
 Cleared to Face the Celtics Saturday](https://www.rotoballer.com/player-news/ebuka-okorie-cleared-to-face-the-celtics-saturday/2013783)
-[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers15 h ago   
-Expected to Play in Week 13](https://www.rotoballer.com/player-news/malik-nabers-expected-to-play-in-week-13/2013764)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kailer Yamamoto16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kailer Yamamoto18 h ago   
 Not Expected to Play Saturday](https://www.rotoballer.com/player-news/kailer-yamamoto-not-expected-to-play-saturday/2013767)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas18 h ago   
 Cleared to Return Saturday](https://www.rotoballer.com/player-news/martin-necas-cleared-to-return-saturday/2013755)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Dorofeyev16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Dorofeyev18 h ago   
 Week-to-Week with Lower-Body Injury](https://www.rotoballer.com/player-news/pavel-dorofeyev-week-to-week-with-lower-body-injury/2013750)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Andrei Svechnikov16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Andrei Svechnikov18 h ago   
 Remains Out Saturday](https://www.rotoballer.com/player-news/andrei-svechnikov-remains-out-saturday/2013748)
-[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) RJ Harvey16 h ago   
-Activated Off Injured Reserve, Expected to Play vs. Dolphins](https://www.rotoballer.com/player-news/r-j-harvey-activated-off-injured-reserve-expected-to-play-vs-dolphins/2013708)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow16 h ago   
-Expected to Play Against Browns](https://www.rotoballer.com/player-news/joe-burrow-ankle-expected-to-play-sunday/2013705)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman18 h ago   
 Misses Third Straight Game](https://www.rotoballer.com/player-news/victor-hedman-misses-third-straight-game/2013741)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov18 h ago   
 Anthony Cirelli to Remain Out Saturday](https://www.rotoballer.com/player-news/nikita-kucherov-anthony-cirelli-to-remain-out-saturday/2013731)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy16 h ago   
-Headed to New Jersey, Expected to Play Sunday](https://www.rotoballer.com/player-news/brock-purdy-cleared-to-start-sunday/2012624)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel19 h ago   
 Placed on Injured Reserve](https://www.rotoballer.com/player-news/brandon-hagel-placed-on-injured-reserve-2/2013720)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Jadarian Price18 h ago   
-Reportedly Out for the Season With Torn ACL](https://www.rotoballer.com/player-news/jadarian-price-torn-acl-out-for-season/2013669)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Jacksonville Jaguars19 h ago   
-Jessie Bates, Jaguars Agree to Three-Year Extension](https://www.rotoballer.com/player-news/jessie-bates-jaguars-agree-to-three-year-extension/2013650)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Harold Fannin Jr.20 h ago   
-Clears Concussion Protocol, Will Play Sunday](https://www.rotoballer.com/player-news/harold-fannin-jr-cleared-concussion-protocol-will-play-sunday/2013613)
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Jalen McMillan20 h ago   
-to be Activated From Injured Reserve](https://www.rotoballer.com/player-news/jalen-mcmillan-set-to-be-activated-from-injured-reserve/2013549)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Connor Dewar23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Connor Dewar1 d ago   
 Ready to Play Saturday](https://www.rotoballer.com/player-news/connor-dewar-ready-to-play-saturday/2013313)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie1 d ago   
 Upgraded to Questionable Saturday](https://www.rotoballer.com/player-news/ebuka-okorie-upgraded-to-questionable-saturday/2013307)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kaiden Guhle23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kaiden Guhle1 d ago   
 Remains on Shelf Saturday](https://www.rotoballer.com/player-news/kaiden-guhle-remains-on-shelf-saturday/2013305)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mattias Samuelsson23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mattias Samuelsson1 d ago   
 to Miss at Least One Month](https://www.rotoballer.com/player-news/mattias-samuelsson-to-miss-at-least-one-month/2013296)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kevin Korchinski23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kevin Korchinski1 d ago   
 to Miss Time with Upper-Body Injury](https://www.rotoballer.com/player-news/kevin-korchinski-to-miss-time-with-upper-body-injury/2013292)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ilya Lyubushkin23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) WPG1 d ago   
 Jets Acquire Ilya Lyubushkin From Predators](https://www.rotoballer.com/player-news/jets-acquire-ilya-lyubushkin-from-predators/2013285)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nino Niederreiter23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nino Niederreiter1 d ago   
 Traded to Predators](https://www.rotoballer.com/player-news/nino-niederreiter-traded-to-predators/2013269)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Vladimir Tarasenko23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Vladimir Tarasenko1 d ago   
 Rangers Bring Back Vladimir Tarasenko](https://www.rotoballer.com/player-news/rangers-bring-back-vladimir-tarasenko/2013265)
 [![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Yanic Konan Niederhauser1 d ago   
 Won't Travel Sunday](https://www.rotoballer.com/player-news/yanic-konan-niederhauser-wont-travel-sunday/2013226)
@@ -981,18 +993,6 @@ Won't Travel Sunday](https://www.rotoballer.com/player-news/yanic-konan-niederha
 Sidelined Again Saturday](https://www.rotoballer.com/player-news/yang-hansen-sidelined-again-saturday/2013222)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Casey Mittelstadt1 d ago   
 Could Be an Option Saturday](https://www.rotoballer.com/player-news/casey-mittelstadt-could-be-an-option-saturday/2012826)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak1 d ago   
-Could Return Saturday](https://www.rotoballer.com/player-news/david-pastrnak-could-return-saturday/2012814)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Adam Fox1 d ago   
-Sits Out Friday's Practice Due to Upper-Body Injury](https://www.rotoballer.com/player-news/adam-fox-sits-out-fridays-practice-due-to-upper-body-injury/2012808)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone1 d ago   
-to Remain Out Saturday](https://www.rotoballer.com/player-news/mark-stone-to-remain-out-saturday/2012802)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Gavin McKenna1 d ago   
-Questionable to Play Saturday](https://www.rotoballer.com/player-news/gavin-mckenna-questionable-to-play-saturday/2012798)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kiefer Sherwood1 d ago   
-Available Against Islanders Friday](https://www.rotoballer.com/player-news/kiefer-sherwood-available-against-islanders-friday/2012780)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Leo Carlsson1 d ago   
-Set to Return Friday](https://www.rotoballer.com/player-news/leo-carlsson-set-to-return-friday/2012771)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Nick Pivetta4 d ago   
 in Agreement With Nationals](https://www.rotoballer.com/player-news/nick-pivetta-in-agreement-with-nationals/2009878)
 [![](https://upload.wikimedia.org/wikipedia/commons/a/ac/Arizona_Diamondbacks_logo_teal.svg) Ketel Marte4 d ago   
@@ -1035,7 +1035,7 @@ Extended by Marlins](https://www.rotoballer.com/player-news/javier-sanoja-extend
 Agrees to Deal With Giants](https://www.rotoballer.com/player-news/kenley-jansen-agrees-to-deal-with-giants-pending-physical/2008168)
 [Power your platform with our news](https://www.rotoballer.com/free-fantasy-sports-news-widgets-and-apis/335167)
 [View all NFL News](https://www.rotoballer.com/player-news?sport=nfl)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/09/Fantasy-Genius-RotoBaller-small.png)](https://www.rotoballer.com/genius)
 ####  [RANKINGS](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) HALF-PPR STD PPR
 QB
 RB

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-06 09:33 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-06 11:48 ET -->
 
 
 ---
@@ -843,15 +843,130 @@ K
 DST
 Rookies
 vs
-Rashid Shaheed
-SEA - WR
-Travis Hunter
-JAX - CB
+Cleveland Browns
+- DST
+Tommy DeVito
+NE - QB
 vs
-Rashid Shaheed
-SEA - WR
-Travis Hunter
-JAX - CB
+Tank Dell
+HOU - WR
+Brian Thomas Jr.
+JAX - WR
+vs
+Josh Cameron
+JAX - WR
+Brandon Aiyuk
+WAS - WR
+vs
+RJ Harvey
+DEN - RB
+Emanuel Wilson
+SEA - RB
+vs
+RJ Harvey
+DEN - RB
+Jonathon Brooks
+CAR - RB
+vs
+Emanuel Wilson
+SEA - RB
+Jonathon Brooks
+CAR - RB
+vs
+Anthony Richardson Sr.
+IND - QB
+Fernando Mendoza
+LV - QB
+vs
+Fernando Mendoza
+LV - QB
+Andy Dalton
+ATL - QB
+vs
+Brian Thomas Jr.
+JAX - WR
+Chris Bell
+MIA - WR
+vs
+Anthony Richardson Sr.
+IND - QB
+Fernando Mendoza
+LV - QB
+vs
+Fernando Mendoza
+LV - QB
+Andy Dalton
+ATL - QB
+vs
+RJ Harvey
+DEN - RB
+Emanuel Wilson
+SEA - RB
+vs
+RJ Harvey
+DEN - RB
+Jonathon Brooks
+CAR - RB
+vs
+Emanuel Wilson
+SEA - RB
+Jonathon Brooks
+CAR - RB
+vs
+Samaje Perine
+CIN - RB
+Justice Hill
+BAL - RB
+vs
+Tank Dell
+HOU - WR
+Brian Thomas Jr.
+JAX - WR
+vs
+Josh Cameron
+JAX - WR
+Brandon Aiyuk
+WAS - WR
+vs
+Brian Thomas Jr.
+JAX - WR
+Chris Bell
+MIA - WR
+vs
+Adonai Mitchell
+NYJ - WR
+Treylon Burks
+WAS - WR
+vs
+Elic Ayomanor
+TEN - WR
+Ted Hurst III
+TB - WR
+vs
+Adonai Mitchell
+NYJ - WR
+Simi Fehoko
+ARI - WR
+vs
+Tank Dell
+HOU - WR
+Pat Bryant
+DEN - WR
+vs
+Tank Dell
+HOU - WR
+Romeo Doubs
+NE - WR
+vs
+Pat Bryant
+DEN - WR
+Romeo Doubs
+NE - WR
+vs
+Cleveland Browns
+- DST
+Tommy DeVito
+NE - QB
 ![](https://www.rotoballer.com/wp-content/uploads/load_image.gif)
 ## Top Fantasy Football Waiver Wire Pickups for Winning Your League
 In fantasy football, each manager will draft a team consisting of NFL players. Typically, most rosters consist of one quarterback (QB), two running backs (RB), two wide receivers (WR), one tight end (TE), a kicker (K), a defense (DFST), and several bench spots.
@@ -931,6 +1046,7 @@ A Raptive Partner Site
 ---
 ## SOURCE: https://www.rotoballer.com/nfl-survivor-grid-football-survivor-pool-picks-tool
 
+![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=6%2C7&gpp_string=DBABzw~1YNY~BVQqAAAAAgA&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=1YNY)
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
 [](https://www.rotoballer.com/nfl-survivor-grid-football-survivor-pool-picks-tool)
@@ -1524,6 +1640,8 @@ This tool is designed to give you the best chance to win and stay on track by pr
   * **NFL Odds, Money Lines, and Game Totals:** Review the weekly NFL odds, money lines, and game totals to get a strong idea of who the sharps feel are the favorites, and by how much they expect the margin of victory to be. Generally speaking, the larger the point spread, the less chance of an upset occurring.
 
 
+Sponsored Content ### [Sponsored Video ](https://exchange.postrelease.com/trk?ntv_at=813&ntv_ui=7965c63d-41ef-4aab-8410-b223cef325c8&ntv_a=AAAAAAAAAAx4sRA&ntv_fl=T2fPjcNvu91xXpPfX4J3H2D536AJTxW39Eo29l8K6z1S-127FYO2ByX99ThtYbrlo5mat0LkHxqXJ0TfQS8-aYtWa7i5Kd2QRbT5WDPzM1wHBCdhY3S6C8MuAI4ARmCcQT5nMFZrDTRHz4sAeD5G6Au_LjgBzmgpMSKwjmqVY9ygRZxRoa0s6msjCE6qM3Ra6NQR14j5TgUd8gn6Zg9Oqca00yRwz66KDNhhOAjqON0vvDaHHmmBPsM5YIiUlcC4KFR7-srYmXIQtKuB4se3xn8PcfOmhpWo8QcFTjTSI3kYN7Myi1PdGuh1hNewalGev5QwzZkE6IMHhE8uXTjDiHoddZIzpCBIU1X_BKHQp853RqmC1JvsUTRuOvoPAf7zCihpQK9vHOvOuooKboPdA8DSJCcGTfJc1FPRvU8dswC9yLvCKvl3mbb_W3z8Loy0Xz881OtXycpvezyw_Ytp2_WK0h79a-UNgcIrbaIcaK9XhzkjCf_9fPnzkKdkEFUAPurPYFLnaHwEESvbNRT6E3ZYysNyuDm7VS5v3BBaaKMmGhL7ZoryPVXq_XTn1A3HKsGOu3Xk5XEgkgEak-hQ9N5YEy3d7_JrXtBRShnCJ2Oxu2x1Dkvkrdh7ZVdgp9jNa2PwvTLlihcfxRO49E5TR2C8DZH7TSiSfe8FeUo-YRPFM8xYlv7dkQRTVW4J90TGRxfLz2NEF7Kc3D5tOqGTs9uQZT7Iw5WzNVGyB-nh4ZOPbXeTHsHb4p4PHXnDtqZg7kEDZ3Ozom1DD3WOv4UiTlUeNCs81VLmHb3UGLJ-8dPAofn8v9NMuSTxr_fUoOO1WPQmYQ-bb3VDcXcGjJnS4ucd4iowf5WJjiTKA_1Uz_Bb3LJJyKVaM7RQTlopVPbfFGqPi9Xi5ywyQ5RbtsoWFOPzgGAEIccJ8h3VkRNI7qDqKCApKKfadKdqoT-K94lK5fRALwcWr_oEeX7HdoBq0aMzCjt_DNM6XZoWVFm37rTdN8PnHpRRhvD834KYb-fpOFPVQd6Fg5AJ6o2-I7hyU7kaiuIe99wnWjj3X3GuFbauPxrEtVvnAsKVAMy7zGRK32GMom6044NQ-jsSyIQInQ1b2ddTdNQRQ7JqNIdpiF0fbPppMJbsn6k1o6ELi1RNmZgO07nzlWXfpaWBhw8PZxUh1tysbNjrRG1hubOR-9DdSYfAJdPeNAzH_rAnG9JHwhLkhYOIGCy3aSCk60kAjE82ioaHYMavhFeqTUU6snbqgHseBuzB6XrkMzbW6nZrDXMLMJ-QgfpXPry5G4SLsVFVcrlj2-PIhSgkXpSVVLqbfBF0XapDVssVQUKW6bkxp_hoF3NhHhkMBBbOaaeu9uyxhPaPvWbEEujy-2-0SgrXYecELaKhErQFUfB2aFweCm9n90pFsjM233DI_I02akYas6r3mN_yq6Td97OISoYy-14kW0LwEu_b_Rihu4903C0PgmdGpzRER4mbgEpYzVMpZtefYqIvcV0wvaYFc24UiMbA8ShTync1a8T7rr1Gxk4kWnY3tRJp7xqtGOlAboWUdSY_G2PzU81yZc1EG98=&ord=987801501&ntv_ht=tpEVawA&ntv_rad=16&ntv_er=wOr0QLRF2HxWcXRz4QdeqtSEM_rmfPuEU7UcN9B7pv4n6Z__9zuFFDWXjFtLujtKni7IoEeC9vnWNjnrCYdIecufBtgfMyjpHr4xT8SisvNEqX5WrdICxrpca5EA-VWGdEtwFn0P9UOTR1rQoVQtESbe1N51Z59LFoVjUYqD3tfKwzq_fnJ8KL0w9dxBv4tBbB3kq2qY4FsoFG64SWGi6mR4BX_Ui7lIVJSxGq4R6IZDhCuUpGHyBjelTcPPNB97Ea2vYXWU_0acnUzji5glq34dG771zaVMoz8FFab5EtM-GpceVhJmY-d8BWW_CxArPMSQ3MXBjKnu1-L76pLLl7M56qh2oMn-n_XIkZ0zgB-nNB28seHFGVJO5qSqDXGraC49iRvBnpgXd_xwFhY9rxxKX0fsST2F-QHP02t2E65IEqZaHRJjDGJ4YBOiS8kLP9csMk_Rhur-dDMlDSM4WdGHnkuLJqsLnQZXBoK13rxwyEzLd-lUhk8hDbFN84wegVFaVIJnI0ZxUCFNVTuCiBjwg0mAQL0bcoJLG9sHMKx5YkI_1pigJgYC0HAzitTg8Mjk6J-sM1gwOOz4Z_heB3byCL0B1i8qLGv8uDoMY9Sl3ZTR9gWFgPD_o7F3JYBsa8nSTukr-tl6gjiXF7i22w7jCLPWGOlBqhBhhTVf_FK9_yioDaZQAxT8HeOIZwZIf6z-Ch1FGw09dd2bAIJYPLG2ebKxYNzzzuSdb297bolfnQqLdWiZFpqAaikqoT5BfhZy6q-VGzxp7lVZndqkdBym0GFOF9ZxEHIJpWGSd5nm2aaCnWqefSQySWBwTD53)
+By [BJ's Wholesale Club](https://exchange.postrelease.com/trk?ntv_at=813&ntv_ui=7965c63d-41ef-4aab-8410-b223cef325c8&ntv_a=AAAAAAAAAAx4sRA&ntv_fl=T2fPjcNvu91xXpPfX4J3H2D536AJTxW39Eo29l8K6z1S-127FYO2ByX99ThtYbrlo5mat0LkHxqXJ0TfQS8-aYtWa7i5Kd2QRbT5WDPzM1wHBCdhY3S6C8MuAI4ARmCcQT5nMFZrDTRHz4sAeD5G6Au_LjgBzmgpMSKwjmqVY9ygRZxRoa0s6msjCE6qM3Ra6NQR14j5TgUd8gn6Zg9Oqca00yRwz66KDNhhOAjqON0vvDaHHmmBPsM5YIiUlcC4KFR7-srYmXIQtKuB4se3xn8PcfOmhpWo8QcFTjTSI3kYN7Myi1PdGuh1hNewalGev5QwzZkE6IMHhE8uXTjDiHoddZIzpCBIU1X_BKHQp853RqmC1JvsUTRuOvoPAf7zCihpQK9vHOvOuooKboPdA8DSJCcGTfJc1FPRvU8dswC9yLvCKvl3mbb_W3z8Loy0Xz881OtXycpvezyw_Ytp2_WK0h79a-UNgcIrbaIcaK9XhzkjCf_9fPnzkKdkEFUAPurPYFLnaHwEESvbNRT6E3ZYysNyuDm7VS5v3BBaaKMmGhL7ZoryPVXq_XTn1A3HKsGOu3Xk5XEgkgEak-hQ9N5YEy3d7_JrXtBRShnCJ2Oxu2x1Dkvkrdh7ZVdgp9jNa2PwvTLlihcfxRO49E5TR2C8DZH7TSiSfe8FeUo-YRPFM8xYlv7dkQRTVW4J90TGRxfLz2NEF7Kc3D5tOqGTs9uQZT7Iw5WzNVGyB-nh4ZOPbXeTHsHb4p4PHXnDtqZg7kEDZ3Ozom1DD3WOv4UiTlUeNCs81VLmHb3UGLJ-8dPAofn8v9NMuSTxr_fUoOO1WPQmYQ-bb3VDcXcGjJnS4ucd4iowf5WJjiTKA_1Uz_Bb3LJJyKVaM7RQTlopVPbfFGqPi9Xi5ywyQ5RbtsoWFOPzgGAEIccJ8h3VkRNI7qDqKCApKKfadKdqoT-K94lK5fRALwcWr_oEeX7HdoBq0aMzCjt_DNM6XZoWVFm37rTdN8PnHpRRhvD834KYb-fpOFPVQd6Fg5AJ6o2-I7hyU7kaiuIe99wnWjj3X3GuFbauPxrEtVvnAsKVAMy7zGRK32GMom6044NQ-jsSyIQInQ1b2ddTdNQRQ7JqNIdpiF0fbPppMJbsn6k1o6ELi1RNmZgO07nzlWXfpaWBhw8PZxUh1tysbNjrRG1hubOR-9DdSYfAJdPeNAzH_rAnG9JHwhLkhYOIGCy3aSCk60kAjE82ioaHYMavhFeqTUU6snbqgHseBuzB6XrkMzbW6nZrDXMLMJ-QgfpXPry5G4SLsVFVcrlj2-PIhSgkXpSVVLqbfBF0XapDVssVQUKW6bkxp_hoF3NhHhkMBBbOaaeu9uyxhPaPvWbEEujy-2-0SgrXYecELaKhErQFUfB2aFweCm9n90pFsjM233DI_I02akYas6r3mN_yq6Td97OISoYy-14kW0LwEu_b_Rihu4903C0PgmdGpzRER4mbgEpYzVMpZtefYqIvcV0wvaYFc24UiMbA8ShTync1a8T7rr1Gxk4kWnY3tRJp7xqtGOlAboWUdSY_G2PzU81yZc1EG98=&ord=987801501&ntv_ht=tpEVawA&ntv_rad=16&ntv_er=wOr0QLRF2HxWcXRz4QdeqtSEM_rmfPuEU7UcN9B7pv4n6Z__9zuFFDWXjFtLujtKni7IoEeC9vnWNjnrCYdIecufBtgfMyjpHr4xT8SisvNEqX5WrdICxrpca5EA-VWGdEtwFn0P9UOTR1rQoVQtESbe1N51Z59LFoVjUYqD3tfKwzq_fnJ8KL0w9dxBv4tBbB3kq2qY4FsoFG64SWGi6mR4BX_Ui7lIVJSxGq4R6IZDhCuUpGHyBjelTcPPNB97Ea2vYXWU_0acnUzji5glq34dG771zaVMoz8FFab5EtM-GpceVhJmY-d8BWW_CxArPMSQ3MXBjKnu1-L76pLLl7M56qh2oMn-n_XIkZ0zgB-nNB28seHFGVJO5qSqDXGraC49iRvBnpgXd_xwFhY9rxxKX0fsST2F-QHP02t2E65IEqZaHRJjDGJ4YBOiS8kLP9csMk_Rhur-dDMlDSM4WdGHnkuLJqsLnQZXBoK13rxwyEzLd-lUhk8hDbFN84wegVFaVIJnI0ZxUCFNVTuCiBjwg0mAQL0bcoJLG9sHMKx5YkI_1pigJgYC0HAzitTg8Mjk6J-sM1gwOOz4Z_heB3byCL0B1i8qLGv8uDoMY9Sl3ZTR9gWFgPD_o7F3JYBsa8nSTukr-tl6gjiXF7i22w7jCLPWGOlBqhBhhTVf_FK9_yioDaZQAxT8HeOIZwZIf6z-Ch1FGw09dd2bAIJYPLG2ebKxYNzzzuSdb297bolfnQqLdWiZFpqAaikqoT5BfhZy6q-VGzxp7lVZndqkdBym0GFOF9ZxEHIJpWGSd5nm2aaCnWqefSQySWBwTD53)
 ## NFL Survivor FAQs
   * **How do NFL survivor pools work?**
 
@@ -1545,8 +1663,8 @@ Depending on your league setup, if you pick a team from a canceled game, you cou
 
 Yes. If you pick the same team as many others, you run the risk of spilling the final prize or losing a tie-breaker. By differentiating your picks, you have a better chance at winning the top spot. If you make a risky pick and it pays off, you have the chance to survive, while many of the other participants might be eliminated.
 Questions? Contact info@rotoballer.com.
-Sponsored Content ### [Sponsored Video ](https://exchange.postrelease.com/trk?ntv_at=813&ntv_ui=621057ac-51a3-47ed-9ae4-36f45c931507&ntv_a=AAAAAAAAAAyIsRA&ntv_fl=F8kiu-xEBWNiHmBVmO4HqiTWAdMnEGCMi1gcyWeeXQxcuq56jvtOnL-QjaWK5B-91k5RVDR6sjJ-Gx1RSjsUlf-szoK5dAQL28rLhNst1LMovJEGpOYqVtGV9bec17EwDbzSqBrIHuXhW5efDBvbpyjBsYwDyYeOqSh-DELApq_umzQ7RaZqc8bXAxqqHHP6HRxF_4Oq2OwIuxAQyOMvKd8O8sQMi9L7fVJuhn2u4DKbVFpw00hrOcCVj0hBzvH0qsO0iIYKzuOsEAxuXG0DoQizbDrXC60pD0JD-c21uI0P24VADPc03td5iWAWwdRpGkXDgCo5nc-KiEg8_8ktL-8eva-i_mYPKVPCixVLOZEt-W6LsjEiKO92ZvXOeKEfd8U1VvKWErqZs8ivDQL8ymWhFy84SlFubv8nO9Dm8gEz0td9pDFbph53TBNawv04RyjzpdVcuYNPNQrmZRswTkiajrGyvBLb9M9_u0IMXCrD-MplkCHn-fr2uy9DwlVijFT60KBE2SgW5ig4_LOuE7eHhbcCxORotBrh6vAofz5wf05yaD0PC9HvDoA6FuBfbLQU_itILU9JHli88taU10OlxL9LavfUV9s3DjvjxDUBv-jSNwfr0JCQUoNSSj1t6sTqr1yP8Mjqi8_IBVs9-6pMA_rWnFo1hBxxjgJwAaIcjpxE7QmWYN7cmIdTz_bzf5UNhRQn4eq0XPzt6v1QXT0L4CV9iZGHEF3_fCBZOkQmUOwWh4HIWGZakf0h0PYjFc9uDPOmXgxTRHJ0rq_Kr2kuPqyR3EooIrmZKBJs-7F5gHOv6m_winiurZvEna10pAwHn47eVDenQDk4AV4J7mFNpvwrkvrlygvZn9hX4jqdWldusfp25LXkc1teQn89IG4-XaXaQk_EOmbuTV-wk6yPDuq44mTXlpxkXVqIUBmVcigFV6USr-mf5exGsPxalr_tNu6r1xrCkiLLpSwklUzv8Xbn-FpH0GyPFj4kMeApoErxMULZNKWt2DYD5giGES3iwuqHBxr_MWErydTceEHYqt88A5C-esQiYPf1vH7C_9SYgVQGVobuC0sHNB-lBJd5N1TkbVv1aJMDQr28XGJftkBpwaLQ0Uu1oMKprpp4tZo-nCyBdywcPZF54gOpLQ3eQnKfP-aYETEKLUzVY9GX6ES_vKt4ZssHN7VoGwEZAVqRmo72HH_8s3ErkH9HJw_NZEVYLVde4ooP0l4QIrvMUzl2OIyAF4AROASDVgy2RU7j7fGYtWkHgSYH8KGrrEdyg8NfZXW7mtad-tXvgbtO4NrmuTJ2Q_QEYo4pxQCaUyMQGgJ6WBTRlOjZ7E3Thh4Vtw-0pcxe6SboT3wsC5uieLknpC318Ku5vyakNkA2Z5shaauVCcwKpDAFjVmH7jnVG5imd5BnD3x3uIGD8xkdIShELXVCS4MZzJDcFbtxJrjCQ8mWh_B5RnS2vLB_HTvoBAbGSJQdPEGpKyXEq3nv9dh4RcuNIs-SMB24M-vXoeG1y_uaW5WfJd0cToZ0YnbulJ9egzWpDzVxnU8AfJ8TOGY1f6a5_5drCzolEyc=&ord=270397604&ntv_ht=J3IVawA&ntv_rad=16&ntv_er=wOr0QLRF2HxWcXRz4QdeqtSEM_rmfPuEU7UcN9B7pv6HazRLh84YXxSvMMbvJOeSuwmrMD92X8qnVUHSGPVUjjygKi6h87ByqFiFg3Xtna5VEKYZjnDvVt1C9eK9pdV2bLglAeGfJyD1cx4WTwLptpEaMMgVwDiyKqb4ZxDucjAcF9NNMmW0byTXAJfPFawl1Yb1WcPVzYffpKQnPRa4JCCd72RwJzw0zmncKmGCc0jV7QZclnJjCJZbhVACYIWg_GLcb0iTCLdkyxZNX5TWPW3BWE-XaD0kWkV0hcQb8BqjTMhiZxIv2q3KqGoqmolEo_XG49FSJp_SBW8aE7W8xsDLAJ_pdLKsxnQP9Cl4thNeX2-9_FX_-W9sRGjf4FP-KKyYAyMCetfiZBFPolx41xmoGxu3aBLTSQp0lRGZqpdjMVqiuOf7dyKqnYN44Tr6RY9YGXGAPnxSkig0q_-6vBsrYavHFdy9vHmzYjRldxyvac-rhA6O3UTlpl8xPh4dLfNsazVlz_RfozTC1r9Al1Yk655BUHc0Wjuk0pWH5cmYC1gYI1PH9ZelsvAXB1Aoz2lCxA8-S9He91nsC0I9TeYT5gqED66rJhWieyeI90-F9L4qr9rTwKdmzRKs_RIYnaaCRj3Z90HY2vGW-OA-ItXLrsOOrMJFZr6fWQLmnh9kf66dbDVX2Vkl86Xxfyu___rV3FMZT7OGPlt4aR9ppRw6iUI_WpKtbXe-1TLJM-SxMYzS28qvo-mNjj36xzoEE6lsfou9IaUmZidYhVnAjD171JiyRGhRuHN27r4uYIT_lduoOvwltul9iS_r7mVq)
-By [BJ's Wholesale Club](https://exchange.postrelease.com/trk?ntv_at=813&ntv_ui=621057ac-51a3-47ed-9ae4-36f45c931507&ntv_a=AAAAAAAAAAyIsRA&ntv_fl=F8kiu-xEBWNiHmBVmO4HqiTWAdMnEGCMi1gcyWeeXQxcuq56jvtOnL-QjaWK5B-91k5RVDR6sjJ-Gx1RSjsUlf-szoK5dAQL28rLhNst1LMovJEGpOYqVtGV9bec17EwDbzSqBrIHuXhW5efDBvbpyjBsYwDyYeOqSh-DELApq_umzQ7RaZqc8bXAxqqHHP6HRxF_4Oq2OwIuxAQyOMvKd8O8sQMi9L7fVJuhn2u4DKbVFpw00hrOcCVj0hBzvH0qsO0iIYKzuOsEAxuXG0DoQizbDrXC60pD0JD-c21uI0P24VADPc03td5iWAWwdRpGkXDgCo5nc-KiEg8_8ktL-8eva-i_mYPKVPCixVLOZEt-W6LsjEiKO92ZvXOeKEfd8U1VvKWErqZs8ivDQL8ymWhFy84SlFubv8nO9Dm8gEz0td9pDFbph53TBNawv04RyjzpdVcuYNPNQrmZRswTkiajrGyvBLb9M9_u0IMXCrD-MplkCHn-fr2uy9DwlVijFT60KBE2SgW5ig4_LOuE7eHhbcCxORotBrh6vAofz5wf05yaD0PC9HvDoA6FuBfbLQU_itILU9JHli88taU10OlxL9LavfUV9s3DjvjxDUBv-jSNwfr0JCQUoNSSj1t6sTqr1yP8Mjqi8_IBVs9-6pMA_rWnFo1hBxxjgJwAaIcjpxE7QmWYN7cmIdTz_bzf5UNhRQn4eq0XPzt6v1QXT0L4CV9iZGHEF3_fCBZOkQmUOwWh4HIWGZakf0h0PYjFc9uDPOmXgxTRHJ0rq_Kr2kuPqyR3EooIrmZKBJs-7F5gHOv6m_winiurZvEna10pAwHn47eVDenQDk4AV4J7mFNpvwrkvrlygvZn9hX4jqdWldusfp25LXkc1teQn89IG4-XaXaQk_EOmbuTV-wk6yPDuq44mTXlpxkXVqIUBmVcigFV6USr-mf5exGsPxalr_tNu6r1xrCkiLLpSwklUzv8Xbn-FpH0GyPFj4kMeApoErxMULZNKWt2DYD5giGES3iwuqHBxr_MWErydTceEHYqt88A5C-esQiYPf1vH7C_9SYgVQGVobuC0sHNB-lBJd5N1TkbVv1aJMDQr28XGJftkBpwaLQ0Uu1oMKprpp4tZo-nCyBdywcPZF54gOpLQ3eQnKfP-aYETEKLUzVY9GX6ES_vKt4ZssHN7VoGwEZAVqRmo72HH_8s3ErkH9HJw_NZEVYLVde4ooP0l4QIrvMUzl2OIyAF4AROASDVgy2RU7j7fGYtWkHgSYH8KGrrEdyg8NfZXW7mtad-tXvgbtO4NrmuTJ2Q_QEYo4pxQCaUyMQGgJ6WBTRlOjZ7E3Thh4Vtw-0pcxe6SboT3wsC5uieLknpC318Ku5vyakNkA2Z5shaauVCcwKpDAFjVmH7jnVG5imd5BnD3x3uIGD8xkdIShELXVCS4MZzJDcFbtxJrjCQ8mWh_B5RnS2vLB_HTvoBAbGSJQdPEGpKyXEq3nv9dh4RcuNIs-SMB24M-vXoeG1y_uaW5WfJd0cToZ0YnbulJ9egzWpDzVxnU8AfJ8TOGY1f6a5_5drCzolEyc=&ord=270397604&ntv_ht=J3IVawA&ntv_rad=16&ntv_er=wOr0QLRF2HxWcXRz4QdeqtSEM_rmfPuEU7UcN9B7pv6HazRLh84YXxSvMMbvJOeSuwmrMD92X8qnVUHSGPVUjjygKi6h87ByqFiFg3Xtna5VEKYZjnDvVt1C9eK9pdV2bLglAeGfJyD1cx4WTwLptpEaMMgVwDiyKqb4ZxDucjAcF9NNMmW0byTXAJfPFawl1Yb1WcPVzYffpKQnPRa4JCCd72RwJzw0zmncKmGCc0jV7QZclnJjCJZbhVACYIWg_GLcb0iTCLdkyxZNX5TWPW3BWE-XaD0kWkV0hcQb8BqjTMhiZxIv2q3KqGoqmolEo_XG49FSJp_SBW8aE7W8xsDLAJ_pdLKsxnQP9Cl4thNeX2-9_FX_-W9sRGjf4FP-KKyYAyMCetfiZBFPolx41xmoGxu3aBLTSQp0lRGZqpdjMVqiuOf7dyKqnYN44Tr6RY9YGXGAPnxSkig0q_-6vBsrYavHFdy9vHmzYjRldxyvac-rhA6O3UTlpl8xPh4dLfNsazVlz_RfozTC1r9Al1Yk655BUHc0Wjuk0pWH5cmYC1gYI1PH9ZelsvAXB1Aoz2lCxA8-S9He91nsC0I9TeYT5gqED66rJhWieyeI90-F9L4qr9rTwKdmzRKs_RIYnaaCRj3Z90HY2vGW-OA-ItXLrsOOrMJFZr6fWQLmnh9kf66dbDVX2Vkl86Xxfyu___rV3FMZT7OGPlt4aR9ppRw6iUI_WpKtbXe-1TLJM-SxMYzS28qvo-mNjj36xzoEE6lsfou9IaUmZidYhVnAjD171JiyRGhRuHN27r4uYIT_lduoOvwltul9iS_r7mVq)
+Sponsored Content ### [Sponsored Video ](https://exchange.postrelease.com/trk?ntv_at=813&ntv_ui=7801f85a-c223-4e1d-8100-0a58b3b75f63&ntv_a=AAAAAAAAAAyIsRA&ntv_fl=F8kiu-xEBWNiHmBVmO4HqiTWAdMnEGCMi1gcyWeeXQxcuq56jvtOnL-QjaWK5B-91k5RVDR6sjJ-Gx1RSjsUlf-szoK5dAQL28rLhNst1LMovJEGpOYqVtGV9bec17EwDbzSqBrIHuXhW5efDBvbpyjBsYwDyYeOqSh-DELApq_umzQ7RaZqc8bXAxqqHHP6HRxF_4Oq2OwIuxAQyOMvKd8O8sQMi9L7fVJuhn2u4DKbVFpw00hrOcCVj0hBzvH0qsO0iIYKzuOsEAxuXG0DoQizbDrXC60pD0JD-c21uI0P24VADPc03td5iWAWwdRpGkXDgCo5nc-KiEg8_8ktL-8eva-i_mYPKVPCixVLOZEt-W6LsjEiKO92ZvXOeKEfd8U1VvKWErqZs8ivDQL8ymWhFy84SlFubv8nO9Dm8gEz0td9pDFbph53TBNawv04RyjzpdVcuYNPNQrmZRswTkiajrGyvBLb9M9_u0IMXCrD-MplkCHn-fr2uy9DwlVijFT60KBE2SgW5ig4_LOuE7eHhbcCxORotBrh6vAofz77PFIqLJ2NhtHMCuJK7VzRtg9Bo9Oq0weD-cp1zu-IucEDVpbzrIWQlbAPTNqixjF24H42gJrnh79-EJNef2s1c4syNGYQCrIMoRjuF9PhDCp1qfUqSjmpQUVyhf6uSiA440nnViAlVMUjKH--jc8Iia9AzG55L-SYIk5rMQJ-JAHG1r5CGhiIB3cQCyt3g_lT0YuuwLIfufZ1M2VcbYsMKzdgzZPtg2cYsnxstQCb3DoDBTqowMpk0mr_Mq_JMg4tZf4x597TdZOaSLgEWs6V1Ub2ksJayvKmgEO9A7JBNezgsvZ1ldGbZSrzXZfo5sZnbOAnRW4rIB8bol9uz1wK9Qx_vj0U1U3gY3Z1R1MWlxb0IO3JNeWsiWTBSQEiZGbpZioLnEVRY4VHHpLK3F61KE03nEw-wSBN1I0UxcuNQ4j_wIvfnijTPvYiB7Ix_HEtZ1yWMhc0Szy5VkyV3gsWN7zdavbbeOqfQmeHcdnH8iWvvnRMb7Toymf5T32mf2Qp23mYaS1JG6K4Z4QuDV2EoJPPrzCb5sV90BLaHzxjpY2sj9DoGlE3q8mvIVobWEYyHyNpeDyZsKVscgSQTHdi2eYP8Rk40AjY8zVnBrYbxA9M57Ui2S67v63VQ_Td1bVl3VEPe8gx-YLtIua8IcbyTR7NJCvoH1e9WHv4WjhORANkL3pW-iONXT1wLDBx6SEkIMkWdcLPcBDZKzxyO02ymTD3qaJDO7rYqk4tLLzQVpbSzjQP-FfywqJQjf2w1wqw74I_uQYEvLzVFdFJ-bAMRtTO27Kol3KmiJDYjdkq1eW1jbS9OEHkThjywmAYwLRDCjoczsI6TQdbnb7AByZr-Iio_oo67cKhdCk0Gb3jAQ23sXQdVh7aA72IQDzNlV730jblUaPcEGmyqzvY34HyoQTiB8A4Ts2_gl45BLdI3-9Ff0a7lo2otUA0ZxDTKj_rWEctXUL-cwYdSfCLLBOj_r0lqcbRB-InCGgTMLxvl7_3wle8wIMcMribJkCxHbTSDZ-UAVGFMgWyBj0OmwT6&ord=1792518604&ntv_ht=tpEVawA&ntv_rad=16&ntv_er=wOr0QLRF2HxWcXRz4QdeqtSEM_rmfPuEU7UcN9B7pv70LHVGkoEGoa9SYXmoVhArtHxt-mS9BbUV9vnXmKqqMS0NPZJA3U9p9PkmVGByqHq7v40n-YOWggEaEPDxpetFgL1nV9DK6Gv8ONxv-chq5ci2RkoLg9gnftGlPXX7KzIDNv2f6u0QybACRwxURXUbpr7hwD495e-KEsDclhxILxRy554dnHreQQJdnmfDDUmEiM_jbWjwQPd0rsnn24tb6v7gE_urOEPPihFUtnN9z_iSsKRBRxPPva70bQ2zHI244gdnr9P3ewwnqZhC5SBD7_ioRELZIhpbNv3Gz6qWBVgmQfnBFbHFKMkUL0_puyS-aZgM4y1c5SJCTCHkuCbIqZHgxbX-o83jBUq67JeskeJY-Z4OWEphCPiPfAxe3QW98f-75AiS8TPYLy2iEaMG_z_BhTJaKMWD37JUFiyLd5bFk_KV1IHkgGvu51kCL6cDSLcFp_t9CWkgkgn1xCCWgqAGD2x84LXtlb33c0miiLSQ0CQSAm3x8PVdTAKrU4vjmWB693deHlzTVL-mri6JIcBQ2FMRLiZgKF0Fnm1_vA271-bFEd5wzEwxsRniKmANBg0A55wWjVIMeeApM7WQkphtzKkbE51jiXeY5IoZZ2baU7tZHT4Z79ZVbNr2C6FeskvLAaHJqISt3vHhr9ExtigR0Ty--OC7kvVj9JtY_P0_Y89a2_sw4f1ejk6zZ0gSZae1KrMleJ_qli1w-91TxbonXpNjKN3hwgeszgq1jOSjdKN2wPKiVl1NJGchkbsHNitw_z27xrKbqXO0ZH7R)
+By [BJ's Wholesale Club](https://exchange.postrelease.com/trk?ntv_at=813&ntv_ui=7801f85a-c223-4e1d-8100-0a58b3b75f63&ntv_a=AAAAAAAAAAyIsRA&ntv_fl=F8kiu-xEBWNiHmBVmO4HqiTWAdMnEGCMi1gcyWeeXQxcuq56jvtOnL-QjaWK5B-91k5RVDR6sjJ-Gx1RSjsUlf-szoK5dAQL28rLhNst1LMovJEGpOYqVtGV9bec17EwDbzSqBrIHuXhW5efDBvbpyjBsYwDyYeOqSh-DELApq_umzQ7RaZqc8bXAxqqHHP6HRxF_4Oq2OwIuxAQyOMvKd8O8sQMi9L7fVJuhn2u4DKbVFpw00hrOcCVj0hBzvH0qsO0iIYKzuOsEAxuXG0DoQizbDrXC60pD0JD-c21uI0P24VADPc03td5iWAWwdRpGkXDgCo5nc-KiEg8_8ktL-8eva-i_mYPKVPCixVLOZEt-W6LsjEiKO92ZvXOeKEfd8U1VvKWErqZs8ivDQL8ymWhFy84SlFubv8nO9Dm8gEz0td9pDFbph53TBNawv04RyjzpdVcuYNPNQrmZRswTkiajrGyvBLb9M9_u0IMXCrD-MplkCHn-fr2uy9DwlVijFT60KBE2SgW5ig4_LOuE7eHhbcCxORotBrh6vAofz77PFIqLJ2NhtHMCuJK7VzRtg9Bo9Oq0weD-cp1zu-IucEDVpbzrIWQlbAPTNqixjF24H42gJrnh79-EJNef2s1c4syNGYQCrIMoRjuF9PhDCp1qfUqSjmpQUVyhf6uSiA440nnViAlVMUjKH--jc8Iia9AzG55L-SYIk5rMQJ-JAHG1r5CGhiIB3cQCyt3g_lT0YuuwLIfufZ1M2VcbYsMKzdgzZPtg2cYsnxstQCb3DoDBTqowMpk0mr_Mq_JMg4tZf4x597TdZOaSLgEWs6V1Ub2ksJayvKmgEO9A7JBNezgsvZ1ldGbZSrzXZfo5sZnbOAnRW4rIB8bol9uz1wK9Qx_vj0U1U3gY3Z1R1MWlxb0IO3JNeWsiWTBSQEiZGbpZioLnEVRY4VHHpLK3F61KE03nEw-wSBN1I0UxcuNQ4j_wIvfnijTPvYiB7Ix_HEtZ1yWMhc0Szy5VkyV3gsWN7zdavbbeOqfQmeHcdnH8iWvvnRMb7Toymf5T32mf2Qp23mYaS1JG6K4Z4QuDV2EoJPPrzCb5sV90BLaHzxjpY2sj9DoGlE3q8mvIVobWEYyHyNpeDyZsKVscgSQTHdi2eYP8Rk40AjY8zVnBrYbxA9M57Ui2S67v63VQ_Td1bVl3VEPe8gx-YLtIua8IcbyTR7NJCvoH1e9WHv4WjhORANkL3pW-iONXT1wLDBx6SEkIMkWdcLPcBDZKzxyO02ymTD3qaJDO7rYqk4tLLzQVpbSzjQP-FfywqJQjf2w1wqw74I_uQYEvLzVFdFJ-bAMRtTO27Kol3KmiJDYjdkq1eW1jbS9OEHkThjywmAYwLRDCjoczsI6TQdbnb7AByZr-Iio_oo67cKhdCk0Gb3jAQ23sXQdVh7aA72IQDzNlV730jblUaPcEGmyqzvY34HyoQTiB8A4Ts2_gl45BLdI3-9Ff0a7lo2otUA0ZxDTKj_rWEctXUL-cwYdSfCLLBOj_r0lqcbRB-InCGgTMLxvl7_3wle8wIMcMribJkCxHbTSDZ-UAVGFMgWyBj0OmwT6&ord=1792518604&ntv_ht=tpEVawA&ntv_rad=16&ntv_er=wOr0QLRF2HxWcXRz4QdeqtSEM_rmfPuEU7UcN9B7pv70LHVGkoEGoa9SYXmoVhArtHxt-mS9BbUV9vnXmKqqMS0NPZJA3U9p9PkmVGByqHq7v40n-YOWggEaEPDxpetFgL1nV9DK6Gv8ONxv-chq5ci2RkoLg9gnftGlPXX7KzIDNv2f6u0QybACRwxURXUbpr7hwD495e-KEsDclhxILxRy554dnHreQQJdnmfDDUmEiM_jbWjwQPd0rsnn24tb6v7gE_urOEPPihFUtnN9z_iSsKRBRxPPva70bQ2zHI244gdnr9P3ewwnqZhC5SBD7_ioRELZIhpbNv3Gz6qWBVgmQfnBFbHFKMkUL0_puyS-aZgM4y1c5SJCTCHkuCbIqZHgxbX-o83jBUq67JeskeJY-Z4OWEphCPiPfAxe3QW98f-75AiS8TPYLy2iEaMG_z_BhTJaKMWD37JUFiyLd5bFk_KV1IHkgGvu51kCL6cDSLcFp_t9CWkgkgn1xCCWgqAGD2x84LXtlb33c0miiLSQ0CQSAm3x8PVdTAKrU4vjmWB693deHlzTVL-mri6JIcBQ2FMRLiZgKF0Fnm1_vA271-bFEd5wzEwxsRniKmANBg0A55wWjVIMeeApM7WQkphtzKkbE51jiXeY5IoZZ2baU7tZHT4Z79ZVbNr2C6FeskvLAaHJqISt3vHhr9ExtigR0Ty--OC7kvVj9JtY_P0_Y89a2_sw4f1ejk6zZ0gSZae1KrMleJ_qli1w-91TxbonXpNjKN3hwgeszgq1jOSjdKN2wPKiVl1NJGchkbsHNitw_z27xrKbqXO0ZH7R)
 ##### friends of rotoballer
 [![](https://cdn.rotoballer.com/2021/06/siriusxm-fantasy-sports-radio1.png)](https://www.siriusxm.com/fantasysportsradio/weeklyschedule) ![](https://cdn.rotoballer.com/2021/06/sportsdata.io-logo.png)![](https://www.rotoballer.com/wp-content/uploads/2026/03/Novig-black-logo.png) ![](https://cdn.rotoballer.com/2021/06/dfs-army-logo.png)![](https://cdn.rotoballer.com/2017/05/real-time-fantasy-sports-1.png)![](https://cdn.rotoballer.com/2021/06/fleaflicker-logo.png) [![](https://cdn.rotoballer.com/2021/04/prize-picks-logo.png)](https://www.rotoballer.com/prize) ![](https://www.rotoballer.com/wp-content/uploads/2023/09/ffpc-logo-small.png)![](https://www.rotoballer.com/wp-content/uploads/2026/09/Fantasy-Genius-logo.png)![](https://cdn.rotoballer.com/2024/08/sharp-app-logo.png)![](https://cdn.rotoballer.com/2023/05/LineStar-DFS-App-Logo.png) ![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-logo.png)
   * [CONTACT US](https://www.rotoballer.com/contact-us)
@@ -1568,13 +1686,13 @@ Information from your device can be used to personalize your ad experience.
   
 [Do not sell or share my personal information.](https://www.rotoballer.com/)
 A Raptive Partner Site
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&halo_id=060ixdaju6a659899969d9b9e979d989a66uokewi0e0y6466606k6g6m626k646e)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a659899969d9b9e979d989a66uokewi0e0y6466606k6g6m626k646e&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)
 
 
 
 ---
 ## SOURCE: https://www.rotoballer.com/week-13-nfl-td-props-best-anytime-touchdown-scorer-bets-2026/2013068
 
-![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=6%2C7&gpp_string=DBABzw~1YNY~BVQqAAAAAgA&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=1YNY)
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
 [](https://www.rotoballer.com/week-13-nfl-td-props-best-anytime-touchdown-scorer-bets-2026/2013068)
@@ -2118,113 +2236,125 @@ Like what you see? Download our updated fantasy football app for [iPhone](https:
   * [NHL](https://www.rotoballer.com/week-13-nfl-td-props-best-anytime-touchdown-scorer-bets-2026/2013068)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Daniel Jones3 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow2 min ago   
+Active for Bengals](https://www.rotoballer.com/player-news/joe-burrow-tee-higgins-active-for-bengals/2014130)
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston9 min ago   
+Active vs. Bengals](https://www.rotoballer.com/player-news/denzel-boston-quad-active-vs-bengals/2014122)
+[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk13 min ago   
+Could Make Commanders Debut Against Texans](https://www.rotoballer.com/player-news/brandon-aiyuk-expected-to-debut-next-week-vs-texans/2014117)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Emil Lilleberg15 min ago   
+Expected to Miss Time After Being Hurt Saturday](https://www.rotoballer.com/player-news/emil-lilleberg-expected-to-miss-time-after-being-hurt-saturday/2014129)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Warren Foegele19 min ago   
+Suffers Another Injury Blow](https://www.rotoballer.com/player-news/warren-foegele-suffers-another-injury-blow/2014120)
+[![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate23 min ago   
+Active vs. Commanders](https://www.rotoballer.com/player-news/carnell-tate-active-vs-commanders/2014111)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jake DeBrusk25 min ago   
+Exits Lineup Due to Lower-Body Injury](https://www.rotoballer.com/player-news/jake-debrusk-exits-lineup-due-to-lower-body-injury/2014114)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mackenzie Blackwood31 min ago   
+to Miss One Week](https://www.rotoballer.com/player-news/mackenzie-blackwood-to-miss-one-week/2014109)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Dan Vladar37 min ago   
+Flyers Place Dan Vladar on Injured Reserve](https://www.rotoballer.com/player-news/flyers-place-dan-vladar-on-injured-reserve/2014107)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brett Pesce39 min ago   
+Taken to Hospital with Throat Injury](https://www.rotoballer.com/player-news/brett-pesce-taken-to-hospital-with-throat-injury/2014105)
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Daniel Jones2 h ago   
 Staying with Falcons After Seahawks Pursuit](https://www.rotoballer.com/player-news/daniel-jones-staying-with-falcons-after-seahawks-pursuit/2013957)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.44 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans2 h ago   
+Expected to Be Active Against Giants](https://www.rotoballer.com/player-news/mike-evans-achilles-will-play-vs-giants/2014027)
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Tank Dell2 h ago   
+Expected to Play in Week 13](https://www.rotoballer.com/player-news/tank-dell-expected-to-play-in-week-13/2014022)
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.2 h ago   
 Expected to Play in Week 13](https://www.rotoballer.com/player-news/tank-dell-shoulder-and-wr-marvin-harrison-jr-hamstring-are-both-expected-to-play-sunday/2013982)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow50 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow3 h ago   
 Will Start Against Browns](https://www.rotoballer.com/player-news/joe-burrow-ankle-questionable-will-start-vs-browns/2014015)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson3 h ago   
 To Be Officially Released by Browns in March](https://www.rotoballer.com/player-news/deshaun-watson-to-be-officially-released-by-browns-in-march-after-another-surgery/2013987)
-[![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jordan Addison1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jordan Addison3 h ago   
 Considered a Game-Time Decision in Week 13](https://www.rotoballer.com/player-news/jordan-addison-thumb-game-time-decision-sunday/2013962)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Tari Eason1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Tari Eason3 h ago   
 Questionable Against Phoenix](https://www.rotoballer.com/player-news/tari-eason-questionable-against-phoenix/2014008)
-[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Rui Hachimura1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Michael Penix Jr.3 h ago   
+Expected to Play Against Lions](https://www.rotoballer.com/player-news/michael-penix-jr-back-questionable-expected-to-play-vs-lions/2013953)
+[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Rui Hachimura3 h ago   
 Good to Go Against Minnesota](https://www.rotoballer.com/player-news/rui-hachimura-good-to-go-against-minnesota/2014003)
-[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Darius Garland1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins3 h ago   
+Expected to Play in Week 13](https://www.rotoballer.com/player-news/tee-higgins-hamstring-questionable-expected-to-play/2013974)
+[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Darius Garland3 h ago   
 Cleared to Face Timberwolves on Sunday](https://www.rotoballer.com/player-news/darius-garland-cleared-to-face-timberwolves-on-sunday/2013999)
-[![](https://upload.wikimedia.org/wikipedia/en/d/dc/Phoenix_Suns_logo.svg) Dejounte Murray1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/dc/Phoenix_Suns_logo.svg) Dejounte Murray3 h ago   
 Iffy for Sunday](https://www.rotoballer.com/player-news/dejounte-murray-iffy-for-sunday/2013997)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) DeVonta Smith1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) DeVonta Smith3 h ago   
 Trending to Play Sunday](https://www.rotoballer.com/player-news/devonta-smith-glute-elbow-likely-to-play-sunday/2013972)
-[![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Cleveland_Cavaliers_logo.svg) Jarrett Allen1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Cleveland_Cavaliers_logo.svg) Jarrett Allen4 h ago   
 Questionable for Sunday](https://www.rotoballer.com/player-news/jarrett-allen-questionable-for-sunday/2013994)
-[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers4 h ago   
 Likely to Play vs. 49ers](https://www.rotoballer.com/player-news/malik-nabers-heel-likely-to-play-vs-49ers/2013965)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Matisse Thybulle1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Matisse Thybulle4 h ago   
 Good to Go Sunday](https://www.rotoballer.com/player-news/matisse-thybulle-good-to-go-sunday/2013990)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks4 h ago   
 Expected to Return Sunday](https://www.rotoballer.com/player-news/jonathon-brooks-groin-expected-to-return-in-week-13/2013940)
-[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Ajay Mitchell2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Ajay Mitchell4 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/ajay-mitchell-off-the-injury-report-for-sunday/2013970)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Matthew Golden2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Matthew Golden4 h ago   
 Expected to Play in Week 13](https://www.rotoballer.com/player-news/matthew-golden-expected-to-play-in-week-13/2013968)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Josh Jacobs2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Josh Jacobs4 h ago   
 Good to Go for Sunday](https://www.rotoballer.com/player-news/josh-jacobs-matthew-golden-both-questionable-are-good-to-go-against-the-saints/2013944)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy11 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy13 h ago   
 is Cleared to Play in Week 13](https://www.rotoballer.com/player-news/brock-purdy-will-play-vs-giants-off-injury-report/2013798)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Cooper Kupp11 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Cooper Kupp14 h ago   
 is Cleared for Monday's Contest](https://www.rotoballer.com/player-news/cooper-kupp-off-the-injury-report/2013777)
-[![](https://upload.wikimedia.org/wikipedia/commons/1/15/Dallas_Cowboys.svg) Jake Ferguson12 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/1/15/Dallas_Cowboys.svg) Jake Ferguson14 h ago   
 is Ruled Out for Week 13](https://www.rotoballer.com/player-news/jake-ferguson-ruled-out-for-week-13/2013728)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Scottie Barnes13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Scottie Barnes15 h ago   
 Cleared to Play Monday](https://www.rotoballer.com/player-news/scottie-barnes-cleared-to-play-monday/2013847)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Jalen Green13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Jalen Green15 h ago   
 Expected to Suit Up for New Orleans Monday](https://www.rotoballer.com/player-news/jalen-green-expected-to-suit-up-for-new-orleans-monday/2013830)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert15 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/rudy-gobert-off-the-injury-report-for-sunday/2013826)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball15 h ago   
 Stays on the Shelf Sunday](https://www.rotoballer.com/player-news/lamelo-ball-stays-on-the-shelf-sunday/2013819)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby16 h ago   
 Questionable for Sunday](https://www.rotoballer.com/player-news/og-anunoby-questionable-for-sunday/2013813)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Karl-Anthony Towns13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Karl-Anthony Towns16 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/karl-anthony-towns-off-the-injury-report-for-sunday/2013806)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Josh Green14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Josh Green16 h ago   
 to be Re-Evaluated in 10 Days](https://www.rotoballer.com/player-news/josh-green-to-be-re-evaluated-in-10-days/2013801)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry16 h ago   
 Expected to Return Monday](https://www.rotoballer.com/player-news/stephen-curry-expected-to-return-monday/2013796)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III16 h ago   
 Upgraded to Available Saturday](https://www.rotoballer.com/player-news/robert-williams-iii-upgraded-to-available-saturday/2013788)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Jrue Holiday14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Jrue Holiday16 h ago   
 Downgraded to Out Versus Grizzlies](https://www.rotoballer.com/player-news/jrue-holiday-downgraded-to-out-versus-grizzlies/2013785)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie16 h ago   
 Cleared to Face the Celtics Saturday](https://www.rotoballer.com/player-news/ebuka-okorie-cleared-to-face-the-celtics-saturday/2013783)
-[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers15 h ago   
-Expected to Play in Week 13](https://www.rotoballer.com/player-news/malik-nabers-expected-to-play-in-week-13/2013764)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kailer Yamamoto16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kailer Yamamoto18 h ago   
 Not Expected to Play Saturday](https://www.rotoballer.com/player-news/kailer-yamamoto-not-expected-to-play-saturday/2013767)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas18 h ago   
 Cleared to Return Saturday](https://www.rotoballer.com/player-news/martin-necas-cleared-to-return-saturday/2013755)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Dorofeyev16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Dorofeyev18 h ago   
 Week-to-Week with Lower-Body Injury](https://www.rotoballer.com/player-news/pavel-dorofeyev-week-to-week-with-lower-body-injury/2013750)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Andrei Svechnikov16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Andrei Svechnikov18 h ago   
 Remains Out Saturday](https://www.rotoballer.com/player-news/andrei-svechnikov-remains-out-saturday/2013748)
-[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) RJ Harvey16 h ago   
-Activated Off Injured Reserve, Expected to Play vs. Dolphins](https://www.rotoballer.com/player-news/r-j-harvey-activated-off-injured-reserve-expected-to-play-vs-dolphins/2013708)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow16 h ago   
-Expected to Play Against Browns](https://www.rotoballer.com/player-news/joe-burrow-ankle-expected-to-play-sunday/2013705)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman18 h ago   
 Misses Third Straight Game](https://www.rotoballer.com/player-news/victor-hedman-misses-third-straight-game/2013741)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov18 h ago   
 Anthony Cirelli to Remain Out Saturday](https://www.rotoballer.com/player-news/nikita-kucherov-anthony-cirelli-to-remain-out-saturday/2013731)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy16 h ago   
-Headed to New Jersey, Expected to Play Sunday](https://www.rotoballer.com/player-news/brock-purdy-cleared-to-start-sunday/2012624)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel19 h ago   
 Placed on Injured Reserve](https://www.rotoballer.com/player-news/brandon-hagel-placed-on-injured-reserve-2/2013720)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Jadarian Price18 h ago   
-Reportedly Out for the Season With Torn ACL](https://www.rotoballer.com/player-news/jadarian-price-torn-acl-out-for-season/2013669)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Jacksonville Jaguars19 h ago   
-Jessie Bates, Jaguars Agree to Three-Year Extension](https://www.rotoballer.com/player-news/jessie-bates-jaguars-agree-to-three-year-extension/2013650)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Harold Fannin Jr.20 h ago   
-Clears Concussion Protocol, Will Play Sunday](https://www.rotoballer.com/player-news/harold-fannin-jr-cleared-concussion-protocol-will-play-sunday/2013613)
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Jalen McMillan20 h ago   
-to be Activated From Injured Reserve](https://www.rotoballer.com/player-news/jalen-mcmillan-set-to-be-activated-from-injured-reserve/2013549)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Connor Dewar23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Connor Dewar1 d ago   
 Ready to Play Saturday](https://www.rotoballer.com/player-news/connor-dewar-ready-to-play-saturday/2013313)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie1 d ago   
 Upgraded to Questionable Saturday](https://www.rotoballer.com/player-news/ebuka-okorie-upgraded-to-questionable-saturday/2013307)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kaiden Guhle23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kaiden Guhle1 d ago   
 Remains on Shelf Saturday](https://www.rotoballer.com/player-news/kaiden-guhle-remains-on-shelf-saturday/2013305)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mattias Samuelsson23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mattias Samuelsson1 d ago   
 to Miss at Least One Month](https://www.rotoballer.com/player-news/mattias-samuelsson-to-miss-at-least-one-month/2013296)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kevin Korchinski23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kevin Korchinski1 d ago   
 to Miss Time with Upper-Body Injury](https://www.rotoballer.com/player-news/kevin-korchinski-to-miss-time-with-upper-body-injury/2013292)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ilya Lyubushkin23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) WPG1 d ago   
 Jets Acquire Ilya Lyubushkin From Predators](https://www.rotoballer.com/player-news/jets-acquire-ilya-lyubushkin-from-predators/2013285)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nino Niederreiter23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nino Niederreiter1 d ago   
 Traded to Predators](https://www.rotoballer.com/player-news/nino-niederreiter-traded-to-predators/2013269)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Vladimir Tarasenko23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Vladimir Tarasenko1 d ago   
 Rangers Bring Back Vladimir Tarasenko](https://www.rotoballer.com/player-news/rangers-bring-back-vladimir-tarasenko/2013265)
 [![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Yanic Konan Niederhauser1 d ago   
 Won't Travel Sunday](https://www.rotoballer.com/player-news/yanic-konan-niederhauser-wont-travel-sunday/2013226)
@@ -2232,18 +2362,6 @@ Won't Travel Sunday](https://www.rotoballer.com/player-news/yanic-konan-niederha
 Sidelined Again Saturday](https://www.rotoballer.com/player-news/yang-hansen-sidelined-again-saturday/2013222)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Casey Mittelstadt1 d ago   
 Could Be an Option Saturday](https://www.rotoballer.com/player-news/casey-mittelstadt-could-be-an-option-saturday/2012826)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak1 d ago   
-Could Return Saturday](https://www.rotoballer.com/player-news/david-pastrnak-could-return-saturday/2012814)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Adam Fox1 d ago   
-Sits Out Friday's Practice Due to Upper-Body Injury](https://www.rotoballer.com/player-news/adam-fox-sits-out-fridays-practice-due-to-upper-body-injury/2012808)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone1 d ago   
-to Remain Out Saturday](https://www.rotoballer.com/player-news/mark-stone-to-remain-out-saturday/2012802)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Gavin McKenna1 d ago   
-Questionable to Play Saturday](https://www.rotoballer.com/player-news/gavin-mckenna-questionable-to-play-saturday/2012798)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kiefer Sherwood1 d ago   
-Available Against Islanders Friday](https://www.rotoballer.com/player-news/kiefer-sherwood-available-against-islanders-friday/2012780)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Leo Carlsson1 d ago   
-Set to Return Friday](https://www.rotoballer.com/player-news/leo-carlsson-set-to-return-friday/2012771)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Nick Pivetta4 d ago   
 in Agreement With Nationals](https://www.rotoballer.com/player-news/nick-pivetta-in-agreement-with-nationals/2009878)
 [![](https://upload.wikimedia.org/wikipedia/commons/a/ac/Arizona_Diamondbacks_logo_teal.svg) Ketel Marte4 d ago   
@@ -2286,7 +2404,7 @@ Extended by Marlins](https://www.rotoballer.com/player-news/javier-sanoja-extend
 Agrees to Deal With Giants](https://www.rotoballer.com/player-news/kenley-jansen-agrees-to-deal-with-giants-pending-physical/2008168)
 [Power your platform with our news](https://www.rotoballer.com/free-fantasy-sports-news-widgets-and-apis/335167)
 [View all NFL News](https://www.rotoballer.com/player-news?sport=nfl)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-RotoBaller-small.png)](https://www.rotoballer.com/x)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
 ####  [RANKINGS](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) HALF-PPR STD PPR
 QB
 RB
@@ -2387,10 +2505,10 @@ RP
 27
 [View All Players](https://www.rotoballer.com/fantasy-baseball-rankings/440514)
 #### [MORE RECENT ARTICLES](https://www.rotoballer.com/category/nfl/fantasy-football-advice-analysis)
+[ Updated Week 13 Fantasy Football Projections ](https://www.rotoballer.com/updated-fantasy-football-projections-for-week-13-rb-wr-te-qb-d-st-k-2026/2014086)
+[ Week 13 Fantasy Football Rankings ](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
+[ Week 13 Matchups: Start 'Em, Sit 'Em ](https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-13-2026/2011380)
 [ Key Starters & Tough Calls: Week 13 ](https://www.rotoballer.com/key-fantasy-football-starts-and-sits-for-week-13-2026/2013733)
-[ RotoBaller Staff Bold Predictions ](https://www.rotoballer.com/5-fantasy-football-bold-predictions-for-week-13-rotoballer-staff-picks/2012946)
-[ Start/Sit Chart - All Week 13 MNF Matchups ](https://www.rotoballer.com/mnf-start-sit-chart-week-13-fantasy-football-matchups-for-monday-night-football-2026/2012948)
-[ Best Week 13 Kicker Streamers to Start ](https://www.rotoballer.com/week-13-kicker-streamers-best-fantasy-kicker-pickups-starts-2026/2011302)
 ##### friends of rotoballer
 [![](https://cdn.rotoballer.com/2021/06/siriusxm-fantasy-sports-radio1.png)](https://www.siriusxm.com/fantasysportsradio/weeklyschedule) ![](https://cdn.rotoballer.com/2021/06/sportsdata.io-logo.png)![](https://www.rotoballer.com/wp-content/uploads/2026/03/Novig-black-logo.png) ![](https://cdn.rotoballer.com/2021/06/dfs-army-logo.png)![](https://cdn.rotoballer.com/2017/05/real-time-fantasy-sports-1.png)![](https://cdn.rotoballer.com/2021/06/fleaflicker-logo.png) [![](https://cdn.rotoballer.com/2021/04/prize-picks-logo.png)](https://www.rotoballer.com/prize) ![](https://www.rotoballer.com/wp-content/uploads/2023/09/ffpc-logo-small.png)![](https://www.rotoballer.com/wp-content/uploads/2026/09/Fantasy-Genius-logo.png)![](https://cdn.rotoballer.com/2024/08/sharp-app-logo.png)![](https://cdn.rotoballer.com/2023/05/LineStar-DFS-App-Logo.png) ![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-logo.png)
   * [CONTACT US](https://www.rotoballer.com/contact-us)
@@ -2412,7 +2530,6 @@ Information from your device can be used to personalize your ad experience.
   
 [Do not sell or share my personal information.](https://www.rotoballer.com/)
 A Raptive Partner Site
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&halo_id=060ixdaju6a659796999a9f999b9d9a6666uokewi0e0y6260666e6o666g6k6e00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26auid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MjYxNjkxNy1PM1ZQTFBQSC1UNVNa&id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 
@@ -2931,113 +3048,125 @@ Think your access is wrong? Contact us here
   * [NHL](https://www.rotoballer.com/week-12-nfl-props-best-player-prop-bets-2026-2/2012867)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Daniel Jones3 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow2 min ago   
+Active for Bengals](https://www.rotoballer.com/player-news/joe-burrow-tee-higgins-active-for-bengals/2014130)
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston9 min ago   
+Active vs. Bengals](https://www.rotoballer.com/player-news/denzel-boston-quad-active-vs-bengals/2014122)
+[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Brandon Aiyuk13 min ago   
+Could Make Commanders Debut Against Texans](https://www.rotoballer.com/player-news/brandon-aiyuk-expected-to-debut-next-week-vs-texans/2014117)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Emil Lilleberg15 min ago   
+Expected to Miss Time After Being Hurt Saturday](https://www.rotoballer.com/player-news/emil-lilleberg-expected-to-miss-time-after-being-hurt-saturday/2014129)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Warren Foegele19 min ago   
+Suffers Another Injury Blow](https://www.rotoballer.com/player-news/warren-foegele-suffers-another-injury-blow/2014120)
+[![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate23 min ago   
+Active vs. Commanders](https://www.rotoballer.com/player-news/carnell-tate-active-vs-commanders/2014111)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jake DeBrusk25 min ago   
+Exits Lineup Due to Lower-Body Injury](https://www.rotoballer.com/player-news/jake-debrusk-exits-lineup-due-to-lower-body-injury/2014114)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mackenzie Blackwood31 min ago   
+to Miss One Week](https://www.rotoballer.com/player-news/mackenzie-blackwood-to-miss-one-week/2014109)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Dan Vladar37 min ago   
+Flyers Place Dan Vladar on Injured Reserve](https://www.rotoballer.com/player-news/flyers-place-dan-vladar-on-injured-reserve/2014107)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brett Pesce39 min ago   
+Taken to Hospital with Throat Injury](https://www.rotoballer.com/player-news/brett-pesce-taken-to-hospital-with-throat-injury/2014105)
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Daniel Jones2 h ago   
 Staying with Falcons After Seahawks Pursuit](https://www.rotoballer.com/player-news/daniel-jones-staying-with-falcons-after-seahawks-pursuit/2013957)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans16 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans2 h ago   
 Expected to Be Active Against Giants](https://www.rotoballer.com/player-news/mike-evans-achilles-will-play-vs-giants/2014027)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Tank Dell37 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Tank Dell2 h ago   
 Expected to Play in Week 13](https://www.rotoballer.com/player-news/tank-dell-expected-to-play-in-week-13/2014022)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.44 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.2 h ago   
 Expected to Play in Week 13](https://www.rotoballer.com/player-news/tank-dell-shoulder-and-wr-marvin-harrison-jr-hamstring-are-both-expected-to-play-sunday/2013982)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow50 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow3 h ago   
 Will Start Against Browns](https://www.rotoballer.com/player-news/joe-burrow-ankle-questionable-will-start-vs-browns/2014015)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Deshaun Watson3 h ago   
 To Be Officially Released by Browns in March](https://www.rotoballer.com/player-news/deshaun-watson-to-be-officially-released-by-browns-in-march-after-another-surgery/2013987)
-[![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jordan Addison1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) Jordan Addison3 h ago   
 Considered a Game-Time Decision in Week 13](https://www.rotoballer.com/player-news/jordan-addison-thumb-game-time-decision-sunday/2013962)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Tari Eason1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Tari Eason3 h ago   
 Questionable Against Phoenix](https://www.rotoballer.com/player-news/tari-eason-questionable-against-phoenix/2014008)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Michael Penix Jr.1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Michael Penix Jr.3 h ago   
 Expected to Play Against Lions](https://www.rotoballer.com/player-news/michael-penix-jr-back-questionable-expected-to-play-vs-lions/2013953)
-[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Rui Hachimura1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Rui Hachimura3 h ago   
 Good to Go Against Minnesota](https://www.rotoballer.com/player-news/rui-hachimura-good-to-go-against-minnesota/2014003)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Tee Higgins3 h ago   
 Expected to Play in Week 13](https://www.rotoballer.com/player-news/tee-higgins-hamstring-questionable-expected-to-play/2013974)
-[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Darius Garland1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Darius Garland3 h ago   
 Cleared to Face Timberwolves on Sunday](https://www.rotoballer.com/player-news/darius-garland-cleared-to-face-timberwolves-on-sunday/2013999)
-[![](https://upload.wikimedia.org/wikipedia/en/d/dc/Phoenix_Suns_logo.svg) Dejounte Murray1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/dc/Phoenix_Suns_logo.svg) Dejounte Murray3 h ago   
 Iffy for Sunday](https://www.rotoballer.com/player-news/dejounte-murray-iffy-for-sunday/2013997)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) DeVonta Smith1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) DeVonta Smith3 h ago   
 Trending to Play Sunday](https://www.rotoballer.com/player-news/devonta-smith-glute-elbow-likely-to-play-sunday/2013972)
-[![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Cleveland_Cavaliers_logo.svg) Jarrett Allen1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Cleveland_Cavaliers_logo.svg) Jarrett Allen4 h ago   
 Questionable for Sunday](https://www.rotoballer.com/player-news/jarrett-allen-questionable-for-sunday/2013994)
-[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers4 h ago   
 Likely to Play vs. 49ers](https://www.rotoballer.com/player-news/malik-nabers-heel-likely-to-play-vs-49ers/2013965)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Matisse Thybulle1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Matisse Thybulle4 h ago   
 Good to Go Sunday](https://www.rotoballer.com/player-news/matisse-thybulle-good-to-go-sunday/2013990)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Jonathon Brooks4 h ago   
 Expected to Return Sunday](https://www.rotoballer.com/player-news/jonathon-brooks-groin-expected-to-return-in-week-13/2013940)
-[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Ajay Mitchell2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Ajay Mitchell4 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/ajay-mitchell-off-the-injury-report-for-sunday/2013970)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Matthew Golden2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Matthew Golden4 h ago   
 Expected to Play in Week 13](https://www.rotoballer.com/player-news/matthew-golden-expected-to-play-in-week-13/2013968)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Josh Jacobs2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Josh Jacobs4 h ago   
 Good to Go for Sunday](https://www.rotoballer.com/player-news/josh-jacobs-matthew-golden-both-questionable-are-good-to-go-against-the-saints/2013944)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy11 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy13 h ago   
 is Cleared to Play in Week 13](https://www.rotoballer.com/player-news/brock-purdy-will-play-vs-giants-off-injury-report/2013798)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Cooper Kupp11 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Cooper Kupp14 h ago   
 is Cleared for Monday's Contest](https://www.rotoballer.com/player-news/cooper-kupp-off-the-injury-report/2013777)
-[![](https://upload.wikimedia.org/wikipedia/commons/1/15/Dallas_Cowboys.svg) Jake Ferguson12 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/1/15/Dallas_Cowboys.svg) Jake Ferguson14 h ago   
 is Ruled Out for Week 13](https://www.rotoballer.com/player-news/jake-ferguson-ruled-out-for-week-13/2013728)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Scottie Barnes13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Scottie Barnes15 h ago   
 Cleared to Play Monday](https://www.rotoballer.com/player-news/scottie-barnes-cleared-to-play-monday/2013847)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Jalen Green13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Jalen Green15 h ago   
 Expected to Suit Up for New Orleans Monday](https://www.rotoballer.com/player-news/jalen-green-expected-to-suit-up-for-new-orleans-monday/2013830)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Rudy Gobert15 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/rudy-gobert-off-the-injury-report-for-sunday/2013826)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball15 h ago   
 Stays on the Shelf Sunday](https://www.rotoballer.com/player-news/lamelo-ball-stays-on-the-shelf-sunday/2013819)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) OG Anunoby16 h ago   
 Questionable for Sunday](https://www.rotoballer.com/player-news/og-anunoby-questionable-for-sunday/2013813)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Karl-Anthony Towns13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Karl-Anthony Towns16 h ago   
 Off the Injury Report for Sunday](https://www.rotoballer.com/player-news/karl-anthony-towns-off-the-injury-report-for-sunday/2013806)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Josh Green14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Josh Green16 h ago   
 to be Re-Evaluated in 10 Days](https://www.rotoballer.com/player-news/josh-green-to-be-re-evaluated-in-10-days/2013801)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry16 h ago   
 Expected to Return Monday](https://www.rotoballer.com/player-news/stephen-curry-expected-to-return-monday/2013796)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Robert Williams III16 h ago   
 Upgraded to Available Saturday](https://www.rotoballer.com/player-news/robert-williams-iii-upgraded-to-available-saturday/2013788)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Jrue Holiday14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Jrue Holiday16 h ago   
 Downgraded to Out Versus Grizzlies](https://www.rotoballer.com/player-news/jrue-holiday-downgraded-to-out-versus-grizzlies/2013785)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie14 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie16 h ago   
 Cleared to Face the Celtics Saturday](https://www.rotoballer.com/player-news/ebuka-okorie-cleared-to-face-the-celtics-saturday/2013783)
-[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers15 h ago   
-Expected to Play in Week 13](https://www.rotoballer.com/player-news/malik-nabers-expected-to-play-in-week-13/2013764)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kailer Yamamoto16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kailer Yamamoto18 h ago   
 Not Expected to Play Saturday](https://www.rotoballer.com/player-news/kailer-yamamoto-not-expected-to-play-saturday/2013767)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Martin Necas18 h ago   
 Cleared to Return Saturday](https://www.rotoballer.com/player-news/martin-necas-cleared-to-return-saturday/2013755)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Dorofeyev16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Dorofeyev18 h ago   
 Week-to-Week with Lower-Body Injury](https://www.rotoballer.com/player-news/pavel-dorofeyev-week-to-week-with-lower-body-injury/2013750)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Andrei Svechnikov16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Andrei Svechnikov18 h ago   
 Remains Out Saturday](https://www.rotoballer.com/player-news/andrei-svechnikov-remains-out-saturday/2013748)
-[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) RJ Harvey16 h ago   
-Activated Off Injured Reserve, Expected to Play vs. Dolphins](https://www.rotoballer.com/player-news/r-j-harvey-activated-off-injured-reserve-expected-to-play-vs-dolphins/2013708)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow16 h ago   
-Expected to Play Against Browns](https://www.rotoballer.com/player-news/joe-burrow-ankle-expected-to-play-sunday/2013705)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Victor Hedman18 h ago   
 Misses Third Straight Game](https://www.rotoballer.com/player-news/victor-hedman-misses-third-straight-game/2013741)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov18 h ago   
 Anthony Cirelli to Remain Out Saturday](https://www.rotoballer.com/player-news/nikita-kucherov-anthony-cirelli-to-remain-out-saturday/2013731)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy16 h ago   
-Headed to New Jersey, Expected to Play Sunday](https://www.rotoballer.com/player-news/brock-purdy-cleared-to-start-sunday/2012624)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brandon Hagel19 h ago   
 Placed on Injured Reserve](https://www.rotoballer.com/player-news/brandon-hagel-placed-on-injured-reserve-2/2013720)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Connor Dewar23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Connor Dewar1 d ago   
 Ready to Play Saturday](https://www.rotoballer.com/player-news/connor-dewar-ready-to-play-saturday/2013313)
-[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Ebuka Okorie1 d ago   
 Upgraded to Questionable Saturday](https://www.rotoballer.com/player-news/ebuka-okorie-upgraded-to-questionable-saturday/2013307)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kaiden Guhle23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kaiden Guhle1 d ago   
 Remains on Shelf Saturday](https://www.rotoballer.com/player-news/kaiden-guhle-remains-on-shelf-saturday/2013305)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mattias Samuelsson23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mattias Samuelsson1 d ago   
 to Miss at Least One Month](https://www.rotoballer.com/player-news/mattias-samuelsson-to-miss-at-least-one-month/2013296)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kevin Korchinski23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kevin Korchinski1 d ago   
 to Miss Time with Upper-Body Injury](https://www.rotoballer.com/player-news/kevin-korchinski-to-miss-time-with-upper-body-injury/2013292)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ilya Lyubushkin23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) WPG1 d ago   
 Jets Acquire Ilya Lyubushkin From Predators](https://www.rotoballer.com/player-news/jets-acquire-ilya-lyubushkin-from-predators/2013285)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nino Niederreiter23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nino Niederreiter1 d ago   
 Traded to Predators](https://www.rotoballer.com/player-news/nino-niederreiter-traded-to-predators/2013269)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Vladimir Tarasenko23 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Vladimir Tarasenko1 d ago   
 Rangers Bring Back Vladimir Tarasenko](https://www.rotoballer.com/player-news/rangers-bring-back-vladimir-tarasenko/2013265)
 [![](https://upload.wikimedia.org/wikipedia/en/e/ed/Los_Angeles_Clippers_%282024%29.svg) Yanic Konan Niederhauser1 d ago   
 Won't Travel Sunday](https://www.rotoballer.com/player-news/yanic-konan-niederhauser-wont-travel-sunday/2013226)
@@ -3045,18 +3174,6 @@ Won't Travel Sunday](https://www.rotoballer.com/player-news/yanic-konan-niederha
 Sidelined Again Saturday](https://www.rotoballer.com/player-news/yang-hansen-sidelined-again-saturday/2013222)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Casey Mittelstadt1 d ago   
 Could Be an Option Saturday](https://www.rotoballer.com/player-news/casey-mittelstadt-could-be-an-option-saturday/2012826)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) David Pastrnak1 d ago   
-Could Return Saturday](https://www.rotoballer.com/player-news/david-pastrnak-could-return-saturday/2012814)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Adam Fox1 d ago   
-Sits Out Friday's Practice Due to Upper-Body Injury](https://www.rotoballer.com/player-news/adam-fox-sits-out-fridays-practice-due-to-upper-body-injury/2012808)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mark Stone1 d ago   
-to Remain Out Saturday](https://www.rotoballer.com/player-news/mark-stone-to-remain-out-saturday/2012802)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Gavin McKenna1 d ago   
-Questionable to Play Saturday](https://www.rotoballer.com/player-news/gavin-mckenna-questionable-to-play-saturday/2012798)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kiefer Sherwood1 d ago   
-Available Against Islanders Friday](https://www.rotoballer.com/player-news/kiefer-sherwood-available-against-islanders-friday/2012780)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Leo Carlsson1 d ago   
-Set to Return Friday](https://www.rotoballer.com/player-news/leo-carlsson-set-to-return-friday/2012771)
 [![](https://upload.wikimedia.org/wikipedia/commons/e/e2/SD_Logo_Brown.svg) Nick Pivetta4 d ago   
 in Agreement With Nationals](https://www.rotoballer.com/player-news/nick-pivetta-in-agreement-with-nationals/2009878)
 [![](https://upload.wikimedia.org/wikipedia/commons/a/ac/Arizona_Diamondbacks_logo_teal.svg) Ketel Marte4 d ago   
@@ -3200,10 +3317,10 @@ RP
 27
 [View All Players](https://www.rotoballer.com/fantasy-baseball-rankings/440514)
 #### [MORE RECENT ARTICLES](https://www.rotoballer.com/category/nfl/fantasy-football-advice-analysis)
+[ Week 13 Fantasy Football Rankings ](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
+[ Week 13 Matchups: Start 'Em, Sit 'Em ](https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-13-2026/2011380)
 [ Key Starters & Tough Calls: Week 13 ](https://www.rotoballer.com/key-fantasy-football-starts-and-sits-for-week-13-2026/2013733)
 [ RotoBaller Staff Bold Predictions ](https://www.rotoballer.com/5-fantasy-football-bold-predictions-for-week-13-rotoballer-staff-picks/2012946)
-[ Start/Sit Chart - All Week 13 MNF Matchups ](https://www.rotoballer.com/mnf-start-sit-chart-week-13-fantasy-football-matchups-for-monday-night-football-2026/2012948)
-[ Best Week 13 Kicker Streamers to Start ](https://www.rotoballer.com/week-13-kicker-streamers-best-fantasy-kicker-pickups-starts-2026/2011302)
 ##### friends of rotoballer
 [![](https://cdn.rotoballer.com/2021/06/siriusxm-fantasy-sports-radio1.png)](https://www.siriusxm.com/fantasysportsradio/weeklyschedule) ![](https://cdn.rotoballer.com/2021/06/sportsdata.io-logo.png)![](https://www.rotoballer.com/wp-content/uploads/2026/03/Novig-black-logo.png) ![](https://cdn.rotoballer.com/2021/06/dfs-army-logo.png)![](https://cdn.rotoballer.com/2017/05/real-time-fantasy-sports-1.png)![](https://cdn.rotoballer.com/2021/06/fleaflicker-logo.png) [![](https://cdn.rotoballer.com/2021/04/prize-picks-logo.png)](https://www.rotoballer.com/prize) ![](https://www.rotoballer.com/wp-content/uploads/2023/09/ffpc-logo-small.png)![](https://www.rotoballer.com/wp-content/uploads/2026/09/Fantasy-Genius-logo.png)![](https://cdn.rotoballer.com/2024/08/sharp-app-logo.png)![](https://cdn.rotoballer.com/2023/05/LineStar-DFS-App-Logo.png) ![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-logo.png)
   * [CONTACT US](https://www.rotoballer.com/contact-us)
