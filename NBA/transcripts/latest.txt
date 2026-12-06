@@ -1,9 +1,11 @@
-# NBA transcripts | 2026-12-06 | updated 2026-12-06 16:35 ET
+# NBA transcripts | 2026-12-06 | updated 2026-12-06 17:05 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 3 files in NBA/transcripts/2026-12-06:
+# 5 files in NBA/transcripts/2026-12-06:
 NBA/transcripts/2026-12-06/-h6lrjDVH7U_LockedOnNBA_GAME_NIGHT_Jayson_Tatum_s_THIRD_Quarter_FURY_sends_Boston_Celtics_to_N.txt
+NBA/transcripts/2026-12-06/0Y_7729ppyE_PickDawgz_NBA_Alternate_Line_Prediction_12_06_26_The_Extendo_Clip.txt
 NBA/transcripts/2026-12-06/RVX4JO-bxBw_CallingOurShot_19_4_Run_Sunday_s_NBA_Best_Picks_and_Predictions_for_December_6th.txt
 NBA/transcripts/2026-12-06/a2Z9_dFosK8_PickDawgz_NBA_Picks_Today_12_6_26_Best_Sunday_NBA_Bets_are_ON_DECK.txt
+NBA/transcripts/2026-12-06/fzmFghykny0_PickDawgz_NBA_Picks_Sunday_12_6_26_Jay_s_NBA_Jam_Session.txt
 
 # this run:
 UPCOMING ActionNetwork m_XXMm3grlA Top NBA Picks, Player Props & Best Bets for Monday 12/7! | B  (not aired yet - scheduled for 12/06/26 11:00PM)
@@ -31,7 +33,7 @@ NONE    channel SlopRules: nothing new in the date window (or everything already
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-DEFER   PickDawgz fzmFghykny0 NBA Picks Sunday 12/6/26 | Jay's NBA Jam Session  (YouTube rate limit - stopping transcript pulls this run)
-DEFER   PickDawgz 0Y_7729ppyE NBA Alternate Line Prediction 12/06/26 | The Extendo Clip  (YouTube rate limit hit earlier this run)
+NEW     NBA/transcripts/2026-12-06/fzmFghykny0_PickDawgz_NBA_Picks_Sunday_12_6_26_Jay_s_NBA_Jam_Session.txt  (1,997 words)
+NEW     NBA/transcripts/2026-12-06/0Y_7729ppyE_PickDawgz_NBA_Alternate_Line_Prediction_12_06_26_The_Extendo_Clip.txt  (885 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    deferred videos are picked up automatically on the next scheduled run
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
