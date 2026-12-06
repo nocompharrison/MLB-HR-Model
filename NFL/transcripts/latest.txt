@@ -1,6 +1,6 @@
-# NFL transcripts | week 13 | updated 2026-12-06 06:47 ET
+# NFL transcripts | week 13 | updated 2026-12-06 11:57 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 96 files in NFL/transcripts/week-13:
+# 98 files in NFL/transcripts/week-13:
 NFL/transcripts/week-13/-91JUPZvxyE_PlayerProfiler_Fantasy_Football_Playoff_Prep_Best_Defenses_QB_Shakeups_Value_Killers.txt
 NFL/transcripts/week-13/-SOxP7YafF8_TheAudible_Join_Matt_Waldman_and_Jeff_Bell_for_Week_13_Thursday_Night_Audible_LIV.txt
 NFL/transcripts/week-13/-_y3xVUu8bE_ActionNetwork_Top_Week_13_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
@@ -44,6 +44,7 @@ NFL/transcripts/week-13/PohXrYNfcK8_SGPN_Dolphins_vs_Broncos_Prediction_Picks_Be
 NFL/transcripts/week-13/Q1nXdLdsnJ8_ShipItNation_Chiefs_vs_Rams_NFL_DFS_Showdown_TNF_Week_13_Showdown_Shippers_Picks_Pl.txt
 NFL/transcripts/week-13/QvPWTuKQ-uM_LandYourBets_10_NFL_Player_Prop_Bets_For_Week_13_Free_NFL_Best_Bets_December_6.txt
 NFL/transcripts/week-13/RZgt9l13LVg_Stokastic_Chiefs_Rams_Showdown_Strategy_TNF_Week_13_DFS_Picks_NFL_DFS_Strategy.txt
+NFL/transcripts/week-13/Rj3aryZIzjg_ShipItNation_NFL_DFS_Week_13_Sunday_Shippers_Main_Slate_DraftKings_FanDuel_Picks_Pl.txt
 NFL/transcripts/week-13/ScaLA8TpXdA_CallingOurShot_NFL_Week_13_Best_Picks_Predictions.txt
 NFL/transcripts/week-13/Shu6t82NlHk_CallingOurShot_The_Best_NFL_Parlays_Player_Props_for_Week_13.txt
 NFL/transcripts/week-13/SxKevM8qnj4_SGPN_Cowboys_vs_Seahawks_Prediction_Picks_Best_Bets_NFL_Week_13.txt
@@ -83,6 +84,7 @@ NFL/transcripts/week-13/nIHPfmhunPQ_PlayerProfiler_Plays_of_the_Week_Top_Plays_a
 NFL/transcripts/week-13/oL9DXzQyEW0_SGPN_NFL_Week_13_Picks_Best_Bets_Predictions.txt
 NFL/transcripts/week-13/oY9J8e5ayNk_Footballers_Week_13_Waivers_Streamers_Witch_Targets_Fantasy_Football_2026_Ep_2025.txt
 NFL/transcripts/week-13/onELyZvrKS0_FantasyAlarm_Fantasy_Football_Week_13_Trade_Advice_Buy_Low_Sell_High_Lineup_Starts.txt
+NFL/transcripts/week-13/qtx_QM1kKNg_PickDawgz_NFL_Picks_Predictions_For_Today_Sunday_12_6_26_FREE_NFL_Best_Bets_and.txt
 NFL/transcripts/week-13/r5-yfBUfz3g_TheAudible_Can_the_Broncos_offense_bounce_back_Week_13_preview_Part_2_The_Audible.txt
 NFL/transcripts/week-13/rkHn49E7ISc_SGPN_NFL_Week_13_Locks_Dogs_Teasers_Best_Bets.txt
 NFL/transcripts/week-13/sa8yeeInezE_ShipItNation_NFL_DFS_Week_13_Cash_Game_Countdown_DraftKings_FanDuel_DFS_Strategy_an.txt
@@ -102,38 +104,35 @@ NFL/transcripts/week-13/z28ZFQKD0ko_BettingPros_Top_10_NFL_Player_Props_Picks_fo
 NONE    channel Footballers: nothing new in the date window (or everything already saved)
 NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-13/I5ltpNkrtdg_RotoGrinders_NFL_DFS_Tournament_Strategy_for_Week_13_on_DraftKings_FanDuel.txt  (10,021 words)
-UPCOMING RotoGrinders WCx1LMiDOaY LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (not aired yet - scheduled for 12/06/26 9:30AM)
+NOCAPS  RotoGrinders WCx1LMiDOaY LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (no captions; Groq: still live - audio not final yet)
 UPCOMING RotoGrinders K7WmrOD4qyw Cowboys vs. Seahawks MNF Showdown! - NFL DFS Picks & Strateg  (not aired yet - scheduled for 12/07/26 7:30PM)
 UPCOMING RotoGrinders uWLbwoGKJEI Texans vs. Steelers SNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/06/26 7:30PM)
+NOCAPS  ShipItNation UaBq3Znple8 NFL DFS Week 13 Contrarian Constructions | Main Slate DraftK  (no captions; Groq: still live - audio not final yet)
+NEW     NFL/transcripts/week-13/Rj3aryZIzjg_ShipItNation_NFL_DFS_Week_13_Sunday_Shippers_Main_Slate_DraftKings_FanDuel_Picks_Pl.txt  (15,810 words, via Groq)
 UPCOMING ShipItNation l5tJKcALiLo Texans vs Steelers NFL DFS Showdown | SNF Week 13 Sunday Swe  (not aired yet - scheduled for 12/06/26 6:00PM)
-UPCOMING ShipItNation UaBq3Znple8 NFL DFS Week 13 Contrarian Constructions | Main Slate DraftK  (not aired yet - scheduled for 12/06/26 11:30AM)
-UPCOMING ShipItNation Rj3aryZIzjg NFL DFS Week 13 Sunday Shippers | Main Slate DraftKings & Fa  (not aired yet - scheduled for 12/06/26 9:00AM)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 UPCOMING SGPNPropcast TU2Ce9w-C9Q NFL Week 13 Monday Night Football Player Props - 12/7/26  (not aired yet - scheduled for 12/07/26 11:05AM)
-UPCOMING ActionNetwork yXsFvjHaloQ NFL Betting Picks LIVE: Best Bets, Player Props & Parlays fo  (not aired yet - scheduled for 12/06/26 11:00AM)
-UPCOMING DFSArmy NGCZJq1z6kI NFL Week 13  | DFS Pre-Lock Show | DFS Army  (not aired yet - scheduled for 12/06/26 11:00AM)
+NOCAPS  ActionNetwork yXsFvjHaloQ NFL Betting Picks LIVE: Best Bets, Player Props & Parlays fo  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  DFSArmy NGCZJq1z6kI NFL Week 13  | DFS Pre-Lock Show | DFS Army  (no captions; Groq: still live - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-13/tvWUKfL4QhQ_TheAudible_Week_13_Ask_Me_Anything_Livestream_with_Bob_Harris.txt  (10,422 words)
-UPCOMING PlayerProfiler b00SxgmfCDk Week 13 Start/Sits with Chuck Bass and The Podfather  (not aired yet - scheduled for 12/06/26 9:00AM)
+NONE    channel TheAudible: nothing new in the date window (or everything already saved)
+NOCAPS  PlayerProfiler b00SxgmfCDk Week 13 Start/Sits with Chuck Bass and The Podfather  (no captions; Groq: live stream still processing - audio not final yet)
 SKIPPED Stokastic jkw5poK602k NFL DFS Showdown Live Before Lock | Chiefs-Rams TNF Week 13   (age-restricted on YouTube - needs a signed-in cookie file to pull; no VPN rotation)
-NEW     NFL/transcripts/week-13/UPs242ugXX8_BettingPros_Top_4_Bets_for_Sunday_NFL_Week_13_Best_Bets_Football_Betting_Predictio.txt  (2,959 words)
+NOCAPS  Stokastic Jlso-J6z0yY NFL DFS Live Before Lock | Week 13 NFL DFS Picks for DraftKi  (no captions; Groq: still live - audio not final yet)
 UPCOMING BettingPros jAE2zjlmj28 Sunday NFL Week 13 Best Bets | Expert Picks, Predictions & P  (not aired yet - scheduled for 12/06/26 12:00PM)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-13/e4c3OqSDvMs_FantasyAces_Best_NFL_Picks_Bets_for_Sunday_12_06.txt  (4,472 words)
-DEFER   PickDawgz CAQFahALS_k Free NFL Betting Picks & Predictions Today 12/06/2026 | Bria  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
-DEFER   PickDawgz qtx_QM1kKNg NFL Picks & Predictions For Today Sunday 12/6/26 | FREE NFL   (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
+NOCAPS  FantasyAlarm J-CA29vxIRo Fantasy Football Week 13 Start/Sit, Best Bets & DFS Picks &   (no captions; Groq: still live - audio not final yet)
+NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 DEFER   PickDawgz MNR7fd_GLMs NFL Picks and Predictions 12/6/26 : The Lowdown With Jeremy   (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
 DEFER   PickDawgz 6LaTrnoWW2I NFL Picks and Predictions for Today 12/6/2026 | Dawg of the   (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
 DEFER   PickDawgz N9q_oFg1Hn8 NFL Week 13 Picks Today 12/6/26 - Best Sunday NFL Bets are O  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
-DEFER   PickDawgz YTWZ4BT4BgM NFL Week 13 Picks & Predictions NFL Best Bets | Ron's Rundow  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
-NEW     NFL/transcripts/week-13/NWXnz8-GVIk_PickDawgz_HOUSTON_TEXANS_VS_PITTSBURGH_STEELERS_FREE_NFL_PICK_PREDICTION_The_Yan.txt  (400 words)
-NEW     NFL/transcripts/week-13/LvUKhnOw_sY_PickDawgz_EAGLES_VS_CARDINALS_12_6_26_NFL_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDI.txt  (2,323 words)
+DEFER   PickDawgz CAQFahALS_k Free NFL Betting Picks & Predictions Today 12/06/2026 | Bria  (still rate-limited after a new IP - will retry next run)
+NEW     NFL/transcripts/week-13/qtx_QM1kKNg_PickDawgz_NFL_Picks_Predictions_For_Today_Sunday_12_6_26_FREE_NFL_Best_Bets_and.txt  (2,747 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
