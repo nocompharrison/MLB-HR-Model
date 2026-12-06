@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-6-150233 | fetched: 2026-12-06 18:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-6-150233 | fetched: 2026-12-06 18:37 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 6
 Get the best NBA bets today, with expert player prop picks on points, points + rebounds and PRA, plus odds from top sportsbooks for Sunday's seven-game Dec. 6 NBA slate.
@@ -40,6 +40,16 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
+[Bucky Irving](https://www.rotowire.com/football/player/bucky-irving-17784)
+Tops 100 scrimmage yards in Week 13 win
+NFL
+Tampa Bay Buccaneers
+  * ![Houston Rockets](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)
+Sniffs triple-double in win
+NBA
+Houston Rockets
   * ![Los Angeles Chargers](https://assets.rotowire.com/images/teamlogo/football/LAC.svg?v=12)
 [Ladd McConkey](https://www.rotowire.com/football/player/ladd-mcconkey-17724)
 Tops century mark in Week 13 loss
@@ -55,16 +65,6 @@ Los Angeles Chargers
 Finger injury isn't concerning
 NFL
 Chicago Bears
-  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
-[Malik Nabers](https://www.rotowire.com/football/player/malik-nabers-17704)
-Limited to 27 yards in loss
-NFL
-New York Giants
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Keenan Allen](https://www.rotowire.com/football/player/keenan-allen-8627)
-Turns back clock with 99 yards, TD
-NFL
-San Francisco 49ers
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -96,6 +96,11 @@ Seattle Mariners
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Houston Rockets](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)
+Sniffs triple-double in win
+NBA
+Houston Rockets
   * ![New Orleans Pelicans](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
 [Jalen Green](https://www.rotowire.com/basketball/player/jalen-green-5230)
 Will make Pelicans' debut Monday
@@ -106,24 +111,24 @@ New Orleans Pelicans
 Iffy for Monday
 NBA
 Miami Heat
+  * ![Phoenix Suns](https://assets.rotowire.com/images/teamlogo/basketball/100PHX.png?v=10)
+[Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711)
+Drops 31 points again Sunday
+NBA
+Phoenix Suns
   * ![Minnesota Timberwolves](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
 [Jaden McDaniels](https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221)
 Won't play Sunday
 NBA
 Minnesota Timberwolves
-  * ![Charlotte Hornets](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Coby White](https://www.rotowire.com/basketball/player/coby-white-4801)
-Might not play Monday
-NBA
-Charlotte Hornets
-  * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
-Off injury report for Monday
-NBA
-Indiana Pacers
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
+[Bucky Irving](https://www.rotowire.com/football/player/bucky-irving-17784)
+Tops 100 scrimmage yards in Week 13 win
+NFL
+Tampa Bay Buccaneers
   * ![Los Angeles Chargers](https://assets.rotowire.com/images/teamlogo/football/LAC.svg?v=12)
 [Ladd McConkey](https://www.rotowire.com/football/player/ladd-mcconkey-17724)
 Tops century mark in Week 13 loss
@@ -144,11 +149,6 @@ Chicago Bears
 Limited to 27 yards in loss
 NFL
 New York Giants
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Keenan Allen](https://www.rotowire.com/football/player/keenan-allen-8627)
-Turns back clock with 99 yards, TD
-NFL
-San Francisco 49ers
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
