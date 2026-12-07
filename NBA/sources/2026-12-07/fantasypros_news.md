@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-07 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-07 16:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Luguentz Dort](https://images.fantasypros.com/images/players/nba/4691/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luguentz-dort.php)
+G - ATL
+[» Rankings](https://www.fantasypros.com/nba/players/luguentz-dort.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/luguentz-dort.php)  
+[» More News](https://www.fantasypros.com/nba/news/luguentz-dort.php)
+[Luguentz Dort (shoulder) to be re-evaluated in 7-to-10 days](https://www.fantasypros.com/nba/news/624981/luguentz-dort-shoulder-to-be-re-evaluated-7-to-10-days.php)  
+
+Mon, Dec 7th 1:51pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Lu Dort suffered a left shoulder AC joint sprain and will be re-evaluated in 7-10 days. (Source: [Michael Scotto on Twitter](https://x.com/MikeAScotto/status/2129970154687856761))
+**_Fantasy Impact:_** Dort will be sidelined for at least the next week for the Hawks. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jamal Murray](https://images.fantasypros.com/images/players/nba/3171/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamal-murray.php)
+G - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/jamal-murray.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jamal-murray.php)  
+[» More News](https://www.fantasypros.com/nba/news/jamal-murray.php)
+[Jamal Murray (ankle) considered day-to-day ](https://www.fantasypros.com/nba/news/624980/jamal-murray-ankle-considered-day-to-day.php)  
+
+Mon, Dec 7th 1:50pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jamal Murray is considered day-to-day after suffering an ankle injury in Sunday's win over the Kings. (Source: [Michael Scotto on Twitter](https://x.com/MikeAScotto/status/2129827455967842374))
+**_Fantasy Impact:_** Murray will continue to be further evaluated later this week. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Dereck Lively II](https://images.fantasypros.com/images/players/nba/5976/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dereck-lively-ii.php)
+C - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/dereck-lively-ii.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/dereck-lively-ii.php)  
+[» More News](https://www.fantasypros.com/nba/news/dereck-lively-ii.php)
+[Dereck Lively II (foot) to be re-evaluated in two weeks](https://www.fantasypros.com/nba/news/624979/dereck-lively-ii-foot-to-be-re-evaluated-two-weeks.php)  
+
+Mon, Dec 7th 1:48pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Dereck Lively II will be re-evaluated in about two weeks as he continues through the return-to-competition process. (Source: [Grant Afseth on Twitter](https://x.com/GrantAfseth/status/2129955339454107867))
+**_Fantasy Impact:_** Lively has progressed to non-contact portions of team practices in addition to individual on-court work. There should be an update on his return later in December. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Nikola Jokic](https://images.fantasypros.com/images/players/nba/2918/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nikola-jokic.php)
 C - DEN
 [» Rankings](https://www.fantasypros.com/nba/players/nikola-jokic.php)  
@@ -245,48 +287,6 @@ Coby White is listed as questionable for Monday’s game against the Raptors.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Gary Payton II](https://images.fantasypros.com/images/players/nba/3299/headshot/100x100.png)](https://www.fantasypros.com/nba/players/gary-payton.php)
-G - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/gary-payton.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/gary-payton.php)  
-[» More News](https://www.fantasypros.com/nba/news/gary-payton.php)
-[Gary Payton II (knee) ruled out Monday ](https://www.fantasypros.com/nba/news/624773/gary-payton-ii-knee-ruled-out-monday.php)  
-
-Sun, Dec 6th 6:41pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Gary Payton II has been ruled out for Monday’s game against the Pelicans.
-**_Fantasy Impact:_** Payton continues to hold limited upside for fantasy managers when he is healthy. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tristan Vukcevic](https://images.fantasypros.com/images/players/nba/6020/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tristan-vukcevic.php)
-C - WAS
-[» Rankings](https://www.fantasypros.com/nba/players/tristan-vukcevic.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tristan-vukcevic.php)  
-[» More News](https://www.fantasypros.com/nba/news/tristan-vukcevic.php)
-[Tristan Vukcevic (hip) without timetable to return](https://www.fantasypros.com/nba/news/624771/tristan-vukcevic-hip-without-timetable-to-return.php)  
-
-Sun, Dec 6th 6:39pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Wizards interim head coach Adam Caporn said that Tristan Vukčević is “progressing rapidly” but still lacks a return timeline.
-**_Fantasy Impact:_** Vukcevic has yet to make his season debut and remains without a clear timetable to return 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jaden McDaniels](https://images.fantasypros.com/images/players/nba/5081/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaden-mcdaniels.php)
-F - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/jaden-mcdaniels.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jaden-mcdaniels.php)  
-[» More News](https://www.fantasypros.com/nba/news/jaden-mcdaniels.php)
-[Jaden McDaniels (illness) ruled out Sunday ](https://www.fantasypros.com/nba/news/624750/jaden-mcdaniels-illness-ruled-out-sunday.php)  
-
-Sun, Dec 6th 5:32pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jaden McDaniels has been ruled out for Sunday’s game against the Clippers.
-**_Fantasy Impact:_** McDaniels will be sidelined after he was a late addition to the injury report. Terrence Shannon Jr. and Bones Hyland should both see more run in his absence. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)[ FantasyDraft Portal ](https://page.fantasydraft.com/nba/?m=fantasypros_pxvhhybg&r=fantasypros&utm_source=fantasypros&utm_m)[ DraftKings Platform ](https://www.draftkings.com/gateway?s=459044022)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659f97969b999a989d9b6666uokewi0e0y6o62606g666e646k6g00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659f97969b999a989d9b6666uokewi0e0y6o62606g666e646k6g00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
