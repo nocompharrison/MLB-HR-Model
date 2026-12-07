@@ -1,11 +1,21 @@
-# CBB transcripts | 2026-12-07 | updated 2026-12-07 11:22 ET
+# CBB transcripts | 2026-12-07 | updated 2026-12-07 17:08 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 14 files in CBB/transcripts/2026-12-07:
+# 29 files in CBB/transcripts/2026-12-07:
 CBB/transcripts/2026-12-07/-liLeYRWoBM_CBSCollegeBB_Illinois_FINALLY_landed_a_knockout_punch_against_UConn.txt
+CBB/transcripts/2026-12-07/15CaAYarnWQ_FieldOf68_St_John_s_ROLLED_Arizona_What_it_means_for_the_Johnnies_and_the_Big_Ea.txt
 CBB/transcripts/2026-12-07/3QOt0MSuOW4_TCE_College_Basketball_PICKS_ONLY_Monday_December_7th_TCE_Trims.txt
+CBB/transcripts/2026-12-07/7--MACDxldo_FieldOf68_WEEKEND_RECAP_Illinois_is_a_WAGON_Louisville_s_disaster_and_who_runs_t.txt
+CBB/transcripts/2026-12-07/9DYjFQAjUhE_FieldOf68_How_it_went_this_wrong_for_Purdue_and_why_Matt_Painter_should_be_wary.txt
 CBB/transcripts/2026-12-07/BbJI0k4aNPk_CBSCollegeBB_College_Basketball_AP_Top_25_Preview_Will_Duke_jump_back_into_the_TOP.txt
+CBB/transcripts/2026-12-07/DlLwWjEvgQk_WagerTalk_College_Basketball_BEST_Bets_TODAY_Indiana_vs_Iowa_William_Mary_vs_Ole.txt
+CBB/transcripts/2026-12-07/FDTMyFB5WaY_SportsLine_Monday_Night_Football_Picks_College_Basketball_Bets_NHL_Early_Edge.txt
+CBB/transcripts/2026-12-07/Flhuyfe92IU_CBSCollegeBB_Jon_Rothstein_explains_why_this_is_Illinois_BEST_CHANCE_to_grab_a_nati.txt
 CBB/transcripts/2026-12-07/JvmnTuscuTU_CBSCollegeBB_We_ain_t_no_CHOPPED_LIVER_St_John_s_beats_Arizona_at_MSG.txt
 CBB/transcripts/2026-12-07/M8SdCWQHsjM_TCE_College_Basketball_Picks_For_December_7th_NCAA_Basketball_Banter_Best.txt
+CBB/transcripts/2026-12-07/OjApXmJuJnU_FieldOf68_Illinois_has_a_chance_to_be_ALL_TIME_good_this_season_National_title_o.txt
+CBB/transcripts/2026-12-07/PILSky8OBF8_CBSCollegeBB_Keyshawn_Hall_has_EMERGED_as_a_Big_East_Player_of_the_Year_candidate_S.txt
+CBB/transcripts/2026-12-07/QaEPOKXFkOQ_WagerTalk_Can_Hoosiers_Stay_Undefeated_Indiana_vs_Iowa_Prediction_TODAY_College.txt
+CBB/transcripts/2026-12-07/T0Hg78KqaPc_FieldOf68_THIS_IS_HOW_Duke_fixed_their_early_season_issues_With_Randolph_Childre.txt
 CBB/transcripts/2026-12-07/U_trS9mzv78_PickDawgz_College_Basketball_Picks_Predictions_Today_12_7_26_Ron_s_Bank_Shot_Bre.txt
 CBB/transcripts/2026-12-07/Wl4SS3lI1iU_FieldOf68_The_two_BIGGEST_WINNERS_of_the_college_basketball_weekend_were_AFTER_D.txt
 CBB/transcripts/2026-12-07/WoY8WJywm2c_TCE_College_Basketball_Best_Bets_For_December_7th_Spread_Moneyline_Betting.txt
@@ -13,42 +23,46 @@ CBB/transcripts/2026-12-07/WvyRarjql-k_FieldOf68_North_Carolina_gets_a_NEEDED_wi
 CBB/transcripts/2026-12-07/ZmDro0oklhs_FieldOf68_The_two_BIGGEST_LOSERS_of_the_college_basketball_weekend_were_AFTER_DA.txt
 CBB/transcripts/2026-12-07/arsqSIoFA4Q_PickDawgz_IOWA_VS_INDIANA_12_7_26_NCAAB_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDICT.txt
 CBB/transcripts/2026-12-07/deEnoSzs80k_PickDawgz_NCAAB_Alternate_Line_Prediction_12_07_26_The_Extendo_Clip.txt
+CBB/transcripts/2026-12-07/exd8wrQW-E0_FieldOf68_UConn_has_some_REAL_flaws_but_it_s_all_fixable_Shooters_Shoot.txt
+CBB/transcripts/2026-12-07/gi3L9lPxN6c_FieldOf68_Louisville_learns_what_happens_in_Vegas_STAYS_in_Vegas_How_did_it_go_t.txt
 CBB/transcripts/2026-12-07/iP4FH7oM8uU_WagerTalk_MONDAY_CBB_Picks_TODAY_Indiana_vs_Iowa_Alabama_State_vs_Oklahoma_and_M.txt
+CBB/transcripts/2026-12-07/jpEYVcD_xgU_WagerTalk_College_Basketball_Picks_Today_Monday_Best_Bets_Betting_Odds_Full_Cour.txt
 CBB/transcripts/2026-12-07/n1l9xFNa3Cw_LockedOnCBB_SCARY_Illinois_is_DOMINATING_College_Basketball_and_Isn_t_Even_at_Full.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-05, CBB/transcripts/2026-12-06
+CBB/transcripts/2026-12-07/n60fbNxEZlU_CBSCollegeBB_NOBODY_can_touch_Illinois_ceiling_a_SIGNATURE_win_for_St_John_s_a_UCLA.txt
+CBB/transcripts/2026-12-07/nCjjEe-7ziQ_FieldOf68_Mike_Boynton_and_Michigan_were_this_weekend_s_BIGGEST_winners.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-04, CBB/transcripts/2026-12-05
 
 # this run:
-NEW     CBB/transcripts/2026-12-07/n1l9xFNa3Cw_LockedOnCBB_SCARY_Illinois_is_DOMINATING_College_Basketball_and_Isn_t_Even_at_Full.txt  (5,252 words)
+NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
 DEFER   CBSCollegeBB 5Qzo2Dy3SV8 St. John's tops Arizona; Is Illinois CBB's best team? UCLA,   (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NEW     CBB/transcripts/2026-12-07/JvmnTuscuTU_CBSCollegeBB_We_ain_t_no_CHOPPED_LIVER_St_John_s_beats_Arizona_at_MSG.txt  (3,189 words)
-NEW     CBB/transcripts/2026-12-07/-liLeYRWoBM_CBSCollegeBB_Illinois_FINALLY_landed_a_knockout_punch_against_UConn.txt  (2,690 words)
-NEW     CBB/transcripts/2026-12-07/BbJI0k4aNPk_CBSCollegeBB_College_Basketball_AP_Top_25_Preview_Will_Duke_jump_back_into_the_TOP.txt  (1,439 words)
-NEW     CBB/transcripts/2026-12-07/ZmDro0oklhs_FieldOf68_The_two_BIGGEST_LOSERS_of_the_college_basketball_weekend_were_AFTER_DA.txt  (917 words)
-NEW     CBB/transcripts/2026-12-07/Wl4SS3lI1iU_FieldOf68_The_two_BIGGEST_WINNERS_of_the_college_basketball_weekend_were_AFTER_D.txt  (1,442 words)
-NEW     CBB/transcripts/2026-12-07/WvyRarjql-k_FieldOf68_North_Carolina_gets_a_NEEDED_win_I_feel_GOOD_about_where_this_team_is.txt  (2,133 words)
-NEW     CBB/transcripts/2026-12-06/SEPSTCf4m5I_FieldOf68_Kansas_SMOKES_Missouri_This_is_one_of_the_few_teams_that_can_TRULY_win.txt  (2,589 words)
-NEW     CBB/transcripts/2026-12-06/fpnSfHVFDGI_FieldOf68_NC_State_s_EPIC_comeback_upset_over_Tennessee_This_is_a_HUGE_win_for_t.txt  (1,297 words)
-NEW     CBB/transcripts/2026-12-06/LeHZDtfgPNI_FieldOf68_UCLA_gets_a_HUGE_win_over_Gonzaga_in_OT_This_is_a_Big_Ten_title_conten.txt  (1,455 words)
-NEW     CBB/transcripts/2026-12-06/VA8vsLs_JsQ_FieldOf68_Kansas_DESTROYS_Mizzou_UNC_and_NC_State_get_big_wins_Recapping_the_wee.txt  (17,494 words)
-NEW     CBB/transcripts/2026-12-06/78DZahIJhMo_FieldOf68_EXCLUSIVE_Coleman_Hawkins_on_Illinois_BIG_win_over_UConn_and_contender.txt  (4,897 words)
+NEW     CBB/transcripts/2026-12-07/PILSky8OBF8_CBSCollegeBB_Keyshawn_Hall_has_EMERGED_as_a_Big_East_Player_of_the_Year_candidate_S.txt  (837 words)
+NEW     CBB/transcripts/2026-12-07/Flhuyfe92IU_CBSCollegeBB_Jon_Rothstein_explains_why_this_is_Illinois_BEST_CHANCE_to_grab_a_nati.txt  (1,499 words)
+NEW     CBB/transcripts/2026-12-07/n60fbNxEZlU_CBSCollegeBB_NOBODY_can_touch_Illinois_ceiling_a_SIGNATURE_win_for_St_John_s_a_UCLA.txt  (7,975 words)
+UPCOMING FieldOf68 6wKDQqubnsM OVERREACTION MONDAY! Plus, Indiana-Iowa and a FULL preview o  (not aired yet - scheduled for 12/07/26 10:00PM)
+NOCAPS  FieldOf68 7bhJEsNEehE MW INSIDER: Nevada's Steve Alford on their Hot Streak, Retir  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  FieldOf68 q2ysfeATA24 A-10 INSIDER: Rhode Island's Dylan Williamson on the win ove  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-07/7--MACDxldo_FieldOf68_WEEKEND_RECAP_Illinois_is_a_WAGON_Louisville_s_disaster_and_who_runs_t.txt  (12,333 words)
+NEW     CBB/transcripts/2026-12-07/OjApXmJuJnU_FieldOf68_Illinois_has_a_chance_to_be_ALL_TIME_good_this_season_National_title_o.txt  (1,764 words)
+NEW     CBB/transcripts/2026-12-07/exd8wrQW-E0_FieldOf68_UConn_has_some_REAL_flaws_but_it_s_all_fixable_Shooters_Shoot.txt  (1,772 words)
+NEW     CBB/transcripts/2026-12-07/15CaAYarnWQ_FieldOf68_St_John_s_ROLLED_Arizona_What_it_means_for_the_Johnnies_and_the_Big_Ea.txt  (1,759 words)
+NEW     CBB/transcripts/2026-12-07/gi3L9lPxN6c_FieldOf68_Louisville_learns_what_happens_in_Vegas_STAYS_in_Vegas_How_did_it_go_t.txt  (1,465 words)
+NEW     CBB/transcripts/2026-12-07/nCjjEe-7ziQ_FieldOf68_Mike_Boynton_and_Michigan_were_this_weekend_s_BIGGEST_winners.txt  (1,428 words)
+NEW     CBB/transcripts/2026-12-07/9DYjFQAjUhE_FieldOf68_How_it_went_this_wrong_for_Purdue_and_why_Matt_Painter_should_be_wary.txt  (1,511 words)
+NEW     CBB/transcripts/2026-12-07/T0Hg78KqaPc_FieldOf68_THIS_IS_HOW_Duke_fixed_their_early_season_issues_With_Randolph_Childre.txt  (1,174 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-DEFER   TCE 9PGm15zp2yg College Basketball Best Bets For December 4th - Spread & Mon  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
-DEFER   TCE mx0boeohyJU College Basketball PICKS ONLY - Saturday, December 5th | TCE  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
-NEW     CBB/transcripts/2026-12-07/WoY8WJywm2c_TCE_College_Basketball_Best_Bets_For_December_7th_Spread_Moneyline_Betting.txt  (1,160 words)
-NEW     CBB/transcripts/2026-12-07/3QOt0MSuOW4_TCE_College_Basketball_PICKS_ONLY_Monday_December_7th_TCE_Trims.txt  (5,641 words)
-NEW     CBB/transcripts/2026-12-07/M8SdCWQHsjM_TCE_College_Basketball_Picks_For_December_7th_NCAA_Basketball_Banter_Best.txt  (12,115 words)
-NEW     CBB/transcripts/2026-12-05/iwDCsAR0-r4_TCE_College_Basketball_Best_Bets_For_December_5th_Spread_Moneyline_Betting.txt  (2,418 words)
+NEW     CBB/transcripts/2026-12-04/9PGm15zp2yg_TCE_College_Basketball_Best_Bets_For_December_4th_Spread_Moneyline_Betting.txt  (2,497 words)
+NEW     CBB/transcripts/2026-12-05/mx0boeohyJU_TCE_College_Basketball_PICKS_ONLY_Saturday_December_5th_TCE_Trims.txt  (28,161 words)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
-NONE    channel SGPN: nothing new in the date window (or everything already saved)
+NOCAPS  SGPN QAM4lPFHge8 College Basketball Picks: Tue, Dec 8th & Wed, Dec 9th  (no captions; Groq: live stream still processing - audio not final yet)
+UPCOMING SGPN 44htOFDtJlo College Basketball Picks: Fri, Dec 11th & Sat, Dec 12th  (not aired yet - scheduled for 12/10/26 1:00PM)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-07/iP4FH7oM8uU_WagerTalk_MONDAY_CBB_Picks_TODAY_Indiana_vs_Iowa_Alabama_State_vs_Oklahoma_and_M.txt  (1,992 words)
-NOCAPS  WagerTalk jpEYVcD_xgU College Basketball Picks Today: Monday Best Bets & Betting O  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-07/QaEPOKXFkOQ_WagerTalk_Can_Hoosiers_Stay_Undefeated_Indiana_vs_Iowa_Prediction_TODAY_College.txt  (1,842 words)
+NEW     CBB/transcripts/2026-12-07/DlLwWjEvgQk_WagerTalk_College_Basketball_BEST_Bets_TODAY_Indiana_vs_Iowa_William_Mary_vs_Ole.txt  (1,626 words)
 NOCAPS  WagerTalk ldZqZgfKvRs College Basketball Picks Today: Monday Best Bets & Betting O  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  SportsLine FDTMyFB5WaY Monday Night Football Picks + College Basketball Bets + NHL   (no captions; Groq: live stream still processing - audio not final yet)
-DEFER   PickDawgz lG1dYosgXfQ Indiana vs Iowa Picks & Predictions 12/7/26 - College Basket  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NEW     CBB/transcripts/2026-12-07/deEnoSzs80k_PickDawgz_NCAAB_Alternate_Line_Prediction_12_07_26_The_Extendo_Clip.txt  (819 words)
-NEW     CBB/transcripts/2026-12-07/U_trS9mzv78_PickDawgz_College_Basketball_Picks_Predictions_Today_12_7_26_Ron_s_Bank_Shot_Bre.txt  (1,721 words)
-NEW     CBB/transcripts/2026-12-07/arsqSIoFA4Q_PickDawgz_IOWA_VS_INDIANA_12_7_26_NCAAB_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDICT.txt  (2,208 words)
+NEW     CBB/transcripts/2026-12-07/jpEYVcD_xgU_WagerTalk_College_Basketball_Picks_Today_Monday_Best_Bets_Betting_Odds_Full_Cour.txt  (11,452 words)
+UPCOMING SportsLine DnrbqPeImaE NBA Cup Bets + Champions League + College Basketball Picks |  (not aired yet - scheduled for 12/08/26 10:00AM)
+NEW     CBB/transcripts/2026-12-07/FDTMyFB5WaY_SportsLine_Monday_Night_Football_Picks_College_Basketball_Bets_NHL_Early_Edge.txt  (8,948 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
