@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-07 18:09 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-07 18:37 ET -->
 
 
 ---
@@ -36,7 +36,7 @@ _Heat at Pacers, 7:10 p.m. ET_
 Kelly Oubre Jr. - Pts + Reb + Ast
 Kelly Oubre Jr. Over
 O 17.5
--104
+-102
 Dec 8 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-indiana-pacers-36398202)
 Odds/lines subject to change
 [Kelly Oubre Jr.](https://www.fanduel.com/research/nba/player-news/game-updates/kelly-oubre-jr-and-pacers-play-cavaliers-on-december-1-2026) has settled into a productive secondary role for the [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/teams), averaging 12.8 points, 3.5 rebounds, and 1.1 assists this season. 
@@ -46,8 +46,8 @@ With the Pacers-Heat total sitting at 235.5 points, the combination of pace and 
 _Nets at Bulls, 8:10 p.m. ET_
 Buddy Hield - Assists
 Buddy Hield Under
-U 2.5
-+118
+U 3.5
+-148
 Dec 8 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-chicago-bulls-36398203)
 Odds/lines subject to change
 [Buddy Hield](https://www.fanduel.com/research/nba/player-news/game-updates/buddy-hield-and-bulls-play-cavaliers-on-december-3-2026) has been used far more as a scorer and floor spacer than a facilitator for the [Chicago Bulls](https://sportsbook.fanduel.com/teams/nba/teams), averaging just 2.2 assists per game this season. He has stayed below 2.5 assists in 7 of his last 10 games, including four of his last five, and his season-long playing time has hovered around the low-20s in minutes per game. 
@@ -58,7 +58,7 @@ _Warriors at Pelicans, 8:10 p.m. ET_
 Saddiq Bey - Pts + Reb
 Saddiq Bey Over
 O 17.5
--111
+-106
 Dec 8 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-new-orleans-pelicans-36398201)
 Odds/lines subject to change
 [Saddiq Bey](https://www.fanduel.com/research/nba/player-news/game-updates/saddiq-bey-and-pelicans-play-lakers-on-december-2-2026) has been one of the steadier complementary producers for the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/teams), averaging 15.4 points and 4.6 rebounds per game. He has averaged 19.4 points plus rebounds over his last 10 and has cleared 17.5 in 6 of those games. 
@@ -116,7 +116,7 @@ NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 8](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
-15h
+16h
 Find Hawks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 8 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
 
@@ -157,7 +157,7 @@ _Heat at Pacers, 7:10 p.m. ET_
 Kelly Oubre Jr. - Pts + Reb + Ast
 Kelly Oubre Jr. Over
 O 17.5
--104
+-102
 Dec 8 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-indiana-pacers-36398202)
 Odds/lines subject to change
 [Kelly Oubre Jr.](https://www.fanduel.com/research/nba/player-news/game-updates/kelly-oubre-jr-and-pacers-play-cavaliers-on-december-1-2026) has settled into a productive secondary role for the [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/teams), averaging 12.8 points, 3.5 rebounds, and 1.1 assists this season. 
@@ -167,8 +167,8 @@ With the Pacers-Heat total sitting at 235.5 points, the combination of pace and 
 _Nets at Bulls, 8:10 p.m. ET_
 Buddy Hield - Assists
 Buddy Hield Under
-U 2.5
-+118
+U 3.5
+-148
 Dec 8 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-chicago-bulls-36398203)
 Odds/lines subject to change
 [Buddy Hield](https://www.fanduel.com/research/nba/player-news/game-updates/buddy-hield-and-bulls-play-cavaliers-on-december-3-2026) has been used far more as a scorer and floor spacer than a facilitator for the [Chicago Bulls](https://sportsbook.fanduel.com/teams/nba/teams), averaging just 2.2 assists per game this season. He has stayed below 2.5 assists in 7 of his last 10 games, including four of his last five, and his season-long playing time has hovered around the low-20s in minutes per game. 
@@ -179,7 +179,7 @@ _Warriors at Pelicans, 8:10 p.m. ET_
 Saddiq Bey - Pts + Reb
 Saddiq Bey Over
 O 17.5
--111
+-108
 Dec 8 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-new-orleans-pelicans-36398201)
 Odds/lines subject to change
 [Saddiq Bey](https://www.fanduel.com/research/nba/player-news/game-updates/saddiq-bey-and-pelicans-play-lakers-on-december-2-2026) has been one of the steadier complementary producers for the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/teams), averaging 15.4 points and 4.6 rebounds per game. He has averaged 19.4 points plus rebounds over his last 10 and has cleared 17.5 in 6 of those games. 
@@ -237,7 +237,7 @@ NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 8](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
-15h
+16h
 Find Hawks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 8 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
 
@@ -282,7 +282,7 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 Heat at Pacers — 7:00 p.m. ET
 Moneyline
 Miami Heat
-+144
++142
 Dec 8 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-indiana-pacers-36398202)
 Odds/lines subject to change
 The [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/odds) have been the much stronger team through the first quarter of the season, carrying a 14-7 record, compared with an 8-14 mark for the [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/indiana-pacers/odds). Miami owns roughly a +1.2 net rating and ranks fifth in offensive rating while Indiana sits at -2.4 in net rating with a bottom-10 offense. 
@@ -305,8 +305,8 @@ With Charlotte carrying an eight-game road losing streak, laying 6.5 with Toront
 Nets at Bulls — 8:00 p.m. ET
 Total Points
 Over
-O 227.5
--110
+O 226.5
+-108
 Dec 8 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-chicago-bulls-36398203)
 Odds/lines subject to change
 There are enough defensive issues on both sides to make the over attractive between the [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/odds) and [Chicago Bulls](https://sportsbook.fanduel.com/teams/nba/chicago-bulls/odds). 
@@ -318,7 +318,7 @@ Warriors at Pelicans — 8:00 p.m. ET
 Spread
 New Orleans Pelicans
 +3.5
--118
+-106
 Dec 8 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-new-orleans-pelicans-36398201)
 Odds/lines subject to change
 The injury picture makes the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds) a live home ‘dog against the [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/odds). 
@@ -360,7 +360,7 @@ NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 8](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
-15h
+16h
 Find Hawks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 8 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
 
@@ -383,13 +383,13 @@ START YOUR OWN WINNING STREAK
 21h
 Link
 ![NBA Predictions, Odds and Betting Lines - December 7](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F1504f3c9e01ec74b21c0d37eaf54bd5bbd4a1acb-3485x2323.jpg%3Frect%3D0%2C300%2C3485%2C1724%26w%3D964%26h%3D477&w=1920&q=100)
-Today's NBA slate has plenty of exciting matchups on the docket. Among those games is the Miami Heat playing the Indiana Pacers.
-Want to improve your chances prior to today's NBA action? Take a look at our odds breakdown below.
+There is no shortage of excitement on today's NBA schedule, including the Miami Heat taking on the Indiana Pacers.
+Curious about the wagering odds for today's NBA action? Look no further! We have you covered with all of the information you need.
 ### Indiana Pacers vs. Miami Heat
   * **Projected Favorite:** Heat (72.99% win probability)
   * **Spread:** Pacers (-2.5)
   * **Total:** 235.5
-  * **Moneyline:** Pacers -136, Heat +116
+  * **Moneyline:** Pacers -172, Heat +144
   * **Time:** 7:00 PM ET
   * **TV Channel:** Peacock/NBCSN, DAZN-IND
 
@@ -397,9 +397,9 @@ Want to improve your chances prior to today's NBA action? Take a look at our odd
 [Bet on Indiana Pacers vs. Miami Heat with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
 ### Toronto Raptors vs. Charlotte Hornets
   * **Projected Favorite:** Raptors (63.09% win probability)
-  * **Spread:** Raptors (-6.5)
-  * **Total:** 207.5
-  * **Moneyline:** Raptors -250, Hornets +205
+  * **Spread:** Raptors (-5.5)
+  * **Total:** 208.5
+  * **Moneyline:** Raptors -215, Hornets +180
   * **Time:** 7:30 PM ET
   * **TV Channel:** TSN, TSN+, WAXN, DAZN-CHA
 
@@ -408,8 +408,8 @@ Want to improve your chances prior to today's NBA action? Take a look at our odd
 ### Chicago Bulls vs. Brooklyn Nets
   * **Projected Favorite:** Bulls (62.26% win probability)
   * **Spread:** Bulls (-2.5)
-  * **Total:** 228.5
-  * **Moneyline:** Bulls -154, Nets +130
+  * **Total:** 227.5
+  * **Moneyline:** Bulls -134, Nets +114
   * **Time:** 8:00 PM ET
   * **TV Channel:** CHSN, CHSN App, YES, DAZN-YES
 
@@ -418,8 +418,8 @@ Want to improve your chances prior to today's NBA action? Take a look at our odd
 ### New Orleans Pelicans vs. Golden State Warriors
   * **Projected Favorite:** Warriors (53.56% win probability)
   * **Spread:** Warriors (-3.5)
-  * **Total:** 232.5
-  * **Moneyline:** Warriors -152, Pelicans +128
+  * **Total:** 234.5
+  * **Moneyline:** Warriors -148, Pelicans +126
   * **Time:** 8:00 PM ET
   * **TV Channel:** Gulf Coast Sports, Pelicans+, NBCS-BA, PCK-GSW
 
@@ -448,7 +448,7 @@ NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 8](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
-15h
+16h
 Find Hawks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 8 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
 
@@ -468,7 +468,7 @@ START YOUR OWN WINNING STREAK
 # Raptors vs. Hornets Prediction, Odds, Picks, Best Bets for Dec. 7
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Raptors vs. Hornets Prediction, Odds, Picks, Best Bets for Dec. 7](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fb951a13e6f24035f735266aa4a290fbf3581e93f-4020x2261.jpg%3Frect%3D0%2C137%2C4020%2C1989%26w%3D964%26h%3D477&w=1920&q=100)
 ## Raptors vs. Hornets Game Info
@@ -536,7 +536,7 @@ NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 8](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
-15h
+16h
 Find Hawks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 8 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
 
@@ -556,7 +556,7 @@ START YOUR OWN WINNING STREAK
 # Bulls vs. Nets Prediction, Odds, Picks, Best Bets for Dec. 7
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Bulls vs. Nets Prediction, Odds, Picks, Best Bets for Dec. 7](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff04d57e8151d5334e26a0131a56b13937047a525-5648x3765.jpg%3Frect%3D0%2C486%2C5648%2C2795%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bulls vs. Nets Game Info
@@ -619,12 +619,12 @@ Get today's best NBA picks and predictions for Monday, December 7, including spr
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 7](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
-6h
+7h
 NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 8](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
-15h
+16h
 Find Hawks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 8 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
 
@@ -644,7 +644,7 @@ START YOUR OWN WINNING STREAK
 # Pelicans vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 7
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Pelicans vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 7](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7ffa269c88479d5dbea10974a79db95a9f723e78-7346x4132.jpg%3Frect%3D0%2C249%2C7346%2C3635%26w%3D964%26h%3D477&w=1920&q=100)
 ## Pelicans vs. Warriors Game Info
@@ -707,12 +707,12 @@ Get today's best NBA picks and predictions for Monday, December 7, including spr
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 7](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
-6h
+7h
 NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 8](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
-15h
+16h
 Find Hawks vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 8 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-8-2026)
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-07 18:09 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-07 18:37 ET -->
 
 
 ---
@@ -47,7 +47,6 @@ Even without Kawhi Leonard, the Raptors (8-13) are better than their record, as 
 Pascal Siakam is averaging 22.7 points this season and has scored 38 and 24 points in his last two games, against the Cavaliers on December 1 and the Hawks on December 2. The Heat rank first in pace and the Pacers rank fifth, and the game total is 237.5 points, so Siakam should have plenty of scoring chances.
 ### **How many NBA games are on Monday, December 7?**
 Four NBA games are scheduled for Monday, December 7, including Hornets vs. Raptors and Heat vs. Pacers.
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659f97969b999a989d9b6666uokewi0e0y6o62606g666e646k6g00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
