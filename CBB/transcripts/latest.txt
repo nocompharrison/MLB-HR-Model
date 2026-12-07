@@ -1,28 +1,54 @@
-# CBB transcripts | 2026-12-06 | updated 2026-12-06 17:12 ET
+# CBB transcripts | 2026-12-07 | updated 2026-12-07 11:22 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 5 files in CBB/transcripts/2026-12-06:
-CBB/transcripts/2026-12-06/-lUVvjE4JFc_TCE_College_Basketball_PICKS_ONLY_Sunday_December_6th_TCE_Trims.txt
-CBB/transcripts/2026-12-06/8FdkHPUxDfU_PickDawgz_College_Basketball_Picks_Predictions_Today_12_6_26_Ron_s_Bank_Shot_Bre.txt
-CBB/transcripts/2026-12-06/Gbm3-5fo82s_TCE_College_Basketball_Best_Bets_For_December_6th_Spread_Moneyline_Betting.txt
-CBB/transcripts/2026-12-06/gkwZCR6X754_PickDawgz_College_Basketball_Picks_for_Today_12_6_26_Sunday_Best_College_Basketb.txt
-CBB/transcripts/2026-12-06/lqToVfzbcoo_TCE_College_Basketball_Picks_For_December_6th_NCAA_Basketball_Banter_Best.txt
+# 14 files in CBB/transcripts/2026-12-07:
+CBB/transcripts/2026-12-07/-liLeYRWoBM_CBSCollegeBB_Illinois_FINALLY_landed_a_knockout_punch_against_UConn.txt
+CBB/transcripts/2026-12-07/3QOt0MSuOW4_TCE_College_Basketball_PICKS_ONLY_Monday_December_7th_TCE_Trims.txt
+CBB/transcripts/2026-12-07/BbJI0k4aNPk_CBSCollegeBB_College_Basketball_AP_Top_25_Preview_Will_Duke_jump_back_into_the_TOP.txt
+CBB/transcripts/2026-12-07/JvmnTuscuTU_CBSCollegeBB_We_ain_t_no_CHOPPED_LIVER_St_John_s_beats_Arizona_at_MSG.txt
+CBB/transcripts/2026-12-07/M8SdCWQHsjM_TCE_College_Basketball_Picks_For_December_7th_NCAA_Basketball_Banter_Best.txt
+CBB/transcripts/2026-12-07/U_trS9mzv78_PickDawgz_College_Basketball_Picks_Predictions_Today_12_7_26_Ron_s_Bank_Shot_Bre.txt
+CBB/transcripts/2026-12-07/Wl4SS3lI1iU_FieldOf68_The_two_BIGGEST_WINNERS_of_the_college_basketball_weekend_were_AFTER_D.txt
+CBB/transcripts/2026-12-07/WoY8WJywm2c_TCE_College_Basketball_Best_Bets_For_December_7th_Spread_Moneyline_Betting.txt
+CBB/transcripts/2026-12-07/WvyRarjql-k_FieldOf68_North_Carolina_gets_a_NEEDED_win_I_feel_GOOD_about_where_this_team_is.txt
+CBB/transcripts/2026-12-07/ZmDro0oklhs_FieldOf68_The_two_BIGGEST_LOSERS_of_the_college_basketball_weekend_were_AFTER_DA.txt
+CBB/transcripts/2026-12-07/arsqSIoFA4Q_PickDawgz_IOWA_VS_INDIANA_12_7_26_NCAAB_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDICT.txt
+CBB/transcripts/2026-12-07/deEnoSzs80k_PickDawgz_NCAAB_Alternate_Line_Prediction_12_07_26_The_Extendo_Clip.txt
+CBB/transcripts/2026-12-07/iP4FH7oM8uU_WagerTalk_MONDAY_CBB_Picks_TODAY_Indiana_vs_Iowa_Alabama_State_vs_Oklahoma_and_M.txt
+CBB/transcripts/2026-12-07/n1l9xFNa3Cw_LockedOnCBB_SCARY_Illinois_is_DOMINATING_College_Basketball_and_Isn_t_Even_at_Full.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-05, CBB/transcripts/2026-12-06
 
 # this run:
-UPCOMING LockedOnCBB 4C8Fga4kFs8 JIMMY V CLASSIC: ESPN's Seth Greenberg Previews Duke-Georgia  (not aired yet - scheduled for 12/08/26 9:00AM)
-UPCOMING CBSCollegeBB 5Qzo2Dy3SV8 Eye on College Basketball Podcast | 12/6/26  (not aired yet - scheduled for 12/06/26 9:00PM)
-UPCOMING FieldOf68 VA8vsLs_JsQ REACTION TO ALL OF SUNDAY'S ACTION! Butler-UNC, Kansas-Misso  (not aired yet - scheduled for 12/06/26 9:00PM)
-DEFER   FieldOf68 78DZahIJhMo EXCLUSIVE: Coleman Hawkins on Illinois' BIG win over UConn a  (YouTube rate limit - stopping transcript pulls this run)
+NEW     CBB/transcripts/2026-12-07/n1l9xFNa3Cw_LockedOnCBB_SCARY_Illinois_is_DOMINATING_College_Basketball_and_Isn_t_Even_at_Full.txt  (5,252 words)
+DEFER   CBSCollegeBB 5Qzo2Dy3SV8 St. John's tops Arizona; Is Illinois CBB's best team? UCLA,   (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2026-12-07/JvmnTuscuTU_CBSCollegeBB_We_ain_t_no_CHOPPED_LIVER_St_John_s_beats_Arizona_at_MSG.txt  (3,189 words)
+NEW     CBB/transcripts/2026-12-07/-liLeYRWoBM_CBSCollegeBB_Illinois_FINALLY_landed_a_knockout_punch_against_UConn.txt  (2,690 words)
+NEW     CBB/transcripts/2026-12-07/BbJI0k4aNPk_CBSCollegeBB_College_Basketball_AP_Top_25_Preview_Will_Duke_jump_back_into_the_TOP.txt  (1,439 words)
+NEW     CBB/transcripts/2026-12-07/ZmDro0oklhs_FieldOf68_The_two_BIGGEST_LOSERS_of_the_college_basketball_weekend_were_AFTER_DA.txt  (917 words)
+NEW     CBB/transcripts/2026-12-07/Wl4SS3lI1iU_FieldOf68_The_two_BIGGEST_WINNERS_of_the_college_basketball_weekend_were_AFTER_D.txt  (1,442 words)
+NEW     CBB/transcripts/2026-12-07/WvyRarjql-k_FieldOf68_North_Carolina_gets_a_NEEDED_win_I_feel_GOOD_about_where_this_team_is.txt  (2,133 words)
+NEW     CBB/transcripts/2026-12-06/SEPSTCf4m5I_FieldOf68_Kansas_SMOKES_Missouri_This_is_one_of_the_few_teams_that_can_TRULY_win.txt  (2,589 words)
+NEW     CBB/transcripts/2026-12-06/fpnSfHVFDGI_FieldOf68_NC_State_s_EPIC_comeback_upset_over_Tennessee_This_is_a_HUGE_win_for_t.txt  (1,297 words)
+NEW     CBB/transcripts/2026-12-06/LeHZDtfgPNI_FieldOf68_UCLA_gets_a_HUGE_win_over_Gonzaga_in_OT_This_is_a_Big_Ten_title_conten.txt  (1,455 words)
+NEW     CBB/transcripts/2026-12-06/VA8vsLs_JsQ_FieldOf68_Kansas_DESTROYS_Mizzou_UNC_and_NC_State_get_big_wins_Recapping_the_wee.txt  (17,494 words)
+NEW     CBB/transcripts/2026-12-06/78DZahIJhMo_FieldOf68_EXCLUSIVE_Coleman_Hawkins_on_Illinois_BIG_win_over_UConn_and_contender.txt  (4,897 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-DEFER   TCE iwDCsAR0-r4 College Basketball Best Bets For December 5th - Spread & Mon  (YouTube rate limit hit earlier this run)
-DEFER   TCE 9PGm15zp2yg College Basketball Best Bets For December 4th - Spread & Mon  (YouTube rate limit hit earlier this run)
-DEFER   TCE mx0boeohyJU College Basketball PICKS ONLY - Saturday, December 5th | TCE  (YouTube rate limit hit earlier this run)
+DEFER   TCE 9PGm15zp2yg College Basketball Best Bets For December 4th - Spread & Mon  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
+DEFER   TCE mx0boeohyJU College Basketball PICKS ONLY - Saturday, December 5th | TCE  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2026-12-07/WoY8WJywm2c_TCE_College_Basketball_Best_Bets_For_December_7th_Spread_Moneyline_Betting.txt  (1,160 words)
+NEW     CBB/transcripts/2026-12-07/3QOt0MSuOW4_TCE_College_Basketball_PICKS_ONLY_Monday_December_7th_TCE_Trims.txt  (5,641 words)
+NEW     CBB/transcripts/2026-12-07/M8SdCWQHsjM_TCE_College_Basketball_Picks_For_December_7th_NCAA_Basketball_Banter_Best.txt  (12,115 words)
+NEW     CBB/transcripts/2026-12-05/iwDCsAR0-r4_TCE_College_Basketball_Best_Bets_For_December_5th_Spread_Moneyline_Betting.txt  (2,418 words)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
-DEFER   SGPN DpEahRHQ0m8 Gonzaga vs UCLA Prediction, Picks & Best Bets | College Bask  (YouTube rate limit hit earlier this run)
+NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-DEFER   WagerTalk jpEYVcD_xgU College Basketball Picks Today: Monday Best Bets & Betting O  (YouTube rate limit hit earlier this run)
-DEFER   WagerTalk ldZqZgfKvRs College Basketball Picks Today: Monday Best Bets & Betting O  (YouTube rate limit hit earlier this run)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-07/iP4FH7oM8uU_WagerTalk_MONDAY_CBB_Picks_TODAY_Indiana_vs_Iowa_Alabama_State_vs_Oklahoma_and_M.txt  (1,992 words)
+NOCAPS  WagerTalk jpEYVcD_xgU College Basketball Picks Today: Monday Best Bets & Betting O  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  WagerTalk ldZqZgfKvRs College Basketball Picks Today: Monday Best Bets & Betting O  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  SportsLine FDTMyFB5WaY Monday Night Football Picks + College Basketball Bets + NHL   (no captions; Groq: live stream still processing - audio not final yet)
+DEFER   PickDawgz lG1dYosgXfQ Indiana vs Iowa Picks & Predictions 12/7/26 - College Basket  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2026-12-07/deEnoSzs80k_PickDawgz_NCAAB_Alternate_Line_Prediction_12_07_26_The_Extendo_Clip.txt  (819 words)
+NEW     CBB/transcripts/2026-12-07/U_trS9mzv78_PickDawgz_College_Basketball_Picks_Predictions_Today_12_7_26_Ron_s_Bank_Shot_Bre.txt  (1,721 words)
+NEW     CBB/transcripts/2026-12-07/arsqSIoFA4Q_PickDawgz_IOWA_VS_INDIANA_12_7_26_NCAAB_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDICT.txt  (2,208 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -30,4 +56,5 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
