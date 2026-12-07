@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-07 | updated 2026-12-07 18:06 ET
+# NBA transcripts | 2026-12-07 | updated 2026-12-07 18:35 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 17 files in NBA/transcripts/2026-12-07:
 NBA/transcripts/2026-12-07/2zu_PkkrkaE_LockedOnNBA_Franz_Wagner_JOINS_NBA_s_Elite_Knicks_Skid_Raises_SERIOUS_Offense_Ques.txt
@@ -43,7 +43,7 @@ UPCOMING SportsLine DnrbqPeImaE NBA Cup Bets + Champions League + College Basket
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-07/h-qnQPbE8T4_FantasyAlarm_NBA_DFS_Picks_Today_12_7_DraftKings_Lineup_Strategy_Top_Values.txt  (6,185 words, via Groq)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
