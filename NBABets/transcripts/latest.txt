@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-07 | updated 2026-12-07 18:38 ET
+# NBABets transcripts | 2026-12-07 | updated 2026-12-07 18:53 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 2 files in NBABets/transcripts/2026-12-07:
 NBABets/transcripts/2026-12-07/Bxlcpvv26B8_ChrisBets_Dec_7th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
