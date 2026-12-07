@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-07 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-07 17:03 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,81 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Butler](https://assets.rotowire.com/images/teamlogo/cbasketball/Butler.png?v=16)
+[Eduardo Klafke](https://www.rotowire.com/cbasketball/player/eduardo-klafke-23649)
+Solid in Sunday's loss
+**G** Butler
+December 7, 2026
+Klafke logged 15 points (5-15 FG, 1-7 3Pt, 4-4 FT), eight rebounds, three assists and three steals in 30 minutes during Sunday's 84-80 loss to North Carolina.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[Zvonimir Ivisic](https://www.rotowire.com/cbasketball/player/zvonimir-ivisic-22481)
+Ruled out with shoulder injury
+**F** Illinois
+Shoulder
+December 7, 2026
+Ivisic will be out for Illinois' game at Minnesota due to a shoulder injury, according to [Andy Katz of NCAA.com](https://x.com/TheAndyKatz/status/2129997391151649274).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
+[Jimmie Williams](https://www.rotowire.com/cbasketball/player/jimmie-williams-23460)
+Not very assertive in loss
+**G** Ohio State
+December 7, 2026
+Williams accumulated two points (1-3 FG, 0-2 3Pt), one rebound, one assist and one block across 23 minutes during Sunday's 66-65 loss to Maryland.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
+[Anthony Thompson](https://www.rotowire.com/cbasketball/player/anthony-thompson-28154)
+Remains quiet for Buckeyes
+**F** Ohio State
+December 7, 2026
+Thompson had three points (1-5 FG, 1-3 3Pt), four rebounds, one block and one steal over 13 minutes during Sunday's 66-65 loss to Maryland.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Iowa](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa.png?v=16)
+[Trevin Jirak](https://www.rotowire.com/cbasketball/player/trevin-jirak-25756)
+Question mark vs. Indiana
+**C** Iowa
+Ankle
+December 7, 2026
+Jirak (ankle) is questionable to face Indiana on Monday night, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2129946112014635350).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Iowa](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa.png?v=16)
+[Andrew McKeever](https://www.rotowire.com/cbasketball/player/andrew-mckeever-22419)
+Questionable vs. Hoosiers
+**C** Iowa
+Undisclosed
+December 7, 2026
+McKeever (back) is questionable against Indiana, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2129946112014635350).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Maryland](https://assets.rotowire.com/images/teamlogo/cbasketball/Maryland.png?v=16)
+[Kaden House](https://www.rotowire.com/cbasketball/player/kaden-house-28138)
+Blanked vs. Buckeyes
+**G** Maryland
+December 7, 2026
+House finished Sunday's 66-65 victory over Ohio State with zero points (0-3 FG, 0-1 3Pt) and one steal across 16 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Maryland](https://assets.rotowire.com/images/teamlogo/cbasketball/Maryland.png?v=16)
+[Robert Jennings](https://www.rotowire.com/cbasketball/player/robert-jennings-20403)
+Silent in start
+**F** Maryland
+December 7, 2026
+Jennings finished Sunday's 66-65 victory over Ohio State with zero points (0-2 FG, 0-1 3Pt) and one rebound over nine minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Maryland](https://assets.rotowire.com/images/teamlogo/cbasketball/Maryland.png?v=16)
+[Michael McNair](https://www.rotowire.com/cbasketball/player/michael-mcnair-25242)
+Third-straight 15-point outing
+**G** Maryland
+December 7, 2026
+McNair finished Sunday's 66-65 win over Ohio State with 15 points (5-9 FG, 5-9 3Pt), two rebounds and one steal across 37 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
 [Tre White](https://www.rotowire.com/cbasketball/player/tre-white-20559)
 Drains six from downtown
@@ -132,78 +207,6 @@ Scores 18 points
 **F** Georgia Tech
 December 6, 2026
 Valdes recorded 18 points (6-13 FG, 2-6 3Pt, 4-6 FT), four rebounds, three assists, one block and one steal across 32 minutes during Sunday's 88-77 loss to Murray State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Washington State](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington-State.png?v=16)
-[Ronnie Harrison](https://www.rotowire.com/cbasketball/player/ronnie-harrison-26184)
-Collects double-double
-**F** Washington State
-December 6, 2026
-Harrison logged 17 points (8-13 FG, 1-5 3Pt, 0-1 FT), 10 rebounds and one assist over 36 minutes before fouling out of Sunday's 95-86 loss to North Dakota State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Auburn](https://assets.rotowire.com/images/teamlogo/cbasketball/Auburn.png?v=16)
-[Narcisse Ngoy](https://www.rotowire.com/cbasketball/player/narcisse-ngoy-27801)
-Comes up big again
-**C** Auburn
-December 6, 2026
-Ngoy provided 17 points (8-8 FG, 1-5 FT), 14 rebounds and three blocks over 24 minutes during Sunday's 95-60 win over Eastern Kentucky.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Auburn](https://assets.rotowire.com/images/teamlogo/cbasketball/Auburn.png?v=16)
-[Adam Olsen](https://www.rotowire.com/cbasketball/player/adam-olsen-27389)
-Scores season-high 18 points
-**F** Auburn
-December 6, 2026
-Olsen scored a season-high 18 points (5-6 FG, 5-6 3Pt, 3-3 FT), one rebound, one block and one steal in 20 minutes during Sunday's 95-60 victory over Eastern Kentucky.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![North Carolina](https://assets.rotowire.com/images/teamlogo/cbasketball/North-Carolina.png?v=16)
-[Terrence Brown](https://www.rotowire.com/cbasketball/player/terrence-brown-23040)
-Goes for 28 points Sunday
-**G** North Carolina
-December 6, 2026
-Brown closed Sunday's 84-80 win over Butler with 28 points (9-16 FG, 1-3 3Pt, 9-11 FT), six rebounds, one assist, one block and three steals over 32 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![North Carolina](https://assets.rotowire.com/images/teamlogo/cbasketball/North-Carolina.png?v=16)
-[Sayon Keita](https://www.rotowire.com/cbasketball/player/sayon-keita-27908)
-Records double-double Sunday
-**C** North Carolina
-December 6, 2026
-Keita had 11 points (5-12 FG, 1-3 FT), 10 rebounds, three blocks and two steals across 25 minutes during Sunday's 84-80 win over Butler.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Wake Forest](https://assets.rotowire.com/images/teamlogo/cbasketball/Wake-Forest.png?v=16)
-[Justin Ray](https://www.rotowire.com/cbasketball/player/justin-ray-28037)
-Explodes for 28 points in win
-**G** Wake Forest
-December 6, 2026
-Ray provided 28 points (10-18 FG, 6-12 3Pt, 2-3 FT), one rebound, three assists and four steals across 31 minutes during Sunday's 88-59 win over Massachusetts.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Clemson](https://assets.rotowire.com/images/teamlogo/cbasketball/Clemson.png?v=16)
-[Ace Buckner](https://www.rotowire.com/cbasketball/player/ace-buckner-23566)
-Goes for 21 points in win
-**G** Clemson
-December 6, 2026
-Buckner chipped in 21 points (7-11 FG, 3-5 3Pt, 4-4 FT), two rebounds, five assists and one steal in 29 minutes during Sunday's 64-40 victory over Le Moyne.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Clemson](https://assets.rotowire.com/images/teamlogo/cbasketball/Clemson.png?v=16)
-[Dylan Faulkner](https://www.rotowire.com/cbasketball/player/dylan-faulkner-25150)
-Scores 22 points Sunday
-**F** Clemson
-December 6, 2026
-Faulkner accumulated 22 points (9-11 FG, 4-5 FT), eight rebounds and three steals over 32 minutes during Sunday's 64-40 win over Le Moyne.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Vanderbilt](https://assets.rotowire.com/images/teamlogo/cbasketball/Vanderbilt.png?v=16)
-[T.O. Barrett](https://www.rotowire.com/cbasketball/player/to-barrett-23691)
-Playing Sunday
-**G** Vanderbilt
-December 6, 2026
-Barrett (undisclosed) has checked in and will play against Cal on Sunday, per [Rocco Miller of The Field of 68](https://x.com/RoccoMiller8/status/2129747428052267124?a=BSjunBMyk-ygYRmq2gc&s=20).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

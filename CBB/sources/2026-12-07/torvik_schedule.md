@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261207 | fetched: 2026-12-07 11:17 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261207 | fetched: 2026-12-07 17:03 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -55,7 +55,7 @@ at 118 [Tennessee Tech](https://barttorvik.com/team.php?team=Tennessee+Tech&year
 |  09:00 PM  |  0 [West Coast Baptist](https://barttorvik.com/team.php?team=West+Coast+Baptist&year=2027)   
 at 122 [Montana St.](https://barttorvik.com/team.php?team=Montana+St.&year=2027) ESPN+  | [Montana St. (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=West+Coast+Baptist&t2l=Montana+St.&)  | -3  | [](https://barttorvik.com/box.php?muid=West+Coast+BaptistMontana+St.12-7&year=2027)  |  
 |  11:00 AM  |  0 [Southern Va.](https://barttorvik.com/team.php?team=Southern+Va.&year=2027)   
-at 187 [Western Carolina](https://barttorvik.com/team.php?team=Western+Carolina&year=2027) ESPN+  | [Western Carolina (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Southern+Va.&t2l=Western+Carolina&)  | -6  | [](https://barttorvik.com/box.php?muid=Southern+Va.Western+Carolina12-7&year=2027)  |  
+at 187 [Western Carolina](https://barttorvik.com/team.php?team=Western+Carolina&year=2027) ESPN+  | [Western Carolina (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Southern+Va.&t2l=Western+Carolina&)  | -6  | [Western Carolina, 87-45](https://barttorvik.com/box.php?muid=Southern+Va.Western+Carolina12-7&year=2027)  |  
 |  07:00 PM  |  0 [Warren Wilson](https://barttorvik.com/team.php?team=Warren+Wilson&year=2027)   
 at 305 [Charleston Southern](https://barttorvik.com/team.php?team=Charleston+Southern&year=2027) ESPN+  | [Charleston Southern (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Warren+Wilson&t2l=Charleston+Southern&)  | -10  | [](https://barttorvik.com/box.php?muid=Warren+WilsonCharleston+Southern12-7&year=2027)  |  
 |  06:00 PM  |  0 [Christendom](https://barttorvik.com/team.php?team=Christendom&year=2027)   
