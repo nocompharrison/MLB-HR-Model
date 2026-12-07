@@ -1,6 +1,6 @@
-# NBA transcripts | 2026-12-07 | updated 2026-12-07 18:35 ET
+# NBA transcripts | 2026-12-07 | updated 2026-12-07 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 17 files in NBA/transcripts/2026-12-07:
+# 18 files in NBA/transcripts/2026-12-07:
 NBA/transcripts/2026-12-07/2zu_PkkrkaE_LockedOnNBA_Franz_Wagner_JOINS_NBA_s_Elite_Knicks_Skid_Raises_SERIOUS_Offense_Ques.txt
 NBA/transcripts/2026-12-07/3Yx5vqcEJcI_WagerTalk_BEST_NBA_Picks_TODAY_Heat_vs_Pacers_Warriors_vs_Pelicans_Monday_NBA_Pr.txt
 NBA/transcripts/2026-12-07/A6dsKEdISMo_WagerTalk_MONDAY_NBA_BEST_Bets_TODAY_Heat_vs_Pacers_Nets_vs_Bulls_Nick_Parsons.txt
@@ -18,6 +18,7 @@ NBA/transcripts/2026-12-07/h-qnQPbE8T4_FantasyAlarm_NBA_DFS_Picks_Today_12_7_Dra
 NBA/transcripts/2026-12-07/i7mDYA2L-Vw_CallingOurShot_25_5_Run_Monday_s_NBA_Best_Picks_and_Predictions_for_December_7th.txt
 NBA/transcripts/2026-12-07/m_XXMm3grlA_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Monday_12_7_Buckets_Podcast.txt
 NBA/transcripts/2026-12-07/qPafZoXcXKc_KrisFDHelp_NBA_FanDuel_DFS_Top_Plays_12_7_26.txt
+NBA/transcripts/2026-12-07/xj1Gfp44pqk_DFSArmy_NBA_Pre_Lock_Show_Top_DFS_Picks_and_Strategy_for_DraftKings_and_FanDue.txt
 
 # this run:
 UPCOMING ActionNetwork V20AzIPBeec NBA Cup Semifinals Picks, Player Props & Best Bets for Tuesd  (not aired yet - scheduled for 12/07/26 11:00PM)
@@ -28,7 +29,7 @@ UPCOMING WagerTalk 9k4eqVes68U NBA Cup Picks & Predictions: Tuesday Best Bets | 
 UPCOMING WagerTalk rTQBJCvptaY NBA Cup Picks & Predictions: Tuesday Best Bets | Profit Pick  (not aired yet - scheduled for 12/08/26 1:30PM)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  DFSArmy xj1Gfp44pqk NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
+NEW     NBA/transcripts/2026-12-07/xj1Gfp44pqk_DFSArmy_NBA_Pre_Lock_Show_Top_DFS_Picks_and_Strategy_for_DraftKings_and_FanDue.txt  (5,555 words, via Groq)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
