@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-player-prop-bets-monday-dec-7 | fetched: 2026-12-07 18:34 ET -->
+<!-- source: https://www.fanduel.com/research/nba-player-prop-bets-monday-dec-7 | fetched: 2026-12-07 18:49 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 7
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-1h
+2h
 Link
 ![Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 7](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F1fd30c5b8815b0ffc091fd66c7c548ffd534862a-6862x4575.jpg%3Frect%3D0%2C369%2C5436%2C2690%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -32,7 +32,7 @@ _Heat at Pacers, 7:10 p.m. ET_
 Kelly Oubre Jr. - Pts + Reb + Ast
 Kelly Oubre Jr. Over
 O 17.5
--111
+-104
 Dec 8 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-indiana-pacers-36398202)
 Odds/lines subject to change
 [Kelly Oubre Jr.](https://www.fanduel.com/research/nba/player-news/game-updates/kelly-oubre-jr-and-pacers-play-cavaliers-on-december-1-2026) has settled into a productive secondary role for the [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/teams), averaging 12.8 points, 3.5 rebounds, and 1.1 assists this season. 
@@ -43,7 +43,7 @@ _Nets at Bulls, 8:10 p.m. ET_
 Buddy Hield - Assists
 Buddy Hield Under
 U 3.5
--164
+-148
 Dec 8 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-chicago-bulls-36398203)
 Odds/lines subject to change
 [Buddy Hield](https://www.fanduel.com/research/nba/player-news/game-updates/buddy-hield-and-bulls-play-cavaliers-on-december-3-2026) has been used far more as a scorer and floor spacer than a facilitator for the [Chicago Bulls](https://sportsbook.fanduel.com/teams/nba/teams), averaging just 2.2 assists per game this season. He has stayed below 2.5 assists in 7 of his last 10 games, including four of his last five, and his season-long playing time has hovered around the low-20s in minutes per game. 
@@ -97,7 +97,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 7](https://www.fanduel.com/research/nba-player-prop-bets-monday-dec-7)
-1h
+2h
 NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-player-prop-bets-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
@@ -107,7 +107,7 @@ Get today's best NBA picks and predictions for Monday, December 7, including spr
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 7](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
-6h
+7h
 NBA player props to target today. What are the best NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-7)
 [NBA](https://www.fanduel.com/research/nba)

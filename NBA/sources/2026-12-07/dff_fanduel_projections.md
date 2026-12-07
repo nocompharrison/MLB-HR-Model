@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-07 18:34 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-07 18:49 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Mon, Dec 7, 2026, 6:14 PM ET
+_Updated At:_ Mon, Dec 7, 2026, 6:41 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 4 GAME SLATE:
 MON 7:00PM ET · Main
@@ -18,20 +18,20 @@ Main · 4 Game Slate · 7:00PM ET
 | --- | --- | --- | --- | --- |  
  |  
 |  Projections  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo  C · $8400 FPTS 46.9 VALUE 5.6x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo   |  $8.4k  | EXP.  | MIA  | IND  | 7  |  46.9  | 5.59  |   | 39.0  | 42.1  | 40.9  | 235.5  | 116.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo  C · $8400 FPTS 46.9 VALUE 5.6x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo   |  $8.4k  | YES  | MIA  | IND  | 7  |  46.9  | 5.59  |   | 39.0  | 42.1  | 40.9  | 235.5  | 116.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) S. Barnes  PG · $10500 FPTS 46.2 VALUE 4.4x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) Scottie Barnes   |  $10.5k  | EXP.  | TOR  | CHA  | 19  |  46.2  | 4.40  |   | 56.5  | 50.8  | 48.8  | 207.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BKN.svg) M. Porter  SG · $6600 FPTS 38.5 VALUE 5.8x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BKN.svg) Michael Porter   |  $6.6k  | EXP.  | BKN  | CHI  | 30  |  38.5  | 5.84  |   | 34.4  | 31.1  | 33.2  | 228.5  | 113  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BKN.svg) J. Randle  PF · $7300 FPTS 38.5 VALUE 5.3x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BKN.svg) Julius Randle   |  $7.3k  | EXP.  | BKN  | CHI  | 25  |  38.5  | 5.28  |   | 35.6  | 37.9  | 35.8  | 228.5  | 113  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Y. Lendeborg  SF/SF · $8000 FPTS 37.5 VALUE 4.7x  | SF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Yaxel Lendeborg   |  $8.0k  | EXP.  | GSW  | NO  | 18  |  37.5  | 4.69  |   | 34.6  | 34.2  | 36.1  | 234.5  | 119  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) P. Siakam  PF · $7800 FPTS 36.7 VALUE 4.7x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) Pascal Siakam   |  $7.8k  | EXP.  | IND  | MIA  | 24  |  36.7  | 4.70  |   | 33.1  | 33.9  | 36.4  | 235.5  | 119  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) D. Mitchell  PG · $6900 FPTS 36.5 VALUE 5.3x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Davion Mitchell   |  $6.9k  | YES  | MIA  | IND  | 8  |  36.5  | 5.29  |   | 34.5  | 37.3  | 35.8  | 235.5  | 116.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) I. Quickley  PG · $7200 FPTS 36.5 VALUE 5.1x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) Immanuel Quickley   |  $7.2k  | EXP.  | TOR  | CHA  | 19  |  36.5  | 5.06  |   | 37.3  | 35.4  | 34.2  | 207.5  | 107  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) D. Mitchell  PG · $6900 FPTS 36.4 VALUE 5.3x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Davion Mitchell   |  $6.9k  | EXP.  | MIA  | IND  | 8  |  36.4  | 5.28  |   | 34.5  | 37.3  | 35.8  | 235.5  | 116.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Josh Giddey  PG · $7100 FPTS 36.3 VALUE 5.1x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Josh Giddey   |  $7.1k  | EXP.  | CHI  | BKN  | 24  |  36.3  | 5.12  |   | 38.8  | 35.7  | 31.5  | 228.5  | 115.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Tre Jones  PG/SG · $5600 FPTS 36.4 VALUE 6.5x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Tre Jones   |  $5.6k  | EXP.  | CHI  | BKN  | 24  |  36.4  | 6.50  |   | 31.0  | 28.2  | 23.7  | 228.5  | 115.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Zion Williamson  PF · $7900 FPTS 35.8 VALUE 4.5x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Zion Williamson   |  $7.9k  | EXP.  | NO  | GSW  | 22  |  35.8  | 4.53  |   | 44.2  | 40.4  | 39.0  | 234.5  | 115.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) S. Curry  PG · $7200 FPTS 35.6 VALUE 4.9x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Stephen Curry   |  $7.2k  | EXP.  | GSW  | NO  | 28  |  35.6  | 4.94  |   | 36.0  | 39.4  | 39.4  | 234.5  | 119  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) M. Buzelis  PF/PF · $6400 FPTS 34.6 VALUE 5.4x  | PF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Matas Buzelis   |  $6.4k  | EXP.  | CHI  | BKN  | 23  |  34.6  | 5.40  |   | 31.3  | 31.4  | 26.8  | 228.5  | 115.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) J. Fears  PG · $6800 FPTS 33.6 VALUE 5.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Jeremiah Fears   |  $6.8k  | EXP.  | NO  | GSW  | 22  |  33.6  | 4.95  |   | 37.0  | 36.5  | 33.0  | 234.5  | 115.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BKN.svg) D. Sharpe  C · $6100 FPTS 32.7 VALUE 5.4x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BKN.svg) Day'Ron Sharpe   |  $6.1k  | EXP.  | BKN  | CHI  | 18  |  32.7  | 5.36  |   | 36.8  | 32.9  | 29.6  | 228.5  | 113  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) M. Buzelis  PF/PF · $6400 FPTS 32.6 VALUE 5.1x  | PF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Matas Buzelis   |  $6.4k  | EXP.  | CHI  | BKN  | 23  |  32.6  | 5.09  |   | 31.3  | 31.4  | 26.8  | 228.5  | 115.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) J. Smith  PF · $6000 FPTS 32.5 VALUE 5.4x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Jalen Smith   |  $6.0k  | EXP.  | CHI  | BKN  | 23  |  32.5  | 5.42  |   | 31.7  | 34.4  | 30.6  | 228.5  | 115.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) B. Miller  SG · $7000 FPTS 32.5 VALUE 4.6x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Brandon Miller   |  $7.0k  | EXP.  | CHA  | TOR  | 1  |  32.5  | 4.64  |   | 29.3  | 25.8  | 31.1  | 207.5  | 100.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Trey Murphy  SG/SF · $6700 FPTS 31.6 VALUE 4.7x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Trey Murphy   |  $6.7k  | EXP.  | NO  | GSW  | 11  |  31.6  | 4.72  |   | 35.7  | 34.3  | 31.2  | 234.5  | 115.5  |  
@@ -41,8 +41,8 @@ Main · 4 Game Slate · 7:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) I. Zubac  C · $5800 FPTS 30.2 VALUE 5.2x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) Ivica Zubac   |  $5.8k  | EXP.  | IND  | MIA  | 6  |  30.2  | 5.20  |   | 26.3  | 26.4  | 25.2  | 235.5  | 119  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) A. Nembhard  PG/PG · $6000 FPTS 29.8 VALUE 5.0x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/IND.svg) Andrew Nembhard   |  $6.0k  | EXP.  | IND  | MIA  | 26  |  29.8  | 4.97  |   | 26.9  | 27.5  | 28.9  | 235.5  | 119  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Coby White  PG · $6500 FPTS 29.4 VALUE 4.5x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Coby White   |  $6.5k  | EXP.  | CHA  | TOR  | 12  |  29.4  | 4.52  |   | 37.6  | 32.3  | 27.1  | 207.5  | 100.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) B. Hield  SG/SG · $4700 FPTS 28.4 VALUE 6.0x  | SG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Buddy Hield   |  $4.7k  | EXP.  | CHI  | BKN  | 17  |  28.4  | 6.05  |   | 25.9  | 25.4  | 19.4  | 228.5  | 115.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) M. Diabate  C/PF · $6200 FPTS 27.9 VALUE 4.5x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Moussa Diabate   |  $6.2k  | EXP.  | CHA  | TOR  | 13  |  27.9  | 4.51  |   | 34.6  | 31.0  | 30.5  | 207.5  | 100.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Klay Thompson  SG · $4600 FPTS 27.1 VALUE 5.9x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Klay Thompson   |  $4.6k  | EXP.  | MIA  | IND  | 24  |  27.1  | 5.90  |   | 24.0  | 24.7  | 22.6  | 235.5  | 116.5  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
 ## Industry Leading NBA DFS Projections 

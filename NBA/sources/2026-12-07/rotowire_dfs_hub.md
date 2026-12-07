@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-07 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-07 18:49 ET -->
 
 # NBA DFS Picks Today
 December 7, 2026
@@ -23,6 +23,24 @@ Stay on top of the most important news impacting today's slate with our live new
 Monday, December 7 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (8) All NBA news Brooklyn Nets (BKN @ CHI) Charlotte Hornets (CHA @ TOR) Chicago Bulls (BKN @ CHI) Golden State Warriors (GSW @ NOP) Indiana Pacers (MIA @ IND) Miami Heat (MIA @ IND) New Orleans Pelicans (GSW @ NOP) Toronto Raptors (CHA @ TOR)
+Charlotte HornetsCHA @ TOR - 7:30 PM ET
+**[Coby White](https://www.rotowire.com/basketball/player/coby-white-4801)** _G_ _Top_ 6:41 PM ET
+#### Good to go Monday
+White (back) is available for Monday's game against the Raptors.
+Analysis
+White will shake off the questionable tag due to low back soreness and suit up for a 14th straight contest. He's been on a heater over his previous three games, averaging 31.3 points, 2.7 rebounds, 3.3 assists, 1.3 steals and 5.3 triples on 55.4/51.6/88.9 shooting splits in 30.8 minutes.
+Golden State WarriorsGSW @ NOP - 8:00 PM ET
+**[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)** _G_ _Top_ 6:36 PM ET
+#### Will play Monday
+Curry (abdomen) will play Monday against New Orleans, Luca Evans of the San Francisco Chronicle reports.
+Analysis
+After missing the Warriors' last nine games with an oblique abdominal tear, Curry is set to make his much-awaited return to Golden State's backcourt Monday. Evans notes the superstar point guard won't have a minutes restriction, while Will Richard and Brandon Williams should have their roles scaled back.
+Miami HeatMIA @ IND - 7:00 PM ET
+**[Bobby Portis](https://www.rotowire.com/basketball/player/bobby-portis-3705)** _F_ _Top_ 6:36 PM ET
+#### Starting sans Antetokounmpo
+Portis is listed in the starting lineup for Monday's game against the Pacers.
+Analysis
+Portis will earn his third start of the campaign after Giannis Antetokounmpo (toe) was officially ruled out. Across two previous starts, Portis averaged 9.0 points, 8.5 rebounds and 1.5 three-pointers in 20.0 minutes.
 Chicago BullsBKN @ CHI - 8:00 PM ET
 **[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)** _G_ OUT _Top_ 6:30 PM ET
 #### Ruled out Monday
@@ -35,25 +53,7 @@ Chicago BullsBKN @ CHI - 8:00 PM ET
 Giddey (hamstring) is questionable for Monday's game against the Nets.
 Analysis
 The star guard is a very late addition to the injury report, which is an ominous sign regarding his chances of being available. Tre Jones and Buddy Hield would stand out as strong streaming options in fantasy leagues if Giddey is ultimately downgraded to out.
-Miami HeatMIA @ IND - 7:00 PM ET
-**[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)** _F_ OUT _Top_ 6:03 PM ET
-#### Won't play Monday
-Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.
-Analysis
-Antetokounmpo will miss just his second game of the 2026-27 campaign due to left toe soreness. Bobby Portis is the likely candidate to join Miami's starting five, while Andrew Wiggins and Nikola Jovic should earn additional opportunities off the bench.
-Toronto RaptorsCHA @ TOR - 7:30 PM ET
-**[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)** _F_ OUT _Top_ 5:57 PM ET
-#### Officially ruled out Monday
-Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.
-Analysis
-As expected, Barrett will miss an eighth consecutive game due to a right hamstring strain and return to competition reconditioning. His next chance to suit up will come Thursday against the Bucks.
-Toronto RaptorsCHA @ TOR - 7:30 PM ET
-**[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)** _F_ OUT _Top_ 5:40 PM ET
-#### Doubtful for Monday
-Barrett is listed as doubtful for Monday's game against the Hornets.
-Analysis
-Barrett has been downgraded to doubtful after being listed as questionable Sunday. He appears to be making progress in his recovery from a right hamstring strain, as Toronto deemed him doubtful due to return to competition reconditioning. If Barrett needs more time to get right, his next chance to play will arrive Thursday in Milwaukee.
-Show 5 more (11 remaining)
+Show 5 more (14 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -64,8 +64,8 @@ Dec 8 - Main Slate - 2 games - 7:00 PM (lineups pending) Main Slate - 4 games - 
 Implied total vs. the slate _Lowest_ _Highest_
 **MIA @ IND**
 O/U 233.57:00 PM ET
-HeatExpectedAway
-_Implied_**114.5** _Spread_**+4.5**  
+HeatConfirmedAway
+_Implied_**115.0** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Bam Adebayo  | $8,400  | 47.6  |  
@@ -73,8 +73,8 @@ _Implied_**114.5** _Spread_**+4.5**
 | PG  | Davion Mitchell  | $6,900  | 38.0  |  
 | SF  | Pelle Larsson  | $4,500  | 25.6  |  
 | SG  | Klay Thompson  | $5,200  | 30.6  |  
-PacersExpectedHome
-_Implied_**119.0** _Spread_**-4.5**  
+PacersConfirmedHome
+_Implied_**118.5** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Ivica Zubac  | $5,900  | 32.6  |  
@@ -90,7 +90,7 @@ _Implied_**101.0** _Spread_**+5.5**
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $5,800  | 27.6  |  
 | PF  | Naz Reid  | $7,500  | 30.3  |  
-| PG  | Coby WhiteQ  | $6,600  | 30.1  |  
+| PG  | Coby White  | $6,600  | 30.1  |  
 | SF  | Brandon Miller  | $7,100  | 31.0  |  
 | SG  | Grayson Allen  | $5,300  | 21.1  |  
 RaptorsExpectedHome
@@ -103,9 +103,9 @@ _Implied_**106.5** _Spread_**-5.5**
 | SF  | Allen Graves  | $5,200  | 18.3  |  
 | SG  | Ja'Kobe Walter  | $5,100  | 20.8  |  
 **BKN @ CHI**
-O/U 227.58:00 PM ET
+O/U 226.58:00 PM ET
 NetsExpectedAway
-_Implied_**113.0** _Spread_**+1.5**  
+_Implied_**112.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Day'Ron Sharpe  | $6,400  | 34.7  |  
@@ -114,7 +114,7 @@ _Implied_**113.0** _Spread_**+1.5**
 | SF  | Danny Wolf  | $4,500  | 24.5  |  
 | SG  | Michael Porter  | $7,300  | 40.3  |  
 BullsExpectedHome
-_Implied_**114.5** _Spread_**-1.5**  
+_Implied_**114.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jalen Smith  | $6,100  | 40.0  |  
@@ -130,7 +130,7 @@ _Implied_**118.5** _Spread_**-2.5**
 | --- | --- | --- | --- |  
 | C  | Charles Bassey  | $5,300  | 24.6  |  
 | PF  | Draymond Green  | $5,100  | 23.0  |  
-| PG  | Stephen CurryQ  | $8,200  | 40.1  |  
+| PG  | Stephen Curry  | $8,200  | 40.1  |  
 | SF  | Yaxel Lendeborg  | $8,700  | 39.8  |  
 | SG  | Brandin Podziemski  | $7,200  | 31.4  |  
 PelicansExpectedHome

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-07 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-07 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,35 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Coby White](https://www.rotowire.com/basketball/player/coby-white-4801)[Good to go Monday](https://www.rotowire.com/basketball/headlines/coby-white-news-good-to-go-monday-542704)
+**G** Charlotte Hornets
+December 7, 2026
+White (back) is [available](https://x.com/HornetsPR/status/2130083875317793132) for Monday's game against the Raptors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)[Will play Monday](https://www.rotowire.com/basketball/headlines/stephen-curry-news-will-play-monday-542703)
+**G** Golden State Warriors
+December 7, 2026
+Curry (abdomen) will play Monday against New Orleans, [Luca Evans of the San Francisco Chronicle](https://x.com/bylucaevans/status/2130082898984493527) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Bobby Portis](https://www.rotowire.com/basketball/player/bobby-portis-3705)[Starting sans Antetokounmpo](https://www.rotowire.com/basketball/headlines/bobby-portis-news-starting-sans-antetokounmpo-542702)
+**F** Miami Heat
+December 7, 2026
+Portis is [listed in the starting lineup](https://x.com/MiamiHEAT/status/2130082490824245403) for Monday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)[Ruled out Monday](https://www.rotowire.com/basketball/headlines/josh-giddey-injury-ruled-out-monday-542701)
+**G** Chicago Bulls
+Hamstring
+December 7, 2026
+Giddey (hamstring) won't play in Monday's game against the Nets, [Will Gottlieb](https://x.com/WillGottlieb/status/2130079112689758414) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
 [Cedric Coward](https://www.rotowire.com/basketball/player/cedric-coward-6592)[Iffy for Tuesday](https://www.rotowire.com/basketball/headlines/cedric-coward-injury-iffy-for-tuesday-542700)
 **G** Memphis Grizzlies
@@ -174,36 +203,6 @@ Mathurin (foot) has been ruled [out](https://ak-static.cms.nba.com/referee/injur
 Hamstring
 December 7, 2026
 Powell (hamstring) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_30PM.pdf) for Monday's game against Brooklyn.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Jaylen Clark](https://www.rotowire.com/basketball/player/jaylen-clark-5972)[Assigned to G League](https://www.rotowire.com/basketball/headlines/jaylen-clark-injury-assigned-to-g-league-542658)
-**F** Minnesota Timberwolves
-Hamstring
-December 7, 2026
-Clark (hamstring) was [assigned](https://x.com/Twolves_PR/status/2129987077047820727?a=9LK8HrHSpFKYVxTwceM&s=20) to the G League's Iowa Wolves on Monday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)[Assigned to G League](https://www.rotowire.com/basketball/headlines/donte-divincenzo-injury-assigned-to-g-league-542656)
-**G** Minnesota Timberwolves
-Achilles
-December 7, 2026
-DiVincenzo (Achilles) was [assigned](https://x.com/Twolves_PR/status/2129987077047820727?a=5PWhcT7c36M35hvdEnI&s=20) to the G League's Iowa Wolves on Monday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Marvin Bagley](https://www.rotowire.com/basketball/player/marvin-bagley-4397)[Efficient scoring in limited role](https://www.rotowire.com/basketball/headlines/marvin-bagley-news-efficient-scoring-in-limited-role-542655)
-**C** Denver Nuggets
-December 7, 2026
-Bagley closed with nine points (4-7 FG, 1-1 3Pt), four rebounds and one block in 13 minutes during Sunday's 115-102 victory over the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Tyrese Proctor](https://www.rotowire.com/basketball/player/tyrese-proctor-6569)[Modest production off bench](https://www.rotowire.com/basketball/headlines/tyrese-proctor-news-modest-production-off-bench-542654)
-**G** Cleveland Cavaliers
-December 7, 2026
-Proctor registered eight points (3-7 FG, 1-4 3Pt, 1-1 FT), two rebounds and one assist over 20 minutes during Sunday's 118-105 loss to Orlando.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

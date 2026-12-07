@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-player-props-today-poeltl-queen-dec-7-150428 | fetched: 2026-12-07 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-player-props-today-poeltl-queen-dec-7-150428 | fetched: 2026-12-07 18:49 ET -->
 
 # NBA Best Bets Today: Player Props, Odds and Predictions for Dec. 7
 Find the best NBA bets today, including a rebounds under and a points + rebounds over, with odds, matchup analysis and injury news for Monday's Dec. 7 NBA games.
@@ -25,11 +25,11 @@ _DraftKings, 4:26 PM ET_
 **Alex Barutha:** Poeltl has been good lately and has at least seven rebounds in each of his past seven games (8.9 average during this stretch). But this is one of the toughest rebounding matchups in the NBA. Charlotte has allowed the second-fewest rebounds per 48 minutes across the past 10 games to opponents (37.6). And they've allowed just five performances of more than 10 rebounds to individual players on the whole season.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | CHA @ TOR
-Jakob Poeltl Under 7.5 Rebounds-141
+Jakob Poeltl Under 7.5 Rebounds-146
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $3.55](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $3.42](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:30 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:46 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Derik Queen**](https://www.rotowire.com/basketball/player/derik-queen-6541)**over 15.5 points + rebounds vs. Golden State Warriors (-113)**
 _DraftKings Sportsbook, 4pm ET_
 **Nick Whalen:** Queen's overall role hasn't taken the step forward we hoped for this season, but he continues to be a strong per-minute producer and is averaging closer to 20 PTS+REB per game on the year. In one previous matchup against Golden State, Queen went for 17 points and 10 boards in just 21 points and he's cleared this number in seven of his last nine games.
@@ -48,9 +48,14 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Golden State Warriors](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)
+Will play Monday
+NBA
+Golden State Warriors
   * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
 [Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)
-Pops up on injury report
+Ruled out Monday
 NBA
 Chicago Bulls
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
@@ -68,11 +73,6 @@ Arizona Cardinals
 Week 14 status TBD
 NFL
 Cincinnati Bengals
-  * ![Washington Commanders](https://assets.rotowire.com/images/teamlogo/football/WAS.svg?v=12)
-[Jayden Daniels](https://www.rotowire.com/football/player/jayden-daniels-17692)
-Will practice after MRI yields good news
-NFL
-Washington Commanders
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -101,9 +101,14 @@ MLB
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Golden State Warriors](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)
+Will play Monday
+NBA
+Golden State Warriors
   * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
 [Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)
-Pops up on injury report
+Ruled out Monday
 NBA
 Chicago Bulls
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
@@ -116,16 +121,11 @@ Miami Heat
 Leaves game early with ankle injury
 NBA
 Denver Nuggets
-  * ![Memphis Grizzlies](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Cedric Coward](https://www.rotowire.com/basketball/player/cedric-coward-6592)
-Iffy for Tuesday
+  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Bobby Portis](https://www.rotowire.com/basketball/player/bobby-portis-3705)
+Starting sans Antetokounmpo
 NBA
-Memphis Grizzlies
-  * ![Memphis Grizzlies](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Jerami Grant](https://www.rotowire.com/basketball/player/jerami-grant-3588)
-Questionable for Tuesday
-NBA
-Memphis Grizzlies
+Miami Heat
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
