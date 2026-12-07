@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-07 11:10 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-07 16:11 ET -->
 
 
 ---
@@ -9,8 +9,7 @@
 ![Author image](https://secure.gravatar.com/avatar/13db04aa5dbda8edc4cd2023a024fda171f8519d0a58a091fba8100baf186a3d?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [Frank Ammirante](https://www.bettingpros.com/articles/author/frank-ammirante/) | Dec 7, 2026
 ![Author image](https://secure.gravatar.com/avatar/13db04aa5dbda8edc4cd2023a024fda171f8519d0a58a091fba8100baf186a3d?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [Frank Ammirante](https://www.bettingpros.com/articles/author/frank-ammirante/) | Dec 7, 2026
 ![NBA Picks & Predictions: Monday \(12/7\)](https://www.bettingpros.com/img/pascal_siakam_pacers_12-1.jpg/1470x650.webp)
-The best NBA bets for Monday, December 7, are Raptors -5.5 (-112) against the Hornets and Pascal Siakam Over 22.5 points (-110). I like the Raptors’ chances of bouncing back versus the Hornets, while Siakam is in a pace-up spot against the Heat.
-* * *
+The best NBA bets for tonight, Monday, December 7, are Raptors -5.5 (-112) against the Hornets and Pascal Siakam Over 22.5 points (-110). Toronto is a strong bounce-back candidate after consecutive close losses to the Rockets and Spurs, while Siakam is in a pace-up spot against a Heat team that ranks first in pace, in a game with a 237.5-point total.
 With four NBA games scheduled today, betting options are limited. Below, I explain why the Raptors should cruise against the Hornets, with Pascal Siakam lighting up the score sheet versus the Heat. Here are my two best [NBA picks](https://www.bettingpros.com/articles/sports/picks-nba/) for Monday, December 7.
   * [More NBA Betting Advice](https://www.bettingpros.com/articles/sports/nba/)
   * [Player Prop Bet Cheat Sheet](https://www.bettingpros.com/nba/picks/prop-bets/)
@@ -23,17 +22,17 @@ With four NBA games scheduled today, betting options are limited. Below, I expla
 [![NBA +EV](https://www.bettingpros.com/img/NBA-EV-1-1.png/0x0.webp)](https://www.bettingpros.com/market-ev/nba/)
 ## **What Are the Best NBA Picks & Predictions for Monday?**
 _(Odds courtesy of[FanDuel Sportsbook](https://btng.pro/Op5Moy))_
-### **Will the Raptors Cover 5.5 Points Against the Hornets?**
+### **Will the Raptors Cover -5.5 Against the Hornets?**
 **Charlotte Hornets at Toronto Raptors**
-The Hornets (5-15) are 2-8 in their last 10 games. They’re one of the worst teams in the NBA on both ends of the floor, ranking 28th in offensive rating and 20th in defensive rating.
-The Raptors (8-13) have been disappointing this season, but they’re coming off back-to-back close losses against title contenders like the Rockets and Spurs. Even without Kawhi Leonard, this team is still a lot better than its record.
+The Hornets (5-15) are 2-8 in their last 10 games. They’ve struggled on both ends of the floor, ranking 28th in offensive rating and 20th in defensive rating.
+The Raptors (8-13) have been disappointing this season, but they’re coming off consecutive close losses to title contenders in the Rockets and Spurs. Even without Kawhi Leonard, this team is a lot better than its record.
 With that in mind, this feels like a get-right spot for the Raptors. All we need is a six-point win, which feels like a low bar against an inferior opponent like the Hornets.
 **Pick:[Raptors -5.5](https://www.bettingpros.com/nba/matchups/charlotte-hornets-vs-toronto-raptors/) ([-112](https://btng.pro/Op5Moy))**
 * * *
 ### **Will Pascal Siakam Go Over 22.5 Points Against the Heat?**
 **Miami Heat at Indiana Pacers**
-Pascal Siakam is averaging 22.7 points on 51% shooting this season. He scored 24 points against the Hawks and 38 against the Cavaliers in his last two games.
-You have to like the matchup against the Heat, as they rank first in pace. The Pacers play uptempo as well, ranking fifth in pace. With that in mind, we should see a high-scoring game. That’s reflected in the 237.5-point total
+Pascal Siakam is averaging 22.7 points on 51% shooting this season. In his last two games, he scored 38 points against the Cavaliers on December 1 and 24 against the Hawks on December 2.
+You have to like the matchup against the Heat, as they rank first in pace. The Pacers play up-tempo as well, ranking fifth in pace. With that in mind, we should see a high-scoring game, which is reflected in the 237.5-point total.
 Given these favorable circumstances, Siakam looks like a strong bet to score 23+ points.
 **Pick:[Pascal Siakam Over 22.5 Points](https://www.bettingpros.com/nba/props/pascal-siakam/points/) ([-110](https://btng.pro/Op5Moy))**
 * * *
@@ -41,14 +40,14 @@ Given these favorable circumstances, Siakam looks like a strong bet to score 23+
 * * *
 ## **Monday’s NBA Best Bets FAQ**
 ### **What are the best NBA bets for Monday, December 7?**
-The two best NBA bets for Monday, December 7, are the Raptors -5.5 (-112) and Pascal Siakam Over 22.5 points (-110), with odds from [FanDuel Sportsbook](https://btng.pro/Op5Moy).
-### **Why bet Raptors -5.5 Against the Hornets?**
-Even without Kawhi Leonard, the Raptors are clearly better than their record. They proved it when they kept it close against the Rockets and Spurs in their last two games. Look for them to get back on track versus the Hornets.
-### **Why bet Pascal Siakam Over 22.5 Points?**
-Pascal Siakam has been rolling lately, including scoring 38 points against the Cavaliers on December 1. Facing a Heat team that ranks first in pace, Siakam could keep stuffing the stat sheet.
+The two best NBA bets for Monday, December 7, are Raptors -5.5 (-112) against the Hornets and Pascal Siakam Over 22.5 points (-110) against the Heat, with odds from [FanDuel Sportsbook](https://btng.pro/Op5Moy).
+### **Why bet the Raptors -5.5 against the Hornets?**
+Even without Kawhi Leonard, the Raptors (8-13) are better than their record, as they showed by keeping it close against the Rockets and Spurs in their last two games. The Hornets (5-15) are 2-8 in their last 10 and rank 28th in offensive rating, so Toronto only needs a six-point win to cover.
+### **Why bet Pascal Siakam Over 22.5 points?**
+Pascal Siakam is averaging 22.7 points this season and has scored 38 and 24 points in his last two games, against the Cavaliers on December 1 and the Hawks on December 2. The Heat rank first in pace and the Pacers rank fifth, and the game total is 237.5 points, so Siakam should have plenty of scoring chances.
 ### **How many NBA games are on Monday, December 7?**
-Four NBA games are scheduled for Monday, December 7, including the Hornets-Raptors and Heat-Pacers.
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659f97969b999a989d9b6666uokewi0e0y6o62606g666e646k6g00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a659f97969b999a989d9b6666uokewi0e0y6o62606g666e646k6g00&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001795108161-4LBAS5XA-X9W4&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)
+Four NBA games are scheduled for Monday, December 7, including Hornets vs. Raptors and Heat vs. Pacers.
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659f97969b999a989d9b6666uokewi0e0y6o62606g666e646k6g00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -703,12 +702,12 @@ Looking for the best [NBA player props & bets](https://www.bettingpros.com/nba/p
 
 ## Related articles
 
+*   [NFL Monday Night Football Player Props: Cowboys vs. Seahawks](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-cowboys-vs-seahawks/)
 *   [NBA Picks & Predictions: Monday (12/7)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-7-2026/)
 *   [NFL Monday Night Football Same Game Parlay: Cowboys vs. Seahawks](https://www.bettingpros.com/articles/nfl-monday-night-football-same-game-parlay-cowboys-vs-seahawks-2026-week-13/)
 *   [NFL Monday Night Football Anytime & First TD Scorers: Cowboys vs. Seahawks](https://www.bettingpros.com/articles/nfl-monday-night-football-anytime-first-td-scorers-cowboys-vs-seahawks-2026-week-13/)
 *   [NFL Monday Night Football Picks & Predictions: Cowboys vs. Seahawks](https://www.bettingpros.com/articles/nfl-monday-night-football-picks-predictions-cowboys-vs-seahawks-week-13-2026/)
 *   [Best NFL Player Props: Monday Night Football (Cowboys vs. Seahawks)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-cowboys-vs-seahawks-2026-week-13/)
-*   [NBA Picks & Predictions: Sunday (12/6)](https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-6/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)[Prop Bets](https://www.bettingpros.com/articles/sports/prop-bets-nba/)
 
@@ -716,7 +715,7 @@ Looking for the best [NBA player props & bets](https://www.bettingpros.com/nba/p
 
 Current Article|2 min read
 
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/pascal_siakam_pacers_12-1-65x65.jpg/65x65.webp)Next Up: NBA Picks & Predictions: Monday (12/7)[Next Article](https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-7-2026/)
+![Image 17: Player image for next featured article](https://www.bettingpros.com/img/cooper_kupp_seahaws-65x65.jpg/65x65.webp)Next Up: NFL Monday Night Football Player Props: Cowboys vs. Seahawks[Next Article](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-cowboys-vs-seahawks/)
 
 Start here!
 ## New to BettingPros?
@@ -773,41 +772,41 @@ Join
 
 ## Recent Articles
 
-[![Image 27: Article image](https://www.bettingpros.com/img/pascal_siakam_pacers_12-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-7-2026/)
+[![Image 27: Article image](https://www.bettingpros.com/img/cooper_kupp_seahaws-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-cowboys-vs-seahawks/)
+
+[NFL Monday Night Football Player Props: Cowboys vs. Seahawks](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-cowboys-vs-seahawks/)
+
+[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+
+[![Image 28: Article image](https://www.bettingpros.com/img/pascal_siakam_pacers_12-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-7-2026/)
 
 [NBA Picks & Predictions: Monday (12/7)](https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-7-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
+[9 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
 
-[![Image 28: Article image](https://www.bettingpros.com/img/zach_charbonnet_seahawks-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-same-game-parlay-cowboys-vs-seahawks-2026-week-13/)
+[![Image 29: Article image](https://www.bettingpros.com/img/zach_charbonnet_seahawks-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-same-game-parlay-cowboys-vs-seahawks-2026-week-13/)
 
 [NFL Monday Night Football Same Game Parlay: Cowboys vs. Seahawks](https://www.bettingpros.com/articles/nfl-monday-night-football-same-game-parlay-cowboys-vs-seahawks-2026-week-13/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/dan-servodidio/)
+[9 hours ago](https://www.bettingpros.com/articles/author/dan-servodidio/)
 
-[![Image 29: Article image](https://www.bettingpros.com/img/jaxon_smith_njigba_seahawks_9-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-anytime-first-td-scorers-cowboys-vs-seahawks-2026-week-13/)
+[![Image 30: Article image](https://www.bettingpros.com/img/jaxon_smith_njigba_seahawks_9-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-anytime-first-td-scorers-cowboys-vs-seahawks-2026-week-13/)
 
 [NFL Monday Night Football Anytime & First TD Scorers: Cowboys vs. Seahawks](https://www.bettingpros.com/articles/nfl-monday-night-football-anytime-first-td-scorers-cowboys-vs-seahawks-2026-week-13/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/mike-fanelli/)
+[9 hours ago](https://www.bettingpros.com/articles/author/mike-fanelli/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/jaxon_smith_njigba_seahawks_17-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-picks-predictions-cowboys-vs-seahawks-week-13-2026/)
+[![Image 31: Article image](https://www.bettingpros.com/img/jaxon_smith_njigba_seahawks_17-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-picks-predictions-cowboys-vs-seahawks-week-13-2026/)
 
 [NFL Monday Night Football Picks & Predictions: Cowboys vs. Seahawks](https://www.bettingpros.com/articles/nfl-monday-night-football-picks-predictions-cowboys-vs-seahawks-week-13-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/richard-janvrin/)
+[9 hours ago](https://www.bettingpros.com/articles/author/richard-janvrin/)
 
-[![Image 31: Article image](https://www.bettingpros.com/img/dak_prescott_cowboys_13-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-cowboys-vs-seahawks-2026-week-13/)
+[![Image 32: Article image](https://www.bettingpros.com/img/dak_prescott_cowboys_13-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-cowboys-vs-seahawks-2026-week-13/)
 
 [Best NFL Player Props: Monday Night Football (Cowboys vs. Seahawks)](https://www.bettingpros.com/articles/best-nfl-player-props-monday-night-football-cowboys-vs-seahawks-2026-week-13/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/blaine/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/karl_athony_towns_knicks_7-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-6/)
-
-[NBA Picks & Predictions: Sunday (12/6)](https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-6/)
-
-[24 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
+[9 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 * * *
 
@@ -817,7 +816,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 Learn to Win at Sports Betting](https://www.bettingpros.com/articles/how-to-win-at-sports-betting/)
+*   [Betting 101 Fading the Public](https://www.bettingpros.com/articles/fading-the-public-in-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -938,5 +937,5 @@ Allow All
 
 [![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
-![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001796659847-4WZQOTJI-R9LN&halo_id=060ixfkju6a65989b9d6666666666666666uooywi0e0y646g6k00000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001796659847-4WZQOTJI-R9LN)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001796659847-4WZQOTJI-R9LN&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001796659847-4WZQOTJI-R9LN%26auid%3DAU1D-0100-001796659847-4WZQOTJI-R9LN&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001796659847-4WZQOTJI-R9LN&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001796659847-4WZQOTJI-R9LN&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001796659847-4WZQOTJI-R9LN&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001796659847-4WZQOTJI-R9LN&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001796659847-4WZQOTJI-R9LN%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NjY1OTg0Ny00V1pRT1RKSS1SOUxO&id=AU1D-0100-001796659847-4WZQOTJI-R9LN&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001796659847-4WZQOTJI-R9LN)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001796659847-4WZQOTJI-R9LN&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001796659847-4WZQOTJI-R9LN%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 37](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001796677866-LHEZ3GB3-BUO1)![Image 38](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001796677866-LHEZ3GB3-BUO1&adnxs_id=$UID&gdpr=0)![Image 39](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001796677866-LHEZ3GB3-BUO1%26auid%3DAU1D-0100-001796677866-LHEZ3GB3-BUO1&gdpr=0)![Image 40](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001796677866-LHEZ3GB3-BUO1&gdpr=0)![Image 41](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001796677866-LHEZ3GB3-BUO1&gdpr=0)![Image 42](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001796677866-LHEZ3GB3-BUO1&gdpr=0)![Image 43](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001796677866-LHEZ3GB3-BUO1&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001796677866-LHEZ3GB3-BUO1%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 44](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NjY3Nzg2Ni1MSEVaM0dCMy1CVU8x&id=AU1D-0100-001796677866-LHEZ3GB3-BUO1&gdpr=0)![Image 45](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001796677866-LHEZ3GB3-BUO1)![Image 46](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001796677866-LHEZ3GB3-BUO1&uid=[UID]&gdpr=0)![Image 47](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001796677866-LHEZ3GB3-BUO1%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
