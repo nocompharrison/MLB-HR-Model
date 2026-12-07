@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-07 18:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-07 18:34 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -16,7 +16,7 @@ Skip to main content Skip to navigation
 *   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mia.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIA  14-7  
 *   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ind.png&w=32&h=32&scale=crop&cquality=40&location=origin)IND  8-14  
 
-6:00 PM
+7:00 PM
 
 NBCSN
 
@@ -29,7 +29,7 @@ Peacock
 *   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cha.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHA  5-15  
 *   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  8-13  
 
-6:30 PM
+7:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401937105/nets-bulls)
 
@@ -38,7 +38,7 @@ Peacock
 *   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN  6-15  
 *   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/chi.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHI  8-13  
 
-7:00 PM
+8:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401937106/warriors-pelicans)
 
@@ -47,7 +47,7 @@ Peacock
 *   ![Image 8](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/gs.png&w=32&h=32&scale=crop&cquality=40&location=origin)GS  11-10  
 *   ![Image 9](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/no.png&w=32&h=32&scale=crop&cquality=40&location=origin)NO  7-16  
 
-7:00 PM
+8:00 PM
 
 [Full Scoreboard »](https://www.espn.com/nba/scoreboard)
 
@@ -204,8 +204,8 @@ Peacock
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Donte DiVincenzo](https://www.espn.com/nba/player/_/id/3934673/donte-divincenzo) | G | Jan 3 | Out | Dec 7: DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday. |
 | [Jaylen Clark](https://www.espn.com/nba/player/_/id/4432247/jaylen-clark) | G | Dec 10 | Out | Dec 7: Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday. |
-| [Donte DiVincenzo](https://www.espn.com/nba/player/_/id/3934673/donte-divincenzo) | G | Jan 3 | Out | Dec 7: DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday. |
 | [Jaden McDaniels](https://www.espn.com/nba/player/_/id/4431671/jaden-mcdaniels) | F | Dec 10 | Day-To-Day | Dec 6: McDaniels (illness) has been ruled out for Sunday's game against the Clippers. |
 | [LaMelo Ball](https://www.espn.com/nba/player/_/id/4432816/lamelo-ball) | G | Dec 10 | Out | Dec 5: Ball (ankle) has been ruled out for Sunday's game against the Clippers. |
 | [Anthony Edwards](https://www.espn.com/nba/player/_/id/4594268/anthony-edwards) | G | Dec 21 | Out | Oct 29: Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced. |
@@ -314,49 +314,49 @@ Data Provided by Rotowire
 
 Sponsored Headlines
 
-[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
 
 Undo
 
-[](https://abndaily.com/f3a1438f-ba51-4bb4-b6d7-a39a7086d42f)[New Peptide Pill Flips The "Master Switch" For Muscle Growth After 40 Advanced Muscle Plus | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://abndaily.com/f3a1438f-ba51-4bb4-b6d7-a39a7086d42f "New Peptide Pill Flips The \"Master Switch\" For Muscle Growth After 40")
+[](https://mecondstutiolin.com/fcac821d-038a-4678-957d-0617f2a56058)[11 Things Changing for Seniors On Social Security 2026-2027 The Savings Mentor | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://mecondstutiolin.com/fcac821d-038a-4678-957d-0617f2a56058 "11 Things Changing for Seniors On Social Security 2026-2027")
 
 Undo
 
-[](https://abndaily.com/f3a1438f-ba51-4bb4-b6d7-a39a7086d42f)[New Peptide Pill Triggers Faster Muscle Growth In Adults Over 40 Advanced Muscle Plus | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://abndaily.com/f3a1438f-ba51-4bb4-b6d7-a39a7086d42f "New Peptide Pill Triggers Faster Muscle Growth In Adults Over 40")
+[](https://mecondstutiolin.com/fcac821d-038a-4678-957d-0617f2a56058)[If You Get Social Security, Don't Skip This November Benefit Check The Savings Mentor | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://mecondstutiolin.com/fcac821d-038a-4678-957d-0617f2a56058 "If You Get Social Security, Don't Skip This November Benefit Check")
 
 Undo
 
-[](https://l.ottoinsurance.com/n)[Most Expensive Zip Codes for Insurance in Iowa (Is Yours On The List?)Car insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Click Here](https://l.ottoinsurance.com/n "Most Expensive Zip Codes for Insurance in Iowa (Is Yours On The List?)")
+[](https://freshstartinfo.org/april-15th-tax-relief-deadline)[Another IRS Penalty Month Starts On The 16th. Americans Who Owe $10,000+ Are Checking Eligibility Americans who owe the IRS $10,000 or more may qualify for the Fresh Start Program. Eligibility is determined during the qualification process.Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Apply Now](https://freshstartinfo.org/april-15th-tax-relief-deadline "Another IRS Penalty Month Starts On The 16th. Americans Who Owe $10,000+ Are Checking Eligibility")
 
 Undo
 
-[](https://blavity.com/menace-ii-society-actor-samuel-monroe-jr-dies-at-52)['Menace II Society' Actor Samuel Monroe Jr. Dies At 52 Amid Ongoing Conservatorship Battle - Blavity Blavity.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://blavity.com/menace-ii-society-actor-samuel-monroe-jr-dies-at-52 "'Menace II Society' Actor Samuel Monroe Jr. Dies At 52 Amid Ongoing Conservatorship Battle - Blavity")
+[](https://www.espn.com/nba/injuries)[Enjoy Up to 30% Off + Resort Credits in Paradise The Cyber Week Sale is here! Save up to 30% on a stay of 4+ nights and uncover a world of possibilities and endless thrills.Atlantis Paradise Island | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Book Now](https://www.espn.com/nba/injuries "Enjoy Up to 30% Off + Resort Credits in Paradise")
 
 Undo
 
-[](https://blavity.com/new-york-student-sentenced-to-year-in-dubai-prison)[New York Student Sentenced To Year In Dubai Prison After Touching Airport Security Guard During Layover Blavity.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://blavity.com/new-york-student-sentenced-to-year-in-dubai-prison "New York Student Sentenced To Year In Dubai Prison After Touching Airport Security Guard During Layover")
+[](https://freshstartinfo.org/january-tax-relief-deadline)[Monday: IRS Forgiving Millions Before December 15th Deadline Americans who owe the IRS $10,000 or more may qualify for the Fresh Start Program. Eligibility is determined during the qualification process.Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "Monday: IRS Forgiving Millions Before December 15th Deadline")
 
 Undo
 
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
+[](https://related.trendingresults.net/topics/4331003/6738895)[New Small SUV for Elderly Leaves Others Behind - Take a Look!TrendingResults.net | Small SUVs | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://related.trendingresults.net/topics/4331003/6738895 "New Small SUV for Elderly Leaves Others Behind - Take a Look!")
 
 Undo
 
-[](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0)[Don't Get a Heloc, Do This Instead Tap Into Your Equity (Won't Affect Your Mortgage Rate)Top Loans Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0 "Don't Get a Heloc, Do This Instead")
+[](https://try.dowjanes.com/taboola)[She Gave Her Paycheck a Plan. Here's What Changed.In our FREE masterclass, we’ll show you how to build a money plan that aligns with your goals and helps you grow your financial literacy. The path to building wealth begins here. Click to register.Dow Janes | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://try.dowjanes.com/taboola "She Gave Her Paycheck a Plan. Here's What Changed.")
 
 Undo
 
-[](https://brightorigins.fit/ml-ps-01)[3 Morning Routines Seniors With Sharp Memories Swear By (See The List)Healthier Senior | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://brightorigins.fit/ml-ps-01 "3 Morning Routines Seniors With Sharp Memories Swear By (See The List)")
+[](https://l.ottoinsurance.com/n)[South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)Insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://l.ottoinsurance.com/n "South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)")
 
 Undo
 
 ### NBA News
 
-[![Image 40: Knicks owner Dolan visits Trump without team, gives him championship ring](https://a.espncdn.com/combiner/i?img=/photo/2026/1207/r1756978_1111x625_16-9.jpg&w=220) ## Knicks owner Dolan visits Trump without team, gives him championship ring Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit. * 39m * Vincent Goodwill](https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump)
+[![Image 40: Knicks owner Dolan visits Trump without team, gives him championship ring](https://a.espncdn.com/combiner/i?img=/photo/2026/1207/r1756978_1111x625_16-9.jpg&w=220) ## Knicks owner Dolan visits Trump without team, gives him championship ring Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit. * 4m * Vincent Goodwill](https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump)
 
-[![Image 41: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA](https://a.espncdn.com/combiner/i?img=/photo/2026/1102/sports_betting_scandal_v2_1296x729.png&w=220) ## Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting. * 3h * ESPN](https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018)
+[![Image 41: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA](https://a.espncdn.com/combiner/i?img=/photo/2026/1102/sports_betting_scandal_v2_1296x729.png&w=220) ## Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting. * 4h * ESPN](https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018)
 
-[![Image 42: Fantasy adds and NBA bets to make for Monday: Big night coming for Bam?](https://a.espncdn.com/combiner/i?img=/photo/2026/1207/r1756930_2_1296x729_16-9.jpg&w=220) ## Fantasy adds and NBA bets to make for Monday: Big night coming for Bam? Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 3h * Andre Snellings](https://www.espn.com/fantasy/basketball/story/_/id/50715365/fantasy-basketball-tips-nba-betting-picks-today)
+[![Image 42: Fantasy adds and NBA bets to make for Monday: Big night coming for Bam?](https://a.espncdn.com/combiner/i?img=/photo/2026/1207/r1756930_2_1296x729_16-9.jpg&w=220) ## Fantasy adds and NBA bets to make for Monday: Big night coming for Bam? Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 4h * Andre Snellings](https://www.espn.com/fantasy/basketball/story/_/id/50715365/fantasy-basketball-tips-nba-betting-picks-today)
 
 [All NBA News](https://www.espn.com/nba/)
 
@@ -388,11 +388,11 @@ Read More
 
 Undo
 
-[](https://www.goodrx.com/botox)[Learn More: Managing Chronic Migraine GoodRx is NOT insurance GoodRx | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://www.goodrx.com/botox "Learn More: Managing Chronic Migraine")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
 
 Undo
 
-[](https://www.grammarly.com/a/paraphraser)[Fine-tune your work so it fits the moment Easily shift your tone to resonate with your audience with the Paraphraser AI agent.Grammarly | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.grammarly.com/a/paraphraser "Fine-tune your work so it fits the moment")
+[](https://l.ottoinsurance.com/n)[Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)Car insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://l.ottoinsurance.com/n "Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)")
 
 Undo
 

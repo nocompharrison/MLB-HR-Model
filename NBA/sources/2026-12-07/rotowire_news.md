@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-07 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-07 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,54 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Cedric Coward](https://www.rotowire.com/basketball/player/cedric-coward-6592)[Iffy for Tuesday](https://www.rotowire.com/basketball/headlines/cedric-coward-injury-iffy-for-tuesday-542700)
+**G** Memphis Grizzlies
+Calf
+December 7, 2026
+Coward (calf) is [listed as questionable](https://x.com/GrizzliesPR/status/2130075442644185566) for Tuesday's game against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Jerami Grant](https://www.rotowire.com/basketball/player/jerami-grant-3588)[Questionable for Tuesday](https://www.rotowire.com/basketball/headlines/jerami-grant-injury-questionable-for-tuesday-542699)
+**F** Memphis Grizzlies
+Calf
+December 7, 2026
+Grant (calf) is [listed as questionable](https://x.com/GrizzliesPR/status/2130075442644185566) for Tuesday's game against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Scotty Pippen](https://www.rotowire.com/basketball/player/scotty-pippen-5685)[Questionable for Tuesday](https://www.rotowire.com/basketball/headlines/scotty-pippen-injury-questionable-for-tuesday-542698)
+**G** Memphis Grizzlies
+Back
+December 7, 2026
+Pippen (back) is [questionable](https://x.com/GrizzliesPR/status/2130075442644185566) for Tuesday's game against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Ty Jerome](https://www.rotowire.com/basketball/player/ty-jerome-4774)[Iffy for Tuesday](https://www.rotowire.com/basketball/headlines/ty-jerome-injury-iffy-for-tuesday-542697)
+**G** Memphis Grizzlies
+Hamstring
+December 7, 2026
+Jerome (hamstring) is [questionable](https://x.com/GrizzliesPR/status/2130075442644185566) for Tuesday's game against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)[Pops up on injury report](https://www.rotowire.com/basketball/headlines/josh-giddey-injury-pops-up-on-injury-report-542696)
+**G** Chicago Bulls
+Hamstring
+December 7, 2026
+Giddey (hamstring) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_00PM.pdf) for Monday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)[Won't play Monday](https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-wont-play-monday-542695)
+**F** Miami Heat
+Toe
+December 7, 2026
+Antetokounmpo (toe) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_00PM.pdf) for Monday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
 [Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Won't play Tuesday](https://www.rotowire.com/basketball/headlines/tobias-harris-injury-wont-play-tuesday-542694)
 **F** San Antonio Spurs
@@ -156,48 +204,6 @@ Bagley closed with nine points (4-7 FG, 1-1 3Pt), four rebounds and one block in
 **G** Cleveland Cavaliers
 December 7, 2026
 Proctor registered eight points (3-7 FG, 1-4 3Pt, 1-1 FT), two rebounds and one assist over 20 minutes during Sunday's 118-105 loss to Orlando.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Kyle Filipowski](https://www.rotowire.com/basketball/player/kyle-filipowski-6264)[Flirts with double-double off bench](https://www.rotowire.com/basketball/headlines/kyle-filipowski-news-flirts-with-double-double-off-bench-542653)
-**C** Utah Jazz
-December 7, 2026
-Filipowski recorded 10 points (4-8 FG, 1-3 3Pt, 1-2 FT) and seven rebounds in 16 minutes during Sunday's 136-109 win over the Bucks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)[Fouls out in limited minutes](https://www.rotowire.com/basketball/headlines/neemias-queta-news-fouls-out-in-limited-minutes-542651)
-**C** Boston Celtics
-December 7, 2026
-Queta supplied 10 points (4-7 FG, 1-1 3Pt, 1-1 FT), six rebounds, two assists and one steal in 19 minutes before fouling out of Saturday's 117-103 victory over the Pistons.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Donovan Clingan](https://www.rotowire.com/basketball/player/donovan-clingan-6254)[Double-double streak ends in loss](https://www.rotowire.com/basketball/headlines/donovan-clingan-news-double-double-streak-ends-in-loss-542650)
-**C** Portland Trail Blazers
-December 7, 2026
-Clingan provided 12 points (5-8 FG, 2-4 3Pt), six rebounds, two assists, one block and one steal across 28 minutes during Saturday's 102-88 loss to the Grizzlies.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Kel'el Ware](https://www.rotowire.com/basketball/player/kelel-ware-6275)[Double-double streak comes to an end](https://www.rotowire.com/basketball/headlines/kelel-ware-news-double-double-streak-comes-to-an-end-542647)
-**C** Milwaukee Bucks
-December 7, 2026
-Ware ended with eight points (4-10 FG, 0-5 3Pt), nine rebounds, one assist and two steals over 32 minutes during Sunday's 136-109 loss to the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Isaiah Collier](https://www.rotowire.com/basketball/player/isaiah-collier-6260)[Solid contribution in limited minutes](https://www.rotowire.com/basketball/headlines/isaiah-collier-news-solid-contribution-in-limited-minutes-542646)
-**G** Utah Jazz
-December 7, 2026
-Collier provided 11 points (4-5 FG, 2-3 3Pt, 1-2 FT), four rebounds and five assists across 18 minutes during Sunday's 136-109 victory over the Bucks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Ryan Rollins](https://www.rotowire.com/basketball/player/ryan-rollins-5668)[Struggles with shot in blowout loss](https://www.rotowire.com/basketball/headlines/ryan-rollins-news-struggles-with-shot-in-blowout-loss-542645)
-**G** Milwaukee Bucks
-December 7, 2026
-Rollins notched 12 points (4-13 FG, 2-5 3Pt, 2-2 FT), five rebounds, five assists and two steals over 29 minutes during Sunday's 136-109 loss to the Jazz.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

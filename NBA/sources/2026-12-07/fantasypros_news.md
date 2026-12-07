@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-07 18:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-07 18:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,20 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
+F - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
+[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
+[Giannis Antetokounmpo (toe) ruled out Monday](https://www.fantasypros.com/nba/news/625019/giannis-antetokounmpo-toe-ruled-out-monday.php)  
+
+Mon, Dec 7th 6:11pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Giannis Antetokounmpo (toe) has been ruled out for Monday night’s matchup between the Miami Heat and Indiana Pacers according to Eric Nehm. (Source: [Eric Nehm on Twitter ](https://x.com/eric_nehm/status/2130076236290327040?a=o5xCMM3dCvmPK8v0jec&s=46))
+**_Fantasy Impact:_** Antetokounmpo will sit out with the nagging now issue after beginning the day carrying a questionable tag for head coach Erik Spoelstra, with Bobby Portis Jr. likely to slide into the Miami starting five against the Pacers Monday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Trayce Jackson-Davis](https://images.fantasypros.com/images/players/nba/5531/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trayce-jackson-davis.php)
 F - TOR
 [» Rankings](https://www.fantasypros.com/nba/players/trayce-jackson-davis.php)  
@@ -270,20 +284,6 @@ Mon, Dec 7th 8:53am EST
 By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
 Anthony Davis finished with 37 points (14-23 FG, 9-13 FT), 16 rebounds, and four assists in Sunday's 115-112 win over the Knicks. 
 **_Fantasy Impact:_** Davis set a new season high in rebounds and put up his second-highest point total of the campaign Sunday. The star big man has now registered four straight double-doubles and six over his last seven games. In that span, Davis has averaged 27.4 points, 12.1 rebounds, and 1.6 blocks per game in that stretch. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jabari Smith Jr.](https://images.fantasypros.com/images/players/nba/5482/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jabari-smith.php)
-F - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/jabari-smith.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jabari-smith.php)  
-[» More News](https://www.fantasypros.com/nba/news/jabari-smith.php)
-[Jabari Smith Jr. scores 20 in Sunday's win](https://www.fantasypros.com/nba/news/624931/jabari-smith-jr-scores-20-sundays-win.php)  
-
-Mon, Dec 7th 8:37am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Jabari Smith Jr. scored 20 points (7-15 FG, 1-3 3PT, 5-6 FT) to go along with six rebounds, three assists, and two steals in Sunday's 121-110 win over the Suns. 
-**_Fantasy Impact:_** Smith turned in a nice all-around effort for the Rockets on Sunday. The fifth-year forward has now scored at least a dozen points in nine straight games, reaching 20 twice in that stretch. Smith has averaged 16.1 points, 6.1 rebounds, and 2.1 treys (46.3%) over those nine contests. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
