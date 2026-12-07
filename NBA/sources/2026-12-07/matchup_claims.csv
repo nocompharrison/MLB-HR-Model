@@ -1,0 +1,84 @@
+team,stat,claim,source
+TOR,rebounds,Toronto middle of the pack vs centers; gives up more rebounds to centers (good for Diabate R+A),FantasyAces
+TOR,assists,Toronto middle of the pack vs centers; gives up more assists to centers (good for Diabate R+A),FantasyAces
+IND,points,"Indiana not the greatest defense overall, plays fast, not good against point guards",KrisFDHelp
+IND,threes,Indiana not good against the three-point shot; gives up 3.6 threes to PGs,KrisFDHelp
+IND,assists,Indiana gives up 7.5 assists to point guards,KrisFDHelp
+MIA,points,Point guards and shooting guards destroying Miami; terrible against shooting guards,KrisFDHelp
+MIA,threes,PG/SG destroying Miami especially in three-pointers,KrisFDHelp
+MIA,assists,PG/SG destroying Miami in the assist column,KrisFDHelp
+CHI,points,Chicago defense not good (runs fast); PG/SF/PF destroy them; PGs score 28.5 real points per game,KrisFDHelp
+CHI,threes,Chicago gives up four three-pointers per game to point guards,KrisFDHelp
+CHI,points,Chicago better against centers overall (good defense) but still gives up good points/FGs to C,KrisFDHelp
+CHI,rebounds,Chicago still gives up rebounds to centers (Sharpe dark horse),KrisFDHelp
+BKN,points,"Brooklyn struggles quite a bit everywhere: point guards, centers, small forwards",KrisFDHelp
+NOP,points,"New Orleans struggles against point guards, power forwards and shooting guards",KrisFDHelp
+NOP,points,New Orleans pretty good against the small forward position (good defense),KrisFDHelp
+CHA,points,"Hornets allow 7th fewest FT attempts, rank 1st defending PnR man, 3rd vs spot-up, 6th best paint defense, slowest pace (good defense) - Murray-Boyles under",CallingOurShot
+GSW,points,Warriors rank 1st defending PnR ball handler and 7th defending free throws (good defense) - Fears under,CallingOurShot
+GSW,points,Warriors have not been a good transition defense,CallingOurShot
+TOR,points,Raptors above average/very good defensively; guard players who profile like Naz Reid well (good defense),SportsLine
+CHI,points,"Bulls one of the two worst defenses in basketball, play extremely fast; great spot for Brooklyn players (Mikel Brown, MPJ)",FantasyAlarm
+CHI,points,Bulls are probably the best fantasy matchup there is at this point (Randle elite matchup),FantasyAlarm
+CHI,points,Chicago's been really vulnerable in the paint (prefer Sharpe matchup),FantasyAlarm
+BKN,points,Nets one of the two worst defenses in basketball; great/elite spot for Buzelis and Jalen Smith vs Brooklyn,FantasyAlarm
+IND,threes,(good defense) Pacers really do not allow a ton of threes per game; middle of the pack in 3PT% allowed (tough Klay spot),FantasyAlarm
+IND,points,Great matchup against Indiana for Bobby Portis,FantasyAlarm
+MIA,points,Miami has been disappointing defensively and plays really fast; good spot for Nesmith,FantasyAlarm
+NOP,points,Great matchup against New Orleans for Steph Curry,FantasyAlarm
+CHA,points,"(good defense) Charlotte plays so slow, they really kill game environments (dings Graves/TOR side)",FantasyAlarm
+CHI,points,"Bulls don't play any defense, play really fast - elite spot for Mikel Brown (12/7)",FantasyAlarm
+CHI,points,Chicago struggles the most vs bully-ball interior play - elite Julius Randle spot (12/7),FantasyAlarm
+MIA,points,(good defense) Miami has good interior defense with Giannis and Bam - noted vs Siakam (12/7),FantasyAlarm
+IND,points,(good defense) Bam still has to deal with Zubac (12/7),FantasyAlarm
+TOR,points,(good defense) matchup isn't great for Brandon Miller vs Toronto (12/7),FantasyAlarm
+BKN,points,great spot against Brooklyn for Josh Giddey (12/7),FantasyAlarm
+CHA,points,third-most points per game to PF (26.3) on 48.6%; East-high offensive efficiency to PF (29.2) [stale 12/2],Lineups
+CHA,threes,39.2% from three allowed to PF [stale 12/2],Lineups
+CHA,points,eighth-most points per game to PG (27.6); eighth-highest off. efficiency to PG (28.9); 141.5 P+A at home vs 130.9 road [stale 11/30],Lineups
+CHA,threes,39.1% three-point shooting allowed to PG [stale 11/30],Lineups
+BKN,assists,seventh-most assists per road game (28.7); sixth-most assists to PG (9.7) [stale 12/2],Lineups
+BKN,points,47.9% shooting allowed on road; No.23 off. efficiency allowed to PG (29.2) [stale 12/2],Lineups
+BKN,points,"third-most points per home game (120.7), third-highest opp FG% (48.3); ninth-highest off. efficiency to PG (28.6) [stale 11/30]",Lineups
+BKN,threes,fourth-highest 3P% allowed at home (38.2%) and NBA-high 16.1 made threes per home game [stale 11/30],Lineups
+MIA,points,(good defense) Heat tightening up: 111.7 ppg allowed last three vs 119.4 before [stale 12/1],Lineups
+MIA,points,"NBA-high 59.4 off. efficiency to guards, most points to guards (58.5), second-highest FG% to guards (47.3) [stale 11/29]",Lineups
+CHI,points,third-highest offensive efficiency rating allowed to PG (30.5) [stale 12/1],Lineups
+CHI,threes,40.0% three-point shooting allowed to PG [stale 12/1],Lineups
+CHA,rebounds,(good defense) Charlotte has allowed the second-fewest rebounds per 48 minutes over the past 10 games (37.6); only five 10+ rebound games allowed to individual players all season,RotoWire
+NOP,points,"New Orleans has the league's second-worst scoring defense, conceding 120.8 points per game",ActionNetwork
+CHI,points,Bulls give up a league-high 121.2 points per game (league worst scoring defense),ActionNetwork
+IND,points,Pacers defensively still very questionable; have given up 46% shooting or worse in four straight games,WagerTalk
+NOP,points,(good defense) Pelicans better defensively over past few weeks; held each of last six opponents to 48% shooting or less (were allowing 50%+ in early November),WagerTalk
+GSW,points,(good defense) Warriors have played pretty tough defensively at times,WagerTalk
+IND,points,Pacers have a really weak defense (Bam smash spot),DFSArmy
+MIA,points,Heat matchup significantly softer for Pacers without Giannis on the court,DFSArmy
+TOR,points,(good defense) Raptors rarely a matchup we want to pick on,DFSArmy
+TOR,points,Raptors frontcourt not a worry; Poeltl not the best defender (Diabate can smash),DFSArmy
+CHA,points,Hornets are not a good defense but slow pace limits ceiling games,DFSArmy
+CHI,points,Nets get the golden matchup vs Bulls; soft matchup,DFSArmy
+CHI,rebounds,Always play bigs against the Bulls (Sharpe),DFSArmy
+BKN,points,Nets another team to play bigs against; soft matchup for Bulls,DFSArmy
+NOP,points,Warriors have the golden matchup vs Pelicans; love attacking the Pelicans,DFSArmy
+GSW,points,Warriors not an elite defense / defense really not the greatest; weak frontcourt (Zion),DFSArmy
+IND,points,(good defense) Indiana really good at taking away transition (hurts Giannis),Stokastic
+MIA,points,Siakam matchup vs Heat fits well; no Giannis frees up the defense,Stokastic
+CHA,points,Scottie Barnes/Quickley in a really nice matchup vs Charlotte,Stokastic
+CHI,points,Chicago's defense sucks; massive pace-up spot for Brooklyn,Stokastic
+BKN,points,"Bulls play the Nets, who are awful (Jalen Smith looks awesome)",Stokastic
+MIA,assists,Miami allowing 28.8 assists per game,FanDuel Research
+MIA,points,Miami allowing 117.5 points per game,FanDuel Research
+BKN,assists,Brooklyn allows 25.1 assists per game,FanDuel Research
+GSW,points,Golden State allowing 28.4 points per game to small forwards,FanDuel Research
+GSW,rebounds,Golden State allowing 10.7 rebounds per game to small forwards,FanDuel Research
+GSW,points,"Golden State allows nearly 48 points in the paint per game, bottom quadrant of league; rookie Charles Bassey and Draymond patrol the rim - Zion should eat",ActionNetwork
+GSW,points,(good defense) Warriors have been a better defense with Curry on the floor,ActionNetwork
+CHA,points,(good defense) Charlotte 9th in opponent mid-range FG%; can keep Toronto's mid-range-heavy offense at bay,ActionNetwork
+CHI,points,Bulls are the worst half-court defense in the league,ActionNetwork
+CHI,points,(good defense) Bulls 13th in defensive rating without Caleb Wilson; defense has ramped up without him,ActionNetwork
+NOP,points,Pelicans last 10 games 13th in defense (pace down to 11th),ActionNetwork
+NOP,points,"Pelicans allowing 120+ points per game; not good defensively lately (gave up 129 to Lakers, 138 to GSW)",NBAGamblingPod
+BKN,points,Nets defense still isn't very good (though a little better lately),NBAGamblingPod
+TOR,points,Toronto's defense hasn't exactly been good recently (vs Spurs and Rockets),NBAGamblingPod
+CHA,points,(good defense) Charlotte doesn't give up a lot of points like other bad teams; loses games like 110-99,NBAGamblingPod
+MIA,points,Heat are not good defensively and play at a fast pace - good matchup for Haliburton,SportsLine
