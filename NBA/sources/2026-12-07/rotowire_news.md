@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-07 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-07 18:05 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,45 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Won't play Tuesday](https://www.rotowire.com/basketball/headlines/tobias-harris-injury-wont-play-tuesday-542694)
+**F** San Antonio Spurs
+Calf
+December 7, 2026
+Harris (calf) is out for Tuesday's game against Memphis, [Paul Garcia of ProjectSpurs.com](https://x.com/PaulGarciaNBA/status/2130073162343690377) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)[Officially ruled out Monday](https://www.rotowire.com/basketball/headlines/rj-barrett-injury-officially-ruled-out-monday-542693)
+**F** Toronto Raptors
+Not Injury Related
+December 7, 2026
+Barrett (hamstring) has been ruled out for Monday's game against the Hornets, [Blake Murphy of Sportsnet.ca](https://x.com/BlakeMurphyODC/status/2130071688352313586) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)[Doubtful for Monday](https://www.rotowire.com/basketball/headlines/rj-barrett-injury-doubtful-for-monday-542692)
+**F** Toronto Raptors
+Not Injury Related
+December 7, 2026
+Barrett is [listed as doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf) for Monday's game against the Hornets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)[Upgraded to available](https://www.rotowire.com/basketball/headlines/pelle-larsson-news-upgraded-to-available-542691)
+**F** Miami Heat
+December 7, 2026
+Larsson (ankle) has been upgraded to available for Monday's game against the Pacers, [Ira Winderman of the South Florida Sun Sentinel](https://x.com/IraHeatBeat/status/2130067793278283879) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)[Downgraded to doubtful Monday](https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-downgraded-to-doubtful-monday-542690)
+**F** Miami Heat
+Toe
+December 7, 2026
+Antetokounmpo (toe) is [listed as doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf) for Monday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![FA](https://assets.rotowire.com/images/teamlogo/basketball/100FA.png?v=10)
 [Mason Plumlee](https://www.rotowire.com/basketball/player/mason-plumlee-3442)[Waived by Kings](https://www.rotowire.com/basketball/headlines/mason-plumlee-news-waived-by-kings-542689)
 **C** Free Agent
@@ -159,41 +198,6 @@ Collier provided 11 points (4-5 FG, 2-3 3Pt, 1-2 FT), four rebounds and five ass
 **G** Milwaukee Bucks
 December 7, 2026
 Rollins notched 12 points (4-13 FG, 2-5 3Pt, 2-2 FT), five rebounds, five assists and two steals over 29 minutes during Sunday's 136-109 loss to the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Khaman Maluach](https://www.rotowire.com/basketball/player/khaman-maluach-6542)[Perfect from field in loss](https://www.rotowire.com/basketball/headlines/khaman-maluach-news-perfect-from-field-in-loss-542644)
-**C** Phoenix Suns
-December 7, 2026
-Maluach produced 10 points (4-4 FG, 2-3 FT), seven rebounds and three assists across 25 minutes during Sunday's 121-110 loss to the Rockets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[DeMar DeRozan](https://www.rotowire.com/basketball/player/demar-derozan-3019)[Leads bench with 19 points](https://www.rotowire.com/basketball/headlines/demar-derozan-news-leads-bench-with-19-points-542641)
-**F** Denver Nuggets
-December 7, 2026
-DeRozan totaled 19 points (7-11 FG, 0-3 3Pt, 5-6 FT), five rebounds, two assists and two steals over 30 minutes during Sunday's 115-102 win over the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Jamal Murray](https://www.rotowire.com/basketball/player/jamal-murray-3882)[Leaves game early with ankle injury](https://www.rotowire.com/basketball/headlines/jamal-murray-news-leaves-game-early-with-ankle-injury-542639)
-**G** Denver Nuggets
-December 7, 2026
-Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[Domantas Sabonis](https://www.rotowire.com/basketball/player/domantas-sabonis-3865)[Grabs 13 boards in losing effort](https://www.rotowire.com/basketball/headlines/domantas-sabonis-news-grabs-13-boards-in-losing-effort-542638)
-**C** Sacramento Kings
-December 7, 2026
-Sabonis contributed eight points (2-7 FG, 4-6 FT), 13 rebounds and four assists across 30 minutes during Sunday's 115-102 loss to the Nuggets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[Keegan Murray](https://www.rotowire.com/basketball/player/keegan-murray-5699)[Connects on five three-pointers](https://www.rotowire.com/basketball/headlines/keegan-murray-news-connects-on-five-three-pointers-542637)
-**F** Sacramento Kings
-December 7, 2026
-Murray closed with 17 points (6-12 FG, 5-8 3Pt), six rebounds, two assists, one block and one steal over 36 minutes during Sunday's 115-102 loss to the Nuggets.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

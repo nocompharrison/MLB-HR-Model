@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-07 16:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-07 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,104 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Trayce Jackson-Davis](https://images.fantasypros.com/images/players/nba/5531/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trayce-jackson-davis.php)
+F - TOR
+[» Rankings](https://www.fantasypros.com/nba/players/trayce-jackson-davis.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/trayce-jackson-davis.php)  
+[» More News](https://www.fantasypros.com/nba/news/trayce-jackson-davis.php)
+[Trayce Jackson-Davis (ankle) to miss at least two weeks](https://www.fantasypros.com/nba/news/624995/trayce-jackson-davis-ankle-to-miss-least-two-weeks.php)  
+
+Mon, Dec 7th 4:05pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Trayce Jackson-Davis will miss at least two more weeks with his ankle injury. 
+**_Fantasy Impact:_** Jackson-Davis remains off the fantasy radar when he is healthy. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Pelle Larsson](https://images.fantasypros.com/images/players/nba/6182/headshot/100x100.png)](https://www.fantasypros.com/nba/players/pelle-larsson.php)
+G - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/pelle-larsson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/pelle-larsson.php)  
+[» More News](https://www.fantasypros.com/nba/news/pelle-larsson.php)
+[Pelle Larsson (ankle) now probable Monday ](https://www.fantasypros.com/nba/news/624994/pelle-larsson-ankle-now-probable-monday.php)  
+
+Mon, Dec 7th 4:04pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Pelle Larsson is now probable for Monday's game against the Pacers. 
+**_Fantasy Impact:_** Larsson is on track to be good to go in his usual role. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Norman Powell](https://images.fantasypros.com/images/players/nba/3073/headshot/100x100.png)](https://www.fantasypros.com/nba/players/norman-powell.php)
+G - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/norman-powell.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/norman-powell.php)  
+[» More News](https://www.fantasypros.com/nba/news/norman-powell.php)
+[Norman Powell (hamstring) ruled out Monday ](https://www.fantasypros.com/nba/news/624993/norman-powell-hamstring-ruled-out-monday.php)  
+
+Mon, Dec 7th 4:03pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Norman Powell has been ruled out for Monday's game against the Nets. 
+**_Fantasy Impact:_** Powell will remain sidelined as expected after being listed as doubtful. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Karlo Matkovic](https://images.fantasypros.com/images/players/nba/5501/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karlo-matkovic.php)
+F - NOR
+[» Rankings](https://www.fantasypros.com/nba/players/karlo-matkovic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/karlo-matkovic.php)  
+[» More News](https://www.fantasypros.com/nba/news/karlo-matkovic.php)
+[Karlo Matkovic (Achilles) ruled out Monday ](https://www.fantasypros.com/nba/news/624992/karlo-matkovic-achilles-ruled-out-monday.php)  
+
+Mon, Dec 7th 4:02pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Karlo Matkovic has been ruled out for Monday's game against the Warriors. 
+**_Fantasy Impact:_** Matkovic remains off the fantasy radar in his current role when he is healthy. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Bennedict Mathurin](https://images.fantasypros.com/images/players/nba/5458/headshot/100x100.png)](https://www.fantasypros.com/nba/players/bennedict-mathurin.php)
+F - NOR
+[» Rankings](https://www.fantasypros.com/nba/players/bennedict-mathurin.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/bennedict-mathurin.php)  
+[» More News](https://www.fantasypros.com/nba/news/bennedict-mathurin.php)
+[Bennedict Mathurin (foot) ruled out Monday ](https://www.fantasypros.com/nba/news/624991/bennedict-mathurin-foot-ruled-out-monday.php)  
+
+Mon, Dec 7th 4:02pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Bennedict Mathurin has been ruled out for Monday's game against the Warriors. 
+**_Fantasy Impact:_** Mathurin remains off the fantasy radar in his current role when he is healthy. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Egor Demin](https://images.fantasypros.com/images/players/nba/6308/headshot/100x100.png)](https://www.fantasypros.com/nba/players/egor-demin.php)
+G - BKN
+[» Rankings](https://www.fantasypros.com/nba/players/egor-demin.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/egor-demin.php)  
+[» More News](https://www.fantasypros.com/nba/news/egor-demin.php)
+[Egor Demin (back) available Monday ](https://www.fantasypros.com/nba/news/624990/egor-demin-back-available-monday.php)  
+
+Mon, Dec 7th 4:01pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Egor Demin is available for Monday's game against the Bulls. 
+**_Fantasy Impact:_** Demin is good to go as expected after being listed as probable. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Mason Plumlee](https://images.fantasypros.com/images/players/nba/2790/headshot/100x100.png)](https://www.fantasypros.com/nba/players/mason-plumlee.php)
+C - SAC
+[» Rankings](https://www.fantasypros.com/nba/players/mason-plumlee.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/mason-plumlee.php)  
+[» More News](https://www.fantasypros.com/nba/news/mason-plumlee.php)
+[Mason Plumlee waived by Kings ](https://www.fantasypros.com/nba/news/624989/mason-plumlee-waived-by-kings.php)  
+
+Mon, Dec 7th 4:00pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Kings have waived Mason Plumlee.
+**_Fantasy Impact:_** Plumlee signed with the Kings on November 11. He will seek another opportunity. 
+Category: [Transactions](https://www.fantasypros.com/nba/transactions.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Luguentz Dort](https://images.fantasypros.com/images/players/nba/4691/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luguentz-dort.php)
 G - ATL
 [» Rankings](https://www.fantasypros.com/nba/players/luguentz-dort.php)  
@@ -187,104 +285,6 @@ By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php
 Jabari Smith Jr. scored 20 points (7-15 FG, 1-3 3PT, 5-6 FT) to go along with six rebounds, three assists, and two steals in Sunday's 121-110 win over the Suns. 
 **_Fantasy Impact:_** Smith turned in a nice all-around effort for the Rockets on Sunday. The fifth-year forward has now scored at least a dozen points in nine straight games, reaching 20 twice in that stretch. Smith has averaged 16.1 points, 6.1 rebounds, and 2.1 treys (46.3%) over those nine contests. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Alperen Sengun](https://images.fantasypros.com/images/players/nba/5384/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)
-C - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/alperen-sengun-c.php)  
-[» More News](https://www.fantasypros.com/nba/news/alperen-sengun-c.php)
-[Alperen Sengun registers big double-double in Sunday's win](https://www.fantasypros.com/nba/news/624926/alperen-sengun-registers-big-double-double-sundays-win.php)  
-
-Mon, Dec 7th 8:30am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Alperen Sengun finished with 35 points (15-25 FG, 1-5 3PT, 4-4 FT), 12 rebounds, and eight assists in Sunday's 121-110 win over the Suns. 
-**_Fantasy Impact:_** This was nothing short of an MVP-level effort from Sengun. The 24-year-old big crossed the 30-point threshold for the second time this season, putting up his second-highest total of the campaign to date. He also came up just a couple of assists shy of what would have been his fourth triple-double of the season. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Devin Booker](https://images.fantasypros.com/images/players/nba/3024/headshot/100x100.png)](https://www.fantasypros.com/nba/players/devin-booker.php)
-G - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/devin-booker.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/devin-booker.php)  
-[» More News](https://www.fantasypros.com/nba/news/devin-booker.php)
-[Devin Booker puts up 31 points in Sunday's loss](https://www.fantasypros.com/nba/news/624922/devin-booker-puts-up-31-points-sundays-loss.php)  
-
-Mon, Dec 7th 8:25am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Devin Booker finished with 31 points (8-17 FG, 1-6 3PT, 14-15 FT) and five assists in Sunday's 121-110 loss to the Rockets. 
-**_Fantasy Impact:_** Booker scored close to half of his points from the free-throw line Sunday, but he nevertheless landed at exactly 31 for the third time in his last five games. During that span, the five-time All-Star has averaged 25.8 points, 4.4 assists, and 3.2 boards per game. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dillon Brooks](https://images.fantasypros.com/images/players/nba/3352/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dillon-brooks.php)
-F - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/dillon-brooks.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dillon-brooks.php)  
-[» More News](https://www.fantasypros.com/nba/news/dillon-brooks.php)
-[Dillon Brooks erupts for 32 points in Sunday's loss](https://www.fantasypros.com/nba/news/624919/dillon-brooks-erupts-32-points-sundays-loss.php)  
-
-Mon, Dec 7th 8:21am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Dillon Brooks scored 32 points (14-24 FG, 3-6 3PT, 1-1 FT) in Sunday's 121-110 loss to the Rockets. 
-**_Fantasy Impact:_** Brooks has been on a roll to begin December. He's reached 20 points in all three games so far this month, shooting an impressive 63.5% from the field overall and 8-for-15 from three-point range. Sunday's 32 points set a new season high for the veteran. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tyrese Haliburton](https://images.fantasypros.com/images/players/nba/5082/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyrese-haliburton.php)
-G - IND
-[» Rankings](https://www.fantasypros.com/nba/players/tyrese-haliburton.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tyrese-haliburton.php)  
-[» More News](https://www.fantasypros.com/nba/news/tyrese-haliburton.php)
-[Tyrese Haliburton (hamstring) off injury report Monday ](https://www.fantasypros.com/nba/news/624777/tyrese-haliburton-hamstring-off-injury-report-monday.php)  
-
-Sun, Dec 6th 6:46pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Tyrese Haliburton is off the injury report for Monday’s game against the Heat.
-**_Fantasy Impact:_** Haliburton will be good to go after he did not play in Wednesday’s win over the Hawks. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![T.J. McConnell](https://images.fantasypros.com/images/players/nba/3083/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tj-mcconnell.php)
-G - IND
-[» Rankings](https://www.fantasypros.com/nba/players/tj-mcconnell.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tj-mcconnell.php)  
-[» More News](https://www.fantasypros.com/nba/news/tj-mcconnell.php)
-[T.J. McConnell (hamstring) off injury report Monday ](https://www.fantasypros.com/nba/news/624776/tj-mcconnell-hamstring-off-injury-report-monday.php)  
-
-Sun, Dec 6th 6:46pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-T.J. McConnell is off the injury report for Monday’s game against the Heat.
-**_Fantasy Impact:_** McConnell will return after he sat out Wednesday’s win over the Hawks. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dennis Schroder](https://images.fantasypros.com/images/players/nba/2780/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dennis-schroder.php)
-G - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/dennis-schroder.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dennis-schroder.php)  
-[» More News](https://www.fantasypros.com/nba/news/dennis-schroder.php)
-[Dennis Schroder (hamstring) off injury report Monday ](https://www.fantasypros.com/nba/news/624775/dennis-schroder-hamstring-off-injury-report-monday.php)  
-
-Sun, Dec 6th 6:43pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Dennis Schroder is off the injury report for Monday’s game against the Raptors.
-**_Fantasy Impact:_** Schroder last played on November 4. He could be eased back after being sidelined for the past month. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Coby White](https://images.fantasypros.com/images/players/nba/4472/headshot/100x100.png)](https://www.fantasypros.com/nba/players/coby-white.php)
-G - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/coby-white.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/coby-white.php)  
-[» More News](https://www.fantasypros.com/nba/news/coby-white.php)
-[Coby White (back) listed questionable Monday ](https://www.fantasypros.com/nba/news/624774/coby-white-back-listed-questionable-monday.php)  
-
-Sun, Dec 6th 6:42pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Coby White is listed as questionable for Monday’s game against the Raptors.
-**_Fantasy Impact:_** White will need to be monitored closer to tip-off due to a sore lower back. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)

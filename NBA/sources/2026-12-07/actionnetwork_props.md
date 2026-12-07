@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7 | fetched: 2026-12-07 16:04 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7 | fetched: 2026-12-07 18:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -91,41 +91,41 @@ Mikel Brown Jr. Points Ladder
 Right Arrow
 Mikel Brown Jr. Points Escalator
 ### Top Stories
-[![NBA Best Bets for Pacers vs Heat, Pelicans vs Warriors, More \(Monday, December 7\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets127262.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-pacers-vs-heat-pelicans-vs-warriors-more-monday-december-7)
+[![NBA Best Bets for Heat vs Pacers, Warriors vs Pelicans, More \(Monday, Dec. 7\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets127262.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-pacers-vs-heat-pelicans-vs-warriors-more-monday-december-7)
 NBA
-[NBA Best Bets for Pacers vs Heat, Pelicans vs Warriors, More (Monday, December 7)](https://www.actionnetwork.com/nba/nba-best-bets-for-pacers-vs-heat-pelicans-vs-warriors-more-monday-december-7)
+[NBA Best Bets for Heat vs Pacers, Warriors vs Pelicans, More (Monday, Dec. 7)](https://www.actionnetwork.com/nba/nba-best-bets-for-pacers-vs-heat-pelicans-vs-warriors-more-monday-december-7)
 Action Network Staff
-4 hours ago
-[![NBA Player Prop Picks for Tyrese Haliburton, Zion Williamson, Buddy Hield \(Monday, December 7\)](https://images.actionnetwork.com/blog/2026/12/NBAProps127262.jpg)](https://www.actionnetwork.com/nba/nba-player-prop-picks-for-tyrese-haliburton-zion-williamson-buddy-hield-monday-december-7)
+34 mins ago
+[![NBA Player Props: 3 Picks for Monday, December 7](https://images.actionnetwork.com/blog/2026/12/NBAProps127262.jpg)](https://www.actionnetwork.com/nba/nba-player-prop-picks-for-tyrese-haliburton-zion-williamson-buddy-hield-monday-december-7)
 NBA
-[NBA Player Prop Picks for Tyrese Haliburton, Zion Williamson, Buddy Hield (Monday, December 7)](https://www.actionnetwork.com/nba/nba-player-prop-picks-for-tyrese-haliburton-zion-williamson-buddy-hield-monday-december-7)
+[NBA Player Props: 3 Picks for Monday, December 7](https://www.actionnetwork.com/nba/nba-player-prop-picks-for-tyrese-haliburton-zion-williamson-buddy-hield-monday-december-7)
 Action Network Staff
-3 hours ago
-[![Heat vs Pacers Prediction, Pick, NBA Odds for Monday, December 7](https://images.actionnetwork.com/blog/2026/12/Heat-Pacers-1272026.jpg)](https://www.actionnetwork.com/nba/miami-heat-vs-indiana-pacers-prediction-pick-nba-odds-for-monday-december-7)
+27 mins ago
+[![Heat vs Pacers Predictions, Odds, NBA Picks: Miami Is Heating Up](https://images.actionnetwork.com/blog/2026/12/Heat-Pacers-1272026.jpg)](https://www.actionnetwork.com/nba/miami-heat-vs-indiana-pacers-prediction-pick-nba-odds-for-monday-december-7)
 NBA
-[Heat vs Pacers Prediction, Pick, NBA Odds for Monday, December 7](https://www.actionnetwork.com/nba/miami-heat-vs-indiana-pacers-prediction-pick-nba-odds-for-monday-december-7)
+[Heat vs Pacers Predictions, Odds, NBA Picks: Miami Is Heating Up](https://www.actionnetwork.com/nba/miami-heat-vs-indiana-pacers-prediction-pick-nba-odds-for-monday-december-7)
 Bryan Fonseca
-6 hours ago
-[![Warriors vs Pelicans Prediction, Pick, NBA Odds for Monday, December 7](https://images.actionnetwork.com/blog/2026/12/Warriors-Pelicans-1272026.jpg)](https://www.actionnetwork.com/nba/golden-state-warriors-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-monday-december-7)
+4 mins ago
+[![Warriors vs Pelicans Predictions, Odds, Picks: How to Bet Steph Curry’s Return Tonight](https://images.actionnetwork.com/blog/2026/12/Warriors-Pelicans-1272026.jpg)](https://www.actionnetwork.com/nba/golden-state-warriors-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-monday-december-7)
 NBA
-[Warriors vs Pelicans Prediction, Pick, NBA Odds for Monday, December 7](https://www.actionnetwork.com/nba/golden-state-warriors-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-monday-december-7)
+[Warriors vs Pelicans Predictions, Odds, Picks: How to Bet Steph Curry’s Return Tonight](https://www.actionnetwork.com/nba/golden-state-warriors-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-monday-december-7)
 Brandon Kravitz
-6 hours ago
+11 mins ago
 [![NBA Prop Bet for Raptors vs Hornets on Monday, December 7](https://images.actionnetwork.com/blog/2026/12/nba-prop-bet-for-immanuel-quickley-for-hornets-vs-raptors-on-monday-december-7.jpg)](https://www.actionnetwork.com/nba/nba-prop-bet-for-raptors-vs-hornets-on-monday-december-7)
 NBA
 [NBA Prop Bet for Raptors vs Hornets on Monday, December 7](https://www.actionnetwork.com/nba/nba-prop-bet-for-raptors-vs-hornets-on-monday-december-7)
 Prop Bomb
-2 hours ago
-[![Nets vs Bulls Prediction, Pick, NBA Odds for Monday, December 7](https://images.actionnetwork.com/blog/2026/12/Nets-vs-Bulls-12_07_26.jpg)](https://www.actionnetwork.com/nba/brooklyn-nets-vs-chicago-bulls-prediction-pick-odds-nba-monday-december-7)
+4 hours ago
+[![Nets vs Bulls Predictions, Odds, NBA Picks: Revenge Game for Brooklyn](https://images.actionnetwork.com/blog/2026/12/Nets-vs-Bulls-12_07_26.jpg)](https://www.actionnetwork.com/nba/brooklyn-nets-vs-chicago-bulls-prediction-pick-odds-nba-monday-december-7)
 NBA
-[Nets vs Bulls Prediction, Pick, NBA Odds for Monday, December 7](https://www.actionnetwork.com/nba/brooklyn-nets-vs-chicago-bulls-prediction-pick-odds-nba-monday-december-7)
+[Nets vs Bulls Predictions, Odds, NBA Picks: Revenge Game for Brooklyn](https://www.actionnetwork.com/nba/brooklyn-nets-vs-chicago-bulls-prediction-pick-odds-nba-monday-december-7)
 Brandon Kravitz
-6 hours ago
+20 mins ago
 [![Hornets vs Raptors Prediction, Pick, NBA Odds for Monday, December 7](https://images.actionnetwork.com/blog/2026/12/Hornets-vs-Raptors-12_07_26.jpg)](https://www.actionnetwork.com/nba/charlotte-hornets-vs-toronto-raptors-prediction-pick-odds-nba-monday-december-7)
 NBA
 [Hornets vs Raptors Prediction, Pick, NBA Odds for Monday, December 7](https://www.actionnetwork.com/nba/charlotte-hornets-vs-toronto-raptors-prediction-pick-odds-nba-monday-december-7)
 Bryan Fonseca
-3 hours ago
+5 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -148,5 +148,5 @@ Jim Turvey
 Oct 19, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b6ff8afe-1950-4619-b31d-cfcfa75ff4b8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=18c7dc3a-4ef8-4450-9d4e-023490bd6c98&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=180&tw_session_id=1796677367923-828701463&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b6ff8afe-1950-4619-b31d-cfcfa75ff4b8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=18c7dc3a-4ef8-4450-9d4e-023490bd6c98&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=180&tw_session_id=1796677367923-828701463&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=13ed59ad-2740-4e21-b30d-2e8a40fc74e8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=18c7dc3a-4ef8-4450-9d4e-023490bd6c98&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7&tw_engaged_ms=7461&tw_iframe_status=0&tw_pid_src=2&tw_session_count=180&tw_session_id=1796677367923-828701463&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=13ed59ad-2740-4e21-b30d-2e8a40fc74e8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=18c7dc3a-4ef8-4450-9d4e-023490bd6c98&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7&tw_engaged_ms=7461&tw_iframe_status=0&tw_pid_src=2&tw_session_count=180&tw_session_id=1796677367923-828701463&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4948693e-6fa5-48f0-a025-7eb4a604a0a2&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=858df9e0-0727-4511-9ec0-5513e4c1b739&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=182&tw_session_id=1796684579438-777492845&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4948693e-6fa5-48f0-a025-7eb4a604a0a2&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=858df9e0-0727-4511-9ec0-5513e4c1b739&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=182&tw_session_id=1796684579438-777492845&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5e43ee40-7296-4711-ad82-f2833973e234&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=858df9e0-0727-4511-9ec0-5513e4c1b739&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7&tw_engaged_ms=7468&tw_iframe_status=0&tw_pid_src=2&tw_session_count=182&tw_session_id=1796684579438-777492845&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5e43ee40-7296-4711-ad82-f2833973e234&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=858df9e0-0727-4511-9ec0-5513e4c1b739&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalators-for-steph-curry-390-mikel-brown-235-on-monday-dec-7&tw_engaged_ms=7468&tw_iframe_status=0&tw_pid_src=2&tw_session_count=182&tw_session_id=1796684579438-777492845&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
