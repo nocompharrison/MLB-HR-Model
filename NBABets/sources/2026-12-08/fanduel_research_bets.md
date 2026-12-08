@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-08 11:12 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-08 16:12 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks and Predictions for Today's NBA Cup Games (Dec. 8)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+7h
 Link
 ![NBA Picks and Predictions for Today's NBA Cup Games \(Dec. 8\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0e301e615941294ebcfa76bfe459ca9bcfe2d804-4008x2255.jpg%3Frect%3D134%2C0%2C3723%2C1842%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -36,7 +36,7 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 ### Hawks vs. Celtics Prediction: [Hawks Moneyline (+168)](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-atlanta-hawks-36406536)
 Moneyline
 Atlanta Hawks
-+164
++166
 Dec 9 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-atlanta-hawks-36406536)
 Odds/lines subject to change
 The [Atlanta Hawks](https://sportsbook.fanduel.com/teams/nba/atlanta-hawks/odds) are worth a look at +168 because the gap between these teams is smaller than these odds suggests, especially with the game in Atlanta.
@@ -48,8 +48,8 @@ Atlanta will be without CJ McCollum and Lu Dort, so there is personnel risk here
 ### Spurs vs. Grizzlies Prediction: [Grizzlies +8.5 (-106)](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627)
 Spread
 Memphis Grizzlies
-+8.5
--106
++9.5
+-118
 Dec 9 2:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627)
 Odds/lines subject to change
 The [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/odds) have quietly built one of the best statistical profiles in the league, ranking fifth in net rating at +7.2 with the fourth-best offensive rating (117.0) and seventh-best defensive rating (109.7).
@@ -82,22 +82,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today's NBA Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
-2h
+7h
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
-2h
+7h
 NBA props to target today. What are the top NBA player prop bets for Tuesday's Cup semifinals?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [2 Best NBA Bets and Player Props for Spurs vs. Grizzlies in the NBA Cup (Dec. 8)](https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8)
-2h
+7h
 Spurs vs. Grizzlies NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 8)](https://www.fanduel.com/research/celtics-hawks-prediction-nba-cup-picks-prop-bets-dec-8)
-3h
+8h
 Celtics vs. Hawks NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/celtics-hawks-prediction-nba-cup-picks-prop-bets-dec-8)
 
@@ -117,7 +117,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games (Dec. 8)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+7h
 Link
 ![NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games \(Dec. 8\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7365407ead1885eca34e751d639fa2ee9fc0ac04-7875x5250.jpg%3Frect%3D0%2C284%2C7703%2C3812%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -133,11 +133,11 @@ Below, we break down our favorite [NBA prop bets](https://sportsbook.fanduel.com
 _Please note: lines and projections are subject to change throughout the day after this article is published. All[NBA odds](https://servedby.flashtalking.com/click/8/270261;9559653;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://sportsbook.fanduel.com/navigation/nba) come from FanDuel Sportsbook. You can check out our [player news](https://www.fanduel.com/research/nba/player-news) page and [NBA projections](https://fanduel.com/research/nba/fantasy/dfs-projections). These bets may be pulled from our other NBA content._
 ## NBA Prop Bets for Today: Best NBA Props
 ### [Derrick White Under 12.5 Points (-102)](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-atlanta-hawks-36406536)
-_Celtics at Hawks, 7:30 p.m. ET_
+_Celtics at Hawks, 7 p.m. ET_
 Derrick White - Points
 Derrick White Under
 U 12.5
--102
+-115
 Dec 9 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-atlanta-hawks-36406536)
 Odds/lines subject to change
 [Derrick White](https://sportsbook.fanduel.com/teams/nba/roster/derrick-white-2540/player-props) is averaging 12.7 points per game this season, so this number sits almost exactly on his scoring baseline, but his efficiency has been modest enough to make the under attractive.
@@ -150,7 +150,7 @@ White to go under 12.5 points is my favorite player prop from this game.
 _Spurs at Grizzlies, 9:30 p.m. ET_
 8+ Rebounds
 [Zach Edey](https://sportsbook.fanduel.com/teams/nba/roster/zach-edey-3296)
-+102
+-104
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627)
 Odds/lines subject to change
@@ -202,22 +202,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today's NBA Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
-2h
+7h
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
-2h
+7h
 NBA props to target today. What are the top NBA player prop bets for Tuesday's Cup semifinals?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [2 Best NBA Bets and Player Props for Spurs vs. Grizzlies in the NBA Cup (Dec. 8)](https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8)
-2h
+7h
 Spurs vs. Grizzlies NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 8)](https://www.fanduel.com/research/celtics-hawks-prediction-nba-cup-picks-prop-bets-dec-8)
-3h
+8h
 Celtics vs. Hawks NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/celtics-hawks-prediction-nba-cup-picks-prop-bets-dec-8)
 
@@ -237,7 +237,7 @@ START YOUR OWN WINNING STREAK
 # 2 Best NBA Bets and Player Props for Spurs vs. Grizzlies in the NBA Cup (Dec. 8)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+7h
 Link
 ![2 Best NBA Bets and Player Props for Spurs vs. Grizzlies in the NBA Cup \(Dec. 8\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F38deaa8e7950f92276a9d3d4acae471f2ac42c79-4971x3484.jpg%3Frect%3D0%2C136%2C4971%2C2460%26w%3D964%26h%3D477&w=1920&q=100)
 **Spurs vs. Grizzlies Best Bets at a Glance**
@@ -256,7 +256,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### Spurs vs. Grizzlies Prop Bet: [Zach Edey 8+ Rebounds (+112)](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627?tab=player-rebounds)
 8+ Rebounds
 [Zach Edey](https://sportsbook.fanduel.com/teams/nba/roster/zach-edey-3296)
-+104
+-104
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627)
 Odds/lines subject to change
@@ -267,8 +267,8 @@ With Memphis likely needing his size against the [San Antonio Spurs](https://spo
 ### Spurs vs. Grizzlies Prediction: [Grizzlies +8.5 (-106)](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627)
 Spread
 Memphis Grizzlies
-+8.5
--106
++9.5
+-118
 Dec 9 2:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627)
 Odds/lines subject to change
 The Grizzlies have quietly built one of the best statistical profiles in the league, ranking fifth in net rating at +7.2 with the fourth-best offensive rating (117.0) and seventh-best defensive rating (109.7). 
@@ -301,22 +301,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today's NBA Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
-2h
+7h
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
-2h
+7h
 NBA props to target today. What are the top NBA player prop bets for Tuesday's Cup semifinals?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [2 Best NBA Bets and Player Props for Spurs vs. Grizzlies in the NBA Cup (Dec. 8)](https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8)
-2h
+7h
 Spurs vs. Grizzlies NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 8)](https://www.fanduel.com/research/celtics-hawks-prediction-nba-cup-picks-prop-bets-dec-8)
-3h
+8h
 Celtics vs. Hawks NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/celtics-hawks-prediction-nba-cup-picks-prop-bets-dec-8)
 
@@ -336,7 +336,7 @@ START YOUR OWN WINNING STREAK
 # Celtics vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 8)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-3h
+8h
 Link
 ![Celtics vs. Hawks Prediction: NBA Cup Picks and Prop Bets \(Dec. 8\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fb6a28c0d8f9254f3e2ef75a94012dc43eb45b0d1-4347x2445.jpg%3Frect%3D33%2C0%2C4282%2C2119%26w%3D964%26h%3D477&w=1920&q=100)
 **Celtics vs. Hawks Best Bets at a Glance**
@@ -355,7 +355,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### Hawks vs. Celtics Prediction: [Hawks Moneyline (+168)](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-atlanta-hawks-36406536)
 Moneyline
 Atlanta Hawks
-+164
++166
 Dec 9 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-atlanta-hawks-36406536)
 Odds/lines subject to change
 The [Atlanta Hawks](https://sportsbook.fanduel.com/teams/nba/atlanta-hawks/odds) are worth a look at +168 because the gap between these teams is smaller than these odds suggests, especially with the game in Atlanta. 
@@ -368,7 +368,7 @@ Atlanta will be without CJ McCollum and Lu Dort, so there is personnel risk here
 Derrick White - Points
 Derrick White Under
 U 12.5
--102
+-115
 Dec 9 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-atlanta-hawks-36406536)
 Odds/lines subject to change
 [Derrick White](https://sportsbook.fanduel.com/teams/nba/roster/derrick-white-2540/player-props) is averaging 12.7 points per game this season, so this number sits almost exactly on his scoring baseline, but his efficiency has been modest enough to make the under attractive. 
@@ -403,22 +403,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today's NBA Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
-2h
+7h
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
-2h
+7h
 NBA props to target today. What are the top NBA player prop bets for Tuesday's Cup semifinals?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [2 Best NBA Bets and Player Props for Spurs vs. Grizzlies in the NBA Cup (Dec. 8)](https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8)
-2h
+7h
 Spurs vs. Grizzlies NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Hawks Prediction: NBA Cup Picks and Prop Bets (Dec. 8)](https://www.fanduel.com/research/celtics-hawks-prediction-nba-cup-picks-prop-bets-dec-8)
-3h
+8h
 Celtics vs. Hawks NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/celtics-hawks-prediction-nba-cup-picks-prop-bets-dec-8)
 

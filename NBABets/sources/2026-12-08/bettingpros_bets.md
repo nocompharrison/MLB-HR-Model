@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-08 11:12 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-08 16:12 ET -->
 
 
 ---
@@ -61,7 +61,7 @@ Victor Wembanyama has scored 32 or more points in six of his last seven games, a
 ### **How many NBA games are on Tuesday, December 8?**
 Two NBA games are scheduled for Tuesday, December 8: Celtics vs. Hawks and Spurs vs. Grizzlies.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659f9f9b9a969e98979f6666uokewi0e0y6o6o6g6e606m64626o00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a659f9f9b9a969e98979f6666uokewi0e0y6o6o6g6e606m64626o00&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001795108161-4LBAS5XA-X9W4&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659f9f9b9a969e98979f6666uokewi0e0y6o6o6g6e606m64626o00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
