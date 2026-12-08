@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8 | fetched: 2026-12-08 18:05 ET -->
+<!-- source: https://www.fanduel.com/research/2-best-nba-bets-player-props-spurs-vs-grizzlies-nba-cup-dec-8 | fetched: 2026-12-08 18:34 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # 2 Best NBA Bets and Player Props for Spurs vs. Grizzlies in the NBA Cup (Dec. 8)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-9h
+10h
 Link
 ![2 Best NBA Bets and Player Props for Spurs vs. Grizzlies in the NBA Cup \(Dec. 8\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F38deaa8e7950f92276a9d3d4acae471f2ac42c79-4971x3484.jpg%3Frect%3D0%2C136%2C4971%2C2460%26w%3D964%26h%3D477&w=1920&q=100)
 **Spurs vs. Grizzlies Best Bets at a Glance**
@@ -30,7 +30,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### Spurs vs. Grizzlies Prop Bet: [Zach Edey 8+ Rebounds (+112)](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627?tab=player-rebounds)
 8+ Rebounds
 [Zach Edey](https://sportsbook.fanduel.com/teams/nba/roster/zach-edey-3296)
-+100
+-102
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-memphis-grizzlies-36406627)
 Odds/lines subject to change
@@ -74,13 +74,18 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
+4m
+NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
+[](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
+[NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Hawks Prediction: NBA Cup Picks and Player Props (Dec. 8)](https://www.fanduel.com/research/celtics-vs-hawks-prediction-nba-cup-picks-props-dec-8)
-21m
+1h
 Celtics vs. Hawks NBA Cup picks and prediction for today. Expert picks with analysis and odds for Tuesday's NBA Cup semifinal.
 [](https://www.fanduel.com/research/celtics-vs-hawks-prediction-nba-cup-picks-props-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: Player Prop Bets for Tonight's Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-props-today-tuesday-dec-8)
-27m
+1h
 NBA player prop bets to target today. What are the best NBA props for Tuesday's Cup games?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
@@ -88,9 +93,4 @@ NBA player prop bets to target today. What are the best NBA props for Tuesday's 
 9h
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-nba-cup-dec-8)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games (Dec. 8)](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
-9h
-NBA props to target today. What are the top NBA player prop bets for Tuesday's Cup semifinals?
-[](https://www.fanduel.com/research/nba-props-today-tuesday-cup-dec-8)
 
