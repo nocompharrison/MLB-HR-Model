@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-08 | updated 2026-12-08 16:13 ET
+# NBABets transcripts | 2026-12-08 | updated 2026-12-08 18:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2026-12-08:
 NBABets/transcripts/2026-12-08/nzIAC756z0A_ChrisBets_Dec_8th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
@@ -16,5 +16,5 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine 2bzsq2eQFdE Champions League Bets + NHL Picks + College Basketball | Ear  (not aired yet - scheduled for 12/08/26 7:00PM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
