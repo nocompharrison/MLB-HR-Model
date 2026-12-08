@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-08 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-08 18:49 ET -->
 
 # NBA DFS Picks Today
 December 8, 2026
@@ -61,7 +61,7 @@ Main Slate - 2 games - 7:00 PM Dec 10 - Main Slate - 8 games - 7:00 PM (lineups 
 Implied total vs. the slate _Lowest_ _Highest_
 **BOS @ ATL**
 O/U 217.57:00 PM ET
-CelticsExpectedAway
+CelticsConfirmedAway
 _Implied_**111.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -70,7 +70,7 @@ _Implied_**111.5** _Spread_**-5.5**
 | PG  | Derrick White  | $5,700  | 27.7  |  
 | SF  | Jayson Tatum  | $10,000  | 48.2  |  
 | SG  | Jordan Walsh  | $3,600  | 12.5  |  
-HawksExpectedHome
+HawksConfirmedHome
 _Implied_**106.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -80,9 +80,9 @@ _Implied_**106.0** _Spread_**+5.5**
 | SF  | Dyson Daniels  | $7,100  | 35.4  |  
 | SG  | Nickeil Alexander-Walker  | $6,600  | 31.9  |  
 **SAS @ MEM**
-O/U 217.59:30 PM ET
+O/U 216.59:30 PM ET
 SpursExpectedAway
-_Implied_**113.5** _Spread_**-9.5**  
+_Implied_**113.0** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Victor Wembanyama  | $11,800  | 60.3  |  
@@ -91,7 +91,7 @@ _Implied_**113.5** _Spread_**-9.5**
 | SF  | Dylan Harper  | $7,000  | 29.3  |  
 | SG  | Stephon Castle  | $8,000  | 37.5  |  
 GrizzliesExpectedHome
-_Implied_**104.0** _Spread_**+9.5**  
+_Implied_**103.5** _Spread_**+9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Zach Edey  | $4,600  | 21.4  |  

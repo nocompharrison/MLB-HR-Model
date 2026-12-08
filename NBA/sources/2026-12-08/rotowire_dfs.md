@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-tuesday-dec-8-150569 | fetched: 2026-12-08 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-tuesday-dec-8-150569 | fetched: 2026-12-08 18:49 ET -->
 
 # Best NBA Bets Today: Player Props and Picks for Tuesday, Dec. 8
 Get the best NBA bets today, with expert player prop picks on points + rebounds and assists, plus odds from top sportsbooks and betting apps for Tuesday's Dec. 8 NBA slate.
@@ -33,11 +33,11 @@ _DraftKings Sportsbook, 4pm ET_
 **Nick Whalen:** As has been the case all season, Boston will lean heavily on Tatum both for scoring and playmaking against a Hawks team that's strong defensively but plays at the NBA's fastest pace. Atlanta ranks 20th in opponent assists allowed, while Tatum is averaging 7.0 APG over his last seven games.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | BOS @ ATL
-Jayson Tatum Over 6.5 Assists-131
+Jayson Tatum Over 6.5 Assists-122
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $3.82](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.10](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:31 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:46 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)
@@ -170,21 +170,21 @@ Carolina Hurricanes
 Lands on IR
 NHL
 Toronto Maple Leafs
-  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
-[Nikolaj Ehlers](https://www.rotowire.com/hockey/player/nikolaj-ehlers-4389)
-Slated to miss Tuesday's game
+  * ![Anaheim Ducks](https://assets.rotowire.com/images/teamlogo/hockey/100ANA.png?v=5)
+[Lukas Dostal](https://www.rotowire.com/hockey/player/lukas-dostal-5792)
+Facing Senators
 NHL
-Carolina Hurricanes
-  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
-[Pyotr Kochetkov](https://www.rotowire.com/hockey/player/pyotr-kochetkov-6006)
-Guarding goal Tuesday
+Anaheim Ducks
+  * ![Montreal Canadiens](https://assets.rotowire.com/images/teamlogo/hockey/100MTL.png?v=5)
+[Ivan Demidov](https://www.rotowire.com/hockey/player/ivan-demidov-7133)
+Not playing Tuesday
 NHL
-Carolina Hurricanes
-  * ![Chicago BlackHawks](https://assets.rotowire.com/images/teamlogo/hockey/100CHI.png?v=5)
-[Spencer Knight](https://www.rotowire.com/hockey/player/spencer-knight-6003)
-Slated to face Penguins
+Montreal Canadiens
+  * ![Philadelphia Flyers](https://assets.rotowire.com/images/teamlogo/hockey/100PHI.png?v=5)
+[Porter Martone](https://www.rotowire.com/hockey/player/porter-martone-7381)
+Out of action Tuesday
 NHL
-Chicago BlackHawks
+Philadelphia Flyers
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
