@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8 | fetched: 2026-12-08 16:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8 | fetched: 2026-12-08 18:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -79,7 +79,7 @@ Today
 /
 7:00 PM on Amazon Prime Video
 •
-21.6k bets
+30.2k bets
 J.Johnson o30.5 Pts+Rebs
 -120 (1u)
 Copy Bet
@@ -95,7 +95,7 @@ Today
 /
 9:30 PM on Amazon Prime Video
 •
-14.9k bets
+21.4k bets
 J.Champagnie o3.5 Rebs
 -150 (1u)
 ![DK NJ](https://assets.actionnetwork.com/603379_Primary.png)
@@ -192,22 +192,22 @@ Julian Champagnie 4+ Rebounds (-150)
 NBA
 [NBA Cup Best Bets for Celtics vs Hawks, Spurs vs Grizzlies on Tuesday, Dec. 8](https://www.actionnetwork.com/nba/nba-cup-best-bets-for-hawks-vs-celtics-grizzlies-vs-spurs-tuesday-december-8)
 Action Network Staff
+3 hours ago
+[![Celtics vs Hawks Predictions, Odds, NBA Cup Picks: Hi Atlanta, Why Are You Here?](https://images.actionnetwork.com/blog/2026/12/CelticsHawks28.jpg)](https://www.actionnetwork.com/nba/boston-celtics-vs-atlanta-hawks-prediction-pick-odds-nba-cup-tuesday-december-8)
+NBA
+[Celtics vs Hawks Predictions, Odds, NBA Cup Picks: Hi Atlanta, Why Are You Here?](https://www.actionnetwork.com/nba/boston-celtics-vs-atlanta-hawks-prediction-pick-odds-nba-cup-tuesday-december-8)
+Matt Moore
 1 hour ago
-[![Celtics vs Hawks Prediction, Pick, NBA Cup Odds for Tuesday, December 8](https://images.actionnetwork.com/blog/2026/12/CelticsHawks28.jpg)](https://www.actionnetwork.com/nba/boston-celtics-vs-atlanta-hawks-prediction-pick-odds-nba-cup-tuesday-december-8)
+[![Spurs vs Grizzlies Predictions, Odds, NBA Cup Parlay Picks for Tonight](https://images.actionnetwork.com/blog/2026/12/SpursGrizzlies28.jpg)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-memphis-grizzlies-prediction-pick-nba-cup-odds-for-tuesday-december-8)
 NBA
-[Celtics vs Hawks Prediction, Pick, NBA Cup Odds for Tuesday, December 8](https://www.actionnetwork.com/nba/boston-celtics-vs-atlanta-hawks-prediction-pick-odds-nba-cup-tuesday-december-8)
+[Spurs vs Grizzlies Predictions, Odds, NBA Cup Parlay Picks for Tonight](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-memphis-grizzlies-prediction-pick-nba-cup-odds-for-tuesday-december-8)
 Matt Moore
-6 hours ago
-[![Spurs vs Grizzlies Prediction, Pick, NBA Cup Odds for Tuesday, December 8](https://images.actionnetwork.com/blog/2026/12/SpursGrizzlies28.jpg)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-memphis-grizzlies-prediction-pick-nba-cup-odds-for-tuesday-december-8)
-NBA
-[Spurs vs Grizzlies Prediction, Pick, NBA Cup Odds for Tuesday, December 8](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-memphis-grizzlies-prediction-pick-nba-cup-odds-for-tuesday-december-8)
-Matt Moore
-6 hours ago
+46 mins ago
 [ PRO ![Celtics vs Hawks Picks: Player Props for NBA Cup Semifinal, Tuesday](https://images.actionnetwork.com/blog/2026/12/kingston-flemings-12-8-2026.jpg) ](https://www.actionnetwork.com/nba/celtics-vs-hawks-picks-player-props-for-nba-cup-semifinal-tuesday)
 NBA
 [Celtics vs Hawks Picks: Player Props for NBA Cup Semifinal, Tuesday](https://www.actionnetwork.com/nba/celtics-vs-hawks-picks-player-props-for-nba-cup-semifinal-tuesday)
 Charles White
-2 hours ago
+4 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -220,5 +220,5 @@ Matt Moore
 Oct 19, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5cb62884-bf25-4eba-afd3-40f5f04c6b79&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6ae9cf3e-61b2-4aaa-aed5-21e4828ca511&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=184&tw_session_id=1796763794125-477478828&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5cb62884-bf25-4eba-afd3-40f5f04c6b79&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6ae9cf3e-61b2-4aaa-aed5-21e4828ca511&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=184&tw_session_id=1796763794125-477478828&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4386be05-8228-42c3-a134-7de5a67d597c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6ae9cf3e-61b2-4aaa-aed5-21e4828ca511&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8&tw_engaged_ms=7231&tw_iframe_status=0&tw_pid_src=2&tw_session_count=184&tw_session_id=1796763794125-477478828&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4386be05-8228-42c3-a134-7de5a67d597c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6ae9cf3e-61b2-4aaa-aed5-21e4828ca511&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8&tw_engaged_ms=7231&tw_iframe_status=0&tw_pid_src=2&tw_session_count=184&tw_session_id=1796763794125-477478828&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b26ddd71-5318-490a-a678-cc136c7a326f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=00471dec-7349-467f-8e7d-21bd27694cc5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=186&tw_session_id=1796770977763-984730764&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b26ddd71-5318-490a-a678-cc136c7a326f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=00471dec-7349-467f-8e7d-21bd27694cc5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=186&tw_session_id=1796770977763-984730764&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e1f87225-8fba-4e2d-9e86-7791d19549a3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=00471dec-7349-467f-8e7d-21bd27694cc5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8&tw_engaged_ms=7367&tw_iframe_status=0&tw_pid_src=2&tw_session_count=186&tw_session_id=1796770977763-984730764&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e1f87225-8fba-4e2d-9e86-7791d19549a3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=00471dec-7349-467f-8e7d-21bd27694cc5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-cup-player-props-5-picks-for-celtics-vs-hawks-spurs-vs-grizzlies-tuesday-dec-8&tw_engaged_ms=7367&tw_iframe_status=0&tw_pid_src=2&tw_session_count=186&tw_session_id=1796770977763-984730764&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

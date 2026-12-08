@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-08 16:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-08 18:05 ET -->
 
 
 ---
@@ -410,7 +410,7 @@ George’s production has had its share of fluctuations this season, but he’s 
 
 [![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)[4¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)
 
-[![Image 50: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[To Win Western Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[24¢](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)
+[![Image 50: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[To Win Western Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[22¢](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)
 
 [![Image 51](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/shai_gilgeous_alexander/player_104976 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -1011,7 +1011,7 @@ Let’s dive into three player props that catch our eye for Tuesday’s action. 
 
 ![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10187.png)Nickeil Alexander-Walker
 
-[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681147/kalshi_sc)[O/U Points Scored (vs. BOS)](https://lineups.go.metabet.io/bet/nba_game_player_points/681147/kalshi_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681147/kalshi_sc)
+[![Image 38: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681147/polymarket_sc)[O/U Points Scored (vs. BOS)](https://lineups.go.metabet.io/bet/nba_game_player_points/681147/polymarket_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681147/polymarket_sc)
 
 [![Image 39: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681147/polymarket_sc)[O/U Total Rebounds (vs. BOS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681147/polymarket_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681147/polymarket_sc)
 
@@ -1678,7 +1678,7 @@ The Hornets have allowed the eighth-highest offensive efficiency rating to point
 
 [![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)[4¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/104976/kalshi_sc)
 
-[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[To Win Western Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[24¢](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)
+[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[To Win Western Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)[22¢](https://lineups.go.metabet.io/bet/nba_mvp_west/104976/kalshi_sc)
 
 [![Image 45](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/shai_gilgeous_alexander/player_104976 "Powered by MetaBet")[](https://www.metabet.io/odds)
 

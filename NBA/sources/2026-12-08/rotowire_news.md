@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-08 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-08 18:05 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
+[Dejounte Murray](https://www.rotowire.com/basketball/player/dejounte-murray-3856)[Trending toward playing Thursday](https://www.rotowire.com/basketball/headlines/dejounte-murray-injury-trending-toward-playing-thursday-542810)
+**G** Phoenix Suns
+Not Injury Related
+December 8, 2026
+Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, [Duane Rankin of The Arizona Republic](https://x.com/DuaneRankin/status/2130405766247133658) reports
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
 [Luka Doncic](https://www.rotowire.com/basketball/player/luka-doncic-4396)[Sits out practice Tuesday](https://www.rotowire.com/basketball/headlines/luka-doncic-injury-sits-out-practice-tuesday-542809)
 **G** Los Angeles Lakers
@@ -189,13 +197,6 @@ Cisse was [recalled](https://x.com/MavsPR/status/2130339404904329262?a=CnuU7ZnUB
 **F** Brooklyn Nets
 December 8, 2026
 Randle amassed 24 points (6-18 FG, 2-5 3Pt, 10-10 FT), eight rebounds, four assists and three steals over 31 minutes during Monday's 118-91 win over Chicago.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Nears double-double in win](https://www.rotowire.com/basketball/headlines/draymond-green-news-nears-double-double-in-win-542775)
-**C** Golden State Warriors
-December 8, 2026
-Green notched five points (2-4 FG, 1-4 FT), 10 rebounds and nine assists in 26 minutes before fouling out of Monday's 120-119 victory over the Pelicans.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

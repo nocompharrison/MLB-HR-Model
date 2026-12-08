@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-08 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-08 18:05 ET -->
 
 # NBA DFS Picks Today
 December 8, 2026
@@ -60,25 +60,25 @@ DraftKings FanDuel
 Main Slate - 2 games - 7:00 PM Dec 10 - Main Slate - 8 games - 7:00 PM (lineups pending) Dec 10 - Main Slate - 4 games - 10:00 PM (lineups pending) Dec 10 - Main Slate - 2 games - 7:30 PM (lineups pending) Dec 10 - Main Slate - 2 games - 8:00 PM (lineups pending) Dec 10 - Showdown - HOU @ LAC - 11:30 PM (lineups pending) Showdown - SAS @ MEM - 10:30 PM Showdown - BOS @ ATL - 7:00 PM Dec 10 - Showdown - DET @ PHI - 7:00 PM (lineups pending) Dec 10 - Showdown - HOU @ LAC - 10:30 PM (lineups pending) Dec 10 - Showdown - OKC @ PHX - 9:00 PM (lineups pending) Showdown - SAS @ MEM - 9:30 PM Main Slate - 2 games - 7:00 PM Dec 10 - Main Slate - 8 games - 7:00 PM (lineups pending) All games (2) BOS @ ATL - 7:00 PM ET SAS @ MEM - 9:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **BOS @ ATL**
-O/U 216.57:00 PM ET
+O/U 217.57:00 PM ET
 CelticsExpectedAway
-_Implied_**111.0** _Spread_**-5.5**  
+_Implied_**111.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Neemias Queta  | $4,800  | 25.1  |  
-| PF  | Paul George  | $7,500  | 35.4  |  
-| PG  | Derrick White  | $5,700  | 27.0  |  
-| SF  | Jayson Tatum  | $10,000  | 47.0  |  
-| SG  | Jordan Walsh  | $3,600  | 10.6  |  
+| C  | Neemias Queta  | $4,800  | 24.2  |  
+| PF  | Paul George  | $7,500  | 38.1  |  
+| PG  | Derrick White  | $5,700  | 27.7  |  
+| SF  | Jayson Tatum  | $10,000  | 48.0  |  
+| SG  | Jordan Walsh  | $3,600  | 12.5  |  
 HawksExpectedHome
-_Implied_**105.5** _Spread_**+5.5**  
+_Implied_**106.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,300  | 30.8  |  
 | PF  | Jalen Johnson  | $8,700  | 46.6  |  
 | PG  | Kingston Flemings  | $4,400  | 22.0  |  
 | SF  | Dyson Daniels  | $7,100  | 35.4  |  
-| SG  | Nickeil Alexander-Walker  | $6,600  | 32.6  |  
+| SG  | Nickeil Alexander-Walker  | $6,600  | 31.9  |  
 **SAS @ MEM**
 O/U 217.59:30 PM ET
 SpursExpectedAway
@@ -111,15 +111,15 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Cam SpencerMEM - PG  | vs SAS  | $5,600  | 32  | 35.0  | **6.25**  |  
-| 2  |  Aaron WigginsATL - PG  | vs BOS  | $4,500  | 28  | 25.0  | **5.55**  |  
+| 2  |  Aaron WigginsATL - PG  | vs BOS  | $4,500  | 28  | 25.0  | **5.56**  |  
 | 3  |  Jalen JohnsonATL - PF  | vs BOS  | $8,700  | 36  | 46.6  | **5.35**  |  
-| 4  |  Corey KispertATL - SG  | vs BOS  | $3,600  | 22  | 19.1  | **5.30**  |  
-| 5  |  Neemias QuetaBOS - C  | @ ATL  | $4,800  | 24  | 25.1  | **5.23**  |  
-| 6  |  Victor WembanyamaSAS - C  | @ MEM  | $11,800  | 33  | 60.3  | **5.11**  |  
-| 7  |  Jaylen WellsMEM - SF  | vs SAS  | $4,100  | 28  | 20.9  | **5.09**  |  
-| 8  |  Isaiah StewartMEM - PF  | vs SAS  | $4,100  | 20  | 20.7  | **5.06**  |  
-| 9  |  Payton PritchardBOS - PG  | @ ATL  | $5,000  | 28  | 25.1  | **5.03**  |  
-| 10  |  Kingston FlemingsATL - PG  | vs BOS  | $4,400  | 27  | 22.0  | **4.99**  |  
+| 4  |  Payton PritchardBOS - PG  | @ ATL  | $5,000  | 29  | 25.8  | **5.16**  |  
+| 5  |  Victor WembanyamaSAS - C  | @ MEM  | $11,800  | 33  | 60.3  | **5.11**  |  
+| 6  |  Jaylen WellsMEM - SF  | vs SAS  | $4,100  | 28  | 20.9  | **5.09**  |  
+| 7  |  Paul GeorgeBOS - SF  | @ ATL  | $7,500  | 32  | 38.1  | **5.08**  |  
+| 8  |  Isaiah StewartMEM - PF  | vs SAS  | $4,100  | 20  | 20.8  | **5.06**  |  
+| 9  |  Neemias QuetaBOS - C  | @ ATL  | $4,800  | 23  | 24.2  | **5.05**  |  
+| 10  |  Mitchell RobinsonBOS - C  | @ ATL  | $3,800  | 19  | 19.0  | **5.01**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -128,7 +128,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 7:00 PM ET · 2 games — 45 players projected Main · Thu 12/10 · 7:00 PM ET · 8 games — projections not yet available Turbo · Thu 12/10 · 7:30 PM ET · 2 games — projections not yet available Turbo · Thu 12/10 · 8:00 PM ET · 2 games — projections not yet available Night · Thu 12/10 · 10:00 PM ET · 4 games — projections not yet available Today · 7:00 PM ET · BOS@ATL single game — 24 players projected Today · 9:30 PM ET · SAS@MEM single game — 21 players projected Thu 12/10 · 7:00 PM ET · DET@PHI single game — projections not yet available Thu 12/10 · 9:00 PM ET · OKC@PHX single game — projections not yet available Thu 12/10 · 10:30 PM ET · HOU@LAC single game — projections not yet available
+Slate Main · Today · 7:00 PM ET · 2 games — 44 players projected Main · Thu 12/10 · 7:00 PM ET · 8 games — projections not yet available Turbo · Thu 12/10 · 7:30 PM ET · 2 games — projections not yet available Turbo · Thu 12/10 · 8:00 PM ET · 2 games — projections not yet available Night · Thu 12/10 · 10:00 PM ET · 4 games — projections not yet available Today · 7:00 PM ET · BOS@ATL single game — 23 players projected Today · 9:30 PM ET · SAS@MEM single game — 21 players projected Thu 12/10 · 7:00 PM ET · DET@PHI single game — projections not yet available Thu 12/10 · 9:00 PM ET · OKC@PHX single game — projections not yet available Thu 12/10 · 10:30 PM ET · HOU@LAC single game — projections not yet available
 TeamAll ATL BOS MEM SAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -137,27 +137,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)WigginsChampagnieCowardFoxOkongwuJohnsonEjiofor
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)WigginsChampagnieEjioforOkongwuWhiteCowardJohnson
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** BOS@ATL, SAS@MEM  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Aaron WigginsATL · PG/SF · BOS@ATL  | $4,500  | 6.8  | 25.0  | **39.3**  |   | +7.3  | +8  | 90  |  
-| 2  |  Julian ChampagnieSAS · PF · SAS@MEM  | $4,700  | 5.6  | 22.7  | **37.3**  |   | +4.0  | +12  | 90  |  
-| 3  |  Cedric CowardMEM · SG · SAS@MEM  | $6,900  | 14.0  | 34.1  | **52.5**  |   | +4.3  | +8  | 89  |  
-| 4  |  De'Aaron FoxSAS · PG · SAS@MEM  | $6,000  | 10.7  | 29.3  | **46.2**  |   | +4.1  | +7  | 83  |  
-| 5  |  Onyeka OkongwuATL · C · BOS@ATL  | $6,300  | 13.9  | 30.8  | **49.7**  |   | +5.5  | +5  | 80  |  
-| 6  |  Keldon JohnsonSAS · SG/SF · SAS@MEM  | $4,100  | 2.4  | 19.6  | **31.1**  |   | +1.8  | +11  | 77  |  
-| 7  |  Zuby EjioforATL · PF/C · BOS@ATL  | $3,400  | 0.8  | 13.7  | **24.3**  |   | −0.3  | +16  | 74  |  
-| 8  |  Jahmai MashackMEM · PG/SG · SAS@MEM  | $3,700  | 1.0  | 14.8  | **25.5**  |   | −1.1  | +14  | 70  |  
-| 9  |  Javon SmallMEM · PG · SAS@MEM  | $3,800  | 2.6  | 18.7  | **29.6**  |   | +2.3  | +6  | 70  |  
-| 10  |  Derrick WhiteBOS · PG/SG · BOS@ATL  | $5,700  | 8.4  | 27.0  | **42.1**  |   | +2.0  | +7  | 69  |  
-| 11  |  Isaiah StewartMEM · PF/C · SAS@MEM  | $4,100  | 4.4  | 20.7  | **32.4**  |   | +3.0  | +2  | 69  |  
-| 12  |  Jalen JohnsonATL · PF · BOS@ATL  | $8,700  | 18.0  | 46.6  | **62.0**  |   | +1.7  | +6  | 64  |  
-| 13  |  Sam HauserBOS · SF/PF · BOS@ATL  | $3,700  | 0.0  | 13.6  | **22.5**  |   | −4.1  | +9  | 59  |  
-| 14  |  Devin VassellSAS · PF · SAS@MEM  | $5,500  | 7.8  | 24.6  | **39.0**  |   | +0.3  | +4  | 56  |  
-| 15  |  Victor WembanyamaSAS · C · SAS@MEM  | $11,800  | 28.9  | 60.3  | **77.9**  |   | −3.2  | +7  | 56  |  
+| 1  |  Aaron WigginsATL · PG/SF · BOS@ATL  | $4,500  | 6.8  | 25.0  | **39.3**  |   | +6.9  | +6  | 91  |  
+| 2  |  Julian ChampagnieSAS · PF · SAS@MEM  | $4,700  | 5.6  | 22.7  | **37.3**  |   | +3.6  | +11  | 90  |  
+| 3  |  Zuby EjioforATL · PF/C · BOS@ATL  | $3,400  | 0.8  | 15.7  | **27.3**  |   | +2.3  | +20  | 86  |  
+| 4  |  Onyeka OkongwuATL · C · BOS@ATL  | $6,300  | 13.9  | 30.8  | **49.6**  |   | +5.2  | +3  | 84  |  
+| 5  |  Derrick WhiteBOS · PG/SG · BOS@ATL  | $5,700  | 8.4  | 27.7  | **43.4**  |   | +2.9  | +8  | 83  |  
+| 6  |  De'Aaron FoxSAS · PG · SAS@MEM  | $6,000  | 10.7  | 29.3  | **46.2**  |   | +3.7  | +6  | 83  |  
+| 7  |  Cedric CowardMEM · SG · SAS@MEM  | $6,900  | 15.1  | 34.1  | **52.5**  |   | +3.9  | +2  | 80  |  
+| 8  |  Nickeil Alexander-WalkerATL · PG/SG · BOS@ATL  | $6,600  | 14.3  | 31.9  | **50.3**  |   | +3.8  | +2  | 77  |  
+| 9  |  Keldon JohnsonSAS · SG/SF · SAS@MEM  | $4,100  | 2.4  | 19.6  | **31.1**  |   | +1.4  | +10  | 76  |  
+| 10  |  Jahmai MashackMEM · PG/SG · SAS@MEM  | $3,700  | 1.0  | 14.8  | **26.8**  |   | −0.3  | +23  | 73  |  
+| 11  |  Javon SmallMEM · PG · SAS@MEM  | $3,800  | 2.6  | 18.7  | **29.6**  |   | +1.9  | +5  | 70  |  
+| 12  |  Isaiah StewartMEM · PF/C · SAS@MEM  | $4,100  | 4.4  | 20.8  | **32.4**  |   | +2.7  | +1  | 64  |  
+| 13  |  Kingston FlemingsATL · PG · BOS@ATL  | $4,400  | 4.8  | 22.0  | **33.8**  |   | +2.1  | +1  | 63  |  
+| 14  |  Devin VassellSAS · PF · SAS@MEM  | $5,500  | 7.8  | 24.6  | **39.0**  |   | −0.1  | +2  | 59  |  
+| 15  |  Victor WembanyamaSAS · C · SAS@MEM  | $11,800  | 29.0  | 60.3  | **79.2**  |   | −2.2  | +6  | 57  |  
 Show all 36 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 2 games slate · 2026-12-08.
 ## **NBA Injury Report**
