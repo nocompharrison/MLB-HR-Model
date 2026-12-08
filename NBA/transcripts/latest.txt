@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-08 | updated 2026-12-08 18:07 ET
+# NBA transcripts | 2026-12-08 | updated 2026-12-08 18:35 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 22 files in NBA/transcripts/2026-12-08:
 NBA/transcripts/2026-12-08/1imhq2pwhqE_NBAGamblingPod_NBA_Cup_Semifinal_Picks_12_8_26_NBA_Bets_Player_Props_and_Predictions.txt
@@ -31,7 +31,7 @@ NONE    channel SGPNPropcast: nothing new in the date window (or everything alre
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 UPCOMING RotoGrinders EQsQ97NLWe0 NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/10/2  (not aired yet - scheduled for 12/10/26 5:40PM)
-UPCOMING RotoGrinders -FGia-zbr0g NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/8/26  (not aired yet - scheduled for 12/08/26 6:15PM)
+NOCAPS  RotoGrinders -FGia-zbr0g NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/8/26  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NOCAPS  DFSArmy einO597MugI NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
@@ -50,8 +50,7 @@ UPCOMING SportsLine 2bzsq2eQFdE Champions League Bets + NHL Picks + College Bask
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-08/E_C0-S7TJxo_FantasyAlarm_NBA_DFS_Picks_Today_12_8_DraftKings_Lineup_Strategy_Top_Values.txt  (7,637 words, via Groq)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-08/D2GkwUsVJIw_PickDawgz_NBA_Picks_Predictions_For_Today_Tuesday_12_8_26_FREE_NBA_Best_Bets_and.txt  (2,590 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
