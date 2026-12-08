@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-08 11:18 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-08 17:03 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,104 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
+[Winters Grady](https://www.rotowire.com/cbasketball/player/winters-grady-25952)
+Ready to roll vs. Illinois
+**G** Minnesota
+December 8, 2026
+Grady (undisclosed) is available against Illinois on Tuesday night, per the [Big Ten Availability Report](https://bigten.org/sports/2026/11/24/MBB_1124263447.aspx).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
+[Blake Nixon](https://www.rotowire.com/cbasketball/player/blake-nixon-28142)
+Available for Gophers
+**G** Minnesota
+December 8, 2026
+Nixon (undisclosed) is available for Minnesota against Illinois on Tuesday, per the [Big Ten Availability Report](https://bigten.org/sports/2026/11/24/MBB_1124263447.aspx).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Garwey Dual](https://www.rotowire.com/cbasketball/player/garwey-dual-22546)
+Won't play vs. Colgate
+**G** Syracuse
+Undisclosed
+December 8, 2026
+Dual (ankle) won't play against Colgate on Tuesday night, per [Mike Waters of Syracuse.com](https://www.syracuse.com/orangebasketball/2026/12/aiden-tobiason-set-to-make-syracuse-debut-tonight-vs-colgate.html).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Aiden Tobiason](https://www.rotowire.com/cbasketball/player/aiden-tobiason-23776)
+Set to debut vs. Colgate
+**G** Syracuse
+December 8, 2026
+Tobiason (hamstring) will make his Syracuse debut Tuesday night against Colgate, per [Mike Waters of Syracuse.com](https://www.syracuse.com/orangebasketball/2026/12/aiden-tobiason-set-to-make-syracuse-debut-tonight-vs-colgate.html).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Gavin Doty](https://www.rotowire.com/cbasketball/player/gavin-doty-24619)
+Undergoing knee procedure
+**G** Syracuse
+Knee
+December 8, 2026
+Doty will undergo a medical procedure on his right knee and is currently without a timetable to return, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2130391412487180634?a=rKu22nyMUptzxqK2qqw&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Utah](https://assets.rotowire.com/images/teamlogo/cbasketball/Utah.png?v=16)
+[Malek Gomma](https://www.rotowire.com/cbasketball/player/malek-gomma-23090)
+Playing time trending down
+**C** Utah
+December 8, 2026
+Gomma (coach's decision) did not take the court in Saturday's 76-67 victory over Washington.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Providence](https://assets.rotowire.com/images/teamlogo/cbasketball/Providence.png?v=16)
+[Ryan Mela](https://www.rotowire.com/cbasketball/player/ryan-mela-23634)
+Scoreless in loss to URI
+**G** Providence
+December 8, 2026
+Mela ended Saturday's 75-71 loss to Rhode Island with zero points (0-1 FG) and two rebounds over eight minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
+[Cade Tyson](https://www.rotowire.com/cbasketball/player/cade-tyson-20936)
+Scores six in 2026-27 debut
+**F** Minnesota
+December 8, 2026
+Tyson supplied six points (2-4 FG, 1-2 3Pt, 1-1 FT), three rebounds, one assist and two steals in 23 minutes during Wednesday's 81-67 loss to Michigan State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[David Mirkovic](https://www.rotowire.com/cbasketball/player/david-mirkovic-25731)
+Sees 19 minutes in 2026-27 debut
+**F** Illinois
+December 8, 2026
+Mirkovic chipped in 13 points (6-9 FG, 1-4 3Pt, 0-1 FT), two rebounds and four assists across 19 minutes during Friday's 90-68 victory over UConn.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Valparaiso](https://assets.rotowire.com/images/teamlogo/cbasketball/Valparaiso.png?v=16)
+[Sader Servilus](https://www.rotowire.com/cbasketball/player/sader-servilus-27641)
+Returns to action
+**G** Valparaiso
+December 8, 2026
+Servilus produced nine points (3-8 FG, 1-4 3Pt, 2-3 FT), three rebounds, one assist and one steal over 29 minutes during Saturday's 87-77 OT loss to UNCW.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
+[Ilay Dolinski](https://www.rotowire.com/cbasketball/player/ilay-dolinski-28056)
+Double-double in Monday's win
+**F** Seton Hall
+December 8, 2026
+Dolinski totaled 10 points (3-5 FG, 2-2 3Pt, 2-3 FT), 10 rebounds, two assists, two blocks and two steals across 20 minutes during Monday's 70-33 victory over NJIT.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
+[Darien Moore](https://www.rotowire.com/cbasketball/player/darien-moore-28230)
+Scores 11 Monday
+**G** Seton Hall
+December 8, 2026
+Moore racked up 11 points (4-9 FG, 1-5 3Pt, 2-2 FT), one rebound, one assist, one block and one steal in 25 minutes during Monday's 70-33 victory over NJIT.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
 [Delrecco Gillespie](https://www.rotowire.com/cbasketball/player/delrecco-gillespie-21075)
 Game-time call vs. Crimson Tide
@@ -117,109 +215,6 @@ Grabs double-double
 **F** Mississippi
 December 8, 2026
 Stephenson recorded 17 points (5-10 FG, 0-2 3Pt, 7-7 FT), a season-high 12 rebounds, two assists, one block and two steals over 28 minutes during Monday's 93-72 win over William & Mary.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
-[Ben Henshall](https://www.rotowire.com/cbasketball/player/ben-henshall-28047)
-Scores season-high 19
-**G** Mississippi
-December 8, 2026
-Henshall totaled a season-high 19 points (8-14 FG, 2-4 3Pt, 1-1 FT), four rebounds, seven assists, one block and one steal in 28 minutes during Monday's 93-72 victory over William & Mary.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Josh Hubbard](https://www.rotowire.com/cbasketball/player/josh-hubbard-22429)
-Scores team-high 23
-**G** Mississippi State
-December 7, 2026
-Hubbard finished Monday's 89-57 win over Alabama A&M with 23 points (7-14 FG, 3-9 3Pt, 6-7 FT), one rebound, six assists and four steals over 30 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
-[Simeon Wilcher](https://www.rotowire.com/cbasketball/player/simeon-wilcher-22188)
-Will be out for extended stretch
-**G** Seton Hall
-Foot
-December 7, 2026
-Wilcher (foot) will be "out for a while," [Jerry Carino of the Asbury Park Press](https://x.com/NJHoopsHaven/status/2130127196677181910) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kentucky](https://assets.rotowire.com/images/teamlogo/cbasketball/Kentucky.png?v=16)
-[Jerone Morton](https://www.rotowire.com/cbasketball/player/jerone-morton-23208)
-Cleared to practice and play
-**G** Kentucky
-Knee
-December 7, 2026
-Morton (knee) has been cleared to practice and play, [Noah Fleischman of On3.com](https://x.com/fleischman_noah/status/2130095291894223196) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
-[Xzayvier Brown](https://www.rotowire.com/cbasketball/player/xzayvier-brown-22765)
-Out vs. Alabama State
-**G** Oklahoma
-Toe
-December 7, 2026
-Brown is out for Monday's game against Alabama State due to a turf toe, [Brody Lusk of 247Sports.com](https://x.com/BrodyLusk247/status/2130090366011326881) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa.png?v=16)
-[Trevin Jirak](https://www.rotowire.com/cbasketball/player/trevin-jirak-25756)
-Starting against Indiana
-**C** Iowa
-December 7, 2026
-Jirak (ankle) is [in the starting lineup](https://x.com/IowaHoops/status/2130086469339603196) for Monday's game against Indiana.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
-[Theo Airhienbuwa](https://www.rotowire.com/cbasketball/player/theo-airhienbuwa-28323)
-Out with back injury
-**F** Seton Hall
-Back
-December 7, 2026
-Airhienbuwa (back) is out for Monday's game against NJIT, [Jerry Carino of the Asbury Park Press](https://x.com/NJHoopsHaven/status/2130082175701680181) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
-[Del Jones](https://www.rotowire.com/cbasketball/player/del-jones-23567)
-Out again Monday
-**G** Seton Hall
-Illness
-December 7, 2026
-Jones (illness) will be out again for Monday's game against NJIT, [Jerry Carino of the Asbury Park Press](https://x.com/NJHoopsHaven/status/2130082175701680181) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
-[Simeon Wilcher](https://www.rotowire.com/cbasketball/player/simeon-wilcher-22188)
-Out against NJIT
-**G** Seton Hall
-Foot
-December 7, 2026
-Wilcher (foot) is out for Monday's game against NJIT, according to [Jerry Carino of the Asbury Park Press](https://x.com/NJHoopsHaven/status/2130082175701680181).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
-[Terry Copeland](https://www.rotowire.com/cbasketball/player/terry-copeland-23977)
-Attempting to play Monday
-**F** Seton Hall
-December 7, 2026
-Copeland (knee) will "attempt to go" in Monday's game against NJIT, [Jerry Carino of the Asbury Park Press](https://x.com/NJHoopsHaven/status/2130082175701680181) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Butler](https://assets.rotowire.com/images/teamlogo/cbasketball/Butler.png?v=16)
-[Eduardo Klafke](https://www.rotowire.com/cbasketball/player/eduardo-klafke-23649)
-Solid in Sunday's loss
-**G** Butler
-December 7, 2026
-Klafke logged 15 points (5-15 FG, 1-7 3Pt, 4-4 FT), eight rebounds, three assists and three steals in 30 minutes during Sunday's 84-80 loss to North Carolina.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
-[Zvonimir Ivisic](https://www.rotowire.com/cbasketball/player/zvonimir-ivisic-22481)
-Ruled out with shoulder injury
-**F** Illinois
-Shoulder
-December 7, 2026
-Ivisic will be out for Illinois' game at Minnesota due to a shoulder injury, according to [Andy Katz of NCAA.com](https://x.com/TheAndyKatz/status/2129997391151649274).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

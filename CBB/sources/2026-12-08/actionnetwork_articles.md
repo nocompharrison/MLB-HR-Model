@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-08 11:18 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-08 17:03 ET -->
 
 
 ---
@@ -147,35 +147,35 @@ Georgia vs. Duke
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 Action Network Staff
-4 hours ago
-[![Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 Ryan Minion
-4 hours ago
+10 hours ago
 [ PRO ![3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games \(12/8\)](https://images.actionnetwork.com/blog/2026/12/fri-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 NCAAB
 [3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games (12/8)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 Alex Kolodziej
-3 hours ago
-[![Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 Joshua Nunn
-4 hours ago
-[![Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+10 hours ago
+[![Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 Sean Paul
-3 hours ago
-[![Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+20 mins ago
+[![Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 Colby Marchio
-2 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2e07e5ef-7bd5-4340-b2af-6a9e638bd3de&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7fae399c-7bf3-4ca0-80b1-d452e7174a17&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fjimmy-v-classic-best-bets-picks-tuesday-december-8&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2e07e5ef-7bd5-4340-b2af-6a9e638bd3de&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7fae399c-7bf3-4ca0-80b1-d452e7174a17&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fjimmy-v-classic-best-bets-picks-tuesday-december-8&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=82cf3a5b-5379-49fc-93aa-96cdf586b0c9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7fae399c-7bf3-4ca0-80b1-d452e7174a17&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fjimmy-v-classic-best-bets-picks-tuesday-december-8&tw_engaged_ms=7663&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=82cf3a5b-5379-49fc-93aa-96cdf586b0c9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=7fae399c-7bf3-4ca0-80b1-d452e7174a17&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fjimmy-v-classic-best-bets-picks-tuesday-december-8&tw_engaged_ms=7663&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=365a4167-4aab-463d-a88e-cb3b43ced979&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=37d82906-bb70-44f3-9418-72fe48cb7bc1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fjimmy-v-classic-best-bets-picks-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=365a4167-4aab-463d-a88e-cb3b43ced979&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=37d82906-bb70-44f3-9418-72fe48cb7bc1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fjimmy-v-classic-best-bets-picks-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=45b3ac81-6bc2-43d7-a4ed-63113cc6d208&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=37d82906-bb70-44f3-9418-72fe48cb7bc1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fjimmy-v-classic-best-bets-picks-tuesday-december-8&tw_engaged_ms=7717&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=45b3ac81-6bc2-43d7-a4ed-63113cc6d208&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=37d82906-bb70-44f3-9418-72fe48cb7bc1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fjimmy-v-classic-best-bets-picks-tuesday-december-8&tw_engaged_ms=7717&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -298,35 +298,35 @@ Oakland vs. Arkansas
 NCAAB
 [Jimmy V Classic Best Bets: Our Staff’s Picks for December 8](https://www.actionnetwork.com/ncaab/jimmy-v-classic-best-bets-picks-tuesday-december-8)
 Action Network Staff
-10 hours ago
-[![Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+TODAY / 12:30 AM EST
+[![Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 Ryan Minion
-4 hours ago
+10 hours ago
 [ PRO ![3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games \(12/8\)](https://images.actionnetwork.com/blog/2026/12/fri-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 NCAAB
 [3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games (12/8)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 Alex Kolodziej
-3 hours ago
-[![Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 Joshua Nunn
-4 hours ago
-[![Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+10 hours ago
+[![Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 Sean Paul
-3 hours ago
-[![Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+20 mins ago
+[![Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 Colby Marchio
-2 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1ea8c951-7ad4-41a8-8eea-e7536297b47d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f3d5876b-1a4c-4de4-9ebc-d540435a50c2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-tuesday-december-8&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1ea8c951-7ad4-41a8-8eea-e7536297b47d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f3d5876b-1a4c-4de4-9ebc-d540435a50c2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-tuesday-december-8&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d013ffeb-e9fa-49a2-8657-cb662d67df6d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f3d5876b-1a4c-4de4-9ebc-d540435a50c2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-tuesday-december-8&tw_engaged_ms=7687&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d013ffeb-e9fa-49a2-8657-cb662d67df6d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f3d5876b-1a4c-4de4-9ebc-d540435a50c2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-tuesday-december-8&tw_engaged_ms=7687&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a71900f8-49c3-43a2-b3d0-1b3c0dbf4457&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=19b2166f-aba3-4087-84b7-ff8c19d42e7c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a71900f8-49c3-43a2-b3d0-1b3c0dbf4457&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=19b2166f-aba3-4087-84b7-ff8c19d42e7c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=af4eec3d-1269-44f6-aada-2ffeab025490&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=19b2166f-aba3-4087-84b7-ff8c19d42e7c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-tuesday-december-8&tw_engaged_ms=7701&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=af4eec3d-1269-44f6-aada-2ffeab025490&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=19b2166f-aba3-4087-84b7-ff8c19d42e7c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-tuesday-december-8&tw_engaged_ms=7701&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -335,27 +335,27 @@ Colby Marchio
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8
+# Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8
 ![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
 [Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
 Contributing Writer 
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 08, 2026, 06:44 AM EST
+Dec 08, 2026, 12:46 PM EST
 Updated:
-Dec 08, 2026, 06:44 AM EST
+Dec 08, 2026, 12:46 PM EST
 Credit:
 Candice Ward-Imagn Images. Pictured: Houston Cougars guard Dedan Thomas Jr.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Houston Cougars take on the Alabama Crimson Tide in New York, NY. Tip-off is set for 6:30 p.m. ET on ESPN.
-Houston is favored by 10.5 points on the spread with a moneyline of -650. The total is set at 155.5 points.
+Houston is favored by 10.5 points on the spread with a moneyline of -690. The total is set at 157.5 points.
 Here’s my **Houston vs. Alabama prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 8, 2026.
 * * *
 ## Houston vs Alabama Prediction
 **Pick:[Houston 1H Team Total Over 39.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3308951055&context=action-articles) | [Dedan Thomas Jr. Points + Assists Over 22.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3308200061&context=action-articles)**
 My**Houston vs Alabama best bet** is on the Cougars' first-half team total and on Dedan Thomas Jr.'s PA prop. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Houston vs Alabama Odds
+## Houston vs Alabama Odds, Spread, Total
 [![Houston Logo](https://static.sprtactn.co/teamlogos/ncaab/100/hou.png)](https://www.actionnetwork.com/ncaab/odds/houston-cougars)
 Tuesday, Dec 8
 6:30 p.m. ET
@@ -364,20 +364,20 @@ ESPN
 | Houston Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -10.5 -120  |  155.5 -115o / -105u  | -650  |  
+|  -10.5 -120  |  157.5 -110o / -110u  | -690  |  
 | Alabama Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +10.5 -102  |  155.5 -115o / -105u  | +470  |  
+|  +10.5 -102  |  157.5 -110o / -110u  | +500  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
   * **Houston vs Alabama spread:** Houston -10.5 (-120), Alabama +10.5 (-102)
-  * **Houston vs Alabama over/under:** 155.5 (-115o / -105u)
-  * **Houston vs Alabama moneyline:** Houston -650, Alabama +470
+  * **Houston vs Alabama over/under:** 157.5 (-110o / -110u)
+  * **Houston vs Alabama moneyline:** Houston -690, Alabama +500
 
 
 * * *
-## Houston vs Alabama College Basketball Preview
+## Houston vs Alabama Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/hou.png)
 ### Houston Basketball
 Kelvin Sampson’s bunch is off to a scorching start to the season, winning its first 10 games with a victory margin exceeding 26 points.
@@ -398,32 +398,44 @@ The end result has been a Cougar defensive masterclass, allowing its opponents l
 [Ryan Minion](https://www.actionnetwork.com/picks/profile/VegasMinion)
 Last 30d: 286-266-5 (+27.4u)
 Follow
-![TTU](https://assets.actionnetwork.com/991168_tech.png)
-![MIA](https://static.sprtactn.co/teamlogos/ncaaf/100/mfl.png)
-Texas Tech @ Miami (FL) Picks
-Dec 19th
+![BOS](https://static.sprtactn.co/teamlogos/nba/100/bos.png)
+![ATL](https://static.sprtactn.co/teamlogos/nba/100/atl.png)
+Celtics @ Hawks Picks
+Today
 /
-7:30 PM on TNT/truTV/HBO Max
+7:00 PM on Amazon Prime Video
 •
-6.3k bets
-MIA -5.5
--130 (1.3u)
-![Caesars](https://assets.actionnetwork.com/463646_Caesars.png)
+24.9k bets
+K.Flemings Pts+Rebs+Ast
+-110 (1.1u)
+![bet365 IL](https://assets.actionnetwork.com/240081_Bet365ALT.png)
 Bet Now
 Copy Bet
-https://discord.gg/WRTDmtZJQ
-![IU](https://static.sprtactn.co/teamlogos/ncaaf/100/iu.png)
-![BYU](https://assets.actionnetwork.com/403115_byu.png)
-Indiana @ BYU Picks
-Dec 18th
-/
-8:00 PM on ESPN
-•
-5.3k bets
-BYU +112
-+112 (1u)
+https://discord.gg/wA7wc4GA3
+J.Johnson o30.5 Pts+Rebs
+-118 (1.18u)
 Copy Bet
-https://discord.gg/hqQVQy8f7
+https://discord.gg/wA7wc4GA3
+K.Flemings o7.5 Rebs+Ast
+-137 (3u)
+Copy Bet
+https://discord.gg/wA7wc4GA3
+![SAS](https://static.sprtactn.co/teamlogos/nba/100/sas.png)
+![MEM](https://static.sprtactn.co/teamlogos/nba/100/mem.png)
+Spurs @ Grizzlies Picks
+Today
+/
+9:30 PM on Amazon Prime Video
+•
+17.1k bets
+S.Castle o28.5 Pts+Rebs+Ast
+-110 (1.1u)
+Copy Bet
+https://discord.gg/wA7wc4GA3
+S.Castle o6.5 Ast
+-107 (1.07u)
+Copy Bet
+https://discord.gg/wA7wc4GA3
 See All
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/bama.png)
 ### Alabama Basketball
@@ -447,7 +459,7 @@ The Mingo brothers slowed down Oats’ elite up-tempo offense by shutting off th
 Alabama could be in for a long night against a Houston squad boasting arguably the best defense in all of college basketball.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/hou.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/bama.png)
-## Houston vs. Alabama Pick, Betting Analysis
+## Houston vs. Alabama Expert College Basketball Picks, Best Bet
 In a game that was priced close to a pick'em in the preseason, Houston and Alabama have been trending in completely opposite directions.
 While Alabama has won the last three head-to-head meetings, the Cougars are a fairly large favorite to leave Madison Square Garden with a victory.
 Oats’ offense relies on rapid five-out spacing, high screens in transition and downhill guard penetration from Allen and Holloway to collapse the paint and kick out to perimeter shooters.
@@ -477,7 +489,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN
 Houston vs Alabama is scheduled for 6:30 PM EST live from Madison Square Garden on Tuesday. The game will be broadcast on ESPN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://twitter.com/intent/tweet?text=Alabama%20vs%20Houston%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Tuesday%2C%20Dec.%208&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://twitter.com/intent/tweet?text=Alabama%20vs%20Houston%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Tuesday%2C%20Dec.%208&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
 About the Author
 Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
@@ -487,15 +499,15 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Houston vs Alabama Prediction
 Right Arrow
-Houston vs Alabama Odds
+Houston vs Alabama Odds, Spread, Total
 Right Arrow
-Houston vs Alabama College Basketball Preview
+Houston vs Alabama Betting Preview
 Right Arrow
 Houston Basketball
 Right Arrow
 Alabama Basketball
 Right Arrow
-Houston vs. Alabama Pick, Betting Analysis
+Houston vs. Alabama Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch Houston vs Alabama
 ### Top Stories
@@ -503,35 +515,35 @@ How To Watch Houston vs Alabama
 NCAAB
 [Jimmy V Classic Best Bets: Our Staff’s Picks for December 8](https://www.actionnetwork.com/ncaab/jimmy-v-classic-best-bets-picks-tuesday-december-8)
 Action Network Staff
-10 hours ago
+TODAY / 12:30 AM EST
 [![College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://images.actionnetwork.com/blog/2026/12/Greggg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 Action Network Staff
-4 hours ago
+9 hours ago
 [ PRO ![3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games \(12/8\)](https://images.actionnetwork.com/blog/2026/12/fri-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 NCAAB
 [3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games (12/8)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 Alex Kolodziej
-3 hours ago
-[![Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 Joshua Nunn
-4 hours ago
-[![Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+10 hours ago
+[![Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 Sean Paul
-3 hours ago
-[![Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+20 mins ago
+[![Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 Colby Marchio
-2 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c58f256f-84a0-4420-b05c-0e6f49cb5e1c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=601cdc21-943e-467f-a27a-41eb626dd3aa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c58f256f-84a0-4420-b05c-0e6f49cb5e1c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=601cdc21-943e-467f-a27a-41eb626dd3aa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5091cb80-edfd-4bd3-b311-83ba3fd0205d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=601cdc21-943e-467f-a27a-41eb626dd3aa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7624&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5091cb80-edfd-4bd3-b311-83ba3fd0205d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=601cdc21-943e-467f-a27a-41eb626dd3aa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7624&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2b9b93e3-caf0-477c-93af-313369270104&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=24c5b98b-40b5-45bf-9f75-b873bb26f58b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2b9b93e3-caf0-477c-93af-313369270104&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=24c5b98b-40b5-45bf-9f75-b873bb26f58b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c473d657-3689-4335-802e-af3676d82736&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=24c5b98b-40b5-45bf-9f75-b873bb26f58b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7649&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c473d657-3689-4335-802e-af3676d82736&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=24c5b98b-40b5-45bf-9f75-b873bb26f58b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7649&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -540,27 +552,27 @@ Colby Marchio
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8
+# Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/jnunn-150x150.jpg)
 [Joshua Nunn](https://www.actionnetwork.com/article/author/joshua-nunn)
 College Football Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 08, 2026, 07:01 AM EST
+Dec 08, 2026, 12:49 PM EST
 Updated:
-Dec 08, 2026, 07:01 AM EST
+Dec 08, 2026, 12:49 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: David Mirkovic (Illinois)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [Illinois](https://www.actionnetwork.com/ncaab/odds/illinois-fighting-illini) Fighting Illini take on the [Minnesota](https://www.actionnetwork.com/ncaab/odds/minnesota-golden-gophers) Golden Gophers in Minneapolis, MN. Tip-off is set for 7 p.m. ET on Peacock/NBCSN.
-Illinois is favored by 11.5 points on the spread with a moneyline of -670. The total is set at 155.5 points.
+Illinois is favored by 11.5 points on the spread with a moneyline of -670. The total is set at 161.5 points.
 Here’s my **Illinois vs. Minnesota prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 8, 2026.
 * * *
 ## Illinois vs Minnesota Prediction
 **Pick:[Illinois -11.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId\[0\]=ML3307371598&context=ss-qs-web) (Play to -12.5)**
 My**Illinois vs Minnesota best bet** is on the Golden Gophers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Illinois vs Minnesota Odds
+## Illinois vs Minnesota Odds, Spread, Total
 [![Illinois Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ill.png)](https://www.actionnetwork.com/ncaab/odds/illinois-fighting-illini)
 Tuesday, Dec 8
 7 p.m. ET
@@ -569,20 +581,20 @@ Peacock/NBCSN
 | Illinois Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -11.5 -102  |  155.5 -115o / -105u  | -670  |  
+|  -11.5 -102  |  161.5 -115o / -105u  | -670  |  
 | Minnesota Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +11.5 -120  |  155.5 -115o / -105u  | +490  |  
+|  +11.5 -120  |  161.5 -115o / -105u  | +480  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
   * **Illinois vs Minnesota spread:** Illinois -11.5 (-102), Minnesota +11.5 (-120)
-  * **Illinois vs Minnesota over/under:** 155.5 (-115o / -105u)
-  * **Illinois vs Minnesota moneyline:** Illinois -670, Minnesota +490
+  * **Illinois vs Minnesota over/under:** 161.5 (-115o / -105u)
+  * **Illinois vs Minnesota moneyline:** Illinois -670, Minnesota +480
 
 
 * * *
-## Illinois vs Minnesota College Basketball Preview
+## Illinois vs Minnesota Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ill.png)
 ### Illinois Basketball
 Illinois is off to one of the hottest offensive starts we have seen in college basketball in many years. The Illini are scoring 108 points per game with six players averaging double figures in scoring.
@@ -596,6 +608,20 @@ Despite participating in blowout wins, the defensive intensity has not been lost
 [Duck](https://www.actionnetwork.com/picks/profile/Joshua_Nunn)
 Last 30d: 135-103-1 (+20.3u)
 Follow
+![ILL](https://static.sprtactn.co/teamlogos/ncaab/100/ill.png)
+![MINN](https://static.sprtactn.co/teamlogos/ncaab/100/min.png)
+Illinois @ Minnesota Picks
+Today
+/
+7:00 PM on Peacock/NBCSN
+•
+8.7k bets
+ILL -11.5
+-102 (0.36u)
+![FanDuel NC](https://assets.actionnetwork.com/392973_FanDuel.png)
+Bet Now
+Copy Bet
+Action Network write up coming soon 
 ![TTU](https://assets.actionnetwork.com/991168_tech.png)
 ![MIA](https://static.sprtactn.co/teamlogos/ncaaf/100/mfl.png)
 Texas Tech @ Miami (FL) Picks
@@ -603,25 +629,12 @@ Dec 19th
 /
 7:30 PM on TNT/truTV/HBO Max
 •
-6.3k bets
+6.7k bets
 TTU +7
 -110 (1u)
 ![Caesars NC](https://assets.actionnetwork.com/463646_Caesars.png)
 Bet Now
 Copy Bet
-![IU](https://static.sprtactn.co/teamlogos/ncaaf/100/iu.png)
-![BYU](https://assets.actionnetwork.com/403115_byu.png)
-Indiana @ BYU Picks
-Dec 18th
-/
-8:00 PM on ESPN
-•
-5.3k bets
-BYU -121
--121 (0.61u)
-Copy Bet
-Snagged +3.5 for BYU at Fan on the BBOC Live bracket reveal show but wasn’t widely available so will come back for more on the ML smaller and use this for tracking. 
-More
 See All
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/min.png)
 ### Minnesota Basketball
@@ -635,7 +648,7 @@ Minnesota defends without fouling better than nearly everybody in the conference
 Minnesota could not keep Michigan State out of the painted area or off the free-throw line, and the task is only going to be harder in this game.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ill.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/min.png)
-## Illinois vs. Minnesota Pick, Betting Analysis
+## Illinois vs. Minnesota Expert College Basketball Picks, Best Bet
 This line opened with Illinois being listed as 10.5-point favorites with a total that was set at 155.5. Despite The Barn being a tough place for opponents to play, I like Illinois in this matchup, and I am willing to lay up to 12.5.
 The Illini are too strong offensively, and despite Minnesota’s best effort to slow the pace of the game significantly, this Illinois team is too strong at all five positions.
 Minnesota does not have an overly dominant post defense, and no player on the team has more than nine blocked shots this season. While the Gophers defend well without sending its opponents to the foul line, Illinois’ offensive success is not predicated by getting to the line.
@@ -657,7 +670,7 @@ Tipoff Time:
 TV/Streaming:
 Peacock/NBCSN
 Illinois vs Minnesota is scheduled for 7:00 PM EST live from The Barn by Blue Cross and Blue Shield of Minnesota on Tuesday. The game will be broadcast on Peacock/NBCSN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://twitter.com/intent/tweet?text=Illinois%20vs%20Minnesota%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Tuesday%2C%20Dec.%208&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://twitter.com/intent/tweet?text=Illinois%20vs%20Minnesota%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Tuesday%2C%20Dec.%208&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/jnunn-150x150.jpg)
 About the Author
 Joshua Nunn is a writer at Action Network who specializes in betting college football, and specifically games at the FCS level. He is a seasoned college football and college basketball bettor who previously worked in the financial services industry.
@@ -667,15 +680,15 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Illinois vs Minnesota Prediction
 Right Arrow
-Illinois vs Minnesota Odds
+Illinois vs Minnesota Odds, Spread, Total
 Right Arrow
-Illinois vs Minnesota College Basketball Preview
+Illinois vs Minnesota Betting Preview
 Right Arrow
 Illinois Basketball
 Right Arrow
 Minnesota Basketball
 Right Arrow
-Illinois vs. Minnesota Pick, Betting Analysis
+Illinois vs. Minnesota Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch Illinois vs Minnesota
 ### Top Stories
@@ -683,35 +696,35 @@ How To Watch Illinois vs Minnesota
 NCAAB
 [Jimmy V Classic Best Bets: Our Staff’s Picks for December 8](https://www.actionnetwork.com/ncaab/jimmy-v-classic-best-bets-picks-tuesday-december-8)
 Action Network Staff
-10 hours ago
+TODAY / 12:30 AM EST
 [![College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://images.actionnetwork.com/blog/2026/12/Greggg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 Action Network Staff
-4 hours ago
-[![Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 Ryan Minion
-4 hours ago
+10 hours ago
 [ PRO ![3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games \(12/8\)](https://images.actionnetwork.com/blog/2026/12/fri-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 NCAAB
 [3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games (12/8)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 Alex Kolodziej
-3 hours ago
-[![Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 Sean Paul
-3 hours ago
-[![Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+21 mins ago
+[![Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 Colby Marchio
-2 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=35f5fb3e-0126-406e-b6ef-52d56ca61646&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5f11bb4-8627-4264-b23f-3175ff50db5b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=35f5fb3e-0126-406e-b6ef-52d56ca61646&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5f11bb4-8627-4264-b23f-3175ff50db5b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1913cb0e-d2b4-482d-9a3c-68985daf9406&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5f11bb4-8627-4264-b23f-3175ff50db5b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7631&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1913cb0e-d2b4-482d-9a3c-68985daf9406&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5f11bb4-8627-4264-b23f-3175ff50db5b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7631&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=e13eedbb-c4af-4458-a532-8f82d2414589&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f07757d1-cac4-4194-9d3d-3d39ede6b246&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=e13eedbb-c4af-4458-a532-8f82d2414589&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f07757d1-cac4-4194-9d3d-3d39ede6b246&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=a5f5c901-32a4-4f87-9811-9dc0424c3346&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f07757d1-cac4-4194-9d3d-3d39ede6b246&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7653&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=a5f5c901-32a4-4f87-9811-9dc0424c3346&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f07757d1-cac4-4194-9d3d-3d39ede6b246&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7653&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -720,27 +733,27 @@ Colby Marchio
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8
+# Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 08, 2026, 08:06 AM EST
+Dec 08, 2026, 04:43 PM EST
 Updated:
-Dec 08, 2026, 08:06 AM EST
+Dec 08, 2026, 04:43 PM EST
 Credit:
 Nov 2, 2026; Lincoln, Nebraska, USA; Nebraska Cornhuskers forward Pryce Sandfort (21) runs onto the court before the game against the Le Moyne Dolphins at Pinnacle Bank Arena. Mandatory Credit: Dylan Widger-Imagn Images
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [Nebraska](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers) Cornhuskers take on the [Penn State](https://www.actionnetwork.com/ncaab/odds/penn-state-nittany-lions) Nittany Lions in University Park, PA. Tip-off is set for 8 p.m. ET on BTN.
-Nebraska is favored by 8.5 points on the spread with a moneyline of -335. The total is set at 152.5 points.
+Nebraska is favored by 7.5 points on the spread with a moneyline of -355. The total is set at 153.5 points.
 Here’s my **Nebraska vs. Penn State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 8, 2026.
 * * *
 ## Nebraska vs Penn State Prediction
 **Pick:[ Nebraska -8.5 (Play to -10)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3307371877&context=action-articles&sport=basketball)**
 My**Nebraska vs Penn State best bet** is on the Cornhuskers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Nebraska vs Penn State Odds
+## Nebraska vs Penn State Odds, Spread
 [![Nebraska Logo](https://static.sprtactn.co/teamlogos/ncaab/100/neb.png)](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers)
 Tuesday, Dec 8
 8 p.m. ET
@@ -749,16 +762,16 @@ BTN
 | Nebraska Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -8.5 -102  |  152.5 -110o / -110u  | -335  |  
+|  -7.5 -114  |  153.5 -108o / -112u  | -355  |  
 | Penn State Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +8.5 -120  |  152.5 -110o / -110u  | +275  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Nebraska vs Penn State spread:** Nebraska -8.5 (-102), Penn State +8.5 (-120)
-  * **Nebraska vs Penn State over/under:** 152.5 (-110o / -110u)
-  * **Nebraska vs Penn State moneyline:** Nebraska -335, Penn State +275
+|  +7.5 -106  |  153.5 -108o / -112u  | +280  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Nebraska vs Penn State spread:** Nebraska -7.5 (-114), Penn State +7.5 (-106)
+  * **Nebraska vs Penn State over/under:** 153.5 (-108o / -112u)
+  * **Nebraska vs Penn State moneyline:** Nebraska -355, Penn State +280
 
 
 * * *
@@ -803,7 +816,7 @@ Tipoff Time:
 TV/Streaming:
 BTN
 Nebraska vs Penn State is scheduled for 8:00 PM EST live from Bryce Jordan Center on Tuesday. The game will be broadcast on BTN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://twitter.com/intent/tweet?text=Nebraska%20vs%20Penn%20State%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Tuesday%2C%20Dec.%208&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://twitter.com/intent/tweet?text=Nebraska%20vs%20Penn%20State%20Predictions%2C%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Tuesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -813,7 +826,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Nebraska vs Penn State Prediction
 Right Arrow
-Nebraska vs Penn State Odds
+Nebraska vs Penn State Odds, Spread
 Right Arrow
 Nebraska vs Penn State College Basketball Preview
 Right Arrow
@@ -829,35 +842,35 @@ How To Watch Nebraska vs Penn State
 NCAAB
 [Jimmy V Classic Best Bets: Our Staff’s Picks for December 8](https://www.actionnetwork.com/ncaab/jimmy-v-classic-best-bets-picks-tuesday-december-8)
 Action Network Staff
-10 hours ago
+TODAY / 12:30 AM EST
 [![College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://images.actionnetwork.com/blog/2026/12/Greggg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 Action Network Staff
-4 hours ago
-[![Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 Ryan Minion
-4 hours ago
+10 hours ago
 [ PRO ![3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games \(12/8\)](https://images.actionnetwork.com/blog/2026/12/fri-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 NCAAB
 [3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games (12/8)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 Alex Kolodziej
-3 hours ago
-[![Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 Joshua Nunn
-4 hours ago
-[![Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+10 hours ago
+[![Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/bryson.jpg)](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 Colby Marchio
-2 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=71352327-030a-4b55-86ce-d17b9687835e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=961ba8b0-9f74-4b26-8d61-3c8010f49b04&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=71352327-030a-4b55-86ce-d17b9687835e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=961ba8b0-9f74-4b26-8d61-3c8010f49b04&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=43afb8b6-6680-4ced-9556-920aefcf8360&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=961ba8b0-9f74-4b26-8d61-3c8010f49b04&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=6715&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=43afb8b6-6680-4ced-9556-920aefcf8360&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=961ba8b0-9f74-4b26-8d61-3c8010f49b04&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=6715&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ed97e151-41f5-4e7a-9f19-8c604b66e1e8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6d8c450e-1452-4ec4-a1e4-8af74891c444&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ed97e151-41f5-4e7a-9f19-8c604b66e1e8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6d8c450e-1452-4ec4-a1e4-8af74891c444&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=756bc329-3435-429c-9f78-cd7916890a1a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6d8c450e-1452-4ec4-a1e4-8af74891c444&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7684&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=756bc329-3435-429c-9f78-cd7916890a1a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6d8c450e-1452-4ec4-a1e4-8af74891c444&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fnebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7684&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 
 
 
@@ -866,27 +879,27 @@ Colby Marchio
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Georgia vs Duke Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8
+# Georgia vs Duke Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 08, 2026, 09:06 AM EST
+Dec 08, 2026, 03:23 PM EST
 Updated:
-Dec 08, 2026, 09:06 AM EST
+Dec 08, 2026, 03:23 PM EST
 Credit:
 Dec 4, 2026; Durham, North Carolina, USA; Duke Blue Devils guard Bryson Howard (12) reacts after dunking against the Harvard Crimson during the second half at Cameron Indoor Stadium. Mandatory Credit: Zachary Taft-Imagn Images
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [Georgia](https://www.actionnetwork.com/ncaab/odds/georgia-bulldogs) Bulldogs take on the [Duke](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils) Blue Devils in New York, NY in the Jimmy V Classic. Tip-off is set for 9 p.m. ET on ESPN.
-Duke is favored by 12.5 points on the spread with a moneyline of -800. The total is set at 154.5 points.
+Duke is favored by 12.5 points on the spread with a moneyline of -820. The total is set at 154.5 points.
 Here’s my **Georgia vs. Duke prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 8, 2026.
 * * *
 ## Georgia vs Duke Prediction
 **Pick:**[**Duke -12.5 (Play to -13.5)**](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3307469682&context=action-articles&sport=basketball)
 My**Georgia vs Duke best bet** is on the Blue Devils to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Georgia vs Duke Odds
+## Georgia vs Duke Odds, Spread, Total
 [![Georgia Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uga.png)](https://www.actionnetwork.com/ncaab/odds/georgia-bulldogs)
 Tuesday, Dec 8
 9 p.m. ET
@@ -895,20 +908,20 @@ ESPN
 | Georgia Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +12.5 -115  |  154.5 -110o / -110u  | +570  |  
+|  +12.5 -115  |  154.5 -115o / -105u  | +570  |  
 | Duke Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -12.5 -105  |  154.5 -110o / -110u  | -800  |  
+|  -12.5 -105  |  154.5 -115o / -105u  | -820  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
   * **Georgia vs Duke spread:** Georgia +12.5 (-115), Duke -12.5 (-105)
-  * **Georgia vs Duke over/under:** 154.5 (-110o / -110u)
-  * **Georgia vs Duke moneyline:** Georgia +570, Duke -800
+  * **Georgia vs Duke over/under:** 154.5 (-115o / -105u)
+  * **Georgia vs Duke moneyline:** Georgia +570, Duke -820
 
 
 * * *
-## Georgia vs Duke College Basketball Preview
+## Georgia vs Duke Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uga.png)
 ### Georgia Basketball
 It is extremely wild how wrong I was about the Bulldogs this season, unless this stretch is just an early-season rough patch.
@@ -921,7 +934,7 @@ Since losing to [Illinois](https://www.actionnetwork.com/ncaab/odds/illinois-fig
 Now, with Georgia on deck and the Blue Devils entering as 12.5-point favorites, will Jon Scheyer's boys have enough juice to demolish yet another top-100 team?
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uga.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png)
-## Georgia vs. Duke Pick, Betting Analysis
+## Georgia vs. Duke Expert College Basketball Picks, Best Bet
 It is Duke or nothing here.
 White and the Bulldogs continue to play well below expectations. Last week, the Bulldogs nearly lost to Boston College, a matchup they had no business looking past, especially after back-to-back losses to [Cincinnati](https://www.actionnetwork.com/ncaab/odds/cincinnati-bearcats) and [UCF](https://www.actionnetwork.com/ncaab/odds/ucf-knights).
 This writer is a massive fan of Haslametrics. Its ratings and advanced metrics are fantastic tools, but the model claims Georgia has more momentum and is a much more consistent team than Duke. However, the Bulldogs continue to fall apart in the second half.
@@ -939,7 +952,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN
 Georgia vs Duke is scheduled for 9:00 PM EST live from Madison Square Garden on Tuesday. The game will be broadcast on ESPN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://twitter.com/intent/tweet?text=Georgia%20vs%20Duke%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Tuesday%2C%20Dec.%208&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://twitter.com/intent/tweet?text=Georgia%20vs%20Duke%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Tuesday%2C%20Dec.%208&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Colby Marchio • Betting Analyst
@@ -948,15 +961,15 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Georgia vs Duke Prediction
 Right Arrow
-Georgia vs Duke Odds
+Georgia vs Duke Odds, Spread, Total
 Right Arrow
-Georgia vs Duke College Basketball Preview
+Georgia vs Duke Betting Preview
 Right Arrow
 Georgia Basketball
 Right Arrow
 Duke Basketball
 Right Arrow
-Georgia vs. Duke Pick, Betting Analysis
+Georgia vs. Duke Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch Georgia vs Duke
 ### Top Stories
@@ -964,33 +977,33 @@ How To Watch Georgia vs Duke
 NCAAB
 [Jimmy V Classic Best Bets: Our Staff’s Picks for December 8](https://www.actionnetwork.com/ncaab/jimmy-v-classic-best-bets-picks-tuesday-december-8)
 Action Network Staff
-10 hours ago
+TODAY / 12:30 AM EST
 [![College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://images.actionnetwork.com/blog/2026/12/Greggg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Tuesday, December 8](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8)
 Action Network Staff
-4 hours ago
-[![Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/Alabama-vs-Houston-12_08_26.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Alabama vs Houston Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Alabama vs Houston Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-houston-cougars-prediction-pick-odds-college-basketball-tuesday-december-8)
 Ryan Minion
-4 hours ago
+10 hours ago
 [ PRO ![3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games \(12/8\)](https://images.actionnetwork.com/blog/2026/12/fri-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 NCAAB
 [3 College Basketball Picks, Parlay for Tuesday’s Most-Random Games (12/8)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-12-8)
 Alex Kolodziej
-3 hours ago
-[![Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+9 hours ago
+[![Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/David-m.png)](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Illinois vs Minnesota Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Illinois vs Minnesota Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/illinois-fighting-illini-vs-minnesota-golden-gophers-prediction-pick-odds-college-basketball-tuesday-december-8)
 Joshua Nunn
-4 hours ago
-[![Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+10 hours ago
+[![Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/pryce.jpg)](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 NCAAB
-[Nebraska vs Penn State Prediction, Pick, College Basketball Odds for Tuesday, Dec. 8](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
+[Nebraska vs Penn State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/nebraska-cornhuskers-vs-penn-state-nittany-lions-prediction-pick-odds-college-basketball-tuesday-december-8)
 Sean Paul
-3 hours ago
+21 mins ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c0c00fc2-a0d9-4a9c-84ca-47f41af9cc3c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f46cb23c-ba10-4f81-8ae6-592bc505b9c6&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c0c00fc2-a0d9-4a9c-84ca-47f41af9cc3c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f46cb23c-ba10-4f81-8ae6-592bc505b9c6&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=57d60d46-2f8c-4d44-bcbf-bb24428d9dde&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f46cb23c-ba10-4f81-8ae6-592bc505b9c6&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7678&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=57d60d46-2f8c-4d44-bcbf-bb24428d9dde&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f46cb23c-ba10-4f81-8ae6-592bc505b9c6&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7678&tw_iframe_status=0&tw_pid_src=2&tw_session_count=183&tw_session_id=1796745824587-490094631&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9f0d57a1-64c4-4150-a49c-f13476ae83da&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0951b933-1cad-4636-a3bf-016047fcf90d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9f0d57a1-64c4-4150-a49c-f13476ae83da&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0951b933-1cad-4636-a3bf-016047fcf90d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=2ff2402b-918f-40d0-9489-34c457ca77c1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0951b933-1cad-4636-a3bf-016047fcf90d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7694&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=2ff2402b-918f-40d0-9489-34c457ca77c1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0951b933-1cad-4636-a3bf-016047fcf90d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8&tw_engaged_ms=7694&tw_iframe_status=0&tw_pid_src=2&tw_session_count=185&tw_session_id=1796767263256-887620533&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.12)
 

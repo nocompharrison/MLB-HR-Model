@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261208 | fetched: 2026-12-08 11:18 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261208 | fetched: 2026-12-08 17:03 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -157,7 +157,7 @@ at 287 [Winthrop](https://barttorvik.com/team.php?team=Winthrop&year=2027) ESPN+
 at 274 [Northern Kentucky](https://barttorvik.com/team.php?team=Northern+Kentucky&year=2027) ESPN+  | [Northern Kentucky (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Defiance&t2l=Northern+Kentucky&)  | -8  | [](https://barttorvik.com/box.php?muid=DefianceNorthern+Kentucky12-8&year=2027)  |  
 |  07:00 PM  |  0 [Mission U.](https://barttorvik.com/team.php?team=Mission+U.&year=2027)   
 at 296 [Lindenwood](https://barttorvik.com/team.php?team=Lindenwood&year=2027)  | [Lindenwood (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Mission+U.&t2l=Lindenwood&)  | -9  | [](https://barttorvik.com/box.php?muid=Mission+U.Lindenwood12-8&year=2027)  |  
-|  06:31 PM  |  0 [SUNY Canton](https://barttorvik.com/team.php?team=SUNY+Canton&year=2027)   
+|  06:30 PM  |  0 [SUNY Canton](https://barttorvik.com/team.php?team=SUNY+Canton&year=2027)   
 at 209 [Stony Brook](https://barttorvik.com/team.php?team=Stony+Brook&year=2027) FloSports  | [Stony Brook (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=SUNY+Canton&t2l=Stony+Brook&)  | -9  | [](https://barttorvik.com/box.php?muid=SUNY+CantonStony+Brook12-8&year=2027)  |  
 |  07:00 PM  |  0 [JWU (Providence)](https://barttorvik.com/team.php?team=JWU+%28Providence%29&year=2027)   
 at 360 [Holy Cross](https://barttorvik.com/team.php?team=Holy+Cross&year=2027)  | [Holy Cross (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=JWU+%28Providence%29&t2l=Holy+Cross&)  | -14  | [](https://barttorvik.com/box.php?muid=JWU+%28Providence%29Holy+Cross12-8&year=2027)  |  
