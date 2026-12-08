@@ -1,0 +1,97 @@
+team,stat,claim,source
+ATL,points,Hawks sixth best adjusted defense; really good defensively (good defense),ActionNetwork
+ATL,points,"Excellent transition defense, do not let you run, force turnovers (good defense)",ActionNetwork
+ATL,points,Centers kill them - basically only centers hurt their defense,ActionNetwork
+ATL,points,Atlanta really bad at allowing shots at the rim,ActionNetwork
+ATL,threes,"14th in opponent 3-point rate (neutral), 5th in opponent 3-point percentage (good defense)",ActionNetwork
+ATL,threes,Atlanta does not allow a lot of above-the-break threes; good wing defense (good defense),ActionNetwork
+ATL,assists,"Allow the most assists in NBA to centers, over 5 per game, ~4 per 100 poss (+1.2 above league avg)",ActionNetwork
+ATL,points,"Allow 35.8 PRA per game to top opponent option, 4th highest in league (pace driven)",ActionNetwork
+BOS,points,Celtics second best transition defense in the league via Synergy (good defense),ActionNetwork
+BOS,points,Celtics do not give up anything in the paint (good defense),ActionNetwork
+BOS,threes,Celtics second in corner three-point rate allowed; give up one of highest amounts of corner threes,ActionNetwork
+BOS,threes,Boston good at closeouts / scheming opponent 3pt% (good defense),ActionNetwork
+BOS,points,Boston defense obviously fantastic; difficult matchup for Atlanta (good defense),Stokastic
+ATL,points,Atlanta great defense; difficult matchup for Boston (good defense),Stokastic
+SAS,threes,Spurs really good perimeter team defensively (good defense),SportsLine
+SAS,points,Wembanyama shuts down anything in the paint (good defense),SportsLine
+SAS,points,Memphis gets shots blocked league-most 6.7 per 100 poss; floaters vs Wemby (good defense),ActionNetwork
+BOS,points,(good defense) all four teams tonight top-7 in defensive rating; Boston 2nd,FantasyAlarm
+ATL,points,"(good defense) Atlanta 5th in defensive rating; switches everything, very good defensively",FantasyAlarm
+SAS,points,(good defense) Spurs 4th in defensive rating,FantasyAlarm
+MEM,points,(good defense) Memphis top-7 in defensive rating (all four teams tonight are),FantasyAlarm
+BOS,points,(good defense) Boston allows the fewest points in the paint in the NBA - problematic for interior scorers like Dyson Daniels,FantasyAlarm
+BOS,threes,"Boston slightly worse than league average allowing threes, ~13.3 per game (13th-14th); teams settle for threes because interior is shut off",FantasyAlarm
+ATL,points,attack Atlanta inside (Pritchard drives) - want to attack Atlanta inside,FantasyAlarm
+MEM,points,Memphis allows the 10th most points in the paint - good for Wembanyama/drivers,FantasyAlarm
+MEM,threes,"(good defense) Memphis allows 11.7 threes per game, tied for fewest in NBA - don't like floor spacers vs MEM",FantasyAlarm
+ATL,rebounds,Hawks got killed on the boards 62-45 in first meeting; Queta had 22 boards vs ATL,NBAGamblingPod
+BOS,points,(good defense) can see Boston shutting down Atlanta's offense; game projected as a rock fight/under,NBAGamblingPod
+ATL,points,(good defense) can see Atlanta defense shutting down Boston offense,NBAGamblingPod
+SAS,points,Spurs in general have not been that great against point guards,NBAGamblingPod
+SAS,points,(good defense) Spurs can hold Memphis to ~20 in 1Q; switch everything on perimeter; can't score inside vs Wemby,NBAGamblingPod
+MEM,points,(good defense) Grizzlies held Portland to ~89 with great defensive effort,NBAGamblingPod
+MEM,points,"Grizzlies have no rim protection (then noted Edey available, limited minutes)",NBAGamblingPod
+ATL,assists,"Hawks allow the most assists in the NBA to opposing centers (>5 per game, ~4 per 100 poss, 1.2 above league avg)",ActionNetwork
+ATL,threes,"(good defense) Hawks very good on wings, pressure perimeter and limit above-the-break threes",ActionNetwork
+BOS,threes,Celtics allow the second-highest corner three-point rate in the league,ActionNetwork
+BOS,points,(good defense) Celtics rank 2nd in transition defense and give up nothing in the paint,ActionNetwork
+BOS,points,(good defense) Boston has one of the best defenses in the NBA; allowing third-fewest points per 48 minutes (103.7),rotowire_dfs
+BOS,points,(good defense) Boston great at limiting centers; only seven double-doubles allowed to centers this year,rotowire_dfs
+BOS,rebounds,(good defense) Boston allowing 13th-fewest rebounds (43.0) overall,rotowire_dfs
+ATL,assists,Atlanta ranks 20th in opponent assists allowed; plays NBA fastest pace,rotowire_dfs
+ATL,points,(good defense) Hawks strong defensively,rotowire_dfs
+ATL,points,Atlanta allowing fifth-most points to pick-and-roll man and fifth-most FG made in restricted area; have struggled with bigs (Queta 22 reb/33 P+R in first meeting),WagerTalk
+ATL,rebounds,Atlanta has struggled with bigs; Queta had 22 rebounds vs them in first meeting,WagerTalk
+ATL,points,(good defense) Atlanta has held four of last seven opponents under 100 points,WagerTalk
+MEM,points,Memphis allows second-highest shot frequency within 10 feet (Wemby/paint),WagerTalk
+MEM,points,(good defense) Grizzlies play strong defense; SAS/MEM rank 4th and 7th in defensive rating,WagerTalk
+SAS,points,(good defense) Spurs/Grizzlies rank 4th and 7th in defensive rating; Memphis to struggle to score vs SA defense,WagerTalk
+BOS,threes,Boston will leave Okongwu (trail center) open for threes; he shot 7 threes vs BOS last meeting,CallingOurShot
+SAS,threes,Wemby does not go out to three-point line; shooting bigs vs him normally have good days (Gafford made 3),CallingOurShot
+MEM,threes,"Edey a liability; if guarding Castle, gives up wide open threes",CallingOurShot
+MEM,points,Grizzlies cannot match up against Wembanyama (could score 40),CallingOurShot
+SAS,points,Spurs defense not untouchable: gave up 122 to Dallas and 109 to Toronto,PickDawgz
+MEM,points,(good defense) Memphis held Portland to 88 points on the road,PickDawgz
+ATL,points,(good defense) Atlanta at home has been relying on their defense,PickDawgz
+ATL,points,Atlanta defense isn't that bad; struggles a little vs power forwards,KrisFDHelp
+BOS,points,Pretty good defense overall; plays slower (good defense),KrisFDHelp
+BOS,threes,Struggles a little vs shooting guard three-point ball,KrisFDHelp
+MEM,points,Memphis struggles vs centers and point guards,KrisFDHelp
+MEM,points,Memphis held 8 of last 9 opponents under 110 (good defense),WagerTalk
+MEM,points,"None of last 5 opponents hit 110, only one above 103 vs quality competition (good defense)",WagerTalk
+ATL,points,Losing Lu Dort a huge defensive loss vs Tatum; chat noted Hawks defensive numbers better with Dort off,WagerTalk
+ATL,points,Top-five defensive team; fifth in defensive rating (good defense),SportsLine
+BOS,points,Top-five defensive team (good defense); Celtics second-best defensive rating,SportsLine
+ATL,points,Atlanta allowed 112+ in just two of last nine games (good defense),SportsLine
+ATL,threes,"Hawks very good at defending the arc, 33.3% allowed (good defense)",SportsLine
+SAS,points,"Spurs second-half defense a weakness: DAL scored 74 2H pts, TOR and MIL 60 2H pts",SportsLine
+MEM,points,"Grizzlies seventh-best defensive rating (good defense) but cannot slow Spurs/Wemby, Harper, Castle",SportsLine
+BOS,points,Two great defensive teams (good defense),JayMoney
+ATL,points,Two great defensive teams; Dyson Daniels one of best defenders (good defense),JayMoney
+MEM,points,"Memphis will log-jam the gym, lower scoring game (good defense)",JayMoney
+ATL,points,Atlanta 14th in points allowed,FantasyAces
+ATL,points,Very good defensively vs point guards (good defense); ~17th vs shooting guards,FantasyAces
+BOS,points,Two very strong defensive teams (good defense),FantasyAces
+SAS,points,Elite defense of the Spurs (good defense),FantasyAces
+MEM,points,Seventh-best defensive rating 109.7 (good defense),FanDuel Research
+MEM,rebounds,Third in total rebounding percentage 52.2% (good defense),FanDuel Research
+MEM,points,Defensive rating ~20 pts/100 better with Zach Edey on court; essentially best defense in league when Edey plays (good defense),LockedOnNBA
+SAS,points,"Spurs starting five defensive rating 91.4 (offensive 122, +37 net) (good defense)",LockedOnNBA
+ATL,points,"Hawks perimeter defense strong, positions them well vs Boston; force turnovers, run in transition (good defense)",LockedOnNBA
+ATL,points,(good defense) Hawks number five in defense; fastest pace in NBA,FantasyAlarm
+ATL,points,Atlanta susceptible to points in the paint (likes centers vs ATL),FantasyAlarm
+BOS,points,(good defense) Boston second in defense and plays really slow,FantasyAlarm
+MEM,points,(good defense) Memphis is a good defensive team,FantasyAlarm
+SAS,points,(good defense) San Antonio is an elite defensive team,FantasyAlarm
+SAS,points,(good defense) Spurs defense absolutely impossible; gives up more pull-up than catch-and-shoot,LandYourBets
+SAS,assists,"(good defense) Spurs 10th limiting assists, ninth to guards overall",LandYourBets
+MEM,rebounds,Grizzlies good rebounding team overall but weaker vs forwards; most vulnerable on offensive boards,LandYourBets
+MEM,points,Grizzlies weakest defending shots inside 10 ft,LandYourBets
+BOS,points,(good defense) Celtics defensive rating second best; one of best defenses in league,LandYourBets
+ATL,points,(good defense) Hawks defensive rating fifth,LandYourBets
+ATL,threes,(good defense) Hawks very good three-point defense,LandYourBets
+BOS,rebounds,Celtics 21st limiting offensive rebounds; weaker vs position on boards (Ejiofor matchup),LandYourBets
+MEM,points,(good defense) Memphis defense really good last nine games; 8 of 9 held under 110; nobody hit 110 last five,WagerTalk
+ATL,points,Losing Lou Dort a huge defensive loss vs Tatum (chat counter: Hawks defense better with Dort off court),WagerTalk
+SAS,points,Spurs gave up 122 to the Mavs last game,WagerTalk
