@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-08 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-08 16:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,62 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Ty Jerome](https://images.fantasypros.com/images/players/nba/4513/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ty-jerome.php)
+G - MEM
+[» Rankings](https://www.fantasypros.com/nba/players/ty-jerome.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/ty-jerome.php)  
+[» More News](https://www.fantasypros.com/nba/news/ty-jerome.php)
+[Ty Jerome (hamstring) ruled out Tuesday ](https://www.fantasypros.com/nba/news/625173/ty-jerome-hamstring-ruled-out-tuesday.php)  
+
+Tue, Dec 8th 1:11pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Ty Jerome has been ruled out for Tuesday’s game against the Spurs. 
+**_Fantasy Impact:_** Jerome will be sidelined after being listed as questionable. Cam Spencer should see more run in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Dean Wade](https://images.fantasypros.com/images/players/nba/4651/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dean-wade.php)
+F - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/dean-wade.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/dean-wade.php)  
+[» More News](https://www.fantasypros.com/nba/news/dean-wade.php)
+[Dean Wade (illness) misses practice Monday ](https://www.fantasypros.com/nba/news/625172/dean-wade-illness-misses-practice-monday.php)  
+
+Tue, Dec 8th 1:09pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Dean Wade did not practice on Monday. (Source: [Dave Uram on Twitter](https://x.com/MrUram/status/2130004454846144848))
+**_Fantasy Impact:_** Wade went through individual workouts over the weekend. He is dealing with an illness. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
+[Jaylen Brown (hamstring) misses practice Monday ](https://www.fantasypros.com/nba/news/625171/jaylen-brown-hamstring-misses-practice-monday.php)  
+
+Tue, Dec 8th 1:08pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaylen Brown did not practice on Monday. (Source: [Dave Uram on Twitter](https://x.com/MrUram/status/2130004454846144848))
+**_Fantasy Impact:_** Brown went through individual workouts over the weekend. He is continuing to work his way back from a hamstring injury. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Stephen Curry](https://images.fantasypros.com/images/players/nba/2135/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephen-curry.php)
+G - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/stephen-curry.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/stephen-curry.php)  
+[» More News](https://www.fantasypros.com/nba/news/stephen-curry.php)
+[Stephen Curry drops 47 points in return](https://www.fantasypros.com/nba/news/625166/stephen-curry-drops-47-points-return.php)  
+
+Tue, Dec 8th 12:50pm EST  
+By [Luke Monaldo](https://www.fantasypros.com/news/correspondents/luke-monaldo.php)
+Stephen Curry scored 47 points (14-21 FG, 9-12 3PT, 10-11 FT) to go along with three assists and two rebounds in the Warriors 120-119 win over the Pelicans.
+**_Fantasy Impact:_** Curry was able to log 31 minutes in his return from a 9-game absence due to an oblique injury. He made the most of his return, and fantasy managers who invested early draft capital in the guard are happy to have one of their stars back. The nine three-pointers were a season high and he made double-digit free throws for the fifth time in 11 games. The Warriors are off until Thursday, so they won't have to work the aging guard too hard too quickly. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Klay Thompson](https://images.fantasypros.com/images/players/nba/2142/headshot/100x100.png)](https://www.fantasypros.com/nba/players/klay-thompson.php)
 G - MIA
 [» Rankings](https://www.fantasypros.com/nba/players/klay-thompson.php)  
@@ -189,20 +245,6 @@ Bam Adebayo scored 20 points (7-14 FG, 1-1 3PT, 5-5 FT) to go along with one reb
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Ty Jerome](https://images.fantasypros.com/images/players/nba/4513/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ty-jerome.php)
-G - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/ty-jerome.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/ty-jerome.php)  
-[» More News](https://www.fantasypros.com/nba/news/ty-jerome.php)
-[Ty Jerome (hamstring) listed questionable Tuesday ](https://www.fantasypros.com/nba/news/625028/ty-jerome-hamstring-listed-questionable-tuesday.php)  
-
-Mon, Dec 7th 6:58pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Ty Jerome is listed as questionable for Tuesday’s game against the Spurs. 
-**_Fantasy Impact:_** Jerome is on the injury report with a sore right hamstring. If he sits, Cam Spencer should be in line for more run. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
 [![Cedric Coward](https://images.fantasypros.com/images/players/nba/6346/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cedric-coward.php)
 G - MEM
 [» Rankings](https://www.fantasypros.com/nba/players/cedric-coward.php)  
@@ -245,48 +287,6 @@ Scotty Pippen Jr. is listed as questionable for Tuesday’s game against the Spu
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Tobias Harris](https://images.fantasypros.com/images/players/nba/2252/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tobias-harris.php)
-F - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/tobias-harris.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tobias-harris.php)  
-[» More News](https://www.fantasypros.com/nba/news/tobias-harris.php)
-[Tobias Harris (calf) ruled out Tuesday ](https://www.fantasypros.com/nba/news/625024/tobias-harris-calf-ruled-out-tuesday.php)  
-
-Mon, Dec 7th 6:53pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Tobias Harris has been ruled out for Tuesday’s game against the Grizzlies. 
-**_Fantasy Impact:_** Harris practiced on Thursday and Friday. He remains without a clear timetable to return. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Coby White](https://images.fantasypros.com/images/players/nba/4472/headshot/100x100.png)](https://www.fantasypros.com/nba/players/coby-white.php)
-G - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/coby-white.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/coby-white.php)  
-[» More News](https://www.fantasypros.com/nba/news/coby-white.php)
-[Coby White (back) available Monday ](https://www.fantasypros.com/nba/news/625023/coby-white-back-available-monday.php)  
-
-Mon, Dec 7th 6:49pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Coby White is available for Monday's game against the Raptors. 
-**_Fantasy Impact:_** White is good to go after being listed as questionable. He should remain in his usual role. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Stephen Curry](https://images.fantasypros.com/images/players/nba/2135/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephen-curry.php)
-G - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/stephen-curry.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/stephen-curry.php)  
-[» More News](https://www.fantasypros.com/nba/news/stephen-curry.php)
-[Stephen Curry (oblique) available Monday ](https://www.fantasypros.com/nba/news/625022/stephen-curry-oblique-available-monday.php)  
-
-Mon, Dec 7th 6:48pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Stephen Curry is available for Monday's game against the Pelicans. 
-**_Fantasy Impact:_** Curry will make his return for Golden State. De’Anthony Melton should return to his reserve role. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)[ FantasyDraft Portal ](https://page.fantasydraft.com/nba/?m=fantasypros_pxvhhybg&r=fantasypros&utm_source=fantasypros&utm_m)[ DraftKings Platform ](https://www.draftkings.com/gateway?s=459044022)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659f97969b999a989d9b6666uokewi0e0y6o62606g666e646k6g00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659f9f9b9a969e98979f6666uokewi0e0y6o6o6g6e606m64626o00)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
