@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-08 18:37 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-08 18:53 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-8m
+24m
 Link
 ![NBA Cup Picks for Today: Predictions and Best Bets \(Dec. 8\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe54dfe58f3c1d08783e18e63397727fb9310614a-5729x3223.jpg%3Frect%3D0%2C0%2C5645%2C2793%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -82,7 +82,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
-8m
+24m
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
@@ -184,7 +184,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
-8m
+24m
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
@@ -304,7 +304,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
-8m
+24m
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
@@ -406,7 +406,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
-9m
+24m
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
@@ -441,7 +441,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games (Dec. 8)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-9h
+10h
 Link
 ![NBA Props Today: Best NBA Player Prop Bets for Tuesday's Cup Games \(Dec. 8\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7365407ead1885eca34e751d639fa2ee9fc0ac04-7875x5250.jpg%3Frect%3D0%2C284%2C7703%2C3812%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -526,7 +526,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
-9m
+24m
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
@@ -625,7 +625,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
-9m
+24m
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
@@ -692,7 +692,7 @@ Atlanta will be without CJ McCollum and Lu Dort, so there is personnel risk here
 Derrick White - Points
 Derrick White Under
 U 12.5
--118
+-115
 Dec 9 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-atlanta-hawks-36406536)
 Odds/lines subject to change
 [Derrick White](https://sportsbook.fanduel.com/teams/nba/roster/derrick-white-2540/player-props) is averaging 12.7 points per game this season, so this number sits almost exactly on his scoring baseline, but his efficiency has been modest enough to make the under attractive. 
@@ -727,7 +727,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Cup Picks for Today: Predictions and Best Bets (Dec. 8)](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
-9m
+24m
 NBA Cup best bets and predictions for Tuesday's semifinal games. Expert picks for tonight.
 [](https://www.fanduel.com/research/nba-cup-picks-today-predictions-best-bets-dec-8)
 [NBA](https://www.fanduel.com/research/nba)
