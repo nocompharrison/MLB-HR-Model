@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-09 18:08 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-09 18:51 ET -->
 
 
 ---
@@ -61,7 +61,6 @@ Victor Wembanyama has scored 32 or more points in six of his last seven games, a
 ### **How many NBA games are on Tuesday, December 8?**
 Two NBA games are scheduled for Tuesday, December 8: Celtics vs. Hawks and Spurs vs. Grizzlies.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659c989c989e999e99986666uokewi0e0y6i646i646m666m666400)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -95,7 +94,6 @@ Looking for the best [NBA player props & bets](https://www.bettingpros.com/nba/p
 **[View 5-star bets and historical prop performance by players with our Prop Bet Analyzer>>](https://www.bettingpros.com/nba/props/)**
 **Subscribe:[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-daily-juice/id1521876707) | [Spotify](https://open.spotify.com/show/2xSYF3YfpL6fBztEUonM5g) | [Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy8yN2ZmNzM5Yy9wb2RjYXN0L3Jzcw==) | [RadioPublic](https://radiopublic.com/the-daily-juice-G4o4kO) | [Breaker](https://www.breaker.audio/the-daily-juice-3) | [Castbox](https://castbox.fm/channel/id3078456) | [Pocket Casts](https://pca.st/8zoemdjz)**
 _Pick and analysis by[Phil Wood](https://www.bettingpros.com/articles/author/philip-wood/)._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659c989c989e999e99986666uokewi0e0y6i646i646m666m666400)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -135,7 +133,6 @@ Looking for the best [NBA player props & bets](https://www.bettingpros.com/nba/p
 **[View 5-star bets and historical prop performance by players with our Prop Bet Analyzer>>](https://www.bettingpros.com/nba/props/)**
 **Subscribe:[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-daily-juice/id1521876707) | [Spotify](https://open.spotify.com/show/2xSYF3YfpL6fBztEUonM5g) | [Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy8yN2ZmNzM5Yy9wb2RjYXN0L3Jzcw==) | [RadioPublic](https://radiopublic.com/the-daily-juice-G4o4kO) | [Breaker](https://www.breaker.audio/the-daily-juice-3) | [Castbox](https://castbox.fm/channel/id3078456) | [Pocket Casts](https://pca.st/8zoemdjz)**
 _Picks and analysis by[Phil Wood](https://www.bettingpros.com/articles/author/philip-wood/)._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659c989c989e999e99986666uokewi0e0y6i646i646m666m666400)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -185,7 +182,6 @@ Even without Kawhi Leonard, the Raptors (8-13) are better than their record, as 
 Pascal Siakam is averaging 22.7 points this season and has scored 38 and 24 points in his last two games, against the Cavaliers on December 1 and the Hawks on December 2. The Heat rank first in pace and the Pacers rank fifth, and the game total is 237.5 points, so Siakam should have plenty of scoring chances.
 ### **How many NBA games are on Monday, December 7?**
 Four NBA games are scheduled for Monday, December 7, including Hornets vs. Raptors and Heat vs. Pacers.
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a659c989c989e999e99986666uokewi0e0y6i646i646m666m666400)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
