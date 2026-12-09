@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-09 18:04 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-09 18:33 ET -->
 
 
 ---
@@ -360,6 +360,18 @@ Let’s dive into a trio of player props that catch our eye for Tuesday’s NBA 
 
 ### **Neemias Queta (Celtics vs. Hawks) Over Points + Rebounds**
 
+[](https://www.lineups.com/)
+
+![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10189.png)Neemias Queta
+
+[![Image 38: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/underdog_sc)[O/U Points Scored (vs. SAN)](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/underdog_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/underdog_sc)
+
+[![Image 39: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/underdog_sc)[O/U Total Rebounds (vs. SAN)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/underdog_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/underdog_sc)
+
+[![Image 40: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/underdog_sc)[O/U Total Assists (vs. SAN)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/underdog_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/underdog_sc)
+
+[![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/neemias_queta/player_107161 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 The big names on the Celtics naturally steal most of the headlines, but Queta has been offering steady complementary production as a scorer and on the boards throughout the season. The big man is averaging a career-high 10.6 points per game, complementing them with 7.3 boards per contest. Queta comes into Tuesday’s NBA Cup clash producing at an even better clip, as he’s supplied 21.2 points + rebounds across 25.6 minutes per contest in the last nine games.
 
 One of the performances boosting those numbers significant was Queta’s 11-point, 22-rebound double-double against these same Hawks five games ago, an outing in which he saw a robust 33 minutes. Atlanta has been targetable with centers all season, surrendering the third-highest offensive efficiency rating to fives (35.7) and allowing 38.6 points + rebounds per game to the position. Then, the Hawks are also conceding the sixth-most points in the paint per home game (50.2), and Queta is scoring 72.6% of his points in that part of the floor.
@@ -367,6 +379,18 @@ One of the performances boosting those numbers significant was Queta’s 11-poin
 **Original Line Publish:** 14.5
 
 ### **Dylan Harper (Spurs vs. Grizzlies) Over Points + Rebounds + Assists**
+
+[](https://www.lineups.com/)
+
+![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10218.png)Dylan Harper
+
+[![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/underdog_sc)[O/U Points Scored (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/underdog_sc)[18.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/underdog_sc)
+
+[![Image 44: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/underdog_sc)[O/U Total Rebounds (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/underdog_sc)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/underdog_sc)
+
+[![Image 45: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/underdog_sc)[O/U Total Assists (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/underdog_sc)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/underdog_sc)
+
+[![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/dylan_harper/player_258777 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Harper has blossomed in his second season after an already impressive rookie campaign a year ago, and he checks into Tuesday’s showdown against the Grizzlies playing perhaps the best basketball of his nascent career. The 2025 second overall pick is averaging 24.7 points, 4.8 rebounds and 3.8 assists per contest and shot a blistering 58.7% from the field and 86.4% from the free-throw line over his last six games. Harper has put up 21.0 field-goal + free-throw attempts in the sample as well, affording him momentum in every sense.
 
@@ -402,27 +426,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 37: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 47: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 38: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--150x150.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 48: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--150x150.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 #### [](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)[Sharks-Kings NHL Picks, Predictions & Odds for Wednesday, December 9, 2026](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
-[![Image 39: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-150x150.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 49: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-150x150.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 #### [](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)[Red Wings-Devils NHL Picks, Predictions & Odds for Wednesday, December 9, 2026](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
-[![Image 40: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
+[![Image 50: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 
 [](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 #### [](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)[NHL Goal Picks Today: Jack Hughes, Jason Robertson & Tyler Toffoli Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 
-[![Image 41: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
+[![Image 51: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
 
 [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
 #### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)[NHL DFS Picks: Best Value Plays for Wednesday, December 9, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
@@ -433,7 +457,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 42: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 43: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 52: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 53: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -448,7 +472,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 44: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--390x230.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 54: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--390x230.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -458,7 +482,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 45: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-390x230.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 55: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-390x230.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -468,7 +492,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 46: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
+[![Image 56: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -478,7 +502,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 47: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
+[![Image 57: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -488,7 +512,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 09, 2026
 
-[![Image 48: roope hintz](https://www.lineups.com/wp-content/uploads/2026/12/roopehintz-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
+[![Image 58: roope hintz](https://www.lineups.com/wp-content/uploads/2026/12/roopehintz-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -498,7 +522,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 09, 2026
 
-[![Image 49: Bruce Branch](https://www.lineups.com/wp-content/uploads/2026/12/Bruce-Branch-390x230.jpg)](https://www.lineups.com/articles/utah-state-byu-picks-predictions-odds-college-basketball/)
+[![Image 59: Bruce Branch](https://www.lineups.com/wp-content/uploads/2026/12/Bruce-Branch-390x230.jpg)](https://www.lineups.com/articles/utah-state-byu-picks-predictions-odds-college-basketball/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1529,16 +1553,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
- Loading notifications... 
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)7 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1546,23 +1570,23 @@ Your command centre for offers
 
  Our best NBA player prop picks for today’s games with plays on Alperen Sengun, Jaxson Hayes and Karl-Anthony Towns. 
 
-![Image 24: Alperen Sengun](https://www.lineups.com/wp-content/uploads/2026/12/Alperen-Sengun-760x400.jpg)
+![Image 26: Alperen Sengun](https://www.lineups.com/wp-content/uploads/2026/12/Alperen-Sengun-760x400.jpg)
 
-![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+![Image 27: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
 3 mins read Published: Dec. 6, 2026 Updated: Dec. 6, 2026
 
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/&title=NBA%20Player%20Props%20Today:%20Alperen%20Sengun,%20Jaxson%20Hayes%20and%20Karl-Anthony%20Towns%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Alperen%20Sengun,%20Jaxson%20Hayes%20and%20Karl-Anthony%20Towns%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)
+[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/&title=NBA%20Player%20Props%20Today:%20Alperen%20Sengun,%20Jaxson%20Hayes%20and%20Karl-Anthony%20Towns%20Best%20Bets)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Alperen%20Sengun,%20Jaxson%20Hayes%20and%20Karl-Anthony%20Towns%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)
 
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 35: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Following an exciting two days of NBA Cup quartertfinal-round clashes, the Association is back to a normal all-day Sunday slate. We have some talented big men in particularly favorable spots, helping inform today’s suggestions.
 
-[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
+[![Image 36: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -1600,6 +1624,18 @@ Let’s dive into a trio of player props that catch our eye for Sunday’s actio
 
 ### **Alperen Sengun (Rockets vs. Suns) Over Points + Rebounds + Assists**
 
+[](https://www.lineups.com/)
+
+![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10200.png)Alperen Sengun
+
+[![Image 38: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680989/underdog_sc)[O/U Points Scored (@ LAC)](https://lineups.go.metabet.io/bet/nba_game_player_points/680989/underdog_sc)[20.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680989/underdog_sc)
+
+[![Image 39: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680989/underdog_sc)[O/U Total Rebounds (@ LAC)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680989/underdog_sc)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680989/underdog_sc)
+
+[![Image 40: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680989/underdog_sc)[O/U Total Assists (@ LAC)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680989/underdog_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680989/underdog_sc)
+
+[![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/alperen_sengun/player_147578 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 We’ll waste no time Sunday by capitalizing on the very favorable matchup for Sengun that he’ll draw in what is the opening game of the slate. The versatile big man is enjoying a career-best season as a scorer, averaging a career-high 22.1 points on 55.6% shooting, including 45.5% from behind the arc. The latter pair of figures also represent new high-water marks for Sengun, who’s also been at his best at home with 40.6 points + rebounds + assists on 58.0% shooting across 35.0 minutes per game.
 
 The opposing Suns just gave up a 23-point, 11-rebound, 11-assist triple-double to Sengun four games ago, and Phoenix comes in allowing the fourth-highest offensive efficiency rating to centers (34.9). The Suns are also conceding 58.3% shooting to the position, including 48.3% from three-point range, and no team has surrendered more rebounds per contest to centers than the 16.3 that Phoenix is allowing. Houston has a solid 115.5-point implied team total for Sunday’s contest as well, furthering Sengun’s case.
@@ -1615,6 +1651,18 @@ Hayes is coming off a 16-point, 10-rebound double-double over 25 minutes in a to
 **Original Line Publish:** 17.5
 
 ### **Karl-Anthony Towns (Knicks vs. Wizards) Over Points + Rebounds + Assists**
+
+[](https://www.lineups.com/)
+
+![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10212.png)Karl-Anthony Towns
+
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_sc)[O/U Points Scored (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_sc)
+
+[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/kalshi_sc)[O/U Total Rebounds (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/kalshi_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/kalshi_sc)
+
+[![Image 45: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)[O/U Total Assists (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)
+
+[![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/karl_anthony_towns/player_11748 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 KAT is off the injury report after missing Wednesday’s game against the Wizards due to an Achilles strain, and he should therefore be well-rested after last having taken the floor Tuesday. Towns still has his double-double streak going, having opened the season with 20 such performances. The big man comes into Sunday’s matchup with a head of steam, as he’s averaging 40.2 points + rebounds + assists across 34.1 minutes per contest in the last eight games.
 
@@ -1650,27 +1698,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Korda, Nelly](https://www.lineups.com/wp-content/uploads/2026/12/Korda-Nelly-150x150.jpg)](https://www.lineups.com/articles/2026-grant-thornton-invitational-golf-odds-preview-picks-everything-to-know-about-tiburon-golf-club/)
+[![Image 47: Korda, Nelly](https://www.lineups.com/wp-content/uploads/2026/12/Korda-Nelly-150x150.jpg)](https://www.lineups.com/articles/2026-grant-thornton-invitational-golf-odds-preview-picks-everything-to-know-about-tiburon-golf-club/)
 
 [](https://www.lineups.com/articles/2026-grant-thornton-invitational-golf-odds-preview-picks-everything-to-know-about-tiburon-golf-club/)
 #### [](https://www.lineups.com/articles/2026-grant-thornton-invitational-golf-odds-preview-picks-everything-to-know-about-tiburon-golf-club/)[2026 Grant Thornton Invitational Golf Odds Preview & Picks: Everything To Know About Tiburon Golf Club](https://www.lineups.com/articles/2026-grant-thornton-invitational-golf-odds-preview-picks-everything-to-know-about-tiburon-golf-club/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 48: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--150x150.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 49: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--150x150.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 #### [](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)[Sharks-Kings NHL Picks, Predictions & Odds for Wednesday, December 9, 2026](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
-[![Image 38: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-150x150.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 50: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-150x150.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 #### [](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)[Red Wings-Devils NHL Picks, Predictions & Odds for Wednesday, December 9, 2026](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
-[![Image 39: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
+[![Image 51: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 
 [](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 #### [](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)[NHL Goal Picks Today: Jack Hughes, Jason Robertson & Tyler Toffoli Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
@@ -1681,7 +1729,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 52: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 53: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -1696,7 +1744,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Korda, Nelly](https://www.lineups.com/wp-content/uploads/2026/12/Korda-Nelly-390x230.jpg)](https://www.lineups.com/articles/2026-grant-thornton-invitational-golf-odds-preview-picks-everything-to-know-about-tiburon-golf-club/)
+[![Image 54: Korda, Nelly](https://www.lineups.com/wp-content/uploads/2026/12/Korda-Nelly-390x230.jpg)](https://www.lineups.com/articles/2026-grant-thornton-invitational-golf-odds-preview-picks-everything-to-know-about-tiburon-golf-club/)
 
 [Golf Articles](https://www.lineups.com/golf-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1706,7 +1754,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [John Haslbauer](https://www.lineups.com/author/john-haslbauer/)December 09, 2026
 
-[![Image 43: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--390x230.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 55: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--390x230.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1716,7 +1764,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 44: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-390x230.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 56: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-390x230.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1726,7 +1774,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 45: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
+[![Image 57: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1736,7 +1784,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 46: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
+[![Image 58: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1746,7 +1794,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 09, 2026
 
-[![Image 47: roope hintz](https://www.lineups.com/wp-content/uploads/2026/12/roopehintz-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
+[![Image 59: roope hintz](https://www.lineups.com/wp-content/uploads/2026/12/roopehintz-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2135,16 +2183,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
- Loading notifications... 
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)7 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2152,23 +2200,23 @@ Your command centre for offers
 
  Check out the best NBA player prop picks today for games on Saturday, December 5 with Joe & Coward as best bets. 
 
-![Image 24: Cedric Coward](https://www.lineups.com/wp-content/uploads/2026/12/Cedric-Coward-760x400.jpg)
+![Image 26: Cedric Coward](https://www.lineups.com/wp-content/uploads/2026/12/Cedric-Coward-760x400.jpg)
 
-![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+![Image 27: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
 2 mins read Published: Dec. 5, 2026 Updated: Dec. 5, 2026
 
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/&title=NBA%20Player%20Props%20Today:%20Isaiah%20Joe%20and%20Cedric%20Coward%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Isaiah%20Joe%20and%20Cedric%20Coward%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)
+[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/&title=NBA%20Player%20Props%20Today:%20Isaiah%20Joe%20and%20Cedric%20Coward%20Best%20Bets)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Isaiah%20Joe%20and%20Cedric%20Coward%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)
 
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 35: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
 
 We’re set for another two-game NBA Cup Quarterfinals slate Saturday, with Celtics-Pistons and Grizzlies-Trail Blazers clashes on tap.
 
-[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
+[![Image 36: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -2205,6 +2253,14 @@ Let’s dive into a player prop apiece from each game that catch our eye for Sat
 
 ### **Isaiah Joe (Pistons vs. Celtics) Over Points + Assists**
 
+[](https://www.lineups.com/)
+
+![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10196.png)Isaiah Joe
+
+[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/105865/kalshi_sc)[To Win 6th Man of the Year](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/105865/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/105865/kalshi_sc)
+
+[![Image 39](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/isaiah_joe/player_105865 "Powered by MetaBet")[](https://www.metabet.io/odds)
+
 Cade Cunningham will sit out another game Saturday due to his lingering knee problems, meaning Joe should be in line for a third consecutive start. The veteran has already been gathering some momentum even prior to his current stint with the first unit, as he’s averaging 23.2 points + assists with 48.1% shooting, including 42.4% from behind the arc, over the last six contests overall.
 
 Joe is averaging 16.2 field-goal + free-throw attempts per game in that span as well, so the usage is certainly there. The matchup against the Celtics isn’t the most appealing on paper of course, but Joe doesn’t need to do much to get to 15 combined points + assists. Joe collected 10 points + assists against Boston in just 19 minutes off the bench Opening Night, and he’s averaging 19.1 points + assists across 27.3 minutes per home game.
@@ -2212,6 +2268,16 @@ Joe is averaging 16.2 field-goal + free-throw attempts per game in that span as 
 **Original Line Publish:** 14.5
 
 ### **Cedric Coward (Grizzlies vs. Trail Blazers) Over Points + Rebounds**
+
+[](https://www.lineups.com/)
+
+![Image 40](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10206.png)Cedric Coward
+
+[![Image 41: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/258753/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/258753/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/258753/kalshi_sc)
+
+[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/258753/kalshi_sc)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/258753/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/258753/kalshi_sc)
+
+[![Image 43](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/cedric_coward/player_258753 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Coward is putting together career-best numbers virtually across the board – his 15.9 points, 8.0 rebounds, 3.3 assists and 1.4 steals per contest, as well as his 40.2% success rate from three-point range, are all new high-water marks. Coward has been even better over the last 11 games – the last seven which Cameron Boozer has missed with an ankle injury – averaging 26.3 points + rebounds on 48.0% shooting while putting up 17.4 field-goal + free-throw attempts per contest in that span.
 
@@ -2247,27 +2313,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--150x150.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 44: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--150x150.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 #### [](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)[Sharks-Kings NHL Picks, Predictions & Odds for Wednesday, December 9, 2026](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
-[![Image 36: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-150x150.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 45: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-150x150.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 #### [](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)[Red Wings-Devils NHL Picks, Predictions & Odds for Wednesday, December 9, 2026](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
-[![Image 37: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
+[![Image 46: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 
 [](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 #### [](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)[NHL Goal Picks Today: Jack Hughes, Jason Robertson & Tyler Toffoli Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 
-[![Image 38: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
+[![Image 47: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
 
 [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
 #### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)[NHL DFS Picks: Best Value Plays for Wednesday, December 9, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
 
-[![Image 39: roope hintz](https://www.lineups.com/wp-content/uploads/2026/12/roopehintz-150x150.jpg)](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
+[![Image 48: roope hintz](https://www.lineups.com/wp-content/uploads/2026/12/roopehintz-150x150.jpg)](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
 
 [](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
 #### [](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)[NHL Player Props Today: Moritz Seider, Roope Hintz and Alex Laferriere Best Bets](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
@@ -2278,7 +2344,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 49: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 50: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -2293,7 +2359,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--390x230.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 51: Macklin Celebrini](https://www.lineups.com/wp-content/uploads/2026/12/Macklin-Celebrini--390x230.jpg)](https://www.lineups.com/articles/sharks-kings-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2303,7 +2369,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 43: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-390x230.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
+[![Image 52: Lucas Raymond](https://www.lineups.com/wp-content/uploads/2026/12/Lucas-Raymond-390x230.jpg)](https://www.lineups.com/articles/red-wings-devils-nhl-picks-predictions-odds-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2313,7 +2379,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 44: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
+[![Image 53: Jason Robertson](https://www.lineups.com/wp-content/uploads/2026/12/Jason-Robertson-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-jack-hughes-jason-robertson-tyler-toffoli-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2323,7 +2389,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
-[![Image 45: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
+[![Image 54: Connor Hellebuyck](https://www.lineups.com/wp-content/uploads/2026/12/Connor-Hellebuyck-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-wednesday-december-9-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2333,7 +2399,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 09, 2026
 
-[![Image 46: roope hintz](https://www.lineups.com/wp-content/uploads/2026/12/roopehintz-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
+[![Image 55: roope hintz](https://www.lineups.com/wp-content/uploads/2026/12/roopehintz-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-moritz-seider-roope-hintz-and-alex-laferriere-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2343,7 +2409,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 09, 2026
 
-[![Image 47: Bruce Branch](https://www.lineups.com/wp-content/uploads/2026/12/Bruce-Branch-390x230.jpg)](https://www.lineups.com/articles/utah-state-byu-picks-predictions-odds-college-basketball/)
+[![Image 56: Bruce Branch](https://www.lineups.com/wp-content/uploads/2026/12/Bruce-Branch-390x230.jpg)](https://www.lineups.com/articles/utah-state-byu-picks-predictions-odds-college-basketball/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
