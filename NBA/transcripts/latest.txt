@@ -1,12 +1,13 @@
-# NBA transcripts | 2026-12-09 | updated 2026-12-09 16:06 ET
+# NBA transcripts | 2026-12-09 | updated 2026-12-09 18:06 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 3 files in NBA/transcripts/2026-12-09:
+# 4 files in NBA/transcripts/2026-12-09:
 NBA/transcripts/2026-12-09/2bzsq2eQFdE_SportsLine_Champions_League_Bets_NHL_Picks_College_Basketball_Early_Edge.txt
+NBA/transcripts/2026-12-09/8ToVwqtBf1M_CallingOurShot_Minnesota_Vikings_vs_New_England_Patriots_Best_Picks_Predictions.txt
 NBA/transcripts/2026-12-09/Mv84DgTTfkk_LockedOnNBA_REACTION_Boston_Celtics_Star_Jayson_Tatum_DOMINATES_Wemby_TAKES_OVER_F.txt
 NBA/transcripts/2026-12-09/YhunYcU_yOw_LockedOnNBA_Boston_Celtics_Momentum_BUILDS_Wembanyama_s_Spurs_Await_in_NBA_Cup_FIN.txt
 
 # this run:
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+UPCOMING ActionNetwork zb2riQzro-s Top NBA Picks, Player Props & Best Bets for Thursday 12/10!   (not aired yet - scheduled for 12/09/26 11:00PM)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
@@ -20,13 +21,14 @@ NONE    channel DFSArmy: nothing new in the date window (or everything already s
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-09/YhunYcU_yOw_LockedOnNBA_Boston_Celtics_Momentum_BUILDS_Wembanyama_s_Spurs_Await_in_NBA_Cup_FIN.txt  (6,390 words)
+NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod 65XTrMI1Kf4 NBA Thursday Picks - 12/10/26 | NBA Bets, Player Props and P  (not aired yet - scheduled for 12/09/26 5:00PM)
-NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NOCAPS  NBAGamblingPod 65XTrMI1Kf4 NBA Thursday Picks - 12/10/26 | NBA Bets, Player Props and P  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBA/transcripts/2026-12-09/8ToVwqtBf1M_CallingOurShot_Minnesota_Vikings_vs_New_England_Patriots_Best_Picks_Predictions.txt  (2,407 words)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine xKi2xJEX4z0 Thursday Night Football Picks + NBA Bets | Early Edge  (not aired yet - scheduled for 12/10/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
@@ -34,5 +36,3 @@ NONE    channel FantasyAlarm: nothing new in the date window (or everything alre
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-09/2bzsq2eQFdE_SportsLine_Champions_League_Bets_NHL_Picks_College_Basketball_Early_Edge.txt  (5,964 words, via Groq)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
