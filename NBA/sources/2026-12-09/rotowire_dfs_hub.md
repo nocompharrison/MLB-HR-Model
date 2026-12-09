@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-09 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-09 18:04 ET -->
 
 # NBA DFS Picks Today
 December 8, 2026
@@ -20,37 +20,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Wednesday, December 9 - Latest RotoWire player news for tonight's games
 All newsTop stories
 All NBA news
-PHX
-**[Dejounte Murray](https://www.rotowire.com/basketball/player/dejounte-murray-3856)** _G_ _Top_ 3:29 PM ET
-#### Will make team debut Thursday
-Murray (reconditioning) will make his Suns debut in Thursday's game against Oklahoma City, John Gambadoro of Arizona Sports 98.7 FM reports.
+POR
+**[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)** _G_ OUT _Top_ 5:59 PM ET
+#### Ruled out for Thursday
+Holiday (shoulder) is out for Thursday's game in Dallas.
 Analysis
-Murray missed Phoenix's last game while ramping up, but this update confirms the star guard is set to make his first appearance for the Suns. His return should most noticeably cut into the minutes available to Collin Gillespie, who's coming off back-to-back starts. Murray has been inactive for just about one month, so it remains to be seen if he's ready to handle a full workload.
-CHI
-**[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)** _G_ P _Top_ 2:35 PM ET
-#### Expected to play Thursday
-Giddey (hamstring) is probable for Thursday's game against Orlando.
+This will be Holiday's second straight game on the sidelines, and it's not a great sign that he's getting ruled out a full day in advance of tipoff. His minutes will likely be divvied up between Scoot Henderson and Sidy Cissoko. For now, Holiday should be considered questionable for Saturday's meeting with the Hawks.
+POR
+**[Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304)** _G_ OUT _Top_ 5:58 PM ET
+#### Another absence coming
+Lillard (calf) is out for Thursday's game against Dallas.
 Analysis
-Following a one-game absence with hamstring tightness, the star guard appears primed to rejoin the lineup Thursday. Giddey's anticipated return means fewer minutes and playmaking duties should fall into Tre Jones' hands.
-CHI
-**[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)** _G_ _Top_ 2:33 PM ET
-#### Removed from injury report
-Powell (hamstring) is off the injury report for Thursday's game against Orlando.
+The Trail Blazers appear to be playing the long game with the 36-year-old point guard, who's missing a sixth consecutive game after sitting out all of last season due to Achilles recovery. Portland's offense should run through Ja Morant on Thursday, while Scoot Henderson and Sidy Cissoko are worthy of streaming consideration in most fantasy settings.
+DET
+**[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)** _C_ OUT _Top_ 5:35 PM ET
+#### Not ready to return
+Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.
 Analysis
-After practicing fully Wednesday, Powell is ready to wrap up an extended absence with a hamstring strain. His return spells bad news for the recent rise in streaming appeal for Buddy Hield, who had started seven consecutive games for the Bulls in Powell's stead.
-MIN
-**[Isaiah Evans](https://www.rotowire.com/basketball/player/isaiah-evans-6987)** _G_ 2:17 PM ET
-#### Summoned from G League
-Evans was recalled from the G League's Iowa Wolves on Wednesday and will be available for Thursday's game against Sacramento.
-Analysis
-Minnesota is bringing Evans back from Iowa just two days after assigning him, so he'll be eligible to rejoin the NBA roster immediately. Evans has played a limited role for the Timberwolves this season, so the move is more notable for his availability as backcourt depth than for a likely rotation change.
+As of Dec. 2, the star big man was expected to stay sidelined for at least one more week due to a left ankle sprain suffered during rehab for a right hamstring strain. Until the Pistons offer up another update on Duren's rehab, he can be deemed week-to-week. Meanwhile, Detroit should continue to lean more heavily upon John Collins for the center minutes.
 TOR
-**[Kawhi Leonard](https://www.rotowire.com/basketball/player/kawhi-leonard-3195)** _F_ OUT _Top_ 2:14 PM ET
-#### Practicing in G League
-Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.
+**[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)** _F_ Q _Top_ 5:32 PM ET
+#### Questionable for Thursday
+Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.
 Analysis
-Leonard is already expected to return in the coming weeks, and this assignment appears to be another step in his ramp-up process. The star forward has been progressing from left knee swelling and getting extra work with the Raptors 905 suggests he is entering the final stages of his rehab.
-Show 5 more (49 remaining)
+Barrett has been out since Nov. 18 with a hamstring injury, but he was a full participant at Wednesday's practice, so there's a chance he'll be able to get back out there Thursday evening. His return would likely result in Allen Graves heading back to the second unit and Ja'Kobe Walter's usage would dip.
+DAL
+**[Caleb Martin](https://www.rotowire.com/basketball/player/caleb-martin-4931)** _F_ _Top_ 5:30 PM ET
+#### Available vs. Portland
+Martin (ankle/thumb) is available for Thursday's game against the Trail Blazers.
+Analysis
+Martin missed the previous three games due to ankle and thumb injuries, but he'll be active and ready to roll versus Portland. Zaccharie Risacher will likely see his minutes take a hit with Martin expected to return.
+Show 5 more (74 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
