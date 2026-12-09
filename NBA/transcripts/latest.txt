@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-09 | updated 2026-12-09 18:34 ET
+# NBA transcripts | 2026-12-09 | updated 2026-12-09 18:49 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 4 files in NBA/transcripts/2026-12-09:
 NBA/transcripts/2026-12-09/2bzsq2eQFdE_SportsLine_Champions_League_Bets_NHL_Picks_College_Basketball_Early_Edge.txt
@@ -15,13 +15,12 @@ NONE    channel WagerTalk: nothing new in the date window (or everything already
 UPCOMING RotoGrinders eNVNQO8OQsE NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/14/2  (not aired yet - scheduled for 12/14/26 5:40PM)
 UPCOMING RotoGrinders MhI9M2ycVKk NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/12/2  (not aired yet - scheduled for 12/12/26 5:45PM)
 UPCOMING RotoGrinders Ic9cjTYqkgw NBA DFS Picks & Strategy for #DraftKings & #FanDuel (NBA Cup  (not aired yet - scheduled for 12/11/26 6:15PM)
-UPCOMING RotoGrinders EQsQ97NLWe0 NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/10/2  (not aired yet - scheduled for 12/10/26 5:40PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
+NOCAPS  LockedOnNBA bvzuyFMzpW4 STUNNING: NBA Surprises & Disappointments SHAKE UP NBA: Pist  (no captions; Groq: still live - audio not final yet)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NOCAPS  NBAGamblingPod 65XTrMI1Kf4 NBA Thursday Picks - 12/10/26 | NBA Bets, Player Props and P  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
