@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-09 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-09 16:04 ET -->
 
 # NBA DFS Picks Today
 December 8, 2026
@@ -20,37 +20,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Wednesday, December 9 - Latest RotoWire player news for tonight's games
 All newsTop stories
 All NBA news
-ATL
-**[Aaron Wiggins](https://www.rotowire.com/basketball/player/aaron-wiggins-5412)** _F_ 10:51 AM ET
-#### Drains four triples on high shot volume
-Wiggins accumulated 16 points (6-18 FG, 4-12 3Pt), two assists and one steal over 34 minutes during Tuesday's 111-97 loss to the Celtics.
+PHX
+**[Dejounte Murray](https://www.rotowire.com/basketball/player/dejounte-murray-3856)** _G_ _Top_ 3:29 PM ET
+#### Will make team debut Thursday
+Murray (reconditioning) will make his Suns debut in Thursday's game against Oklahoma City, John Gambadoro of Arizona Sports 98.7 FM reports.
 Analysis
-Wiggins led Atlanta in field-goal attempts and has logged progressively more playing time in each of his four December appearances. The 27-year-old forward has scored in double figures in each of those contests, and he could continue seeing increased playing time for as long as Luguentz Dort (shoulder) is sidelined.
-ATL
-**[Jalen Johnson](https://www.rotowire.com/basketball/player/jalen-johnson-5329)** _F_ 10:49 AM ET
-#### Struggles with efficiency in defeat
-Johnson chipped in 14 points (5-14 FG, 1-5 3Pt, 3-3 FT), seven rebounds and four assists across 37 minutes during Tuesday's 111-97 loss to the Celtics.
+Murray missed Phoenix's last game while ramping up, but this update confirms the star guard is set to make his first appearance for the Suns. His return should most noticeably cut into the minutes available to Collin Gillespie, who's coming off back-to-back starts. Murray has been inactive for just about one month, so it remains to be seen if he's ready to handle a full workload.
+CHI
+**[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)** _G_ P _Top_ 2:35 PM ET
+#### Expected to play Thursday
+Giddey (hamstring) is probable for Thursday's game against Orlando.
 Analysis
-Johnson had scored at least 23 points in each of his previous three appearances before struggling against Boston. The forward also committed a team-high five turnovers and has yet to record a steal or block in December.
-ATL
-**[Dyson Daniels](https://www.rotowire.com/basketball/player/dyson-daniels-5385)** _G_ 10:45 AM ET
-#### Posts second straight double-double
-Daniels amassed 11 points (4-10 FG, 0-2 3Pt, 3-3 FT), 10 rebounds, four assists and two steals in 36 minutes during Tuesday's 111-97 loss to the Celtics.
+Following a one-game absence with hamstring tightness, the star guard appears primed to rejoin the lineup Thursday. Giddey's anticipated return means fewer minutes and playmaking duties should fall into Tre Jones' hands.
+CHI
+**[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)** _G_ _Top_ 2:33 PM ET
+#### Removed from injury report
+Powell (hamstring) is off the injury report for Thursday's game against Orlando.
 Analysis
-Daniels accounted for half of Atlanta's four steals and grabbed three offensive rebounds. Despite averaging just 9.8 points per game this season, his contributions as a rebounder, facilitator and defender continue to drive his fantasy value.
-ATL
-**[Corey Kispert](https://www.rotowire.com/basketball/player/corey-kispert-5387)** _F_ 10:41 AM ET
-#### Flirts with double-double off bench
-Kispert recorded 11 points (4-8 FG, 1-4 3Pt, 2-2 FT) and eight rebounds in 24 minutes during Tuesday's 111-97 loss to the Celtics.
+After practicing fully Wednesday, Powell is ready to wrap up an extended absence with a hamstring strain. His return spells bad news for the recent rise in streaming appeal for Buddy Hield, who had started seven consecutive games for the Bulls in Powell's stead.
+MIN
+**[Isaiah Evans](https://www.rotowire.com/basketball/player/isaiah-evans-6987)** _G_ 2:17 PM ET
+#### Summoned from G League
+Evans was recalled from the G League's Iowa Wolves on Wednesday and will be available for Thursday's game against Sacramento.
 Analysis
-Kispert logged a season high in minutes and committed five personal fouls without recording a turnover. Typically valued for his perimeter shooting, the veteran forward has grabbed at least six rebounds in three of his last five appearances.
-POR
-**[Branden Carlson](https://www.rotowire.com/basketball/player/branden-carlson-6326)** _C_ 10:40 AM ET
-#### Recalled by Portland
-Portland recalled Carlson from the G League's Rip City Remix on Wednesday.
+Minnesota is bringing Evans back from Iowa just two days after assigning him, so he'll be eligible to rejoin the NBA roster immediately. Evans has played a limited role for the Timberwolves this season, so the move is more notable for his availability as backcourt depth than for a likely rotation change.
+TOR
+**[Kawhi Leonard](https://www.rotowire.com/basketball/player/kawhi-leonard-3195)** _F_ OUT _Top_ 2:14 PM ET
+#### Practicing in G League
+Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.
 Analysis
-Carlson has served as a rotational asset for the Trail Blazers of late and is averaging 2.0 points, 2.1 rebounds and 0.3 assists over 8.1 minutes per contest in 2026-27. Although his playing time has decreased, his recent 24-point, 11-rebound performance in the G League could provide a confidence boost heading into upcoming games at the NBA level. He'll be available as a backup center behind Donovan Clingan and Robert Williams.
-Show 5 more (7 remaining)
+Leonard is already expected to return in the coming weeks, and this assignment appears to be another step in his ramp-up process. The star forward has been progressing from left knee swelling and getting extra work with the Raptors 905 suggests he is entering the final stages of his rehab.
+Show 5 more (49 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.

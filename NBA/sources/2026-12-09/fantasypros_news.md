@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-09 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-09 16:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,174 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Dean Wade](https://images.fantasypros.com/images/players/nba/4651/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dean-wade.php)
+F - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/dean-wade.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/dean-wade.php)  
+[» More News](https://www.fantasypros.com/nba/news/dean-wade.php)
+[Dean Wade (illness) not practicing Wednesday ](https://www.fantasypros.com/nba/news/625334/dean-wade-illness-not-practicing-wednesday.php)  
+
+Wed, Dec 9th 3:20pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Dean Wade did not practice on Wednesday. 
+**_Fantasy Impact:_** Wade has missed practice all week due to an illness. He appears to be on track to missing Thursday's game against the Pistons. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
+[Jaylen Brown (hamstring) logs full practice Wednesday ](https://www.fantasypros.com/nba/news/625333/jaylen-brown-hamstring-logs-full-practice-wednesday.php)  
+
+Wed, Dec 9th 3:19pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaylen Brown was a full participant in practice on Wednesday. 
+**_Fantasy Impact:_** Brown is on track to return from a five-game absence on Thursday against the Pistons. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jordan Clarkson](https://images.fantasypros.com/images/players/nba/2837/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-clarkson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jordan-clarkson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jordan-clarkson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jordan-clarkson.php)
+[Jordan Clarkson (foot) misses practice Wednesday ](https://www.fantasypros.com/nba/news/625332/jordan-clarkson-foot-misses-practice-wednesday.php)  
+
+Wed, Dec 9th 3:18pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jordan Clarkson did not practice on Wednesday. 
+**_Fantasy Impact:_** Clarkson remains off the fantasy radar when he is healthy. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![OG Anunoby](https://images.fantasypros.com/images/players/nba/3325/headshot/100x100.png)](https://www.fantasypros.com/nba/players/og-anunoby.php)
+F - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/og-anunoby.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/og-anunoby.php)  
+[» More News](https://www.fantasypros.com/nba/news/og-anunoby.php)
+[OG Anunoby (hamstring) logs full practice Wednesday ](https://www.fantasypros.com/nba/news/625331/og-anunoby-hamstring-logs-full-practice-wednesday.php)  
+
+Wed, Dec 9th 3:18pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+OG Anunoby was a full participant in practice on Wednesday. 
+**_Fantasy Impact:_** Anunoby is on track to be good to go for Thursday’s game against the Hornets. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![RJ Barrett](https://images.fantasypros.com/images/players/nba/4470/headshot/100x100.png)](https://www.fantasypros.com/nba/players/rj-barrett.php)
+F - TOR
+[» Rankings](https://www.fantasypros.com/nba/players/rj-barrett.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/rj-barrett.php)  
+[» More News](https://www.fantasypros.com/nba/news/rj-barrett.php)
+[RJ Barrett logs full practice Wednesday ](https://www.fantasypros.com/nba/news/625330/rj-barrett-logs-full-practice-wednesday.php)  
+
+Wed, Dec 9th 3:16pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+RJ Barrett was a full participant in practice on Wednesday. 
+**_Fantasy Impact:_** Barrett has been sidelined since November 17. He has a chance to return for Thursday’s game against the Bucks. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
+F - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
+[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
+[Giannis Antetokounmpo (toe) listed questionable Thursday ](https://www.fantasypros.com/nba/news/625329/giannis-antetokounmpo-toe-listed-questionable-thursday.php)  
+
+Wed, Dec 9th 3:15pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Giannis Antetokounmpo is listed as questionable for Thursday’s game against the Cavaliers. 
+**_Fantasy Impact:_** Antetokounmpo practiced on the side on Wednesday. He will need to be monitored closer to tip-off on Thursday. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Klay Thompson](https://images.fantasypros.com/images/players/nba/2142/headshot/100x100.png)](https://www.fantasypros.com/nba/players/klay-thompson.php)
+G - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/klay-thompson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/klay-thompson.php)  
+[» More News](https://www.fantasypros.com/nba/news/klay-thompson.php)
+[Klay Thompson (ankle) listed questionable Thursday ](https://www.fantasypros.com/nba/news/625328/klay-thompson-ankle-listed-questionable-thursday.php)  
+
+Wed, Dec 9th 3:15pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Klay Thompson is listed as questionable for Thursday’s game against the Cavaliers. 
+**_Fantasy Impact:_** Thompson practiced on the side on Wednesday. He will need to be monitored closer to tip-off on Thursday. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Josh Giddey](https://images.fantasypros.com/images/players/nba/5360/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-giddey.php)
+G - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/josh-giddey.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/josh-giddey.php)  
+[» More News](https://www.fantasypros.com/nba/news/josh-giddey.php)
+[Josh Giddey (hamstring) listed probable Thursday ](https://www.fantasypros.com/nba/news/625327/josh-giddey-hamstring-listed-probable-thursday.php)  
+
+Wed, Dec 9th 3:13pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Josh Giddey is listed as probable for Thursday’s game against the Magic. 
+**_Fantasy Impact:_** Giddey is on track to be good to go in his usual role for the Bulls. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Norman Powell](https://images.fantasypros.com/images/players/nba/3073/headshot/100x100.png)](https://www.fantasypros.com/nba/players/norman-powell.php)
+G - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/norman-powell.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/norman-powell.php)  
+[» More News](https://www.fantasypros.com/nba/news/norman-powell.php)
+[Norman Powell (hamstring) off injury report Thursday ](https://www.fantasypros.com/nba/news/625326/norman-powell-hamstring-off-injury-report-thursday.php)  
+
+Wed, Dec 9th 3:12pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Norman Powell is off the injury report for Thursday’s game against the Magic. 
+**_Fantasy Impact:_** Powell will be good to go in his usual role for the Bulls. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
+G - LAL
+[» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/luka-doncic.php)  
+[» More News](https://www.fantasypros.com/nba/news/luka-doncic.php)
+[Luka Doncic (calf) misses practice Wednesday ](https://www.fantasypros.com/nba/news/625325/luka-doncic-calf-misses-practice-wednesday.php)  
+
+Wed, Dec 9th 3:11pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Luka Doncic did not practice on Wednesday. 
+**_Fantasy Impact:_** Doncic did not practice for the second day in a row. He will need to be monitored on the injury report. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Cedric Coward](https://images.fantasypros.com/images/players/nba/6346/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cedric-coward.php)
+G - MEM
+[» Rankings](https://www.fantasypros.com/nba/players/cedric-coward.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/cedric-coward.php)  
+[» More News](https://www.fantasypros.com/nba/news/cedric-coward.php)
+[Cedric Coward scores 17 in Tuesday loss](https://www.fantasypros.com/nba/news/625283/cedric-coward-scores-17-tuesday-loss.php)  
+
+Wed, Dec 9th 11:05am EST  
+By [Luke Monaldo](https://www.fantasypros.com/news/correspondents/luke-monaldo.php)
+Cedric Coward scored 17 points (7-17 FG, 3-10 3PT), with eight rebounds, four assists, one steal, and one block in Tuesday's 109-91 loss to the Spurs.
+**_Fantasy Impact:_** Coward reached double figures in scoring for the 20th time in 24 games this season and the 14th time in the last 15 games. Coward was iffy to suit up due to a calf issue, but ultimately led the Grizzlies in scoring on the night. The second-year forward continues to outperform his ADP and reward managers across league formats. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Zach Edey](https://images.fantasypros.com/images/players/nba/5540/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zach-edey.php)
+C - MEM
+[» Rankings](https://www.fantasypros.com/nba/players/zach-edey.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/zach-edey.php)  
+[» More News](https://www.fantasypros.com/nba/news/zach-edey.php)
+[Zach Edey pulls down 11 rebounds in loss Tuesday](https://www.fantasypros.com/nba/news/625282/zach-edey-pulls-down-11-rebounds-loss-tuesday.php)  
+
+Wed, Dec 9th 10:53am EST  
+By [Luke Monaldo](https://www.fantasypros.com/news/correspondents/luke-monaldo.php)
+Zach Edey finished with five points (2-6 FG, 1-2 FT), 11 rebounds, one assist, and one steal in 19 minutes before fouling out in Tuesday's 109-91 loss to the Spurs.
+**_Fantasy Impact:_** Despite the double-digit rebounding effort on Tuesday, Edey has performed below expectations this season. The 7'3 center is averaging just 8.4 points, 7.1 rebounds, and 1.0 block in 19.9 minutes, all career lows, across 19 games in his third NBA season. He has only reached double figures in the rebound department in five games this season, and Tuesday was his first time since November 23. Only one of those games has resulted in a double-double. Not ideal results from someone so vertically gifted.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Julian Champagnie](https://images.fantasypros.com/images/players/nba/5498/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julian-champagnie.php)
 F - SAS
 [» Rankings](https://www.fantasypros.com/nba/players/julian-champagnie.php)  
@@ -119,174 +287,6 @@ Nickeil Alexander-Walker scored 20 points (5-16 FG, 1-7 3PT, 9-10 FT) to go with
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Onyeka Okongwu](https://images.fantasypros.com/images/players/nba/5098/headshot/100x100.png)](https://www.fantasypros.com/nba/players/onyeka-okongwu.php)
-C - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/onyeka-okongwu.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/onyeka-okongwu.php)  
-[» More News](https://www.fantasypros.com/nba/news/onyeka-okongwu.php)
-[Onyeka Okongwu approaches triple-double in Tuesday's loss](https://www.fantasypros.com/nba/news/625264/onyeka-okongwu-approaches-triple-double-tuesdays-loss.php)  
-
-Wed, Dec 9th 8:28am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Onyeka Okongwu finished with 19 points (7-15 FG, 5-12 3PT), 14 rebounds, and eight assists in Tuesday's 111-97 loss to the Celtics. 
-**_Fantasy Impact:_** On a tough shooting night for most of the Hawks, Okongwu got it going from long range, tying a season-high with five triples. Okongwu also dished out a new season-best eight assists and pulled down his second-highest rebound total of the campaign. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Keldon Johnson](https://images.fantasypros.com/images/players/nba/4489/headshot/100x100.png)](https://www.fantasypros.com/nba/players/keldon-johnson.php)
-F - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/keldon-johnson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/keldon-johnson.php)  
-[» More News](https://www.fantasypros.com/nba/news/keldon-johnson.php)
-[Keldon Johnson suffers hamstring injury Tuesday ](https://www.fantasypros.com/nba/news/625262/keldon-johnson-suffers-hamstring-injury-tuesday.php)  
-
-Wed, Dec 9th 12:23am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Keldon Johnson left Tuesday's game against the Grizzlies with a right hamstring injury. 
-**_Fantasy Impact:_** Johnson played 16 minutes off the bench prior to his early exit. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dylan Harper](https://images.fantasypros.com/images/players/nba/6307/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dylan-harper.php)
-G - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/dylan-harper.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dylan-harper.php)  
-[» More News](https://www.fantasypros.com/nba/news/dylan-harper.php)
-[Dylan Harper (ankle) will not return Tuesday ](https://www.fantasypros.com/nba/news/625261/dylan-harper-ankle-will-not-return-tuesday.php)  
-
-Tue, Dec 8th 11:02pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Dylan Harper will not return to Tuesday's game against the Grizzlies due to an ankle injury. (Source: [Tom Orsborn on Twitter](https://x.com/tom_orsborn/status/2130507299005341918?a=_hgeX1Lcb5Cw1hE7Nb0&s=20))
-**_Fantasy Impact:_** Harper had X-rays return negative. Julian Champagnie will see more run in his place. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Scotty Pippen Jr.](https://images.fantasypros.com/images/players/nba/5553/headshot/100x100.png)](https://www.fantasypros.com/nba/players/scotty-pippen-jr-g.php)
-G - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/scotty-pippen-jr-g.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/scotty-pippen-jr-g.php)  
-[» More News](https://www.fantasypros.com/nba/news/scotty-pippen-jr-g.php)
-[Scotty Pippen Jr. (back) available Tuesday ](https://www.fantasypros.com/nba/news/625240/scotty-pippen-jr-back-available-tuesday.php)  
-
-Tue, Dec 8th 9:06pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Scotty Pippen Jr. is available for Tuesday’s game against the Spurs. 
-**_Fantasy Impact:_** Pippen is good to go after being listed as questionable. He will return after being sidelined for the past month. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Cedric Coward](https://images.fantasypros.com/images/players/nba/6346/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cedric-coward.php)
-G - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/cedric-coward.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/cedric-coward.php)  
-[» More News](https://www.fantasypros.com/nba/news/cedric-coward.php)
-[Cedric Coward (calf) available Tuesday ](https://www.fantasypros.com/nba/news/625239/cedric-coward-calf-available-tuesday.php)  
-
-Tue, Dec 8th 9:05pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Cedric Coward is available for Tuesday’s game against the Spurs. 
-**_Fantasy Impact:_** Coward is good to go after being listed as questionable. He will remain in his usual role for Utah. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jerami Grant](https://images.fantasypros.com/images/players/nba/2868/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jerami-grant.php)
-F - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/jerami-grant.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jerami-grant.php)  
-[» More News](https://www.fantasypros.com/nba/news/jerami-grant.php)
-[Jerami Grant (calf) ruled out Tuesday ](https://www.fantasypros.com/nba/news/625233/jerami-grant-calf-ruled-out-tuesday.php)  
-
-Tue, Dec 8th 8:48pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jerami Grant has been ruled out for Tuesday’s game against the Spurs. 
-**_Fantasy Impact:_** Grant will remain sidelined for a ninth straight game after being listed as questionable. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dean Wade](https://images.fantasypros.com/images/players/nba/4651/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dean-wade.php)
-F - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/dean-wade.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dean-wade.php)  
-[» More News](https://www.fantasypros.com/nba/news/dean-wade.php)
-[Dean Wade (illness) misses practice Tuesday ](https://www.fantasypros.com/nba/news/625187/dean-wade-illness-misses-practice-tuesday.php)  
-
-Tue, Dec 8th 4:16pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Dean Wade did not practice on Tuesday due to an illness. (Source: [Kris Rhim on Twitter](https://x.com/krisrhim1/status/2130356523918586348))
-**_Fantasy Impact:_** Wade has missed consecutive practices to start the week. His status is uncertain for Thursday’s game against the Pistons. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
-G - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
-[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
-[Jaylen Brown (hamstring) returns to limited practice ](https://www.fantasypros.com/nba/news/625186/jaylen-brown-hamstring-returns-to-limited-practice.php)  
-
-Tue, Dec 8th 4:15pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jaylen Brown returned to a limited practice on Tuesday. (Source: [Kris Rhim on Twitter](https://x.com/krisrhim1/status/2130356523918586348))
-**_Fantasy Impact:_** Brown was restricted to half-court work only. 76ers coach Nick Nurse said Brown “looked good” but isn’t sure if he’ll play Thursday against the Pistons. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jaren Jackson Jr.](https://images.fantasypros.com/images/players/nba/3467/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaren-jackson.php)
-F - UTH
-[» Rankings](https://www.fantasypros.com/nba/players/jaren-jackson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jaren-jackson.php)  
-[» More News](https://www.fantasypros.com/nba/news/jaren-jackson.php)
-[Jaren Jackson Jr. (knee) returns to practice ](https://www.fantasypros.com/nba/news/625185/jaren-jackson-jr-knee-returns-to-practice.php)  
-
-Tue, Dec 8th 4:14pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jaren Jackson Jr. has returned to participating in portions of practice. (Source: [Marc Stein on Twitter](https://x.com/TheSteinLine/status/2130390680476495896))
-**_Fantasy Impact:_** Jackson is trending in the right direction, though he remains without a clear timetable to return. He has been sidelined since late October due to a torn MCL. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Lauri Markkanen](https://images.fantasypros.com/images/players/nba/3322/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lauri-markkanen.php)
-F - UTH
-[» Rankings](https://www.fantasypros.com/nba/players/lauri-markkanen.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/lauri-markkanen.php)  
-[» More News](https://www.fantasypros.com/nba/news/lauri-markkanen.php)
-[Lauri Markkanen (hand) returns to practice ](https://www.fantasypros.com/nba/news/625184/lauri-markkanen-hand-returns-to-practice.php)  
-
-Tue, Dec 8th 4:12pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Lauri Markkanen has returned to participating in portions of practice. (Source: [Marc Stein on Twitter](https://x.com/TheSteinLine/status/2130390680476495896))
-**_Fantasy Impact:_** Markkanen is trending in the right direction, though he remains without a clear timetable to return. He has missed the past month due to a non-displaced fracture in his right hand.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Quentin Grimes](https://images.fantasypros.com/images/players/nba/5336/headshot/100x100.png)](https://www.fantasypros.com/nba/players/quentin-grimes.php)
-G - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/quentin-grimes.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/quentin-grimes.php)  
-[» More News](https://www.fantasypros.com/nba/news/quentin-grimes.php)
-[Quentin Grimes misses practice Tuesday ](https://www.fantasypros.com/nba/news/625183/quentin-grimes-misses-practice-tuesday.php)  
-
-Tue, Dec 8th 4:10pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Quentin Grimes did not practice on Tuesday. (Source: [Jovan Buha on Twitter](https://x.com/jovanbuha/status/2130399119894323433))
-**_Fantasy Impact:_** It was an excused absence for Grimes, so it does not appear to be injury related. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Austin Reaves](https://images.fantasypros.com/images/players/nba/5342/headshot/100x100.png)](https://www.fantasypros.com/nba/players/austin-reaves.php)
-G - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/austin-reaves.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/austin-reaves.php)  
-[» More News](https://www.fantasypros.com/nba/news/austin-reaves.php)
-[Austin Reaves (heel) does not log full practice Tuesday](https://www.fantasypros.com/nba/news/625182/austin-reaves-heel-does-not-log-full-practice-tuesday.php)  
-
-Tue, Dec 8th 4:10pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Austin Reaves did not participate in parts or all of practice on Tuesday. (Source: [Jovan Buha on Twitter](https://x.com/jovanbuha/status/2130399119894323433))
-**_Fantasy Impact:_** Reaves continues to battle right heel soreness. He'll need to be monitored on the injury report heading into Thursday’s game against the Jazz. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -296,6 +296,6 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [![Polymarket](https://images.fantasypros.com/images/logos/polymarket_334_86.png)](https://secure.fantasypros.com/polymarket-offer/)[![Novig](https://images.fantasypros.com/images/logos/novig_black_320x86.png)](https://secure.fantasypros.com/novig-offer/)[![FanDuel Sportsbook](https://images.fantasypros.com/images/logos/fdsportsbook_252x72.png)](https://secure.fantasypros.com/fd-offer/)[![BetMGM](https://images.fantasypros.com/images/logos/betmgm-offer-logo_250x86.png)](https://secure.fantasypros.com/plans-free/?options=betmgm)
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
-[ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)[ FantasyDraft Portal ](https://page.fantasydraft.com/nba/?m=fantasypros_pxvhhybg&r=fantasypros&utm_source=fantasypros&utm_m)[ DraftKings Platform ](https://www.draftkings.com/gateway?s=459044022)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659c989c989e999e99986666uokewi0e0y6i646i646m666m666400)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+[ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Articles ](https://www.fantasypros.com/nba/articles/)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ Waiver Wire Articles ](https://www.fantasypros.com/nba/articles/waiver-wire.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659c989c989e999e99986666uokewi0e0y6i646i646m666m666400)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
