@@ -1,38 +1,47 @@
-# NFL transcripts | week 14 | updated 2026-12-08 06:47 ET
+# NFL transcripts | week 14 | updated 2026-12-08 20:18 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 3 files in NFL/transcripts/week-14:
+# 10 files in NFL/transcripts/week-14:
 NFL/transcripts/week-14/80xTxe9tEzk_BettingPros_NFL_Week_14_Early_Picks_Line_Movement_Predictions_2026.txt
+NFL/transcripts/week-14/PUPOwbsRqRk_FootballersDFS_Week_14_NFL_Preview_Reading_a_DFS_Slate_Fantasy_Football_DFS_Betting.txt
+NFL/transcripts/week-14/Q9gc0Y9TIGY_Stokastic_NFL_DFS_First_Look_Week_14_Picks_NFL_DFS_Strategy.txt
+NFL/transcripts/week-14/SlEDxD6eNos_ActionNetwork_NFL_Week_14_Prediction_Markets_Playoff_Picks_Futures_Best_Trades_Right.txt
+NFL/transcripts/week-14/YR5-S2aT76A_TheAudible_Will_D_Andre_Swift_s_fantasy_value_go_into_hibernation_during_the_fant.txt
 NFL/transcripts/week-14/gVpwtLxemcI_PlayerProfiler_Week_14_TOP_Kickers_Defenses_High_Upside_Streamers.txt
+NFL/transcripts/week-14/oGy33nVuQbg_ActionNetwork_Top_Week_14_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
+NFL/transcripts/week-14/tvXAXmJco78_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_14_Predictions_2026.txt
 NFL/transcripts/week-14/vVpzuAKSNfk_SportsLine_NFL_Week_14_Player_Props_and_Bets_to_Make_Now.txt
+NFL/transcripts/week-14/xsnius3g-A8_SGPN_Thursday_Night_Football_Week_14_Prop_Bets_Best_Bets_Predictions.txt
 
 # this run:
-NONE    channel Footballers: nothing new in the date window (or everything already saved)
-NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
+DEFER   Footballers bIz9_sahmYY Week 14 Waivers + QB Streamers, Get Frothy | Fantasy Footbal  (still rate-limited after a new IP - will retry next run)
+NEW     NFL/transcripts/week-14/PUPOwbsRqRk_FootballersDFS_Week_14_NFL_Preview_Reading_a_DFS_Slate_Fantasy_Football_DFS_Betting.txt  (12,085 words)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  SGPN xsnius3g-A8 Thursday Night Football Week 14 Prop Bets, Best Bets & Predi  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-14/xsnius3g-A8_SGPN_Thursday_Night_Football_Week_14_Prop_Bets_Best_Bets_Predictions.txt  (10,192 words)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-14/SlEDxD6eNos_ActionNetwork_NFL_Week_14_Prediction_Markets_Playoff_Picks_Futures_Best_Trades_Right.txt  (12,950 words)
+NEW     NFL/transcripts/week-14/oGy33nVuQbg_ActionNetwork_Top_Week_14_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt  (7,436 words)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel TheAudible: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-14/gVpwtLxemcI_PlayerProfiler_Week_14_TOP_Kickers_Defenses_High_Upside_Streamers.txt  (1,870 words)
+NOCAPS  TheAudible hH-ixlDOHOY Fantasy playoff saviors Is RJ Harvey a weekly starter, who's  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-14/YR5-S2aT76A_TheAudible_Will_D_Andre_Swift_s_fantasy_value_go_into_hibernation_during_the_fant.txt  (5,956 words)
+NOCAPS  PlayerProfiler dW0ecstV3iM Week 14 Fantasy Football Waiver Wire: Must-Add Players, FAAB  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 0.3h ago))
+NEW     NFL/transcripts/week-14/Q9gc0Y9TIGY_Stokastic_NFL_DFS_First_Look_Week_14_Picks_NFL_DFS_Strategy.txt  (12,607 words)
 UPCOMING Stokastic X1rxqdHz1QQ Week 14 NFL DFS: Single Lineup Sim Building | NFL DFS Strate  (not aired yet - scheduled for 12/09/26 10:00AM)
 UPCOMING Stokastic Sdhv68BeG3o Vikings-Patriots Showdown Strategy TNF Week 14 DFS Picks | N  (not aired yet - scheduled for 12/10/26 10:00AM)
 UPCOMING Stokastic rkFw4kPih4Q NFL DFS Showdown Live Before Lock | Vikings-Patriots TNF Wee  (not aired yet - scheduled for 12/10/26 7:15PM)
 UPCOMING Stokastic APJ-wopLypk NFL DFS Sims Tournament Strategy Week 14 | NFL DFS Strategy  (not aired yet - scheduled for 12/11/26 10:00AM)
-UPCOMING Stokastic L5Dz4QRLOtE NFL DFS Live Before Lock | Week 14 NFL DFS Picks for DraftKi  (not aired yet - scheduled for 12/13/26 9:30AM)
-UPCOMING Stokastic pBHaKg-ScUQ NFL DFS Showdown Live Before Lock | Bills-Packers SNF Week 1  (not aired yet - scheduled for 12/13/26 7:20PM)
-NEW     NFL/transcripts/week-14/80xTxe9tEzk_BettingPros_NFL_Week_14_Early_Picks_Line_Movement_Predictions_2026.txt  (14,888 words)
+NEW     NFL/transcripts/week-14/tvXAXmJco78_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_14_Predictions_2026.txt  (4,552 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-14/vVpzuAKSNfk_SportsLine_NFL_Week_14_Player_Props_and_Bets_to_Make_Now.txt  (1,552 words)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
+NOCAPS  FantasyAlarm eEYHkVtmesM Week 14 Waiver Wire Adds For Fantasy Football  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
+NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
+NOTE    deferred videos are picked up automatically on the next scheduled run
