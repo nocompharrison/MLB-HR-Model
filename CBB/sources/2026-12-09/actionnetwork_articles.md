@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-09 11:18 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-09 17:03 ET -->
 
 
 ---
@@ -119,39 +119,39 @@ Michigan State vs. Maryland
 Right Arrow
 Utah State vs. BYU
 ### Top Stories
-[![Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
+[![West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
-[Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-Jonathan Jorcin
-6 hours ago
-[![Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Sean Paul
-5 hours ago
+[West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+Colby Marchio
+4 hours ago
 [![College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/Dallin.png)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
 Kyle Hunter
-7 mins ago
-[![West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Colby Marchio
 5 hours ago
-[![Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+[![Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
-[Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+[Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
 Carter Elliott
 4 hours ago
 [![Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
 [Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
 Alex Hinton
-2 hours ago
+8 hours ago
+[![Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/falsev.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+Ryan Minion
+7 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5a2f75a3-0cc7-4ac0-8e1d-72a9cf37d1fb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=02dc3659-82e1-45c0-8d37-87134d8dfabb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-wednesday-december-9&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5a2f75a3-0cc7-4ac0-8e1d-72a9cf37d1fb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=02dc3659-82e1-45c0-8d37-87134d8dfabb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-wednesday-december-9&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=18554bbf-d85d-424c-81a2-45c0c550db20&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=02dc3659-82e1-45c0-8d37-87134d8dfabb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-wednesday-december-9&tw_engaged_ms=7713&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=18554bbf-d85d-424c-81a2-45c0c550db20&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=02dc3659-82e1-45c0-8d37-87134d8dfabb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-wednesday-december-9&tw_engaged_ms=7713&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=eba5ba81-59f1-4d6e-8b16-b452f8c280df&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6a3299c6-b755-4d7f-bb98-44f0991972e1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=eba5ba81-59f1-4d6e-8b16-b452f8c280df&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6a3299c6-b755-4d7f-bb98-44f0991972e1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1000336e-92b4-4878-9a46-e4a1a37e62e1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6a3299c6-b755-4d7f-bb98-44f0991972e1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-wednesday-december-9&tw_engaged_ms=7559&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1000336e-92b4-4878-9a46-e4a1a37e62e1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6a3299c6-b755-4d7f-bb98-44f0991972e1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-wednesday-december-9&tw_engaged_ms=7559&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -176,6 +176,7 @@ We’re starting to see some teams playing conference games, while others are st
 My "Market Misreads" selections went unbeaten last week. In the article, we used the consensus line of [Arkansas](https://www.actionnetwork.com/ncaab/odds/arkansas-razorbacks) -1 against [North Carolina](https://www.actionnetwork.com/ncaab/odds/north-carolina-tar-heels), which was a push. But on the Action App, I did take the Arkansas moneyline at Kalshi. [You can always follow along in the Action App](https://www.actionnetwork.com/app?shortlink=kylehunter&is_retargeting=true&deep_link_value=actionnetwork%3A%2F%2Fprofile%3Fid%3D3446495&source_caller=ui&af_inactivity_window=7d&af_xp=custom&c=Talent%20Install%20Program&af_adset=Kyle%20Hunter&pid=App%20Affiliates&af_dp=actionnetwork%3A%2F%2Fprofile%3Fid%3D3446495&onelink_id=qhpb&af_reengagement_window=30d&af_esp=true).
 The other two plays were both winners, but now it's time for **college basketball predictions** and picks, including three Market Misreads for Wednesday, December 9.
 _Be sure to download the[Action Network app](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for more expert picks and analysis!_
+![Kyle Hunter](https://s3.amazonaws.com/tan-user-assets/profile_images/3446495/1796844283455-17a1ac654cbd41baab4a78e9cd36b1c2.jpg)
 [Kyle Hunter](https://www.actionnetwork.com/picks/profile/kylehunterpicks_)
 Last 30d: 15-6-0 (+7.3u)
 Follow
@@ -186,7 +187,7 @@ Today
 /
 10:00 PM on Fox Sports 1
 •
-3.9k bets
+9.6k bets
 USU +6
 -110 (0.96u)
 Copy Bet
@@ -197,7 +198,7 @@ Today
 /
 9:00 PM on YouTube
 •
-1.2k bets
+2.6k bets
 Over 163.5
 -104 (0.98u)
 ![Kalshi](https://assets.actionnetwork.com/149137_kalshi.png)
@@ -273,316 +274,35 @@ Utah State vs. BYU
 NCAAB
 [College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
 Greg Waddell
-4 hours ago
-[![Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
+9 hours ago
+[![West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
-[Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-Jonathan Jorcin
-6 hours ago
-[![Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Sean Paul
-5 hours ago
-[![West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+[West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
 Colby Marchio
-5 hours ago
-[![Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+4 hours ago
+[![Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
-[Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+[Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
 Carter Elliott
 4 hours ago
 [![Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
 [Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
 Alex Hinton
-2 hours ago
+8 hours ago
+[![Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/falsev.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+Ryan Minion
+7 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2140eed0-fb35-4de5-8720-b5212d46bc35&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d3898b91-cbfd-4b11-962d-028b7b97dd6e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2140eed0-fb35-4de5-8720-b5212d46bc35&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d3898b91-cbfd-4b11-962d-028b7b97dd6e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b986c450-d1ce-48dc-87ee-fc0f19432144&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d3898b91-cbfd-4b11-962d-028b7b97dd6e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-wednesday-december-9&tw_engaged_ms=7473&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b986c450-d1ce-48dc-87ee-fc0f19432144&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d3898b91-cbfd-4b11-962d-028b7b97dd6e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-wednesday-december-9&tw_engaged_ms=7473&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Jonathan Jorcin](https://www.actionnetwork.com/article/author/jjorcin)
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 09, 2026, 05:01 AM EST
-Updated:
-Dec 09, 2026, 05:01 AM EST
-Credit:
-USA TODAY Network via Reuters Connect. Pictured: Washington State Cougars guard Jaylen Harrell (3)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [Washington State](https://www.actionnetwork.com/ncaab/odds/washington-state-cougars) Cougars take on the [Weber State](https://www.actionnetwork.com/ncaab/odds/weber-state-wildcats) Wildcats in Ogden, Utah. Tip-off is set for 2 p.m. ET on ESPN+.
-Washington State is favored by 7.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -320. The total is set at 158.5 points.
-Here’s my **Washington State vs. Weber State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 9, 2026.
-* * *
-## Washington State vs Weber State Prediction
-**Pick:[Over 158.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3311137845&context=action-articles) (Play to 160)**
-My**Washington State vs Weber State best bet** is on the over. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Washington State vs Weber State Odds
-[![Washington State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wst.png)](https://www.actionnetwork.com/ncaab/odds/washington-state-cougars)
-Wednesday, December 9
-2 p.m. ET
-ESPN+
-[![Weber State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wbs.png)](https://www.actionnetwork.com/ncaab/odds/weber-state-wildcats)  
-| Washington State Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -7.5 -110  |  158.5 -115o / -105u  | -320  |  
-| Weber State Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +7.5 -110  |  158.5 -115o / -105u  | +260  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Washington State vs Weber State spread:** Washington State -7.5 (-110), Weber State +7.5 (-110)
-  * **Washington State vs Weber State over/under** : 158.5 (-115o / -105u)
-  * **Washington State vs Weber State moneyline:** Washington State -320, Weber State +260
-
-
-* * *
-## Washington State vs Weber State College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wst.png)
-### Washington State Basketball
-Washington State owns just a 4-7 record, and only three of those wins are against Division I foes. None of the Cougars' wins are against teams ranked higher than 168 in KenPom.
-Their season has been hard to gauge, though. They have losses to [Davidson](https://www.actionnetwork.com/ncaab/odds/davidson-wildcats), [High Point](https://www.actionnetwork.com/ncaab/odds/high-point-panthers), [Duquesne](https://www.actionnetwork.com/ncaab/odds/duquesne-dukes), [Southern Illinois](https://www.actionnetwork.com/ncaab/odds/southern-illinois-salukis), [North Dakota State](https://www.actionnetwork.com/ncaab/odds/north-dakota-state-bison) and [Murray State](https://www.actionnetwork.com/ncaab/odds/murray-state-racers), all by 15 points or fewer. But then they have a four-point loss to a [Duke](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils) team ranked fifth at the time.
-They are 100th in adjusted efficiency offensively, but they struggle with turnovers. They average a turnover on over 20% of their possessions.
-Ronnie Harrison has missed three games, but he has been a nice addition in his time back. He averages 11.6 points and six rebounds per game. Jaylen Harrell and Lazerek Houston also average double digits.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wbs.png)
-### Weber State Basketball
-Weber State comes into this contest as 7.5-point favorites. The Wildcats have four players who average double-digit points, including sophomore Dylan Warlick, who puts up a team-leading 12.8 points per game.
-The Wildcats are 351st in Division I experience and are also near the bottom of the sport in bench production.
-Offensively, they are 262nd in adjusted efficiency. They are one of the better teams at limiting turnovers, but their good ball security doesn't outweigh their defensive struggles.
-They rank outside the top 300 in adjusted defensive efficiency, defensive effective field goal percentage and defensive turnovers. They have allowed at least 77 points in every game, allowing 85 or more in eight games.
-They play at a fast tempo, ranking 41st in adjusted tempo, while Washington State is just 280th in that metric.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wst.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wbs.png)
-## Washington State vs. Weber State Pick, Betting Analysis
-This game could be chaotic.
-A lot of turnovers from both teams will likely give us some transition buckets, and the Wildcats' overall poor defensive efficiency has me confident we will see a lot of points.
-The home environment will have Weber State dictating the pace.
-**Pick:[Over 158.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3311137845&context=action-articles) (Play to 160)**
-* * *
-### How To Watch Washington St vs Weber State
-Location:
-Dee Events Center in Ogden, UT
-Date:
-Wed, Dec 9
-Tipoff Time:
-2:00 PM EST
-TV/Streaming:
-ESPN+
-Washington St vs Weber State is scheduled for 2:00 PM EST live from Dee Events Center on Wednesday. The game will be broadcast on ESPN+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://twitter.com/intent/tweet?text=Washington%20State%20vs%20Weber%20State%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%209&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Jonathan Jorcin • Verified Action Expert
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Washington State vs Weber State Prediction
-Right Arrow
-Washington State vs Weber State Odds
-Right Arrow
-Washington State vs Weber State College Basketball Preview
-Right Arrow
-Washington State Basketball
-Right Arrow
-Weber State Basketball
-Right Arrow
-Washington State vs. Weber State Pick, Betting Analysis
-Right Arrow
-How To Watch Washington St vs Weber State
-### Top Stories
-[![College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://images.actionnetwork.com/blog/2026/12/Jeremy-Fearsss.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
-NCAAB
-[College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
-Greg Waddell
-4 hours ago
-[![Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Sean Paul
-5 hours ago
-[![College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/Dallin.png)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
-NCAAB
-[College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
-Kyle Hunter
-8 mins ago
-[![West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Colby Marchio
-5 hours ago
-[![Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
-Carter Elliott
-4 hours ago
-[![Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
-Alex Hinton
-2 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f4e9d20d-514d-4398-bd53-d89a99e48ede&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ae16df90-53ce-4b38-971e-b435de9d59b0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f4e9d20d-514d-4398-bd53-d89a99e48ede&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ae16df90-53ce-4b38-971e-b435de9d59b0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=effebac4-3377-4983-9a36-1e3114f0b299&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ae16df90-53ce-4b38-971e-b435de9d59b0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7838&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=effebac4-3377-4983-9a36-1e3114f0b299&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ae16df90-53ce-4b38-971e-b435de9d59b0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7838&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
-[Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
-Staff Writer
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 09, 2026, 05:36 AM EST
-Updated:
-Dec 09, 2026, 05:36 AM EST
-Credit:
-IMAGN IMAGES via Reuters Connect. Pictured: Denver Pioneers guard Carson Johnson (20)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Denver Pioneers take on the Sam Houston Bearkats in Kansas City, MO. Tip-off is set for 4 p.m. ET on YouTube.
-Sam Houston is favored by -7.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -300. The total is set at 148.5 points.
-Here’s my **Denver vs. Sam Houston prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 9, 2026.
-* * *
-## Denver vs Sam Houston Prediction
-**Pick:[ Denver +7.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3311426863&context=action-articles)**
-My**Denver vs Sam Houston best bet** is on the Pioneers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Denver vs Sam Houston Odds
-[![Denver Logo](https://static.sprtactn.co/teamlogos/ncaab/100/den.png)](https://www.actionnetwork.com/ncaab/odds/denver-pioneers)
-Wednesday, December 9
-4 p.m. ET
-YouTube
-[![Sam Houston Logo](https://static.sprtactn.co/teamlogos/ncaab/100/shs.png)](https://www.actionnetwork.com/ncaab/odds/sam-houston-state-bearkats)  
-| Denver Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +7.5 -109  |  148.5 -113o / -105u  | +240  |  
-| Sam Houston Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -7.5 -111  |  148.5 -113o / -105u  | -300  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/364880_Draftkings.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Denver vs Sam Houston spread:** Sam Houston -7.5 (-111), Denver +7.5 (-109)
-  * **Denver vs Sam Houston over/under:** 148.5 (-113o / -105u)
-  * **Denver vs Sam Houston moneyline:** Denver +240, Sam Houston -300
-
-
-* * *
-## Denver vs Sam Houston College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/den.png)
-### Denver Basketball
-[Denver](https://www.actionnetwork.com/ncaab/odds/denver-pioneers) is playing on back-to-back days. The Pioneers played former Summit League foe Kansas City on Tuesday and enter as 7.5-point dogs against the Bearkats.
-Carson Johnson is a monster for the Pioneers. He leads the team with 16.2 points per game and shoots 45% from the field. Last season, he drilled 41% of his shots from deep and is down to 33% from outside this season. I expect his shooting percentage to improve as the campaign progresses.
-Shooting has been a thorn in Denver’s side all season. The Pioneers attempt 3s just 36% of the time and hit a woeful 27% of them.
-If the Pios can’t shoot, they have to at least iron out their 20% turnover rate. Both of those issues — paired with playing a slow tempo — are a killer for offensive consistency.
-Tim Bergstraser’s squad isn’t deep with shooters, but if Johnson and fellow guard Kam Martin shoot better, that’ll help. Martin is shooting 34% from deep and had a monster game against Kansas City.
-Bergstraser’s team relies on defense, ranking 177th in defensive efficiency. He’s gone with a bigger lineup this season to try to iron out rebounding woes — starting three players who range from 6-foot-7 to 6-foot-9.
-The best of the bigs is Shaun Wysocki, Denver’s third-leading scorer at 12.5 points per game.
-The strength of their defense is not fouling, holding teams to a 27% free-throw rate. Plus, they hold teams to 29% from deep, but that’s a variable number that isn’t indicative of true defensive talent. It could be important in this matchup, though.
-Denver’s biggest struggle is keeping guards out of the paint, and Justin Begg is the only Bearkat that looks to touch the paint.
-![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
-[Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
-Last 30d: 25-27-1 (-3.9u)
-Follow
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/shs.png)
-### Sam Houston Basketball
-Chris Mudge had his breakout season as [Sam Houston](https://www.actionnetwork.com/ncaab/odds/sam-houston-state-bearkats)’s head coach last season, winning 22 games. In 2026-27, the new-look Bearkats are 4-5 and have lost back-to-back games coming into this one.
-The Bearkats' offense has been up and down this season, ranking 153rd in offensive efficiency. The most consistent offense comes via a 38% mark from downtown, but they give some possessions back with their 20% turnover rate.
-Their top two scorers are both guards: JaCobe Coleman and Aidan McDowell. Coleman scored 15+ points in four of his last five games, but he is shooting below 40% from the field.
-McDowell, meanwhile, is probably the most talented scorer of the bunch. He pitches in 14 points per game on 35% from deep.
-The Bearkats are more of a defensive team under Mudge, ranking 119th in defensive efficiency. Still, they have a brutal 13% defensive turnover rate and rank 245th in 2-point field goal defense. That feels like a result of Sam Houston's lack of length — it starts just one player taller than 6-foot-7.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/den.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/shs.png)
-## Denver vs. Sam Houston Pick, Betting Analysis
-The line feels too big for my liking, so give me the Pioneers.
-It’s only a matter of time until Denver starts shooting better. Johnson is the best player on the court in this game, and Martin is coming in.
-You factor in Denver's deliberate tempo and stout defense, and I expect a closer game.
-**Pick:[ Denver +7.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3311426863&context=action-articles)**
-* * *
-### How To Watch Denver vs Sam Houston
-Location:
-Swinney Recreation Center in Kansas City, MO
-Date:
-Wed, Dec 9
-Tipoff Time:
-4:00 PM EST
-TV/Streaming:
-YouTube
-Denver vs Sam Houston is scheduled for 4:00 PM EST live from Swinney Recreation Center on Wednesday. The game will be broadcast on YouTube.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://twitter.com/intent/tweet?text=Sam%20Houston%20vs%20Denver%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%209&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
-About the Author
-Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
-[Follow @seanpaulcbb on X](https://x.com/seanpaulcbb)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Denver vs Sam Houston Prediction
-Right Arrow
-Denver vs Sam Houston Odds
-Right Arrow
-Denver vs Sam Houston College Basketball Preview
-Right Arrow
-Denver Basketball
-Right Arrow
-Sam Houston Basketball
-Right Arrow
-Denver vs. Sam Houston Pick, Betting Analysis
-Right Arrow
-How To Watch Denver vs Sam Houston
-### Top Stories
-[![College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://images.actionnetwork.com/blog/2026/12/Jeremy-Fearsss.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
-NCAAB
-[College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
-Greg Waddell
-4 hours ago
-[![Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-Jonathan Jorcin
-6 hours ago
-[![College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/Dallin.png)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
-NCAAB
-[College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
-Kyle Hunter
-8 mins ago
-[![West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Colby Marchio
-5 hours ago
-[![Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
-Carter Elliott
-4 hours ago
-[![Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
-Alex Hinton
-2 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4c583e27-f9e0-4b0b-87be-0db767860232&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0abf3fc7-1e49-4825-8398-1d1e6e0a9732&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4c583e27-f9e0-4b0b-87be-0db767860232&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0abf3fc7-1e49-4825-8398-1d1e6e0a9732&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=edbf33f1-8541-4feb-bdd1-fe2e1406cfd9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0abf3fc7-1e49-4825-8398-1d1e6e0a9732&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7677&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=edbf33f1-8541-4feb-bdd1-fe2e1406cfd9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0abf3fc7-1e49-4825-8398-1d1e6e0a9732&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7677&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6e80397c-3c29-4a3f-ae41-c805cffb0ba2&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8f8a2adf-f0bb-47cb-aa58-4e0b13fa90a1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6e80397c-3c29-4a3f-ae41-c805cffb0ba2&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8f8a2adf-f0bb-47cb-aa58-4e0b13fa90a1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e11b81f4-15ca-4998-a02a-1d0bd169d863&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8f8a2adf-f0bb-47cb-aa58-4e0b13fa90a1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-wednesday-december-9&tw_engaged_ms=7549&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e11b81f4-15ca-4998-a02a-1d0bd169d863&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8f8a2adf-f0bb-47cb-aa58-4e0b13fa90a1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-wednesday-december-9&tw_engaged_ms=7549&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -591,27 +311,27 @@ Alex Hinton
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9
+# West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 09, 2026, 06:06 AM EST
+Dec 09, 2026, 12:56 PM EST
 Updated:
-Dec 09, 2026, 06:06 AM EST
+Dec 09, 2026, 12:56 PM EST
 Credit:
 USA TODAY Network via Reuters Connect. Pictured: Jonathan Powell
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [West Virginia](https://www.actionnetwork.com/ncaab/odds/west-virginia-mountaineers) Mountaineers take on the [Pitt](https://www.actionnetwork.com/ncaab/odds/pittsburgh-panthers) Panthers in Pittsburgh, PA. Tip-off is set for 6 p.m. ET on ESPN2.
-West Virginia is favored by 1.5 points on the spread with a moneyline of -115. The total is set at 137.5 points.
+West Virginia is favored by 2.5 points on the spread with a moneyline of -148. The total is set at 138.5 points.
 Here’s my **West Virginia vs. Pitt prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 9, 2026.
 * * *
 ## West Virginia vs Pitt Prediction
 **Pick:[ Under 137.5 (Play to 135.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3311137955&context=action-articles&sport=basketball)**
 My**West Virginia vs Pitt best bet** is on the under. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## West Virginia vs Pitt Odds
+## West Virginia vs Pitt Odds, Spread
 [![West Virginia Logo](https://assets.actionnetwork.com/896106_wvu2.png)](https://www.actionnetwork.com/ncaab/odds/west-virginia-mountaineers)
 Wednesday, Dec 9
 6 p.m. ET
@@ -620,16 +340,16 @@ ESPN2
 | West Virginia Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -1.5 -105  |  137.5 -110o / -110u  | -115  |  
+|  -2.5 -111  |  138.5 -110o / -110u  | -148  |  
 | Pittsburgh Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +1.5 -115  |  137.5 -110o / -110u  | -104  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **West Virginia vs Pitt spread:** West Virginia -1.5 (-105), Pitt +1.5 (-115)
-  * **West Virginia vs Pitt over/under:** 137.5 (-110o / -110u)
-  * **West Virginia vs Pitt moneyline:** West Virginia -115, Pitt -104
+|  +2.5 -109  |  138.5 -110o / -110u  | +124  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **West Virginia vs Pitt spread:** West Virginia -2.5 (-111), Pitt +2.5 (-109)
+  * **West Virginia vs Pitt over/under:** 138.5 (-110o / -110u)
+  * **West Virginia vs Pitt moneyline:** West Virginia -148, Pitt +124
 
 
 * * *
@@ -669,7 +389,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN2
 West Virginia vs Pittsburgh is scheduled for 6:00 PM EST live from PPG Paints Arena on Wednesday. The game will be broadcast on ESPN2.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://twitter.com/intent/tweet?text=West%20Virginia%20vs%20Pitt%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%209&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://twitter.com/intent/tweet?text=West%20Virginia%20vs%20Pitt%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Colby Marchio • Betting Analyst
@@ -678,7 +398,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 West Virginia vs Pitt Prediction
 Right Arrow
-West Virginia vs Pitt Odds
+West Virginia vs Pitt Odds, Spread
 Right Arrow
 West Virginia vs Pitt College Basketball Preview
 Right Arrow
@@ -694,35 +414,35 @@ How To Watch West Virginia vs Pittsburgh
 NCAAB
 [College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
 Greg Waddell
-4 hours ago
-[![Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-Jonathan Jorcin
-6 hours ago
-[![Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Sean Paul
-5 hours ago
+9 hours ago
 [![College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/Dallin.png)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
 Kyle Hunter
-8 mins ago
-[![Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+5 hours ago
+[![Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
-[Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+[Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
 Carter Elliott
 4 hours ago
 [![Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
 [Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
 Alex Hinton
-2 hours ago
+8 hours ago
+[![Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/falsev.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+Ryan Minion
+7 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6aca54a1-e150-4997-a655-c0b2cbeb32cc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f25df6c2-b563-4e53-9ff5-2e0ba96b6130&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6aca54a1-e150-4997-a655-c0b2cbeb32cc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f25df6c2-b563-4e53-9ff5-2e0ba96b6130&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=df406b26-bc85-44da-8e28-69e07374fffe&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f25df6c2-b563-4e53-9ff5-2e0ba96b6130&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7711&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=df406b26-bc85-44da-8e28-69e07374fffe&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f25df6c2-b563-4e53-9ff5-2e0ba96b6130&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7711&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ab72e0c9-1266-406d-a6a8-646e40363358&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=59d410a1-7ae1-43ca-b87e-4e95e7b1dc92&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ab72e0c9-1266-406d-a6a8-646e40363358&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=59d410a1-7ae1-43ca-b87e-4e95e7b1dc92&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=3eff6bf9-20f7-4f7f-8c8e-43107386b800&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=59d410a1-7ae1-43ca-b87e-4e95e7b1dc92&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7570&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=3eff6bf9-20f7-4f7f-8c8e-43107386b800&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=59d410a1-7ae1-43ca-b87e-4e95e7b1dc92&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwest-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7570&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -731,27 +451,27 @@ Alex Hinton
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Michigan vs Rutgers Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9
+# Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 09, 2026, 06:31 AM EST
+Dec 09, 2026, 12:57 PM EST
 Updated:
-Dec 09, 2026, 06:31 AM EST
+Dec 09, 2026, 12:57 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Michigan Wolverines center Moustapha Thiam (52)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [Michigan](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines) Wolverines take on the [Rutgers](https://www.actionnetwork.com/ncaab/odds/rutgers-scarlet-knights) Scarlet Knights in Piscataway, NJ. Tip-off is set for 6:30 p.m. ET on BTN.
-Michigan is favored by -4.5 points on the spread with a moneyline of -210. The total is set at 162.5 points.
+Michigan is favored by 5.5 points on the spread with a moneyline of -230. The total is set at 163.5 points.
 Here’s my **Michigan vs. Rutgers prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 9, 2026.
 * * *
 ## Michigan vs Rutgers Prediction
 **Pick:[Michigan -4.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3311138175&context=action-articles)**
 My**Michigan vs Rutgers best bet** is on the Wolverines to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Michigan vs Rutgers Odds
+## Michigan vs Rutgers Odds, Spread
 [![Michigan Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines)
 Wednesday, Dec 9
 6:30 p.m. ET
@@ -760,16 +480,16 @@ BTN
 | Michigan Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -4.5 -115  |  162.5 -110o / -110u  | -210  |  
+|  -5.5 -109  |  163.5 -107o / -113u  | -230  |  
 | Rutgers Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +4.5 -105  |  162.5 -110o / -110u  | +172  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Michigan vs Rutgers spread:** Michigan -4.5 (-115), Rutgers +4.5 (-105)
-  * **Michigan vs Rutgers over/under:** 162.5 (-110o / -110u)
-  * **Michigan vs Rutgers moneyline:** Michigan -210, Rutgers +172
+|  +5.5 -111  |  163.5 -107o / -113u  | +190  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Michigan vs Rutgers spread:** Michigan -5.5 (-109), Rutgers +5.5 (-111)
+  * **Michigan vs Rutgers over/under:** 163.5 (-107o / -113u)
+  * **Michigan vs Rutgers moneyline:** Michigan -230, Rutgers +190
 
 
 * * *
@@ -808,7 +528,7 @@ Tipoff Time:
 TV/Streaming:
 BTN
 Michigan vs Rutgers is scheduled for 6:30 PM EST live from Jersey Mike's Arena on Wednesday. The game will be broadcast on BTN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://twitter.com/intent/tweet?text=Michigan%20vs%20Rutgers%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%209&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://twitter.com/intent/tweet?text=Michigan%20vs%20Rutgers%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Carter Elliott • Betting Analyst
@@ -817,7 +537,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Michigan vs Rutgers Prediction
 Right Arrow
-Michigan vs Rutgers Odds
+Michigan vs Rutgers Odds, Spread
 Right Arrow
 Michigan vs Rutgers College Basketball Preview
 Right Arrow
@@ -833,33 +553,395 @@ How To Watch Michigan vs Rutgers
 NCAAB
 [College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
 Greg Waddell
+9 hours ago
+[![West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+Colby Marchio
 4 hours ago
-[![Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Washington State vs Weber State Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-weber-state-wildcats-prediction-pick-odds-college-basketball-wednesday-december-9)
-Jonathan Jorcin
-6 hours ago
-[![Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[Sam Houston vs Denver Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/sam-houston-bearkats-vs-denver-pioneers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Sean Paul
-5 hours ago
 [![College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/Dallin.png)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
 Kyle Hunter
-8 mins ago
-[![West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-NCAAB
-[West Virginia vs Pitt Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
-Colby Marchio
 5 hours ago
 [![Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
 [Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
 Alex Hinton
-2 hours ago
+8 hours ago
+[![Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/falsev.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+Ryan Minion
+7 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6e091d57-b6cc-4d4e-a49d-089d1e411374&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ea95bb35-0155-408a-9167-e93f99eefca9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6e091d57-b6cc-4d4e-a49d-089d1e411374&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ea95bb35-0155-408a-9167-e93f99eefca9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=317fa7bf-933e-4241-b5ce-82e5da1d009a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ea95bb35-0155-408a-9167-e93f99eefca9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7601&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=317fa7bf-933e-4241-b5ce-82e5da1d009a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ea95bb35-0155-408a-9167-e93f99eefca9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7601&tw_iframe_status=0&tw_pid_src=2&tw_session_count=187&tw_session_id=1796832172102-703115580&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ddc1ede7-0021-40ad-bf9a-2a4a2d886d35&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=74f8afcc-98a5-4da2-9f98-3c14b5d67c56&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ddc1ede7-0021-40ad-bf9a-2a4a2d886d35&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=74f8afcc-98a5-4da2-9f98-3c14b5d67c56&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0f8df9ef-f20f-4f23-9772-8033f8a9cdd3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=74f8afcc-98a5-4da2-9f98-3c14b5d67c56&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7616&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0f8df9ef-f20f-4f23-9772-8033f8a9cdd3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=74f8afcc-98a5-4da2-9f98-3c14b5d67c56&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7616&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9
+![Author Profile](https://images.actionnetwork.com/blog/2024/08/ahinton-150x150.jpg)
+[Alex Hinton](https://www.actionnetwork.com/article/author/alex-hinton)
+Sports Betting Expert
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 09, 2026, 08:36 AM EST
+Updated:
+Dec 09, 2026, 08:36 AM EST
+Credit:
+USA TODAY Network via Reuters Connect. Pictured: Michigan State’s Jasiah Jervis
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The Michigan State Spartans take on the Maryland Terrapins in College Park, MD. Tip-off is set for 8:30 p.m. ET on BTN.
+Michigan State is favored by -4.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -172. The total is set at 144.5 points.
+Here’s my **Michigan State vs. Maryland prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 9, 2026.
+* * *
+## Michigan State vs Maryland Prediction
+**Pick:[Michigan State -4.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3311230703&context=action-articles) (Play to -5.5)**
+My**Michigan State vs Maryland best bet** is on the Spartans to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Michigan State vs Maryland Odds
+[![Michigan State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/msud.png)](https://www.actionnetwork.com/ncaab/odds/michigan-state-spartans)
+Wednesday, December 9
+8:30 p.m. ET
+BTN
+[![Maryland Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mar.png)](https://www.actionnetwork.com/ncaab/odds/maryland-terrapins)  
+| Michigan State Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -4.5 -102  |  144.5 -115o / -105u  | -172  |  
+| Maryland Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +4.5 -120  |  144.5 -115o / -105u  | +142  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **Michigan State vs Maryland spread:** Michigan State -4.5 (-102), Maryland +4.5 (-120)
+  * **Michigan State vs Maryland over/under:** 144.5 (-115o / -105u)
+  * **Michigan State vs Maryland moneyline:** Michigan State -172, Maryland +142
+
+
+* * *
+## Michigan State vs Maryland College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/msud.png)
+### Michigan State Basketball
+As usual, Tom Izzo has tested his team in the non-conference. The [Spartans](https://www.actionnetwork.com/ncaab/odds/michigan-state-spartans) have already played [Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers), [Duke](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils) and [Arkansas](https://www.actionnetwork.com/ncaab/odds/arkansas-razorbacks), only suffering a setback in Knoxville. The Spartans are up four spots to No. 4 in the AP Top 25 this week, though KenPom is not as sold, ranking them No. 15.
+The Spartans are 35th in adjusted offensive efficiency and are led by Wooden Award candidate Jeremy Fears Jr. The junior is averaging 16.9 points and 9.6 assists and is the team's only scorer in double figures.
+The team leans into "Strength in Numbers," with 11 players averaging at least 4.3 points per game and 11 averaging at least 10 minutes per night.
+However, Fears is far from the only name to know. Sophomore forward Jordan Scott is second on the team in points and blocks, averaging 9.8 points and 1.6 blocks per game. A Virginia native, Scott will be looking to have a big night in front of many family and friends from the DMV.
+Five-star freshman Jasiah Jervis is averaging 8.7 points and shooting 37.8% from downtown. His 3-and-D skill set could make him a first-round NBA draft pick next June. He leads the team with 17 triples, but the Spartans, as a whole, have excelled from deep.
+Michigan State shoots 39.2% from 3, which ranks 19th nationally. Fears is shooting 39% on his first 23 attempts, and if it holds, he would increase his 3-point percentage by seven percent over last season.
+The Spartans also excel defending the paint as they are 29th in 2-point percentage defense. They are 14th in adjusted defensive efficiency overall.
+![Alex Hinton](https://lh3.googleusercontent.com/a/AAcHTtdCcM55n68o-ipPVMqHryJc6aEHOMzGs8QtOXa-=s96-c)
+[Alex Hinton](https://www.actionnetwork.com/picks/profile/AlHinton_23)
+Last 30d: 104-146-3 (-20.5u)
+Follow
+![NE](https://static.sprtactn.co/teamlogos/nfl/100/ne.png)
+![SEA](https://static.sprtactn.co/teamlogos/nfl/100/sea.png)
+Patriots @ Seahawks Picks
+Sep 9th
+/
+8:20 PM on NBC/Peacock
+•
+292.2k bets
++101 (1.25u)
+Copy Bet
+![MSU](https://static.sprtactn.co/teamlogos/ncaab/100/msud.png)
+![MD](https://static.sprtactn.co/teamlogos/ncaab/100/mar.png)
+Michigan St @ Maryland Picks
+Today
+/
+8:30 PM on BTN
+•
+10.3k bets
+MSU -3.5
+-110 (0.5u)
+![Fanatics MI](https://assets.actionnetwork.com/426794_Fanatics.png)
+Bet Now
+Copy Bet
+See All
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mar.png)
+### Maryland Basketball
+After 12-21 record in Year 1 of the Buzz Williams era, Year 2 has not gone much better, as the Terps will enter tonight's game at 5-5. An inability to beat quality opponents has been the story of his tenure thus far. Against KenPom top-80 opponents, Maryland is 3-23 since the start of last season.
+[Maryland](https://www.actionnetwork.com/ncaab/odds/maryland-terrapins) had a chance to pick up Williams' first signature win in the third game of the season against Virginia. The Terps took an 11-point lead into halftime, but Virginia rallied for an 87-83 victory. Maryland picked up just its third victory over a top-80 opponent last time out, defeating [Ohio State](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes).
+Five-star freshman Baba Oladotun made the game-winner against the Buckeyes to give the Terps a 66-65 win. Oladotun is averaging 6.1 points and 2.4 rebounds.
+Forward Pharrel Payne, who followed Williams from Texas A&M, is averaging 16.5 points and 6.9 rebounds per game in his second season in College Park.
+Despite his senior leadership, Maryland has struggled at both ends of the floor. The Terps rank 67th in adjusted offensive efficiency and 86th in adjusted defensive efficiency.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/msud.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mar.png)
+## Michigan State vs. Maryland Pick, Betting Analysis
+Winning on the road in the Big Ten is never easy, though Michigan State's task may not be as difficult here.
+Maryland was just 3-7 at home in conference play last season, and all seven losses were by four points or more. The Terps would also have to beat a ranked team here, and Maryland is 0-11 against top-20 teams since the start of last season.
+One area Michigan State should have an advantage in this game is the 3-point line. While Michigan State is 19th in 3-point percentage, Maryland is 323rd in 3-point percentage defense.
+The Terps also shoot 30.6% from 3 themselves and rank 265th in 3-point percentage.
+If the Spartans have a sluggish road start, they could get back in the game with a 15- to 18-point edge from deep.
+Maryland is also 19-24 against the spread during Williams' tenure. The Spartans are 5-4 ATS this season and were 6-4 ATS in Big Ten road games last season.
+**Pick:[Michigan State -4.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3311230703&context=action-articles) (Play to -5.5)**
+* * *
+### How To Watch Michigan St vs Maryland
+Location:
+XFINITY Center in College Park, MD
+Date:
+Wed, Dec 9
+Tipoff Time:
+8:30 PM EST
+TV/Streaming:
+BTN
+Michigan St vs Maryland is scheduled for 8:30 PM EST live from XFINITY Center on Wednesday. The game will be broadcast on BTN.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://twitter.com/intent/tweet?text=Michigan%20State%20vs%20Maryland%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%209&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
+![Author Profile](https://images.actionnetwork.com/blog/2024/08/ahinton-150x150.jpg)
+About the Author
+Alex Hinton began sports betting toward the end of 2018. He got his first job in the industry with Action Network in 2021. Hinton joined Action as a College Sports Contributor, but he now also covers the MLB and NBA. Before joining Action, Hinton covered Michigan Athletics for GoBlueWolverine. 
+[Follow @AlHinton23 on X](https://x.com/AlHinton23)
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Michigan State vs Maryland Prediction
+Right Arrow
+Michigan State vs Maryland Odds
+Right Arrow
+Michigan State vs Maryland College Basketball Preview
+Right Arrow
+Michigan State Basketball
+Right Arrow
+Maryland Basketball
+Right Arrow
+Michigan State vs. Maryland Pick, Betting Analysis
+Right Arrow
+How To Watch Michigan St vs Maryland
+### Top Stories
+[![College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://images.actionnetwork.com/blog/2026/12/Jeremy-Fearsss.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
+NCAAB
+[College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
+Greg Waddell
+9 hours ago
+[![West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+Colby Marchio
+4 hours ago
+[![College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/Dallin.png)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
+NCAAB
+[College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
+Kyle Hunter
+5 hours ago
+[![Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+Carter Elliott
+4 hours ago
+[![Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/falsev.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+Ryan Minion
+7 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=697dde01-fa46-470c-8fa1-ec4b05785e29&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b2f0f475-f915-41fc-b2c6-cf949c38bc61&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=697dde01-fa46-470c-8fa1-ec4b05785e29&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b2f0f475-f915-41fc-b2c6-cf949c38bc61&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=93163d59-826d-467e-8cb4-05d9a5104097&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b2f0f475-f915-41fc-b2c6-cf949c38bc61&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7561&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=93163d59-826d-467e-8cb4-05d9a5104097&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b2f0f475-f915-41fc-b2c6-cf949c38bc61&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmichigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7561&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Utah State vs BYU Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9
+![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
+[Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
+Contributing Writer 
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 09, 2026, 10:06 AM EST
+Updated:
+Dec 09, 2026, 10:06 AM EST
+Credit:
+Mar 20, 2026; San Diego, CA, USA; Utah State Aggies guard Mason Falslev (12) and guard Elijah Perryman (1) react in the first half against the Villanova Wildcats during a first round game of the men’s 2026 NCAA Tournament at Viejas Arena. Mandatory Credit: Denis Poroy-Imagn Images
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The [Utah State](https://www.actionnetwork.com/ncaab/odds/utah-state-aggies) Aggies take on the [BYU](https://www.actionnetwork.com/ncaab/odds/byu-cougars) Cougars in Provo, Utah. Tip-off is set for 10 p.m. ET on Fox Sports 1.
+BYU is favored by 4.5 points on the spread with a moneyline of -205. The total is set at 163.5 points.
+Here’s my **Utah State vs. BYU prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 9, 2026.
+* * *
+## Utah State vs BYU Prediction
+**Pick:[ Utah State +4.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3311147911&context=action-articles&sport=basketball)**
+My**Utah State vs BYU best bet** is on the Aggies to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Utah State vs BYU Odds
+[![Utah State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uts.png)](https://www.actionnetwork.com/ncaab/odds/utah-state-aggies)
+Wednesday, Dec 9
+10 p.m. ET
+Fox Sports 1
+[![BYU Logo](https://assets.actionnetwork.com/773841_byu.png)](https://www.actionnetwork.com/ncaab/odds/byu-cougars)  
+| Utah State Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +4.5 -102  |  163.5 -110o / -110u  | +168  |  
+| BYU Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -4.5 -120  |  163.5 -110o / -110u  | -205  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **Utah State vs BYU spread:** Utah State +4.5 (-102), BYU -4.5 (-120)
+  * **Utah State vs BYU over/under:** 163.5 (-110o / -110u)
+  * **Utah State vs BYU moneyline:** Utah State +168, BYU -205
+
+
+* * *
+## Utah State vs BYU College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uts.png)
+### Utah State Basketball
+Utah State underwent a massive offseason overhaul, highlighted by hiring longtime [Northern Iowa](https://www.actionnetwork.com/ncaab/odds/northern-iowa-panthers) head coach Ben Jacobson to replace Jerrod Calhoun.
+The Aggies retained reigning Mountain West Player of the Year Mason Falslev, whose 20.8 points per game ranks 25th nationally.
+The senior boasts tremendous versatility at both ends of the floor, as he's also racking up over six rebounds per game.
+Falslev is one of three returning players from last season's core, as Jacobson also retained senior forward Karson Templin and redshirt freshman Kingston Tosi.
+Jacobson landed several experienced playmakers to bolster its backcourt, like Dallin Hall and Solomon Callaghan.
+Jacobson boasts a ton of experience, winning nearly 400 games at Northern Iowa over a 20-year span, and has implemented schematic systems far different than that of his predecessor at Utah State.
+While the Aggies’ offensive structure previously revolved around various guard-isolation sets in the half-court, Jacobson’s “pace-and-space” system is built on unselfish ball movement and multi-handler motion.
+In pairing Hall and Falslev, Utah State boasts two primary initiators who can play both on or off the ball, reducing the late-clock stagnation that often results from running isolation sets in the half-court.
+The Aggies' offense has emerged as one of the best in all of college basketball, ranking third in the country in scoring with 95.8 points per game.
+Utah State also protects the basketball far better than it did last season under Calhoun, ranking fourth in the nation with just nine turnovers.
+Jacobson emphasizes playing faster in transition to fit his roster’s athleticism, often implementing his trademark half-court motion actions that feature tight screening, backdoor cuts and high-post play through junior forward Will Hornseth.
+Bringing in Horneth’s physical low-post presence — alongside 6-foot-11 [Evansville](https://www.actionnetwork.com/ncaab/odds/evansville-aces) transfer Connor Turnbull — has allowed the Aggies to absorb contact and finish possessions with one-and-done rebounding.
+Utah State’s drastically improved physicality and rim deterrence in its frontcourt was made quite evident through its upset victories over [USC](https://www.actionnetwork.com/ncaab/odds/usc-trojans) and [SMU](https://www.actionnetwork.com/ncaab/odds/southern-methodist-mustangs).
+Jacobson’s bunch will surely require another impressive performance on the defensive end of the floor on Wednesday night, as it's matched up with a BYU squad that boats a top-15 offense in the country.
+![Ryan Minion](https://s3.amazonaws.com/tan-user-assets/profile_images/284665/1771025276588-9c63cf533c824c8b9df3401b5b4eb21b.jpg)
+[Ryan Minion](https://www.actionnetwork.com/picks/profile/VegasMinion)
+Last 30d: 276-245-6 (+36.6u)
+Follow
+![BOS](https://static.sprtactn.co/teamlogos/nba/100/bos.png)
+![ATL](https://static.sprtactn.co/teamlogos/nba/100/atl.png)
+Celtics @ Hawks Picks
+Dec 8th
+/
+7:00 PM on Amazon Prime Video
+•
+38.1k bets
+K.Flemings Pts+Rebs+Ast
+-110 (1.1u)
+![bet365 IL](https://assets.actionnetwork.com/240081_Bet365ALT.png)
+Bet Now
+Copy Bet
+https://discord.gg/wA7wc4GA3
+![WVU](https://assets.actionnetwork.com/896106_wvu2.png)
+![PITT](https://static.sprtactn.co/teamlogos/ncaab/100/pit.png)
+West Virginia @ Pittsburgh Picks
+Today
+/
+6:00 PM on ESPN2
+•
+15.8k bets
+PITT +2.5
+-110 (1.1u)
+Copy Bet
+https://discord.gg/ZXYvfevn9
+See All
+![Header First Logo](https://assets.actionnetwork.com/773841_byu.png)
+### BYU Basketball
+The 19th-ranked Cougars are off to a scorching start to head coach Kevin Young’s third year in Provo, winning eight of their first nine games.
+In their sole loss of the season to [Ole Miss](https://www.actionnetwork.com/ncaab/odds/ole-miss-rebels), BYU was missing its leading-scorer, Robert Wright III, and squandered a 14-point lead in the second half.
+Young was tasked with overhauling most of the team's roster, along with the Cougars' overall tactical approach to resolve last season's defensive struggles, 3-point shooting volatility and minimal depth.
+He successfully built his roster around returning Wright, and also made several schematic shifts largely focused on five-out spacing, higher 3-point volume and a heavy pressure full-court defense.
+The Cougars' roster features 10 newcomers, including several power-four transfers and incoming freshman and international additions to replace AJ Dybansta.
+Young landed former [Michigan State](https://www.actionnetwork.com/ncaab/odds/michigan-state-spartans) forward Jaxon Kohler, adding a versatile frontcourt threat who can step out and knock down triples.
+Kohler’s ability to score from outside the paint has been quite impactful, as it opens up driving lanes for the backcourt. It also allows for lineups that feature five perimeter threats playing at once.
+BYU brought in high-volume, efficient perimeter shooters, including Collin Chandler, Tyler Betsey and Jake Wahlin to replace lower-percentage departures.
+Chandler was a stellar portal acquisition from [Kentucky](https://www.actionnetwork.com/ncaab/odds/kentucky-wildcats), and he has quickly emerged as the Cougars’ second-leading scorer behind Wright with 19.9 points per game.
+The Cougars' offensive scheme leans into pushing the pace, and launching triples at an even higher clip than Young's prior teams. Chandler plays a huge role in that.
+Rather than funneling its entire offense through one or two ball handlers like last season's group, Young’s offense emphasizes shared ball movement around Wright, letting multiple shooters punish defenses that over-help.
+As a result, the Cougars' offense currently ranks 15th in the nation in scoring, racking up just shy of 90 points per game.
+BYU’s vast defensive improvements are mostly centered around its relentless full-court pressure, forcing 18 turnovers in each of its first nine games after doing so just twice all of last season.
+After giving up nearly 83 points per game in conference play, the Cougars' defense has thrived behind the efforts of Senegalese forward Khadim Mboup and freshman wing Bruce Branch III, among a few others.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uts.png)
+![Header Second Logo](https://assets.actionnetwork.com/773841_byu.png)
+## Utah State vs. BYU Pick, Betting Analysis
+In a matchup that pits Utah State’s spectacular perimeter shooting versus the Cougars’ elite depth and positional versatility, I expect the biggest difference maker to come on the defensive end of the floor.
+The Aggies are shooting nearly 42% from beyond the arc, relying on pulling defenders toward the ball for handoffs before flaring shooters open.
+BYU has struggled to consistently contest the 3-point line and prevent dribble penetration, making perimeter closeouts its biggest defensive vulnerability.
+While Young’s offense excels at punishing switches that often result from Wright’s downhill takes to the basket or his kick outs, Jacobson’s defensive system explicitly avoids automatic switching on perimeter screens and handoffs.
+The system forces ball-handlers to beat their primary defender against crowded passing lanes.
+I expect the Cougars’ transition offense to be thrown off by the Aggies’ half-court sets designed to slow the game down. That could result in BYU being taken out of its comfort zone.
+While I'm worried about Wright’s return to action and the game being played in Provo, I still favor backing Utah State on the spread.
+**Pick:[ Utah State +4.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3311147911&context=action-articles&sport=basketball)**
+* * *
+### How To Watch Utah State vs BYU
+Location:
+Marriott Center in Provo, UT
+Date:
+Wed, Dec 9
+Tipoff Time:
+10:00 PM EST
+TV/Streaming:
+Fox Sports 1
+Utah State vs BYU is scheduled for 10:00 PM EST live from Marriott Center on Wednesday. The game will be broadcast on Fox Sports 1.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://twitter.com/intent/tweet?text=Utah%20State%20vs%20BYU%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%209&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9)
+![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
+About the Author
+Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
+[Follow @vegasminion on X](https://x.com/vegasminion)
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Utah State vs BYU Prediction
+Right Arrow
+Utah State vs BYU Odds
+Right Arrow
+Utah State vs BYU College Basketball Preview
+Right Arrow
+Utah State Basketball
+Right Arrow
+BYU Basketball
+Right Arrow
+Utah State vs. BYU Pick, Betting Analysis
+Right Arrow
+How To Watch Utah State vs BYU
+### Top Stories
+[![College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://images.actionnetwork.com/blog/2026/12/Jeremy-Fearsss.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
+NCAAB
+[College Basketball Picks: 4 NCAAB Best Bets for Wednesday, December 9](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9)
+Greg Waddell
+9 hours ago
+[![West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[West Virginia vs Pitt Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+Colby Marchio
+4 hours ago
+[![College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/Dallin.png)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
+NCAAB
+[College Basketball Predictions, Picks: 3 Market Misreads for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9)
+Kyle Hunter
+5 hours ago
+[![Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[Michigan vs Rutgers Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/michigan-wolverines-vs-rutgers-scarlet-knights-prediction-pick-odds-college-basketball-wednesday-december-9)
+Carter Elliott
+4 hours ago
+[![Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://images.actionnetwork.com/blog/2026/12/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9.jpg)](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
+NCAAB
+[Michigan State vs Maryland Prediction, Pick, College Basketball Odds for Wednesday, Dec. 9](https://www.actionnetwork.com/ncaab/michigan-state-spartans-vs-maryland-terrapins-prediction-pick-odds-college-basketball-wednesday-december-9)
+Alex Hinton
+8 hours ago
+[![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+NCAAB
+[College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
+Kody Malstrom
+Dec 1, 2026 EST
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=7a896e88-a8a6-4810-acb6-cba9fad21a8b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=030e0002-2095-4bf3-ba39-b999bba3e244&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=7a896e88-a8a6-4810-acb6-cba9fad21a8b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=030e0002-2095-4bf3-ba39-b999bba3e244&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=db1cdc41-cf0d-4ffc-a31e-2075e5dc70ce&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=030e0002-2095-4bf3-ba39-b999bba3e244&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7548&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=db1cdc41-cf0d-4ffc-a31e-2075e5dc70ce&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=030e0002-2095-4bf3-ba39-b999bba3e244&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-byu-cougars-prediction-pick-odds-college-basketball-wednesday-december-9&tw_engaged_ms=7548&tw_iframe_status=0&tw_pid_src=2&tw_session_count=189&tw_session_id=1796853658831-547751000&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

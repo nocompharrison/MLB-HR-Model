@@ -1,4 +1,4 @@
-<!-- source: https://fanduel.com/research/ncaab | fetched: 2026-12-09 11:18 ET -->
+<!-- source: https://fanduel.com/research/ncaab | fetched: 2026-12-09 17:03 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # College Basketball Picks and Predictions Today: 3 Best Bets for Wednesday, Dec. 9
 ![Austan Kas](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://fanduel.com/research/author/austan-kas)
-1h
+7h
 Link
 ![College Basketball Picks and Predictions Today: 3 Best Bets for Wednesday, Dec. 9](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd9706e5a276601ffee0971557794b7300411560f-5088x3392.jpg%3Frect%3D555%2C102%2C4533%2C2243%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best College Basketball Picks in Summary**
@@ -36,7 +36,7 @@ _[College basketball odds](https://sportsbook.fanduel.com/navigation/ncaab) via 
 Michigan vs. Rutgers — 6:30 p.m. ET
 Moneyline
 Rutgers
-+180
++205
 Dec 9 11:30pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/michigan-@-rutgers-36417049)
 Odds/lines subject to change
 While [Michigan](https://sportsbook.fanduel.com/teams/college-basketball/michigan-wolverines/odds) enters on a three-game winning streak, [Rutgers](https://sportsbook.fanduel.com/teams/college-basketball/rutgers-scarlet-knights/odds) is capable of pulling off an upset at home. The Scarlet Knights rank 39th in KenPom’s adjusted offensive efficiency, just four spots behind Michigan. Rutgers’ ball security is encouraging against a Michigan squad that ranks 19th in adjusted tempo. Michigan has already lost four games, and its perimeter defense offers Rutgers a potential avenue to a home upset.
@@ -44,7 +44,7 @@ While [Michigan](https://sportsbook.fanduel.com/teams/college-basketball/michiga
 Michigan State vs. Maryland — 8:30 p.m. ET
 Moneyline
 Maryland
-+138
++142
 Dec 10 1:30am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/michigan-state-@-maryland-36417097)
 Odds/lines subject to change
 [Michigan State](https://sportsbook.fanduel.com/teams/college-basketball/michigan-state-spartans/odds) is fourth in the AP Poll but 16th in KenPom’s rankings. [Maryland](https://sportsbook.fanduel.com/teams/college-basketball/maryland-terrapins/odds) is coming off a 66-65 road victory over Ohio State and has played the nation’s 47th-toughest schedule, per KenPom. The Terrapins secure 40.3% of available offensive rebounds, nearly matching Michigan State’s 40.5% clip. If Maryland can limit the Spartans’ perimeter scoring and generate second-chance opportunities, a home upset is within reach.
@@ -52,8 +52,8 @@ Odds/lines subject to change
 Utah State vs. BYU — 10:00 p.m. ET
 Spread
 BYU
--5.5
--105
+-4.5
+-114
 Dec 10 3:00am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/utah-state-@-byu-36417095)
 Odds/lines subject to change
 Despite being a 5.5-point road underdog, [Utah State](https://sportsbook.fanduel.com/teams/college-basketball/utah-state-aggies/odds) grades out ahead of [BYU](https://sportsbook.fanduel.com/teams/college-basketball/byu-cougars/odds) in KenPom’s rankings and Torvik rankings. The Aggies sit 18th in KenPom, nine spots ahead of BYU. Both teams boast top-11 adjusted offenses, which is why the total is pretty darn high (163.5), but Utah State ranks 34th in adjusted defensive efficiency, compared to 76th for BYU. Both enter with 8-1 records, and the Aggies have the offensive firepower and defensive efficiency to keep this rivalry game close.
@@ -77,22 +77,22 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Wednesday, Dec. 9](https://fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9)
-1h
+7h
 Get today's best college basketball picks and predictions for Wednesday, December 9, featuring expert NCAAB betting analysis, odds and player props.
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [BYU vs Utah State College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/byu-vs-utah-state-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-4h
+9h
 Find BYU vs. Utah State predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/byu-vs-utah-state-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Michigan State vs Maryland College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/michigan-state-vs-maryland-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-8h
+13h
 Find Michigan State vs. Maryland predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/michigan-state-vs-maryland-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [West Virginia vs Pittsburgh College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/west-virginia-vs-pittsburgh-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-8h
+13h
 Find West Virginia vs. Pittsburgh predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/west-virginia-vs-pittsburgh-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 
@@ -112,10 +112,10 @@ START YOUR OWN WINNING STREAK
 # West Virginia vs Pittsburgh College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9
 ![Data Skrive](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![West Virginia vs Pittsburgh College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F4e8f29ac13958a4ea013cb75bb6bdb6161b117f8-5100x3400.jpg%3Frect%3D0%2C438%2C5100%2C2524%26w%3D964%26h%3D477&w=1920&q=100)
-The West Virginia Mountaineers (7-2) will attempt to build on a three-game win streak when they visit the Pittsburgh Panthers (10-0) on December 9, 2026. The Panthers have won 10 games in a row.
+The West Virginia Mountaineers (7-2) take a three-game win streak into a road matchup with the Pittsburgh Panthers (10-0), winners of 10 straight.
 Before you place your bet on this matchup at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
 ## West Virginia vs. Pittsburgh Game Info and Odds
   * **Game day:** Wednesday, December 9, 2026
@@ -127,34 +127,36 @@ Before you place your bet on this matchup at FanDuel Sportsbook, here are the [N
 
 ## West Virginia vs. Pittsburgh Picks and Prediction
 _All college basketball win probability predictions and picks are according to numberFire._  
-**Prediction:** West Virginia win (54.2%)
-Before you bet on Wednesday's West Virginia-Pittsburgh spread (West Virginia -2.5) or over/under (135.5 points), read the betting trends and insights below.
+**Prediction:** West Virginia win (53.8%)
+Before you bet on Wednesday's West Virginia-Pittsburgh spread (West Virginia -2.5) or total (137.5 points), check out the betting trends and insights below.
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
 ## West Virginia vs. Pittsburgh: ATS Betting Stats and Trends
-  * West Virginia has put together a 6-3-0 ATS record so far this year.
-  * Pittsburgh has covered nine times in 10 games with a spread this year.
-  * As a 2.5-point underdog or more in 2026-27, Pittsburgh is 2-0 against the spread compared to the 4-2 ATS record West Virginia puts up as a 2.5-point favorite.
+  * West Virginia has compiled a 6-3-0 ATS record so far this year.
+  * Pittsburgh has put together a 9-1-0 record against the spread this year.
+  * West Virginia covers the spread when it is a 2.5-point favorite or more 66.7% of the time. That's less often than Pittsburgh covers as an underdog of 2.5 or more (100%).
   * The Mountaineers covered the spread in a higher percentage of their home games than away games last season. They covered 10 times in 18 opportunities when playing at home, and they covered three times in nine opportunities in road games.
-  * In 2025-26 against the spread, the Panthers had a better winning percentage at home (.500, 9-9-0 record) than on the road (.455, 5-6-0).
+  * Against the spread, the Panthers performed better at home (9-9-0) than on the road (5-6-0) last year.
 
 
 ## West Virginia vs. Pittsburgh: Moneyline Betting Stats
-  * West Virginia has been listed as the moneyline favorite six times this season and has come away with a win in all of those games.
-  * The Mountaineers have been a -134 moneyline favorite on six occasions this season and won every game.
-  * Pittsburgh has not yet lost a game it was the moneyline underdog this season, going 3-0.
-  * The Panthers have played as a moneyline underdog of +112 or longer in just two games this season, which they won both.
-  * West Virginia has an implied victory probability of 57.3% according to the moneyline set for this matchup.
+  * West Virginia has been named as the moneyline favorite six times this year and has yet to lose any of those games.
+  * The Mountaineers have not lost in six games this year when favored by -150 or better on the moneyline.
+  * Pittsburgh has won all three of the games it has been the underdog on the moneyline this season.
+  * The Panthers have played as a moneyline underdog of +126 or longer in just two games this season, which they won both.
+  * West Virginia has an implied victory probability of 60% according to the moneyline set for this matchup.
 
 
 ## West Virginia vs. Pittsburgh Head-to-Head Comparison
-  * Last year, West Virginia was 292nd in college basketball on offense (70.6 points scored per game) and 14th-best on defense (65.7 points conceded).
-  * With 31.3 rebounds per game and 30 rebounds allowed, West Virginia was 218th and 106th in college basketball, respectively, last season.
-  * West Virginia was 264th in college basketball in assists (12.7 per game) last season.
-  * Last season, West Virginia was 121st in the country in turnovers committed (10.4 per game) and 172nd in turnovers forced (11.1).
-  * With 70.5 points per game on offense, Pittsburgh was 293rd in the country last year. On defense, it ceded 71.8 points per contest, which ranked 120th in college basketball.
-  * Last season Pittsburgh grabbed 31.4 rebounds per game (215th-ranked in college basketball) and ceded 29.3 rebounds per contest (70th-ranked).
-  * Last year Pittsburgh ranked 226th in college basketball in assists, averaging 13.2 per game.
-  * Pittsburgh committed 10.7 turnovers per game (162nd-ranked in college basketball) this season, while forcing 10.1 turnovers per contest (271st-ranked).
+  * West Virginia outscores opponents by 16.1 points per game (scoring 78.9 per game to rank 156th in college basketball while giving up 62.8 per contest to rank 20th in college basketball) and has a +145 scoring differential overall.
+  * Miles Sadler's 17.7 points per game lead West Virginia and are 105th in the nation.
+  * Pittsburgh puts up 81.2 points per game (113th in college basketball) while giving up 64.4 per contest (35th in college basketball). It has a +168 scoring differential and outscores opponents by 16.8 points per game.
+  * Baye Ndongo is ranked 74th in the country with a team-high 18.5 points per game.
+  * The Mountaineers rank 226th in college basketball at 32.1 rebounds per game. That's 3.9 more than the 28.2 their opponents average.
+  * Brenen Lorient is 571st in college basketball play with five rebounds per game to lead the Mountaineers.
+  * The Panthers are 154th in the country at 33.7 rebounds per game. That's 4.2 more than the 29.5 their opponents average.
+  * Ndongo's 10.6 rebounds per game lead the Panthers and rank eighth in the nation.
+  * West Virginia ranks 76th in college basketball with 104.1 points scored per 100 possessions, and 48th in college basketball defensively with 82.8 points conceded per 100 possessions.
+  * The Panthers' 103.6 points per 100 possessions on offense rank 85th in college basketball, and the 82.2 points they concede per 100 possessions rank 40th in college basketball.
 
 
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
@@ -162,22 +164,22 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Wednesday, Dec. 9](https://fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9)
-1h
+7h
 Get today's best college basketball picks and predictions for Wednesday, December 9, featuring expert NCAAB betting analysis, odds and player props.
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [BYU vs Utah State College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/byu-vs-utah-state-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-4h
+9h
 Find BYU vs. Utah State predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/byu-vs-utah-state-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Michigan State vs Maryland College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/michigan-state-vs-maryland-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-8h
+13h
 Find Michigan State vs. Maryland predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/michigan-state-vs-maryland-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [West Virginia vs Pittsburgh College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/west-virginia-vs-pittsburgh-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-8h
+13h
 Find West Virginia vs. Pittsburgh predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/west-virginia-vs-pittsburgh-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 
@@ -197,11 +199,11 @@ START YOUR OWN WINNING STREAK
 # Michigan State vs Maryland College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9
 ![Data Skrive](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://fanduel.com/research/author/data-skrive)
-8h
+13h
 Link
 ![Michigan State vs Maryland College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8c921888f2f0935b247d688b204096170d0bf00f-4371x2914.jpg%3Frect%3D0%2C376%2C4371%2C2163%26w%3D964%26h%3D477&w=1920&q=100)
-The Michigan State Spartans (8-1, 1-0 Big Ten) will attempt to continue a four-game win streak when they visit the Maryland Terrapins (5-5, 1-0 Big Ten) on December 9, 2026 at XFINITY Center.
-Before you place your bet on this matchup at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
+The Michigan State Spartans (8-1, 1-0 Big Ten) hope to extend a four-game win streak when they visit the Maryland Terrapins (5-5, 1-0 Big Ten) on December 9, 2026 at XFINITY Center.
+Before you place your bet on this game at FanDuel Sportsbook, here are the [NCAA basketball odds and spreads](https://sportsbook.fanduel.com/navigation/ncaab) you need to know.
 ## Michigan State vs. Maryland Game Info and Odds
   * **Game day:** Wednesday, December 9, 2026
   * **Game time:** 8:30 p.m. ET
@@ -212,34 +214,36 @@ Before you place your bet on this matchup at FanDuel Sportsbook, here are the [N
 
 ## Michigan State vs. Maryland Picks and Prediction
 _All college basketball win probability predictions and picks are according to numberFire._  
-**Prediction:** Michigan State win (78.1%)
-To help you make an informed wager on Michigan State-Maryland outing (in which Michigan State is a 4.5-point favorite and the over/under is set at 146.5 points), here are a few betting trends and insights for Wednesday's game.
+**Prediction:** Michigan State win (77.4%)
+Here's a look at some betting trends for Michigan State (-3.5) versus Maryland on Wednesday. The total is set at 143.5 points for this game.
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
 ## Michigan State vs. Maryland: ATS Betting Stats and Trends
-  * Michigan State is 5-4-0 ATS this season.
-  * Maryland has won three games against the spread this season, while failing to cover seven times.
-  * Michigan State covers the spread when it is a 4.5-point favorite or more 57.1% of the time. That's less often than Maryland covers as an underdog of 4.5 or more (100%).
-  * The Spartans did a better job covering the spread on the road (6-4-0) than they did at home (8-9-0) last season.
-  * The Terrapins were better against the spread away (6-6-0) than at home (7-8-0) last season.
+  * Michigan State has covered five times in nine matchups with a spread this season.
+  * Maryland is 3-7-0 ATS this season.
+  * Maryland covers the spread when it is a 3.5-point underdog or more 100% of the time. That's more often than Michigan State covers as a favorite of 3.5 or more (57.1%).
+  * Against the spread last year, the Spartans played worse when played at home, covering eight times in 17 home games, and six times in 10 road games.
+  * The Terrapins' winning percentage against the spread at home was .467 (7-8-0) last season. Away, it was .500 (6-6-0).
 
 
 ## Michigan State vs. Maryland: Moneyline Betting Stats
   * Michigan State has been the moneyline favorite in six games this season and has come away with the win five times (83.3%) in those contests.
-  * The Spartans have yet to lose in four games when named as moneyline favorite of -200 or better.
-  * Maryland is 1-2 in games it was the underdog on the moneyline (winning 33.3% of those games).
-  * The Terrapins have played as a moneyline underdog of +164 or longer in just two games this season, which they split 1-1.
-  * The moneyline set for this matchup implies Michigan State has a 66.7% chance of walking away with the win.
+  * The Spartans have not lost in five games this year when favored by -172 or better on the moneyline.
+  * Maryland has won one of the three games it was the moneyline underdog this season (33.3%).
+  * The Terrapins have played as a moneyline underdog of +142 or longer in just two games this season, which they split 1-1.
+  * Michigan State has an implied victory probability of 63.2% according to the moneyline set for this matchup.
 
 
 ## Michigan State vs. Maryland Head-to-Head Comparison
-  * With 78.8 points scored per game and 68.3 points conceded last season, Michigan State was 101st in the nation offensively and 41st on defense.
-  * Last season, Michigan State was 17th-best in college basketball in rebounds (36.7 per game) and best in rebounds conceded (25.4).
-  * Michigan State was fourth-best in the country in assists (18.6 per game) last year.
-  * Michigan State committed 10.8 turnovers per game last year and forced 9.4 per game, ranking 174th and 323rd, respectively, in college basketball.
-  * With 69.7 points per game on offense, Maryland was 315th in the nation last year. Defensively, it surrendered 76.6 points per contest, which ranked 256th in college basketball.
-  * Maryland was 177th in college basketball with 32 rebounds per game. Meanwhile, it ranked 85th with 29.6 rebounds allowed per game.
-  * When it comes to assists, Maryland dished out only 10.5 per contest (fourth-worst in college basketball).
-  * Last year Maryland averaged 11.6 turnovers per game (250th-ranked in college basketball) and forced 9.5 turnovers per contest (317th-ranked).
+  * Michigan State has a +140 scoring differential, topping opponents by 15.6 points per game. It is putting up 81.9 points per game to rank 103rd in college basketball and is allowing 66.3 per outing to rank 57th in college basketball.
+  * Jeremy Fears Jr.'s 16.9 points per game lead Michigan State and rank 131st in college basketball.
+  * Maryland has a +72 scoring differential, topping opponents by 7.2 points per game. It is putting up 79.5 points per game, 140th in college basketball, and is giving up 72.3 per contest to rank 187th in college basketball.
+  * Pharrel Payne is 153rd in the nation with a team-high 16.5 points per game.
+  * The Spartans are 28th in the country at 38 rebounds per game. That's 11.3 more than the 26.7 their opponents average.
+  * Jordan Scott paces the Spartans with 5.6 rebounds per game (398th in college basketball play).
+  * The Terrapins win the rebound battle by 7.6 boards on average. They record 34.2 rebounds per game, 136th in college basketball, while their opponents pull down 26.6.
+  * Payne's 6.9 rebounds per game lead the Terrapins and rank 160th in the nation.
+  * Michigan State scores 104.7 points per 100 possessions (63rd in college basketball), while allowing 84.8 points per 100 possessions (69th in college basketball).
+  * The Terrapins rank 115th in college basketball with 101 points scored per 100 possessions, and 200th defensively with 91.8 points conceded per 100 possessions.
 
 
 _Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
@@ -247,22 +251,22 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Wednesday, Dec. 9](https://fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9)
-1h
+7h
 Get today's best college basketball picks and predictions for Wednesday, December 9, featuring expert NCAAB betting analysis, odds and player props.
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-wednesday-dec-9)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [BYU vs Utah State College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/byu-vs-utah-state-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-4h
+9h
 Find BYU vs. Utah State predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/byu-vs-utah-state-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Michigan State vs Maryland College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/michigan-state-vs-maryland-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-8h
+13h
 Find Michigan State vs. Maryland predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/michigan-state-vs-maryland-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [West Virginia vs Pittsburgh College Basketball Prediction, Odds, Picks, Best Bets for Dec. 9](https://fanduel.com/research/west-virginia-vs-pittsburgh-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
-8h
+13h
 Find West Virginia vs. Pittsburgh predictions, betting odds, moneyline, spread, over/under and more for the Dec. 9 college basketball matchup.
 [](https://fanduel.com/research/west-virginia-vs-pittsburgh-college-basketball-predictions-odds-picks-best-bets-for-12-9-2026)
 
