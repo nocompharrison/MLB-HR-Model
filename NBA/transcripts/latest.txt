@@ -1,58 +1,35 @@
-# NBA transcripts | 2026-12-08 | updated 2026-12-08 18:50 ET
+# NBA transcripts | 2026-12-09 | updated 2026-12-09 11:07 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 23 files in NBA/transcripts/2026-12-08:
-NBA/transcripts/2026-12-08/1imhq2pwhqE_NBAGamblingPod_NBA_Cup_Semifinal_Picks_12_8_26_NBA_Bets_Player_Props_and_Predictions.txt
-NBA/transcripts/2026-12-08/78vfjH4LDq4_LockedOnNBA_TRADE_BUZZ_How_Anthony_Davis_Rumors_IMPACT_Warriors_Raptors_Hawks_NBA.txt
-NBA/transcripts/2026-12-08/9k4eqVes68U_WagerTalk_NBA_Cup_Picks_Predictions_Tuesday_Best_Bets_Profit_Picks_12_8.txt
-NBA/transcripts/2026-12-08/D2GkwUsVJIw_PickDawgz_NBA_Picks_Predictions_For_Today_Tuesday_12_8_26_FREE_NBA_Best_Bets_and.txt
-NBA/transcripts/2026-12-08/D2wpqA4vT2o_WagerTalk_NBA_Cup_BEST_Bets_Celtics_vs_Hawks_Spurs_vs_Grizzlies_Steve_Seagrave.txt
-NBA/transcripts/2026-12-08/DnrbqPeImaE_SportsLine_NBA_Cup_Bets_Champions_League_College_Basketball_Picks_Early_Edge.txt
-NBA/transcripts/2026-12-08/EAXWEgCCg_U_Stokastic_NBA_DFS_Strategy_Tuesday_12_8_26_DraftKings_FanDuel_NBA_Lineup_Picks.txt
-NBA/transcripts/2026-12-08/E_C0-S7TJxo_FantasyAlarm_NBA_DFS_Picks_Today_12_8_DraftKings_Lineup_Strategy_Top_Values.txt
-NBA/transcripts/2026-12-08/EeTWC5iD44k_CallingOurShot_28_6_Run_Tuesday_s_NBA_Best_Picks_and_Predictions_for_December_8th.txt
-NBA/transcripts/2026-12-08/FaHCTNDynAI_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_December_8th.txt
-NBA/transcripts/2026-12-08/NLg7cSnkSGQ_LockedOnNBA_Scottie_Barnes_54_Points_DESTROYS_the_Hornets_Steph_Curry_s_Return_vs.txt
-NBA/transcripts/2026-12-08/RyjGtvqfPmA_KrisFDHelp_NBA_FanDuel_DFS_Top_Plays_12_8_26.txt
-NBA/transcripts/2026-12-08/V20AzIPBeec_ActionNetwork_NBA_Cup_Semifinals_Picks_Player_Props_Best_Bets_for_Tuesday_12_8_Bucke.txt
-NBA/transcripts/2026-12-08/VTtZF1xZP0c_PickDawgz_NBA_Picks_Today_12_8_26_Best_Tuesday_NBA_Bets_are_ON_DECK.txt
-NBA/transcripts/2026-12-08/WqM0J58kRV0_PickDawgz_NBA_Alternate_Line_Prediction_12_08_26_The_Extendo_Clip.txt
-NBA/transcripts/2026-12-08/auzB86SpeFg_FantasyAces_Best_NBA_Picks_Bets_for_Tuesday_12_08.txt
-NBA/transcripts/2026-12-08/einO597MugI_DFSArmy_NBA_Pre_Lock_Show_Top_DFS_Picks_and_Strategy_for_DraftKings_and_FanDue.txt
-NBA/transcripts/2026-12-08/ff9Ee5Amxyo_SportsLine_NBA_Cup_Picks_Today_BEST_BETS_for_Tuesday_s_Games.txt
-NBA/transcripts/2026-12-08/khzaiDXCun4_LandYourBets_8_NBA_Player_Prop_Looks_For_Tuesday_December_8_Free_NBA_Cup_Semifinals.txt
-NBA/transcripts/2026-12-08/lZ2APvO7e9s_JayMoney_Tuesday_NBA_Talk_With_Jay_Money_The_Shark.txt
-NBA/transcripts/2026-12-08/rTQBJCvptaY_WagerTalk_NBA_Cup_Picks_Predictions_Tuesday_Best_Bets_Profit_Picks_12_8.txt
-NBA/transcripts/2026-12-08/tQ3D1zSOBhI_PickDawgz_NBA_Picks_Tuesday_12_8_26_Jay_s_NBA_Jam_Session.txt
-NBA/transcripts/2026-12-08/yUOvkWS6afA_PickDawgz_SAN_ANTONIO_SPURS_VS_MEMPHIS_GRIZZLIES_FREE_NBA_PICK_PREDICTION_The_Ya.txt
+# 1 files in NBA/transcripts/2026-12-09:
+NBA/transcripts/2026-12-09/Mv84DgTTfkk_LockedOnNBA_REACTION_Boston_Celtics_Star_Jayson_Tatum_DOMINATES_Wemby_TAKES_OVER_F.txt
+# also filed this run under the slate their titles name: NBA/transcripts/2026-12-08, NBA/transcripts/2026-12-10
 
 # this run:
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-08/dHYBR4FdyMY_WagerTalk_Daily_Double_NBA_Cup_Semifinals_BEST_Bets_Celtics_vs_Hawks_Spurs_vs_Gr.txt  (2,334 words)
+NEW     NBA/transcripts/2026-12-08/Bt4cjMEFAUo_WagerTalk_NBA_Cup_Semifinals_BEST_Bets_Celtics_vs_Hawks_Spurs_vs_Grizzlies_Nick.txt  (1,675 words)
+NEW     NBA/transcripts/2026-12-08/-FGia-zbr0g_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_12_8_26.txt  (8,591 words)
 UPCOMING RotoGrinders EQsQ97NLWe0 NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/10/2  (not aired yet - scheduled for 12/10/26 5:40PM)
-NOCAPS  RotoGrinders -FGia-zbr0g NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/8/26  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-08/einO597MugI_DFSArmy_NBA_Pre_Lock_Show_Top_DFS_Picks_and_Strategy_for_DraftKings_and_FanDue.txt  (6,259 words, via Groq)
+NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-UPCOMING Stokastic QAe86l0jVUA NBA DFS Strategy Thursday 12/10/26 | DraftKings & FanDuel NB  (not aired yet - scheduled for 12/10/26 9:00AM)
-UPCOMING Stokastic PIK1w8GCy94 NBA DFS Live Before Lock (Thursday 12/10/26) | DraftKings &   (not aired yet - scheduled for 12/10/26 6:00PM)
-UPCOMING Stokastic o13T91eQVsI NBA DFS Live Before Lock (Friday 12/11/26) | DraftKings & Fa  (not aired yet - scheduled for 12/11/26 7:00PM)
-NOCAPS  Stokastic LFzgN7FJsmo NBA DFS Live Before Lock (Tuesday 12/8/26) | DraftKings & Fa  (no captions; Groq: still live - audio not final yet)
+NEW     NBA/transcripts/2026-12-08/LFzgN7FJsmo_Stokastic_NBA_DFS_Live_Before_Lock_Tuesday_12_8_26_DraftKings_FanDuel_NBA_Lineup.txt  (5,451 words)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-09/Mv84DgTTfkk_LockedOnNBA_REACTION_Boston_Celtics_Star_Jayson_Tatum_DOMINATES_Wemby_TAKES_OVER_F.txt  (6,872 words)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine 2bzsq2eQFdE Champions League Bets + NHL Picks + College Basketball | Ear  (not aired yet - scheduled for 12/08/26 7:00PM)
+NOCAPS  SportsLine 2bzsq2eQFdE Champions League Bets + NHL Picks + College Basketball | Ear  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-10/nkRvmiJ82HI_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_December_10th.txt  (8,882 words)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
