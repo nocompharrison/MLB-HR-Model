@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-10 16:09 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-10 18:05 ET -->
 
 
 ---
@@ -323,7 +323,7 @@ Your command centre for offers
 
 The NBA schedule has been fairly light during the NBA Cup knockout rounds, though that all changes on Thursday evening with 26 of 30 teams in action after a rare Wednesday with no games. The four NBA Cup semifinalists will be the only squads out on Thursday, with the NBA Cup Final looming on Friday. With so many options to choose from, let’s break down the best options for your Thursday DFS lineups.
 
-[![Image 37: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-OR)
+[![Image 37: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -349,7 +349,7 @@ T&CS Apply. View Here.
 
 *   Trade on Sports to Culture, Financials, Crypto and More
 
-[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-OR)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Here are the best DFS picks for Thursday night’s 13-game slate. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -372,11 +372,11 @@ Here are the best DFS picks for Thursday night’s 13-game slate. Be sure to[che
 
 ![Image 46](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10201.png)Tyrese Haliburton
 
-[![Image 47: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/polymarket_or)[O/U Points Scored (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/polymarket_or)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/polymarket_or)
+[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/kalshi_sc)[O/U Points Scored (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/kalshi_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/kalshi_sc)
 
-[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_or)[O/U Total Rebounds (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_or)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_or)
+[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_sc)[O/U Total Rebounds (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_sc)
 
-[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_or)[O/U Total Assists (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_or)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_or)
+[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_sc)[O/U Total Assists (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_sc)
 
 [![Image 50](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/tyrese_haliburton/player_106365 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -390,11 +390,11 @@ He and the Pacers take on a Wizards squad that has struggled greatly on the defe
 
 ![Image 51](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10196.png)Daniss Jenkins
 
-[![Image 52: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681149/polymarket_or)[O/U Points Scored (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_points/681149/polymarket_or)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681149/polymarket_or)
+[![Image 52: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681149/polymarket_sc)[O/U Points Scored (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_points/681149/polymarket_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681149/polymarket_sc)
 
-[![Image 53: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681149/kalshi_or)[O/U Total Rebounds (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681149/kalshi_or)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681149/kalshi_or)
+[![Image 53: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681149/kalshi_sc)[O/U Total Rebounds (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681149/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681149/kalshi_sc)
 
-[![Image 54: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681149/kalshi_or)[O/U Total Assists (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681149/kalshi_or)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/681149/kalshi_or)
+[![Image 54: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681149/kalshi_sc)[O/U Total Assists (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681149/kalshi_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/681149/kalshi_sc)
 
 [![Image 55](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/daniss_jenkins/player_207719 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -408,11 +408,11 @@ We last saw Jenkins in the NBA Cup quarterfinals, when the 25-year-old nearly he
 
 ![Image 56](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10212.png)Josh Hart
 
-[![Image 57: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_or)[O/U Points Scored (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_or)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_or)
+[![Image 57: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_sc)[O/U Points Scored (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/kalshi_sc)
 
-[![Image 58: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/kalshi_or)[O/U Total Rebounds (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/kalshi_or)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/kalshi_or)
+[![Image 58: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/underdog_sc)[O/U Total Rebounds (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/underdog_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/underdog_sc)
 
-[![Image 59: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/polymarket_or)[O/U Total Assists (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/polymarket_or)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/polymarket_or)
+[![Image 59: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/polymarket_sc)[O/U Total Assists (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/polymarket_sc)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/polymarket_sc)
 
 [![Image 60](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/josh_hart/player_69883 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -426,11 +426,11 @@ More will likely be asked of him on the offensive end against the Hornets on Thu
 
 ![Image 61](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10192.png)Peyton Watson
 
-[![Image 62: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680983/kalshi_or)[O/U Points Scored (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_points/680983/kalshi_or)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680983/kalshi_or)
+[![Image 62: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680983/kalshi_sc)[O/U Points Scored (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_points/680983/kalshi_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680983/kalshi_sc)
 
-[![Image 63: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680983/kalshi_or)[O/U Total Rebounds (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680983/kalshi_or)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680983/kalshi_or)
+[![Image 63: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680983/kalshi_sc)[O/U Total Rebounds (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680983/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680983/kalshi_sc)
 
-[![Image 64: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680983/kalshi_or)[O/U Total Assists (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680983/kalshi_or)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680983/kalshi_or)
+[![Image 64: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680983/kalshi_sc)[O/U Total Assists (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680983/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680983/kalshi_sc)
 
 [![Image 65](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/peyton_watson/player_174671 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -444,11 +444,11 @@ Thursday marks his third meeting with Miami as a part of his new squad, with the
 
 ![Image 66](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10194.png)Daniel Gafford
 
-[![Image 67: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681150/kalshi_or)[O/U Points Scored (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_points/681150/kalshi_or)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681150/kalshi_or)
+[![Image 67: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681150/kalshi_sc)[O/U Points Scored (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_points/681150/kalshi_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681150/kalshi_sc)
 
-[![Image 68: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681150/underdog_or)[O/U Total Rebounds (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681150/underdog_or)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681150/underdog_or)
+[![Image 68: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681150/polymarket_sc)[O/U Total Rebounds (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681150/polymarket_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681150/polymarket_sc)
 
-[![Image 69: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681150/kalshi_or)[O/U Total Assists (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681150/kalshi_or)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/681150/kalshi_or)
+[![Image 69: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681150/kalshi_sc)[O/U Total Assists (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681150/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/681150/kalshi_sc)
 
 [![Image 70](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/daniel_gafford/player_132774 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -462,11 +462,11 @@ The 28-year-old seems to have added to his game this offseason and now has the a
 
 ![Image 71](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10211.png)Jalen Green
 
-[![Image 72: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680982/underdog_or)[O/U Points Scored (@ BRK)](https://lineups.go.metabet.io/bet/nba_game_player_points/680982/underdog_or)[13.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680982/underdog_or)
+[![Image 72: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680982/underdog_sc)[O/U Points Scored (@ BRK)](https://lineups.go.metabet.io/bet/nba_game_player_points/680982/underdog_sc)[13.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680982/underdog_sc)
 
-[![Image 73: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680982/underdog_or)[O/U Total Rebounds (@ BRK)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680982/underdog_or)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680982/underdog_or)
+[![Image 73: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680982/underdog_sc)[O/U Total Rebounds (@ BRK)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680982/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680982/underdog_sc)
 
-[![Image 74: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680982/kalshi_or)[O/U Total Assists (@ BRK)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680982/kalshi_or)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680982/kalshi_or)
+[![Image 74: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680982/kalshi_sc)[O/U Total Assists (@ BRK)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680982/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680982/kalshi_sc)
 
 [![Image 75](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/jalen_green/player_147559 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -480,11 +480,11 @@ Green will now look to build off his strong debut when he takes on one of the le
 
 ![Image 76](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10220.png)Scottie Barnes
 
-[![Image 77: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680984/underdog_or)[O/U Points Scored (@ MIL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680984/underdog_or)[27.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680984/underdog_or)
+[![Image 77: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680984/underdog_sc)[O/U Points Scored (@ MIL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680984/underdog_sc)[27.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680984/underdog_sc)
 
-[![Image 78: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680984/underdog_or)[O/U Total Rebounds (@ MIL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680984/underdog_or)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680984/underdog_or)
+[![Image 78: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680984/underdog_sc)[O/U Total Rebounds (@ MIL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680984/underdog_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680984/underdog_sc)
 
-[![Image 79: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680984/kalshi_or)[O/U Total Assists (@ MIL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680984/kalshi_or)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680984/kalshi_or)
+[![Image 79: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680984/kalshi_sc)[O/U Total Assists (@ MIL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680984/kalshi_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680984/kalshi_sc)
 
 [![Image 80](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/scottie_barnes/player_147548 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -561,7 +561,7 @@ Anthony Blanco is a journalist based in South Florida who specializes in sports 
 
 *   Expert on:
 *   [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-*   [Soccer Articles](https://www.lineups.com/soccer-articles/)
+*   [Soccer Articles | Match Previews, Picks, Odds, Props, and DFS Lineup Ideas](https://www.lineups.com/soccer-articles/)
 *   [NFL Articles](https://www.lineups.com/nfl-articles/)
 *   [World Cup Articles](https://www.lineups.com/world-cup-articles/)
 *   [Fantasy Sports Articles](https://www.lineups.com/fantasy-sports-articles/)
@@ -1098,7 +1098,7 @@ The opposing Bulls have been easy to target throughout the season with essential
 
 **Original Line Publish:** 22.5
 
-### **James Harden (Cavaliers vs. Heat) Over Points + Assists**[![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)24.5 (61¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_assists/680983/underdog_sc)
+### **James Harden (Cavaliers vs. Heat) Over Points + Assists**[![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)25.5 (53¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_assists/680983/underdog_sc)
 
 [](https://www.lineups.com/)
 
@@ -1118,7 +1118,7 @@ Harden’s Thursday matchup is one that he’s already enjoyed plenty of success
 
 **Original Line Publish:** 25.5
 
-### **Ivica Zubac (Pacers vs. Wizards) Over Rebounds**[![Image 49: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)10.5 (63¢)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/underdog_sc)
+### **Ivica Zubac (Pacers vs. Wizards) Over Rebounds**[![Image 49: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)10.5 (60¢)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/underdog_sc)
 
 [](https://www.lineups.com/)
 
@@ -1128,7 +1128,7 @@ Harden’s Thursday matchup is one that he’s already enjoyed plenty of success
 
 [![Image 52: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/underdog_sc)[O/U Total Rebounds (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/underdog_sc)[10.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/underdog_sc)
 
-[![Image 53: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/polymarket_sc)[O/U Total Assists (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/polymarket_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/polymarket_sc)
+[![Image 53: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_sc)[O/U Total Assists (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680981/kalshi_sc)
 
 [![Image 54](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/ivica_zubac/player_56480 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -2323,7 +2323,7 @@ Let’s dive into a trio of player props that catch our eye for Monday’s actio
 
 ![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10201.png)Tyrese Haliburton
 
-[![Image 38: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/polymarket_sc)[O/U Points Scored (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/polymarket_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/polymarket_sc)
+[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/kalshi_sc)[O/U Points Scored (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/kalshi_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680981/kalshi_sc)
 
 [![Image 39: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_sc)[O/U Total Rebounds (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680981/polymarket_sc)
 
@@ -2985,11 +2985,13 @@ The opposing Suns just gave up a 23-point, 11-rebound, 11-assist triple-double t
 
 ![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10221.png)Jaxson Hayes
 
-[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680987/kalshi_sc)[O/U Points Scored (@ LAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680987/kalshi_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680987/kalshi_sc)
+[![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680987/underdog_sc)[O/U Points Scored (@ LAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/680987/underdog_sc)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680987/underdog_sc)
 
 [![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680987/kalshi_sc)[O/U Total Rebounds (@ LAL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680987/kalshi_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680987/kalshi_sc)
 
-[![Image 45](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/jaxson_hayes/player_132833 "Powered by MetaBet")[](https://www.metabet.io/odds)
+[![Image 45: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_steals/680987/underdog_sc)[O/U Total Steals (@ LAL)](https://lineups.go.metabet.io/bet/nba_game_player_steals/680987/underdog_sc)[0.5](https://lineups.go.metabet.io/bet/nba_game_player_steals/680987/underdog_sc)
+
+[![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/jaxson_hayes/player_132833 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Jusuf Nurkic has now drawn four consecutive starts since making his delayed season debut Nov. 27, but the veteran big man has topped out at 22 minutes thus far. That’s left a solid amount of opportunity for Hayes as his primary backup, and the one-time first-round pick of the Pelicans has responded by posting 16.6 points + rebounds across 23.8 minutes per game in that span despite a one-point outlier tally versus the Suns on Nov. 29.
 
@@ -3001,15 +3003,15 @@ Hayes is coming off a 16-point, 10-rebound double-double over 25 minutes in a to
 
 [](https://www.lineups.com/)
 
-![Image 46](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10212.png)Karl-Anthony Towns
+![Image 47](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10212.png)Karl-Anthony Towns
 
-[![Image 47: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/polymarket_sc)[O/U Points Scored (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/polymarket_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/polymarket_sc)
+[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/polymarket_sc)[O/U Points Scored (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/polymarket_sc)[19.5](https://lineups.go.metabet.io/bet/nba_game_player_points/680979/polymarket_sc)
 
-[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/polymarket_sc)[O/U Total Rebounds (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/polymarket_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/polymarket_sc)
+[![Image 49: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/polymarket_sc)[O/U Total Rebounds (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/polymarket_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/680979/polymarket_sc)
 
-[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)[O/U Total Assists (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)
+[![Image 50: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)[O/U Total Assists (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/680979/kalshi_sc)
 
-[![Image 50](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/karl_anthony_towns/player_11748 "Powered by MetaBet")[](https://www.metabet.io/odds)
+[![Image 51](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/karl_anthony_towns/player_11748 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 KAT is off the injury report after missing Wednesday’s game against the Wizards due to an Achilles strain, and he should therefore be well-rested after last having taken the floor Tuesday. Towns still has his double-double streak going, having opened the season with 20 such performances. The big man comes into Sunday’s matchup with a head of steam, as he’s averaging 40.2 points + rebounds + assists across 34.1 minutes per contest in the last eight games.
 
@@ -3045,27 +3047,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 51: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-150x150.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+[![Image 52: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-150x150.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 
 [](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 #### [](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 
-[![Image 52: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+[![Image 53: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)[NBA Player Props Today: Desmond Bane, James Harden and Ivica Zubac Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
 
-[![Image 53: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+[![Image 54: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 
 [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 #### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NHL DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 
-[![Image 54: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+[![Image 55: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
 
 [](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
 #### [](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)[NHL Goal Picks Today: Connor McDavid, Kirill Kaprizov & Jimmy Snuggerud Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
 
-[![Image 55: Leon Draisaitl](https://www.lineups.com/wp-content/uploads/2026/12/Leon-Draisaitl-150x150.jpg)](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+[![Image 56: Leon Draisaitl](https://www.lineups.com/wp-content/uploads/2026/12/Leon-Draisaitl-150x150.jpg)](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
 
 [](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
 #### [](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)[NHL Player Props Today: Leon Draisaitl, John Carlson and Joel Eriksson Ek Best Bets](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
@@ -3076,7 +3078,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 56: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 57: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 57: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 58: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -3091,7 +3093,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 58: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-390x230.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+[![Image 59: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-390x230.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3101,7 +3103,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 10, 2026
 
-[![Image 59: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+[![Image 60: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3111,7 +3113,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 10, 2026
 
-[![Image 60: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+[![Image 61: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3121,7 +3123,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 10, 2026
 
-[![Image 61: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+[![Image 62: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3131,7 +3133,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 10, 2026
 
-[![Image 62: Leon Draisaitl](https://www.lineups.com/wp-content/uploads/2026/12/Leon-Draisaitl-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+[![Image 63: Leon Draisaitl](https://www.lineups.com/wp-content/uploads/2026/12/Leon-Draisaitl-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3141,7 +3143,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 10, 2026
 
-[![Image 63: Tre Singleton](https://www.lineups.com/wp-content/uploads/2026/12/Tre-Singleton-390x230.jpg)](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
+[![Image 64: Tre Singleton](https://www.lineups.com/wp-content/uploads/2026/12/Tre-Singleton-390x230.jpg)](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 

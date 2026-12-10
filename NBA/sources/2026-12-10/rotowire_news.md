@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-10 16:09 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-10 18:05 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,50 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[AJ Dybantsa](https://www.rotowire.com/basketball/player/aj-dybantsa-6925)[Cleared to play Thursday](https://www.rotowire.com/basketball/headlines/aj-dybantsa-news-cleared-to-play-thursday-542982)
+**F** Washington Wizards
+December 10, 2026
+Dybantsa (illness) will play Thursday against the Pacers, [Josh Robbins of The Athletic](https://x.com/JoshuaBRobbins/status/2131160752849305683?a=9oZ2VkxLlfqOSH1yYeU&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Kon Knueppel](https://www.rotowire.com/basketball/player/kon-knueppel-6540)[Without timetable for return](https://www.rotowire.com/basketball/headlines/kon-knueppel-injury-without-timetable-for-return-542981)
+**F** Charlotte Hornets
+Hamstring
+December 10, 2026
+Knueppel (hamstring) remains without a timetable for a return, [Owen O'Connor of SI.com](https://x.com/OwenOConnorNBA/status/2131153082147017137?a=1iv76RiMLu9AcznhzWQ&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)[Returning under minutes restriction](https://www.rotowire.com/basketball/headlines/norman-powell-news-returning-under-minutes-restriction-542980)
+**G** Chicago Bulls
+December 10, 2026
+Powell (hamstring) will start and play 22-26 minutes during Thursday's game against Orlando, [K.C. Johnson of Chicago Sports Network](https://x.com/KCJHoop/status/2131155233992577098?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Dean Wade](https://www.rotowire.com/basketball/player/dean-wade-4893)[Resumes basketball activities](https://www.rotowire.com/basketball/headlines/dean-wade-injury-resumes-basketball-activities-542979)
+**F** Philadelphia 76ers
+Hamstring
+December 10, 2026
+Wade (hamstring/illness) completed an on-court workout Thursday, [Noah Levick of NBC Sports Philadelphia](https://x.com/NoahLevick/status/2131153087087714402?a=BEKShSrpT0Opof24vuk&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)[Good to go Thursday](https://www.rotowire.com/basketball/headlines/adem-bona-news-good-to-go-thursday-542978)
+**C** Philadelphia 76ers
+December 10, 2026
+Bona (back) is available for Thursday's game against Detroit, [Adam Aaronson of PhillyVoice.com](https://x.com/SixersAdam/status/2131152060825682202?a=DubdUiLs-R4y6kC_D1o&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)[Downgraded to out](https://www.rotowire.com/basketball/headlines/og-anunoby-news-downgraded-to-out-542977)
+**F** New York Knicks
+December 10, 2026
+Anunoby (hamstring) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45PM.pdf) for Thursday's game against Charlotte.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
 [Gary Trent](https://www.rotowire.com/basketball/player/gary-trent-4433)[Won't play Thursday](https://www.rotowire.com/basketball/headlines/gary-trent-injury-wont-play-thursday-542976)
 **F** Milwaukee Bucks
@@ -157,53 +201,6 @@ Johnson will miss at least a few weeks due to a right hamstring strain, [Shams C
 Illness
 December 10, 2026
 Jordan (illness) has been [downgraded to questionable](https://x.com/PelicansNBA/status/2131050186357252097?a=GFlFK50TIAE7vguyICE&s=20) for Thursday's game against the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[Karlo Matkovic](https://www.rotowire.com/basketball/player/karlo-matkovic-5737)[Downgraded to questionable](https://www.rotowire.com/basketball/headlines/karlo-matkovic-injury-downgraded-to-questionable-542948)
-**C** New Orleans Pelicans
-Achilles
-December 10, 2026
-Matkovic (Achilles) has been [downgraded to questionable](https://x.com/PelicansNBA/status/2131050186357252097?a=GFlFK50TIAE7vguyICE&s=20) for Thursday's game against the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Lauri Markkanen](https://www.rotowire.com/basketball/player/lauri-markkanen-4119)[Upgraded to questionable for Thursday](https://www.rotowire.com/basketball/headlines/lauri-markkanen-injury-upgraded-to-questionable-for-thursday-542943)
-**F** Utah Jazz
-Hand
-December 9, 2026
-Markkanen (hand) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30PM.pdf) for Thursday's game against the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Joan Beringer](https://www.rotowire.com/basketball/player/joan-beringer-6576)[Questionable vs. Sacramento](https://www.rotowire.com/basketball/headlines/joan-beringer-injury-questionable-vs-sacramento-542942)
-**C** Minnesota Timberwolves
-Knee
-December 9, 2026
-Beringer (knee) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30PM.pdf) for Thursday's game against the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Questionable for Thursday](https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-questionable-for-thursday-542941)
-**F** Minnesota Timberwolves
-Knee
-December 9, 2026
-Shannon (knee) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30PM.pdf) for Thursday's game against the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Svi Mykhailiuk](https://www.rotowire.com/basketball/player/svi-mykhailiuk-4457)[Won't play Thursday](https://www.rotowire.com/basketball/headlines/svi-mykhailiuk-injury-wont-play-thursday-542940)
-**G** Utah Jazz
-Calf
-December 9, 2026
-Mykhailiuk (calf) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30PM.pdf) for Thursday's game against the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Jaden McDaniels](https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221)[Off injury report for Thursday](https://www.rotowire.com/basketball/headlines/jaden-mcdaniels-news-off-injury-report-for-thursday-542939)
-**F** Minnesota Timberwolves
-December 9, 2026
-McDaniels (illness) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_00PM.pdf) on the injury report for Thursday's game against the Kings.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

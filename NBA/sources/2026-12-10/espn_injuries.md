@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-10 16:09 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-10 18:05 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -182,7 +182,7 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Kon Knueppel](https://www.espn.com/nba/player/_/id/5061575/kon-knueppel) | G | Dec 16 | Out | Dec 8: Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports. |
+| [Kon Knueppel](https://www.espn.com/nba/player/_/id/5061575/kon-knueppel) | G | Dec 18 | Out | Dec 10: Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports. |
 
 ![Image 34: Chicago Bulls](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/chi.png&h=40&w=40)Chicago Bulls
 
@@ -277,6 +277,7 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Gary Trent Jr.](https://www.espn.com/nba/player/_/id/4277843/gary-trent-jr) | G | Dec 12 | Out | Dec 10: Trent (adductor) is out for Thursday's game against Toronto. |
 | [Myles Turner](https://www.espn.com/nba/player/_/id/3133628/myles-turner) | C | Jan 12 | Out | Nov 30: The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks. |
 
 ![Image 46: Minnesota Timberwolves](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/min.png&h=40&w=40)Minnesota Timberwolves
@@ -302,8 +303,8 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [OG Anunoby](https://www.espn.com/nba/player/_/id/3934719/og-anunoby) | F | Dec 12 | Out | Dec 10: Anunoby (hamstring) is out for Thursday's game against Charlotte. |
 | [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 12 | Out | Dec 9: Clarkson (foot) has been ruled out for Thursday's game against Charlotte. |
-| [OG Anunoby](https://www.espn.com/nba/player/_/id/3934719/og-anunoby) | F | Dec 10 | Day-To-Day | Dec 9: Anunoby (hamstring) is doubtful for Thursday's game against the Hornets. |
 | [Dalton Knecht](https://www.espn.com/nba/player/_/id/4897943/dalton-knecht) | F | Dec 11 | Day-To-Day | Dec 7: Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes. |
 
 ![Image 49: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
@@ -330,7 +331,6 @@ Skip to main content Skip to navigation
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 12 | Out | Dec 9: Wade (hamstring/illness) won't play in Thursday's game against the Pistons. |
-| [Adem Bona](https://www.espn.com/nba/player/_/id/5105637/adem-bona) | C | Dec 10 | Day-To-Day | Dec 9: Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports. |
 | [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 12 | Out | Dec 9: Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
 
@@ -396,51 +396,15 @@ Skip to main content Skip to navigation
 
 Data Provided by Rotowire
 
-Sponsored Headlines
-
-[](https://priorityjusticeassist.com/cf/r/6b16e7bbc7b6ad1e63a0b908)[Guaranteed Timeshare Cancellation Stonegate Law Firm | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://priorityjusticeassist.com/cf/r/6b16e7bbc7b6ad1e63a0b908 "Guaranteed Timeshare Cancellation")
-
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Pain May Never Go Away Unless You Do This One Thing Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Pain May Never Go Away Unless You Do This One Thing")
-
-[](https://l.ottoinsurance.com/n)[Which State Pays the Most for Car Insurance? (See Where Yours Ranks)OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://l.ottoinsurance.com/n "Which State Pays the Most for Car Insurance? (See Where Yours Ranks)")
-
-[](https://www.espn.com/nba/injuries)[Invest with all the control and none of the busywork Meet Custom portfolios. You choose your investments from thousands of stocks and ETFs, and then let Betterment's automation handle the rebalancing, dividend reinvesting, and tax strategies for you.Betterment | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.espn.com/nba/injuries "Invest with all the control and none of the busywork")
-
-[](https://tracking.smartestlifestyletrends.com/fe7de892-86e1-421c-b4ca-1d3d705d5da6)[South Carolina Service Helps Get New Bathroom If You Live In These Zip Codes Seniors Are Getting Bathroom Upgrades If They Live In These Zip Codes Smart Lifestyle Trends | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://tracking.smartestlifestyletrends.com/fe7de892-86e1-421c-b4ca-1d3d705d5da6 "South Carolina Service Helps Get New Bathroom If You Live In These Zip Codes")
-
-[](https://www.grammarly.com/a)[Perfect Tone. Authentic Voice.Make every message sound exactly how you intend. Easily adapt your style for different audiences and situations. See how.Grammarly | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://www.grammarly.com/a "Perfect Tone. Authentic Voice.")
-
 ### NBA News
 
-[![Image 59: Celtics' Brad Stevens happy to return to Butler for NBA Cup Final](https://a.espncdn.com/combiner/i?img=/photo/2026/0428/r1650510_1296x729_16-9.jpg&w=220) ## Celtics' Brad Stevens happy to return to Butler for NBA Cup Final Celtics president Brad Stevens said it was surreal to return to Butler's Hinkle Fieldhouse for the NBA Cup Final. "This place continues to show up in a great way," he said. * 9m * Jamal Collier](https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup)
+[![Image 59: Celtics' Brad Stevens happy to return to Butler for NBA Cup Final](https://a.espncdn.com/combiner/i?img=/photo/2026/0428/r1650510_1296x729_16-9.jpg&w=220) ## Celtics' Brad Stevens happy to return to Butler for NBA Cup Final Celtics president Brad Stevens said it was surreal to return to Butler's Hinkle Fieldhouse for the NBA Cup Final. "This place continues to show up in a great way," he said. * 2h * Jamal Collier](https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup)
 
-[![Image 60: Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated](https://a.espncdn.com/combiner/i?img=/photo/2025/1028/r1567087_1296x729_16-9.jpg&w=220) ## Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated Pistons guard Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN. * 7m](https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks)
+[![Image 60: Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated](https://a.espncdn.com/combiner/i?img=/photo/2025/1028/r1567087_1296x729_16-9.jpg&w=220) ## Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated Pistons guard Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN. * 1h * Vincent Goodwill](https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks)
 
-[![Image 61: Grizzlies' Ty Jerome (hamstring) to be reevaluated in 3 weeks](https://a.espncdn.com/combiner/i?img=/photo/2026/1104/r1741065_600x400_3-2.jpg&w=220) ## Grizzlies' Ty Jerome (hamstring) to be reevaluated in 3 weeks Grizzlies guard Ty Jerome has been diagnosed with a moderate right hamstring strain and will be reevaluated in three weeks, the team announced Thursday. * 1h](https://www.espn.com/nba/story/_/id/50744140/grizzlies-ty-jerome-least-3-weeks-hamstring-strain)
+[![Image 61: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA](https://a.espncdn.com/combiner/i?img=/photo/2026/1102/sports_betting_scandal_v2_1296x729.png&w=220) ## Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting. * 2h * ESPN](https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018)
 
 [All NBA News](https://www.espn.com/nba/)
-
-Sponsored Headlines
-
-[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)
-
-Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
-
-Read More
-
-Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
-
-Read More
-
-How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
-
-Read More
-
-The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
-
-Read More
-
-[](https://getresparked.com/bf345bd6-9335-48a1-b697-22be8a3733ce)[The #1 DIY Gift For Your Partner This Christmas (Not in Walmart)I gave this to my husband, and he still uses it to this day. The best Black Friday purchase ever!Resparked | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://getresparked.com/bf345bd6-9335-48a1-b697-22be8a3733ce "The #1 DIY Gift For Your Partner This Christmas (Not in Walmart)")
 
 ![Image 62: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
@@ -459,4 +423,44 @@ Read More
 GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL.
 
 Copyright: © 2026 ESPN Enterprises, LLC. All rights reserved.
+
+![Image 63: Company Logo](https://cdn.cookielaw.org/logos/static/ot_company_logo.png)
+
+## Notice of Right to Opt Out of Sale/Sharing
+
+Some US states provide residents (or their [authorized agents](https://privacyportal-de.onetrust.com/webform/64f077b5-2f93-429f-a005-c0206ec0738e/b65ffa0c-9019-4d84-b1a8-1965ba7c989f)) with the right to opt out of “targeted advertising,” “selling,” or “sharing” of personal information, as defined by applicable laws. You can move the toggle to the left and click “Submit” to opt out of such activities occurring through this digital property. If you are logged in, we may be able to associate your choice with your account and apply it to data sharing occurring through this digital property (across your browsers and devices) as well as other digital properties of The Walt Disney Family of Companies. You can confirm the status of your choice or opt out or in by clicking “Do Not Sell or Share My Personal Information” or “Your Privacy Choices” on each property.
+
+### Manage Consent Preferences
+
+#### Selling, Sharing, Targeted Advertising
+
+- [x] Selling, Sharing, Targeted Advertising 
+
+If you are not logged in, your opt-out will be specific to this property and device or browser. For our other digital properties, to opt out, select “Do Not Sell or Share My Personal Information” or “Your Privacy Choices” on each. If you clear your tracking history or use another browser or device, you’ll need to opt out again.  
+  
+You can also submit this [opt-out form](https://usprivacy.disney.com/dnssmpi), which may enable us to apply your opt-out more broadly, for example, to stop data sharing in connection with advertising intended to reach you on platforms not operated by Disney (e.g., social media platforms).   
+  
+You may enable online, where available, a universal tool that automatically communicates your opt-out, such as Global Privacy Control (“GPC”), which we’ll process as if you had opted out through the toggle.  
+  
+Even if you opt out, you may continue to see advertising, including ads that may be based on personal information processed before you opted out. Please visit [Your US State Privacy Rights](https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/your-us-state-privacy-rights/) for more information about your rights and how to exercise them.
+
+### Cookie List
+
+Clear
+
+*   - [x] checkbox label label 
+
+Apply Cancel
+
+Consent Leg.Interest
+
+- [x] checkbox label label
+
+- [x] checkbox label label
+
+- [x] checkbox label label
+
+Submit
+
+[![Image 64: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 

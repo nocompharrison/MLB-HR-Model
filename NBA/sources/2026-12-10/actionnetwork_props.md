@@ -1,22 +1,22 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10 | fetched: 2026-12-10 16:09 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10 | fetched: 2026-12-10 18:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
-# NBA Player Prop Picks for Tyrese Haliburton, Shai Gilgeous-Alexander, More (Thursday, Dec. 10)
+# NBA Player Prop Bets for Tyrese Haliburton, SGA, More (Thursday, Dec. 10)
 ![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 [Action Network Staff](https://www.actionnetwork.com/article/author/action-network)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 10, 2026, 12:30 PM EST
+Dec 10, 2026, 04:41 PM EST
 Updated:
-Dec 10, 2026, 12:30 PM EST
+Dec 10, 2026, 04:41 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Tyrese Haliburton, Shai Gilgeous-Alexander
-We have another excellent slate on tap in the NBA today, and the prop market is full of value waiting to be exploited.
+We have another excellent slate on tap in the NBA tonight, and the prop market is full of value waiting to be exploited.
 Our Action Network staff has combed through the matchups, rotations, and defensive schemes to find the best angles on the board.
-Continue below for our **NBA player props** for Thursday, December 10.
+Continue below for our **NBA player prop bets** for Thursday, December 10.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com) and download the [Action Network app](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for more NBA picks and analysis!_
-## NBA Player Props for Thursday, December 10  
+## NBA Player Prop Bets for Thursday, Dec. 10  
 | Time (ET)  | Player Prop  |  
 | --- | --- |  
 | 7 p.m.  | [![Indiana Pacers Logo](https://static.sprtactn.co/teamlogos/nba/100/ind.png)Tyrese Haliburton](https://www.actionnetwork.com/nba/nba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10#1)  |  
@@ -25,7 +25,7 @@ _If you want more Action Network content, be sure to[add us as a preferred sourc
 | 9 p.m.  | [![Oklahoma City Thunder Logo](https://static.sprtactn.co/teamlogos/nba/100/okc.png)Shai Gilgeous-Alexander](https://www.actionnetwork.com/nba/nba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10#4)  |  
 | _Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our[NBA Odds page](https://www.actionnetwork.com/nba/odds), which automatically surfaces the best lines for every game._ |  
 * * *
-## Pacers vs. Wizards
+## Pacers vs Wizards Player Prop Pick
 [![Indiana Pacers Logo](https://static.sprtactn.co/teamlogos/nba/100/ind.png)](https://www.actionnetwork.com/nba/odds/indiana-pacers)
 Thursday, Dec. 10
 7 p.m. ET
@@ -45,7 +45,7 @@ Whether it’s 15 points and 11 assists or 20 points and seven dimes, he has mul
 #### **Pick:[Tyrese Haliburton Over 22.5 Points & Assists](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3315581330&context=playbook-slack-quickslip&sport=basketball) (-125) **
 _**If you want more picks for this game, read our full[Pacers vs Wizards betting preview](https://www.actionnetwork.com/nba/indiana-pacers-vs-washington-wizards-prediction-pick-nba-odds-thursday-december-10)!**_
 * * *
-## Bulls vs. Magic
+## Bulls vs Magic Player Prop Prediction
 [![Chicago Bulls Logo](https://static.sprtactn.co/teamlogos/nba/100/chi.png)](https://www.actionnetwork.com/nba/odds/chicago-bulls)
 Thursday, Dec. 10
 7 p.m. ET
@@ -91,7 +91,7 @@ Coby White: Most Points
 Copy Bet
 Hey, he did it last time!
 See All
-## Raptors vs. Bucks
+## Raptors vs Bucks Player Prop Bets
 [![Toronto Raptors Logo](https://static.sprtactn.co/teamlogos/nba/100/tor.png)](https://www.actionnetwork.com/nba/odds/toronto-raptors)
 Thursday, Dec. 10
 8 p.m. ET
@@ -108,7 +108,7 @@ It’s an odd cap, but I project Barrett for 21.5 points and Quickley for 18.5 a
 **Picks:**[RJ Barrett Over 15.5 Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3316439457&context=playbook-slack-quickslip&sport=basketball) (-130)** | **[Immanuel Quickley Over 16.5 Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3316441978&context=playbook-slack-quickslip&sport=basketball) (-110)****
 _**If you want more picks for this game, read our full[Raptors vs Bucks betting preview](https://www.actionnetwork.com/nba/toronto-raptors-vs-milwaukee-bucks-prediction-pick-nba-odds-thursday-december-10)!**_
 * * *
-## Thunder vs. Suns
+## Thunder vs Suns Player Prop Pick
 [![Oklahoma City Thunder Logo](https://static.sprtactn.co/teamlogos/nba/100/okc.png)](https://www.actionnetwork.com/nba/odds/oklahoma-city-thunder)
 Thursday, Dec. 10
 9 p.m. ET
@@ -127,7 +127,7 @@ Getting a plus-number on a prop that he’s cleared in five of his last seven ga
 **Pick:[Shai Gilgeous-Alexander Over 6.5 Assists](https://playbookbot.com/books/draftkings/passthrough?deeplinkId\[0\]=ML3315625099&context=action-articles&sport=basketball) (+150)**
 _**If you want more picks for this game, read our full[Thunder vs Suns betting preview](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-phoenix-suns-prediction-pick-nba-odds-thursday-december-10)!**_
 * * *
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10)[](https://twitter.com/intent/tweet?text=NBA%20Player%20Prop%20Picks%20for%20Tyrese%20Haliburton%2C%20Shai%20Gilgeous-Alexander%2C%20More%20\(Thursday%2C%20Dec.%2010\)&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10)[](https://twitter.com/intent/tweet?text=NBA%20Player%20Prop%20Bets%20for%20Tyrese%20Haliburton%2C%20SGA%2C%20More%20\(Thursday%2C%20Dec.%2010\)&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10)
 ![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 About the Author
 Action Network is a team of seasoned sports betting experts specializing in a broad range of sports, from the NFL and NBA to less mainstream options like cricket and darts. Their staff includes well-known analysts like Sean Koerner and Stuckey, recognized for their accurate predictions and deep sports knowledge. The team is dedicated to delivering expert analysis and daily best bets, ensuring bettors are well-informed across all major sports.
@@ -135,80 +135,80 @@ Action Network is a team of seasoned sports betting experts specializing in a br
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-NBA Player Props for Thursday, December 10
+NBA Player Prop Bets for Thursday, Dec. 10
 Right Arrow
-Pacers vs. Wizards
+Pacers vs Wizards Player Prop Pick
 Right Arrow
 Tyrese Haliburton Over 22.5 Points & Assists (-125)
 Right Arrow
-Bulls vs. Magic
+Bulls vs Magic Player Prop Prediction
 Right Arrow
 Wendell Carter Jr. Over 1.5 Assists (-125)
 Right Arrow
-Raptors vs. Bucks
+Raptors vs Bucks Player Prop Bets
 Right Arrow
 RJ Barrett Over 15.5 Points (-130) | Immanuel Quickley Over 16.5 Points (-110)
 Right Arrow
-Thunder vs. Suns
+Thunder vs Suns Player Prop Pick
 Right Arrow
 Shai Gilgeous-Alexander Over 6.5 Assists (+150)
 ### Top Stories
-[![NBA Best Bets for 76ers vs Pistons, Warriors vs Nuggets, More \(Thursday, December 10\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets129262.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-76ers-vs-pistons-warriors-vs-nuggets-more-thursday-december-10)
+[![NBA Best Bets for Pistons vs Sixers, Nuggets vs Warriors, More \(Thursday, Dec. 10\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets129262.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-76ers-vs-pistons-warriors-vs-nuggets-more-thursday-december-10)
 NBA
-[NBA Best Bets for 76ers vs Pistons, Warriors vs Nuggets, More (Thursday, December 10)](https://www.actionnetwork.com/nba/nba-best-bets-for-76ers-vs-pistons-warriors-vs-nuggets-more-thursday-december-10)
+[NBA Best Bets for Pistons vs Sixers, Nuggets vs Warriors, More (Thursday, Dec. 10)](https://www.actionnetwork.com/nba/nba-best-bets-for-76ers-vs-pistons-warriors-vs-nuggets-more-thursday-december-10)
 Action Network Staff
-4 hours ago
+1 hour ago
 [![NBA Parlays for Bulls vs Magic \(+1230\), Cavaliers vs Heat \(+2332\) on Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/NBA-SGP-Playbook-12.10.26.jpg)](https://www.actionnetwork.com/nba/nba-parlays-for-bulls-vs-magic-1230-cavaliers-vs-heat-2332-on-thursday-december-10)
 NBA
 [NBA Parlays for Bulls vs Magic (+1230), Cavaliers vs Heat (+2332) on Thursday, December 10](https://www.actionnetwork.com/nba/nba-parlays-for-bulls-vs-magic-1230-cavaliers-vs-heat-2332-on-thursday-december-10)
 Alex Hinton
-3 hours ago
+5 hours ago
 [![Pistons vs 76ers Prediction, Pick, NBA Odds for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Pistons-76ers-12102026.jpg)](https://www.actionnetwork.com/nba/detroit-pistons-vs-philadelphia-76ers-prediction-pick-nba-odds-for-thursday-december-10)
 NBA
 [Pistons vs 76ers Prediction, Pick, NBA Odds for Thursday, December 10](https://www.actionnetwork.com/nba/detroit-pistons-vs-philadelphia-76ers-prediction-pick-nba-odds-for-thursday-december-10)
 Brandon Kravitz
-7 hours ago
-[![Knicks vs Hornets Prediction, Pick, NBA Odds for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Knicks-Hornets-12102026.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-charlotte-hornets-prediction-pick-nba-odds-thursday-december-10)
+9 hours ago
+[![Knicks vs Hornets Predictions, Odds, NBA Picks: Fade N.Y.’s Poor Perimeter Defense](https://images.actionnetwork.com/blog/2026/12/Knicks-Hornets-12102026.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-charlotte-hornets-prediction-pick-nba-odds-thursday-december-10)
 NBA
-[Knicks vs Hornets Prediction, Pick, NBA Odds for Thursday, December 10](https://www.actionnetwork.com/nba/new-york-knicks-vs-charlotte-hornets-prediction-pick-nba-odds-thursday-december-10)
+[Knicks vs Hornets Predictions, Odds, NBA Picks: Fade N.Y.’s Poor Perimeter Defense](https://www.actionnetwork.com/nba/new-york-knicks-vs-charlotte-hornets-prediction-pick-nba-odds-thursday-december-10)
 Bryan Fonseca
-7 hours ago
+1 hour ago
 [![NBA Predictions for Mavericks vs Blazers, Clippers vs Rockets, More \(Thursday, Dec. 10\)](https://images.actionnetwork.com/blog/2026/12/Moore12102.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-mavericks-vs-blazers-clippers-vs-rockets-more-thursday-dec-10)
 NBA
 [NBA Predictions for Mavericks vs Blazers, Clippers vs Rockets, More (Thursday, Dec. 10)](https://www.actionnetwork.com/nba/nba-predictions-for-mavericks-vs-blazers-clippers-vs-rockets-more-thursday-dec-10)
 Matt Moore
-2 hours ago
+4 hours ago
 [![Pacers vs Wizards Prediction, Pick, NBA Odds for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Pacers-vs-Wizards-12.10.26.jpg)](https://www.actionnetwork.com/nba/indiana-pacers-vs-washington-wizards-prediction-pick-nba-odds-thursday-december-10)
 NBA
 [Pacers vs Wizards Prediction, Pick, NBA Odds for Thursday, December 10](https://www.actionnetwork.com/nba/indiana-pacers-vs-washington-wizards-prediction-pick-nba-odds-thursday-december-10)
 Brandon Kravitz
-7 hours ago
-[![Bulls vs Magic Prediction, Pick, NBA Odds for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Bulls-Magic-12102026.jpg)](https://www.actionnetwork.com/nba/chicago-bulls-vs-orlando-magic-prediction-pick-nba-odds-thursday-december-10)
+9 hours ago
+[![Bulls vs Magic Predictions, Odds, NBA Picks: Come Join The Center Assists Movement](https://images.actionnetwork.com/blog/2026/12/Bulls-Magic-12102026.jpg)](https://www.actionnetwork.com/nba/chicago-bulls-vs-orlando-magic-prediction-pick-nba-odds-thursday-december-10)
 NBA
-[Bulls vs Magic Prediction, Pick, NBA Odds for Thursday, December 10](https://www.actionnetwork.com/nba/chicago-bulls-vs-orlando-magic-prediction-pick-nba-odds-thursday-december-10)
+[Bulls vs Magic Predictions, Odds, NBA Picks: Come Join The Center Assists Movement](https://www.actionnetwork.com/nba/chicago-bulls-vs-orlando-magic-prediction-pick-nba-odds-thursday-december-10)
 Bryan Fonseca
-7 hours ago
+1 hour ago
 [![NBA Moneyline Picks: +230 Parlay for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/nba-moneyline-parlay-picks-230-prediction-for-thursday-december-10.jpg)](https://www.actionnetwork.com/nba/nba-moneyline-picks-230-parlay-for-thursday-december-10)
 NBA
 [NBA Moneyline Picks: +230 Parlay for Thursday, December 10](https://www.actionnetwork.com/nba/nba-moneyline-picks-230-parlay-for-thursday-december-10)
 Ryan Minion
-4 hours ago
+6 hours ago
 [![Nuggets vs Warriors Prediction, Pick, NBA Odds for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Nuggets-Warriors-12102026.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-golden-state-warriors-prediction-pick-nba-odds-for-thursday-december-10)
 NBA
 [Nuggets vs Warriors Prediction, Pick, NBA Odds for Thursday, December 10](https://www.actionnetwork.com/nba/denver-nuggets-vs-golden-state-warriors-prediction-pick-nba-odds-for-thursday-december-10)
 Brandon Kravitz
-6 hours ago
+8 hours ago
 [![Raptors vs Bucks Prediction, Pick, NBA Odds for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Raptors-Bucks-12102026.jpg)](https://www.actionnetwork.com/nba/toronto-raptors-vs-milwaukee-bucks-prediction-pick-nba-odds-thursday-december-10)
 NBA
 [Raptors vs Bucks Prediction, Pick, NBA Odds for Thursday, December 10](https://www.actionnetwork.com/nba/toronto-raptors-vs-milwaukee-bucks-prediction-pick-nba-odds-thursday-december-10)
 Matt Moore
-6 hours ago
+8 hours ago
 [![Thunder vs Suns Prediction, Pick, NBA Odds for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Thunder-vs-Suns-12.10.26.jpg)](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-phoenix-suns-prediction-pick-nba-odds-thursday-december-10)
 NBA
 [Thunder vs Suns Prediction, Pick, NBA Odds for Thursday, December 10](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-phoenix-suns-prediction-pick-nba-odds-thursday-december-10)
 Andrew O'Connor-Watts
-6 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=94b6e85c-6ead-4451-9ade-56693b33356d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=180007b6-444b-48f3-b380-92e35aae239f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=192&tw_session_id=1796936880530-183958201&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=94b6e85c-6ead-4451-9ade-56693b33356d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=180007b6-444b-48f3-b380-92e35aae239f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=192&tw_session_id=1796936880530-183958201&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=01fd7219-a6dc-4c1f-903a-a71b1b478911&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=180007b6-444b-48f3-b380-92e35aae239f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10&tw_engaged_ms=7417&tw_iframe_status=0&tw_pid_src=2&tw_session_count=192&tw_session_id=1796936880530-183958201&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=01fd7219-a6dc-4c1f-903a-a71b1b478911&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=180007b6-444b-48f3-b380-92e35aae239f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10&tw_engaged_ms=7417&tw_iframe_status=0&tw_pid_src=2&tw_session_count=192&tw_session_id=1796936880530-183958201&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a79116c9-2fc2-49b2-81f8-748781986b0f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ec524051-fded-4c7c-8b69-eaa5d9907659&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=194&tw_session_id=1796943792124-719005968&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a79116c9-2fc2-49b2-81f8-748781986b0f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ec524051-fded-4c7c-8b69-eaa5d9907659&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=194&tw_session_id=1796943792124-719005968&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=21a74c68-612f-4ec8-a11c-9db60d456359&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ec524051-fded-4c7c-8b69-eaa5d9907659&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10&tw_engaged_ms=7099&tw_iframe_status=0&tw_pid_src=2&tw_session_count=194&tw_session_id=1796943792124-719005968&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=21a74c68-612f-4ec8-a11c-9db60d456359&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ec524051-fded-4c7c-8b69-eaa5d9907659&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-tyrese-haliburton-shai-gilgeous-alexander-more-thursday-dec-10&tw_engaged_ms=7099&tw_iframe_status=0&tw_pid_src=2&tw_session_count=194&tw_session_id=1796943792124-719005968&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

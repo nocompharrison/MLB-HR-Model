@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-10 16:09 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-10 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Austin Reaves](https://images.fantasypros.com/images/players/nba/5342/headshot/100x100.png)](https://www.fantasypros.com/nba/players/austin-reaves.php)
+G - LAL
+[» Rankings](https://www.fantasypros.com/nba/players/austin-reaves.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/austin-reaves.php)  
+[» More News](https://www.fantasypros.com/nba/news/austin-reaves.php)
+[Austin Reaves (heel) off injury report Thursday](https://www.fantasypros.com/nba/news/625601/austin-reaves-heel-off-injury-report-thursday.php)  
+
+Thu, Dec 10th 5:49pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Austin Reaves (heel) is off of the injury report for Thursday night’s matchup between the Los Angeles Lakers and Utah Jazz according to Ben Royer. (Source: [Ben Royer on Twitter](https://x.com/thebenroyer/status/2130830020331634894?a=uY7uG7J0YPZdYc17yEM&s=46))
+**_Fantasy Impact:_** Reaves is good to go despite not practicing early in the week for head coach JJ Redick, as the dynamic guard will receive as much usage as he can handle with Luka Doncic (calf) unable to suit up against the Jazz Thursday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![OG Anunoby](https://images.fantasypros.com/images/players/nba/3325/headshot/100x100.png)](https://www.fantasypros.com/nba/players/og-anunoby.php)
+F - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/og-anunoby.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/og-anunoby.php)  
+[» More News](https://www.fantasypros.com/nba/news/og-anunoby.php)
+[OG Anunoby (hamstring) ruled out Thursday ](https://www.fantasypros.com/nba/news/625599/og-anunoby-hamstring-ruled-out-thursday.php)  
+
+Thu, Dec 10th 5:00pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+OG Anunoby has been ruled out for Thursday’s game against the Hornets. 
+**_Fantasy Impact:_** Anunoby will remain sidelined as expected after being listed as doubtful. Landry Shamet should continue to see more run in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Gary Trent Jr.](https://images.fantasypros.com/images/players/nba/3535/headshot/100x100.png)](https://www.fantasypros.com/nba/players/gary-trent-jr.php)
 G - MIL
 [» Rankings](https://www.fantasypros.com/nba/players/gary-trent-jr.php)  
@@ -256,34 +284,6 @@ Thu, Dec 10th 11:41am EST
 By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
 Keldon Johnson (hamstring) will miss several weeks with a hamstring injury. (Source: [Shams Charania on X](https://x.com/shamscharania/status/2131060404344299915?a=W_DvjaUClp25RrVmQvY&s=46))
 **_Fantasy Impact:_** With Johnson out, Julian Champagnie will likely see additional minutes. If Dylan Harper, who is listed Day-to-Day, also misses time, Jordan McLaughlin and Carter Bryant could also see some additional minutes. Champagnie is the better fantasy option, with the other two being largely unproven options.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![LaMelo Ball](https://images.fantasypros.com/images/players/nba/5078/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lamelo-ball.php)
-G - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/lamelo-ball.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/lamelo-ball.php)  
-[» More News](https://www.fantasypros.com/nba/news/lamelo-ball.php)
-[LaMelo Ball (ankle) ruled out Thursday ](https://www.fantasypros.com/nba/news/625490/lamelo-ball-ankle-ruled-out-thursday.php)  
-
-Wed, Dec 9th 8:53pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-LaMelo Ball has been ruled out for Thursday’s game against the Kings.
-**_Fantasy Impact:_** Ball will miss a sixth straight game. Terrence Shannon Jr. should continue to start in his place if he is cleared. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Lauri Markkanen](https://images.fantasypros.com/images/players/nba/3322/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lauri-markkanen.php)
-F - UTH
-[» Rankings](https://www.fantasypros.com/nba/players/lauri-markkanen.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/lauri-markkanen.php)  
-[» More News](https://www.fantasypros.com/nba/news/lauri-markkanen.php)
-[Lauri Markkanen (hand) listed questionable Thursday ](https://www.fantasypros.com/nba/news/625487/lauri-markkanen-hand-listed-questionable-thursday.php)  
-
-Wed, Dec 9th 8:50pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Lauri Markkanen is listed as questionable for Thursday’s game against the Lakers. 
-**_Fantasy Impact:_** Markkanen is nearing his return after being sidelined for the past month. He will likely be eased back when he is cleared to return. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
