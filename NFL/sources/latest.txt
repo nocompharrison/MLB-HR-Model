@@ -1,15 +1,15 @@
-# NFL sources | season 2026 | week 13 | updated 2026-12-06 11:48 ET
+# NFL sources | season 2026 | week 14 | updated 2026-12-10 10:03 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NFL/sources/week-13/primer_p1.md                     UPDATED (changed since 2026-12-06 09:33) 49,601 chars https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/
-OK      NFL/sources/week-13/primer_p2.md                     UPDATED (changed since 2026-12-06 09:33) 44,661 chars https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/2/
-OK      NFL/sources/week-13/primer_p3.md                     no changes since 2026-12-06 09:33  https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/3/
-OK      NFL/sources/week-13/primer_p4.md                     no changes since 2026-12-06 09:33  https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/4/
-OK      NFL/sources/week-13/fantasypros_grades.md            no changes since 2026-12-06 09:33  https://www.fantasypros.com/2026/12/fantasy-football-week-13-player-grades-start-sit-advice-2026/
-OK      NFL/sources/week-13/fantasypoints_startsit.md        no changes since 2026-12-06 09:33  https://www.fantasypoints.com/nfl/articles/2026/week-13-fantasy-football-start-em-sit-em-advice
-OK      NFL/sources/week-13/rotoballer_startsit.md           UPDATED (changed since 2026-12-06 09:33) 140,776 chars https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-13-2026
-FAILED  NFL/sources/week-13/fftoday.md                       HTTP 307                           https://www.fftoday.com/articles/ff/26-ff-wk13.html
-OK      NFL/sources/week-13/4for4_startsit.md                UPDATED (changed since 2026-12-06 09:33) 67,392 chars https://www.4for4.com/2026/w13/fantasy-football-week-13-start-em-sit-em-every-game-previewed-hoopes-there-it
-OK      NFL/sources/week-13/fantasypros_news.md              UPDATED (changed since 2026-12-06 09:33) 28,143 chars https://www.fantasypros.com/nfl/player-news.php
-OK      NFL/sources/week-13/4for4_oline.md                   UPDATED (changed since 2026-12-06 09:33) 30,894 chars https://www.4for4.com/2026/w13/nfl-offensive-line-rankings-week-13-matchups-exploit
-OK      NFL/sources/week-13/rotoballer_betting.md            UPDATED (changed since 2026-12-06 09:33) 332,293 chars [4 of 4 articles combined] https://www.rotoballer.com/category/sports-betting-picks
+OK      NFL/sources/week-14/primer_p1.md                     53,884 chars                       https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/
+OK      NFL/sources/week-14/primer_p2.md                     49,621 chars                       https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/
+OK      NFL/sources/week-14/primer_p3.md                     45,324 chars                       https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/3/
+OK      NFL/sources/week-14/primer_p4.md                     35,415 chars                       https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/4/
+FAILED  NFL/sources/week-14/fantasypros_grades.md            HTTP 404                           https://www.fantasypros.com/2026/12/fantasy-football-week-14-player-grades-start-sit-advice-2026/
+SHORT   NFL/sources/week-14/fantasypoints_startsit.md        0 words of article text - not published, paywalled or blocked?; Jina failed: HTTPError https://www.fantasypoints.com/nfl/articles/2026/week-14-fantasy-football-start-em-sit-em-advice
+FAILED  NFL/sources/week-14/rotoballer_startsit.md           HTTP 404                           https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-14-2026
+FAILED  NFL/sources/week-14/fftoday.md                       HTTP 307                           https://www.fftoday.com/articles/ff/26-ff-wk14.html
+OK      NFL/sources/week-14/4for4_startsit.md                68,848 chars                       https://www.4for4.com/2026/w14/fantasy-football-week-14-start-em-sit-em-every-game-previewed-hoopes-there-it
+OK      NFL/sources/week-14/fantasypros_news.md              27,019 chars                       https://www.fantasypros.com/nfl/player-news.php
+OK      NFL/sources/week-14/4for4_oline.md                   28,786 chars                       https://www.4for4.com/2026/w14/nfl-offensive-line-rankings-week-14-matchups-exploit
+OK      NFL/sources/week-14/rotoballer_betting.md            324,794 chars [4 of 4 articles combined] https://www.rotoballer.com/category/sports-betting-picks
