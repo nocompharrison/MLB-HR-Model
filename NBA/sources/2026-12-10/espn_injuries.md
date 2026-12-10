@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-10 18:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-10 18:34 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -396,6 +396,44 @@ Skip to main content Skip to navigation
 
 Data Provided by Rotowire
 
+Sponsored Headlines
+
+[](https://watchlist.wallstaccess.com/emerging-opportunities)[We Think This Stock Could Be The Next Top Gainer Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "We Think This Stock Could Be The Next Top Gainer")
+
+Undo
+
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)Shoulder Relief News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
+
+Undo
+
+[](https://sakura-knives.com/pages/story-14)[The True Story of Master Hiroshi’s Final Blades Sakura Knives | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://sakura-knives.com/pages/story-14 "The True Story of Master Hiroshi’s Final Blades")
+
+Undo
+
+[](https://sculptb.com/)[Doctors Are Asking Women Over 60 Why They Haven't Tried This 10-Minute Routine Find out why leaks often show up after kids or menopause, and what these women are doing differently SculptHer | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://sculptb.com/ "Doctors Are Asking Women Over 60 Why They Haven't Tried This 10-Minute Routine")
+
+Undo
+
+[](https://tracking.smartestlifestyletrends.com/fe7de892-86e1-421c-b4ca-1d3d705d5da6)[South Carolina Service Helps Get New Bathroom If You Live In These Zip Codes Seniors Are Getting Bathroom Upgrades If They Live In These Zip Codes Smart Lifestyle Trends | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://tracking.smartestlifestyletrends.com/fe7de892-86e1-421c-b4ca-1d3d705d5da6 "South Carolina Service Helps Get New Bathroom If You Live In These Zip Codes")
+
+Undo
+
+[](https://sculptb.com/)[Women Over 60 Who Keep Pads in Their Bag Are Swapping Them for a 10-Minute Routine Find out why leaks often show up after kids or menopause, and what these women are doing differently SculptHer | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://sculptb.com/ "Women Over 60 Who Keep Pads in Their Bag Are Swapping Them for a 10-Minute Routine")
+
+Undo
+
+[](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0)[Don't Get a Heloc, Do This Instead Tap Into Your Equity (Won't Affect Your Mortgage Rate)Top Loans Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0 "Don't Get a Heloc, Do This Instead")
+
+Undo
+
+[](https://tick.nerdygadget.com/4f044273-bac2-469e-8a73-abbfc9529932)[Take a Catnap in the Lap of a Giant Plush Cat Build a Reading Nook Between Two Giant Cat Paws R_BILI | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Shop Now](https://tick.nerdygadget.com/4f044273-bac2-469e-8a73-abbfc9529932 "Take a Catnap in the Lap of a Giant Plush Cat")
+
+Undo
+
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)")
+
+Undo
+
 ### NBA News
 
 [![Image 59: Celtics' Brad Stevens happy to return to Butler for NBA Cup Final](https://a.espncdn.com/combiner/i?img=/photo/2026/0428/r1650510_1296x729_16-9.jpg&w=220) ## Celtics' Brad Stevens happy to return to Butler for NBA Cup Final Celtics president Brad Stevens said it was surreal to return to Butler's Hinkle Fieldhouse for the NBA Cup Final. "This place continues to show up in a great way," he said. * 2h * Jamal Collier](https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup)
@@ -405,6 +443,42 @@ Data Provided by Rotowire
 [![Image 61: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA](https://a.espncdn.com/combiner/i?img=/photo/2026/1102/sports_betting_scandal_v2_1296x729.png&w=220) ## Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting. * 2h * ESPN](https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018)
 
 [All NBA News](https://www.espn.com/nba/)
+
+Sponsored Headlines
+
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)
+
+Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+[](https://track.toppickco.com/6ba940ca-dcec-4141-80a8-e22d40a15a87)[A Photo Frame That Plays Your Grandchild's Laugh, Too A photo gift you can keep updating after Christmas Home & Family News | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Read More](https://track.toppickco.com/6ba940ca-dcec-4141-80a8-e22d40a15a87 "A Photo Frame That Plays Your Grandchild's Laugh, Too")
+
+Undo
+
+[](https://giftst.neatforless.com/)[Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026 Neat For Less | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://giftst.neatforless.com/ "Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026")
+
+Undo
 
 ![Image 62: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

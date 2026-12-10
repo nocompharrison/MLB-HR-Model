@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-10 18:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-10 18:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,33 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Meleek Thomas](https://images.fantasypros.com/images/players/nba/6619/headshot/100x100.png)](https://www.fantasypros.com/nba/players/meleek-thomas.php)
+G - CLE
+[» Rankings](https://www.fantasypros.com/nba/players/meleek-thomas.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/meleek-thomas.php)  
+[» More News](https://www.fantasypros.com/nba/news/meleek-thomas.php)
+[Meleek Thomas (illness) ruled out Thursday ](https://www.fantasypros.com/nba/news/625623/meleek-thomas-illness-ruled-out-thursday.php)  
+
+Thu, Dec 10th 6:28pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Meleek Thomas has been ruled out for Thursday’s game against the Heat. 
+**_Fantasy Impact:_** Thomas will be sidelined as expected after being downgraded to doubtful. Sam Merrill should see more run in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Landry Shamet](https://images.fantasypros.com/images/players/nba/3532/headshot/100x100.png)](https://www.fantasypros.com/nba/players/landry-shamet.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/landry-shamet.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/landry-shamet.php)  
+[» More News](https://www.fantasypros.com/nba/news/landry-shamet.php)
+[Landry Shamet to start Thursday ](https://www.fantasypros.com/nba/news/625622/landry-shamet-to-start-thursday.php)  
+
+Thu, Dec 10th 6:27pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Landry Shamet is starting for the Knicks on Thursday against the Hornets. 
+**_Fantasy Impact:_** Shamet will receive another spot start with OG Anunoby still sidelined, leaving him on the streaming radar. 
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Austin Reaves](https://images.fantasypros.com/images/players/nba/5342/headshot/100x100.png)](https://www.fantasypros.com/nba/players/austin-reaves.php)
 G - LAL
 [» Rankings](https://www.fantasypros.com/nba/players/austin-reaves.php)  
@@ -133,20 +160,6 @@ Ty Jerome has been diagnosed with a moderate hamstring strain and will be re-eva
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Meleek Thomas](https://images.fantasypros.com/images/players/nba/6619/headshot/100x100.png)](https://www.fantasypros.com/nba/players/meleek-thomas.php)
-G - CLE
-[» Rankings](https://www.fantasypros.com/nba/players/meleek-thomas.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/meleek-thomas.php)  
-[» More News](https://www.fantasypros.com/nba/news/meleek-thomas.php)
-[Meleek Thomas (illness) now doubtful Thursday ](https://www.fantasypros.com/nba/news/625519/meleek-thomas-illness-now-doubtful-thursday.php)  
-
-Thu, Dec 10th 1:07pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Meleek Thomas is now doubtful for Thursday’s game against the Heat. 
-**_Fantasy Impact:_** Thomas is trending towards being ruled out due to an illness. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
 [![Klay Thompson](https://images.fantasypros.com/images/players/nba/2142/headshot/100x100.png)](https://www.fantasypros.com/nba/players/klay-thompson.php)
 G - MIA
 [» Rankings](https://www.fantasypros.com/nba/players/klay-thompson.php)  
@@ -270,20 +283,6 @@ Thu, Dec 10th 12:59pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 AJ Dybantsa is now questionable for Thursday’s game against the Pacers. 
 **_Fantasy Impact:_** Dybansta is a late addition to the injury report due to an illness. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Keldon Johnson](https://images.fantasypros.com/images/players/nba/4489/headshot/100x100.png)](https://www.fantasypros.com/nba/players/keldon-johnson.php)
-F - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/keldon-johnson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/keldon-johnson.php)  
-[» More News](https://www.fantasypros.com/nba/news/keldon-johnson.php)
-[Keldon Johnson (hamstring) to miss several weeks with hamstring injury](https://www.fantasypros.com/nba/news/625500/keldon-johnson-hamstring-to-miss-several-weeks-with-hamstring-injury.php)  
-
-Thu, Dec 10th 11:41am EST  
-By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
-Keldon Johnson (hamstring) will miss several weeks with a hamstring injury. (Source: [Shams Charania on X](https://x.com/shamscharania/status/2131060404344299915?a=W_DvjaUClp25RrVmQvY&s=46))
-**_Fantasy Impact:_** With Johnson out, Julian Champagnie will likely see additional minutes. If Dylan Harper, who is listed Day-to-Day, also misses time, Jordan McLaughlin and Carter Bryant could also see some additional minutes. Champagnie is the better fantasy option, with the other two being largely unproven options.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

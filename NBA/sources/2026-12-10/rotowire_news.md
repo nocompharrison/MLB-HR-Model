@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-10 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-10 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,65 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)[Starting sans Anunoby](https://www.rotowire.com/basketball/headlines/landry-shamet-news-starting-sans-anunoby-542990)
+**G** New York Knicks
+December 10, 2026
+Shamet is in the starting lineup for Thursday's game against the Hornets, [Stefan Bondy of The New York Post](https://x.com/sbondynba/status/2131167077436162513?s=61&t=HoCXedcm9PjIHu9dvuVVBA) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)[Back to bench role](https://www.rotowire.com/basketball/headlines/mohamed-diawara-news-back-to-bench-role-542989)
+**F** New York Knicks
+December 10, 2026
+Diawara is not in the starting lineup for Thursday's game against the Hornets, [Stefan Bondy of The New York Post](https://x.com/SbondyNBA/status/2131167077436162513) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)[Upgraded to probable](https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-upgraded-to-probable-542988)
+**F** Miami Heat
+Toe
+December 10, 2026
+Antetokounmpo (toe) has been upgraded to probable for Thursday's game against the Cavaliers, [Zachary Weinberger of ClutchPoints.com](https://x.com/ZachWeinberger/status/2131167209749983461?a=nXtedgwlb-UafKBPkrg&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Meleek Thomas](https://www.rotowire.com/basketball/player/meleek-thomas-6989)[Ruled out Thursday](https://www.rotowire.com/basketball/headlines/meleek-thomas-injury-ruled-out-thursday-542987)
+**G** Cleveland Cavaliers
+Illness
+December 10, 2026
+Thomas (illness) has been ruled out for Thursday's game against the Heat, [Chris Fedor of The Cleveland Plain Dealer](https://x.com/ChrisFedor/status/2131164544592420947?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Evan Mobley](https://www.rotowire.com/basketball/player/evan-mobley-5355)[Will be limited Thursday](https://www.rotowire.com/basketball/headlines/evan-mobley-news-will-be-limited-thursday-542986)
+**F** Cleveland Cavaliers
+December 10, 2026
+Mobley (toe) will be on a minutes restriction Thursday against the Heat, [Chris Fedor of The Cleveland Plain Dealer](https://x.com/ChrisFedor/status/2131164144397148250?a=TW26UGPHswP_eSKtQIs&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Walter Clayton](https://www.rotowire.com/basketball/player/walter-clayton-6575)[Available Thursday](https://www.rotowire.com/basketball/headlines/walter-clayton-news-available-thursday-542985)
+**G** Dallas Mavericks
+December 10, 2026
+Clayton (knee) is [available](https://x.com/MavsPR/status/2131163299526189251?s=20) for Thursday's game against the Trail Blazers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[P.J. Washington](https://www.rotowire.com/basketball/player/pj-washington-4781)[Available vs. Portland](https://www.rotowire.com/basketball/headlines/pj-washington-news-available-vs-portland-542984)
+**F** Dallas Mavericks
+December 10, 2026
+Washington (illness) is [available](https://x.com/MavsPR/status/2131163299526189251?a=851MC5BQ1tKiqxOzrfw&s=20) for Thursday's game against the Trail Blazers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)[Going through pregame routine](https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-going-through-pregame-routine-542983)
+**F** Miami Heat
+Toe
+December 10, 2026
+Antetokounmpo (toe) was spotted participating in pregame warmups ahead of Thursday's game against Cleveland, [Zachary Weinberger of ClutchPoints.com](https://x.com/ZachWeinberger/status/2131162152526282956?a=vuiW0xcXRFrOQBhq-E4&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [AJ Dybantsa](https://www.rotowire.com/basketball/player/aj-dybantsa-6925)[Cleared to play Thursday](https://www.rotowire.com/basketball/headlines/aj-dybantsa-news-cleared-to-play-thursday-542982)
 **F** Washington Wizards
@@ -138,69 +197,6 @@ Drummond finished with six points (2-3 FG, 0-1 3Pt, 2-2 FT), five rebounds and o
 Illness
 December 10, 2026
 Dybantsa (illness) has been [downgraded to questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30PM.pdf) for Thursday's game against Indiana.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Ruled out for Friday](https://www.rotowire.com/basketball/headlines/luke-kornet-injury-ruled-out-for-friday-542964)
-**C** San Antonio Spurs
-Personal
-December 10, 2026
-Kornet (personal) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_15PM.pdf) for Friday's NBA Cup championship game against Boston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Won't play Friday](https://www.rotowire.com/basketball/headlines/tobias-harris-injury-wont-play-friday-542963)
-**F** San Antonio Spurs
-Calf
-December 10, 2026
-Harris (calf) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_15PM.pdf) for Friday's game against Boston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)[Iffy for Friday](https://www.rotowire.com/basketball/headlines/dylan-harper-injury-iffy-for-friday-542962)
-**G** San Antonio Spurs
-Ankle
-December 10, 2026
-Harper (ankle) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_15PM.pdf) for Friday's game against Boston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/victor-wembanyama-injury-questionable-for-friday-542961)
-**C** San Antonio Spurs
-Knee
-December 10, 2026
-Wembanyama is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_15PM.pdf) for Friday's NBA Cup championship game against Boston due to a left knee contusion.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)[Good to go Thursday](https://www.rotowire.com/basketball/headlines/josh-giddey-news-good-to-go-thursday-542959)
-**G** Chicago Bulls
-December 10, 2026
-Giddey (hamstring) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_00PM.pdf) for Thursday's game against the Magic.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Caleb Wilson](https://www.rotowire.com/basketball/player/caleb-wilson-6926)[Still not cleared for contact](https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-still-not-cleared-for-contact-542956)
-**F** Chicago Bulls
-Hand
-December 10, 2026
-Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, [K.C. Johnson of Chicago Sports Network](https://x.com/KCJHoop/status/2131036229219016802?a=d_Bbn7jcs7QIELnyrns&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Keldon Johnson](https://www.rotowire.com/basketball/player/keldon-johnson-4782)[Diagnosed with hamstring strain](https://www.rotowire.com/basketball/headlines/keldon-johnson-injury-diagnosed-with-hamstring-strain-542953)
-**F** San Antonio Spurs
-Hamstring
-December 10, 2026
-Johnson will miss at least a few weeks due to a right hamstring strain, [Shams Charania of ESPN](https://x.com/ShamsCharania/status/2131060404344299915?a=5OZ9Em8x-pllqrk38M0&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[DeAndre Jordan](https://www.rotowire.com/basketball/player/deandre-jordan-2929)[Now questionable Thursday](https://www.rotowire.com/basketball/headlines/deandre-jordan-injury-now-questionable-thursday-542949)
-**C** New Orleans Pelicans
-Illness
-December 10, 2026
-Jordan (illness) has been [downgraded to questionable](https://x.com/PelicansNBA/status/2131050186357252097?a=GFlFK50TIAE7vguyICE&s=20) for Thursday's game against the Nets.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

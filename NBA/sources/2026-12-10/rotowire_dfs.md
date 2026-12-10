@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/nba-best-bets-today-player-props-odds-dec-10-150890 | fetched: 2026-12-10 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/nba-best-bets-today-player-props-odds-dec-10-150890 | fetched: 2026-12-10 18:34 ET -->
 
 # Best NBA Player Props Today: Bane Threes Over, Young Points Under, Dec. 10
 Find the best NBA bets today, including a plus-money made threes over and a points under, with odds, matchup analysis and injury news for Thursday's Dec. 10 NBA games.
@@ -28,7 +28,7 @@ Desmond Bane Over 3.5 3-Pointers+108
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
 [Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $5.40](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:01 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:31 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [Trae Young](https://www.rotowire.com/basketball/player/trae-young-4369) under 16.5 points (-112) vs. Indiana Pacers
 _BetRivers, 5:07 PM ET_
 **Alex Barutha:** The Pacers are the best team in the league stopping pick-and-roll ballhandlers from scoring, allowing just 0.74 points per possession on those actions. Young runs has the seventh-most pick-and-roll ballhandler possessions per game, so this could be a tough night for him. He's struggled in general, scoring 20+ points just once in the past 10 games (14.0 PPG on 39 FG%).
@@ -48,6 +48,11 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
+Going through pregame routine
+NBA
+Miami Heat
   * ![Cleveland Browns](https://assets.rotowire.com/images/teamlogo/football/CLE.svg?v=12)
 [Quinshon Judkins](https://www.rotowire.com/football/player/quinshon-judkins-18516)
 Misses practice again
@@ -68,11 +73,6 @@ Jacksonville Jaguars
 Full participant Thursday
 NFL
 Cincinnati Bengals
-  * ![Washington Commanders](https://assets.rotowire.com/images/teamlogo/football/WAS.svg?v=12)
-[Jayden Daniels](https://www.rotowire.com/football/player/jayden-daniels-17692)
-Ready to go for Week 14
-NFL
-Washington Commanders
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -104,6 +104,11 @@ Colorado Rockies
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
+Going through pregame routine
+NBA
+Miami Heat
   * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
 [Cade Cunningham](https://www.rotowire.com/basketball/player/cade-cunningham-5336)
 To miss at least two more weeks
@@ -114,21 +119,16 @@ Detroit Pistons
 Questionable for Friday
 NBA
 San Antonio Spurs
-  * ![Charlotte Hornets](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Kon Knueppel](https://www.rotowire.com/basketball/player/kon-knueppel-6540)
-Without timetable for return
+  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Evan Mobley](https://www.rotowire.com/basketball/player/evan-mobley-5355)
+Will be limited Thursday
 NBA
-Charlotte Hornets
-  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)
-Returning under minutes restriction
+Cleveland Cavaliers
+  * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[AJ Dybantsa](https://www.rotowire.com/basketball/player/aj-dybantsa-6925)
+Cleared to play Thursday
 NBA
-Chicago Bulls
-  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
-Downgraded to out
-NBA
-New York Knicks
+Washington Wizards
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
