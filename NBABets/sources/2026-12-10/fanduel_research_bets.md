@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-10 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-10 18:52 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+3h
 Link
 ![Best NBA Props Today: 4 Player Prop Bets for Tonight \(Dec. 10\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0d14ee736e4fb1db575655edd6843904f20e8123-5516x3103.jpg%3Frect%3D86%2C0%2C5418%2C2681%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -54,7 +54,7 @@ Thunder at Suns — 9 p.m. ET
 Devin Booker - Points
 Devin Booker Under
 U 23.5
--118
+-120
 Dec 11 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/oklahoma-city-thunder-@-phoenix-suns-36402271)
 Odds/lines subject to change
 Although [Devin Booker](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster) is averaging 24.8 points per game for the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/odds), his 51.9% effective field goal percentage and 33.6% three-point shooting leave room for a quiet scoring night. The [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/odds) rank ninth in defensive rating, surrendering 113.0 points per 100 possessions. Booker has failed to reach 25 points in each of his last seven meetings with Oklahoma City, though that threshold is slightly higher than tonight’s line. Against a defense capable of making his shot creation difficult, Booker to go under 23.5 points is my favorite prop on this busy slate.
@@ -62,7 +62,7 @@ Although [Devin Booker](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/ro
 Jazz at Lakers — 10 p.m. ET
 2+ Threes
 [Quentin Grimes](https://sportsbook.fanduel.com/teams/nba/roster/quentin-grimes-2984)
--154
+-150
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-los-angeles-lakers-36402272)
 Odds/lines subject to change
@@ -108,7 +108,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-2h
+3h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
@@ -184,7 +184,7 @@ Pelicans at Nets — 7:30 pm ET
 Total Points
 Over
 O 228.5
--115
+-105
 Dec 11 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-brooklyn-nets-36402265)
 Odds/lines subject to change
 Defense could be optional when the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds) visit the [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/odds) on Thursday. Both teams rank in the bottom five in defensive efficiency, with Brooklyn allowing 118.5 points per 100 possessions and New Orleans surrendering 117.6. The Pelicans also play at a relatively brisk pace of 100.9 possessions per 48 minutes, and the over has hit in 14 of Brooklyn's 22 games this campaign. With both offenses getting a significant matchup upgrade, this game has the ingredients for a shootout.
@@ -229,7 +229,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-2h
+3h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1025,7 +1025,7 @@ Link
   * **Coverage:** YES, DAZN-YES, Gulf Coast Sports, and Pelicans+
 
 
-The Brooklyn Nets (7-15) are slightly favored (by 1.5 points) to break a four-game home losing streak when they host the New Orleans Pelicans (7-17) on Thursday, December 10, 2026 at 7:30 p.m. ET. The matchup has an over/under of 230.5.
+The Brooklyn Nets (7-15) host the New Orleans Pelicans (7-17) after losing four straight home games. The Nets are favored by just 1.5 points in the matchup, which starts at 7:30 p.m. ET on Thursday, December 10, 2026. The over/under in the matchup is set at 230.5.
 ## Nets vs. Pelicans Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1035,30 +1035,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Nets win (52.2%)
 ## Nets vs. Pelicans Betting Trends
-  * The Nets are 13-9-0 against the spread this season.
-  * In the Pelicans' 24 games this season, they have 14 wins against the spread.
-  * This season, 14 of the Nets' games have gone over the point total out of 24 chances.
-  * Pelicans games this year have gone over the point total 54.2% of the time (13 out of 24 games with a set point total).
-  * Brooklyn has done a better job covering the spread on the road (10-4-0) than it has in home games (3-5-0).
-  * The Nets have eclipsed the total in a lower percentage of home games (62.5%) than away games (64.3%).
-  * New Orleans' winning percentage against the spread at home is .500 (7-7-0). On the road, it is .700 (7-3-0).
-  * Pelicans games have finished above the over/under 64.3% of the time at home (nine of 14), and 40% of the time away (four of 10).
+  * The Nets have gone 13-9-0 against the spread this season.
+  * The Pelicans have played 24 games, with 14 wins against the spread.
+  * This season, Nets games have hit the over 14 times out of 24 chances.
+  * The Pelicans have hit the over 54.2% of the time this season (13 of 24 games with a set point total).
+  * Against the spread, Brooklyn has played worse at home, covering three times in eight home games, and 10 times in 14 road games.
+  * The Nets have eclipsed the total in five of eight home games (62.5%). They've done better on the road, eclipsing the total in nine of 14 matchups (64.3%).
+  * New Orleans has performed better against the spread on the road (7-3-0) than at home (7-7-0) this year.
+  * Looking at the over/under, Pelicans games have finished over nine of 14 times at home (64.3%), and four of 10 away (40%).
 
 
 ## Nets Leaders
-  * Julius Randle is averaging 22 points, 4.6 assists and 6 boards.
-  * Michael Porter Jr. is averaging 20.3 points, 6.8 boards and 1.9 assists. Defensively, he averages 1.1 steals and 0.3 blocked shots.
-  * Day'Ron Sharpe averages 9.3 points, 7.5 boards and 4.1 assists.
-  * Mikel Brown Jr. is averaging 12.8 points, 2.1 rebounds and 3.7 assists.
-  * Noah Clowney is averaging 8 points, 1.3 assists and 4 boards.
+  * Julius Randle is averaging 22.0 points, 4.6 assists and 6.0 rebounds.
+  * Michael Porter Jr. averages 20.3 points, 6.8 rebounds and 1.9 assists, shooting 46.7% from the field and 40.3% from beyond the arc, with 3.4 made 3-pointers per contest (fifth in NBA).
+  * Day'Ron Sharpe averages 9.3 points, 7.5 boards and 4.1 assists, shooting 57.0% from the field (10th in NBA).
+  * Mikel Brown Jr. averages 12.8 points, 2.1 rebounds and 3.7 assists, shooting 39.2% from the floor and 36.8% from downtown, with 2.2 made treys per contest.
+  * Noah Clowney averages 8.0 points, 4.0 rebounds and 1.3 assists, shooting 43.6% from the field and 32.9% from beyond the arc, with 1.3 made treys per contest.
 
 
 ## Pelicans Leaders
-  * Zion Williamson is averaging 22.8 points, 5.9 rebounds and 3 assists for the Pelicans.
-  * The Pelicans are receiving 16 points, 4.7 boards and 5.6 assists per game from Jeremiah Fears.
-  * Per game, Saddiq Bey provides the Pelicans 15 points, 4.5 rebounds and 2.7 assists, plus 0.8 steals and 0.3 blocks.
-  * Per game, Derik Queen gives the Pelicans 12 points, 7.1 rebounds and 2 assists, plus 0.9 steals and 1 block.
-  * Jalen Green averages 13.3 points, 3.5 rebounds and 2.9 assists. He is draining 42.6% of his shots from the floor and 31.4% from beyond the arc, with 1.3 treys per game.
+  * Zion Williamson averages 22.8 points, 5.9 boards and 3.0 assists. He is also sinking 60.4% of his shots from the floor (sixth in NBA).
+  * Per game, Jeremiah Fears gives the Pelicans 16.0 points, 4.7 rebounds and 5.6 assists. He also averages 1.4 steals and 0.5 blocks.
+  * Saddiq Bey averages 15.0 points, 4.5 boards and 2.7 assists. He is draining 40.2% of his shots from the floor and 33.6% from 3-point range, with 2.1 triples per game.
+  * Derik Queen averages 12.0 points, 7.1 rebounds and 2.0 assists. He is making 49.3% of his shots from the field.
+  * The Pelicans are getting 13.3 points, 3.5 boards and 2.9 assists per game from Jalen Green.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1068,7 +1068,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-2h
+3h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1113,7 +1113,7 @@ Link
   * **Coverage:** MNMT, Monumental+, and DAZN-IND
 
 
-The Indiana Pacers (9-14) are 4.5-point favorites as they try to build on a three-game winning streak when they visit the Washington Wizards (8-15) on Thursday, December 10, 2026 at Capital One Arena. The matchup airs at 7 p.m. ET on MNMT, Monumental+, and DAZN-IND. The matchup's point total is 232.5.
+The Indiana Pacers (9-14) are favored (-4.5) to extend a three-game win streak when they visit the Washington Wizards (8-15) at 7 p.m. ET on Thursday, December 10, 2026 at Capital One Arena. The contest airs on MNMT, Monumental+, and DAZN-IND. The over/under is set at 232.5 in the matchup.
 ## Wizards vs. Pacers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1123,30 +1123,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Pacers win (52.7%)
 ## Wizards vs. Pacers Betting Trends
-  * The Pacers have covered the spread in a game 13 times this season (13-10-0).
-  * In the Wizards' 23 games this season, they have 11 wins against the spread.
-  * Pacers games have finished with a final combined score above the over/under 10 times this season.
-  * Wizards games this season have gone over the point total 43.5% of the time (10 out of 23 games with a set point total).
-  * Indiana sports a worse record against the spread in home games (6-5-0) than it does in road games (7-5-0).
-  * The Pacers have gone over the total in two of 11 home games (18.2%). They've done better in away games, eclipsing the total in eight of 12 matchups (66.7%).
-  * Washington's winning percentage against the spread at home is .400 (4-6-0). Away, it is .538 (7-6-0).
-  * In 2026-27, a higher percentage of the Wizards' games have finished above the over/under at home (50%, five of 10) than away (38.5%, five of 13).
+  * The Pacers are 13-10-0 against the spread this season.
+  * The Wizards are 11-12-0 against the spread this season.
+  * Pacers games have gone over the total 10 times this season.
+  * Wizards games this season have hit the over 10 times in 23 opportunities (43.5%).
+  * Indiana owns a worse record against the spread at home (6-5-0) than it does in road games (7-5-0).
+  * The Pacers have eclipsed the total in two of 11 home games (18.2%). They've fared better on the road, topping the total in eight of 12 matchups (66.7%).
+  * This season, Washington is 4-6-0 at home against the spread (.400 winning percentage). Away, it is 7-6-0 ATS (.538).
+  * Wizards games have gone above the over/under more frequently at home (five times out of 10) than on the road (five of 13) this year.
 
 
 ## Pacers Leaders
-  * Pascal Siakam is averaging 22.7 points, 5.6 boards and 3.6 assists. Defensively, he averages 0.9 steals and 0.1 blocked shots.
-  * Andrew Nembhard averages 14.2 points, 2.3 boards and 7.4 assists, shooting 40.8% from the field and 37.3% from beyond the arc, with 2 made treys per contest.
-  * Ivica Zubac averages 10.8 points, 9.8 rebounds and 2 assists, shooting 55.8% from the field.
-  * Kelly Oubre Jr. is averaging 12.9 points, 3.5 rebounds and 1.1 assists. Defensively, he averages 0.9 steals and 0.9 blocked shots.
-  * Aaron Nesmith's numbers on the season are 11.2 points, 3.5 boards and 2.3 assists per contest, shooting 37.8% from the floor and 27.5% from beyond the arc, with an average of 1.4 made 3-pointers.
+  * Pascal Siakam averages 22.7 points, 5.6 rebounds and 3.6 assists.
+  * Andrew Nembhard averages 14.2 points, 2.3 boards and 7.4 assists, shooting 40.8% from the floor and 37.3% from beyond the arc, with 2.0 made treys per contest.
+  * Ivica Zubac is averaging 10.8 points, 9.8 rebounds and 2.0 assists. At the other end, he averages 0.1 steals and 0.6 blocked shots.
+  * Kelly Oubre Jr. is averaging 12.9 points, 3.5 rebounds and 1.1 assists.
+  * Aaron Nesmith is averaging 11.2 points, 3.5 boards and 2.3 assists. At the other end, he averages 0.8 steals and 0.4 blocked shots.
 
 
 ## Wizards Leaders
-  * Anthony Davis is averaging 25.6 points, 10.6 rebounds and 2.5 assists for the Wizards.
-  * Per game, Trae Young gets the Wizards 17.2 points, 2.6 boards and 9 assists. He also averages 1.3 steals and 0.1 blocks.
-  * The Wizards are receiving 18.1 points, 4.6 rebounds and 4.5 assists per game from Kyshawn George.
-  * Per game, AJ Dybantsa gets the Wizards 17.4 points, 7.5 rebounds and 3.1 assists, plus 1.1 steals and 0.4 blocks.
-  * The Wizards are receiving 10.1 points, 6.3 boards and 1.5 assists per game from Alex Sarr.
+  * Anthony Davis' numbers on the season are 25.6 points, 10.6 boards and 2.5 assists per game. He is also draining 53.1% of his shots from the field.
+  * Trae Young averages 17.2 points, 2.6 boards and 9.0 assists. He is also making 39.1% of his shots from the floor and 36.1% from 3-point range, with 2.3 treys per game.
+  * Kyshawn George's numbers on the season are 18.1 points, 4.6 boards and 4.5 assists per contest. He is sinking 47.7% of his shots from the floor and 41.1% from beyond the arc, with an average of 2.6 treys.
+  * AJ Dybantsa's numbers on the season are 17.4 points, 7.5 rebounds and 3.1 assists per contest. He is draining 43.3% of his shots from the floor and 29.2% from 3-point range, with an average of 1.1 triples.
+  * The Wizards are getting 10.1 points, 6.3 rebounds and 1.5 assists per game from Alex Sarr.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1156,7 +1156,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-2h
+3h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1201,7 +1201,7 @@ Link
   * **Coverage:** WAXN, DAZN-CHA, MSG, and DAZN-MSG
 
 
-The New York Knicks (12-11) are favored (-4.5) to stop a five-game losing streak when they visit the Charlotte Hornets (5-16) at 7 p.m. ET on Thursday, December 10, 2026 at Spectrum Center. The matchup airs on WAXN, DAZN-CHA, MSG, and DAZN-MSG. The matchup's point total is set at 208.5.
+The New York Knicks (12-11) are favored (-4.5) to end a five-game losing streak when they visit the Charlotte Hornets (5-16) at 7 p.m. ET on Thursday, December 10, 2026 at Spectrum Center. The matchup airs on WAXN, DAZN-CHA, MSG, and DAZN-MSG. The matchup has an over/under of 208.5 points.
 ## Hornets vs. Knicks Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1211,30 +1211,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Knicks win (56.3%)
 ## Hornets vs. Knicks Betting Trends
-  * The Knicks have covered the spread 10 times in 23 games with a set spread.
-  * The Hornets have eight wins against the spread in 21 games this season.
-  * Games involving the Knicks have hit the over nine times out of 21 chances this season.
-  * The Hornets have gone over the point total 47.6% of the time this season (10 of 21 games with a set point total).
-  * New York has done a better job covering the spread in home games (6-7-0) than it has in road games (4-6-0).
-  * The Knicks have hit the over on the total in six of 13 home games (46.2%), compared to three of 10 road games (30%).
-  * Charlotte's winning percentage against the spread at home is .364 (4-7-0). On the road, it is .400 (4-6-0).
-  * In 2026-27, a higher percentage of the Hornets' games have finished above the over/under at home (54.5%, six of 11) than on the road (40%, four of 10).
+  * The Knicks have put together a 10-13-0 record against the spread this season.
+  * Against the spread, the Hornets are 8-13-0 this year.
+  * This season, Knicks games have hit the over nine times out of 21 chances.
+  * Hornets games this season have hit the over 47.6% of the time (10 out of 21 games with a set point total).
+  * New York has done a better job covering the spread when playing at home (6-7-0) than it has in road games (4-6-0).
+  * The Knicks have gone over the total more consistently when playing at home, hitting the over in six of 13 home matchups (46.2%). In away games, they have hit the over in three of 10 games (30%).
+  * Charlotte's winning percentage against the spread at home is .364 (4-7-0). Away, it is .400 (4-6-0).
+  * Looking at the over/under, Hornets games have gone over six of 11 times at home (54.5%), and four of 10 away (40%).
 
 
 ## Knicks Leaders
-  * Karl-Anthony Towns averages 21.4 points, 13.3 boards and 4.2 assists, shooting 54.2% from the floor and 38.3% from downtown, with 2 made treys per game.
-  * Jalen Brunson averages 25.8 points, 3.1 boards and 6 assists, shooting 43.3% from the field and 37.4% from downtown, with 2.7 made treys per game.
+  * Karl-Anthony Towns averages 21.4 points, 13.3 boards and 4.2 assists.
+  * Jalen Brunson averages 25.8 points, 3.1 rebounds and 6.0 assists.
   * OG Anunoby is averaging 16.2 points, 2.2 assists and 5.5 boards.
-  * Mikal Bridges averages 9.7 points, 3.6 rebounds and 2.7 assists, shooting 44.3% from the floor and 31.2% from beyond the arc, with 1.3 made 3-pointers per game.
-  * Josh Hart is averaging 8.1 points, 6.8 rebounds and 4.6 assists. Defensively, he averages 1.4 steals and 0.3 blocked shots.
+  * Mikal Bridges' numbers on the season are 9.7 points, 3.6 boards and 2.7 assists per contest, shooting 44.3% from the floor and 31.2% from downtown, with an average of 1.3 made treys.
+  * Josh Hart is averaging 8.1 points, 4.6 assists and 6.8 boards.
 
 
 ## Hornets Leaders
-  * Naz Reid is averaging 18 points, 8.2 boards and 2.3 assists for the Hornets.
-  * The Hornets receive 19.5 points per game from Brandon Miller, plus 4.2 rebounds and 2.8 assists.
-  * Moussa Diabate averages 10.3 points, 10.5 boards and 2.3 assists. He is draining 63.2% of his shots from the floor.
-  * Grayson Allen's numbers on the season are 14.4 points, 3.4 boards and 3.2 assists per game. He is sinking 44.4% of his shots from the floor and 44.5% from 3-point range, with an average of 3.1 triples (eighth in league).
-  * The Hornets receive 17.6 points per game from Coby White, plus 2.6 rebounds and 3.8 assists.
+  * Naz Reid averages 18.0 points for the Hornets, plus 8.2 boards and 2.3 assists.
+  * The Hornets are receiving 19.5 points, 4.2 boards and 2.8 assists per game from Brandon Miller.
+  * Moussa Diabate's numbers on the season are 10.3 points, 10.5 boards and 2.3 assists per game. He is draining 63.2% of his shots from the floor.
+  * Per game, Grayson Allen provides the Hornets 14.4 points, 3.4 boards and 3.2 assists, plus 0.9 steals and 0.2 blocks.
+  * Coby White's numbers on the season are 17.6 points, 2.6 rebounds and 3.8 assists per contest. He is draining 41.0% of his shots from the field and 33.0% from beyond the arc, with an average of 2.4 treys.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1244,7 +1244,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-2h
+3h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1318,7 +1318,7 @@ Thunder at Suns — 9 p.m. ET
 Devin Booker - Points
 Devin Booker Under
 U 23.5
--118
+-120
 Dec 11 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/oklahoma-city-thunder-@-phoenix-suns-36402271)
 Odds/lines subject to change
 Although [Devin Booker](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster) is averaging 24.8 points per game for the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/odds), his 51.9% effective field goal percentage and 33.6% three-point shooting leave room for a quiet scoring night. The [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/odds) rank ninth in defensive rating, surrendering 113.0 points per 100 possessions. Booker has failed to reach 25 points in each of his last seven meetings with Oklahoma City, though that threshold is slightly higher than tonight’s line. Against a defense capable of making his shot creation difficult, Booker to go under 23.5 points is my favorite prop on this busy slate.
@@ -1372,7 +1372,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-2h
+3h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1448,7 +1448,7 @@ Pelicans at Nets — 7:30 pm ET
 Total Points
 Over
 O 228.5
--115
+-105
 Dec 11 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-brooklyn-nets-36402265)
 Odds/lines subject to change
 Defense could be optional when the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds) visit the [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/odds) on Thursday. Both teams rank in the bottom five in defensive efficiency, with Brooklyn allowing 118.5 points per 100 possessions and New Orleans surrendering 117.6. The Pelicans also play at a relatively brisk pace of 100.9 possessions per 48 minutes, and the over has hit in 14 of Brooklyn's 22 games this campaign. With both offenses getting a significant matchup upgrade, this game has the ingredients for a shootout.
@@ -1493,7 +1493,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-2h
+3h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)

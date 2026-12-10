@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/nba-picks-predictions-thursday-12-10-2026/ | fetched: 2026-12-10 16:17 ET -->
+<!-- source: https://www.bettingpros.com/articles/nba-picks-predictions-thursday-12-10-2026/ | fetched: 2026-12-10 18:52 ET -->
 
 [![freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_728x90)
 # NBA Picks & Predictions: Thursday (12/10)
@@ -46,5 +46,4 @@ Even without Kawhi Leonard, the Raptors (9-13) are better than their record sugg
 Scottie Barnes’ season-long average (29.1 points) is higher than tonight’s points prop line (26.5), which suggests oddsmakers haven’t fully adjusted his lines yet. Barnes has gone over this number in six consecutive games, including 54 points against the Hornets in his last contest.
 ### **How many NBA games are on Thursday, December 10?**
 There are 13 NBA games scheduled for Thursday, December 10, including the Raptors at the Bucks.
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979e969a9d9f989f979e66uokewi0e0y626m606e6k6o646o626m)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
