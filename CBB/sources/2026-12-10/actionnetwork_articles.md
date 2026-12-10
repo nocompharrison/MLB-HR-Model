@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-10 11:17 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-10 17:02 ET -->
 
 
 ---
@@ -111,6 +111,11 @@ Air Force vs. Austin Peay
 Right Arrow
 Cal State Fullerton vs. Idaho State
 ### Top Stories
+[![Iowa State vs Iowa Predictions, Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
+NCAAB
+[Iowa State vs Iowa Predictions, Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
+Sean Paul
+3 hours ago
 [![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
 [College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
@@ -121,21 +126,16 @@ NCAAB
 [McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
 Tanner McGrath
 Dec 7, 2026 EST
+[![Lamar vs Portland Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10.jpg)](https://www.actionnetwork.com/ncaab/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
+NCAAB
+[Lamar vs Portland Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
+Colby Marchio
+3 hours ago
 [![Delaware vs William & Mary Headlines Tonight’s Under-the-Radar College Basketball Value Plays](https://images.actionnetwork.com/blog/2026/12/William-Mary-Tribe-forward-Brian-Carter-Jr.jpg)](https://www.actionnetwork.com/ncaab/delaware-william-mary-college-basketball-picks)
 NCAAB
 [Delaware vs William & Mary Headlines Tonight’s Under-the-Radar College Basketball Value Plays](https://www.actionnetwork.com/ncaab/delaware-william-mary-college-basketball-picks)
 Pablo Planovsky
-2 hours ago
-[![Iowa State vs Iowa Prediction, Pick, College Basketball Odds for Thursday, Dec. 10](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
-NCAAB
-[Iowa State vs Iowa Prediction, Pick, College Basketball Odds for Thursday, Dec. 10](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
-Sean Paul
-4 hours ago
-[![Lamar vs Portland Prediction, Pick, College Basketball Odds for Thursday, Dec. 10](https://images.actionnetwork.com/blog/2026/12/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10.jpg)](https://www.actionnetwork.com/ncaab/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
-NCAAB
-[Lamar vs Portland Prediction, Pick, College Basketball Odds for Thursday, Dec. 10](https://www.actionnetwork.com/ncaab/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
-Colby Marchio
-6 hours ago
+7 hours ago
 [![West Virginia vs Pitt Predictions, Picks, Odds — 12/9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
 [West Virginia vs Pitt Predictions, Picks, Odds — 12/9](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
@@ -143,7 +143,7 @@ Colby Marchio
 Dec 9, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=e4c3b4bd-283d-4f59-9df8-7167b1a2d828&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5ec4e02-7bea-4911-87ee-563d94772025&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-3-ncaab-best-bets-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=e4c3b4bd-283d-4f59-9df8-7167b1a2d828&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5ec4e02-7bea-4911-87ee-563d94772025&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-3-ncaab-best-bets-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=989867bc-cebb-464c-8ef9-eb01ac3556cb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5ec4e02-7bea-4911-87ee-563d94772025&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-3-ncaab-best-bets-thursday-december-10&tw_engaged_ms=7551&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=989867bc-cebb-464c-8ef9-eb01ac3556cb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5ec4e02-7bea-4911-87ee-563d94772025&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-3-ncaab-best-bets-thursday-december-10&tw_engaged_ms=7551&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=210242ea-30f7-41e7-943c-05d186fc56ed&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=785950db-77d8-4159-a754-64dced0f756b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-3-ncaab-best-bets-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=210242ea-30f7-41e7-943c-05d186fc56ed&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=785950db-77d8-4159-a754-64dced0f756b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-3-ncaab-best-bets-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=3173e684-02d9-41bf-b9bd-2e5febf3cf1b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=785950db-77d8-4159-a754-64dced0f756b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-3-ncaab-best-bets-thursday-december-10&tw_engaged_ms=7555&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=3173e684-02d9-41bf-b9bd-2e5febf3cf1b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=785950db-77d8-4159-a754-64dced0f756b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-3-ncaab-best-bets-thursday-december-10&tw_engaged_ms=7555&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -152,45 +152,45 @@ Dec 9, 2026 EST
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Iowa State vs Iowa Prediction, Pick, College Basketball Odds for Thursday, Dec. 10
+# Iowa State vs Iowa Predictions, Time, Odds: NCAAB Picks for Thursday
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 10, 2026, 07:06 AM EST
+Dec 10, 2026, 01:40 PM EST
 Updated:
-Dec 10, 2026, 07:06 AM EST
+Dec 10, 2026, 01:40 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Iowa Hawkeyes head coach Ben McCollum
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Iowa State Cyclones take on the Iowa Hawkeyes in Iowa City, Iowa. Tip-off is set for 7 p.m. ET on Fox Sports 1.
-Iowa State is favored by -1.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -122. The total is set at 133 points.
+Iowa State is favored by -1.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -120. The total is set at 133.5 points.
 Here’s my **Iowa State vs. Iowa prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 10, 2026.
 * * *
 ## Iowa State vs Iowa Prediction
 **Pick:[ Iowa State -1.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3314934886&context=action-articles)**
 My**Iowa State vs Iowa best bet** is on the Cyclones to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Iowa State vs Iowa Odds
+## Iowa State vs Iowa Odds, Spread
 [![Iowa State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/isu.png)](https://www.actionnetwork.com/ncaab/odds/iowa-state-cyclones)
-Thursday, December 10
+Thursday, Dec 10
 7 p.m. ET
 Fox Sports 1
 [![Iowa Logo](https://static.sprtactn.co/teamlogos/ncaab/100/iowd.png)](https://www.actionnetwork.com/ncaab/odds/iowa-hawkeyes)  
 | Iowa State Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -1.5 -114  |  133 -111o / -110u  | -122  |  
+|  -1.5 -110  |  133.5 -110o / -110u  | -120  |  
 | Iowa Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +1.5 -105  |  133 -111o / -110u  | +105  |  
+|  +1.5 -110  |  133.5 -110o / -110u  | +100  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/880927_FanDuel1.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Iowa State vs Iowa spread:** Iowa State -1.5 (-114), Iowa +1.5 (-105)
-  * **Iowa State vs Iowa over/under:** 133 (-111o / -110u)
-  * **Iowa State vs Iowa moneyline:** Iowa State -122, Iowa +105
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **Iowa State vs Iowa spread:** Iowa State -1.5 (-110), Iowa +1.5 (-110)
+  * **Iowa State vs Iowa over/under:** 133.5 (-111o / -110u)
+  * **Iowa State vs Iowa moneyline:** Iowa State -120, Iowa +100
 
 
 * * *
@@ -238,7 +238,7 @@ Tipoff Time:
 TV/Streaming:
 Fox Sports 1
 Iowa State vs Iowa is scheduled for 7:00 PM EST live from Carver-Hawkeye Arena on Thursday. The game will be broadcast on Fox Sports 1.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)[](https://twitter.com/intent/tweet?text=Iowa%20State%20vs%20Iowa%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Thursday%2C%20Dec.%2010&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)[](https://twitter.com/intent/tweet?text=Iowa%20State%20vs%20Iowa%20Predictions%2C%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Thursday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -248,7 +248,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Iowa State vs Iowa Prediction
 Right Arrow
-Iowa State vs Iowa Odds
+Iowa State vs Iowa Odds, Spread
 Right Arrow
 Iowa State vs Iowa College Basketball Preview
 Right Arrow
@@ -260,6 +260,11 @@ Iowa State vs. Iowa Pick, Betting Analysis
 Right Arrow
 How To Watch Iowa State vs Iowa
 ### Top Stories
+[![College Basketball Picks: 3 NCAAB Best Bets for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Ryan-Looney.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10)
+NCAAB
+[College Basketball Picks: 3 NCAAB Best Bets for Thursday, December 10](https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10)
+Action Network Staff
+10 hours ago
 [![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
 [College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
@@ -270,29 +275,24 @@ NCAAB
 [McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
 Tanner McGrath
 Dec 7, 2026 EST
+[![Lamar vs Portland Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10.jpg)](https://www.actionnetwork.com/ncaab/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
+NCAAB
+[Lamar vs Portland Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
+Colby Marchio
+3 hours ago
 [![Delaware vs William & Mary Headlines Tonight’s Under-the-Radar College Basketball Value Plays](https://images.actionnetwork.com/blog/2026/12/William-Mary-Tribe-forward-Brian-Carter-Jr.jpg)](https://www.actionnetwork.com/ncaab/delaware-william-mary-college-basketball-picks)
 NCAAB
 [Delaware vs William & Mary Headlines Tonight’s Under-the-Radar College Basketball Value Plays](https://www.actionnetwork.com/ncaab/delaware-william-mary-college-basketball-picks)
 Pablo Planovsky
-2 hours ago
-[![College Basketball Picks: 3 NCAAB Best Bets for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Ryan-Looney.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10)
-NCAAB
-[College Basketball Picks: 3 NCAAB Best Bets for Thursday, December 10](https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10)
-Action Network Staff
-4 hours ago
-[![Lamar vs Portland Prediction, Pick, College Basketball Odds for Thursday, Dec. 10](https://images.actionnetwork.com/blog/2026/12/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10.jpg)](https://www.actionnetwork.com/ncaab/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
-NCAAB
-[Lamar vs Portland Prediction, Pick, College Basketball Odds for Thursday, Dec. 10](https://www.actionnetwork.com/ncaab/lamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
-Colby Marchio
-6 hours ago
-[![West Virginia vs Pitt Predictions, Picks, Odds — 12/9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
+7 hours ago
+[![West Virginia vs Pitt Predictions, Picks, Odds ��� 12/9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
 [West Virginia vs Pitt Predictions, Picks, Odds — 12/9](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
 Colby Marchio
 Dec 9, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8c1dc1c6-4532-41f7-b58e-8d80b714a035&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2f5fd218-4899-4dcf-804e-7916b5750639&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8c1dc1c6-4532-41f7-b58e-8d80b714a035&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2f5fd218-4899-4dcf-804e-7916b5750639&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bb5c8e2d-223e-4367-9e58-2ffe1a746c01&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2f5fd218-4899-4dcf-804e-7916b5750639&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=7575&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bb5c8e2d-223e-4367-9e58-2ffe1a746c01&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2f5fd218-4899-4dcf-804e-7916b5750639&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=7575&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c89708e8-b282-4391-b0f3-13659e44e616&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8471fe6d-7df7-4fc6-8dfc-bea07ea36408&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c89708e8-b282-4391-b0f3-13659e44e616&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8471fe6d-7df7-4fc6-8dfc-bea07ea36408&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6b2bb411-a6c3-4170-bee7-ea776b61f4c4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8471fe6d-7df7-4fc6-8dfc-bea07ea36408&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=7564&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6b2bb411-a6c3-4170-bee7-ea776b61f4c4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8471fe6d-7df7-4fc6-8dfc-bea07ea36408&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=7564&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -301,27 +301,27 @@ Dec 9, 2026 EST
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Lamar vs Portland Prediction, Pick, College Basketball Odds for Thursday, Dec. 10
+# Lamar vs Portland Predictions, Start Time, Odds: NCAAB Picks for Thursday
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 10, 2026, 05:06 AM EST
+Dec 10, 2026, 01:38 PM EST
 Updated:
-Dec 10, 2026, 05:06 AM EST
+Dec 10, 2026, 01:38 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Portland Pilots guard Riley Parker (11)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Lamar Cardinals take on the Portland Pilots in Portland, Oregon. Tip-off is set for 4 p.m. ET on ESPN+.
-Portland is favored by 1.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -110. The total is set at 161.5 points.
+Lamar is favored by 1.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -115. The total is set at 161.5 points.
 Here’s my **Lamar vs. Portland prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 10, 2026.
 * * *
 ## Lamar vs Portland Prediction
 **Pick:[Portland ML -110](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3314934879&context=playbook-slack-quickslip&sport=basketball) (Play to -120)**
 My**Lamar vs. Portland best bet** is on the Pilots to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Lamar vs Portland Odds
+## Lamar vs Portland Odds, Spread
 [![Lamar Logo](https://assets.actionnetwork.com/35267_lamar.png)](https://www.actionnetwork.com/ncaab/odds/lamar-cardinals)
 Thursday, Dec 10
 4 p.m. ET
@@ -330,16 +330,16 @@ ESPN+
 | Lamar Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +1.5 -122  |  161.5 -110o / -110u  | -110  |  
+|  -1.5 -105  |  161.5 -110o / -110u  | -115  |  
 | Portland Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -1.5 +100  |  161.5 -110o / -110u  | -110  |  
+|  +1.5 -115  |  161.5 -110o / -110u  | -104  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Lamar vs Portland spread:** Lamar +1.5 (-122), Portland -1.5 (+100)
+  * **Lamar vs Portland spread:** Lamar -1.5 (-105), Portland +1.5 (-115)
   * **Lamar vs Portland over/under:** 161.5 (-110o / -110u)
-  * **Lamar vs Portland moneyline:** Lamar -110, Portland -110
+  * **Lamar vs Portland moneyline:** Lamar -115, Portland -104
 
 
 * * *
@@ -350,7 +350,6 @@ Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/f
 The Cardinals' last five games include a loss to [Rice](https://www.actionnetwork.com/ncaab/odds/rice-owls), wins over [Robert Morris](https://www.actionnetwork.com/ncaab/odds/robert-morris-colonials) and UL Monroe, a loss to [Northwestern State](https://www.actionnetwork.com/ncaab/odds/northwestern-state-demons) and, most recently, a win over East Texas A&M.
 This will be Lamar's first true road game since Nov. 17.
 ![Header First Logo](https://assets.actionnetwork.com/796513_portland.png)
-### Portland Basketball
 Despite their 5-5 record, the [Pilots](https://www.actionnetwork.com/ncaab/odds/portland-pilots) have picked up some impressive wins, most notably a 77-74 victory over [Colorado](https://www.actionnetwork.com/ncaab/odds/colorado-buffaloes) as 15.5-point underdogs. They also have a road win on the Island (Hawaii) and took down [UC Davis](https://www.actionnetwork.com/ncaab/odds/uc-davis-aggies) this past Tuesday as short road underdogs.
 Portland has some grit to it. With a couple more gettable games before taking on [Utah](https://www.actionnetwork.com/ncaab/odds/utah-utes), [Wyoming](https://www.actionnetwork.com/ncaab/odds/wyoming-cowboys) and [Long Beach State](https://www.actionnetwork.com/ncaab/odds/long-beach-state-49ers), the Pilots need to buckle down and secure any wins they can before their schedule really heats up.
 ![Header First Logo](https://assets.actionnetwork.com/35267_lamar.png)
@@ -375,7 +374,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN+
 Lamar vs Portland is scheduled for 4:00 PM EST live from Chiles Center on Thursday. The game will be broadcast on ESPN+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)[](https://twitter.com/intent/tweet?text=Lamar%20vs%20Portland%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Thursday%2C%20Dec.%2010&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)[](https://twitter.com/intent/tweet?text=Lamar%20vs%20Portland%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Thursday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Colby Marchio • Betting Analyst
@@ -384,18 +383,26 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Lamar vs Portland Prediction
 Right Arrow
-Lamar vs Portland Odds
+Lamar vs Portland Odds, Spread
 Right Arrow
 Lamar vs Portland College Basketball Preview
 Right Arrow
 Lamar Basketball
-Right Arrow
-Portland Basketball
-Right Arrow
+Right ArrowRight Arrow
 Lamar vs. Portland Pick, Betting Analysis
 Right Arrow
 How To Watch Lamar vs Portland
 ### Top Stories
+[![College Basketball Picks: 3 NCAAB Best Bets for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Ryan-Looney.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10)
+NCAAB
+[College Basketball Picks: 3 NCAAB Best Bets for Thursday, December 10](https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10)
+Action Network Staff
+10 hours ago
+[![Iowa State vs Iowa Predictions, Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
+NCAAB
+[Iowa State vs Iowa Predictions, Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
+Sean Paul
+3 hours ago
 [![College Basketball Futures: 3 National Title Picks Using KenPom Data](https://images.actionnetwork.com/blog/2026/12/ncaabfutures121.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
 NCAAB
 [College Basketball Futures: 3 National Title Picks Using KenPom Data](https://www.actionnetwork.com/ncaab/college-basketball-futures-3-national-title-picks)
@@ -410,17 +417,7 @@ Dec 7, 2026 EST
 NCAAB
 [Delaware vs William & Mary Headlines Tonight’s Under-the-Radar College Basketball Value Plays](https://www.actionnetwork.com/ncaab/delaware-william-mary-college-basketball-picks)
 Pablo Planovsky
-2 hours ago
-[![Iowa State vs Iowa Prediction, Pick, College Basketball Odds for Thursday, Dec. 10](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
-NCAAB
-[Iowa State vs Iowa Prediction, Pick, College Basketball Odds for Thursday, Dec. 10](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-thursday-december-10)
-Sean Paul
-4 hours ago
-[![College Basketball Picks: 3 NCAAB Best Bets for Thursday, December 10](https://images.actionnetwork.com/blog/2026/12/Ryan-Looney.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10)
-NCAAB
-[College Basketball Picks: 3 NCAAB Best Bets for Thursday, December 10](https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10)
-Action Network Staff
-4 hours ago
+7 hours ago
 [![West Virginia vs Pitt Predictions, Picks, Odds — 12/9](https://images.actionnetwork.com/blog/2026/12/pow.jpg)](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
 NCAAB
 [West Virginia vs Pitt Predictions, Picks, Odds — 12/9](https://www.actionnetwork.com/ncaab/west-virginia-mountaineers-vs-pitt-panthers-prediction-pick-odds-college-basketball-wednesday-december-9)
@@ -428,5 +425,5 @@ Colby Marchio
 Dec 9, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8c78843f-3a04-4b30-8c4a-3ffd6c6afaa3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bea858ba-334c-4361-aa90-aee21e2b8a95&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8c78843f-3a04-4b30-8c4a-3ffd6c6afaa3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bea858ba-334c-4361-aa90-aee21e2b8a95&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bc1f872e-8711-4452-8987-c20724640b41&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bea858ba-334c-4361-aa90-aee21e2b8a95&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=7602&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bc1f872e-8711-4452-8987-c20724640b41&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bea858ba-334c-4361-aa90-aee21e2b8a95&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=7602&tw_iframe_status=0&tw_pid_src=2&tw_session_count=191&tw_session_id=1796918572912-836021126&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b4a9a229-b0f7-44cd-8ad6-68722c744435&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=05ce0f7f-f6e4-42ba-99b7-48c677c4a047&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b4a9a229-b0f7-44cd-8ad6-68722c744435&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=05ce0f7f-f6e4-42ba-99b7-48c677c4a047&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=fa78eb29-689b-4f00-9871-a823498bca66&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=05ce0f7f-f6e4-42ba-99b7-48c677c4a047&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=7593&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=fa78eb29-689b-4f00-9871-a823498bca66&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=05ce0f7f-f6e4-42ba-99b7-48c677c4a047&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flamar-cardinals-vs-portland-pilots-prediction-pick-odds-college-basketball-thursday-december-10&tw_engaged_ms=7593&tw_iframe_status=0&tw_pid_src=2&tw_session_count=193&tw_session_id=1796940059919-847009109&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

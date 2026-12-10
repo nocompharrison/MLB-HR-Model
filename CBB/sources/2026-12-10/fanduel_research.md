@@ -1,4 +1,4 @@
-<!-- source: https://fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-10 | fetched: 2026-12-10 11:17 ET -->
+<!-- source: https://fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-10 | fetched: 2026-12-10 17:02 ET -->
 
 ![NCAAB icon](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8877645a457f4b548a131eb1f11f968fe53e066c-16x16.svg&w=100&q=100)NCAAB NewsChevronDown
 [Home](https://fanduel.com/research/ncaab)[March Madness](https://fanduel.com/research/ncaab/march-madness-odds-picks-predictions)[News](https://fanduel.com/research/ncaab/news)[Teams](https://www.numberfire.com/ncaab/teams)[Odds](https://sportsbook.fanduel.com/navigation/ncaab)[Fantasy](https://www.fanduel.com/contests/ncaab)[NCAAB Predictions](https://fanduel.com/research/ncaab/predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 10
 ![Austan Kas](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://fanduel.com/research/author/austan-kas)
-1h
+7h
 Link
 ![College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 10](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5b6889b7ad5f987effe45d4e23d6639fea810b6d-7355x4137.jpg%3Frect%3D170%2C0%2C6918%2C3423%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best College Basketball Picks in Summary**
@@ -31,7 +31,7 @@ _[College basketball odds](https://sportsbook.fanduel.com/navigation/ncaab) via 
 Iowa State at Iowa — 7 p.m. ET
 Moneyline
 Iowa State
--113
+-118
 Dec 11 12:00am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/iowa-state-@-iowa-36420540)
 Odds/lines subject to change
 T.J. Otzelberger's [Iowa State Cyclones](https://sportsbook.fanduel.com/teams/college-basketball/iowa-state-cyclones/odds) continue to hang their hat on the defensive end, ranking fourth nationally in adjusted defensive efficiency while forcing turnovers on 27% of opposing possessions -- the highest rate in the country.
@@ -41,7 +41,7 @@ Iowa State also holds a sizable advantage at the other end of the floor, ranking
 Cal State Fullerton at Idaho State — 9 p.m. ET
 Moneyline
 Idaho State
-+104
+-110
 Dec 11 2:00am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/csu-fullerton-@-idaho-state-36420558)
 Odds/lines subject to change
 [Idaho State](https://sportsbook.fanduel.com/teams/college-basketball/idaho-state-bengals/odds)'s 3-6 record is somewhat misleading considering the Bengals have played the nation's 52nd-toughest schedule, per KenPom.
@@ -79,7 +79,7 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 10](https://fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-10)
-1h
+7h
 Get today's best college basketball picks and predictions for Thursday, December 10, featuring expert NCAAB betting analysis, odds and player props.
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-10)
 [NCAAB](https://fanduel.com/research/ncaab)

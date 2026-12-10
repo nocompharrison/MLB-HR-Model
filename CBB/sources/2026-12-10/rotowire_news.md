@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-10 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-10 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,71 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[Jake Davis](https://www.rotowire.com/cbasketball/player/jake-davis-22865)
+Remains months away
+**F** Illinois
+Shoulder
+December 10, 2026
+Davis (shoulder) is "still a couple months out" from returning, according to head coach Brad Underwood (via the [Alton Telegraph](https://www.thetelegraph.com/sports/article/jake-davis-shoulder-injury-update-illinois-22564765.php)).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Marquette](https://assets.rotowire.com/images/teamlogo/cbasketball/Marquette.png?v=16)
+[Nolan Minessale](https://www.rotowire.com/cbasketball/player/nolan-minessale-24307)
+Scores 14 off bench
+**G** Marquette
+December 10, 2026
+Minessale ended Wednesday's 96-45 win over New Hampshire with 14 points (5-7 FG, 1-3 3Pt, 3-3 FT), two rebounds and four assists over 18 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Marquette](https://assets.rotowire.com/images/teamlogo/cbasketball/Marquette.png?v=16)
+[Royce Parham](https://www.rotowire.com/cbasketball/player/royce-parham-23624)
+Double-double in Wednesday's win
+**F** Marquette
+December 10, 2026
+Parham totaled 19 points (8-9 FG, 2-2 3Pt, 1-2 FT), 11 rebounds, three assists and one steal over 28 minutes during Wednesday's 96-45 victory over New Hampshire.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Xavier](https://assets.rotowire.com/images/teamlogo/cbasketball/Xavier.png?v=16)
+[Ruben Dominguez](https://www.rotowire.com/cbasketball/player/ruben-dominguez-26071)
+Chips in 15 Wednesday
+**G** Xavier
+December 10, 2026
+Dominguez closed with 15 points (5-11 FG, 5-10 3Pt), two rebounds, two assists and one steal across 22 minutes during Wednesday's 95-55 victory over Purdue Fort Wayne.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Xavier](https://assets.rotowire.com/images/teamlogo/cbasketball/Xavier.png?v=16)
+[Chance Westry](https://www.rotowire.com/cbasketball/player/chance-westry-20381)
+Scores 17 Wednesday
+**G** Xavier
+December 10, 2026
+Westry registered 17 points (6-8 FG, 3-3 3Pt, 2-2 FT), two rebounds, eight assists and three steals across 27 minutes during Wednesday's 95-55 win over Purdue Fort Wayne.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Xavier](https://assets.rotowire.com/images/teamlogo/cbasketball/Xavier.png?v=16)
+[Nikolaos Chitikoudis](https://www.rotowire.com/cbasketball/player/nikolaos-chitikoudis-27883)
+Records double-double Wednesday
+**F** Xavier
+December 10, 2026
+Chitikoudis provided 16 points (8-12 FG), 10 rebounds, three assists, one block and one steal over 17 minutes during Wednesday's 95-55 win over Purdue Fort Wayne.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Georgetown](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgetown.png?v=16)
+[Vince Iwuchukwu](https://www.rotowire.com/cbasketball/player/vince-iwuchukwu-20557)
+Scores 15 versus Rider
+**C** Georgetown
+December 10, 2026
+Iwuchukwu closed with 15 points (5-6 FG, 5-5 FT), five rebounds, one assist, five blocks and one steal across 21 minutes during Wednesday's 119-87 win over Rider.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Georgetown](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgetown.png?v=16)
+[Elmarko Jackson](https://www.rotowire.com/cbasketball/player/elmarko-jackson-22258)
+Scores 21 in win
+**G** Georgetown
+December 10, 2026
+Jackson registered 21 points (8-14 FG, 3-4 3Pt, 2-3 FT), four rebounds, two assists and one steal in 30 minutes during Wednesday's 119-87 victory over Rider.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![BYU](https://assets.rotowire.com/images/teamlogo/cbasketball/BYU.png?v=16)
 [Jaxon Kohler](https://www.rotowire.com/cbasketball/player/jaxon-kohler-20424)
 Leads way with 17
@@ -140,73 +205,6 @@ Starts, snags eight boards
 **F** Washington State
 December 9, 2026
 Sankhe accumulated zero points (0-2 FT), seven rebounds, one assist and one block across 18 minutes during Wednesday's 76-75 loss to Weber State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Xavier](https://assets.rotowire.com/images/teamlogo/cbasketball/Xavier.png?v=16)
-[Kalek House](https://www.rotowire.com/cbasketball/player/kalek-house-28234)
-Sits out Wednesday
-**G** Xavier
-Undisclosed
-December 9, 2026
-House (undisclosed) did not play in Wednesday's 95-55 victory over Purdue Fort Wayne.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Temple](https://assets.rotowire.com/images/teamlogo/cbasketball/Temple.png?v=16)
-[Jordan Marsh](https://www.rotowire.com/cbasketball/player/jordan-marsh-25886)
-Sits out win over Cheyney
-**G** Temple
-Undisclosed
-December 9, 2026
-Marsh (undisclosed) didn't play in Temple's dominant 142-54 win over Cheyney on Wednesday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BYU](https://assets.rotowire.com/images/teamlogo/cbasketball/BYU.png?v=16)
-[Collin Chandler](https://www.rotowire.com/cbasketball/player/collin-chandler-23369)
-Set to miss extended time
-**G** BYU
-Wrist
-December 9, 2026
-Chandler underwent successful wrist surgery and is expected to miss four to six weeks, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2130845397992309090) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arizona State](https://assets.rotowire.com/images/teamlogo/cbasketball/Arizona-State.png?v=16)
-[Dillan Shaw](https://www.rotowire.com/cbasketball/player/dillan-shaw-26319)
-High-level production
-**G** Arizona State
-December 9, 2026
-Shaw ended Tuesday's 88-63 victory over Mercer with 19 points (6-12 FG, 3-9 3Pt, 4-6 FT), nine rebounds, four assists and one block across 32 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arizona State](https://assets.rotowire.com/images/teamlogo/cbasketball/Arizona-State.png?v=16)
-[Joel Foxwell](https://www.rotowire.com/cbasketball/player/joel-foxwell-26174)
-Logs five steals
-**G** Arizona State
-December 9, 2026
-Foxwell accumulated 16 points (5-9 FG, 2-6 3Pt, 4-6 FT), three rebounds, seven assists and five steals in 34 minutes during Tuesday's 88-63 victory over Mercer.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kansas State](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas-State.png?v=16)
-[Timo Malovec](https://www.rotowire.com/cbasketball/player/timo-malovec-25796)
-Records season high
-**F** Kansas State
-December 9, 2026
-Malovec had a season-high 17 points (5-9 FG, 1-3 3Pt, 6-6 FT) to go along with four rebounds, four assists, a steal and a block across 23 minutes in Tuesday's 81-66 victory over Indianapolis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Wake Forest](https://assets.rotowire.com/images/teamlogo/cbasketball/Wake-Forest.png?v=16)
-[Gavin Placide](https://www.rotowire.com/cbasketball/player/gavin-placide-28290)
-Outstanding start to freshman year
-**F** Wake Forest
-December 9, 2026
-Placide supplied 16 points (7-9 FG, 2-6 FT), 10 rebounds, one assist, one block and one steal in 25 minutes during Tuesday's 106-64 win over Hampton.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
-[Mark Morano](https://www.rotowire.com/cbasketball/player/mark-morano-27814)
-Making impact in freshman year
-**F** Syracuse
-December 9, 2026
-Morano notched 11 points (4-5 FG, 3-3 3Pt), one rebound and one assist over 21 minutes during Tuesday's 81-57 win over Colgate.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

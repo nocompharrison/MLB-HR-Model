@@ -1,4 +1,4 @@
-<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-10 11:17 ET -->
+<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-10 17:02 ET -->
 
 Title: COLLEGEBASKETBALL Injury Report and Status 2026-27
 
@@ -167,7 +167,7 @@ Shows & Podcasts
 
     *   [![Image 60: Cover 3 College Football Podcast](https://sportshub.cbsistatic.com/i/2019/02/25/0122b719-7b0e-4a83-b090-27d4b3a46596/uploads-2f1542740556573-dugdv2yi25w-d478c70738c008409d54bb592dc54cc3-2fcover3-podcast-v1.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/cover-3-college-football-podcast/)
     *   [![Image 61: With the First Pick](https://sportshub.cbsistatic.com/i/2023/03/03/ed602b0f-7697-4217-8350-921bc5d0970c/wtfp-logo-01.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/with-the-first-pick-nfl-draft-podcast/)
-    *   [![Image 62: The Early Edge: A Daily SportsLine Betting Podcast](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
+    *   [![Image 62: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
 *   [NBA](https://www.cbssports.com/nba/)
 
@@ -391,36 +391,48 @@ MLB Teams
 
     *           *   [![Image 107: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) All-Stars](https://www.cbssports.com/mlb/teams/ALA/american-league-all-stars/)
         *   [![Image 108: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) All-Stars](https://www.cbssports.com/mlb/teams/ALA/american-league-all-stars/)
-        *   [![Image 109: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Angels](https://www.cbssports.com/mlb/teams/LAA/los-angeles-angels/)
-        *   [![Image 110: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Astros](https://www.cbssports.com/mlb/teams/HOU/houston-astros/)
-        *   [![Image 111: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Athletics](https://www.cbssports.com/mlb/teams/ATH/athletics/)
-        *   [![Image 112: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Blue Jays](https://www.cbssports.com/mlb/teams/TOR/toronto-blue-jays/)
-        *   [![Image 113: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Braves](https://www.cbssports.com/mlb/teams/ATL/atlanta-braves/)
-        *   [![Image 114: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Brewers](https://www.cbssports.com/mlb/teams/MIL/milwaukee-brewers/)
-        *   [![Image 115: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Cardinals](https://www.cbssports.com/mlb/teams/STL/st-louis-cardinals/)
-        *   [![Image 116: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Cubs](https://www.cbssports.com/mlb/teams/CHC/chicago-cubs/)
-        *   [![Image 117: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Diamondbacks](https://www.cbssports.com/mlb/teams/ARI/arizona-diamondbacks/)
-        *   [![Image 118: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Dodgers](https://www.cbssports.com/mlb/teams/LAD/los-angeles-dodgers/)
-        *   [![Image 119: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Giants](https://www.cbssports.com/mlb/teams/SF/san-francisco-giants/)
-        *   [![Image 120: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Guardians](https://www.cbssports.com/mlb/teams/CLE/cleveland-guardians/)
-        *   [![Image 121: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Mariners](https://www.cbssports.com/mlb/teams/SEA/seattle-mariners/)
-        *   [![Image 122: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Marlins](https://www.cbssports.com/mlb/teams/MIA/miami-marlins/)
-        *   [![Image 123: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Mets](https://www.cbssports.com/mlb/teams/NYM/new-york-mets/)
-        *   [![Image 124: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Nationals](https://www.cbssports.com/mlb/teams/WAS/washington-nationals/)
-        *   [![Image 125: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Orioles](https://www.cbssports.com/mlb/teams/BAL/baltimore-orioles/)
-        *   [![Image 126: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Padres](https://www.cbssports.com/mlb/teams/SD/san-diego-padres/)
-        *   [![Image 127: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Phillies](https://www.cbssports.com/mlb/teams/PHI/philadelphia-phillies/)
-        *   [![Image 128: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Pirates](https://www.cbssports.com/mlb/teams/PIT/pittsburgh-pirates/)
-        *   [![Image 129: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Rangers](https://www.cbssports.com/mlb/teams/TEX/texas-rangers/)
-        *   [![Image 130: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Rays](https://www.cbssports.com/mlb/teams/TB/tampa-bay-rays/)
-        *   [![Image 131: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Red Sox](https://www.cbssports.com/mlb/teams/BOS/boston-red-sox/)
-        *   [![Image 132: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Reds](https://www.cbssports.com/mlb/teams/CIN/cincinnati-reds/)
-        *   [![Image 133: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Rockies](https://www.cbssports.com/mlb/teams/COL/colorado-rockies/)
-        *   [![Image 134: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Royals](https://www.cbssports.com/mlb/teams/KC/kansas-city-royals/)
-        *   [![Image 135: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Tigers](https://www.cbssports.com/mlb/teams/DET/detroit-tigers/)
-        *   [![Image 136: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Twins](https://www.cbssports.com/mlb/teams/MIN/minnesota-twins/)
-        *   [![Image 137: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) White Sox](https://www.cbssports.com/mlb/teams/CHW/chicago-white-sox/)
-        *   [![Image 138: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Yankees](https://www.cbssports.com/mlb/teams/NYY/new-york-yankees/)
+
+    *   AL Central
+        *   [![Image 109: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Guardians](https://www.cbssports.com/mlb/teams/CLE/cleveland-guardians/)
+        *   [![Image 110: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Royals](https://www.cbssports.com/mlb/teams/KC/kansas-city-royals/)
+        *   [![Image 111: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Tigers](https://www.cbssports.com/mlb/teams/DET/detroit-tigers/)
+        *   [![Image 112: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Twins](https://www.cbssports.com/mlb/teams/MIN/minnesota-twins/)
+        *   [![Image 113: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) White Sox](https://www.cbssports.com/mlb/teams/CHW/chicago-white-sox/)
+
+    *   AL East
+        *   [![Image 114: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Blue Jays](https://www.cbssports.com/mlb/teams/TOR/toronto-blue-jays/)
+        *   [![Image 115: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Orioles](https://www.cbssports.com/mlb/teams/BAL/baltimore-orioles/)
+        *   [![Image 116: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Rays](https://www.cbssports.com/mlb/teams/TB/tampa-bay-rays/)
+        *   [![Image 117: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Red Sox](https://www.cbssports.com/mlb/teams/BOS/boston-red-sox/)
+        *   [![Image 118: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Yankees](https://www.cbssports.com/mlb/teams/NYY/new-york-yankees/)
+
+    *   AL West
+        *   [![Image 119: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Angels](https://www.cbssports.com/mlb/teams/LAA/los-angeles-angels/)
+        *   [![Image 120: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Astros](https://www.cbssports.com/mlb/teams/HOU/houston-astros/)
+        *   [![Image 121: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Athletics](https://www.cbssports.com/mlb/teams/ATH/athletics/)
+        *   [![Image 122: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Mariners](https://www.cbssports.com/mlb/teams/SEA/seattle-mariners/)
+        *   [![Image 123: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Rangers](https://www.cbssports.com/mlb/teams/TEX/texas-rangers/)
+
+    *   NL Central
+        *   [![Image 124: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Brewers](https://www.cbssports.com/mlb/teams/MIL/milwaukee-brewers/)
+        *   [![Image 125: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Cardinals](https://www.cbssports.com/mlb/teams/STL/st-louis-cardinals/)
+        *   [![Image 126: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Cubs](https://www.cbssports.com/mlb/teams/CHC/chicago-cubs/)
+        *   [![Image 127: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Pirates](https://www.cbssports.com/mlb/teams/PIT/pittsburgh-pirates/)
+        *   [![Image 128: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Reds](https://www.cbssports.com/mlb/teams/CIN/cincinnati-reds/)
+
+    *   NL East
+        *   [![Image 129: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Braves](https://www.cbssports.com/mlb/teams/ATL/atlanta-braves/)
+        *   [![Image 130: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Marlins](https://www.cbssports.com/mlb/teams/MIA/miami-marlins/)
+        *   [![Image 131: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Mets](https://www.cbssports.com/mlb/teams/NYM/new-york-mets/)
+        *   [![Image 132: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Nationals](https://www.cbssports.com/mlb/teams/WAS/washington-nationals/)
+        *   [![Image 133: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Phillies](https://www.cbssports.com/mlb/teams/PHI/philadelphia-phillies/)
+
+    *   NL West
+        *   [![Image 134: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Diamondbacks](https://www.cbssports.com/mlb/teams/ARI/arizona-diamondbacks/)
+        *   [![Image 135: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Dodgers](https://www.cbssports.com/mlb/teams/LAD/los-angeles-dodgers/)
+        *   [![Image 136: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Giants](https://www.cbssports.com/mlb/teams/SF/san-francisco-giants/)
+        *   [![Image 137: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Padres](https://www.cbssports.com/mlb/teams/SD/san-diego-padres/)
+        *   [![Image 138: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Rockies](https://www.cbssports.com/mlb/teams/COL/colorado-rockies/)
 
 *   [NHL](https://www.cbssports.com/nhl/)
 
@@ -451,11 +463,51 @@ NHL Teams
 
 [See All](https://www.cbssports.com/nhl/teams/)
 
+    *   Atlantic
+        *   [![Image 140: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Bruins](https://www.cbssports.com/nhl/teams/BOS/boston-bruins/)
+        *   [![Image 141: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Canadiens](https://www.cbssports.com/nhl/teams/MON/montreal-canadiens/)
+        *   [![Image 142: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Lightning](https://www.cbssports.com/nhl/teams/TB/tampa-bay-lightning/)
+        *   [![Image 143: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Maple Leafs](https://www.cbssports.com/nhl/teams/TOR/toronto-maple-leafs/)
+        *   [![Image 144: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Panthers](https://www.cbssports.com/nhl/teams/FLA/florida-panthers/)
+        *   [![Image 145: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Red Wings](https://www.cbssports.com/nhl/teams/DET/detroit-red-wings/)
+        *   [![Image 146: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Sabres](https://www.cbssports.com/nhl/teams/BUF/buffalo-sabres/)
+        *   [![Image 147: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Senators](https://www.cbssports.com/nhl/teams/OTT/ottawa-senators/)
+
+    *   Metropolitan
+        *   [![Image 148: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Blue Jackets](https://www.cbssports.com/nhl/teams/CLB/columbus-blue-jackets/)
+        *   [![Image 149: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Capitals](https://www.cbssports.com/nhl/teams/WAS/washington-capitals/)
+        *   [![Image 150: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Devils](https://www.cbssports.com/nhl/teams/NJ/new-jersey-devils/)
+        *   [![Image 151: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Flyers](https://www.cbssports.com/nhl/teams/PHI/philadelphia-flyers/)
+        *   [![Image 152: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Hurricanes](https://www.cbssports.com/nhl/teams/CAR/carolina-hurricanes/)
+        *   [![Image 153: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Islanders](https://www.cbssports.com/nhl/teams/NYI/new-york-islanders/)
+        *   [![Image 154: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Penguins](https://www.cbssports.com/nhl/teams/PIT/pittsburgh-penguins/)
+        *   [![Image 155: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Rangers](https://www.cbssports.com/nhl/teams/NYR/new-york-rangers/)
+
+    *   Central
+        *   [![Image 156: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Avalanche](https://www.cbssports.com/nhl/teams/COL/colorado-avalanche/)
+        *   [![Image 157: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Blackhawks](https://www.cbssports.com/nhl/teams/CHI/chicago-blackhawks/)
+        *   [![Image 158: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Blues](https://www.cbssports.com/nhl/teams/STL/st-louis-blues/)
+        *   [![Image 159: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Jets](https://www.cbssports.com/nhl/teams/WPG/winnipeg-jets/)
+        *   [![Image 160: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Mammoth](https://www.cbssports.com/nhl/teams/UTA/utah-mammoth/)
+        *   [![Image 161: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Predators](https://www.cbssports.com/nhl/teams/NSH/nashville-predators/)
+        *   [![Image 162: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Stars](https://www.cbssports.com/nhl/teams/DAL/dallas-stars/)
+        *   [![Image 163: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Wild](https://www.cbssports.com/nhl/teams/MIN/minnesota-wild/)
+
+    *   Pacific
+        *   [![Image 164: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Canucks](https://www.cbssports.com/nhl/teams/VAN/vancouver-canucks/)
+        *   [![Image 165: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Ducks](https://www.cbssports.com/nhl/teams/ANA/anaheim-ducks/)
+        *   [![Image 166: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Flames](https://www.cbssports.com/nhl/teams/CGY/calgary-flames/)
+        *   [![Image 167: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Golden Knights](https://www.cbssports.com/nhl/teams/LV/vegas-golden-knights/)
+        *   [![Image 168: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Kings](https://www.cbssports.com/nhl/teams/LA/los-angeles-kings/)
+        *   [![Image 169: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Kraken](https://www.cbssports.com/nhl/teams/SEA/seattle-kraken/)
+        *   [![Image 170: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Oilers](https://www.cbssports.com/nhl/teams/EDM/edmonton-oilers/)
+        *   [![Image 171: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) Sharks](https://www.cbssports.com/nhl/teams/SJ/san-jose-sharks/)
+
 *   [NCAA WBB](https://www.cbssports.com/womens-college-basketball/)
 
  
 
-![Image 140: league logo](https://sports.cbsimg.net/fly/images/league-logos/56.svg)Explore NCAA WBB 
+![Image 172: league logo](https://sports.cbsimg.net/fly/images/league-logos/56.svg)Explore NCAA WBB 
 
     *   [News](https://www.cbssports.com/womens-college-basketball/)
     *   [Scores](https://www.cbssports.com/womens-college-basketball/scoreboard/)
@@ -494,41 +546,41 @@ NHL Teams
 
 Watch Leagues 
 
-    *   [![Image 141: logo](https://sports.cbsimg.net/fly/images/league-logos/59.svg) NFL](https://www.cbssports.com/watch/nfl)
+    *   [![Image 173: logo](https://sports.cbsimg.net/fly/images/league-logos/59.svg) NFL](https://www.cbssports.com/watch/nfl)
     *   [NCAA Football](https://www.cbssports.com/watch/college-football)
-    *   [![Image 142: logo](https://sports.cbsimg.net/fly/images/league-logos/2093367.svg) UFC](https://www.cbssports.com/watch/ufc?ftag=CBS-16-10aed0g)
-    *   [![Image 143: logo](https://sports.cbsimg.net/fly/images/league-logos/1236994.svg) Champions League](https://www.cbssports.com/watch/champions-league)
-    *   [![Image 144: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg) NCAA Basketball](https://www.cbssports.com/watch/college-basketball)
-    *   [![Image 145: logo](https://sports.cbsimg.net/fly/images/league-logos/2227253.svg) Europa League](https://www.cbssports.com/watch/europa-league)
-    *   [![Image 146: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg) NCAA Women’s Basketball](https://www.cbssports.com/watch/womens-college-basketball)
-    *   [![Image 147: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000002.svg) Conference League](https://www.cbssports.com/watch/europa-conference-league)
-    *   [![Image 148: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000037.svg) Women’s Champions League](https://www.cbssports.com/watch/uefa-womens-champions-league)
-    *   [![Image 149: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000031.svg) English Football League](https://www.cbssports.com/watch/efl)
+    *   [![Image 174: logo](https://sports.cbsimg.net/fly/images/league-logos/2093367.svg) UFC](https://www.cbssports.com/watch/ufc?ftag=CBS-16-10aed0g)
+    *   [![Image 175: logo](https://sports.cbsimg.net/fly/images/league-logos/1236994.svg) Champions League](https://www.cbssports.com/watch/champions-league)
+    *   [![Image 176: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg) NCAA Basketball](https://www.cbssports.com/watch/college-basketball)
+    *   [![Image 177: logo](https://sports.cbsimg.net/fly/images/league-logos/2227253.svg) Europa League](https://www.cbssports.com/watch/europa-league)
+    *   [![Image 178: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg) NCAA Women’s Basketball](https://www.cbssports.com/watch/womens-college-basketball)
+    *   [![Image 179: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000002.svg) Conference League](https://www.cbssports.com/watch/europa-conference-league)
+    *   [![Image 180: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000037.svg) Women’s Champions League](https://www.cbssports.com/watch/uefa-womens-champions-league)
+    *   [![Image 181: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000031.svg) English Football League](https://www.cbssports.com/watch/efl)
 
-    *   [![Image 150: logo](https://sports.cbsimg.net/fly/images/icon-logos/boxing.svg) Zuffa Boxing](https://www.cbssports.com/watch/boxing)
-    *   [![Image 151: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000032.svg) Pickleball](https://www.cbssports.com/watch/pickleball)
-    *   [![Image 152: logo](https://sports.cbsimg.net/fly/images/league-logos/64.svg) PGA Tour](https://www.cbssports.com/watch/pga-tour)
-    *   [![Image 153: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000007.svg) BWSL](https://www.cbssports.com/watch/barclays-womens-super-league)
-    *   [![Image 154: logo](https://sports.cbsimg.net/fly/images/league-logos/1236993.svg) Serie A](https://www.cbssports.com/watch/serie-a)
-    *   [![Image 155: logo](https://sports.cbsimg.net/fly/images/league-logos/3117106.svg) Coppa Italia](https://www.cbssports.com/watch/coppa-italia)
-    *   [![Image 156: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000038.svg) PBR](https://www.cbssports.com/watch/pbr)
-    *   [![Image 157: logo](https://sports.cbsimg.net/fly/images/league-logos/148317.svg) World Rugby](https://www.cbssports.com/watch/world-rugby)
-    *   [![Image 158: logo](https://sports.cbsimg.net/fly/images/league-logos/2227254.svg) SPFL](https://www.cbssports.com/watch/scottish-professional-football-league)
-    *   [![Image 159: logo](https://sports.cbsimg.net/fly/images/league-logos/2227257.svg) Liga MX](https://www.cbssports.com/watch/liga-mx)
-    *   [![Image 160: logo](https://sports.cbsimg.net/fly/images/league-logos/3117157.svg) CONCACAF Champions Cup](https://www.cbssports.com/watch/concacaf-champions-cup)
+    *   [![Image 182: logo](https://sports.cbsimg.net/fly/images/icon-logos/boxing.svg) Zuffa Boxing](https://www.cbssports.com/watch/boxing)
+    *   [![Image 183: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000032.svg) Pickleball](https://www.cbssports.com/watch/pickleball)
+    *   [![Image 184: logo](https://sports.cbsimg.net/fly/images/league-logos/64.svg) PGA Tour](https://www.cbssports.com/watch/pga-tour)
+    *   [![Image 185: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000007.svg) BWSL](https://www.cbssports.com/watch/barclays-womens-super-league)
+    *   [![Image 186: logo](https://sports.cbsimg.net/fly/images/league-logos/1236993.svg) Serie A](https://www.cbssports.com/watch/serie-a)
+    *   [![Image 187: logo](https://sports.cbsimg.net/fly/images/league-logos/3117106.svg) Coppa Italia](https://www.cbssports.com/watch/coppa-italia)
+    *   [![Image 188: logo](https://sports.cbsimg.net/fly/images/league-logos/8000000038.svg) PBR](https://www.cbssports.com/watch/pbr)
+    *   [![Image 189: logo](https://sports.cbsimg.net/fly/images/league-logos/148317.svg) World Rugby](https://www.cbssports.com/watch/world-rugby)
+    *   [![Image 190: logo](https://sports.cbsimg.net/fly/images/league-logos/2227254.svg) SPFL](https://www.cbssports.com/watch/scottish-professional-football-league)
+    *   [![Image 191: logo](https://sports.cbsimg.net/fly/images/league-logos/2227257.svg) Liga MX](https://www.cbssports.com/watch/liga-mx)
+    *   [![Image 192: logo](https://sports.cbsimg.net/fly/images/league-logos/3117157.svg) CONCACAF Champions Cup](https://www.cbssports.com/watch/concacaf-champions-cup)
     *   [More Soccer](https://www.cbssports.com/watch/soccer)
     *   [CBS Sports Schedule](https://www.cbssports.com/cbssports)
 
 Live Channels
 
-[![Image 161: CBS Sports HQ - 24/7 Sports News](https://sportshub.cbsistatic.com/i/2026/10/22/97c43a92-380f-46b7-9ca8-ce78d46e24ce/hq-thumbnail-1920x1080.jpg?crop=16:9&width=400&format=webp) Live](https://www.cbssports.com/watch/live?ftag=CBS-16-10acb3e)
+[![Image 193: CBS Sports HQ - 24/7 Sports News](https://sportshub.cbsistatic.com/i/2026/10/22/97c43a92-380f-46b7-9ca8-ce78d46e24ce/hq-thumbnail-1920x1080.jpg?crop=16:9&width=400&format=webp) Live](https://www.cbssports.com/watch/live?ftag=CBS-16-10acb3e)
 
 CBS Sports HQ - 24/7 Sports News
 
-    *   [![Image 162: CBS Sports Golazo Network](https://sportshub.cbsistatic.com/i/2024/06/12/84b4f91e-ebbb-4114-9f43-3d8ef3425730/golazonetwork-p-thumbnails-1920x1080.jpg?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/cbs-sports-golazo-network?ftag=CBS-16-10ade3j)
-    *   [![Image 163: CBS Sports Network](https://sportshub.cbsistatic.com/i/2025/06/02/1139fd5f-1623-4ba8-b424-5f59582841d0/cbssn-tile-watchdown-1200x1200.jpg?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/cbs-sports-network)
-    *   [![Image 164: UEFA Channel](https://sportshub.cbsistatic.com/i/2024/10/01/a34cabb0-3243-4618-ab43-95ae98e6dfef/championsleague-p-thumbnails-1920x1080.png?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/uefa-champions-league-channel)
-    *   [![Image 165: NFL Channel](https://sportshub.cbsistatic.com/i/2025/04/22/1d1c7f0b-0c87-4909-99ba-9b00dff2a02b/image-1745356490747.png?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/nfl-channel)
+    *   [![Image 194: CBS Sports Golazo Network](https://sportshub.cbsistatic.com/i/2024/06/12/84b4f91e-ebbb-4114-9f43-3d8ef3425730/golazonetwork-p-thumbnails-1920x1080.jpg?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/cbs-sports-golazo-network?ftag=CBS-16-10ade3j)
+    *   [![Image 195: CBS Sports Network](https://sportshub.cbsistatic.com/i/2025/06/02/1139fd5f-1623-4ba8-b424-5f59582841d0/cbssn-tile-watchdown-1200x1200.jpg?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/cbs-sports-network)
+    *   [![Image 196: UEFA Channel](https://sportshub.cbsistatic.com/i/2024/10/01/a34cabb0-3243-4618-ab43-95ae98e6dfef/championsleague-p-thumbnails-1920x1080.png?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/uefa-champions-league-channel)
+    *   [![Image 197: NFL Channel](https://sportshub.cbsistatic.com/i/2025/04/22/1d1c7f0b-0c87-4909-99ba-9b00dff2a02b/image-1745356490747.png?crop=16:9&width=200&format=webp)Live](https://www.cbssports.com/watch/nfl-channel)
 
 *   [Fantasy](https://www.cbssports.com/fantasy/)
 
@@ -559,13 +611,17 @@ Games You May Like
 
 [Play Now](https://www.cbssports.com/fantasy/games/football/)
 
-    *   [![Image 166: Football Pick'em](https://sportshub.cbsistatic.com/i/2024/07/24/18601814-a8fb-4e01-becf-20a84735af93/football-pickem-logo-2.jpg?crop=1:1&width=96&format=webp)](https://picks.cbssports.com/football/lobby)
-    *   [![Image 167: Fantasy Football](https://sportshub.cbsistatic.com/i/2024/08/02/37d45d84-3e6c-4bef-ae3c-e3a7ec249748/ff-logo-200x200-2.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/fantasy/games/football/)
-    *   [![Image 168: UFC Pickem](https://sportshub.cbsistatic.com/i/2026/06/08/e3e73af2-539b-4475-be15-3a182076d813/ufc-challenge-fantasy-navigation-1080x1080.png?crop=1:1&width=96&format=webp)](https://smart.link/hwnw5mkfxelz2)
+    *   [![Image 198: Football Pick'em](https://sportshub.cbsistatic.com/i/2024/07/24/18601814-a8fb-4e01-becf-20a84735af93/football-pickem-logo-2.jpg?crop=1:1&width=96&format=webp)](https://picks.cbssports.com/football/lobby)
+    *   [![Image 199: Fantasy Football](https://sportshub.cbsistatic.com/i/2024/08/02/37d45d84-3e6c-4bef-ae3c-e3a7ec249748/ff-logo-200x200-2.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/fantasy/games/football/)
+    *   [![Image 200: UFC Pickem](https://sportshub.cbsistatic.com/i/2026/06/08/e3e73af2-539b-4475-be15-3a182076d813/ufc-challenge-fantasy-navigation-1080x1080.png?crop=1:1&width=96&format=webp)](https://smart.link/hwnw5mkfxelz2)
 
 Shows & Podcasts
 
 [See All](https://www.cbssports.com/podcasts/)
+
+    *   [![Image 201: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
+    *   [![Image 202: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
+    *   [![Image 203: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
 *   [Betting](https://www.cbssports.com/betting/)
 
@@ -607,24 +663,28 @@ Shows & Podcasts
 
 [See All](https://www.cbssports.com/podcasts/)
 
-[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=409964)
+    *   [![Image 204: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
+    *   [![Image 205: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
+    *   [![Image 206: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
-[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=409964&login=confirmed)
+[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=683454)
+
+[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=683454&login=confirmed)
 
 Fantasy & Games
 
 [See All](https://www.cbssports.com/fantasy/games/my-teams/)
 
-*   [![Image 169: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) # #](https://www.cbssports.com/college-basketball/injuries/#)
+*   [![Image 207: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) # #](https://www.cbssports.com/college-basketball/injuries/#)
 
-[![Image 170: Play Fantasy Games](https://sportshub.cbsistatic.com/i/2024/08/29/3a2964f3-2965-450f-b569-526782d318a8/dynamic-1.png?crop=1:1&width=100&format=webp) Build a franchise, control your destiny, play like the pros Play Now](https://www.cbssports.com/fantasy/games/)
+[![Image 208: Play Fantasy Games](https://sportshub.cbsistatic.com/i/2024/08/29/3a2964f3-2965-450f-b569-526782d318a8/dynamic-1.png?crop=1:1&width=100&format=webp) Build a franchise, control your destiny, play like the pros Play Now](https://www.cbssports.com/fantasy/games/)
 
 Video Settings
 
 *      More live games and exclusives  [Log Out](https://www.cbssports.com/watch/paramount/logout)[Connect](https://www.cbssports.com/watch/paramount/login) 
 *      TV Provider More live games & exclusives  Log Out  Connect   
 
-[![Image 171: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg)](https://www.cbssports.com/college-basketball/)
+[![Image 209: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg)](https://www.cbssports.com/college-basketball/)
 
 *   [News](https://www.cbssports.com/college-basketball/)
 *   [Scores](https://www.cbssports.com/college-basketball/scoreboard/)
@@ -649,13 +709,11 @@ Video Settings
 
 # College Basketball Injuries
 
- More [Pick'em Games](https://picks.cbssports.com/)[Fantasy Sports](https://www.cbssports.com/fantasy/games/)[Free Sports TV](https://www.cbssports.com/watch/live)[Best Betting Apps](https://www.cbssports.com/betting/news/best-betting-apps/)[Best Prediction Apps](https://www.cbssports.com/prediction/news/best-prediction-market-apps/)[March Madness](https://picks.cbssports.com/college-basketball/ncaa-tournament/bracket)[CBS Sports App](https://www.cbssports.com/features/cbs-sports-app) Company [About Us](https://www.cbssports.com/info/aboutus)[Careers](https://www.viacomcbs.com/careers/experienced)[About Paramount](https://www.paramount.com/)[Paramount+](https://www.paramountplus.com/)[CBS TV](https://www.cbs.com/?ftag=TVE-24-10aag2f) Regulation [Terms Of Use](https://legalterms.cbsinteractive.com/terms-of-use)[Privacy Policy](https://privacy.paramount.com/policy)[Minors' Privacy Policy](https://privacy.paramount.com/childrens)Your Privacy Choices[Closed Captioning](https://www.cbs.com/closed-captioning/)[California Notice](https://privacy.paramount.com/en/policy#additional-information-us-states) Contact Us [Help](https://help.cbssports.com/)[Customer Care](https://help.cbssports.com/s/contact-us) Social Media [YouTube](https://www.youtube.com/CBSSports)[TikTok](https://www.tiktok.com/@cbssports)[Instagram](https://instagram.com/cbssports/)[Facebook](https://www.facebook.com/cbssports/)[X](https://twitter.com/cbssports/)[Threads](https://www.threads.net/@cbssports)[Flipboard](https://flipboard.com/@cbssports/?utm_source=cbssports&utm_medium=follow&utm_campaign=tools) Account [Manage My Account](https://www.cbssports.com/settings/)[Newsletters](https://www.cbssports.com/settings/newsletters)[My Teams](https://www.cbssports.com/fantasy/games/my-teams/)[Forgot Password](https://www.cbssports.com/get-pass)
+ More [Pick'em Games](https://picks.cbssports.com/)[Fantasy Sports](https://www.cbssports.com/fantasy/games/)[Free Sports TV](https://www.cbssports.com/watch/live)[Best Betting Apps](https://www.cbssports.com/betting/news/best-betting-apps/)[Best Prediction Apps](https://www.cbssports.com/prediction/news/best-prediction-market-apps/)[March Madness](https://picks.cbssports.com/college-basketball/ncaa-tournament/bracket)[CBS Sports App](https://www.cbssports.com/features/cbs-sports-app) Company [About Us](https://www.cbssports.com/info/aboutus)[Careers](https://www.viacomcbs.com/careers/experienced)[About Paramount](https://www.paramount.com/)[Paramount+](https://www.paramountplus.com/)[CBS TV](https://www.cbs.com/?ftag=TVE-24-10aag2f) Regulation [Terms Of Use](https://legalterms.cbsinteractive.com/terms-of-use)[Privacy Policy](https://privacy.paramount.com/policy)[Minors' Privacy Policy](https://privacy.paramount.com/childrens)[Your Privacy Choices](https://www.cbssports.com/college-basketball/injuries/#onetrust-pc-sdk)[Closed Captioning](https://www.cbs.com/closed-captioning/)[California Notice](https://privacy.paramount.com/en/policy#additional-information-us-states) Contact Us [Help](https://help.cbssports.com/)[Customer Care](https://help.cbssports.com/s/contact-us) Social Media [YouTube](https://www.youtube.com/CBSSports)[TikTok](https://www.tiktok.com/@cbssports)[Instagram](https://instagram.com/cbssports/)[Facebook](https://www.facebook.com/cbssports/)[X](https://twitter.com/cbssports/)[Threads](https://www.threads.net/@cbssports)[Flipboard](https://flipboard.com/@cbssports/?utm_source=cbssports&utm_medium=follow&utm_campaign=tools) Account [Manage My Account](https://www.cbssports.com/settings/)[Newsletters](https://www.cbssports.com/settings/newsletters)[My Teams](https://www.cbssports.com/fantasy/games/my-teams/)[Forgot Password](https://www.cbssports.com/get-pass)
 
 © 2026 CBS Interactive Inc. All rights reserved.
 
 The content on this site is for entertainment purposes only and CBS Sports makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event. Odds and lines subject to change. There is no gambling offered on this site. This site contains commercial content and CBS Sports may be compensated for the links provided on this site.
 
 Images by Getty Images and Imagn
-
-Your Privacy Choices![Image 172](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)![Image 173](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=c51402d2-9d6d-4b47-ad1c-2791bac2dbd7&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bec9f9cf-1862-428d-b7a5-1ca34ed416bb&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=3&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796919353440-982708553&tw_session_start=1&twpid=tw.1796919353440.365467523741435147&txn_id=o0cq4&type=javascript&version=2.4.14)![Image 174](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=c51402d2-9d6d-4b47-ad1c-2791bac2dbd7&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bec9f9cf-1862-428d-b7a5-1ca34ed416bb&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=3&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1796919353440-982708553&tw_session_start=1&twpid=tw.1796919353440.365467523741435147&txn_id=o0cq4&type=javascript&version=2.4.14)
 
