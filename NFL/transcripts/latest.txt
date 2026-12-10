@@ -1,67 +1,82 @@
-# NFL transcripts | week 14 | updated 2026-12-09 20:19 ET
+# NFL transcripts | week 14 | updated 2026-12-10 06:49 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 23 files in NFL/transcripts/week-14:
+# 35 files in NFL/transcripts/week-14:
 NFL/transcripts/week-14/1kSCi2jNaHA_SportsLine_NFL_Picks_Bets_for_Every_Week_14_Game.txt
 NFL/transcripts/week-14/42UdlmOj2sE_TheAudible_On_The_Hotseat_Where_Has_THIS_Been_All_Year.txt
 NFL/transcripts/week-14/80xTxe9tEzk_BettingPros_NFL_Week_14_Early_Picks_Line_Movement_Predictions_2026.txt
+NFL/transcripts/week-14/8nx76fNVNTw_SGPN_Buccaneers_vs_Ravens_Prediction_Picks_Best_Bets_NFL_Week_14.txt
+NFL/transcripts/week-14/C5oERPk5u2I_ActionNetwork_NFL_Week_14_Picks_Predictions_Best_Bets_for_EVERY_Game.txt
+NFL/transcripts/week-14/CJVJgQ39BV4_PickDawgz_MINNESOTA_VIKGINS_VS_NEW_ENGLAND_PATRIOTS_FREE_NFL_PICK_PREDICTION_The.txt
+NFL/transcripts/week-14/CjNbkHblxWU_ActionNetwork_Vikings_vs_Patriots_Expert_Picks_Best_Bets_for_Thursday_Night_Football.txt
+NFL/transcripts/week-14/GFV5vz244Xg_SGPN_Falcons_vs_Browns_Prediction_Picks_Best_Bets_NFL_Week_14.txt
 NFL/transcripts/week-14/GK0nxCI2mZA_DFSArmy_NFL_DFS_Week_14_Strategy_for_DraftKings_2026.txt
 NFL/transcripts/week-14/LVMjtnWv7ik_Footballers_Playoff_Push_Week_14_Start_Sit_Detective_Jason_Fantasy_Football_2026_E.txt
 NFL/transcripts/week-14/PUPOwbsRqRk_FootballersDFS_Week_14_NFL_Preview_Reading_a_DFS_Slate_Fantasy_Football_DFS_Betting.txt
 NFL/transcripts/week-14/Q9gc0Y9TIGY_Stokastic_NFL_DFS_First_Look_Week_14_Picks_NFL_DFS_Strategy.txt
 NFL/transcripts/week-14/RPkDhwTGGKM_CallingOurShot_NFL_Week_14_Best_Picks_Predictions_4_0_Last_Week.txt
 NFL/transcripts/week-14/SlEDxD6eNos_ActionNetwork_NFL_Week_14_Prediction_Markets_Playoff_Picks_Futures_Best_Trades_Right.txt
+NFL/transcripts/week-14/Vo-WoR0fJp0_LandYourBets_2_NFL_Player_Prop_Best_Bets_For_Thursday_Night_Football_Week_14_Free_N.txt
 NFL/transcripts/week-14/YR5-S2aT76A_TheAudible_Will_D_Andre_Swift_s_fantasy_value_go_into_hibernation_during_the_fant.txt
+NFL/transcripts/week-14/YowiXWYjcDY_PickDawgz_Vikings_vs_Patriots_Picks_Predictions_12_10_26_Thursday_Night_Football.txt
 NFL/transcripts/week-14/bIz9_sahmYY_Footballers_Week_14_Waivers_QB_Streamers_Get_Frothy_Fantasy_Football_2026_Ep_2030.txt
 NFL/transcripts/week-14/dW0ecstV3iM_PlayerProfiler_Week_14_Fantasy_Football_Waiver_Wire_Must_Add_Players_FAAB_Bids_Playof.txt
 NFL/transcripts/week-14/eEYHkVtmesM_FantasyAlarm_Week_14_Waiver_Wire_Adds_For_Fantasy_Football.txt
 NFL/transcripts/week-14/f0T1_SwzyrM_TheAudible_Which_backup_quarterback_is_going_to_be_the_2026_fantasy_football_leag.txt
 NFL/transcripts/week-14/gVpwtLxemcI_PlayerProfiler_Week_14_TOP_Kickers_Defenses_High_Upside_Streamers.txt
 NFL/transcripts/week-14/hH-ixlDOHOY_TheAudible_Fantasy_playoff_saviors_Is_RJ_Harvey_a_weekly_starter_who_s_the_must_a.txt
+NFL/transcripts/week-14/k1f92s4NS6o_FantasyAlarm_Fantasy_Football_Week_14_Trade_Advice_Buy_Low_Sell_High_Lineup_Starts.txt
 NFL/transcripts/week-14/kA81kE51loo_TheAudible_Can_Kirk_Cousins_shock_the_Patriots_Mahomes_Burrow_weather_watch_The_A.txt
 NFL/transcripts/week-14/lTxSYRUcLYc_DFSArmy_NFL_DFS_Week_14_Fanduel_BobbyWoww_First_Look.txt
 NFL/transcripts/week-14/oGy33nVuQbg_ActionNetwork_Top_Week_14_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
 NFL/transcripts/week-14/p0Vjad3gpfU_BettingPros_Top_NFL_Picks_for_Vikings_vs_Patriots_Best_Bets_Props_for_Thursday_Nig.txt
+NFL/transcripts/week-14/q4NsQdjJdkk_SGPN_Texans_vs_Commanders_Prediction_Picks_Best_Bets_NFL_Week_14.txt
+NFL/transcripts/week-14/qpu9EUhqaGs_RotoGrinders_PICK_SIX_The_BEST_3_NFL_Games_to_Target_in_DFS_for_Week_14.txt
 NFL/transcripts/week-14/tvXAXmJco78_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_14_Predictions_2026.txt
+NFL/transcripts/week-14/uABZutvC3Os_SGPNPropcast_NFL_Week_14_Thursday_Night_Football_Player_Props_12_9_26.txt
 NFL/transcripts/week-14/vVpzuAKSNfk_SportsLine_NFL_Week_14_Player_Props_and_Bets_to_Make_Now.txt
+NFL/transcripts/week-14/vY2moj-r8cw_SGPN_Broncos_vs_Jets_Prediction_Picks_Best_Bets_NFL_Week_14.txt
 NFL/transcripts/week-14/xsnius3g-A8_SGPN_Thursday_Night_Football_Week_14_Prop_Bets_Best_Bets_Predictions.txt
 
 # this run:
-NEW     NFL/transcripts/week-14/LVMjtnWv7ik_Footballers_Playoff_Push_Week_14_Start_Sit_Detective_Jason_Fantasy_Football_2026_E.txt  (9,668 words)
-NEW     NFL/transcripts/week-14/bIz9_sahmYY_Footballers_Week_14_Waivers_QB_Streamers_Get_Frothy_Fantasy_Football_2026_Ep_2030.txt  (8,447 words)
+NONE    channel Footballers: nothing new in the date window (or everything already saved)
 NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
+DEFER   RotoGrinders vFRC0SgwVVI LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
 DEFER   RotoGrinders HSGZ_aAEX3E NFL DFS Tournament Strategy for Week 14 on DraftKings & FanD  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
-DEFER   RotoGrinders qpu9EUhqaGs PICK SIX! The BEST 3 NFL Games to Target in DFS for Week 14!  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
+NEW     NFL/transcripts/week-14/qpu9EUhqaGs_RotoGrinders_PICK_SIX_The_BEST_3_NFL_Games_to_Target_in_DFS_for_Week_14.txt  (31,064 words)
 UPCOMING RotoGrinders Do_0MWXsdK4 Steelers vs. Jaguars MNF Showdown! - NFL DFS Picks & Strateg  (not aired yet - scheduled for 12/14/26 7:30PM)
 UPCOMING RotoGrinders LnuH299fJHU Bills vs. Packers SNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/13/26 7:30PM)
 UPCOMING RotoGrinders vGi-6vCseuE Vikings vs. Patriots TNF Showdown! - NFL DFS Picks & Strateg  (not aired yet - scheduled for 12/10/26 7:30PM)
-UPCOMING RotoGrinders vFRC0SgwVVI LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (not aired yet - scheduled for 12/13/26 9:30AM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NONE    channel SGPN: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-14/GFV5vz244Xg_SGPN_Falcons_vs_Browns_Prediction_Picks_Best_Bets_NFL_Week_14.txt  (1,424 words)
+NEW     NFL/transcripts/week-14/vY2moj-r8cw_SGPN_Broncos_vs_Jets_Prediction_Picks_Best_Bets_NFL_Week_14.txt  (1,080 words)
+NEW     NFL/transcripts/week-14/8nx76fNVNTw_SGPN_Buccaneers_vs_Ravens_Prediction_Picks_Best_Bets_NFL_Week_14.txt  (1,194 words)
+NEW     NFL/transcripts/week-14/q4NsQdjJdkk_SGPN_Texans_vs_Commanders_Prediction_Picks_Best_Bets_NFL_Week_14.txt  (1,431 words)
+NOCAPS  SGPN 1RYMEfe0DjA NFL Week 14 Picks, Best Bets & Predictions  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-14/uABZutvC3Os_SGPNPropcast_NFL_Week_14_Thursday_Night_Football_Player_Props_12_9_26.txt  (5,071 words)
 UPCOMING SGPNPropcast alPZy7LB0P0 NFL Week 14 Circa Million Spread Picks - 12/10/26  (not aired yet - scheduled for 12/10/26 11:05AM)
-NOCAPS  SGPNPropcast uABZutvC3Os NFL Week 14 Thursday Night Football Player Props - 12/9/26  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  ActionNetwork C5oERPk5u2I NFL Week 14 Picks & Predictions! Best Bets for EVERY Game  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 0.5h ago))
-NEW     NFL/transcripts/week-14/lTxSYRUcLYc_DFSArmy_NFL_DFS_Week_14_Fanduel_BobbyWoww_First_Look.txt  (10,073 words)
-NEW     NFL/transcripts/week-14/GK0nxCI2mZA_DFSArmy_NFL_DFS_Week_14_Strategy_for_DraftKings_2026.txt  (8,231 words)
+NEW     NFL/transcripts/week-14/CjNbkHblxWU_ActionNetwork_Vikings_vs_Patriots_Expert_Picks_Best_Bets_for_Thursday_Night_Football.txt  (995 words)
+NEW     NFL/transcripts/week-14/C5oERPk5u2I_ActionNetwork_NFL_Week_14_Picks_Predictions_Best_Bets_for_EVERY_Game.txt  (14,441 words)
+NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-14/f0T1_SwzyrM_TheAudible_Which_backup_quarterback_is_going_to_be_the_2026_fantasy_football_leag.txt  (12,368 words)
-NEW     NFL/transcripts/week-14/kA81kE51loo_TheAudible_Can_Kirk_Cousins_shock_the_Patriots_Mahomes_Burrow_weather_watch_The_A.txt  (6,173 words)
-NEW     NFL/transcripts/week-14/42UdlmOj2sE_TheAudible_On_The_Hotseat_Where_Has_THIS_Been_All_Year.txt  (7,032 words)
-NEW     NFL/transcripts/week-14/hH-ixlDOHOY_TheAudible_Fantasy_playoff_saviors_Is_RJ_Harvey_a_weekly_starter_who_s_the_must_a.txt  (4,779 words)
-NEW     NFL/transcripts/week-14/dW0ecstV3iM_PlayerProfiler_Week_14_Fantasy_Football_Waiver_Wire_Must_Add_Players_FAAB_Bids_Playof.txt  (7,364 words)
+NONE    channel TheAudible: nothing new in the date window (or everything already saved)
+NONE    channel PlayerProfiler: nothing new in the date window (or everything already saved)
 UPCOMING Stokastic Sdhv68BeG3o Vikings-Patriots Showdown Strategy TNF Week 14 DFS Picks | N  (not aired yet - scheduled for 12/10/26 10:00AM)
 UPCOMING Stokastic rkFw4kPih4Q NFL DFS Showdown Live Before Lock | Vikings-Patriots TNF Wee  (not aired yet - scheduled for 12/10/26 7:15PM)
 UPCOMING Stokastic APJ-wopLypk NFL DFS Sims Tournament Strategy Week 14 | NFL DFS Strategy  (not aired yet - scheduled for 12/11/26 10:00AM)
-NEW     NFL/transcripts/week-14/p0Vjad3gpfU_BettingPros_Top_NFL_Picks_for_Vikings_vs_Patriots_Best_Bets_Props_for_Thursday_Nig.txt  (5,354 words)
-NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-14/1kSCi2jNaHA_SportsLine_NFL_Picks_Bets_for_Every_Week_14_Game.txt  (13,217 words)
+NONE    channel BettingPros: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-14/Vo-WoR0fJp0_LandYourBets_2_NFL_Player_Prop_Best_Bets_For_Thursday_Night_Football_Week_14_Free_N.txt  (4,423 words)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm k1f92s4NS6o Fantasy Football Week 14 Trade Advice: Buy Low, Sell High &   (no captions; Groq: live stream still processing - audio not final yet)
-NEW     NFL/transcripts/week-14/eEYHkVtmesM_FantasyAlarm_Week_14_Waiver_Wire_Adds_For_Fantasy_Football.txt  (11,861 words)
+NEW     NFL/transcripts/week-14/k1f92s4NS6o_FantasyAlarm_Fantasy_Football_Week_14_Trade_Advice_Buy_Low_Sell_High_Lineup_Starts.txt  (11,339 words)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+DEFER   PickDawgz 8cigPLCF0dQ NFL Picks and Predictions 12/10/26 : The Lowdown With Jeremy  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
+DEFER   PickDawgz iyg-8Qqgf_I Free NFL Betting Picks & Predictions Today 12/10/2026 | Bria  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
+NEW     NFL/transcripts/week-14/CJVJgQ39BV4_PickDawgz_MINNESOTA_VIKGINS_VS_NEW_ENGLAND_PATRIOTS_FREE_NFL_PICK_PREDICTION_The.txt  (386 words)
+NEW     NFL/transcripts/week-14/YowiXWYjcDY_PickDawgz_Vikings_vs_Patriots_Picks_Predictions_12_10_26_Thursday_Night_Football.txt  (1,298 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-14/RPkDhwTGGKM_CallingOurShot_NFL_Week_14_Best_Picks_Predictions_4_0_Last_Week.txt  (12,785 words)
+NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
