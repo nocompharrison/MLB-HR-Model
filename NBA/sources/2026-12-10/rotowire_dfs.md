@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/nba-best-bets-today-player-props-odds-dec-10-150890 | fetched: 2026-12-10 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/nba-best-bets-today-player-props-odds-dec-10-150890 | fetched: 2026-12-10 18:49 ET -->
 
 # Best NBA Player Props Today: Bane Threes Over, Young Points Under, Dec. 10
 Find the best NBA bets today, including a plus-money made threes over and a points under, with odds, matchup analysis and injury news for Thursday's Dec. 10 NBA games.
@@ -24,11 +24,11 @@ _FanDuel, 5 PM ET_
 **Alex Barutha:** Bane has taken at least seven threes in every appearance this season and is averaging 4.1 makes at 42.1%. Chicago has been fine defending the three in general but has been terrible against spot-ups, ranking in the 14th percentile for points per spot-up possession to opponents. Bane makes 2.1 spot-ups per game at 49%, so this a great opportunity for him to go over.
 ![FanDuel](https://objects.kaxmedia.com/auto/o/148014/a68085dd6d.png)
 NBA Player Prop | CHI @ ORL
-Desmond Bane Over 3.5 3-Pointers+108
+Desmond Bane Over 3.5 3-Pointers+104
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
-[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $5.40](https://bet.rotowire.com/fanduel/offer/12454)
+[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $5.20](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:31 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:46 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [Trae Young](https://www.rotowire.com/basketball/player/trae-young-4369) under 16.5 points (-112) vs. Indiana Pacers
 _BetRivers, 5:07 PM ET_
 **Alex Barutha:** The Pacers are the best team in the league stopping pick-and-roll ballhandlers from scoring, allowing just 0.74 points per possession on those actions. Young runs has the seventh-most pick-and-roll ballhandler possessions per game, so this could be a tough night for him. He's struggled in general, scoring 20+ points just once in the past 10 games (14.0 PPG on 39 FG%).
@@ -50,7 +50,7 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 All MLB NBA NFL NHL
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
-Going through pregame routine
+Upgraded to probable
 NBA
 Miami Heat
   * ![Cleveland Browns](https://assets.rotowire.com/images/teamlogo/football/CLE.svg?v=12)
@@ -106,7 +106,7 @@ Colorado Rockies
 [More MLB News](https://www.rotowire.com/baseball/news.php)
   * ![Miami Heat](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
 [Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)
-Going through pregame routine
+Upgraded to probable
 NBA
 Miami Heat
   * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
@@ -119,16 +119,16 @@ Detroit Pistons
 Questionable for Friday
 NBA
 San Antonio Spurs
-  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Evan Mobley](https://www.rotowire.com/basketball/player/evan-mobley-5355)
-Will be limited Thursday
+  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)
+Available for Thursday
 NBA
-Cleveland Cavaliers
-  * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[AJ Dybantsa](https://www.rotowire.com/basketball/player/aj-dybantsa-6925)
-Cleared to play Thursday
+Toronto Raptors
+  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)
+Starting sans Anunoby
 NBA
-Washington Wizards
+New York Knicks
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -160,6 +160,11 @@ Washington Commanders
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![Tampa Bay Lightning](https://assets.rotowire.com/images/teamlogo/hockey/100TBL.png?v=5)
+[Andrei Vasilevskiy](https://www.rotowire.com/hockey/player/andrei-vasilevskiy-3989)
+In goal Thursday
+NHL
+Tampa Bay Lightning
   * ![Washington Capitals](https://assets.rotowire.com/images/teamlogo/hockey/100WSH.png?v=5)
 [Logan Thompson](https://www.rotowire.com/hockey/player/logan-thompson-6355)
 Slated to face Seattle
@@ -180,11 +185,6 @@ Anaheim Ducks
 Set to miss Saturday's game
 NHL
 Colorado Avalanche
-  * ![Seattle Kraken](https://assets.rotowire.com/images/teamlogo/hockey/100SEA.png?v=5)
-[Joey Daccord](https://www.rotowire.com/hockey/player/joey-daccord-4848)
-Expected to face Washington
-NHL
-Seattle Kraken
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

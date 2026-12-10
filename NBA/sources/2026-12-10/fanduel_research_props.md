@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10 | fetched: 2026-12-10 18:34 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10 | fetched: 2026-12-10 18:49 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-9h
+10h
 Link
 ![NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Feff0bd1651768e619539f4c227602b5609cfcf87-4158x2772.jpg%3Frect%3D236%2C0%2C3917%2C1938%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -31,7 +31,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 Cavaliers at Heat — 7:30 p.m. ET
 3+ Threes
 [James Harden](https://sportsbook.fanduel.com/teams/nba/roster/james-harden-78)
--106
+-104
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-miami-heat-36402266)
 Odds/lines subject to change
@@ -50,7 +50,7 @@ Thunder at Suns — 9 p.m. ET
 Devin Booker - Points
 Devin Booker Under
 U 23.5
--118
+-115
 Dec 11 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/oklahoma-city-thunder-@-phoenix-suns-36402271)
 Odds/lines subject to change
 Although [Devin Booker](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster) is averaging 24.8 points per game for the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/odds), his 51.9% effective field goal percentage and 33.6% three-point shooting leave room for a quiet scoring night. The [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/odds) rank ninth in defensive rating, surrendering 113.0 points per 100 possessions. Booker has failed to reach 25 points in each of his last seven meetings with Oklahoma City, though that threshold is slightly higher than tonight’s line. Against a defense capable of making his shot creation difficult, Booker to go under 23.5 points is my favorite prop on this busy slate.
@@ -104,7 +104,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-2h
+3h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
@@ -119,7 +119,7 @@ NBA DFS picks for today's FanDuel main slate.
 [](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-9h
+10h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
 

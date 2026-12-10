@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-10 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-10 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,50 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Buddy Hield](https://www.rotowire.com/basketball/player/buddy-hield-3884)[Reverting to bench role Thursday](https://www.rotowire.com/basketball/headlines/buddy-hield-news-reverting-to-bench-role-thursday-542996)
+**G** Chicago Bulls
+December 10, 2026
+Hield is [not listed](https://x.com/Magic_PR/status/2131170585744974317?s=20) in the starting lineup for Thursday's game against the Magic.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Tre Jones](https://www.rotowire.com/basketball/player/tre-jones-5111)[Reverting back to bench](https://www.rotowire.com/basketball/headlines/tre-jones-news-reverting-back-to-bench-542995)
+**G** Chicago Bulls
+December 10, 2026
+Jones is coming off the [bench](https://x.com/chicagobulls/status/2131170857947148295?a=VPmUk0Lke278nAZ4APE&s=20) in Thursday's game against the Magic.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Karlo Matkovic](https://www.rotowire.com/basketball/player/karlo-matkovic-5737)[Not playing Thursday](https://www.rotowire.com/basketball/headlines/karlo-matkovic-injury-not-playing-thursday-542994)
+**C** New Orleans Pelicans
+Achilles
+December 10, 2026
+Matkovic (Achilles) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf) for Thursday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)[Available Thursday](https://www.rotowire.com/basketball/headlines/rj-barrett-news-available-thursday-542993)
+**F** Toronto Raptors
+December 10, 2026
+Barrett (hamstring) will play Thursday against the Bucks, [Justin Garcia of the Milwaukee Bucks Radio Network](https://x.com/JustinGarciaNBA/status/2131170023167406434?a=E4nQ47pxHnW3mhvMri8&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Bennedict Mathurin](https://www.rotowire.com/basketball/player/bennedict-mathurin-5698)[Remains out](https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-remains-out-542992)
+**F** New Orleans Pelicans
+Foot
+December 10, 2026
+Mathurin (foot) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf) for Thursday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[DeAndre Jordan](https://www.rotowire.com/basketball/player/deandre-jordan-2929)[Available Thursday](https://www.rotowire.com/basketball/headlines/deandre-jordan-news-available-thursday-542991)
+**C** New Orleans Pelicans
+December 10, 2026
+Jordan (illness) is [available](https://www.nba.com/players/injury-report) for Thursday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
 [Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)[Starting sans Anunoby](https://www.rotowire.com/basketball/headlines/landry-shamet-news-starting-sans-anunoby-542990)
 **G** New York Knicks
@@ -43,10 +87,10 @@ Thomas (illness) has been ruled out for Thursday's game against the Heat, [Chris
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Evan Mobley](https://www.rotowire.com/basketball/player/evan-mobley-5355)[Will be limited Thursday](https://www.rotowire.com/basketball/headlines/evan-mobley-news-will-be-limited-thursday-542986)
+[Evan Mobley](https://www.rotowire.com/basketball/player/evan-mobley-5355)[Available but limited Thursday](https://www.rotowire.com/basketball/headlines/evan-mobley-news-available-but-limited-thursday-542986)
 **F** Cleveland Cavaliers
 December 10, 2026
-Mobley (toe) will be on a minutes restriction Thursday against the Heat, [Chris Fedor of The Cleveland Plain Dealer](https://x.com/ChrisFedor/status/2131164144397148250?a=TW26UGPHswP_eSKtQIs&s=20) reports.
+Mobley (toe) is available and will be on a minutes restriction Thursday against the Heat, [Chris Fedor of The Cleveland Plain Dealer](https://x.com/ChrisFedor/status/2131164144397148250?a=TW26UGPHswP_eSKtQIs&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
@@ -152,51 +196,6 @@ Thiero (illness) has been upgraded to available for Thursday's game against Utah
 Knee
 December 10, 2026
 Beringer (knee) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_45PM.pdf) for Thursday's game against the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Upgraded to available](https://www.rotowire.com/basketball/headlines/terrence-shannon-news-upgraded-to-available-542971)
-**F** Minnesota Timberwolves
-December 10, 2026
-Shannon (knee) is listed as [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_45PM.pdf) for Thursday's game against the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Ty Jerome](https://www.rotowire.com/basketball/player/ty-jerome-4774)[Will miss at least three weeks](https://www.rotowire.com/basketball/headlines/ty-jerome-injury-will-miss-at-least-three-weeks-542970)
-**G** Memphis Grizzlies
-Hamstring
-December 10, 2026
-Jerome will miss at least three weeks due to a moderate right hamstring strain, [NBA reporter Marc Stein](https://x.com/TheSteinLine/status/2131104659733729345) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Klay Thompson](https://www.rotowire.com/basketball/player/klay-thompson-3197)[Available Thursday](https://www.rotowire.com/basketball/headlines/klay-thompson-news-available-thursday-542968)
-**F** Miami Heat
-December 10, 2026
-Thompson (ankle) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_01_00PM.pdf) for Thursday's game against Cleveland,
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Meleek Thomas](https://www.rotowire.com/basketball/player/meleek-thomas-6989)[Downgraded to doubtful](https://www.rotowire.com/basketball/headlines/meleek-thomas-injury-downgraded-to-doubtful-542967)
-**G** Cleveland Cavaliers
-Illness
-December 10, 2026
-Thomas (illness) is [doubtful](https://www.nba.com/players/injury-report) for Thursday's game in Miami.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Andre Drummond](https://www.rotowire.com/basketball/player/andre-drummond-3300)[Returns from four-game absence](https://www.rotowire.com/basketball/headlines/andre-drummond-news-returns-from-four-game-absence-542966)
-**C** New York Knicks
-December 10, 2026
-Drummond finished with six points (2-3 FG, 0-1 3Pt, 2-2 FT), five rebounds and one assist across 13 minutes during Sunday's 115-112 loss to the Wizards.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[AJ Dybantsa](https://www.rotowire.com/basketball/player/aj-dybantsa-6925)[Late addition to injury report](https://www.rotowire.com/basketball/headlines/aj-dybantsa-injury-late-addition-to-injury-report-542965)
-**F** Washington Wizards
-Illness
-December 10, 2026
-Dybantsa (illness) has been [downgraded to questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30PM.pdf) for Thursday's game against Indiana.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

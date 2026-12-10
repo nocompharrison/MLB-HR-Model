@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-10 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-10 18:49 ET -->
 
 # NBA DFS Picks Today
 December 10, 2026
@@ -23,37 +23,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 10 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (26) All NBA news Brooklyn Nets (NOP @ BKN) Charlotte Hornets (NYK @ CHA) Chicago Bulls (CHI @ ORL) Cleveland Cavaliers (CLE @ MIA) Dallas Mavericks (POR @ DAL) Denver Nuggets (DEN @ GSW) Detroit Pistons (DET @ PHI) Golden State Warriors (DEN @ GSW) Houston Rockets (HOU @ LAC) Indiana Pacers (IND @ WSH) Los Angeles Clippers (HOU @ LAC) Los Angeles Lakers (UTA @ LAL) Miami Heat (CLE @ MIA) Milwaukee Bucks (TOR @ MIL) Minnesota Timberwolves (MIN @ SAC) New Orleans Pelicans (NOP @ BKN) New York Knicks (NYK @ CHA) Oklahoma City Thunder (OKC @ PHX) Orlando Magic (CHI @ ORL) Philadelphia 76ers (DET @ PHI) Phoenix Suns (OKC @ PHX) Portland Trail Blazers (POR @ DAL) Sacramento Kings (MIN @ SAC) Toronto Raptors (TOR @ MIL) Utah Jazz (UTA @ LAL) Washington Wizards (IND @ WSH)
-New York KnicksNYK @ CHA - 7:00 PM ET
-**[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)** _G_ _Top_ 6:27 PM ET
-#### Starting sans Anunoby
-Shamet is in the starting lineup for Thursday's game against the Hornets, Stefan Bondy of The New York Post reports.
+Chicago BullsCHI @ ORL - 7:00 PM ET
+**[Buddy Hield](https://www.rotowire.com/basketball/player/buddy-hield-3884)** _G_ 6:41 PM ET
+#### Reverting to bench role Thursday
+Hield is not listed in the starting lineup for Thursday's game against the Magic.
 Analysis
-The veteran sharpshooter is filling in for the injured OG Anunoby (hamstring) on Thursday. Shamet has averaged 11.4 points, 2.6 rebounds, 2.1 assists and 2.6 three-pointers in 30.4 minutes per contest across nine games as a starter this season, making him a viable streaming option in fantasy leagues for managers in a pinch.
-New York KnicksNYK @ CHA - 7:00 PM ET
-**[Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)** _F_ 6:24 PM ET
-#### Back to bench role
-Diawara is not in the starting lineup for Thursday's game against the Hornets, Stefan Bondy of The New York Post reports.
+Hield will slide back to the second unit due to the return of Norman Powell (hamstring) from a seven-game absence. Over the last seven outings as a starter, Hield averaged 16.0 points, 4.6 rebounds, 2.7 assists, 1.0 steals and 4.1 three-pointers in 27.0 minutes.
+Chicago BullsCHI @ ORL - 7:00 PM ET
+**[Tre Jones](https://www.rotowire.com/basketball/player/tre-jones-5111)** _G_ 6:39 PM ET
+#### Reverting back to bench
+Jones is coming off the bench in Thursday's game against the Magic.
 Analysis
-Diawara will return to his regular bench role to make way for Landry Shamet in the first unit. Diawara is averaging 3.3 points and 1.9 rebounds on 10.5 minutes per game when coming off the bench this season.
-Miami HeatCLE @ MIA - 7:30 PM ET
-**[Giannis Antetokounmpo](https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456)** _F_ P _Top_ 6:23 PM ET
-#### Upgraded to probable
-Antetokounmpo (toe) has been upgraded to probable for Thursday's game against the Cavaliers, Zachary Weinberger of ClutchPoints.com reports.
+Following a one-game respite, Josh Giddey (hamstring) is retaking his usual place in the starting lineup Thursday. Jones has averaged an efficient 13.1 points, 5.8 assists, 2.4 rebounds and 1.0 steals in 20.7 minutes per contest across his last nine games off the bench, so he remains worthy of streaming consideration in most fantasy formats.
+New Orleans PelicansNOP @ BKN - 7:30 PM ET
+**[Karlo Matkovic](https://www.rotowire.com/basketball/player/karlo-matkovic-5737)** _C_ OUT6:35 PM ET
+#### Not playing Thursday
+Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.
 Analysis
-Antetokounmpo evidently felt comfortable during his pregame warmups, as the team now expects him to suit up Thursday night. Expect confirmation on his availability as tipoff approaches.
-Cleveland CavaliersCLE @ MIA - 7:30 PM ET
-**[Meleek Thomas](https://www.rotowire.com/basketball/player/meleek-thomas-6989)** _G_ OUT6:15 PM ET
-#### Ruled out Thursday
-Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.
+Matkovic will now miss his third consecutive game due to left Achilles soreness. Derik Queen could earn additional opportunities off the bench in the meantime.
+Toronto RaptorsTOR @ MIL - 8:00 PM ET
+**[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)** _F_ _Top_ 6:35 PM ET
+#### Available Thursday
+Barrett (hamstring) will play Thursday against the Bucks, Justin Garcia of the Milwaukee Bucks Radio Network reports.
 Analysis
-Thomas will miss his second straight game due to an illness, which should allow Tyrese Proctor and Jaylon Tyson to earn additional minutes off the Cavaliers' bench.
-Cleveland CavaliersCLE @ MIA - 7:30 PM ET
-**[Evan Mobley](https://www.rotowire.com/basketball/player/evan-mobley-5355)** _F_ _Top_ 6:15 PM ET
-#### Will be limited Thursday
-Mobley (toe) will be on a minutes restriction Thursday against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.
+Barrett entered the day listed as questionable due to a hamstring issue, but he'll return to the hardwood following an eight-game absence. The team has indicated that he'll be on a minutes limit Thursday, per Michael Grange of Sportsnet.ca, though a range wasn't specified.
+New Orleans PelicansNOP @ BKN - 7:30 PM ET
+**[Bennedict Mathurin](https://www.rotowire.com/basketball/player/bennedict-mathurin-5698)** _F_ OUT6:34 PM ET
+#### Remains out
+Mathurin (foot) is out for Thursday's game against the Nets.
 Analysis
-Mobley is set for his first action since Nov. 11 after recovering from a left toe sprain, so he'll understandably have his playing time monitored closely. Coach Kenny Atkinson didn't provide a range, so the big man's workload could depend on how he feels throughout the game.
-Show 5 more (24 remaining)
+Mathurin will miss a third straight game due to lingering plantar fasciitis, which has limited him to just six minutes in the Pelicans' last 11 games. His next chance to play will come against the Kings on Sunday.
+Show 5 more (30 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -73,7 +73,7 @@ _Implied_**106.0** _Spread_**-4.5**
 | PG  | Jalen Brunson  | $8,700  | 41.3  |  
 | SF  | Mikal Bridges  | $5,300  | 23.0  |  
 | SG  | Landry Shamet  | $4,500  | 21.8  |  
-HornetsExpectedHome
+HornetsConfirmedHome
 _Implied_**101.5** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -84,7 +84,7 @@ _Implied_**101.5** _Spread_**+4.5**
 | SG  | Grayson Allen  | $5,000  | 24.2  |  
 **CHI @ ORL**
 O/U 221.57:00 PM ET
-BullsExpectedAway
+BullsConfirmedAway
 _Implied_**106.0** _Spread_**+9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -93,7 +93,7 @@ _Implied_**106.0** _Spread_**+9.5**
 | PG  | Josh Giddey  | $7,700  | 34.8  |  
 | SF  | Isaac Okoro  | $4,100  | 15.7  |  
 | SG  | Norman Powell  | $6,300  | 23.7  |  
-MagicExpectedHome
+MagicConfirmedHome
 _Implied_**115.5** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -104,7 +104,7 @@ _Implied_**115.5** _Spread_**-9.5**
 | SG  | Desmond Bane  | $6,400  | 33.1  |  
 **IND @ WSH**
 O/U 234.57:00 PM ET
-PacersExpectedAway
+PacersConfirmedAway
 _Implied_**120.0** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -123,9 +123,9 @@ _Implied_**114.5** _Spread_**+5.5**
 | SF  | AJ Dybantsa  | $7,200  | 34.0  |  
 | SG  | Kyshawn George  | $6,500  | 33.6  |  
 **DET @ PHI**
-O/U 213.57:00 PM ET
-PistonsExpectedAway
-_Implied_**104.5** _Spread_**+4.5**  
+O/U 214.57:00 PM ET
+PistonsConfirmedAway
+_Implied_**105.0** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | John Collins  | $5,300  | 25.7  |  
@@ -133,8 +133,8 @@ _Implied_**104.5** _Spread_**+4.5**
 | PG  | Daniss Jenkins  | $6,300  | 32.3  |  
 | SF  | Duncan Robinson  | $4,600  | 25.3  |  
 | SG  | Isaiah Joe  | $5,900  | 28.1  |  
-76ersExpectedHome
-_Implied_**109.0** _Spread_**-4.5**  
+76ersConfirmedHome
+_Implied_**109.5** _Spread_**-4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,400  | 41.1  |  
@@ -163,9 +163,9 @@ _Implied_**113.5** _Spread_**+1.5**
 | SF  | Danny Wolf  | $4,800  | 26.2  |  
 | SG  | Michael Porter  | $7,400  | 40.3  |  
 **CLE @ MIA**
-O/U 234.47:30 PM ET
+O/U 235.57:30 PM ET
 CavaliersExpectedAway
-_Implied_**115.9** _Spread_**+2.5**  
+_Implied_**116.5** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jarrett Allen  | $6,400  | 35.6  |  
@@ -174,7 +174,7 @@ _Implied_**115.9** _Spread_**+2.5**
 | SF  | Peyton Watson  | $5,500  | 27.7  |  
 | SG  | Donovan Mitchell  | $8,900  | 45.5  |  
 HeatExpectedHome
-_Implied_**118.5** _Spread_**-2.5**  
+_Implied_**119.0** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Bam Adebayo  | $8,500  | 42.7  |  
@@ -185,16 +185,16 @@ _Implied_**118.5** _Spread_**-2.5**
 **TOR @ MIL**
 O/U 228.58:00 PM ET
 RaptorsExpectedAway
-_Implied_**117.5** _Spread_**-6.5**  
+_Implied_**118.0** _Spread_**-7.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jakob Poeltl  | $6,100  | 29.6  |  
 | PF  | Scottie Barnes  | $9,900  | 52.1  |  
 | PG  | Immanuel Quickley  | $7,400  | 36.1  |  
-| SF  | RJ BarrettQ  | $8,000  | 29.4  |  
+| SF  | RJ Barrett  | $8,000  | 29.4  |  
 | SG  | Ja'Kobe Walter  | $4,900  | 23.5  |  
 BucksExpectedHome
-_Implied_**111.0** _Spread_**+6.5**  
+_Implied_**110.5** _Spread_**+7.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Kel'el Ware  | $6,900  | 34.9  |  
