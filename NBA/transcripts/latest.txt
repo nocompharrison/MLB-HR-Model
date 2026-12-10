@@ -1,6 +1,6 @@
-# NBA transcripts | 2026-12-10 | updated 2026-12-10 18:07 ET
+# NBA transcripts | 2026-12-10 | updated 2026-12-10 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 21 files in NBA/transcripts/2026-12-10:
+# 22 files in NBA/transcripts/2026-12-10:
 NBA/transcripts/2026-12-10/-OUXgDU1Ab8_WagerTalk_Daily_Double_NBA_Thursday_BEST_Bets_Cavaliers_vs_Heat_Suns_vs_Thunder.txt
 NBA/transcripts/2026-12-10/3WtdrBpUVWE_PickDawgz_NBA_Picks_Thursday_12_10_26_Jay_s_NBA_Jam_Session.txt
 NBA/transcripts/2026-12-10/65XTrMI1Kf4_NBAGamblingPod_NBA_Thursday_Picks_12_10_26_NBA_Bets_Player_Props_and_Predictions.txt
@@ -17,6 +17,7 @@ NBA/transcripts/2026-12-10/gDty3strnTQ_WagerTalk_THURSDAY_NBA_BEST_Bets_TODAY_Kn
 NBA/transcripts/2026-12-10/lJmGyMZhmkU_WagerTalk_NBA_Picks_Today_Nuggets_vs_Warriors_Jazz_vs_Lakers_Best_Bets_Steve_Mer.txt
 NBA/transcripts/2026-12-10/nkRvmiJ82HI_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_December_10th.txt
 NBA/transcripts/2026-12-10/sk2qAUcBEeE_WagerTalk_THREE_NBA_Picks_TODAY_Knicks_vs_Hornets_Pistons_vs_76ers_and_MORE_Thur.txt
+NBA/transcripts/2026-12-10/ttNJiFT0kKU_FantasyAlarm_NBA_DFS_Picks_Today_12_10_DraftKings_Lineup_Strategy_Top_Values.txt
 NBA/transcripts/2026-12-10/v5Z9KHPRPf4_WagerTalk_Today_s_NBA_BEST_Bets_Cavaliers_vs_Heat_Trail_Blazers_vs_Mavericks_Joe.txt
 NBA/transcripts/2026-12-10/xKi2xJEX4z0_SportsLine_Thursday_Night_Football_Picks_NBA_Bets_Early_Edge.txt
 NBA/transcripts/2026-12-10/yOfv6GqUZAI_LandYourBets_10_NBA_Player_Prop_Best_Bets_for_Thursday_Free_NBA_Bets_December_10.txt
@@ -28,10 +29,8 @@ UPCOMING ActionNetwork 5dQin-wGFRI NBA Cup Championship Picks, Player Props & Be
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-DEFER   WagerTalk 8If7lDi_nGY NBA Picks & Predictions Today: Thursday Best Bets | Profit P  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NEW     NBA/transcripts/2026-12-10/-OUXgDU1Ab8_WagerTalk_Daily_Double_NBA_Thursday_BEST_Bets_Cavaliers_vs_Heat_Suns_vs_Thunder.txt  (2,264 words)
-NEW     NBA/transcripts/2026-12-10/MiX4kCd-HkQ_WagerTalk_Late_Night_NBA_BEST_Bets_TODAY_Timberwolves_vs_Kings_Rockets_vs_Clippe.txt  (1,663 words)
 NOCAPS  WagerTalk xMIsZcb8ops NBA Picks & Predictions Today: Thursday Best Bets | Profit P  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  WagerTalk 8If7lDi_nGY NBA Picks & Predictions Today: Thursday Best Bets | Profit P  (no captions; Groq: live stream still processing - audio not final yet)
 UPCOMING RotoGrinders eNVNQO8OQsE NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/14/2  (not aired yet - scheduled for 12/14/26 5:40PM)
 UPCOMING RotoGrinders MhI9M2ycVKk NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/12/2  (not aired yet - scheduled for 12/12/26 5:45PM)
 UPCOMING RotoGrinders Ic9cjTYqkgw NBA DFS Picks & Strategy for #DraftKings & #FanDuel (NBA Cup  (not aired yet - scheduled for 12/11/26 6:15PM)
@@ -53,9 +52,8 @@ UPCOMING SportsLine 0eYVwCHRilc NBA Cup Picks + NFL Picks + Army-Navy Picks | Ea
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm ttNJiFT0kKU NBA DFS Picks Today 12/10 | DraftKings Lineup Strategy & Top  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBA/transcripts/2026-12-10/ttNJiFT0kKU_FantasyAlarm_NBA_DFS_Picks_Today_12_10_DraftKings_Lineup_Strategy_Top_Values.txt  (8,624 words, via Groq)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
