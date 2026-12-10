@@ -1,11 +1,13 @@
-# NBA transcripts | 2026-12-10 | updated 2026-12-10 16:14 ET
+# NBA transcripts | 2026-12-10 | updated 2026-12-10 18:07 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 19 files in NBA/transcripts/2026-12-10:
+# 21 files in NBA/transcripts/2026-12-10:
+NBA/transcripts/2026-12-10/-OUXgDU1Ab8_WagerTalk_Daily_Double_NBA_Thursday_BEST_Bets_Cavaliers_vs_Heat_Suns_vs_Thunder.txt
 NBA/transcripts/2026-12-10/3WtdrBpUVWE_PickDawgz_NBA_Picks_Thursday_12_10_26_Jay_s_NBA_Jam_Session.txt
 NBA/transcripts/2026-12-10/65XTrMI1Kf4_NBAGamblingPod_NBA_Thursday_Picks_12_10_26_NBA_Bets_Player_Props_and_Predictions.txt
 NBA/transcripts/2026-12-10/BXaov8QGBVc_FantasyAces_Best_NBA_Picks_Bets_for_Thursday_12_10.txt
 NBA/transcripts/2026-12-10/E-fUzIEKySo_LockedOnNBA_The_Real_Threat_To_Victor_Wembanyama_s_Spurs_Dominance.txt
 NBA/transcripts/2026-12-10/HcIB1Rl8Xvg_WagerTalk_NBA_Cup_Final_BEST_Bets_Spurs_vs_Celtics_Picks_and_Predictions_Nick_Pa.txt
+NBA/transcripts/2026-12-10/MiX4kCd-HkQ_WagerTalk_Late_Night_NBA_BEST_Bets_TODAY_Timberwolves_vs_Kings_Rockets_vs_Clippe.txt
 NBA/transcripts/2026-12-10/Mroduu3zE40_CallingOurShot_Thursday_s_NBA_Best_Picks_and_Predictions_for_December_10th.txt
 NBA/transcripts/2026-12-10/PTZdBZZ4C_s_KrisFDHelp_NBA_FanDuel_DFS_Top_Plays_12_10_26.txt
 NBA/transcripts/2026-12-10/QAe86l0jVUA_Stokastic_NBA_DFS_Strategy_Thursday_12_10_26_DraftKings_FanDuel_NBA_Lineup_Picks.txt
@@ -22,44 +24,38 @@ NBA/transcripts/2026-12-10/zYUZi6Y8dGY_PickDawgz_NBA_Alternate_Line_Prediction_1
 NBA/transcripts/2026-12-10/zb2riQzro-s_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Thursday_12_10_Buckets_Podcas.txt
 
 # this run:
-NEW     NBA/transcripts/2026-12-10/zb2riQzro-s_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Thursday_12_10_Buckets_Podcas.txt  (9,330 words, via Groq)
 UPCOMING ActionNetwork 5dQin-wGFRI NBA Cup Championship Picks, Player Props & Best Bets for Fri  (not aired yet - scheduled for 12/10/26 11:00PM)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-DEFER   WagerTalk -OUXgDU1Ab8 Daily Double: NBA Thursday BEST Bets! Cavaliers vs Heat | Su  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   WagerTalk MiX4kCd-HkQ Late Night NBA BEST Bets TODAY! Timberwolves vs Kings + Rock  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   WagerTalk xMIsZcb8ops NBA Picks & Predictions Today: Thursday Best Bets | Profit P  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
 DEFER   WagerTalk 8If7lDi_nGY NBA Picks & Predictions Today: Thursday Best Bets | Profit P  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NEW     NBA/transcripts/2026-12-10/lJmGyMZhmkU_WagerTalk_NBA_Picks_Today_Nuggets_vs_Warriors_Jazz_vs_Lakers_Best_Bets_Steve_Mer.txt  (3,294 words, via Groq)
-NEW     NBA/transcripts/2026-12-10/HcIB1Rl8Xvg_WagerTalk_NBA_Cup_Final_BEST_Bets_Spurs_vs_Celtics_Picks_and_Predictions_Nick_Pa.txt  (1,570 words)
-NEW     NBA/transcripts/2026-12-10/v5Z9KHPRPf4_WagerTalk_Today_s_NBA_BEST_Bets_Cavaliers_vs_Heat_Trail_Blazers_vs_Mavericks_Joe.txt  (1,595 words)
-NEW     NBA/transcripts/2026-12-10/Qq1e4whcNbY_RotoGrinders_6_Awesome_Plays_for_NBA_DFS_on_DraftKings_and_FanDuel.txt  (1,795 words)
+NEW     NBA/transcripts/2026-12-10/-OUXgDU1Ab8_WagerTalk_Daily_Double_NBA_Thursday_BEST_Bets_Cavaliers_vs_Heat_Suns_vs_Thunder.txt  (2,264 words)
+NEW     NBA/transcripts/2026-12-10/MiX4kCd-HkQ_WagerTalk_Late_Night_NBA_BEST_Bets_TODAY_Timberwolves_vs_Kings_Rockets_vs_Clippe.txt  (1,663 words)
+NOCAPS  WagerTalk xMIsZcb8ops NBA Picks & Predictions Today: Thursday Best Bets | Profit P  (no captions; Groq: live stream still processing - audio not final yet)
 UPCOMING RotoGrinders eNVNQO8OQsE NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/14/2  (not aired yet - scheduled for 12/14/26 5:40PM)
 UPCOMING RotoGrinders MhI9M2ycVKk NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/12/2  (not aired yet - scheduled for 12/12/26 5:45PM)
 UPCOMING RotoGrinders Ic9cjTYqkgw NBA DFS Picks & Strategy for #DraftKings & #FanDuel (NBA Cup  (not aired yet - scheduled for 12/11/26 6:15PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
+NOCAPS  DFSArmy lQBiEALZW1A NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-10/QAe86l0jVUA_Stokastic_NBA_DFS_Strategy_Thursday_12_10_26_DraftKings_FanDuel_NBA_Lineup_Picks.txt  (6,577 words)
+NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-10/E-fUzIEKySo_LockedOnNBA_The_Real_Threat_To_Victor_Wembanyama_s_Spurs_Dominance.txt  (6,684 words)
+NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
-NOCAPS  NBAGamblingPod 9gUs6ocxY_g NBA Cup Title Game Picks - 12/11/26 | NBA Bets, Player Props  (no captions; Groq: still live - audio not final yet)
+NOCAPS  NBAGamblingPod 9gUs6ocxY_g NBA Cup Title Game Picks - 12/11/26 | NBA Bets, Player Props  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-DEFER   JayMoney SOrb0DC93Hk Saturday NBA Talk With Jay Money Members Show  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
 DEFER   JayMoney 2SaIhuI3IAI Late Night Members NBA Talk With Jay  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
-NEW     NBA/transcripts/2026-12-10/a-AQ4THhINs_JayMoney_Thursday_NBA_Talk_With_Jay_Money_The_Shark_12_10_26_Free_NBA_Picks.txt  (5,530 words)
 UPCOMING JayMoney Fg8kxS7JnuM Sunday NBA Talk With Jay Money Members Show  (not aired yet - scheduled for 12/13/26 1:00PM)
-NEW     NBA/transcripts/2026-12-10/yOfv6GqUZAI_LandYourBets_10_NBA_Player_Prop_Best_Bets_for_Thursday_Free_NBA_Bets_December_10.txt  (5,187 words)
+UPCOMING JayMoney SOrb0DC93Hk Saturday NBA Talk With Jay Money Members Show  (not aired yet - scheduled for 12/12/26 1:00PM)
+NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine 0eYVwCHRilc NBA Cup Picks + NFL Picks + Army-Navy Picks | Early Edge  (not aired yet - scheduled for 12/11/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-UPCOMING FantasyAlarm ttNJiFT0kKU NBA DFS Picks Today 12/10 | DraftKings Lineup Strategy & Top  (not aired yet - scheduled for 12/10/26 5:00PM)
+NOCAPS  FantasyAlarm ttNJiFT0kKU NBA DFS Picks Today 12/10 | DraftKings Lineup Strategy & Top  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-10/xKi2xJEX4z0_SportsLine_Thursday_Night_Football_Picks_NBA_Bets_Early_Edge.txt  (8,350 words, via Groq)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
