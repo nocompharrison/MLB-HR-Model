@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-10 16:17 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-10 18:10 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2m
+2h
 Link
 ![Best NBA Props Today: 4 Player Prop Bets for Tonight \(Dec. 10\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0d14ee736e4fb1db575655edd6843904f20e8123-5516x3103.jpg%3Frect%3D86%2C0%2C5418%2C2681%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -35,7 +35,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 Cavaliers at Heat — 7:30 p.m. ET
 3+ Threes
 [James Harden](https://sportsbook.fanduel.com/teams/nba/roster/james-harden-78)
--104
+-102
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-miami-heat-36402266)
 Odds/lines subject to change
@@ -45,7 +45,7 @@ Trail Blazers at Mavericks — 8 p.m. ET
 Cooper Flagg - Rebounds
 Cooper Flagg Over
 O 6.5
--122
+-115
 Dec 11 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/portland-trail-blazers-@-dallas-mavericks-36415303)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) is averaging 7.3 rebounds over his last 10 games and has grabbed at least seven boards in six of those outings. The [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/odds)’ forward owns a 10.4% total rebound rate and a 16.9% defensive rebound rate this season while playing 34.3 minutes per game. His ability to contribute on both ends of the glass gives him multiple paths to clearing this line against the [Portland Trail Blazers](https://sportsbook.fanduel.com/teams/nba/portland-trail-blazers/odds). With Dallas favored by only 1.5 points, a full workload would put Flagg in a good position to reach seven rebounds.
@@ -62,7 +62,7 @@ Although [Devin Booker](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/ro
 Jazz at Lakers — 10 p.m. ET
 2+ Threes
 [Quentin Grimes](https://sportsbook.fanduel.com/teams/nba/roster/quentin-grimes-2984)
--162
+-148
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-los-angeles-lakers-36402272)
 Odds/lines subject to change
@@ -107,25 +107,25 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
+2h
+What are today's best NBA player props? Four NBA prop bets to target on Thursday.
+[](https://www.fanduel.com/research/nba-props-today-dec-10)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
-15m
+2h
 Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
-4h
+6h
 NBA DFS picks for today's FanDuel main slate.
 [](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-7h
+9h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
-8h
-Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
-[](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
 
 
 
@@ -143,7 +143,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-15m
+2h
 Link
 ![NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a6c54b4db3bd6bed4d65ddfc38908f92b73ba5f-4049x2699.jpg%3Frect%3D109%2C0%2C3814%2C1887%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -175,7 +175,7 @@ Pacers at Wizards — 7:00 pm ET
 Spread
 Indiana Pacers
 -5.5
--108
+-106
 Dec 11 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/indiana-pacers-@-washington-wizards-36402267)
 Odds/lines subject to change
 The [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/indiana-pacers/odds) are coming off a 28-point victory over Miami in which they put up 138 points, and another favorable offensive matchup awaits them Thursday. The [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/odds) have surrendered 116.9 points per 100 possessions this season while producing just 110.6 points per 100 possessions offensively. Indiana holds a 4.9-point advantage in net rating, and its up-tempo approach (100.9 pace) could help it exploit Washington's defensive deficiencies. With [Tyrese Haliburton](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-haliburton-2876) ramping up, the Pacers are starting to look like the Pacers of two seasons ago. I like them to cover in DC.
@@ -183,8 +183,8 @@ The [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/indiana-pacers/odd
 Pelicans at Nets — 7:30 pm ET
 Total Points
 Over
-O 229.5
--106
+O 228.5
+-115
 Dec 11 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-brooklyn-nets-36402265)
 Odds/lines subject to change
 Defense could be optional when the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds) visit the [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/odds) on Thursday. Both teams rank in the bottom five in defensive efficiency, with Brooklyn allowing 118.5 points per 100 possessions and New Orleans surrendering 117.6. The Pelicans also play at a relatively brisk pace of 100.9 possessions per 48 minutes, and the over has hit in 14 of Brooklyn's 22 games this campaign. With both offenses getting a significant matchup upgrade, this game has the ingredients for a shootout.
@@ -192,7 +192,7 @@ Defense could be optional when the [New Orleans Pelicans](https://sportsbook.fan
 Thunder at Suns — 9:00 pm ET
 Moneyline
 Oklahoma City Thunder
--168
+-164
 Dec 11 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/oklahoma-city-thunder-@-phoenix-suns-36402271)
 Odds/lines subject to change
 Despite winning just three of their last 10 games, the [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/odds) have an opportunity to get back on track against the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/odds). Oklahoma City owns a positive net rating (+1.7) while Phoenix has been outscored by 1.8 points per 100 possessions. These two teams have posted nearly identical offensive ratings, but the Thunder have been 3.4 points per 100 possessions better defensively. That defensive advantage makes Oklahoma City an intriguing moneyline option against a Suns team they’ve beaten in 10 of their last 12 regular-season matchups.
@@ -228,32 +228,32 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
+2h
+What are today's best NBA player props? Four NBA prop bets to target on Thursday.
+[](https://www.fanduel.com/research/nba-props-today-dec-10)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
-15m
+2h
 Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
-4h
+6h
 NBA DFS picks for today's FanDuel main slate.
 [](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-7h
+9h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
-8h
-Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
-[](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
 
 
 
 ---
 ## SOURCE: https://www.fanduel.com/research/nba-predictions-odds-12-10-2026
 
-Title: NBA Predictions, Odds and Betting Lines - December 10 | FanDuel Research
+Title: NBA Predictions, Odds and Betting Lines - December 10
 
 URL Source: https://www.fanduel.com/research/nba-predictions-odds-12-10-2026
 
@@ -577,7 +577,7 @@ START YOUR OWN WINNING STREAK
 
 ![Image 51: SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
 
-[](https://www.fanduel.com/research/[slug])
+[See Promos](https://sportsbook.fanduel.com/promotions)
 
 ![Image 52: Chevrons Texture](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe0b0a425fa82026919c0e289dd2624c153536b20-485x66.png&w=1080&q=100)
 
@@ -777,41 +777,41 @@ I confirm I am 21+ years of age
 
 ### Recent Stories
 
+[Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
+
+1h
+
+![Image 57: Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0d14ee736e4fb1db575655edd6843904f20e8123-5516x3103.jpg%3Frect%3D323%2C0%2C4945%2C2681%26w%3D332%26h%3D180&w=330&q=100)
+
 [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
 
-15m
+1h
 
-![Image 57: NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a6c54b4db3bd6bed4d65ddfc38908f92b73ba5f-4049x2699.jpg%3Frect%3D276%2C0%2C3480%2C1887%26w%3D332%26h%3D180&w=330&q=100)
+![Image 58: NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a6c54b4db3bd6bed4d65ddfc38908f92b73ba5f-4049x2699.jpg%3Frect%3D276%2C0%2C3480%2C1887%26w%3D332%26h%3D180&w=330&q=100)
 
 [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 
-4h
+5h
 
-![Image 58: NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe2a1dd263138db26dc61092f5f2db40f2240d107-6413x4276.jpg%3Frect%3D209%2C0%2C4224%2C2290%26w%3D332%26h%3D180&w=330&q=100)
+![Image 59: NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe2a1dd263138db26dc61092f5f2db40f2240d107-6413x4276.jpg%3Frect%3D209%2C0%2C4224%2C2290%26w%3D332%26h%3D180&w=330&q=100)
 
 [College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/college-basketball-picks-predictions-today-thursday-dec-10)
 
-6h
+7h
 
-![Image 59: College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5b6889b7ad5f987effe45d4e23d6639fea810b6d-7355x4137.jpg%3Frect%3D472%2C0%2C6314%2C3423%26w%3D332%26h%3D180&w=330&q=100)
+![Image 60: College Basketball Picks and Predictions Today: 3 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5b6889b7ad5f987effe45d4e23d6639fea810b6d-7355x4137.jpg%3Frect%3D472%2C0%2C6314%2C3423%26w%3D332%26h%3D180&w=330&q=100)
 
 [NHL Picks Today: 3 NHL Predictions, Props and Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nhl-picks-today-predictions-props-thursday-dec-10)
 
-6h
+7h
 
-![Image 60: NHL Picks Today: 3 NHL Predictions, Props and Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fa366cda4ed038d847e1aa57a43e338d63f5f1729-4828x2716.jpg%3Frect%3D440%2C0%2C3949%2C2141%26w%3D332%26h%3D180&w=330&q=100)
+![Image 61: NHL Picks Today: 3 NHL Predictions, Props and Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fa366cda4ed038d847e1aa57a43e338d63f5f1729-4828x2716.jpg%3Frect%3D440%2C0%2C3949%2C2141%26w%3D332%26h%3D180&w=330&q=100)
 
 [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
 
-7h
+8h
 
-![Image 61: NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Feff0bd1651768e619539f4c227602b5609cfcf87-4158x2772.jpg%3Frect%3D407%2C0%2C3575%2C1938%26w%3D332%26h%3D180&w=330&q=100)
-
-[NFL Games This Sunday: Predictions, Odds, Picks, Best Bets for Week 14](https://www.fanduel.com/research/nfl-games-sunday-week-14-odds-predictions-picks-tv-info-2026)
-
-7h
-
-![Image 62: NFL Games This Sunday: Predictions, Odds, Picks, Best Bets for Week 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F3965aabda41af25e4993c0f2118ebc793107a204-4000x2666.jpg%3Frect%3D0%2C249%2C4000%2C2169%26w%3D332%26h%3D180&w=330&q=100)
+![Image 62: NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Feff0bd1651768e619539f4c227602b5609cfcf87-4158x2772.jpg%3Frect%3D407%2C0%2C3575%2C1938%26w%3D332%26h%3D180&w=330&q=100)
 
 Show more news
 
@@ -819,21 +819,59 @@ Show more news
 
 [View All](https://sportsbook.fanduel.com/promotions)
 
-![Image 63: Amazon Prime Video x FanDuel Account Linking ](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F11%2F25%2F2026-11-25_16-30-51_600x300.jpg&w=1920&q=100)
+![Image 63: Faceoff First Game Bonus Promotion](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F2%2F2026-12-02_21-20-52_600x300.jpg&w=1920&q=100)
 
-[More Info](https://il.sportsbook.fanduel.com/promotions?promoCode=APVFDALSTAT1127)[Link Now](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
+[More Info](https://oh.sportsbook.fanduel.com/promotions?promoCode=FONCPAGG10120726)[Play Now](https://sportsbook.fanduel.com/faceoff)
 
-![Image 64: Real Community Picks](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F10%2F30%2F2026-10-30_19-13-12_600x300.jpg&w=1920&q=100)
+![Image 64: New User Fight Night Bet & Get](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F7%2F2026-12-07_15-14-42_600x300.jpg&w=1920&q=100)
 
-[More Info](https://ky.sportsbook.fanduel.com/promotions?promoCode=REALCMPKST1210)[Bet the Picks Now](https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.632637128&selectionId[0]=40296685&marketId[1]=42.631350646&selectionId[1]=237476&marketId[2]=42.631350652&selectionId[2]=237478&marketId[3]=42.632635578&selectionId[3]=12257187)
+[More Info](https://ny.sportsbook.fanduel.com/promotions?promoCode=ACQBOXB1G100ST)[Join Now](https://account.sportsbook.fanduel.com/join)
 
-![Image 65: Track Your Bets on Prime Video](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F10%2F23%2F2026-10-23_19-47-59_600x300.jpg&w=1920&q=100)
+![Image 65: Amazon Prime Video x FanDuel Account Linking ](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F11%2F25%2F2026-11-25_16-30-51_600x300.jpg&w=1920&q=100)
 
-[More Info](https://nj.sportsbook.fanduel.com/promotions?promoCode=NBAPRIMEST26)[Learn More](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
+[More Info](https://nj.sportsbook.fanduel.com/promotions?promoCode=APVFDALSTAT1127)[Link Now](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
 
-![Image 66: Refer-A-Friend Get Bonus Bets](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F9%2F29%2F2026-09-29_18-54-00_600x300.jpg&w=1920&q=100)
+![Image 66: NBA Parlay/SGP Profit Boost](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F4%2F2026-12-04_14-46-16_600x300.jpg&w=1920&q=100)
 
-[More Info](https://az.sportsbook.fanduel.com/promotions?promoCode=RAF121126STAT)[Invite friends](https://sportsbook.fanduel.com/refer)
+[More Info](https://co.sportsbook.fanduel.com/promotions?promoCode=LONBAPARPBT1210)[Log In](https://sportsbook.fanduel.com/login)
+
+## More Articles You May Like
+
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
+
+1h
+
+What are today's best NBA player props? Four NBA prop bets to target on Thursday.
+
+[![Image 67: Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0d14ee736e4fb1db575655edd6843904f20e8123-5516x3103.jpg%3Frect%3D86%2C0%2C5418%2C2681%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/nba-props-today-dec-10)
+
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
+
+1h
+
+Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
+
+[![Image 68: NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a6c54b4db3bd6bed4d65ddfc38908f92b73ba5f-4049x2699.jpg%3Frect%3D109%2C0%2C3814%2C1887%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
+
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
+
+5h
+
+NBA DFS picks for today's FanDuel main slate.
+
+[![Image 69: NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe2a1dd263138db26dc61092f5f2db40f2240d107-6413x4276.jpg%3Frect%3D7%2C0%2C4628%2C2290%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
+
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
+
+8h
+
+NBA player prop bets to target today. What are the best NBA props for Thursday?
+
+[![Image 70: NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Feff0bd1651768e619539f4c227602b5609cfcf87-4158x2772.jpg%3Frect%3D236%2C0%2C3917%2C1938%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
 
 *   ### ABOUT
 
@@ -969,33 +1007,33 @@ Show more news
 
 © Betfair Interactive US LLC, 2026
 
-Gambling Problem? Call![Image 67: One Eight Hundred G A M B L E R](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/06b870aaf8c5e6b4ea9b3db90527d34e9144ad34-87x10.png?fit=max&w=600&h=600)or![Image 68: One Eight Hundred My Reset](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/c09e98cd9ff32c26d08d935739e6339aef50a4a9-87x8.png). Call![Image 69: Eight Eight Eight Seven Eight Nine Seven Seven Seven Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/a60b10d5292d0694bca33412097898ceb46beaa2-81x10.png?fit=max&w=600&h=600)or visit[ccpg.org/chat](https://ccpg.org/chat)(CT). Hope is here.[GamblingHelpLineMA.org](https://gamblinghelplinema.org/)or call![Image 70: Eight Hundred Three Two Seven Five Zero Five Zero](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/b339733068af2b92ac9fc0a7fc726d0e207b686f-83x12.png?fit=max&w=600&h=600)for 24/7 support (MA). Visit[www.mdgamblinghelp.org](https://www.mdgamblinghelp.org/)(MD). Call![Image 71: Eight Seven Seven Eight H O P E N Y](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/f4f96326463e6e46e182b387887c45136c88111b-89x10.png?fit=max&w=1200&h=1200)or text HOPENY (467369) (NY). 21+ (18+ D.C., WY) and present in select states (for KS, in affiliation with Kansas Star Casino). Call![Image 72: One Eight Seven Seven Seven Seven Zero Seven Eight Six Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/3569e988fe6c9c6016f2025af80305ad425a0afd-81x8.png)(LA).
+Gambling Problem? Call![Image 71: One Eight Hundred G A M B L E R](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/06b870aaf8c5e6b4ea9b3db90527d34e9144ad34-87x10.png?fit=max&w=600&h=600)or![Image 72: One Eight Hundred My Reset](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/c09e98cd9ff32c26d08d935739e6339aef50a4a9-87x8.png). Call![Image 73: Eight Eight Eight Seven Eight Nine Seven Seven Seven Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/a60b10d5292d0694bca33412097898ceb46beaa2-81x10.png?fit=max&w=600&h=600)or visit[ccpg.org/chat](https://ccpg.org/chat)(CT). Hope is here.[GamblingHelpLineMA.org](https://gamblinghelplinema.org/)or call![Image 74: Eight Hundred Three Two Seven Five Zero Five Zero](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/b339733068af2b92ac9fc0a7fc726d0e207b686f-83x12.png?fit=max&w=600&h=600)for 24/7 support (MA). Visit[www.mdgamblinghelp.org](https://www.mdgamblinghelp.org/)(MD). Call![Image 75: Eight Seven Seven Eight H O P E N Y](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/f4f96326463e6e46e182b387887c45136c88111b-89x10.png?fit=max&w=1200&h=1200)or text HOPENY (467369) (NY). 21+ (18+ D.C., WY) and present in select states (for KS, in affiliation with Kansas Star Casino). Call![Image 76: One Eight Seven Seven Seven Seven Zero Seven Eight Six Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/3569e988fe6c9c6016f2025af80305ad425a0afd-81x8.png)(LA).
 
 Persons under 21 are not permitted to engage in sports wagering. For customer support please[contact us](https://sportsbook.fanduel.com/support).
 
-[![Image 73: ROGA](https://cdn.sanity.io/images/pbwem9y5/ch_production/83fa764e05224a943f9e798ecc699768c087927e-200x200.webp)](https://www.responsibleonlinegaming.org/certification/)
+[![Image 77: ROGA](https://cdn.sanity.io/images/pbwem9y5/ch_production/83fa764e05224a943f9e798ecc699768c087927e-200x200.webp)](https://www.responsibleonlinegaming.org/certification/)
 
-![Image 74: 21+](https://cdn.sanity.io/images/pbwem9y5/ch_production/2c809da4a713e60852d48e93967fbe9ffebafa23-48x48.svg)
+![Image 78: 21+](https://cdn.sanity.io/images/pbwem9y5/ch_production/2c809da4a713e60852d48e93967fbe9ffebafa23-48x48.svg)
 
-![Image 75: ACH](https://cdn.sanity.io/images/pbwem9y5/ch_production/90f92c6e9715404acd947b770e6c685300a89246-80x48.svg)
+![Image 79: ACH](https://cdn.sanity.io/images/pbwem9y5/ch_production/90f92c6e9715404acd947b770e6c685300a89246-80x48.svg)
 
-![Image 76: ADG](https://cdn.sanity.io/images/pbwem9y5/ch_production/b371429b167187b22deaa5f6d92a13e588369645-352x46.svg)
+![Image 80: ADG](https://cdn.sanity.io/images/pbwem9y5/ch_production/b371429b167187b22deaa5f6d92a13e588369645-352x46.svg)
 
-![Image 77: GameOn](https://cdn.sanity.io/images/pbwem9y5/ch_production/4af5da9d6f3dc7ed2f2b3983f543fe8d773cba3a-162x40.svg)
+![Image 81: GameOn](https://cdn.sanity.io/images/pbwem9y5/ch_production/4af5da9d6f3dc7ed2f2b3983f543fe8d773cba3a-162x40.svg)
 
-![Image 78: Mastercard](https://cdn.sanity.io/images/pbwem9y5/ch_production/27c49e62deda03c3231c39df036d26f24b454279-80x48.svg)
+![Image 82: Mastercard](https://cdn.sanity.io/images/pbwem9y5/ch_production/27c49e62deda03c3231c39df036d26f24b454279-80x48.svg)
 
-![Image 79: pay-near-me](https://cdn.sanity.io/images/pbwem9y5/ch_production/4b31d5b5788fa070dc45f41aa722da1065c36728-84x46.svg)
+![Image 83: pay-near-me](https://cdn.sanity.io/images/pbwem9y5/ch_production/4b31d5b5788fa070dc45f41aa722da1065c36728-84x46.svg)
 
-![Image 80: Responsible_Gaming](https://cdn.sanity.io/images/pbwem9y5/ch_production/1f916614c98ab832b1843a0853bace4a1403c0cd-46x46.svg)
+![Image 84: Responsible_Gaming](https://cdn.sanity.io/images/pbwem9y5/ch_production/1f916614c98ab832b1843a0853bace4a1403c0cd-46x46.svg)
 
-![Image 81: Paypal](https://cdn.sanity.io/images/pbwem9y5/ch_production/d365026dc4b3329b90ae14b43a97661f3d8fb6b7-80x48.svg)
+![Image 85: Paypal](https://cdn.sanity.io/images/pbwem9y5/ch_production/d365026dc4b3329b90ae14b43a97661f3d8fb6b7-80x48.svg)
 
-![Image 82: sightline](https://cdn.sanity.io/images/pbwem9y5/ch_production/3733c1f0bf99e25c1978e8149c5c992d8eb358c0-156x46.svg)
+![Image 86: sightline](https://cdn.sanity.io/images/pbwem9y5/ch_production/3733c1f0bf99e25c1978e8149c5c992d8eb358c0-156x46.svg)
 
-![Image 83: Venmo](https://cdn.sanity.io/images/pbwem9y5/ch_production/8d0691e76cac389a74ecc8fd9a455428ff91e07c-80x48.svg)
+![Image 87: Venmo](https://cdn.sanity.io/images/pbwem9y5/ch_production/8d0691e76cac389a74ecc8fd9a455428ff91e07c-80x48.svg)
 
-![Image 84: Visa](https://cdn.sanity.io/images/pbwem9y5/ch_production/83e726365ab2a5dd51ef826824feeec24081abd7-74x44.svg)
+![Image 88: Visa](https://cdn.sanity.io/images/pbwem9y5/ch_production/83e726365ab2a5dd51ef826824feeec24081abd7-74x44.svg)
 
 [Back to top](https://www.fanduel.com/research/nba-predictions-odds-12-10-2026#)
 
@@ -1067,25 +1105,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
+2h
+What are today's best NBA player props? Four NBA prop bets to target on Thursday.
+[](https://www.fanduel.com/research/nba-props-today-dec-10)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
-15m
+2h
 Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
-4h
+6h
 NBA DFS picks for today's FanDuel main slate.
 [](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-7h
+9h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
-8h
-Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
-[](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
 
 
 
@@ -1155,25 +1193,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
+2h
+What are today's best NBA player props? Four NBA prop bets to target on Thursday.
+[](https://www.fanduel.com/research/nba-props-today-dec-10)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
-15m
+2h
 Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
-4h
+6h
 NBA DFS picks for today's FanDuel main slate.
 [](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-7h
+9h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
-8h
-Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
-[](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
 
 
 
@@ -1243,25 +1281,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
+2h
+What are today's best NBA player props? Four NBA prop bets to target on Thursday.
+[](https://www.fanduel.com/research/nba-props-today-dec-10)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
-15m
+2h
 Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
-4h
+6h
 NBA DFS picks for today's FanDuel main slate.
 [](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-7h
+9h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
-8h
-Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
-[](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
 
 
 
@@ -1279,7 +1317,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-7h
+9h
 Link
 ![NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Feff0bd1651768e619539f4c227602b5609cfcf87-4158x2772.jpg%3Frect%3D236%2C0%2C3917%2C1938%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -1299,7 +1337,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 Cavaliers at Heat — 7:30 p.m. ET
 3+ Threes
 [James Harden](https://sportsbook.fanduel.com/teams/nba/roster/james-harden-78)
--104
+-102
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-miami-heat-36402266)
 Odds/lines subject to change
@@ -1309,7 +1347,7 @@ Trail Blazers at Mavericks — 8 p.m. ET
 Cooper Flagg - Rebounds
 Cooper Flagg Over
 O 6.5
--122
+-115
 Dec 11 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/portland-trail-blazers-@-dallas-mavericks-36415303)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) is averaging 7.3 rebounds over his last 10 games and has grabbed at least seven boards in six of those outings. The [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/odds)’ forward owns a 10.4% total rebound rate and a 16.9% defensive rebound rate this season while playing 34.3 minutes per game. His ability to contribute on both ends of the glass gives him multiple paths to clearing this line against the [Portland Trail Blazers](https://sportsbook.fanduel.com/teams/nba/portland-trail-blazers/odds). With Dallas favored by only 1.5 points, a full workload would put Flagg in a good position to reach seven rebounds.
@@ -1326,7 +1364,7 @@ Although [Devin Booker](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/ro
 Jazz at Lakers — 10 p.m. ET
 2+ Threes
 [Quentin Grimes](https://sportsbook.fanduel.com/teams/nba/roster/quentin-grimes-2984)
--162
+-148
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-los-angeles-lakers-36402272)
 Odds/lines subject to change
@@ -1372,22 +1410,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-3m
+2h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
-16m
+2h
 Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
-4h
+6h
 NBA DFS picks for today's FanDuel main slate.
 [](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-7h
+9h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
 
@@ -1407,7 +1445,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-8h
+10h
 Link
 ![NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fa09be2ab7fd37cca7596dabd8b9f8a507cc43026-5728x3819.jpg%3Frect%3D0%2C147%2C5728%2C2834%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -1439,7 +1477,7 @@ Pacers at Wizards — 7:00 pm ET
 Spread
 Indiana Pacers
 -5.5
--108
+-106
 Dec 11 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/indiana-pacers-@-washington-wizards-36402267)
 Odds/lines subject to change
 The [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/indiana-pacers/odds) are coming off a 28-point victory over Miami in which they put up 138 points, and another favorable offensive matchup awaits them Thursday. The [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/odds) have surrendered 116.9 points per 100 possessions this season while producing just 110.6 points per 100 possessions offensively. Indiana holds a 4.9-point advantage in net rating, and its up-tempo approach (100.9 pace) could help it exploit Washington's defensive deficiencies. With [Tyrese Haliburton](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-haliburton-2876) ramping up, the Pacers are starting to look like the Pacers of two seasons ago. I like them to cover in DC.
@@ -1447,8 +1485,8 @@ The [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/indiana-pacers/odd
 Pelicans at Nets — 7:30 pm ET
 Total Points
 Over
-O 229.5
--106
+O 228.5
+-115
 Dec 11 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-brooklyn-nets-36402265)
 Odds/lines subject to change
 Defense could be optional when the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds) visit the [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/odds) on Thursday. Both teams rank in the bottom five in defensive efficiency, with Brooklyn allowing 118.5 points per 100 possessions and New Orleans surrendering 117.6. The Pelicans also play at a relatively brisk pace of 100.9 possessions per 48 minutes, and the over has hit in 14 of Brooklyn's 22 games this campaign. With both offenses getting a significant matchup upgrade, this game has the ingredients for a shootout.
@@ -1456,7 +1494,7 @@ Defense could be optional when the [New Orleans Pelicans](https://sportsbook.fan
 Thunder at Suns — 9:00 pm ET
 Moneyline
 Oklahoma City Thunder
--168
+-164
 Dec 11 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/oklahoma-city-thunder-@-phoenix-suns-36402271)
 Odds/lines subject to change
 Despite winning just three of their last 10 games, the [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/odds) have an opportunity to get back on track against the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/odds). Oklahoma City owns a positive net rating (+1.7) while Phoenix has been outscored by 1.8 points per 100 possessions. These two teams have posted nearly identical offensive ratings, but the Thunder have been 3.4 points per 100 possessions better defensively. That defensive advantage makes Oklahoma City an intriguing moneyline option against a Suns team they’ve beaten in 10 of their last 12 regular-season matchups.
@@ -1493,22 +1531,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 Player Prop Bets for Tonight (Dec. 10)](https://www.fanduel.com/research/nba-props-today-dec-10)
-3m
+2h
 What are today's best NBA player props? Four NBA prop bets to target on Thursday.
 [](https://www.fanduel.com/research/nba-props-today-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
-16m
+2h
 Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
-4h
+6h
 NBA DFS picks for today's FanDuel main slate.
 [](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-7h
+9h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
 
