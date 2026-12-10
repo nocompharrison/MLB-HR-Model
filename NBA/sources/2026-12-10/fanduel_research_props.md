@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10 | fetched: 2026-12-10 11:05 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10 | fetched: 2026-12-10 16:09 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+7h
 Link
 ![NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Feff0bd1651768e619539f4c227602b5609cfcf87-4158x2772.jpg%3Frect%3D236%2C0%2C3917%2C1938%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -31,7 +31,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 Cavaliers at Heat — 7:30 p.m. ET
 3+ Threes
 [James Harden](https://sportsbook.fanduel.com/teams/nba/roster/james-harden-78)
--102
+-104
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-miami-heat-36402266)
 Odds/lines subject to change
@@ -41,7 +41,7 @@ Trail Blazers at Mavericks — 8 p.m. ET
 Cooper Flagg - Rebounds
 Cooper Flagg Over
 O 6.5
--118
+-125
 Dec 11 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/portland-trail-blazers-@-dallas-mavericks-36415303)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) is averaging 7.3 rebounds over his last 10 games and has grabbed at least seven boards in six of those outings. The [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/odds)’ forward owns a 10.4% total rebound rate and a 16.9% defensive rebound rate this season while playing 34.3 minutes per game. His ability to contribute on both ends of the glass gives him multiple paths to clearing this line against the [Portland Trail Blazers](https://sportsbook.fanduel.com/teams/nba/portland-trail-blazers/odds). With Dallas favored by only 1.5 points, a full workload would put Flagg in a good position to reach seven rebounds.
@@ -58,7 +58,7 @@ Although [Devin Booker](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/ro
 Jazz at Lakers — 10 p.m. ET
 2+ Threes
 [Quentin Grimes](https://sportsbook.fanduel.com/teams/nba/roster/quentin-grimes-2984)
--162
+-158
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-los-angeles-lakers-36402272)
 Odds/lines subject to change
@@ -103,23 +103,23 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Tonight: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
+7m
+Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-tonight-thursday-dec-10)
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA DFS Picks Today: Best FanDuel Plays for Thursday, Dec. 10](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
+4h
+NBA DFS picks for today's FanDuel main slate.
+[](https://www.fanduel.com/research/nba-dfs-picks-today-fanduel-thursday-dec-10)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
-2h
+7h
 NBA player prop bets to target today. What are the best NBA props for Thursday?
 [](https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-10)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: 5 Best Bets for Thursday, Dec. 10](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
-3h
+8h
 Get today's best NBA picks and predictions for Thursday, December 10, including spread bets, totals and expert analysis for tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-thursday-dec-10)
-[NBA](https://www.fanduel.com/research/nba)
-## [Kings vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 10](https://www.fanduel.com/research/kings-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-10-2026)
-12h
-Find Kings vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 10 NBA matchup.
-[](https://www.fanduel.com/research/kings-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-10-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Lakers vs. Jazz Prediction, Odds, Picks, Best Bets for Dec. 10](https://www.fanduel.com/research/lakers-vs-jazz-prediction-nba-odds-spread-best-bets-for-12-10-2026)
-12h
-Find Lakers vs. Jazz predictions, betting odds, moneyline, spread, over/under and more for the Dec. 10 NBA matchup.
-[](https://www.fanduel.com/research/lakers-vs-jazz-prediction-nba-odds-spread-best-bets-for-12-10-2026)
 
