@@ -1,23 +1,23 @@
-# NBABets transcripts | 2026-12-10 | updated 2026-12-10 18:53 ET
+# NBABets transcripts | 2026-12-11 | updated 2026-12-11 11:11 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-12-10:
-
+# 1 files in NBABets/transcripts/2026-12-11:
+NBABets/transcripts/2026-12-11/DYYF0Sidhio_ChrisBets_Dec_11th_NBA_Cup_Championship_Betting_Angles_ChrisBeCappinn_Show.txt
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-DEFER   JayMoney 2SaIhuI3IAI Late Night Members NBA Talk With Jay  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
 UPCOMING JayMoney Fg8kxS7JnuM Sunday NBA Talk With Jay Money Members Show  (not aired yet - scheduled for 12/13/26 1:00PM)
 UPCOMING JayMoney SOrb0DC93Hk Saturday NBA Talk With Jay Money Members Show  (not aired yet - scheduled for 12/12/26 1:00PM)
-NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-NOCAPS  NBAGamblingPod 9gUs6ocxY_g NBA Cup Title Game Picks - 12/11/26 | NBA Bets, Player Props  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBABets/transcripts/2026-12-11/DYYF0Sidhio_ChrisBets_Dec_11th_NBA_Cup_Championship_Betting_Angles_ChrisBeCappinn_Show.txt  (1,715 words)
+NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork 5dQin-wGFRI NBA Cup Championship Picks, Player Props & Best Bets for Fri  (not aired yet - scheduled for 12/10/26 11:00PM)
+UPCOMING ActionNetwork mz8VNWlC3rg Top NBA Picks, Player Props & Best Bets for Saturday 12/12!   (not aired yet - scheduled for 12/11/26 11:00PM)
+NOCAPS  ActionNetwork 5dQin-wGFRI NBA Cup Championship Picks, Player Props & Best Bets for Fri  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine 0eYVwCHRilc NBA Cup Picks + NFL Picks + Army-Navy Picks | Early Edge  (not aired yet - scheduled for 12/11/26 10:00AM)
+NOCAPS  SportsLine 0eYVwCHRilc NBA Cup Picks + NFL Picks + Army-Navy Picks | Early Edge  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
-NOTE    deferred videos are picked up automatically on the next scheduled run
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
