@@ -1,15 +1,15 @@
-<!-- source: https://www.actionnetwork.com/nba/spurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11 | fetched: 2026-12-11 16:04 ET -->
+<!-- source: https://www.actionnetwork.com/nba/spurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11 | fetched: 2026-12-11 18:04 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
-# Spurs vs Celtics Player Prop Bets for NBA Cup Championship on Friday, December 11
+# NBA Cup Championship Player Prop Picks for Spurs vs Celtics
 ![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 [Action Network Staff](https://www.actionnetwork.com/article/author/action-network)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 11, 2026, 11:42 AM EST
+Dec 11, 2026, 04:57 PM EST
 Updated:
-Dec 11, 2026, 11:42 AM EST
+Dec 11, 2026, 04:57 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Jayson Tatum, Julian Champagnie
 The NBA Cup Championship will take center stage tonight, and the prop market is full of value waiting to be exploited.
@@ -25,7 +25,7 @@ _If you want more Action Network content, be sure to[add us as a preferred sourc
 | 8 p.m.  | [![San Antonio Spurs Logo](https://static.sprtactn.co/teamlogos/nba/100/sas.png)Devin Vassell](https://www.actionnetwork.com/nba/spurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11#4)  |  
 | _Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our[NBA Odds page](https://www.actionnetwork.com/nba/odds), which automatically surfaces the best lines for every game._ |  
 * * *
-## Spurs vs. Celtics
+## Spurs vs Celtics Player Prop Pick
 [![San Antonio Spurs Logo](https://static.sprtactn.co/teamlogos/nba/100/sas.png)](https://www.actionnetwork.com/nba/odds/san-antonio-spurs)
 Friday, Dec. 11
 8 p.m. ET
@@ -47,7 +47,7 @@ On top of that, we’ve already seen Mitch Johnson do some absurd things with We
 With extended minutes on deck in a high-stakes environment, 30+ points is a very reasonable target.
 #### **Pick:[Victor Wembanyama Over 29.5 Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3312669539&context=playbook-slack-quickslip&sport=basketball) (-110) **
 * * *
-## Spurs vs. Celtics
+## Spurs vs Celtics Player Prop Prediction
 [![San Antonio Spurs Logo](https://static.sprtactn.co/teamlogos/nba/100/sas.png)](https://www.actionnetwork.com/nba/odds/san-antonio-spurs)
 Friday, Dec. 11
 8 p.m. ET
@@ -80,7 +80,10 @@ Today
 /
 8:00 PM on Amazon Prime Video
 •
-29.0k bets
+41.1k bets
+J.Champagnie o13.5 Pts+Rebs
+-120 (1u)
+Copy Bet
 V.Wembanyama o29.5 Pts
 -110 (1u)
 ![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
@@ -90,7 +93,7 @@ Copy Bet
 +867
 Copy Bet
 See All
-## Spurs vs. Celtics
+## Spurs vs Celtics Player Prop Bet
 [![San Antonio Spurs Logo](https://static.sprtactn.co/teamlogos/nba/100/sas.png)](https://www.actionnetwork.com/nba/odds/san-antonio-spurs)
 Friday, Dec. 11
 8 p.m. ET
@@ -110,7 +113,7 @@ Champagnie is flexible enough and big enough that San Antonio can really utilize
 While I love the scoring angle on its own—and I don't mind looking at his threes if you want to attack it that way—adding the rebounds into the equation gives us a much safer floor and another clear path to cashing in a game where he should be on the floor for a big chunk of the night.
 #### **Pick:[Julian Champagnie Over 14.5 Points & Rebounds](https://playbookbot.com/books/bet365/passthrough?deeplinkId%5B0%5D=ML3313714124&context=playbook-slack-quickslip&sport=basketball) (-112) **
 * * *
-## Spurs vs. Celtics
+## Spurs vs Celtics Player Prop Pick
 [![San Antonio Spurs Logo](https://static.sprtactn.co/teamlogos/nba/100/sas.png)](https://www.actionnetwork.com/nba/odds/san-antonio-spurs)
 Friday, Dec. 11
 8 p.m. ET
@@ -128,7 +131,7 @@ But as a result, we should see the Spurs shoot more than their 38.2 threes per 1
 Enter Vassell, who has made over 1.5 threes in 12 of 23 games this season, and in eight of his last 11 — and that includes a 2-of-5 display against the Celtics just two weeks ago.
 #### **Pick:[Devin Vassell Over 1.5 Three-Pointers Made](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3312667278&context=playbook-slack-quickslip&sport=basketball) (-140) **
 * * *
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11)[](https://twitter.com/intent/tweet?text=Spurs%20vs%20Celtics%20Player%20Prop%20Bets%20for%20NBA%20Cup%20Championship%20on%20Friday%2C%20December%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11)[](https://twitter.com/intent/tweet?text=NBA%20Cup%20Championship%20Player%20Prop%20Picks%20for%20Spurs%20vs%20Celtics&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11)
 ![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 About the Author
 Action Network is a team of seasoned sports betting experts specializing in a broad range of sports, from the NFL and NBA to less mainstream options like cricket and darts. Their staff includes well-known analysts like Sean Koerner and Stuckey, recognized for their accurate predictions and deep sports knowledge. The team is dedicated to delivering expert analysis and daily best bets, ensuring bettors are well-informed across all major sports.
@@ -138,42 +141,42 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 NBA Cup Championship Player Prop Bets
 Right Arrow
-Spurs vs. Celtics
+Spurs vs Celtics Player Prop Pick
 Right Arrow
 Victor Wembanyama Over 29.5 Points (-110)
 Right Arrow
-Spurs vs. Celtics
+Spurs vs Celtics Player Prop Prediction
 Right Arrow
 Jayson Tatum Over 7.5 Rebounds (+100)
 Right Arrow
-Spurs vs. Celtics
+Spurs vs Celtics Player Prop Bet
 Right Arrow
 Julian Champagnie Over 14.5 Points & Rebounds (-112)
 Right Arrow
-Spurs vs. Celtics
+Spurs vs Celtics Player Prop Pick
 Right Arrow
 Devin Vassell Over 1.5 Three-Pointers Made (-140)
 ### Top Stories
-[![Spurs vs Celtics Predictions, Odds, Picks, Best Bets for NBA Cup Championship](https://images.actionnetwork.com/blog/2026/12/SpursCelticsNBACup1210.jpg)](https://www.actionnetwork.com/nba/spurs-vs-celtics-prediction-pick-nba-cup-championship-odds-for-friday-december-11)
+[![Spurs vs Celtics Prediction, Odds, NBA Cup Championship Picks](https://images.actionnetwork.com/blog/2026/12/SpursCelticsNBACup1210.jpg)](https://www.actionnetwork.com/nba/spurs-vs-celtics-prediction-pick-nba-cup-championship-odds-for-friday-december-11)
 NBA
-[Spurs vs Celtics Predictions, Odds, Picks, Best Bets for NBA Cup Championship](https://www.actionnetwork.com/nba/spurs-vs-celtics-prediction-pick-nba-cup-championship-odds-for-friday-december-11)
+[Spurs vs Celtics Prediction, Odds, NBA Cup Championship Picks](https://www.actionnetwork.com/nba/spurs-vs-celtics-prediction-pick-nba-cup-championship-odds-for-friday-december-11)
 Matt Moore
-1 hour ago
-[![Spurs vs Celtics Parlay: +2200 SGP for NBA Cup Championship](https://images.actionnetwork.com/blog/2026/12/Spurs-Celtics-12112026.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-for-spurs-vs-celtics-2200-on-friday-december-11)
+26 mins ago
+[![NBA Cup Championship Parlay: +2200 SGP for Celtics vs Spurs Tonight](https://images.actionnetwork.com/blog/2026/12/Spurs-Celtics-12112026.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-for-spurs-vs-celtics-2200-on-friday-december-11)
 NBA
-[Spurs vs Celtics Parlay: +2200 SGP for NBA Cup Championship](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-for-spurs-vs-celtics-2200-on-friday-december-11)
+[NBA Cup Championship Parlay: +2200 SGP for Celtics vs Spurs Tonight](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-for-spurs-vs-celtics-2200-on-friday-december-11)
 Alex Hinton
-6 hours ago
+10 mins ago
 [![NBA Cup Championship Prop Ladders for Jayson Tatum \(+391\), Victor Wembanyama \(+423\)](https://images.actionnetwork.com/blog/2026/12/Spurs-Celtics-NBA-Cup-Prop-Ladder.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-wemby-423-jayson-tatum-391-on-friday-dec-11)
 NBA
 [NBA Cup Championship Prop Ladders for Jayson Tatum (+391), Victor Wembanyama (+423)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-wemby-423-jayson-tatum-391-on-friday-dec-11)
 Ameer Tyree
-3 hours ago
+5 hours ago
 [ PRO ![Spurs vs Celtics Projections: NBA Cup Final Props for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/dylan-harper-stephon-castle-12-11-26.jpg) ](https://www.actionnetwork.com/nba/spurs-vs-celtics-projections-nba-cup-final-props-for-friday-december-11)
 NBA
 [Spurs vs Celtics Projections: NBA Cup Final Props for Friday, December 11](https://www.actionnetwork.com/nba/spurs-vs-celtics-projections-nba-cup-final-props-for-friday-december-11)
 Charles White
-3 hours ago
+5 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -186,5 +189,5 @@ Matt Moore
 Dec 9, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=19e6008e-70e2-4427-aa56-4e05f68aaec1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=17c1cb11-e628-47ee-8a00-68e61028fc77&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=197&tw_session_id=1797022954925-663586718&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=19e6008e-70e2-4427-aa56-4e05f68aaec1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=17c1cb11-e628-47ee-8a00-68e61028fc77&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=197&tw_session_id=1797022954925-663586718&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=84a9927a-2e98-4c75-a9b9-6099a30d2393&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=17c1cb11-e628-47ee-8a00-68e61028fc77&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11&tw_engaged_ms=7377&tw_iframe_status=0&tw_pid_src=2&tw_session_count=197&tw_session_id=1797022954925-663586718&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=84a9927a-2e98-4c75-a9b9-6099a30d2393&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=17c1cb11-e628-47ee-8a00-68e61028fc77&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11&tw_engaged_ms=7377&tw_iframe_status=0&tw_pid_src=2&tw_session_count=197&tw_session_id=1797022954925-663586718&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fe61eb4e-2972-4baa-9373-68cda1a7028f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8180e24c-2542-445a-b8da-c51f601d894a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=199&tw_session_id=1797030161076-972831491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fe61eb4e-2972-4baa-9373-68cda1a7028f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8180e24c-2542-445a-b8da-c51f601d894a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=199&tw_session_id=1797030161076-972831491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=249c4009-948f-4218-a9e8-b6688086d3a7&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8180e24c-2542-445a-b8da-c51f601d894a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11&tw_engaged_ms=7417&tw_iframe_status=0&tw_pid_src=2&tw_session_count=199&tw_session_id=1797030161076-972831491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=249c4009-948f-4218-a9e8-b6688086d3a7&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8180e24c-2542-445a-b8da-c51f601d894a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fspurs-vs-celtics-player-prop-bets-for-nba-cup-championship-on-friday-december-11&tw_engaged_ms=7417&tw_iframe_status=0&tw_pid_src=2&tw_session_count=199&tw_session_id=1797030161076-972831491&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

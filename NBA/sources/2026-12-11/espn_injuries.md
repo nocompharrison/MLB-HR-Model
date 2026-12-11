@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-11 16:04 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-11 18:04 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -16,7 +16,7 @@ Skip to main content Skip to navigation
 *   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sa.png&w=32&h=32&scale=crop&cquality=40&location=origin)SA  20-5  
 *   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS  16-8  
 
-7:00 PM
+8:00 PM
 
 Prime Video
 
@@ -59,10 +59,10 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Mouhamed Gueye](https://www.espn.com/nba/player/_/id/4712863/mouhamed-gueye) | F | Jan 7 | Out | Dec 11: Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports. |
 | [Luguentz Dort](https://www.espn.com/nba/player/_/id/4397020/luguentz-dort) | G | Dec 17 | Out | Dec 7: Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days. |
 | [Asa Newell](https://www.espn.com/nba/player/_/id/4873201/asa-newell) | F | Mar 17 | Out | Nov 17: Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports. |
 | [CJ McCollum](https://www.espn.com/nba/player/_/id/2490149/cj-mccollum) | G | Dec 19 | Out | Nov 17: McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network. |
-| [Mouhamed Gueye](https://www.espn.com/nba/player/_/id/4712863/mouhamed-gueye) | F | Dec 19 | Out | Nov 12: Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports. |
 | [Henri Veesaar](https://www.espn.com/nba/player/_/id/5105571/henri-veesaar) | C | Jul 1 | Out | Sep 21: Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday. |
 
 ![Image 8: Brooklyn Nets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/bkn.png&h=40&w=40)Brooklyn Nets
@@ -89,8 +89,8 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Meleek Thomas](https://www.espn.com/nba/player/_/id/5041951/meleek-thomas) | G | Dec 12 | Day-To-Day | Dec 10: Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports. |
-| [Craig Porter Jr.](https://www.espn.com/nba/player/_/id/4701233/craig-porter-jr) | G | Dec 12 | Day-To-Day | Dec 10: Porter has been ruled out for Thursday's game in Miami due to an illness. |
+| [Craig Porter Jr.](https://www.espn.com/nba/player/_/id/4701233/craig-porter-jr) | G | Dec 12 | Day-To-Day | Dec 11: Porter (illness) is questionable for Saturday's game against the Warriors. |
+| [Meleek Thomas](https://www.espn.com/nba/player/_/id/5041951/meleek-thomas) | G | Dec 12 | Day-To-Day | Dec 11: Thomas (illness) is questionable for Saturday's game against the Warriors. |
 | [Norchad Omier](https://www.espn.com/nba/player/_/id/4702134/norchad-omier) | C | Jan 13 | Out | Dec 1: Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports. |
 | [Nae'Qwan Tomlin](https://www.espn.com/nba/player/_/id/5106268/naeqwan-tomlin) | F | Dec 15 | Out | Nov 30: Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury. |
 
@@ -112,10 +112,10 @@ Prime Video
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Jalen Duren](https://www.espn.com/nba/player/_/id/4433621/jalen-duren) | C | Dec 13 | Out | Dec 11: Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports. |
 | [Paul Reed](https://www.espn.com/nba/player/_/id/4278562/paul-reed) | F | Dec 13 | Day-To-Day | Dec 10: Reed (ankle) has been ruled out for Thursday's game against the 76ers. |
 | [Javonte Green](https://www.espn.com/nba/player/_/id/2596112/javonte-green) | G | Dec 13 | Day-To-Day | Dec 10: Green (groin) has been ruled out for Thursday's game against the 76ers. |
 | [Cade Cunningham](https://www.espn.com/nba/player/_/id/4432166/cade-cunningham) | G | Dec 27 | Out | Dec 10: Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN. |
-| [Jalen Duren](https://www.espn.com/nba/player/_/id/4433621/jalen-duren) | C | Dec 16 | Out | Dec 9: Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports. |
 | [Taurean Prince](https://www.espn.com/nba/player/_/id/2990962/taurean-prince) | F | Dec 27 | Out | Nov 24: Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports. |
 
 ![Image 15: Golden State Warriors](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/gs.png&h=40&w=40)Golden State Warriors
@@ -191,7 +191,6 @@ Prime Video
 | --- | --- | --- | --- | --- |
 | [OG Anunoby](https://www.espn.com/nba/player/_/id/3934719/og-anunoby) | F | Dec 12 | Day-To-Day | Dec 11: Anunoby (hamstring) is out for Thursday's game against Charlotte. |
 | [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 12 | Out | Dec 9: Clarkson (foot) has been ruled out for Thursday's game against Charlotte. |
-| [Dalton Knecht](https://www.espn.com/nba/player/_/id/4897943/dalton-knecht) | F | Dec 11 | Day-To-Day | Dec 7: Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes. |
 
 ![Image 24: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
 
@@ -279,15 +278,89 @@ Prime Video
 
 Data Provided by Rotowire
 
+Sponsored Headlines
+
+[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
+
+Undo
+
+[](https://watchlist.wallstaccess.com/emerging-opportunities)[We Think This Stock Could Be The Next Top Gainer Wall St Access | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://watchlist.wallstaccess.com/emerging-opportunities "We Think This Stock Could Be The Next Top Gainer")
+
+Undo
+
+[](https://freshstartinfo.org/april-15th-tax-relief-deadline)[Another IRS Penalty Month Starts On The 16th. Americans Who Owe $10,000+ Are Checking Eligibility Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Apply Now](https://freshstartinfo.org/april-15th-tax-relief-deadline "Another IRS Penalty Month Starts On The 16th. Americans Who Owe $10,000+ Are Checking Eligibility")
+
+Undo
+
+[](https://carecurrentview.com/us-adv-tn01)[Constant ear ringing tied to a common morning habit Hearing.Health | Daily | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://carecurrentview.com/us-adv-tn01 "Constant ear ringing tied to a common morning habit")
+
+Undo
+
+[](https://mecondstutiolin.com/2afe14ef-0c81-44e8-8132-67f74dbcb509)[11 Things Changing for Seniors On Social Security 2026-2027 Seniors are taking advantage of these benefits The Savings Mentor | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://mecondstutiolin.com/2afe14ef-0c81-44e8-8132-67f74dbcb509 "11 Things Changing for Seniors On Social Security 2026-2027")
+
+Undo
+
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
+
+Undo
+
+[](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0)[Don't Get a Heloc, Do This Instead Tap Into Your Equity (Won't Affect Your Mortgage Rate)Top Loans Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0 "Don't Get a Heloc, Do This Instead")
+
+Undo
+
+[](https://getresparked.com/54db68e5-2217-45bd-a8d0-b1c5f5b59ea6)[Walmart Sold Out: Get The #1 DIY Gift Before Black Friday I gave this to my best friend, and she still uses it to this day. The best Black Friday purchase ever!Resparked | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://getresparked.com/54db68e5-2217-45bd-a8d0-b1c5f5b59ea6 "Walmart Sold Out: Get The #1 DIY Gift Before Black Friday")
+
+Undo
+
+[](https://go.crediblereviews.org/cf/r/6a31fe1dd596e50012d91282)[Seniors In Heavy Credit Card Debt Should Do This (Try It Today)Struggling with high debt? - Use this tool to get real help this month Credible Reviews | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://go.crediblereviews.org/cf/r/6a31fe1dd596e50012d91282 "Seniors In Heavy Credit Card Debt Should Do This (Try It Today)")
+
+Undo
+
 ### NBA News
 
-[![Image 34: Perk: Cavs 'are not serious about winning'](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_154814106_3786167/ss_20261211_154814106_3786167.jpg) ## Perk: Cavs 'are not serious about winning' Perk: Cavs 'are not serious about winning' * 6m](https://www.espn.com/video/clip/_/id/50754528/cavs-not-serious-winning)
+[![Image 34: Perk: Cavs 'are not serious about winning'](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_154814106_3786167/ss_20261211_154814106_3786167.jpg) ## Perk: Cavs 'are not serious about winning' Perk: Cavs 'are not serious about winning' * 41m](https://www.espn.com/video/clip/_/id/50754528/cavs-not-serious-winning)
 
-[![Image 35: Shams gives an update on new $1M slam dunk contest prize](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_152721682_3786130937/ss_20261211_152721682_3786130937.jpg) ## Shams gives an update on new $1M slam dunk contest prize Shams gives an update on new $1M slam dunk contest prize * 21m](https://www.espn.com/video/clip/_/id/50754420/shams-gives-update-new-1m-slam-dunk-contest-prize)
+[![Image 35: Shams gives an update on new $1M slam dunk contest prize](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/ss_20261211_152721682_3786130937/ss_20261211_152721682_3786130937.jpg) ## Shams gives an update on new $1M slam dunk contest prize Shams gives an update on new $1M slam dunk contest prize * 1h](https://www.espn.com/video/clip/_/id/50754420/shams-gives-update-new-1m-slam-dunk-contest-prize)
 
-[![Image 36: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1211/r1758499_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA. * 32m * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
+[![Image 36: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1211/r1758499_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA. * 2h * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
 
 [All NBA News](https://www.espn.com/nba/)
+
+Sponsored Headlines
+
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)
+
+Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+[](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0)[No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC Tap Into Your Equity (Won't Affect Your Mortgage Rate)Top Loans Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://toploanstoday.com/go/6acf79a3717188b8660cd4c0 "No Monthly Payments - The New Way To Tap Home Equity - Way Easier Than HELOC")
+
+Undo
+
+[](https://l.ottoinsurance.com/n)[South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)Insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://l.ottoinsurance.com/n "South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)")
+
+Undo
 
 ![Image 37: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

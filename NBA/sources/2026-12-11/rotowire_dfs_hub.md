@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-11 15:14 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-11 18:04 ET -->
 
 # NBA DFS Picks Today
 December 11, 2026
@@ -34,7 +34,7 @@ San Antonio SpursSAN @ BOS - 8:00 PM ET
 #### Expected to play Friday
 ESPN's Shams Charania reported Friday on The Pat McAfee Show that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.
 Analysis
-After going through morning shootaround, the superstar big man is on track to suit up Friday. Wembanyama is aiming for his 11th consecutive 25-point game Friday and 10th double-double during that stretch.
+After going through morning shootaround, the superstar big man is on track to suit up Friday. Wembanyama is aiming for his 11th consecutive 25-point game Friday and his 10th double-double during that stretch.
 San Antonio SpursSAN @ BOS - 8:00 PM ET
 **[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)** _C_ P _Top_ 12:45 PM ET
 #### Goes through shootaround

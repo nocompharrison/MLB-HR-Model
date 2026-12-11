@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-11 16:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-11 18:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
+[Jaylen Brown (hamstring) remains out Saturday ](https://www.fantasypros.com/nba/news/625912/jaylen-brown-hamstring-remains-out-saturday.php)  
+
+Fri, Dec 11th 5:15pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jaylen Brown (hamstring) has been ruled out for Saturday’s matchup between the Philadelphia 76ers and Orlando Magic according to Kyle Neubeck. (Source: [Kyle Neubeck on Twitter](https://x.com/kyleneubeck/status/2131509488083738876?a=nzoiKAFgyzl4FwAj6rw&s=46))
+**_Fantasy Impact:_** Brown will miss a seventh straight contest while counting to ramp up activity for head coach Nick Nurse, with Dominick Barlow to likely see increased minutes against the Magic Saturday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Meleek Thomas](https://images.fantasypros.com/images/players/nba/6619/headshot/100x100.png)](https://www.fantasypros.com/nba/players/meleek-thomas.php)
+G - CLE
+[» Rankings](https://www.fantasypros.com/nba/players/meleek-thomas.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/meleek-thomas.php)  
+[» More News](https://www.fantasypros.com/nba/news/meleek-thomas.php)
+[Meleek Thomas (illness) listed questionable Saturday ](https://www.fantasypros.com/nba/news/625885/meleek-thomas-illness-listed-questionable-saturday.php)  
+
+Fri, Dec 11th 3:59pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Meleek Thomas is listed as questionable for Saturday's game against the Warriors. 
+**_Fantasy Impact:_** Thomas did not play in Thursday’s game due to an illness. He'll need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Craig Porter Jr.](https://images.fantasypros.com/images/players/nba/6027/headshot/100x100.png)](https://www.fantasypros.com/nba/players/craig-porter-jr.php)
+G - CLE
+[» Rankings](https://www.fantasypros.com/nba/players/craig-porter-jr.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/craig-porter-jr.php)  
+[» More News](https://www.fantasypros.com/nba/news/craig-porter-jr.php)
+[Craig Porter Jr. (illness) listed questionable Saturday ](https://www.fantasypros.com/nba/news/625883/craig-porter-jr-illness-listed-questionable-saturday.php)  
+
+Fri, Dec 11th 3:58pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Craig Porter Jr. is listed as questionable for Saturday's game against the Warriors. 
+**_Fantasy Impact:_** Porter did not play in Thursday’s game due to an illness. He'll need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Charles Bassey](https://images.fantasypros.com/images/players/nba/5265/headshot/100x100.png)](https://www.fantasypros.com/nba/players/charles-bassey.php)
 C - GSW
 [» Rankings](https://www.fantasypros.com/nba/players/charles-bassey.php)  
@@ -242,48 +284,6 @@ Fri, Dec 11th 1:44am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Zion Williamson scored 31 points (10-18 FG, 1-3 3PT, 10-11 FT) to go along with five rebounds, six assists, four steals and one block in the Pelicans 121-116 loss against the Nets. 
 **_Fantasy Impact:_** Williamson continued his recent hot stretch, scoring at least 29 points in three of his last four games. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Franz Wagner](https://images.fantasypros.com/images/players/nba/5340/headshot/100x100.png)](https://www.fantasypros.com/nba/players/franz-wagner.php)
-F - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/franz-wagner.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/franz-wagner.php)  
-[» More News](https://www.fantasypros.com/nba/news/franz-wagner.php)
-[Franz Wagner struggles Thursday ](https://www.fantasypros.com/nba/news/625730/franz-wagner-struggles-thursday.php)  
-
-Fri, Dec 11th 1:41am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Franz Wagner scored 21 points (8-20 FG, 0-6 3PT, 5-5 FT) to go along with five rebounds, seven assists, one steal and one block in the 106-101 loss for the Magic against the Bulls. 
-**_Fantasy Impact:_** It was a rough night for Wagner as he missed all six shots from deep while also committing seven turnovers. He was more efficient from inside the arc and also filled the stat sheet so it wasn't all bad, but it still wasn't his best performance. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kevin Porter Jr.](https://images.fantasypros.com/images/players/nba/4484/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)
-G - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kevin-porter-jr.php)  
-[» More News](https://www.fantasypros.com/nba/news/kevin-porter-jr.php)
-[Kevin Porter Jr. drops 24 points Thursday ](https://www.fantasypros.com/nba/news/625729/kevin-porter-jr-drops-24-points-thursday.php)  
-
-Fri, Dec 11th 1:39am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Kevin Porter Jr. scored 24 points (8-14 FG, 3-5 3PT, 5-6 FT) to go along with five rebounds, three assists and two steals in the 106-101 loss for the Magic against the Bulls. 
-**_Fantasy Impact:_** Porter dropped a team-high in scoring despite coming off the bench. It was an impressive performance in his third game with Orlando. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tre Jones](https://images.fantasypros.com/images/players/nba/5093/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tre-jones.php)
-G - CHI
-[» Rankings](https://www.fantasypros.com/nba/players/tre-jones.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tre-jones.php)  
-[» More News](https://www.fantasypros.com/nba/news/tre-jones.php)
-[Tre Jones chips in 17 points Thursday ](https://www.fantasypros.com/nba/news/625728/tre-jones-chips-17-points-thursday.php)  
-
-Fri, Dec 11th 1:36am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Tre Jones scored 17 points (6-10 FG, 1-3 3PT, 4-6 FT) to go along with three rebounds, one assist and one steal in the Bulls 106-101 win over the Magic. 
-**_Fantasy Impact:_** Jones was the second-leading scorer for Chicago despite playing just 20 minutes off the bench. He has scored in double figures in seven straight games. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
