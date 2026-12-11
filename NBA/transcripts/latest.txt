@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-11 | updated 2026-12-11 16:05 ET
+# NBA transcripts | 2026-12-11 | updated 2026-12-11 18:05 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 19 files in NBA/transcripts/2026-12-11:
 NBA/transcripts/2026-12-11/0eYVwCHRilc_SportsLine_NBA_Cup_Picks_NFL_Picks_Army_Navy_Picks_Early_Edge.txt
@@ -26,8 +26,7 @@ UPCOMING ActionNetwork mz8VNWlC3rg Top NBA Picks, Player Props & Best Bets for S
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-11/4nMFiEsyMFM_WagerTalk_NBA_Cup_Final_Picks_Spurs_vs_Celtics_Predictions_Best_Bets_Profit_Pick.txt  (2,667 words)
-NEW     NBA/transcripts/2026-12-11/IMYkcs1nkzg_WagerTalk_NBA_Cup_Finals_Spurs_vs_Celtics_Picks_Predictions_Marco_D_Angelo.txt  (1,235 words)
+NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
@@ -50,4 +49,3 @@ NONE    channel FantasyAlarm: nothing new in the date window (or everything alre
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
