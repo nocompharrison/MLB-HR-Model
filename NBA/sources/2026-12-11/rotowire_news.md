@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-11 18:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-11 18:48 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[LaMelo Ball](https://www.rotowire.com/basketball/player/lamelo-ball-5151)[Ruled out for Saturday](https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-ruled-out-for-saturday-543179)
+**G** Minnesota Timberwolves
+Ankle
+December 11, 2026
+Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, [Dane Moore of 'The Dane Moore NBA Podcast'](https://x.com/DaneMooreNBA/status/2131532713408475302) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
 [Jerami Grant](https://www.rotowire.com/basketball/player/jerami-grant-3588)[Cleared from injury report](https://www.rotowire.com/basketball/headlines/jerami-grant-news-cleared-from-injury-report-543177)
 **F** Memphis Grizzlies
@@ -192,13 +200,6 @@ Jones contributed 17 points (6-10 FG, 1-3 3Pt, 4-6 FT), three rebounds, one assi
 Knee
 December 11, 2026
 [ESPN's Shams Charania](https://x.com/ESPNNBA/status/2131461589190504488?s=20) reported Friday on The Pat McAfee Show that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Wendell Carter](https://www.rotowire.com/basketball/player/wendell-carter-4407)[Posts eighth double-double of season](https://www.rotowire.com/basketball/headlines/wendell-carter-news-posts-eighth-double-double-of-season-543151)
-**C** Orlando Magic
-December 11, 2026
-Carter closed Thursday's 106-101 loss to Chicago with 18 points (7-11 FG, 0-1 3Pt, 4-5 FT), 11 rebounds and one block in 31 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

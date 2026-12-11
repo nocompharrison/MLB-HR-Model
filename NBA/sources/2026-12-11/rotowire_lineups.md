@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-11 18:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-11 18:48 ET -->
 
 [ ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg) ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg)Win your week. Every start/sit, every waiver, every trade, plus NBA and NHL all winter. We make the call. Every start/sit, every waiver, every trade. We make the call. Win my league ](https://www.rotowire.com/subscribe/payment/?plan=fantasy&billing=12)
 Date
@@ -67,9 +67,9 @@ Show Display Settings Add Lineup Alerts
 
 
 **Referees:** [Zach Zarba](https://www.rotowire.com/basketball/ref.php?id=240434), [Gediminas Petraitis](https://www.rotowire.com/basketball/ref.php?id=720664), [John Butler](https://www.rotowire.com/basketball/ref.php?id=861396)
-**LINE** SAS -132 SAS -132 SAS -130 SAS -130
+**LINE** SAS -132 SAS -136 SAS -130 SAS -130
 **SPREAD** SAS -2.5 SAS -2.5 SAS -2.5 SAS -2.5
-**O/U** 214.0 Pts 213.5 Pts 213.5 Pts 213.5 Pts
+**O/U** 213.5 Pts 213.5 Pts 213.5 Pts 213.5 Pts
 [![](https://assets.rotowire.com/images/props/prizepicks.svg)](https://www.rotowire.com/picks/prizepicks/) [Make The Right Picks](https://www.rotowire.com/picks/prizepicks/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/prizepicks/)
 If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
 [ See Our Top Picks For PrizePicks ](https://www.rotowire.com/picks/prizepicks/)
