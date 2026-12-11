@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/best-spurs-vs-celtics-nba-props-picks-friday-december-11-2026/ | fetched: 2026-12-11 15:19 ET -->
+<!-- source: https://www.bettingpros.com/articles/best-spurs-vs-celtics-nba-props-picks-friday-december-11-2026/ | fetched: 2026-12-11 18:06 ET -->
 
 Title: Best Spurs vs. Celtics NBA Props & Picks (Friday)
 
@@ -650,12 +650,12 @@ Looking for the best [NBA player props & bets](https://www.bettingpros.com/nba/p
 
 ## Related articles
 
+*   [NHL Picks & Predictions: Friday (12/11)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-11/)
 *   [NBA Picks & Predictions: Spurs vs. Celtics (Friday)](https://www.bettingpros.com/articles/nba-picks-predictions-spurs-vs-celtics-friday/)
 *   [NFL Week 14 Picks, Predictions and Parlays](https://www.bettingpros.com/articles/nfl-week-14-picks-predictions-and-parlays/)
 *   [NFL Thursday Night Football Player Props & Bets: Vikings vs. Patriots](https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-vikings-vs-patriots-week-14-2026/)
 *   [NFL Thursday Night Football Betting Primer: Vikings vs Patriots](https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-vikings-vs-patriots/)
 *   [NBA Picks & Predictions: Thursday (12/10)](https://www.bettingpros.com/articles/nba-picks-predictions-thursday-12-10-2026/)
-*   [NFL Thursday Night Football Same Game Parlay: Vikings vs. Patriots](https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-vikings-vs-patriots-2026-week-14/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)[Prop Bets](https://www.bettingpros.com/articles/sports/prop-bets-nba/)
 
@@ -663,7 +663,7 @@ Looking for the best [NBA player props & bets](https://www.bettingpros.com/nba/p
 
 Current Article|2 min read
 
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_17-1-65x65.jpg/65x65.webp)Next Up: NBA Picks & Predictions: Spurs vs. Celtics (Friday)[Next Article](https://www.bettingpros.com/articles/nba-picks-predictions-spurs-vs-celtics-friday/)
+![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Logan_Stankoven_hurricanes_2-1-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Friday (12/11)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-11/)
 
 Start here!
 ## New to BettingPros?
@@ -720,41 +720,41 @@ Join
 
 ## Recent Articles
 
-[![Image 27: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_17-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-spurs-vs-celtics-friday/)
+[![Image 27: Article image](https://www.bettingpros.com/img/Logan_Stankoven_hurricanes_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-11/)
+
+[NHL Picks & Predictions: Friday (12/11)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-11/)
+
+[3 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+
+[![Image 28: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_17-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-spurs-vs-celtics-friday/)
 
 [NBA Picks & Predictions: Spurs vs. Celtics (Friday)](https://www.bettingpros.com/articles/nba-picks-predictions-spurs-vs-celtics-friday/)
 
-[8 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
+[11 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
 
-[![Image 28: Article image](https://www.bettingpros.com/img/week-14-rashee-rice-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-week-14-picks-predictions-and-parlays/)
+[![Image 29: Article image](https://www.bettingpros.com/img/week-14-rashee-rice-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-week-14-picks-predictions-and-parlays/)
 
 [NFL Week 14 Picks, Predictions and Parlays](https://www.bettingpros.com/articles/nfl-week-14-picks-predictions-and-parlays/)
 
-[21 hours ago](https://www.bettingpros.com/articles/author/mike-maher/)
+[1 day ago](https://www.bettingpros.com/articles/author/mike-maher/)
 
-[![Image 29: Article image](https://www.bettingpros.com/img/tommy_devito_patriots_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-vikings-vs-patriots-week-14-2026/)
+[![Image 30: Article image](https://www.bettingpros.com/img/tommy_devito_patriots_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-vikings-vs-patriots-week-14-2026/)
 
 [NFL Thursday Night Football Player Props & Bets: Vikings vs. Patriots](https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-vikings-vs-patriots-week-14-2026/)
 
 [1 day ago](https://www.bettingpros.com/articles/author/steve-krebs/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/Kirk_Cousins_Vikings_1470x650-2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-vikings-vs-patriots/)
+[![Image 31: Article image](https://www.bettingpros.com/img/Kirk_Cousins_Vikings_1470x650-2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-vikings-vs-patriots/)
 
 [NFL Thursday Night Football Betting Primer: Vikings vs Patriots](https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-vikings-vs-patriots/)
 
 [1 day ago](https://www.bettingpros.com/articles/author/andrew-erickson/)
 
-[![Image 31: Article image](https://www.bettingpros.com/img/scottie_barnes_raptors_7-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-thursday-12-10-2026/)
+[![Image 32: Article image](https://www.bettingpros.com/img/scottie_barnes_raptors_7-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-thursday-12-10-2026/)
 
 [NBA Picks & Predictions: Thursday (12/10)](https://www.bettingpros.com/articles/nba-picks-predictions-thursday-12-10-2026/)
 
 [1 day ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/jordan_mason_vikings_5-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-vikings-vs-patriots-2026-week-14/)
-
-[NFL Thursday Night Football Same Game Parlay: Vikings vs. Patriots](https://www.bettingpros.com/articles/nfl-thursday-night-football-same-game-parlay-vikings-vs-patriots-2026-week-14/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/richard-janvrin/)
 
 * * *
 
@@ -764,7 +764,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 How to Predict Line Movements](https://www.bettingpros.com/articles/how-to-predict-line-movements-in-sports-betting/)
+*   [Betting 101 Teasers Strategy Guide](https://www.bettingpros.com/articles/teasers-strategy-guide-for-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -884,4 +884,6 @@ Confirm My Choices
 Allow All
 
 [![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
+
+![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797030415-40YYALRE-0Y4L&halo_id=060ixfkju6a659a969f9c66666666666666uooywi0e0y6e606o6i000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797030415-40YYALRE-0Y4L)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797030415-40YYALRE-0Y4L&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797030415-40YYALRE-0Y4L%26auid%3DAU1D-0100-001797030415-40YYALRE-0Y4L&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797030415-40YYALRE-0Y4L&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797030415-40YYALRE-0Y4L&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797030415-40YYALRE-0Y4L&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797030415-40YYALRE-0Y4L&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797030415-40YYALRE-0Y4L%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzAzMDQxNS00MFlZQUxSRS0wWTRM&id=AU1D-0100-001797030415-40YYALRE-0Y4L&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797030415-40YYALRE-0Y4L)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797030415-40YYALRE-0Y4L&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797030415-40YYALRE-0Y4L%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
