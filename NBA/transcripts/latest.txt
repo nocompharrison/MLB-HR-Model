@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-11 | updated 2026-12-11 18:05 ET
+# NBA transcripts | 2026-12-11 | updated 2026-12-11 18:34 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 19 files in NBA/transcripts/2026-12-11:
 NBA/transcripts/2026-12-11/0eYVwCHRilc_SportsLine_NBA_Cup_Picks_NFL_Picks_Army_Navy_Picks_Early_Edge.txt
