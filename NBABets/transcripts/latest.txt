@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-11 | updated 2026-12-11 18:07 ET
+# NBABets transcripts | 2026-12-11 | updated 2026-12-11 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2026-12-11:
 NBABets/transcripts/2026-12-11/DYYF0Sidhio_ChrisBets_Dec_11th_NBA_Cup_Championship_Betting_Angles_ChrisBeCappinn_Show.txt
