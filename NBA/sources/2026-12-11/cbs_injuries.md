@@ -1,8 +1,10 @@
-<!-- source: https://www.cbssports.com/nba/injuries/ | fetched: 2026-12-11 15:14 ET -->
+<!-- source: https://www.cbssports.com/nba/injuries/ | fetched: 2026-12-11 16:04 ET -->
 
 Title: NBA Injury Report and Status 2026-27
 
 URL Source: https://www.cbssports.com/nba/injuries/
+
+Published Time: Mon, 30 Nov 2026 16:17:34 GMT
 
 Markdown Content:
 site: media | arena: nba | pageType: injuries | section: | slug: | sport: basketball | route: player_injuries_by_team | 6-keys: media/spln/nba/reg/free/injury 

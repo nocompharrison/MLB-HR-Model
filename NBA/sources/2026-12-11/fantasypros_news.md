@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-11 15:14 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-11 16:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Charles Bassey](https://images.fantasypros.com/images/players/nba/5265/headshot/100x100.png)](https://www.fantasypros.com/nba/players/charles-bassey.php)
+C - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/charles-bassey.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/charles-bassey.php)  
+[» More News](https://www.fantasypros.com/nba/news/charles-bassey.php)
+[Charles Bassey (quad) listed questionable Saturday ](https://www.fantasypros.com/nba/news/625880/charles-bassey-quad-listed-questionable-saturday.php)  
+
+Fri, Dec 11th 3:54pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Charles Bassey is listed as questionable for Saturday’s game against the Cavaliers.
+**_Fantasy Impact:_** Bassey is on the injury report with a quad issue. His status will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Draymond Green](https://images.fantasypros.com/images/players/nba/2768/headshot/100x100.png)](https://www.fantasypros.com/nba/players/draymond-green.php)
+F - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/draymond-green.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/draymond-green.php)  
+[» More News](https://www.fantasypros.com/nba/news/draymond-green.php)
+[Draymond Green (neck) listed questionable Saturday ](https://www.fantasypros.com/nba/news/625879/draymond-green-neck-listed-questionable-saturday.php)  
+
+Fri, Dec 11th 3:53pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Draymond Green is listed as questionable for Saturday’s game against the Cavaliers.
+**_Fantasy Impact:_** Green is on the injury report with a neck issue. His status will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![De'Anthony Melton](https://images.fantasypros.com/images/players/nba/3496/headshot/100x100.png)](https://www.fantasypros.com/nba/players/deanthony-melton.php)
+G - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/deanthony-melton.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/deanthony-melton.php)  
+[» More News](https://www.fantasypros.com/nba/news/deanthony-melton.php)
+[De'Anthony Melton (back) listed questionable Saturday ](https://www.fantasypros.com/nba/news/625877/deanthony-melton-back-listed-questionable-saturday.php)  
+
+Fri, Dec 11th 3:52pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+De'Anthony Melton is listed as questionable for Saturday’s game against the Cavaliers.
+**_Fantasy Impact:_** Melton will look to return after sitting out Thursday’s game against the Nuggets. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Victor Wembanyama](https://images.fantasypros.com/images/players/nba/5971/headshot/100x100.png)](https://www.fantasypros.com/nba/players/victor-wembanyama.php)
 C - SAS
 [» Rankings](https://www.fantasypros.com/nba/players/victor-wembanyama.php)  
@@ -242,48 +284,6 @@ Fri, Dec 11th 1:36am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Tre Jones scored 17 points (6-10 FG, 1-3 3PT, 4-6 FT) to go along with three rebounds, one assist and one steal in the Bulls 106-101 win over the Magic. 
 **_Fantasy Impact:_** Jones was the second-leading scorer for Chicago despite playing just 20 minutes off the bench. He has scored in double figures in seven straight games. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Josh Giddey](https://images.fantasypros.com/images/players/nba/5360/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-giddey.php)
-G - CHI
-[» Rankings](https://www.fantasypros.com/nba/players/josh-giddey.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/josh-giddey.php)  
-[» More News](https://www.fantasypros.com/nba/news/josh-giddey.php)
-[Josh Giddey scores 18 points Thursday ](https://www.fantasypros.com/nba/news/625727/josh-giddey-scores-18-points-thursday.php)  
-
-Fri, Dec 11th 1:34am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Josh Giddey scored 18 points (7-16 FG, 3-7 3PT, 1-1 FT) to go along with eight rebounds, four assists and one steal in the Bulls 106-101 win over the Magic. 
-**_Fantasy Impact:_** Giddey led the way in scoring for Chicago in the win. He has remained up and down as a scorer so far this year. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Coby White](https://images.fantasypros.com/images/players/nba/4472/headshot/100x100.png)](https://www.fantasypros.com/nba/players/coby-white.php)
-G - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/coby-white.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/coby-white.php)  
-[» More News](https://www.fantasypros.com/nba/news/coby-white.php)
-[Coby White knocks down four shots from deep Friday ](https://www.fantasypros.com/nba/news/625726/coby-white-knocks-down-four-shots-from-deep-friday.php)  
-
-Fri, Dec 11th 1:32am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Coby White scored 21 points (6-14 FG, 4-8 3PT, 5-5 FT) to go along with five rebounds, nine assists and one steal in the Hornets 114-103 loss against the Knicks. 
-**_Fantasy Impact:_** White finished just one assist shy of a double-double. He has also scored at least 20 points in five straight games now. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Brandon Miller](https://images.fantasypros.com/images/players/nba/5982/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-miller.php)
-F - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/brandon-miller.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/brandon-miller.php)  
-[» More News](https://www.fantasypros.com/nba/news/brandon-miller.php)
-[Brandon Miller scores 11 points Thursday ](https://www.fantasypros.com/nba/news/625725/brandon-miller-scores-11-points-thursday.php)  
-
-Fri, Dec 11th 1:30am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Brandon Miller scored 11 points (4-13 FG, 3-7 3PT, 0-2 FT) to go along with five rebounds, three assists and one block in the Hornets 114-103 loss against the Knicks. 
-**_Fantasy Impact:_** Miller has continued to struggle overall from the field so far this season. He has been able to contribute in other areas, but Charlotte will hope he can pick it up as a scorer. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

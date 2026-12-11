@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-11 15:14 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-11 16:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,22 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Cleared for on-court activity](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-cleared-for-on-court-activity-543166)
+**C** Detroit Pistons
+Ankle
+December 11, 2026
+Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, [Hunter Patterson of The Athletic](https://x.com/HunterPatterson/status/2131482469136523773) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[Mouhamed Gueye](https://www.rotowire.com/basketball/player/mouhamed-gueye-5968)[To miss at least three more weeks](https://www.rotowire.com/basketball/headlines/mouhamed-gueye-injury-to-miss-at-least-three-more-weeks-543165)
+**F** Atlanta Hawks
+Foot
+December 11, 2026
+Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, [Kevin Chouinard of the Hawks' official site](https://x.com/KLChouinard/status/2131479693924712720) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
 [Craig Porter](https://www.rotowire.com/basketball/player/craig-porter-6062)[Questionable with illness](https://www.rotowire.com/basketball/headlines/craig-porter-injury-questionable-with-illness-543164)
 **G** Cleveland Cavaliers
@@ -178,20 +194,6 @@ Green is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Repo
 **C** Detroit Pistons
 December 11, 2026
 Smith notched 11 points (5-6 FG, 1-3 FT), 10 rebounds and two blocks in 24 minutes during Thursday's 110-93 win over the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Ausar Thompson](https://www.rotowire.com/basketball/player/ausar-thompson-5932)[Flirts with triple-double in win](https://www.rotowire.com/basketball/headlines/ausar-thompson-news-flirts-with-triple-double-in-win-543140)
-**F** Detroit Pistons
-December 11, 2026
-Thompson chipped in 12 points (6-9 FG, 0-2 FT), 11 rebounds, seven assists, one block and one steal in 29 minutes during Thursday's 110-93 victory over Philadelphia.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)[Shooting slump continues](https://www.rotowire.com/basketball/headlines/kyrie-irving-news-shooting-slump-continues-543139)
-**G** Dallas Mavericks
-December 11, 2026
-Irving notched 18 points (6-16 FG, 0-5 3Pt, 6-7 FT), four rebounds, six assists and one block over 35 minutes during Thursday's 129-95 victory over Portland.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
