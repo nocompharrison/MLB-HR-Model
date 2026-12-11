@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-11 | updated 2026-12-11 18:36 ET
+# NBABets transcripts | 2026-12-11 | updated 2026-12-11 18:51 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2026-12-11:
 NBABets/transcripts/2026-12-11/DYYF0Sidhio_ChrisBets_Dec_11th_NBA_Cup_Championship_Betting_Angles_ChrisBeCappinn_Show.txt
@@ -6,8 +6,7 @@ NBABets/transcripts/2026-12-11/DYYF0Sidhio_ChrisBets_Dec_11th_NBA_Cup_Championsh
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney Fg8kxS7JnuM Sunday NBA Talk With Jay Money Members Show  (not aired yet - scheduled for 12/13/26 1:00PM)
-UPCOMING JayMoney SOrb0DC93Hk Saturday NBA Talk With Jay Money Members Show  (not aired yet - scheduled for 12/12/26 1:00PM)
+NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
