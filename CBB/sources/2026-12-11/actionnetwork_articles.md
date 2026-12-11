@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-11 11:18 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-11 17:03 ET -->
 
 
 ---
@@ -114,132 +114,153 @@ Grand Canyon vs. Memphis
 Right Arrow
 Wichita State vs. Kansas State
 ### Top Stories
-[![Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Denver-UTSA-NCAAB-12_11.jpg)](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
+[![Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
 NCAAB
-[Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
+[Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
 Sean Paul
-10 hours ago
-[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-NCAAB
-[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-Alex Kolodziej
-3 hours ago
+9 hours ago
 [![UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11.jpg)](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
 NCAAB
 [UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
 Carter Elliott
-4 hours ago
-[![Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-Sean Paul
-3 hours ago
+10 hours ago
 [![Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/JaydenReid-12112026.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
 NCAAB
 [Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
 Ryan Minion
-3 hours ago
+9 hours ago
 [![Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
 NCAAB
 [Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
 Carter Elliott
-2 hours ago
+8 hours ago
+[![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+NCAAB
+[McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+Tanner McGrath
+Dec 7, 2026 EST
+[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+NCAAB
+[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+Alex Kolodziej
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2a8e6a24-6068-4938-ad45-24fa1dcf9b8c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=41ffa594-8239-47aa-99c6-d801a1c4b214&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2a8e6a24-6068-4938-ad45-24fa1dcf9b8c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=41ffa594-8239-47aa-99c6-d801a1c4b214&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ba48db0b-ba2f-4c5d-a3c8-223c223564d4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=41ffa594-8239-47aa-99c6-d801a1c4b214&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-friday-december-11&tw_engaged_ms=7664&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ba48db0b-ba2f-4c5d-a3c8-223c223564d4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=41ffa594-8239-47aa-99c6-d801a1c4b214&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-friday-december-11&tw_engaged_ms=7664&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6801649d-12e4-4f51-aab7-be8484619b5f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96ee5133-5ee1-4d4e-82a0-6d283f5b25ac&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6801649d-12e4-4f51-aab7-be8484619b5f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96ee5133-5ee1-4d4e-82a0-6d283f5b25ac&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9ccf641c-efda-432e-a32b-880f6d5ae5c1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96ee5133-5ee1-4d4e-82a0-6d283f5b25ac&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-friday-december-11&tw_engaged_ms=7572&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9ccf641c-efda-432e-a32b-880f6d5ae5c1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96ee5133-5ee1-4d4e-82a0-6d283f5b25ac&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-friday-december-11&tw_engaged_ms=7572&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
 ---
-## SOURCE: https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11
+## SOURCE: https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11
+# Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 11, 2026, 10:07 AM EST
+Dec 11, 2026, 01:12 PM EST
 Updated:
-Dec 11, 2026, 10:07 AM EST
+Dec 11, 2026, 01:12 PM EST
 Credit:
-Kirby Lee-USA TODAY Sports. Pictured: UTSA mascot.
+Randy Sartin-Imagn Images. Pictured: Tyler Lundblade and Terrence Hill Jr.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Denver Pioneers take on the UTSA Roadrunners in San Antonio, Texas. Tip-off is set for 12 p.m. ET on ESPN+.
-UTSA is favored by -2.5 points on the spread with a moneyline of -134. The total is set at 145.5 points.
-Here’s my **Denver vs. UTSA prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 11, 2026.
+The Tennessee Volunteers take on the Purdue Boilermakers in West Lafayette, IN. Tip-off is set for 8 p.m. ET on FOX.
+Tennessee is favored by 2.5 points on the spread with a moneyline of -160. The total is set at 136.5 points.
+Here’s my **Tennessee vs. Purdue prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 11, 2026.
 * * *
-## Denver vs UTSA Prediction
-**Pick:[ UTSA -2.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318849969&context=playbook-slack-quickslip&sport=basketball)**
-My**Denver vs UTSA best bet** is on the Roadrunners to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+## Tennessee vs Purdue Prediction
+**Pick:[Tennessee -1.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318646577&context=playbook-slack-quickslip&sport=basketball) (Play to -3)**
+My**Tennessee vs Purdue best bet** is on the Volunteers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Denver vs UTSA Odds, Spread, Total
-[![Denver Logo](https://static.sprtactn.co/teamlogos/ncaab/100/den.png)](https://www.actionnetwork.com/ncaab/odds/denver-pioneers)
+## Tennessee vs Purdue Odds, Spread, Total
+[![Tennessee Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers)
 Friday, Dec 11
-12 p.m. ET
-ESPN+
-[![UTSA Logo](https://static.sprtactn.co/teamlogos/ncaab/100/utsa.png)](https://www.actionnetwork.com/ncaab/odds/utsa-roadrunners)  
-| Denver Odds |  
+8 p.m. ET
+FOX
+[![Purdue Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers)  
+| Tennessee Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +2.5 -115  |  145.5 -108o / -111u  | +111  |  
-| UTSA Odds |  
+|  -2.5 -115  |  136.5 -107o / -113u  | -160  |  
+| Purdue Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -2.5 -105  |  145.5 -108o / -111u  | -134  |  
+|  +2.5 -105  |  136.5 -107o / -113u  | +132  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Denver vs UTSA spread:** Denver +2.5 (-115), UTSA -2.5 (-105)
-  * **Denver vs UTSA over/under:** 145.5 (-108o / -111u)
-  * **Denver vs UTSA moneyline:** Denver +111, UTSA -134
+  * **Tennessee vs Purdue spread:** Tennessee -2.5 (-115), Purdue +2.5 (-105)
+  * **Tennessee vs Purdue over/under:** 136.5 (-107o / -113u)
+  * **Tennessee vs Purdue moneyline:** Tennessee -160, Purdue +132
 
 
 * * *
-## Denver vs UTSA Betting Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/utsa.png)
-### UTSA Basketball
-For a third straight season, [UTSA](https://www.actionnetwork.com/ncaab/odds/utsa-roadrunners) looks like the bottom feeder of the American Conference. The Roadrunners have dropped four straight games, each of them by 10+ points.
-So far, the Roadrunners rank 260th in offensive efficiency, which puts their struggles on that end of the floor in a kind light. They're one of the worst 3-point shooting teams in the country, connecting on just 27%. Plus, they get to the foul line just 24% of the time.
-UTSA doesn't have a dominant interior attack, either. The Roadrunners don't have a true post-scoring threat, but its guards live in the paint, which leads to UTSA shooting 52% on 2-pointers.
-Nobody in UTSA's rotation is taller than 6-foot-8, including four starters standing at 6-foot-6 or shorter. Freshman Jayson Peterson is the lone 6-foot-8 player, and 6-foot-6 JJ Kelly plays the four.
-The Roadrunners' path to success is making things ugly. They don't win many games unless they force turnovers, which they do at a 21% clip. Their lack of length won't matter as much if they can push the tempo and use the turnover rate to their advantage.
-KJ Tenner is UTSA's best player. He leads the team with 12.8 points and 5.4 assists per game while shooting 36% from deep.
-I expect some shooting improvement from UTSA. Players like Isaiah Watts and Isaiah Coleman transferred down a level and previously showed better shooting. We'll see if they can find their prior form.
+## Tennessee vs Purdue Betting Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)
+### Tennessee Basketball
+[Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers) had a brutal finish in its last game against NC State, as the Vols surrendered 44 second-half points and fouled a bunch of shooters late. They'll win a bounce-back game after losing two of their last five.
+Despite the shaky finish against NC State, Tennessee still ranks 19th in defensive efficiency. No team defends the rim better than the Vols, holding teams to 35% shooting on 2-pointers.
+The big man duo of Miles Rubin and DeWayne Brown III has been pivotal for the Vols. Rubin registered seven blocks in the NC State game and averages three per game. Meanwhile, Brown is averaging a double-double.
+Jalen Haralson also seems to be coming on for the Vols. When he's at the three, the Vols' defense is terrifying. They have a 6-foot-7 defensive ace at the three next to two elite defensive bigs. Plus, Haralson scored 15+ points in two of his last three games.
+I want to buy into Tennessee's offense. It has the guard talent to be one of the best offensive teams that Rick Barnes has coached in years, but he's still trying to iron out the minutes.
+Each one of Terrence Hill Jr., Dai Dai Ames and Juke Harris can carry Tennessee's offense on any given night. Hill leads the team with 14 points per game, but Ames averages 11 points on 57% shooting.
 ![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
 [Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
-Last 30d: 25-27-1 (-3.9u)
+Last 30d: 25-28-1 (-4.9u)
 Follow
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/den.png)
-### Denver Basketball
-[Denver](https://www.actionnetwork.com/ncaab/odds/denver-pioneers) already has two games under its belt this week, beating Kansas City and losing to [Sam Houston State](https://www.actionnetwork.com/ncaab/odds/sam-houston-state-bearkats). The Pioneers will look to finish the lengthy week off with a winning record.
-Offensively, Denver has struggled for most of the season, ranking 259th in offensive efficiency. Shooting from deep is one of the Pioneers' main struggles, as they drill just 31% from downtown this season.
-Despite the struggles, Denver has an absolute scoring dynamo in guard Carson Johnson. He leads the Pioneers with 17.9 points per game and is coming off two 20+ point outings.
-The issue is the offense can get bogged down when Johnson isn't scoring. He's getting shots up no matter what, as he should, but he's one of two players on the roster who average two assists per game.
-He's a "point guard," but he's really just a scoring guard that has to play the point because Denver doesn't have another option at that position.
-Coach Tim Bergstraser can rely on only two scorers besides Johnson: shooting guard Kam Martin and forward Shaun Wysocki. Martin scored 25 points against Kansas City, but he struggled against Sam Houston. He's usually Denver's X-factor, since he can ease Johnson's load.
-Denver's defense is its strength, ranking 175th in efficiency on that end. Denver is a terrific defensive rebounding team, giving up second-chance points just 27% of the time. That helps offset the interior defense woes, as teams shoot 54% on 2-pointers against Denver.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/den.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/utsa.png)
-## Denver vs. UTSA Expert College Basketball Picks, Best Bet
-UTSA's offensive strength is letting its guards get into the paint and make plays.
-Tenner, in particular, is a matchup nightmare for Johnson. While Johnson is a terrific offensive weapon, he grades out as a -0.56 DBPR, per EvanMiya, which shadows his defensive shortcomings.
-Tenner should be able to score on him with ease and frustrate him on offense with on-ball pressure.
-Plus, bigger teams can be an issue for a smaller UTSA team. While Denver is technically bigger, its tallest starter is 6-foot-9, so the Pioneers aren't trotting out any 7-footers to establish the paint.
-**Pick:[ UTSA -2.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318849969&context=playbook-slack-quickslip&sport=basketball)**
+![TENN](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)
+![PUR](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
+Tennessee @ Purdue Picks
+Today
+/
+8:00 PM on FOX
+•
+13.9k bets
+TENN -2.5
+-110 (1u)
+Copy Bet
+![DEN](https://static.sprtactn.co/teamlogos/ncaab/100/den.png)
+![UTSA](https://static.sprtactn.co/teamlogos/ncaab/100/utsa.png)
+Denver @ UTSA Picks
+Today
+/
+12:00 PM on ESPN+
+•
+7.4k bets
+UTSA -1.5
+-105 (1u)
+Copy Bet
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
+### Purdue Basketball
+To call this a brutal season for [Purdue](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers) is putting it lightly. The Boilermakers lost four straight games before beating [Wisconsin](https://www.actionnetwork.com/ncaab/odds/wisconsin-badgers).
+Purdue was banking on development from some returning guards, and it just hasn't happened. Antione West Jr. has assumed the role as Purdue's top guard, and he's averaging 11 points per game on just 41% shooting.
+C.J. Cox has somehow regressed a lot, shooting just 17% from deep, but he's also playing more than ever.
+The one guard Painter might have something in is Luke Ertel. The smooth southpaw dropped 24 points in the Wisconsin game. If anyone can save this offense, it's him.
+Daniel Jacobsen leads Purdue in scoring with 13.5 points per game. The 7-foot-4 center has struggled of late, scoring fewer than 10 points in four of his last five games.
+Two things really stand out about the Boilermakers: a lack of physicality and overall toughness. They struggle to pressure ball-handlers and force turnovers just 13% of the time.
+Plus, the Boilermakers get to the foul line just 26% of the time.
+Their path to success is shooting well from deep, and they don't do that, either.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
+## Tennessee vs. Purdue Expert College Basketball Picks, Best Bet
+I know it's a home game, but I have zero faith Purdue will beat Tennessee.
+The Boilermakers already dropped a home game to Iowa, and Tennessee should hand them another.
+The Vols' physical play should leave Purdue searching for answers in shambles.
+**Pick:[Tennessee -1.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318646577&context=playbook-slack-quickslip&sport=basketball) (Play to -3)**
 * * *
-### How To Watch Denver vs UTSA
+### How To Watch Tennessee vs Purdue
 Location:
-UTSA Convocation Center in San Antonio, TX
+Mackey Arena in West Lafayette, IN
 Date:
 Fri, Dec 11
 Tipoff Time:
-12:00 PM EST
+8:00 PM EST
 TV/Streaming:
-ESPN+
-Denver vs UTSA is scheduled for 12:00 PM EST live from UTSA Convocation Center on Friday. The game will be broadcast on ESPN+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdenver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)[](https://twitter.com/intent/tweet?text=Denver%20vs%20UTSA%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Friday%2C%20Dec.%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdenver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdenver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
+FOX
+Tennessee vs Purdue is scheduled for 8:00 PM EST live from Mackey Arena on Friday. The game will be broadcast on FOX.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)[](https://twitter.com/intent/tweet?text=Tennessee%20vs%20Purdue%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -247,53 +268,503 @@ Sean is a contributor for the Action Network college basketball and baseball ver
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Denver vs UTSA Prediction
+Tennessee vs Purdue Prediction
 Right Arrow
-Denver vs UTSA Odds, Spread, Total
+Tennessee vs Purdue Odds, Spread, Total
 Right Arrow
-Denver vs UTSA Betting Preview
+Tennessee vs Purdue Betting Preview
 Right Arrow
-UTSA Basketball
+Tennessee Basketball
 Right Arrow
-Denver Basketball
+Purdue Basketball
 Right Arrow
-Denver vs. UTSA Expert College Basketball Picks, Best Bet
+Tennessee vs. Purdue Expert College Basketball Picks, Best Bet
 Right Arrow
-How To Watch Denver vs UTSA
+How To Watch Tennessee vs Purdue
 ### Top Stories
 [![College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/William-Berg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
 Carter Elliott
-3 hours ago
-[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-NCAAB
-[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-Alex Kolodziej
-3 hours ago
+9 hours ago
 [![UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11.jpg)](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
 NCAAB
 [UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
 Carter Elliott
-4 hours ago
-[![Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-Sean Paul
-3 hours ago
+10 hours ago
 [![Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/JaydenReid-12112026.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
 NCAAB
 [Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
 Ryan Minion
-3 hours ago
+9 hours ago
 [![Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
 NCAAB
 [Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
 Carter Elliott
-2 hours ago
+8 hours ago
+[![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+NCAAB
+[McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+Tanner McGrath
+Dec 7, 2026 EST
+[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+NCAAB
+[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+Alex Kolodziej
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f44140a1-9448-4c22-b0c5-c4878a0d484e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9100d584-aba2-4bcd-8ba6-9309f314a3c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdenver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f44140a1-9448-4c22-b0c5-c4878a0d484e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9100d584-aba2-4bcd-8ba6-9309f314a3c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdenver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cf8f5ee8-e052-47cf-b6dc-e26e4f8d33c8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9100d584-aba2-4bcd-8ba6-9309f314a3c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdenver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7663&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cf8f5ee8-e052-47cf-b6dc-e26e4f8d33c8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9100d584-aba2-4bcd-8ba6-9309f314a3c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdenver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7663&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f4595676-b29f-47d1-9d16-ce02a1e9e662&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e3a4267f-4495-4d65-a5ea-b4d421d9130d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f4595676-b29f-47d1-9d16-ce02a1e9e662&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e3a4267f-4495-4d65-a5ea-b4d421d9130d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e4e139c5-2125-45c8-8305-65c405ccd030&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e3a4267f-4495-4d65-a5ea-b4d421d9130d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7586&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e4e139c5-2125-45c8-8305-65c405ccd030&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e3a4267f-4495-4d65-a5ea-b4d421d9130d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7586&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 11, 2026, 07:06 AM EST
+Updated:
+Dec 11, 2026, 07:06 AM EST
+Credit:
+IMAGN IMAGES via Reuters Connect. Pictured: NC State Wolfpack guard Paul McNeil Jr. (2)
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The UNC Greensboro Spartans take on the NC State Wolfpack in Raleigh, NC. Tip-off is set for 7 p.m. ET on ACC Network.
+NC State is favored by 24.5 points on the [spread](https://www.actionnetwork.com/education/point-spread), and the total is set at 152.5 points.
+Here’s my **UNC Greensboro vs. NC State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 11, 2026.
+* * *
+## UNC Greensboro vs NC State Prediction
+**Pick:[NC State -24.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318885245&context=playbook-slack-quickslip&sport=basketball) (Play to -25.5)**
+My**UNC Greensboro vs NC State best bet** is on the Wolfpack to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## UNC Greensboro vs NC State Odds
+[![UNC Greensboro Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uncg.png)](https://www.actionnetwork.com/ncaab/odds/unc-greensboro-spartans)
+Friday, Dec 11
+7 p.m. ET
+ACC Network
+[![NC State Logo](https://assets.actionnetwork.com/2272_ncst.png)](https://www.actionnetwork.com/ncaab/odds/north-carolina-state-wolfpack)  
+| UNC Greensboro Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +24.5 -105  |  152.5 -108o / -112u  | OFF  |  
+| NC State Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -24.5 -115  |  152.5 -108o / -112u  | OFF  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **UNC Greensboro vs NC State spread:** UNC Greensboro +24.5 (-105), NC State -24.5 (-115)
+  * **UNC Greensboro vs NC State over/under:** 152.5 (-108o / -112u)
+
+
+* * *
+## UNC Greensboro vs NC State College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uncg.png)
+### UNC Greensboro Basketball
+The season has gotten off to a challenging start for [UNC Greensboro](https://www.actionnetwork.com/ncaab/odds/unc-greensboro-spartans), with the team sitting at 4-6 through 10 games. Half of those wins came against non-Division I competition, while the remaining two were earned against teams ranked outside the top 340 on KenPom.
+Defensive deficiencies have been a primary contributor to these struggles; the Spartans rank 333rd in overall defensive efficiency and allow nearly 77 points per contest.
+These metrics are particularly concerning given their schedule to date, which features just a single opponent ranked inside the KenPom top 100.
+Offensively, UNC Greensboro fares marginally better (229th in efficiency), though the unit has yet to make a major mark.
+Graduate guard Braxton Stacker provided a much-needed lift in his recent debut, pouring in 20 points during a loss to [Furman](https://www.actionnetwork.com/ncaab/odds/furman-paladins).
+Nevertheless, the Spartans remain heavily reliant on perimeter shooting, a strategy that has repeatedly fallen short against higher-quality opposition.
+![Carter Elliott](https://s3.amazonaws.com/tan-user-assets/profile_images/283091/1667833672810-f3a0aca05ead11ed9b2e8ff20452d41a.jpg)
+[Carter Elliott](https://www.actionnetwork.com/picks/profile/CarterElliott)
+Last 30d: 9-18-0 (-10.0u)
+Follow
+![Header First Logo](https://assets.actionnetwork.com/2272_ncst.png)
+### NC State Basketball
+Fresh off an impressive victory against a top-30 KenPom team in [Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers), NC State enters this matchup boasting a potent offense under first-year head coach Justin Gainey.
+The Wolfpack rank 11th nationally in offensive efficiency, driven by strong ball security, dominant offensive rebounding and top-25 marks in both effective field goal percentage and 3-point shooting.
+Leading the charge is Paul McNeil Jr., who makes a compelling case as the nation's best shooter, averaging nearly 19 points per game while knocking down almost 44% of his 3-pointers on more than nine attempts per contest.
+Given NC State's seamless scoring ability all season, the Wolfpack's offense should remain difficult to contain.
+While their overall defense leaves room for improvement, they excel at controlling the glass and pushing opponents away from the rim. Ranked 22nd in average 2-point field-goal distance, NC State defends the restricted area at an elite level.
+This defensive scheme presents a tough matchup for a UNC Greensboro squad that already struggles with 2-point efficiency.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uncg.png)
+![Header Second Logo](https://assets.actionnetwork.com/2272_ncst.png)
+## UNC Greensboro vs. NC State Pick, Betting Analysis
+NC State will be the Spartans' biggest test thus far on the season. The only top-100 opponent UNC Greensboro has played was [UC Santa Barbara](https://www.actionnetwork.com/ncaab/odds/uc-santa-barbara-gauchos), which ranks nearly 30 spots lower than NC State and beat the Spartans by 20.
+At home, the Wolfpack should be able to get whatever they want offensively and score 90 or more points.
+In home games against opponents that are stronger overall and better defensively than UNC Greensboro, NC State has won every matchup by an average of 21 points.
+With that home track record in mind, I like NC State to win and cover at this number.
+**Pick:[NC State -24.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318885245&context=playbook-slack-quickslip&sport=basketball) (Play to -25.5)**
+* * *
+### How To Watch UNC Greensboro vs NC State
+Location:
+Lenovo Center in Raleigh, NC
+Date:
+Fri, Dec 11
+Tipoff Time:
+7:00 PM EST
+TV/Streaming:
+ACC Network
+UNC Greensboro vs NC State is scheduled for 7:00 PM EST live from Lenovo Center on Friday. The game will be broadcast on ACC Network.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)[](https://twitter.com/intent/tweet?text=UNC%20Greensboro%20vs%20NC%20State%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Carter Elliott • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+UNC Greensboro vs NC State Prediction
+Right Arrow
+UNC Greensboro vs NC State Odds
+Right Arrow
+UNC Greensboro vs NC State College Basketball Preview
+Right Arrow
+UNC Greensboro Basketball
+Right Arrow
+NC State Basketball
+Right Arrow
+UNC Greensboro vs. NC State Pick, Betting Analysis
+Right Arrow
+How To Watch UNC Greensboro vs NC State
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/William-Berg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
+Carter Elliott
+9 hours ago
+[![Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
+Sean Paul
+9 hours ago
+[![Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/JaydenReid-12112026.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
+Ryan Minion
+9 hours ago
+[![Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
+Carter Elliott
+8 hours ago
+[![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+NCAAB
+[McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+Tanner McGrath
+Dec 7, 2026 EST
+[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+NCAAB
+[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+Alex Kolodziej
+9 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=66618f16-daa4-4066-a3a0-a24e2b03f55c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=aa3c40b8-f27e-4ade-aa06-cf1688dec11a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=66618f16-daa4-4066-a3a0-a24e2b03f55c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=aa3c40b8-f27e-4ade-aa06-cf1688dec11a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0c5add3d-f65c-4e9c-b6f2-efec4aeb51df&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=aa3c40b8-f27e-4ade-aa06-cf1688dec11a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7655&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0c5add3d-f65c-4e9c-b6f2-efec4aeb51df&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=aa3c40b8-f27e-4ade-aa06-cf1688dec11a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7655&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11
+![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
+[Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
+Contributing Writer 
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 11, 2026, 08:01 AM EST
+Updated:
+Dec 11, 2026, 08:01 AM EST
+Credit:
+Pictured: Memphis Tigers guard Jayden Reid. (Credit: Wesley Hale-Imagn Images)
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The Grand Canyon Antelopes take on the Memphis Tigers in Memphis, TN. Tip-off is set for 8 p.m. ET on ESPN+.
+Memphis is favored by 1.5 points on the spread with a moneyline of -155. The total is set at 160.5 points.
+Here’s my **Grand Canyon vs. Memphis prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 11, 2026.
+* * *
+## Grand Canyon vs Memphis Prediction
+**Pick:[ Memphis ML -155](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318850850&context=playbook-slack-quickslip&sport=basketball)**
+My**Grand Canyon vs Memphis best bet** is on the Tigers to win outright. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Grand Canyon vs Memphis Odds
+[![Grand Canyon Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)](https://www.actionnetwork.com/ncaab/odds/grand-canyon-antelopes)
+Friday, Dec 11
+8 p.m. ET
+ESPN+
+[![Memphis Logo](https://assets.actionnetwork.com/26320_memphis.png)](https://www.actionnetwork.com/ncaab/odds/memphis-tigers)  
+| Grand Canyon Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +1.5 -110  |  160.5 -112o / -108u  | +128  |  
+| Memphis Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -1.5 -110  |  160.5 -112o / -108u  | -155  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Grand Canyon vs Memphis spread:** Grand Canyon +1.5 (-110), Memphis -1.5 (-110)
+  * **Grand Canyon vs Memphis over/under:** 160.5 (-112o / -108u)
+  * **Grand Canyon vs Memphis moneyline:** Grand Canyon +128, Memphis -155
+
+
+* * *
+## Grand Canyon vs Memphis College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)
+### Grand Canyon Basketball
+[Grand Canyon](https://www.actionnetwork.com/ncaab/odds/grand-canyon-antelopes) is off to a scorching start to the season, winning nine of its first 10 games in impressive fashion with its sole loss coming against a well-rounded [Oklahoma State](https://www.actionnetwork.com/ncaab/odds/oklahoma-state-cowboys) squad.
+The Lopes reloaded aggressively in the offseason by retaining a core of established contributors while also landing a top-30 transfer portal class.
+Grand Canyon returned both guard Jaden Henley and center Efe Demirel – the two leading scorers for an offense scoring over 86 points per game.
+Following a 20-12 inaugural campaign in the Mountain West that resulted in a missed NCAA Tournament bid, head coach Bryce Drew targeted high-major pedigree and veteran experience to build a deep rotation featuring 12 new players.
+Drew prioritized veteran playmaking and perimeter grit at the guard position, landing the likes of [NC State](https://www.actionnetwork.com/ncaab/odds/north-carolina-state-wolfpack)’s Tre Holloman, St. John’s Dylan Darling, [Georgia State](https://www.actionnetwork.com/ncaab/odds/georgia-state-panthers)’s Micah Tucker and [Quinnipiac](https://www.actionnetwork.com/ncaab/odds/quinnipiac-bobcats)’s Jaden Zimmerman.
+The Lopes also acquired [USC](https://www.actionnetwork.com/ncaab/odds/usc-trojans)’s Amarion Dickerson and former [Tulsa](https://www.actionnetwork.com/ncaab/odds/tulsa-golden-hurricane) forward Tyler Behrend, among a few other contributors, to bolster their frontcourt with physical athletes.
+Drew seems to have resolved the half-court stagnation and interior depth issues that plagued the team all of last season.
+The new-look, up-tempo offense boasts elite versatility through multiple primary ball handlers and athletic rim-runners.
+The Lopes rank 37th nationally in tempo and inside the top 70 in adjusted offensive efficiency.
+Grand Canyon’s defensive structure also mirrors that of [Houston](https://www.actionnetwork.com/ncaab/odds/houston-cougars), standing inside the ball handler’s bubble to wall off dribble penetration without fouling, while also integrating switchable wings.
+The Lopes have made significant improvements defensively thus far, ranking 61st nationally in adjusted defensive rating, per Haslametrics.
+![Ryan Minion](https://s3.amazonaws.com/tan-user-assets/profile_images/284665/1771025276588-9c63cf533c824c8b9df3401b5b4eb21b.jpg)
+[Ryan Minion](https://www.actionnetwork.com/picks/profile/VegasMinion)
+Last 30d: 287-249-6 (+46.0u)
+Follow
+![BOS](https://static.sprtactn.co/teamlogos/nba/100/bos.png)
+![ATL](https://static.sprtactn.co/teamlogos/nba/100/atl.png)
+Celtics @ Hawks Picks
+Dec 8th
+/
+7:00 PM on Amazon Prime Video
+•
+38.1k bets
+K.Flemings Pts+Rebs+Ast
+-110 (1.1u)
+![bet365 IL](https://assets.actionnetwork.com/240081_Bet365ALT.png)
+Bet Now
+Copy Bet
+https://discord.gg/wA7wc4GA3
+![SAS](https://static.sprtactn.co/teamlogos/nba/100/sas.png)
+![BOS](https://static.sprtactn.co/teamlogos/nba/100/bos.png)
+Spurs @ Celtics Picks
+Today
+/
+8:00 PM on Amazon Prime Video
+•
+33.2k bets
+SAS -2.5
+-110 (1.1u)
+Copy Bet
+https://discord.gg/YxsEXYQNy
+S.Castle o29.5 Pts+Rebs+Ast
+-112 (1.12u)
+Copy Bet
+https://discord.gg/YxsEXYQNy
+See All
+![Header First Logo](https://assets.actionnetwork.com/26320_memphis.png)
+### Memphis Basketball
+It was quite the offseason for [Memphis](https://www.actionnetwork.com/ncaab/odds/memphis-tigers) head coach Penny Hardaway, overhauling both his coaching staff and roster following an abysmal 13-19 campaign.
+After returning just two players from last season, he rebuilt his squad with a mix of 10 portal acquisitions, three incoming freshmen and one international signee.
+Senior Jayden Reid is in the midst of a breakout first season under Hardaway, leading Memphis in scoring with 21.1 points per game.
+The [Northwestern](https://www.actionnetwork.com/ncaab/odds/northwestern-wildcats) transfer has provided Hardaway with a true floor general, as he's posting nearly six assists per game.
+Reid has drastically improved a Memphis offense (83 PPG) that struggled with turnovers last season, initiating intricate half-court sets while demonstrating a strong ability to push the tempo without forced giveaways.
+The Memphis senior is converting on over 53% of his shot attempts and thrives at both ends of the floor, leading the Tigers' defense with 2.2 steals per game.
+In order to improve floor spacing and 3-point efficiency, Hardaway surrounded the former Wildcat with reliable perimeter threats rather than relying strictly on isolation athleticism.
+6-foot-3 senior Luke Almodovar is lighting it up from deep, knocking down 16-of-33 attempts from beyond the arc.
+Almodovar’s elite 3-point shooting prowess has helped stretch opposing defenses, thus opening driving lanes for Reid and [Southern Miss](https://www.actionnetwork.com/ncaab/odds/southern-miss-golden-eagles) transfer Tylik Weeks.
+6-foot-9 Serbian senior Nemanja Popovic has done a wonderful job bolstering Memphis’ offensive frontcourt, posting a double-figure scoring average while also connecting on over 65% of his field goal attempts.
+However, while the Tigers score efficiently, defensive containment has been a work in progress with both Popovic and forward Maxim Logue currently sidelined due to injury.
+Popovic exited in the first half of Memphis’ loss to [Baylor](https://www.actionnetwork.com/ncaab/odds/baylor-bears) with a right Achilles injury, and the status of the Serbian big man will be a major storyline ahead of Friday’s contest.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)
+![Header Second Logo](https://assets.actionnetwork.com/26320_memphis.png)
+## Grand Canyon vs. Memphis Pick, Betting Analysis
+We are in for a phenomenal matchup on Friday night as two of the nation’s premier "mid-major" programs will duke it out in what could be a huge resume-boosting victory for both sides.
+While Grand Canyon scores efficiently inside and plays at a very quick tempo, the Lopes are just barely shooting above 30% from deep.
+I expect the Tigers’ perimeter shooting and foul-drawing guards to directly pressure the Lopes’ paint-heavy, low 3-point-volume defense.
+Reid thrives attacking off the dribble and drawing contact, which could put Grand Canyon’s aggressive high foul-rate defenders (Demirel, Behrend) on the bench early in Friday’s contest.
+Though I am definitely concerned about the injury status of Popovic and Logue prior to Friday night, I feel very confident backing the Tigers moneyline on their home floor if they are at full strength.
+**Pick:[ Memphis ML -155](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318850850&context=playbook-slack-quickslip&sport=basketball)**
+* * *
+### How To Watch Grand Canyon vs Memphis
+Location:
+FedExForum in Memphis, TN
+Date:
+Fri, Dec 11
+Tipoff Time:
+8:00 PM EST
+TV/Streaming:
+ESPN+
+Grand Canyon vs Memphis is scheduled for 8:00 PM EST live from FedExForum on Friday. The game will be broadcast on ESPN+.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)[](https://twitter.com/intent/tweet?text=Grand%20Canyon%20vs%20Memphis%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
+![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
+About the Author
+Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
+[Follow @vegasminion on X](https://x.com/vegasminion)
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Grand Canyon vs Memphis Prediction
+Right Arrow
+Grand Canyon vs Memphis Odds
+Right Arrow
+Grand Canyon vs Memphis College Basketball Preview
+Right Arrow
+Grand Canyon Basketball
+Right Arrow
+Memphis Basketball
+Right Arrow
+Grand Canyon vs. Memphis Pick, Betting Analysis
+Right Arrow
+How To Watch Grand Canyon vs Memphis
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/William-Berg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
+Carter Elliott
+9 hours ago
+[![Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
+Sean Paul
+9 hours ago
+[![UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11.jpg)](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
+Carter Elliott
+10 hours ago
+[![Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
+Carter Elliott
+8 hours ago
+[![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+NCAAB
+[McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+Tanner McGrath
+Dec 7, 2026 EST
+[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+NCAAB
+[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+Alex Kolodziej
+9 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f98acbe4-1799-455b-aca4-616d5410d5ab&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=51751b02-245e-484c-892d-d1cb3c3d5bec&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f98acbe4-1799-455b-aca4-616d5410d5ab&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=51751b02-245e-484c-892d-d1cb3c3d5bec&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1754754f-09b3-4f39-8ac0-50b98be9df65&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=51751b02-245e-484c-892d-d1cb3c3d5bec&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7561&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1754754f-09b3-4f39-8ac0-50b98be9df65&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=51751b02-245e-484c-892d-d1cb3c3d5bec&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7561&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 11, 2026, 08:36 AM EST
+Updated:
+Dec 11, 2026, 08:36 AM EST
+Credit:
+IMAGN IMAGES via Reuters Connect. Pictured: Paul Mills (Wichita State)
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The Wichita State Shockers take on the Kansas State Wildcats in Kansas City, MO. Tip-off is set for 8:30 p.m. ET on TNT.
+Wichita State is favored by -7.5 points on the spread with a moneyline of -310. The total is set at 155.5 points.
+Here’s my **Wichita State vs. Kansas State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 11, 2026.
+* * *
+## Wichita State vs Kansas State Prediction
+**Pick:[Wichita State -7.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318850859&context=playbook-slack-quickslip&sport=basketball) (Play to -8.5)**
+My**Wichita State vs Kansas State best bet** is on the Shockers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Wichita State vs Kansas State Odds
+[![Wichita State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wich.png)](https://www.actionnetwork.com/ncaab/odds/wichita-state-shockers)
+Friday, December 11
+8:30 p.m. EST
+TNT
+[![Kansas State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/kstd.png)](https://www.actionnetwork.com/ncaab/odds/kansas-state-wildcats)  
+| Wichita State Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -7.5 -104  |  155.5 -109o / -113u  | -310  |  
+| Kansas State Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +7.5 -117  |  155.5 -109o / -113u  | +250  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/880927_FanDuel1.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **Wichita State vs Kansas State spread:** Wichita State -7.5 (-104), Kansas State +7.5 (-117)
+  * **Wichita State vs Kansas State over/under:** 155.5 (-109o / -113u)
+  * **Wichita State vs Kansas State moneyline:** Wichita State -310, Kansas State +250
+
+
+* * *
+## Wichita State vs Kansas State College Basketball Preview
+[Wichita State](https://www.actionnetwork.com/ncaab/odds/wichita-state-shockers) sits 9-1 on the season and has had some impressive victories along the way.
+During the Shockers' current eight-game win streak, they have blown out two top-100 KenPom opponents, and they also went into Rupp Arena and beat [Kentucky](https://www.actionnetwork.com/ncaab/odds/kentucky-wildcats).
+The Shockers are led by 7-foot-2 center William Berg, who's one of the more underrated bigs in the country. Berg averages a double-double with 19.2 points and 12.9 rebounds, and he also averages 1.8 blocks per game.
+He's truly a difference maker on both ends of the floor, and I expect him to be able to have his way with an average [Kansas State](https://www.actionnetwork.com/ncaab/odds/kansas-state-wildcats) frontcourt.
+Another major advantage for the Shockers in this one is their ability to prevent their opponents from shooting from the 3-point line. The Shockers rank sixth nationally at limiting 3-point volume and top-15 in defensive 3-point percentage allowed.
+On the other hand, the Wildcats want to shoot 3-pointers on offense. Over 50% of their attempts come from 3-point range, but the problem is, they only make 31% of them (252nd nationally).
+The Wildcats have yet to win a game away from home — they are 0-4 with all their losses coming by 15+ points.
+I like the Shockers to win and cover in this one.
+**Pick:[Wichita State -7.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318850859&context=playbook-slack-quickslip&sport=basketball) (Play to -8.5)**
+* * *
+### How To Watch Wichita State vs K State
+Location:
+T-Mobile Center in Kansas City, MO
+Date:
+Fri, Dec 11
+Tipoff Time:
+8:30 PM EST
+TV/Streaming:
+TNT
+Wichita State vs K State is scheduled for 8:30 PM EST live from T-Mobile Center on Friday. The game will be broadcast on TNT.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)[](https://twitter.com/intent/tweet?text=Wichita%20State%20vs%20Kansas%20State%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Carter Elliott • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Wichita State vs Kansas State Prediction
+Right Arrow
+Wichita State vs Kansas State Odds
+Right Arrow
+Wichita State vs Kansas State College Basketball Preview
+Right Arrow
+How To Watch Wichita State vs K State
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/William-Berg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
+Carter Elliott
+9 hours ago
+[![Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
+Sean Paul
+9 hours ago
+[![UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11.jpg)](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
+Carter Elliott
+10 hours ago
+[![Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/JaydenReid-12112026.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
+NCAAB
+[Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
+Ryan Minion
+9 hours ago
+[![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+NCAAB
+[McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+Tanner McGrath
+Dec 7, 2026 EST
+[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+NCAAB
+[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
+Alex Kolodziej
+9 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b6534670-eb77-4345-a15b-deefa2b2434a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b9e5286f-df84-4e2d-bae9-a6f460f52b1f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b6534670-eb77-4345-a15b-deefa2b2434a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b9e5286f-df84-4e2d-bae9-a6f460f52b1f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=35bf9487-cc2b-4dcf-9da6-fc4b078e4ba2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b9e5286f-df84-4e2d-bae9-a6f460f52b1f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7631&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=35bf9487-cc2b-4dcf-9da6-fc4b078e4ba2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b9e5286f-df84-4e2d-bae9-a6f460f52b1f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7631&tw_iframe_status=0&tw_pid_src=2&tw_session_count=198&tw_session_id=1797026463360-591783010&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -810,11 +1281,11 @@ Senior News Editor
 
 Updated:
 
-Dec 11, 2026, 07:54 AM EST
+Dec 11, 2026, 02:10 PM EST
 
 Updated:
 
-Dec 11, 2026, 07:54 AM EST
+Dec 11, 2026, 02:10 PM EST
 
 ![Image 2: Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11) article feature image](https://images.actionnetwork.com/blog/2026/12/tooth.jpg)
 
@@ -847,7 +1318,17 @@ Tanner McGrath's [model projections](https://www.actionnetwork.com/ncaab/project
 
 Wrong team favored!
 
-UTSA is
+UTSA is laying 1.5 points, but PRO makes Denver the favorite (-2.12). The market implies that Denver wins the game about 49% of the time. Projections give the Pioneers a 57% chance to beat UTSA today. Roll with Denver to win outright in the first game Friday.
+
+### Army vs. Columbia Betting Splits
+
+### Tennessee State vs. Western Illinois Betting Splits
+
+### UNC-Greensboro vs. NC State Betting Splits
+
+### South Carolina State vs. Northern Kentucky Betting Splits, Pick
+
+Sharps and projections both agree the
 
 ![Image 3: Paywall CTA Image](https://assets.actionnetwork.com/160549_Light.png)
 ### Unlock this article with PRO: Now 30% Off!
@@ -862,6 +1343,14 @@ Today's College Basketball Picks, Betting Data, +640 Parlay
 
 Denver vs. UTSA Betting Splits, Pick
 
+Army vs. Columbia Betting Splits
+
+Tennessee State vs. Western Illinois Betting Splits
+
+UNC-Greensboro vs. NC State Betting Splits
+
+South Carolina State vs. Northern Kentucky Betting Splits, Pick
+
 ### Top Stories
 
 [![Image 5: College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/William-Berg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
@@ -872,17 +1361,17 @@ NCAAB
 
 Carter Elliott
 
-3 hours ago
+9 hours ago
 
-[![Image 6: Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Denver-UTSA-NCAAB-12_11.jpg)](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
+[![Image 6: Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
 
 NCAAB
 
-[Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
+[Tennessee vs Purdue Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
 
 Sean Paul
 
-10 hours ago
+9 hours ago
 
 [![Image 7: UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11.jpg)](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
 
@@ -892,19 +1381,9 @@ NCAAB
 
 Carter Elliott
 
-4 hours ago
+10 hours ago
 
-[![Image 8: Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-
-NCAAB
-
-[Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-
-Sean Paul
-
-3 hours ago
-
-[![Image 9: Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/JaydenReid-12112026.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
+[![Image 8: Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/JaydenReid-12112026.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
 
 NCAAB
 
@@ -912,9 +1391,9 @@ NCAAB
 
 Ryan Minion
 
-3 hours ago
+9 hours ago
 
-[![Image 10: Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
+[![Image 9: Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
 
 NCAAB
 
@@ -922,7 +1401,17 @@ NCAAB
 
 Carter Elliott
 
-2 hours ago
+8 hours ago
+
+[![Image 10: McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+
+NCAAB
+
+[McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+
+Tanner McGrath
+
+Dec 7, 2026 EST
 
 ### Free Guide: 10 Tips to Hit Bigger Same Game Parlays More Often
 
@@ -1119,480 +1608,5 @@ Reject All Confirm My Choices
 
 [![Image 16: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/solutions/consent-and-preferences/)
 
-![Image 17](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![Image 18](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=ea71af64-87b3-4356-8cf1-f7c3b5de7628&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=46f58d79-c76a-4df9-960b-207d9bcdddd6&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-12-11-2026&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-12-11-2026&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797005808603-548929374&tw_session_start=1&twpid=tw.1797005808602.927845118711218987&txn_id=o403j&type=javascript&version=2.4.14)![Image 19](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=ea71af64-87b3-4356-8cf1-f7c3b5de7628&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=46f58d79-c76a-4df9-960b-207d9bcdddd6&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-12-11-2026&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-12-11-2026&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797005808603-548929374&tw_session_start=1&twpid=tw.1797005808602.927845118711218987&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
-Betting Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 11, 2026, 07:06 AM EST
-Updated:
-Dec 11, 2026, 07:06 AM EST
-Credit:
-IMAGN IMAGES via Reuters Connect. Pictured: NC State Wolfpack guard Paul McNeil Jr. (2)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The UNC Greensboro Spartans take on the NC State Wolfpack in Raleigh, NC. Tip-off is set for 7 p.m. ET on ACC Network.
-NC State is favored by 24.5 points on the [spread](https://www.actionnetwork.com/education/point-spread), and the total is set at 152.5 points.
-Here’s my **UNC Greensboro vs. NC State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 11, 2026.
-* * *
-## UNC Greensboro vs NC State Prediction
-**Pick:[NC State -24.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318885245&context=playbook-slack-quickslip&sport=basketball) (Play to -25.5)**
-My**UNC Greensboro vs NC State best bet** is on the Wolfpack to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## UNC Greensboro vs NC State Odds
-[![UNC Greensboro Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uncg.png)](https://www.actionnetwork.com/ncaab/odds/unc-greensboro-spartans)
-Friday, Dec 11
-7 p.m. ET
-ACC Network
-[![NC State Logo](https://assets.actionnetwork.com/2272_ncst.png)](https://www.actionnetwork.com/ncaab/odds/north-carolina-state-wolfpack)  
-| UNC Greensboro Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +24.5 -105  |  152.5 -108o / -112u  | OFF  |  
-| NC State Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -24.5 -115  |  152.5 -108o / -112u  | OFF  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **UNC Greensboro vs NC State spread:** UNC Greensboro +24.5 (-105), NC State -24.5 (-115)
-  * **UNC Greensboro vs NC State over/under:** 152.5 (-108o / -112u)
-
-
-* * *
-## UNC Greensboro vs NC State College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uncg.png)
-### UNC Greensboro Basketball
-The season has gotten off to a challenging start for [UNC Greensboro](https://www.actionnetwork.com/ncaab/odds/unc-greensboro-spartans), with the team sitting at 4-6 through 10 games. Half of those wins came against non-Division I competition, while the remaining two were earned against teams ranked outside the top 340 on KenPom.
-Defensive deficiencies have been a primary contributor to these struggles; the Spartans rank 333rd in overall defensive efficiency and allow nearly 77 points per contest.
-These metrics are particularly concerning given their schedule to date, which features just a single opponent ranked inside the KenPom top 100.
-Offensively, UNC Greensboro fares marginally better (229th in efficiency), though the unit has yet to make a major mark.
-Graduate guard Braxton Stacker provided a much-needed lift in his recent debut, pouring in 20 points during a loss to [Furman](https://www.actionnetwork.com/ncaab/odds/furman-paladins).
-Nevertheless, the Spartans remain heavily reliant on perimeter shooting, a strategy that has repeatedly fallen short against higher-quality opposition.
-![Carter Elliott](https://s3.amazonaws.com/tan-user-assets/profile_images/283091/1667833672810-f3a0aca05ead11ed9b2e8ff20452d41a.jpg)
-[Carter Elliott](https://www.actionnetwork.com/picks/profile/CarterElliott)
-Last 30d: 9-18-0 (-10.0u)
-Follow
-![Header First Logo](https://assets.actionnetwork.com/2272_ncst.png)
-### NC State Basketball
-Fresh off an impressive victory against a top-30 KenPom team in [Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers), NC State enters this matchup boasting a potent offense under first-year head coach Justin Gainey.
-The Wolfpack rank 11th nationally in offensive efficiency, driven by strong ball security, dominant offensive rebounding and top-25 marks in both effective field goal percentage and 3-point shooting.
-Leading the charge is Paul McNeil Jr., who makes a compelling case as the nation's best shooter, averaging nearly 19 points per game while knocking down almost 44% of his 3-pointers on more than nine attempts per contest.
-Given NC State's seamless scoring ability all season, the Wolfpack's offense should remain difficult to contain.
-While their overall defense leaves room for improvement, they excel at controlling the glass and pushing opponents away from the rim. Ranked 22nd in average 2-point field-goal distance, NC State defends the restricted area at an elite level.
-This defensive scheme presents a tough matchup for a UNC Greensboro squad that already struggles with 2-point efficiency.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uncg.png)
-![Header Second Logo](https://assets.actionnetwork.com/2272_ncst.png)
-## UNC Greensboro vs. NC State Pick, Betting Analysis
-NC State will be the Spartans' biggest test thus far on the season. The only top-100 opponent UNC Greensboro has played was [UC Santa Barbara](https://www.actionnetwork.com/ncaab/odds/uc-santa-barbara-gauchos), which ranks nearly 30 spots lower than NC State and beat the Spartans by 20.
-At home, the Wolfpack should be able to get whatever they want offensively and score 90 or more points.
-In home games against opponents that are stronger overall and better defensively than UNC Greensboro, NC State has won every matchup by an average of 21 points.
-With that home track record in mind, I like NC State to win and cover at this number.
-**Pick:[NC State -24.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318885245&context=playbook-slack-quickslip&sport=basketball) (Play to -25.5)**
-* * *
-### How To Watch UNC Greensboro vs NC State
-Location:
-Lenovo Center in Raleigh, NC
-Date:
-Fri, Dec 11
-Tipoff Time:
-7:00 PM EST
-TV/Streaming:
-ACC Network
-UNC Greensboro vs NC State is scheduled for 7:00 PM EST live from Lenovo Center on Friday. The game will be broadcast on ACC Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)[](https://twitter.com/intent/tweet?text=UNC%20Greensboro%20vs%20NC%20State%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Carter Elliott • Betting Analyst
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-UNC Greensboro vs NC State Prediction
-Right Arrow
-UNC Greensboro vs NC State Odds
-Right Arrow
-UNC Greensboro vs NC State College Basketball Preview
-Right Arrow
-UNC Greensboro Basketball
-Right Arrow
-NC State Basketball
-Right Arrow
-UNC Greensboro vs. NC State Pick, Betting Analysis
-Right Arrow
-How To Watch UNC Greensboro vs NC State
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/William-Berg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
-NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
-Carter Elliott
-3 hours ago
-[![Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Denver-UTSA-NCAAB-12_11.jpg)](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
-Sean Paul
-10 hours ago
-[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-NCAAB
-[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-Alex Kolodziej
-3 hours ago
-[![Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-Sean Paul
-3 hours ago
-[![Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/JaydenReid-12112026.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
-Ryan Minion
-3 hours ago
-[![Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
-Carter Elliott
-2 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=01fb2340-4d60-4495-9d64-32cc670f830d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4e0339cb-085a-4416-bf79-1e5807ae41af&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=01fb2340-4d60-4495-9d64-32cc670f830d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4e0339cb-085a-4416-bf79-1e5807ae41af&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=15f78c17-9797-4f9f-8547-8723940278d8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4e0339cb-085a-4416-bf79-1e5807ae41af&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7690&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=15f78c17-9797-4f9f-8547-8723940278d8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4e0339cb-085a-4416-bf79-1e5807ae41af&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7690&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
-[Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
-Staff Writer
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 11, 2026, 08:01 AM EST
-Updated:
-Dec 11, 2026, 08:01 AM EST
-Credit:
-Randy Sartin-Imagn Images. Pictured: Tyler Lundblade and Terrence Hill Jr.
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Tennessee Volunteers take on the Purdue Boilermakers in West Lafayette, IN. Tip-off is set for 8 p.m. ET on FOX.
-Tennessee is favored by 1.5 points on the spread with a moneyline of -132. The total is set at 136.5 points.
-Here’s my **Tennessee vs. Purdue prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 11, 2026.
-* * *
-## Tennessee vs Purdue Prediction
-**Pick:[Tennessee -1.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318646577&context=playbook-slack-quickslip&sport=basketball) (Play to -3)**
-My**Tennessee vs Purdue best bet** is on the Volunteers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Tennessee vs Purdue Odds
-[![Tennessee Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers)
-Friday, Dec 11
-8 p.m. ET
-FOX
-[![Purdue Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers)  
-| Tennessee Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -1.5 -119  |  136.5 -107o / -113u  | -132  |  
-| Purdue Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +1.5 -102  |  136.5 -107o / -113u  | +110  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Tennessee vs Purdue spread:** Tennessee -1.5 (-119), Purdue +1.5 (-102)
-  * **Tennessee vs Purdue over/under:** 136.5 (-107o / -113u)
-  * **Tennessee vs Purdue moneyline:** Tennessee -132, Purdue +110
-
-
-* * *
-## Tennessee vs Purdue College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)
-### Tennessee Basketball
-[Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers) had a brutal finish in its last game against NC State, as the Vols surrendered 44 second-half points and fouled a bunch of shooters late. They'll win a bounce-back game after losing two of their last five.
-Despite the shaky finish against NC State, Tennessee still ranks 19th in defensive efficiency. No team defends the rim better than the Vols, holding teams to 35% shooting on 2-pointers.
-The big man duo of Miles Rubin and DeWayne Brown III has been pivotal for the Vols. Rubin registered seven blocks in the NC State game and averages three per game. Meanwhile, Brown is averaging a double-double.
-Jalen Haralson also seems to be coming on for the Vols. When he's at the three, the Vols' defense is terrifying. They have a 6-foot-7 defensive ace at the three next to two elite defensive bigs. Plus, Haralson scored 15+ points in two of his last three games.
-I want to buy into Tennessee's offense. It has the guard talent to be one of the best offensive teams that Rick Barnes has coached in years, but he's still trying to iron out the minutes.
-Each one of Terrence Hill Jr., Dai Dai Ames and Juke Harris can carry Tennessee's offense on any given night. Hill leads the team with 14 points per game, but Ames averages 11 points on 57% shooting.
-![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
-[Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
-Last 30d: 25-27-1 (-3.9u)
-Follow
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
-### Purdue Basketball
-To call this a brutal season for [Purdue](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers) is putting it lightly. The Boilermakers lost four straight games before beating [Wisconsin](https://www.actionnetwork.com/ncaab/odds/wisconsin-badgers).
-Purdue was banking on development from some returning guards, and it just hasn't happened. Antione West Jr. has assumed the role as Purdue's top guard, and he's averaging 11 points per game on just 41% shooting.
-C.J. Cox has somehow regressed a lot, shooting just 17% from deep, but he's also playing more than ever.
-The one guard Painter might have something in is Luke Ertel. The smooth southpaw dropped 24 points in the Wisconsin game. If anyone can save this offense, it's him.
-Daniel Jacobsen leads Purdue in scoring with 13.5 points per game. The 7-foot-4 center has struggled of late, scoring fewer than 10 points in four of his last five games.
-Two things really stand out about the Boilermakers: a lack of physicality and overall toughness. They struggle to pressure ball-handlers and force turnovers just 13% of the time.
-Plus, the Boilermakers get to the foul line just 26% of the time.
-Their path to success is shooting well from deep, and they don't do that, either.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ten.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
-## Tennessee vs. Purdue Pick, Betting Analysis
-I know it's a home game, but I have zero faith Purdue will beat Tennessee.
-The Boilermakers already dropped a home game to Iowa, and Tennessee should hand them another.
-The Vols' physical play should leave Purdue searching for answers in shambles.
-**Pick:[Tennessee -1.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318646577&context=playbook-slack-quickslip&sport=basketball) (Play to -3)**
-* * *
-### How To Watch Tennessee vs Purdue
-Location:
-Mackey Arena in West Lafayette, IN
-Date:
-Fri, Dec 11
-Tipoff Time:
-8:00 PM EST
-TV/Streaming:
-FOX
-Tennessee vs Purdue is scheduled for 8:00 PM EST live from Mackey Arena on Friday. The game will be broadcast on FOX.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)[](https://twitter.com/intent/tweet?text=Tennessee%20vs%20Purdue%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
-About the Author
-Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
-[Follow @seanpaulcbb on X](https://x.com/seanpaulcbb)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Tennessee vs Purdue Prediction
-Right Arrow
-Tennessee vs Purdue Odds
-Right Arrow
-Tennessee vs Purdue College Basketball Preview
-Right Arrow
-Tennessee Basketball
-Right Arrow
-Purdue Basketball
-Right Arrow
-Tennessee vs. Purdue Pick, Betting Analysis
-Right Arrow
-How To Watch Tennessee vs Purdue
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/William-Berg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
-NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
-Carter Elliott
-3 hours ago
-[![Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Denver-UTSA-NCAAB-12_11.jpg)](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
-Sean Paul
-10 hours ago
-[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-NCAAB
-[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-Alex Kolodziej
-3 hours ago
-[![UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11.jpg)](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
-Carter Elliott
-4 hours ago
-[![Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/JaydenReid-12112026.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
-Ryan Minion
-3 hours ago
-[![Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
-Carter Elliott
-2 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=dca4d793-dcee-4fec-9015-7fe23cbf8654&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1f3d0234-aaf8-4205-bf61-0778a45b4511&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=dca4d793-dcee-4fec-9015-7fe23cbf8654&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1f3d0234-aaf8-4205-bf61-0778a45b4511&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f0b8019e-217a-470f-9cf2-b3c00e51f8cf&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1f3d0234-aaf8-4205-bf61-0778a45b4511&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7690&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f0b8019e-217a-470f-9cf2-b3c00e51f8cf&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1f3d0234-aaf8-4205-bf61-0778a45b4511&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7690&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Grand Canyon vs Memphis Prediction, Pick, College Basketball Odds for Friday, Dec. 11
-![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
-[Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
-Contributing Writer 
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 11, 2026, 08:01 AM EST
-Updated:
-Dec 11, 2026, 08:01 AM EST
-Credit:
-Pictured: Memphis Tigers guard Jayden Reid. (Credit: Wesley Hale-Imagn Images)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Grand Canyon Antelopes take on the Memphis Tigers in Memphis, TN. Tip-off is set for 8 p.m. ET on ESPN+.
-Memphis is favored by 1.5 points on the spread with a moneyline of -155. The total is set at 160.5 points.
-Here’s my **Grand Canyon vs. Memphis prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 11, 2026.
-* * *
-## Grand Canyon vs Memphis Prediction
-**Pick:[ Memphis ML -155](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318850850&context=playbook-slack-quickslip&sport=basketball)**
-My**Grand Canyon vs Memphis best bet** is on the Tigers to win outright. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Grand Canyon vs Memphis Odds
-[![Grand Canyon Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)](https://www.actionnetwork.com/ncaab/odds/grand-canyon-antelopes)
-Friday, Dec 11
-8 p.m. ET
-ESPN+
-[![Memphis Logo](https://assets.actionnetwork.com/26320_memphis.png)](https://www.actionnetwork.com/ncaab/odds/memphis-tigers)  
-| Grand Canyon Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +1.5 -110  |  160.5 -112o / -108u  | +128  |  
-| Memphis Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -1.5 -110  |  160.5 -112o / -108u  | -155  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Grand Canyon vs Memphis spread:** Grand Canyon +1.5 (-110), Memphis -1.5 (-110)
-  * **Grand Canyon vs Memphis over/under:** 160.5 (-112o / -108u)
-  * **Grand Canyon vs Memphis moneyline:** Grand Canyon +128, Memphis -155
-
-
-* * *
-## Grand Canyon vs Memphis College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)
-### Grand Canyon Basketball
-[Grand Canyon](https://www.actionnetwork.com/ncaab/odds/grand-canyon-antelopes) is off to a scorching start to the season, winning nine of its first 10 games in impressive fashion with its sole loss coming against a well-rounded [Oklahoma State](https://www.actionnetwork.com/ncaab/odds/oklahoma-state-cowboys) squad.
-The Lopes reloaded aggressively in the offseason by retaining a core of established contributors while also landing a top-30 transfer portal class.
-Grand Canyon returned both guard Jaden Henley and center Efe Demirel – the two leading scorers for an offense scoring over 86 points per game.
-Following a 20-12 inaugural campaign in the Mountain West that resulted in a missed NCAA Tournament bid, head coach Bryce Drew targeted high-major pedigree and veteran experience to build a deep rotation featuring 12 new players.
-Drew prioritized veteran playmaking and perimeter grit at the guard position, landing the likes of [NC State](https://www.actionnetwork.com/ncaab/odds/north-carolina-state-wolfpack)’s Tre Holloman, St. John’s Dylan Darling, [Georgia State](https://www.actionnetwork.com/ncaab/odds/georgia-state-panthers)’s Micah Tucker and [Quinnipiac](https://www.actionnetwork.com/ncaab/odds/quinnipiac-bobcats)’s Jaden Zimmerman.
-The Lopes also acquired [USC](https://www.actionnetwork.com/ncaab/odds/usc-trojans)’s Amarion Dickerson and former [Tulsa](https://www.actionnetwork.com/ncaab/odds/tulsa-golden-hurricane) forward Tyler Behrend, among a few other contributors, to bolster their frontcourt with physical athletes.
-Drew seems to have resolved the half-court stagnation and interior depth issues that plagued the team all of last season.
-The new-look, up-tempo offense boasts elite versatility through multiple primary ball handlers and athletic rim-runners.
-The Lopes rank 37th nationally in tempo and inside the top 70 in adjusted offensive efficiency.
-Grand Canyon’s defensive structure also mirrors that of [Houston](https://www.actionnetwork.com/ncaab/odds/houston-cougars), standing inside the ball handler’s bubble to wall off dribble penetration without fouling, while also integrating switchable wings.
-The Lopes have made significant improvements defensively thus far, ranking 61st nationally in adjusted defensive rating, per Haslametrics.
-![Ryan Minion](https://s3.amazonaws.com/tan-user-assets/profile_images/284665/1771025276588-9c63cf533c824c8b9df3401b5b4eb21b.jpg)
-[Ryan Minion](https://www.actionnetwork.com/picks/profile/VegasMinion)
-Last 30d: 287-249-6 (+46.0u)
-Follow
-![BOS](https://static.sprtactn.co/teamlogos/nba/100/bos.png)
-![ATL](https://static.sprtactn.co/teamlogos/nba/100/atl.png)
-Celtics @ Hawks Picks
-Dec 8th
-/
-7:00 PM on Amazon Prime Video
-•
-38.1k bets
-K.Flemings Pts+Rebs+Ast
--110 (1.1u)
-![bet365 IL](https://assets.actionnetwork.com/240081_Bet365ALT.png)
-Bet Now
-Copy Bet
-https://discord.gg/wA7wc4GA3
-![TTU](https://assets.actionnetwork.com/991168_tech.png)
-![MIA](https://static.sprtactn.co/teamlogos/ncaaf/100/mfl.png)
-Texas Tech @ Miami (FL) Picks
-Dec 19th
-/
-7:30 PM on TNT/truTV/HBO Max
-•
-10.1k bets
-MIA -5.5
--130 (1.3u)
-![Caesars](https://assets.actionnetwork.com/463646_Caesars.png)
-Bet Now
-Copy Bet
-#ACTION ✍️✍️ https://discord.gg/WRTDmtZJQ
-See All
-![Header First Logo](https://assets.actionnetwork.com/26320_memphis.png)
-### Memphis Basketball
-It was quite the offseason for [Memphis](https://www.actionnetwork.com/ncaab/odds/memphis-tigers) head coach Penny Hardaway, overhauling both his coaching staff and roster following an abysmal 13-19 campaign.
-After returning just two players from last season, he rebuilt his squad with a mix of 10 portal acquisitions, three incoming freshmen and one international signee.
-Senior Jayden Reid is in the midst of a breakout first season under Hardaway, leading Memphis in scoring with 21.1 points per game.
-The [Northwestern](https://www.actionnetwork.com/ncaab/odds/northwestern-wildcats) transfer has provided Hardaway with a true floor general, as he's posting nearly six assists per game.
-Reid has drastically improved a Memphis offense (83 PPG) that struggled with turnovers last season, initiating intricate half-court sets while demonstrating a strong ability to push the tempo without forced giveaways.
-The Memphis senior is converting on over 53% of his shot attempts and thrives at both ends of the floor, leading the Tigers' defense with 2.2 steals per game.
-In order to improve floor spacing and 3-point efficiency, Hardaway surrounded the former Wildcat with reliable perimeter threats rather than relying strictly on isolation athleticism.
-6-foot-3 senior Luke Almodovar is lighting it up from deep, knocking down 16-of-33 attempts from beyond the arc.
-Almodovar’s elite 3-point shooting prowess has helped stretch opposing defenses, thus opening driving lanes for Reid and [Southern Miss](https://www.actionnetwork.com/ncaab/odds/southern-miss-golden-eagles) transfer Tylik Weeks.
-6-foot-9 Serbian senior Nemanja Popovic has done a wonderful job bolstering Memphis’ offensive frontcourt, posting a double-figure scoring average while also connecting on over 65% of his field goal attempts.
-However, while the Tigers score efficiently, defensive containment has been a work in progress with both Popovic and forward Maxim Logue currently sidelined due to injury.
-Popovic exited in the first half of Memphis’ loss to [Baylor](https://www.actionnetwork.com/ncaab/odds/baylor-bears) with a right Achilles injury, and the status of the Serbian big man will be a major storyline ahead of Friday’s contest.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)
-![Header Second Logo](https://assets.actionnetwork.com/26320_memphis.png)
-## Grand Canyon vs. Memphis Pick, Betting Analysis
-We are in for a phenomenal matchup on Friday night as two of the nation’s premier "mid-major" programs will duke it out in what could be a huge resume-boosting victory for both sides.
-While Grand Canyon scores efficiently inside and plays at a very quick tempo, the Lopes are just barely shooting above 30% from deep.
-I expect the Tigers’ perimeter shooting and foul-drawing guards to directly pressure the Lopes’ paint-heavy, low 3-point-volume defense.
-Reid thrives attacking off the dribble and drawing contact, which could put Grand Canyon’s aggressive high foul-rate defenders (Demirel, Behrend) on the bench early in Friday’s contest.
-Though I am definitely concerned about the injury status of Popovic and Logue prior to Friday night, I feel very confident backing the Tigers moneyline on their home floor if they are at full strength.
-**Pick:[ Memphis ML -155](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3318850850&context=playbook-slack-quickslip&sport=basketball)**
-* * *
-### How To Watch Grand Canyon vs Memphis
-Location:
-FedExForum in Memphis, TN
-Date:
-Fri, Dec 11
-Tipoff Time:
-8:00 PM EST
-TV/Streaming:
-ESPN+
-Grand Canyon vs Memphis is scheduled for 8:00 PM EST live from FedExForum on Friday. The game will be broadcast on ESPN+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)[](https://twitter.com/intent/tweet?text=Grand%20Canyon%20vs%20Memphis%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2011&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11)
-![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
-About the Author
-Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
-[Follow @vegasminion on X](https://x.com/vegasminion)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Grand Canyon vs Memphis Prediction
-Right Arrow
-Grand Canyon vs Memphis Odds
-Right Arrow
-Grand Canyon vs Memphis College Basketball Preview
-Right Arrow
-Grand Canyon Basketball
-Right Arrow
-Memphis Basketball
-Right Arrow
-Grand Canyon vs. Memphis Pick, Betting Analysis
-Right Arrow
-How To Watch Grand Canyon vs Memphis
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://images.actionnetwork.com/blog/2026/12/William-Berg.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
-NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Friday, December 11](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11)
-Carter Elliott
-3 hours ago
-[![Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Denver-UTSA-NCAAB-12_11.jpg)](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Denver vs UTSA Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/denver-pioneers-vs-utsa-roadrunners-prediction-pick-odds-college-basketball-friday-december-11)
-Sean Paul
-10 hours ago
-[ PRO ![Today’s College Basketball Odds: Picks, Betting Data, Parlay \(12/11\)](https://images.actionnetwork.com/blog/2026/12/tooth.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-NCAAB
-[Today’s College Basketball Odds: Picks, Betting Data, Parlay (12/11)](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-parlay-12-11-2026)
-Alex Kolodziej
-3 hours ago
-[![UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11.jpg)](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[UNC Greensboro vs NC State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/unc-greensboro-spartans-vs-nc-state-wolfpack-prediction-pick-odds-college-basketball-friday-december-11)
-Carter Elliott
-4 hours ago
-[![Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Tennessee-Purdue-NCAAB-12_12.jpg)](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Tennessee vs Purdue Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/tennessee-volunteers-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-friday-december-11)
-Sean Paul
-3 hours ago
-[![Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://images.actionnetwork.com/blog/2026/12/Paul-Mills-wichita.png)](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
-NCAAB
-[Wichita State vs Kansas State Prediction, Pick, College Basketball Odds for Friday, Dec. 11](https://www.actionnetwork.com/ncaab/wichita-state-shockers-vs-kansas-state-wildcats-prediction-pick-odds-college-basketball-friday-december-11)
-Carter Elliott
-2 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=41ce48ab-2af2-4d91-a310-f99a6f109d0d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b1fc8fb8-b686-45d9-ad93-4cbed6dc534c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=41ce48ab-2af2-4d91-a310-f99a6f109d0d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b1fc8fb8-b686-45d9-ad93-4cbed6dc534c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0fb03bb8-1bd5-42d0-94de-505c0217050a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b1fc8fb8-b686-45d9-ad93-4cbed6dc534c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7659&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0fb03bb8-1bd5-42d0-94de-505c0217050a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b1fc8fb8-b686-45d9-ad93-4cbed6dc534c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-memphis-tigers-prediction-pick-odds-college-basketball-friday-december-11&tw_engaged_ms=7659&tw_iframe_status=0&tw_pid_src=2&tw_session_count=195&tw_session_id=1797004985988-249182371&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![Image 17](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![Image 18](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=884dd836-4f05-4b62-9657-02ee2778f121&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=86454dc0-25f0-456e-af11-c0af7f77f34f&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-12-11-2026&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-12-11-2026&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797026540692-440247242&tw_session_start=1&twpid=tw.1797026540692.508729046260877125&txn_id=o403j&type=javascript&version=2.4.14)![Image 19](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=884dd836-4f05-4b62-9657-02ee2778f121&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=86454dc0-25f0-456e-af11-c0af7f77f34f&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-12-11-2026&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-parlay-12-11-2026&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797026540692-440247242&tw_session_start=1&twpid=tw.1797026540692.508729046260877125&txn_id=o403j&type=javascript&version=2.4.14)
 

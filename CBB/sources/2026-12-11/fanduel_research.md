@@ -1,4 +1,4 @@
-<!-- source: https://fanduel.com/research/college-basketball-picks-predictions-prop-bets-today-dec-11 | fetched: 2026-12-11 11:18 ET -->
+<!-- source: https://fanduel.com/research/college-basketball-picks-predictions-prop-bets-today-dec-11 | fetched: 2026-12-11 17:03 ET -->
 
 ![NCAAB icon](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8877645a457f4b548a131eb1f11f968fe53e066c-16x16.svg&w=100&q=100)NCAAB NewsChevronDown
 [Home](https://fanduel.com/research/ncaab)[March Madness](https://fanduel.com/research/ncaab/march-madness-odds-picks-predictions)[News](https://fanduel.com/research/ncaab/news)[Teams](https://www.numberfire.com/ncaab/teams)[Odds](https://sportsbook.fanduel.com/navigation/ncaab)[Fantasy](https://www.fanduel.com/contests/ncaab)[NCAAB Predictions](https://fanduel.com/research/ncaab/predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # College Basketball Picks, Predictions and Prop Bets for Today (Dec. 11)
 ![Austan Kas](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://fanduel.com/research/author/austan-kas)
-3h
+8h
 Link
 ![College Basketball Picks, Predictions and Prop Bets for Today \(Dec. 11\)](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffde033b8a9d774ec3f95786e7a911261df8c2944-7368x4912.jpg%3Frect%3D0%2C424%2C6329%2C3132%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best College Basketball Picks in Summary**
@@ -42,7 +42,7 @@ With the Eagles winless on the road and the Bulldogs having nearly a full week o
 _Tennessee vs. Purdue — 8 p.m. ET_
 To Score 15+ Points
 Antione West (PUR)
-+116
++120
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/tennessee-@-purdue-36423567)
 Odds/lines subject to change
@@ -69,12 +69,12 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks, Predictions and Prop Bets for Today (Dec. 11)](https://fanduel.com/research/college-basketball-picks-predictions-prop-bets-today-dec-11)
-3h
+8h
 Get today's best college basketball picks and predictions for Friday, December 11, featuring expert NCAAB betting analysis, odds and player props.
 [](https://fanduel.com/research/college-basketball-picks-predictions-prop-bets-today-dec-11)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [Tennessee vs. Purdue Prediction, Picks and Player Props (Dec. 11)](https://fanduel.com/research/tennessee-purdue-prediction-picks-player-props-dec-11)
-3h
+9h
 College basketball picks and prediction for Tennessee vs. Purdue.
 [](https://fanduel.com/research/tennessee-purdue-prediction-picks-player-props-dec-11)
 [NCAAB](https://fanduel.com/research/ncaab)
