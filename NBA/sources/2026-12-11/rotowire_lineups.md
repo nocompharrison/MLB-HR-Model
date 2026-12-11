@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-11 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-11 15:14 ET -->
 
 [ ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg) ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg)Win your week. Every start/sit, every waiver, every trade, plus NBA and NHL all winter. We make the call. Every start/sit, every waiver, every trade. We make the call. Win my league ](https://www.rotowire.com/subscribe/payment/?plan=fantasy&billing=12)
 Date
@@ -27,18 +27,18 @@ Show Display Settings Add Lineup Alerts
   * SG
 [S. Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250 "Stephon Castle")
   * SF
-[D. Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549 "Dylan Harper") Ques
+[D. Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549 "Dylan Harper") Prob
   * PF
 [Devin Vassell](https://www.rotowire.com/basketball/player/devin-vassell-5113 "Devin Vassell")
   * C
-[V. Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809 "Victor Wembanyama") Ques
+[V. Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809 "Victor Wembanyama") Prob
   * Projected Minutes
   * On/Off Court Stats
   * MAY NOT PLAY
   * G
-[D. Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549 "Dylan Harper") Ques
+[D. Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549 "Dylan Harper") Prob
   * C
-[V. Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809 "Victor Wembanyama") Ques
+[V. Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809 "Victor Wembanyama") Prob
   * F
 [T. Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211 "Tobias Harris") Out
   * F
@@ -67,12 +67,12 @@ Show Display Settings Add Lineup Alerts
 
 
 **Referees:** [Zach Zarba](https://www.rotowire.com/basketball/ref.php?id=240434), [Gediminas Petraitis](https://www.rotowire.com/basketball/ref.php?id=720664), [John Butler](https://www.rotowire.com/basketball/ref.php?id=861396)
-**LINE** SAS -133 SAS -126 SAS -130 SAS -135
-**SPREAD** SAS -2.5 SAS -2.5 SAS -2.5 SAS -2.5
-**O/U** 214.0 Pts 213.5 Pts 213.5 Pts 214.5 Pts
-[![](https://assets.rotowire.com/images/props/prizepicks.svg)](https://www.rotowire.com/picks/prizepicks/) [Make The Right Picks](https://www.rotowire.com/picks/prizepicks/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/prizepicks/)
-If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
-[ See Our Top Picks For PrizePicks ](https://www.rotowire.com/picks/prizepicks/)
+**LINE** SAS -130 SAS -130 SAS -129 SAS -130
+**SPREAD** SAS -2.0 SAS -2.5 SAS -1.5 SAS -1.5
+**O/U** 214.0 Pts 213.5 Pts 213.5 Pts 213.5 Pts
+[![](https://assets.rotowire.com/images/props/pick6.svg)](https://www.rotowire.com/picks/pick6/) [Make The Right Picks](https://www.rotowire.com/picks/pick6/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/pick6/)
+If you play on Pick6, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
+[ See Our Top Picks For Pick6 ](https://www.rotowire.com/picks/pick6/)
 You may also be interested in...
 [Daily Fantasy NBA Tools](https://www.rotowire.com/daily/nba/)
 Build the best lineup for today's NBA games.

@@ -1,1253 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-11 11:05 ET -->
-
-
----
-## SOURCE: https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/
-
-Title: Spurs-Celtics NBA Cup Final Picks, Predictions & Odds for Friday
-
-URL Source: https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/
-
-Published Time: 2026-12-11T06:49:07-05:00
-
-Markdown Content:
-[Skip to content](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/#main-site-content)
-
-[To Top](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/#top)
-
-- [x] 
-
-[![Image 1: Lineups Logo](https://www.lineups.com/wp-content/uploads/2026/09/Logo.svg)Lineups](https://www.lineups.com/) Toggle Menu  
-
-*   [NFL Week 14](https://www.lineups.com/nfl/)Submenu opener 
-
-        *   [NFL Schedule TODAY](https://www.lineups.com/nfl/schedule/)
-    *   [NFL Betting Sites TOP](https://www.lineups.com/sports-betting/nfl/)Submenu opener 
-
-                *   [NFL Betting Promos](https://www.lineups.com/sports-betting/nfl/promos/)
-        *   [NFL Betting Trends](https://www.lineups.com/nfl/odds/betting-trends/)
-
-    *   [NFL Articles](https://www.lineups.com/nfl-articles/)
-
-        *   [NFL Betting Odds](https://www.lineups.com/nfl/odds/)Submenu opener 
-
-                *   [Sunday Night Football Odds](https://www.lineups.com/nfl/odds/snf/)
-        *   [Monday Night Football Odds](https://www.lineups.com/nfl/odds/mnf/)
-        *   [Thursday Night Football Odds](https://www.lineups.com/nfl/odds/tnf/)
-        *   [NFL Player Props Odds](https://www.lineups.com/nfl/odds/player-props/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NFL Depth Charts](https://www.lineups.com/nfl/depth-charts/)
-        *   [NFL Teams](https://www.lineups.com/nfl/teams/)
-        *   [NFL Rosters](https://www.lineups.com/nfl/roster/)
-        *   [NFL Players](https://www.lineups.com/nfl/players/)
-        *   [NFL Standings](https://www.lineups.com/nfl/standings/)
-        *   [NFL Injuries](https://www.lineups.com/nfl/player-injuries/)
-        *   [NFL Matchups](https://www.lineups.com/nfl/matchups/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [NFL Team Stats](https://www.lineups.com/nfl/team-stats/)
-        *   [NFL Redzone Stats](https://www.lineups.com/nfl/redzone/)
-        *   [NFL Snap Counts](https://www.lineups.com/nfl/snap-counts/)
-        *   [NFL Time of Possession](https://www.lineups.com/nfl/time-of-possession/)
-        *   [NFL Team Rankings](https://www.lineups.com/nfl/team-rankings/)
-        *   [NFL Projections](https://www.lineups.com/nfl/dfs-projections/)
-
-*   [NBA](https://www.lineups.com/nba/)Submenu opener 
-
-        *   [NBA Schedule TODAY](https://www.lineups.com/nba/schedule/)
-    *   BETTING & ODDS GET READY Submenu opener 
-
-                *   [NBA Betting Sites](https://www.lineups.com/sports-betting/nba/)
-        *   [NBA Odds](https://www.lineups.com/nba/odds/)
-        *   [NBA Betting Trends](https://www.lineups.com/nba/odds/betting-trends/)
-
-    *   [NBA Articles](https://www.lineups.com/nba-articles/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NBA Starting Lineups](https://www.lineups.com/nba/lineups/)
-        *   [NBA Rosters](https://www.lineups.com/nba/roster/)
-        *   [NBA Teams](https://www.lineups.com/nba/teams/)
-        *   [NBA Players](https://www.lineups.com/nba/players/)
-        *   [NBA Matchups](https://www.lineups.com/nba/matchups/)
-        *   [NBA Depth Charts](https://www.lineups.com/nba/depth-charts/)
-        *   [NBA Injuries](https://www.lineups.com/nba/player-injuries/)
-        *   [NBA Standings](https://www.lineups.com/nba/standings/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [NBA Team Stats](https://www.lineups.com/nba/team-stats/)
-        *   [NBA Team Rankings](https://www.lineups.com/nba/team-rankings/)
-        *   [NBA Projected Minutes](https://www.lineups.com/nba/nba-player-minutes-per-game/)
-        *   [NBA Fantasy Projections](https://www.lineups.com/nba/nba-fantasy-basketball-projections/)
-
-*   [MLB](https://www.lineups.com/mlb/)Submenu opener 
-
-        *   [MLB Schedule TODAY](https://www.lineups.com/mlb/schedule/)
-    *   BETTING & ODDS GET READY Submenu opener 
-
-                *   [Best MLB Betting Sites](https://www.lineups.com/sports-betting/mlb/)
-        *   [MLB Odds](https://www.lineups.com/mlb/odds/)
-        *   [MLB Betting Trends](https://www.lineups.com/mlb/odds/betting-trends/)
-
-    *   [MLB Articles](https://www.lineups.com/mlb-articles/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [MLB Starting Lineups](https://www.lineups.com/mlb/lineups/)
-        *   [MLB Probable Pitchers](https://www.lineups.com/mlb/probable-pitchers/)
-        *   [MLB Rosters](https://www.lineups.com/mlb/roster/)
-        *   [MLB Teams](https://www.lineups.com/mlb/teams/)
-        *   [MLB Players](https://www.lineups.com/mlb/players/)
-        *   [MLB Matchups](https://www.lineups.com/mlb/matchups/)
-        *   [MLB Depth Charts](https://www.lineups.com/mlb/depth-charts/)
-        *   [MLB Injuries](https://www.lineups.com/mlb/player-injuries/)
-        *   [MLB Standings](https://www.lineups.com/mlb/standings/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [MLB Team Stats](https://www.lineups.com/mlb/team-stats/)
-        *   [MLB Team Rankings](https://www.lineups.com/mlb/team-rankings/)
-        *   [MLB Fantasy Projections](https://www.lineups.com/mlb/fantasy-baseball-dfs-projections/)
-
-*   [NHL](https://www.lineups.com/nhl/)Submenu opener 
-
-        *   [NHL Schedule TODAY](https://www.lineups.com/nhl/schedule/)
-    *   [NHL Betting Sites](https://www.lineups.com/sports-betting/nhl/)Submenu opener 
-
-                *   [NHL Betting Trends](https://www.lineups.com/nhl/odds/betting-trends/)
-
-    *   [NHL Articles](https://www.lineups.com/nhl-articles/)
-
-        *   [NHL Betting Lines](https://www.lineups.com/nhl/odds/)Submenu opener 
-
-                *   [NHL Stanley Cup](https://www.lineups.com/nhl/odds/stanley-cup/)
-        *   [NHL Norris Trophy Odds](https://www.lineups.com/nhl/odds/norris/)
-        *   [NHL Calder Trophy Odds](https://www.lineups.com/nhl/odds/calder/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NHL Line Combinations](https://www.lineups.com/nhl/line-combinations/)
-        *   [NHL Starting Goalies](https://www.lineups.com/nhl/starting-goalies/)
-        *   [NHL Standings](https://www.lineups.com/nhl/standings/)
-
-    *   STATS & ANALYSIS Submenu opener 
-
-                *   [NHL Team Rankings](https://www.lineups.com/nhl/team-rankings/)
-        *   [NHL Fantasy Projections](https://www.lineups.com/nhl/dfs-projections/)
-
-*   [Sports Betting](https://www.lineups.com/sports-betting/)Submenu opener 
-
-        *   [Sportsbook Promos HOT](https://www.lineups.com/sports-betting/promos/)Submenu opener 
-
-                *   [bet365 Bonus Code](https://www.lineups.com/sports-betting/bet365-bonus-code/)Submenu opener 
-        *   [BetRivers Bonus Code](https://www.lineups.com/sports-betting/betrivers-bonus-code/)
-        *   [BetMGM Bonus Code](https://www.lineups.com/sports-betting/betmgm-promo-code/)
-        *   [DraftKings Promo Code](https://www.lineups.com/sports-betting/draftkings-promo-code/)
-        *   [FanDuel Promo Code](https://www.lineups.com/sports-betting/fanduel-promo-code/)
-        *   [Fanatics Sportsbook Promo](https://www.lineups.com/sports-betting/fanatics-sportsbook-promo/)
-        *   [Hard Rock Bet Promo Code](https://www.lineups.com/sports-betting/hard-rock-bet-promo/)
-
-        *   [Best Sportsbooks & Sports Betting Sites](https://www.lineups.com/sports-betting/)
-    *   [Where is Sports Betting Legal in the US?](https://www.lineups.com/sports-betting/states/)
-    *   [Top Sports Betting Apps](https://www.lineups.com/sports-betting/)
-    *   [New Betting Sites](https://www.lineups.com/sports-betting/)
-    *   [Fastest Payout Betting Sites](https://www.lineups.com/sports-betting/fast-withdrawal/)Submenu opener 
-
-                *   [![Image 2: Venmo Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/venmo-logo-40x40-1.webp)Venmo Betting Sites](https://www.lineups.com/sports-betting/venmo/)
-        *   [![Image 3: PayPal Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/paypal-logo-40x40-1.webp)PayPal Betting Sites](https://www.lineups.com/sports-betting/paypal/)
-
-    *   [List of Online Sportsbooks](https://www.lineups.com/sports-betting/)
-    *   [Live Betting Sites](https://www.lineups.com/sports-betting/)
-
-        *   🍁 CANADA 🍁
-    *   [Canada Sports Betting](https://www.lineups.com/sports-betting/canada/)Submenu opener 
-
-                *   [Alberta Sports Betting NEW](https://www.lineups.com/sports-betting/canada/alberta/)
-        *   [Ontario Sports Betting](https://www.lineups.com/sports-betting/canada/ontario/)
-
-*   [Prediction Markets](https://www.lineups.com/prediction-markets/)Submenu opener 
-
-        *   TOP PREDICTION MARKETS
-    *   [![Image 4: Fanduel Predicts](https://www.lineups.com/wp-content/uploads/2026/08/fanduel-logo-40x40-2.webp)Fanduel Predicts TOP CHOICE](https://www.lineups.com/prediction-markets/fanduel-predicts-promo-code/)
-    *   [![Image 5: OG.com](https://www.lineups.com/wp-content/uploads/2026/08/og-com-logo-40x40-1.webp)OG.com](https://www.lineups.com/prediction-markets/og-com-promo-code/)
-    *   [![Image 6: Polymarket](https://www.lineups.com/wp-content/uploads/2026/08/polymarket-logo-40x40-1.webp)Polymarket](https://www.lineups.com/prediction-markets/polymarket-promo-code/)
-    *   [![Image 7: ProphetX](https://www.lineups.com/wp-content/uploads/2026/08/prophetx-logo-40x40-1.webp)ProphetX](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
-    *   [![Image 8: DraftKings Predictions](https://www.lineups.com/wp-content/uploads/2026/08/draftkings-logo-40x40-1.webp)DraftKings Predictions](https://www.lineups.com/prediction-markets/draftkings-predictions-promo-code/)
-    *   [![Image 9: Crypto.com](https://www.lineups.com/wp-content/uploads/2026/08/crypto-com-logo-40x40-1.webp)Crypto.com](https://www.lineups.com/prediction-markets/crypto-com-promo-code/)
-    *   [![Image 10: MooMoo](https://www.lineups.com/wp-content/uploads/2026/08/moomoo-5-1-110x110.png)MooMoo](https://www.lineups.com/prediction-markets/moomoo/)
-    *   [![Image 11: Gemini](https://www.lineups.com/wp-content/uploads/2026/10/gemini.svg)Gemini](https://www.lineups.com/prediction-markets/gemini-promo-code/)
-
-        *   Other Prediction Markets Platforms Submenu opener 
-
-                *   [Fanatics Market](https://www.lineups.com/prediction-markets/fanatics-markets-promo-code/)
-        *   [Forecastex](https://www.lineups.com/prediction-markets/forecastex-promo-code/)
-        *   [Kalshi](https://www.lineups.com/prediction-markets/kalshi-promo-code/)
-
-                *   [Novig](https://www.lineups.com/prediction-markets/novig-promo-code/)
-        *   [PredictIt](https://www.lineups.com/prediction-markets/predictit-promo-code/)
-        *   [Underdog Prediction](https://www.lineups.com/prediction-markets/underdog-prediction-market-promo-code/)
-
-    *   [Prediction Markets Tools](https://www.lineups.com/prediction-markets/tools/)Submenu opener 
-
-                *   [ArbBets Explained](https://www.lineups.com/prediction-markets/tools/arbbets/)
-        *   [Stand.trade Review](https://www.lineups.com/prediction-markets/tools/stand-trade/)
-        *   [Mention Metrix Review](https://www.lineups.com/prediction-markets/tools/mention-metrix/)
-
-                *   [Rainmaker AI Guide](https://www.lineups.com/prediction-markets/tools/rainmaker-ai/)
-        *   [Hashdive Review](https://www.lineups.com/prediction-markets/tools/hashdive/)
-
-*   [Online Casinos](https://www.lineups.com/online-casinos/)Submenu opener 
-
-        *   [Online Casino Bonuses](https://www.lineups.com/online-casinos/bonus/)
-    *   [Online Casino No Deposit Bonuses](https://www.lineups.com/online-casinos/no-deposit-bonus/)
-    *   [Casino Apps](https://www.lineups.com/online-casinos/apps/)
-    *   [Online Casino Games](https://www.lineups.com/online-casinos/games/)
-
-        *   Online Casino Reviews & Promo Codes Submenu opener 
-
-                *   [bet365 Casino](https://www.lineups.com/online-casinos/bet365-casino-bonus/)
-        *   [Bally Casino](https://www.lineups.com/online-casinos/bally-casino-promo-code/)
-        *   [BetMGM Casino](https://www.lineups.com/online-casinos/betmgm-casino-bonus-code/)
-        *   [BetRivers Casino](https://www.lineups.com/online-casinos/betrivers-casino-bonus-code/)
-        *   [Caesars Casino](https://www.lineups.com/online-casinos/caesars-casino-promo-code/)
-        *   [DraftKings Casino](https://www.lineups.com/online-casinos/draftkings-casino-promo-code/)
-        *   [Fanatics Casino](https://www.lineups.com/online-casinos/fanatics-casino-promo-code/)
-        *   [FanDuel Casino](https://www.lineups.com/online-casinos/fanduel-casino-promo-code/)
-        *   [Golden Nugget Casino](https://www.lineups.com/online-casinos/golden-nugget-casino-bonus-code/)
-        *   [Monopoly Casino](https://www.lineups.com/online-casinos/monopoly-casino-promo-code/)
-
-        *   WHERE TO PLAY ONLINE CASINO Submenu opener 
-
-                *   [Connecticut Online Casinos](https://www.lineups.com/online-casinos/connecticut/)
-        *   [Michigan Online Casinos](https://www.lineups.com/online-casinos/michigan/)
-        *   [New Jersey Online Casinos](https://www.lineups.com/online-casinos/new-jersey/)
-        *   [Pennsylvania Online Casinos](https://www.lineups.com/online-casinos/pennsylvania/)
-        *   [West Virginia Online Casinos](https://www.lineups.com/online-casinos/west-virginia/)
-
-    *   🍁 CANADA 🍁
-    *   [Canada Online Casinos](https://www.lineups.com/online-casinos/canada/)Submenu opener 
-
-                *   [Alberta Online Casinos NEW](https://www.lineups.com/online-casinos/canada/alberta/)
-        *   [Ontario Online Casinos](https://www.lineups.com/online-casinos/canada/ontario/)
-
-*   [Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/)Submenu opener 
-
-        *   [New Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/new/)
-    *   [Top Sweepstakes Casino Apps](https://www.lineups.com/sweepstakes-casinos/apps/)
-    *   [Sweepstakes Casino No Deposit Bonuses](https://www.lineups.com/sweepstakes-casinos/no-deposit-bonus/)
-    *   [Social Casinos](https://www.lineups.com/social-casinos/)
-
-        *   BEST BONUSES FOR YOU HOT Submenu opener 
-
-                *   [Crown Coins Promo Code](https://www.lineups.com/sweepstakes-casinos/crown-coins-casino/promo-code/)
-        *   [WOW Vegas Promo Codes](https://www.lineups.com/sweepstakes-casinos/wow-vegas/promo-code/)
-        *   [Megabonanza Casino Promo Code](https://www.lineups.com/sweepstakes-casinos/megabonanza/promo-code/)
-
-        *   [Sweepstakes Casino Games](https://www.lineups.com/sweepstakes-casinos/games/)Submenu opener 
-
-                *   [10 Best Chumba Slots](https://www.lineups.com/sweepstakes-casinos/chumba-casino/slots/)
-        *   [Top 5 Slots on MegaBonanza](https://www.lineups.com/sweepstakes-casinos/megabonanza/slots/)
-
-*   [Articles](https://www.lineups.com/articles/)
-
-![Image 12: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
-
-![Image 13: Coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000![Image 14: dropdown toggle](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/arrow-next.svg)Toggle gamification menu
-
-![Image 15: Reward coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)
-
-+0 coins
-
-![Image 16: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
-
-[--](https://www.lineups.com/profile/)[![Image 17](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)--](https://www.lineups.com/profile/?section=tab-history)
-
-![Image 18](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000 coins[Go to Rewards](https://www.lineups.com/profile/?section=tab-shop)
-
-[Don't break the chain. Log in tomorrow for more coins. You have completed your 7 day streak! 00 HRS 00 MIN 00 SEC](https://www.lineups.com/profile/?section=tab-earn)
-
-🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
-
-🎉 Check out the Bonus+ Shop to see what your Coins can get you.
-
-[Refer a Friend for 500 Coins](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/#refer)
-
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=08a152b32a)[Go to profile](https://www.lineups.com/profile/)
-
-Your free Bonus+ account
-
-🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
-
-[Sign up with email +500 ![Image 19](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/#register)
-
-Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are, how to earn them, and what you can redeem them for.
-
-[Earn Coins Guidelines](https://www.lineups.com/bonus-plus/earning-coins/)
-
-Already a member?[Login](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/#login)
-
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
-
-Notifications Your inbox All Notifications
-
-![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
-Your command centre for offers
-
-[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)9 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
-
-![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-# Spurs-Celtics NBA Cup Final Picks, Predictions & Odds for Friday, December 11, 2026
-
- Check out the Spurs vs. Celtics NBA Cup Final game preview on Friday, December 11 with picks, predictions and odds from Lineups.com. 
-
-![Image 26: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-760x400.jpg)
-
-![Image 27: Thom Cunningham Avatar](https://www.lineups.com/wp-content/uploads/2026/10/Thomas-Cunningham-Lineups-Author-500x500-1-120x120.webp)
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)
-
-3 mins read Published: Dec. 11, 2026 Updated: Dec. 11, 2026
-
-![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
-
-[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/&title=Spurs-Celtics%20NBA%20Cup%20Final%20Picks,%20Predictions%20&%20Odds%20for%20Friday,%20December%2011,%202026)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=Spurs-Celtics%20NBA%20Cup%20Final%20Picks,%20Predictions%20&%20Odds%20for%20Friday,%20December%2011,%202026&body=https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
-
-[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/_TJKC_)[![Image 35: linkedin icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/linkedin.svg)](https://www.linkedin.com/in/thom-cunningham-b2160063)[![Image 36: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:thomas.cunningham@catenamedia.com)
-
-**Best Bet:****[O213.5 (-106) at FanDuel](https://www.lineups.com/claim/fanduel-sportsbook/)[](https://www.lineups.com/claim/betmgm-sportsbook/)**
-
-**Score Prediction: Spurs 109, Celtics 105**
-
-[![Image 37: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
-
-**Get $200** in Bonus Bets 
-
-**Get $200** in Bonus Bets 
-
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
-
-T&Cs Apply. View Here.
-
-- [x] 
-
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
-
- 
-
-*   Bet $5 ONCE, Get $20 in Bonus Bets Every Day for 10 days (Up to $200 Total)
-
-*   Available on Desktop, Android & iOS
-
-*   Easy Deposits, Fast Withdrawals
-
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
-
-## The Pick: Spurs 109, Celtics 105
-
-We’ll try the Over based on various data points from San Antonio along with the head-to-head trends, while also looking at some possible props for Wembanyama.
-
-## Game Betting Analysis
-
-The data is leaning towards the Over, so we’ll explore those waters. The Spurs are on a current 4-1 Over run through their last five games, also holding down an 11-6 O/U mark when playing away from San Antonio and coming off a win. Also, the Over has hit in three of the last four meetings – so we’ll side with the above data while the spread also leans in San Antonio’s favor. The Spurs have covered four straight games when facing the Celtics, but San Antonio’s 10-15 ATS mark this season does worry us, so we’ll stay clear of the ATS market here. Wembanyama also has a solid price to test for his Over 29.5 points total, getting -120 to hit 30 points or more – which he has done in seven of eight games. He has also hit three or more three-pointers in three straight games, getting plus-value to go Over 2.5 shots made from beyond the arc.
-
-* * *
-
-## Spurs-Celtics Odds (Spread, Moneyline, Over/Under)
-
-[](https://www.lineups.com/)7:00p
-
-![Image 38: SAN](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10218.png)
-
-SAN
-
-Spurs
-
-![Image 39: BOS](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10189.png)
-
-BOS
-
-Celtics
-
-Spread
-
- 
-
-[-2.5 _(48¢)_ _(SAN)_![Image 40](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/681339/kalshi_ia)
-
-[+2.5 _(51¢)_ _(SAN)_![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/681339/kalshi_ia)
-
-Money
-
-Line
-
- 
-
-[53¢_(SAN)_![Image 42](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/681339/polymarket_ia)
-
-[46¢_(BOS)_![Image 43](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/681339/kalshi_ia)
-
-Over
-
-Under
-
- 
-
-[> 213.5 _(51¢)_ _(O/U)_![Image 44](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/681339/kalshi_ia)[< 214.5 _(-110)_ _(O/U)_![Image 45](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/mgm.svg)](https://lineups.go.metabet.io/bet/681339/mgm_ia?overUnderLineUnder)
-
-[![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=681339 "Powered by MetaBet")[](https://www.metabet.io/odds)
-
-## Deciding Factor: Victor Wembanyama’s Historic Surge vs. Boston’s Newly Reinforced Front Line
-
-San Antonio enters the NBA Cup Final as the league’s best team by record at 20-5 with a plus-10.6 point differential, and the headline reason is the player wearing No. 1. Wembanyama has rattled off four straight 30-point games, capped by a 40-point, 10-rebound, seven-block eruption in a 126-105 rout of these same Celtics on November 29 and a 35-point, 14-rebound, three-block semifinal takedown of Memphis in which he scored 20 of San Antonio’s 28 first-quarter points on four three-pointers. He’s listed with a questionable tag due to lower-body soreness after briefly heading to the locker room in that semifinal, but every indication points to him suiting up for the league’s marquee in-season stage, and oddsmakers have priced the Spurs as roughly -145 to -150 favorites (-2.5 on the spread) largely because of what he represents on both ends: a go-to isolation scorer who also erases shots at the rim. If Wembanyama plays anywhere near his recent form, San Antonio’s half-court offense, which has leaned on him and De’Aaron Fox all postseason tournament, should again be the hardest matchup Boston has faced all year.
-
-The Celtics, meanwhile, head into the rematch with a critical difference from that November 29 blowout: Mitchell Robinson is back. Robinson was unavailable for the first meeting, and his return has visibly changed Boston’s math on defense and the glass — he grabbed 15 rebounds and posted a plus-26 mark in just 21 minutes in the semifinal win over Atlanta, the kind of rim-deterrence and second-chance limitation that was completely absent when Wembanyama torched them a few weeks ago. Boston also arrives with its own closing stat worth noting: a bench unit averaging 40.6 points per game, seventh-most in the league, led by Payton Pritchard’s second straight 20-point outing (20 points, five assists against Atlanta), giving Jayson Tatum — fresh off 33 points and seven threes in the semifinal — more support than San Antonio’s own depth chart can currently match, with Dylan Harper’s ankle unresolved and Keldon Johnson dealing with a hamstring issue after the Memphis win. If Robinson can keep controlling the defensive glass against Wembanyama the way he did against Atlanta’s frontcourt, and Boston’s bench keeps producing at that rate while San Antonio’s supporting cast is shorthanded, the Celtics have a real path to springing the upset as home-feel underdogs on a neutral floor.
-
-* * *
-
-## Game Information
-
-*   **Date:** Friday, December 11, 2026
-*   **Kickoff:** 8:00 p.m. (ET)
-*   **Network:** APVO
-*   **Location:** Indianapolis, Indiana
-*   **Venue:** Hinkle Fieldhouse – n/a
-
-## Key Players
-
-### **San Antonio Spurs**
-
-*   Victor Wembanyama — **Last Game**: 35 points, 14 rebounds
-*   Stephon Castle — **Last Game**: 20 points
-
-### ****Boston Celtics****
-
-*   Jayson Tatum — **Last Game**: 33 points, 10 rebounds
-*   Derrick White — **Last Game**: 16 points, 5 assists
-
-_Photo Credit: REUTERS_
-
- 🔥 Get $4,000+ in Bonuses 
-
- Our top sportsbook offers right now 
-
- BetMGM 
-
- Up to $1,500 in Bonus Bets if First Wager Loses 
-
-[Claim Now](https://www.lineups.com/claim/betmgm-sportsbook/)
-
- Fanatics 
-
- Up to $1,000 In FanCash Matched Bets 
-
-[Claim Now](https://www.lineups.com/claim/fanatics-sportsbook/)
-
- bet365 
-
- Bet $10, Get $200 In Bonus Bets Win or Lose 
-
-[Claim Now](https://www.lineups.com/claim/bet365-sportsbook/)
-
-[See All Sportsbook Promos →](https://www.lineups.com/sports-betting/promos/)
-
-## Latest Betting News
-
-[![Image 47: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-
-[](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-#### [](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-
-[![Image 48: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-150x150.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
-
-[](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
-#### [](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)[NBA Cup Player Props Today: Stephon Castle and Paul George Best Bets](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
-
-[![Image 49: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-
-[](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-#### [](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)[NHL Goal Picks Today: Quinton Byfield, Michael Bunting & Andrei Svechnikov Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-
-[![Image 50: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-150x150.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-#### [](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[![Image 51: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-
-[](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)[NBA Player Props Today: Desmond Bane, James Harden and Ivica Zubac Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-
-About the Author
-
-[VIEW ALL POSTS](https://www.lineups.com/author/thom-cunningham/)
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)
-
-[![Image 52: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/_TJKC_)[![Image 53: linkedin icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/linkedin.svg)](https://www.linkedin.com/in/thom-cunningham-b2160063)[![Image 54: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:thomas.cunningham@catenamedia.com)
-
-Thom Cunningham is the Lineups.com News Editor. He has worked in sports media for almost two decades as a content producer, including roles at Spectrum, VegasInsider.com, Oddschecker and VSiN. Over the last decade he has focused on the [sports betting](https://www.lineups.com/sports-betting/) and gaming space, tracking insights and data analytics and covering markets from the NFL to the Oscars. His MLB picks are also graded by [DailyOverlay](https://dailyoverlay.com/expert-grading/mlb-expert-grading/), which ranks industry experts.
-
-*   Expert on:
-*   [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-*   [College Football Articles](https://www.lineups.com/college-football-articles/)
-*   [Soccer Articles](https://www.lineups.com/soccer-articles/)
-*   [World Cup Articles](https://www.lineups.com/world-cup-articles/)
-*   [MLB Articles](https://www.lineups.com/mlb-articles/)
-
-[VIEW ALL POSTS](https://www.lineups.com/author/thom-cunningham/)
-
- Related Stories 
-
-[![Image 55: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-
- Our best DraftKings DFS value plays for Spurs vs. Celtics in the NBA Cup Final, built around salary, matchup, and recent form. 
-
-[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 11, 2026
-
-[![Image 56: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-390x230.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA Cup Player Props Today: Stephon Castle and Paul George Best Bets](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
-
- Our best NBA Cup Final player prop picks for Spurs vs. Celtics with plays on Stephon Castle and Paul George provided by Lineups.com. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 11, 2026
-
-[![Image 57: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Goal Picks Today: Quinton Byfield, Michael Bunting & Andrei Svechnikov Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-
- Check out the best NHL goal picks today for games on Friday, December 11 with Byfield, Bunting & Svechnikov as best bets. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
-
-[![Image 58: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-390x230.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
- Our top NBA DraftKings value plays, with Tyrese Haliburton, Scottie Barnes, and Josh Hart leading the best DFS picks. 
-
-[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 10, 2026
-
-[![Image 59: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA Player Props Today: Desmond Bane, James Harden and Ivica Zubac Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-
- Our best NBA player prop picks and best bets for today's games with plays on Desmond Bane, James Harden and Ivica Zubac from Lineups.com. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 10, 2026
-
-[![Image 60: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
- Our top NHL DraftKings value plays with Mark Scheifele, Robert Thomas, and Steven Stamkos leading the best DFS picks. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 10, 2026
-
-lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
-
-For U.S. problem gambling help: call 1-800-GAMBLER or visit ncpgambling.org 21+ only. Please play responsibly.
-
-For Alberta: 18+ only. Only play with operators authorised in your province. Gambling problem? Call the Addiction Helpline at 1-866-332-2322 (24/7). Please gamble responsibly.
-
-For Ontario: 19+ only. Only play with operators authorised in your province. Gambling problem? Call ConnexOntario at 1-866-531-2600 (24/7). Please gamble responsibly.
-
-Affiliate disclosure: Some links may earn us compensation. This doesn’t influence our editorial content. Offers and terms can change—always check the operator’s official terms.
-
-Sports
-
-[NFL](https://www.lineups.com/nfl/)
-
-[NBA](https://www.lineups.com/nba/)
-
-[MLB](https://www.lineups.com/mlb/)
-
-[NHL](https://www.lineups.com/nhl/)
-
-[College Football](https://www.lineups.com/college-football/)
-
-[College Basketball](https://www.lineups.com/college-basketball/)
-
-[WNBA](https://www.lineups.com/wnba/)
-
-[Soccer](https://www.lineups.com/soccer/)
-
-[Golf](https://www.lineups.com/golf/)
-
-[Tennis](https://www.lineups.com/tennis/)
-
-[UFC](https://www.lineups.com/ufc/)
-
-Betting & Predictions
-
-[Sports Betting](https://www.lineups.com/sports-betting/)
-
-[Prediction Markets](https://www.lineups.com/prediction-markets/)
-
-[DFS Sites](https://www.lineups.com/dfs-sites/)
-
-[Fantasy Football](https://www.lineups.com/fantasy-football/)
-
-Casino & Lottery
-
-[Online Casinos](https://www.lineups.com/online-casinos/)
-
-[List of Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/#list)
-
-[Social Casinos](https://www.lineups.com/social-casinos/)
-
-[Online Lottery](https://www.lineups.com/online-lottery/)
-
-Company
-
-[About Us](https://www.lineups.com/about/)
-
-[Contact](https://www.lineups.com/about/contact/)
-
-[Sitemap](https://www.lineups.com/sitemap/)
-
-[Our Experts](https://www.lineups.com/authors/)
-
-Terms
-
-[Terms Of Use](https://www.lineups.com/about/terms/)
-
-[Privacy Policy](https://www.lineups.com/about/privacy-policy/)
-
-[Responsible Gaming](https://www.lineups.com/responsible-gambling/)
-
-[License](https://www.lineups.com/about/license/)
-
-Lineups brings you sports odds, stats, schedules and expert guides to sports betting, online casinos and prediction markets.
-
-[Sports Calendar 2026](https://www.lineups.com/sports-events-calendar/)
-
-Search..
-
-You must be 21+ years old to wager. Bet within your means. If you have a gambling problem, call 1-800-GAMBLER. Copyright © 2026 Catena Operations Ltd. 
-
-[Visit our Facebook](https://www.facebook.com/lineups)
-
-[Visit our X](https://x.com/Lineups_US)
-
-[Visit our YouTube](https://www.youtube.com/@Lineups)
-
-
-
----
-## SOURCE: https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/
-
-Title: NBA Cup Player Props Today: Castle and George Best Bets
-
-URL Source: https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/
-
-Published Time: 2026-12-11T06:12:19-05:00
-
-Markdown Content:
-[Skip to content](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/#main-site-content)
-
-[To Top](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/#top)
-
-- [x] 
-
-[![Image 1: Lineups Logo](https://www.lineups.com/wp-content/uploads/2026/09/Logo.svg)Lineups](https://www.lineups.com/) Toggle Menu  
-
-*   [NFL Week 14](https://www.lineups.com/nfl/)Submenu opener 
-
-        *   [NFL Schedule TODAY](https://www.lineups.com/nfl/schedule/)
-    *   [NFL Betting Sites TOP](https://www.lineups.com/sports-betting/nfl/)Submenu opener 
-
-                *   [NFL Betting Promos](https://www.lineups.com/sports-betting/nfl/promos/)
-        *   [NFL Betting Trends](https://www.lineups.com/nfl/odds/betting-trends/)
-
-    *   [NFL Articles](https://www.lineups.com/nfl-articles/)
-
-        *   [NFL Betting Odds](https://www.lineups.com/nfl/odds/)Submenu opener 
-
-                *   [Sunday Night Football Odds](https://www.lineups.com/nfl/odds/snf/)
-        *   [Monday Night Football Odds](https://www.lineups.com/nfl/odds/mnf/)
-        *   [Thursday Night Football Odds](https://www.lineups.com/nfl/odds/tnf/)
-        *   [NFL Player Props Odds](https://www.lineups.com/nfl/odds/player-props/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NFL Depth Charts](https://www.lineups.com/nfl/depth-charts/)
-        *   [NFL Teams](https://www.lineups.com/nfl/teams/)
-        *   [NFL Rosters](https://www.lineups.com/nfl/roster/)
-        *   [NFL Players](https://www.lineups.com/nfl/players/)
-        *   [NFL Standings](https://www.lineups.com/nfl/standings/)
-        *   [NFL Injuries](https://www.lineups.com/nfl/player-injuries/)
-        *   [NFL Matchups](https://www.lineups.com/nfl/matchups/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [NFL Team Stats](https://www.lineups.com/nfl/team-stats/)
-        *   [NFL Redzone Stats](https://www.lineups.com/nfl/redzone/)
-        *   [NFL Snap Counts](https://www.lineups.com/nfl/snap-counts/)
-        *   [NFL Time of Possession](https://www.lineups.com/nfl/time-of-possession/)
-        *   [NFL Team Rankings](https://www.lineups.com/nfl/team-rankings/)
-        *   [NFL Projections](https://www.lineups.com/nfl/dfs-projections/)
-
-*   [NBA](https://www.lineups.com/nba/)Submenu opener 
-
-        *   [NBA Schedule TODAY](https://www.lineups.com/nba/schedule/)
-    *   BETTING & ODDS GET READY Submenu opener 
-
-                *   [NBA Betting Sites](https://www.lineups.com/sports-betting/nba/)
-        *   [NBA Odds](https://www.lineups.com/nba/odds/)
-        *   [NBA Betting Trends](https://www.lineups.com/nba/odds/betting-trends/)
-
-    *   [NBA Articles](https://www.lineups.com/nba-articles/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NBA Starting Lineups](https://www.lineups.com/nba/lineups/)
-        *   [NBA Rosters](https://www.lineups.com/nba/roster/)
-        *   [NBA Teams](https://www.lineups.com/nba/teams/)
-        *   [NBA Players](https://www.lineups.com/nba/players/)
-        *   [NBA Matchups](https://www.lineups.com/nba/matchups/)
-        *   [NBA Depth Charts](https://www.lineups.com/nba/depth-charts/)
-        *   [NBA Injuries](https://www.lineups.com/nba/player-injuries/)
-        *   [NBA Standings](https://www.lineups.com/nba/standings/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [NBA Team Stats](https://www.lineups.com/nba/team-stats/)
-        *   [NBA Team Rankings](https://www.lineups.com/nba/team-rankings/)
-        *   [NBA Projected Minutes](https://www.lineups.com/nba/nba-player-minutes-per-game/)
-        *   [NBA Fantasy Projections](https://www.lineups.com/nba/nba-fantasy-basketball-projections/)
-
-*   [MLB](https://www.lineups.com/mlb/)Submenu opener 
-
-        *   [MLB Schedule TODAY](https://www.lineups.com/mlb/schedule/)
-    *   BETTING & ODDS GET READY Submenu opener 
-
-                *   [Best MLB Betting Sites](https://www.lineups.com/sports-betting/mlb/)
-        *   [MLB Odds](https://www.lineups.com/mlb/odds/)
-        *   [MLB Betting Trends](https://www.lineups.com/mlb/odds/betting-trends/)
-
-    *   [MLB Articles](https://www.lineups.com/mlb-articles/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [MLB Starting Lineups](https://www.lineups.com/mlb/lineups/)
-        *   [MLB Probable Pitchers](https://www.lineups.com/mlb/probable-pitchers/)
-        *   [MLB Rosters](https://www.lineups.com/mlb/roster/)
-        *   [MLB Teams](https://www.lineups.com/mlb/teams/)
-        *   [MLB Players](https://www.lineups.com/mlb/players/)
-        *   [MLB Matchups](https://www.lineups.com/mlb/matchups/)
-        *   [MLB Depth Charts](https://www.lineups.com/mlb/depth-charts/)
-        *   [MLB Injuries](https://www.lineups.com/mlb/player-injuries/)
-        *   [MLB Standings](https://www.lineups.com/mlb/standings/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [MLB Team Stats](https://www.lineups.com/mlb/team-stats/)
-        *   [MLB Team Rankings](https://www.lineups.com/mlb/team-rankings/)
-        *   [MLB Fantasy Projections](https://www.lineups.com/mlb/fantasy-baseball-dfs-projections/)
-
-*   [NHL](https://www.lineups.com/nhl/)Submenu opener 
-
-        *   [NHL Schedule TODAY](https://www.lineups.com/nhl/schedule/)
-    *   [NHL Betting Sites](https://www.lineups.com/sports-betting/nhl/)Submenu opener 
-
-                *   [NHL Betting Trends](https://www.lineups.com/nhl/odds/betting-trends/)
-
-    *   [NHL Articles](https://www.lineups.com/nhl-articles/)
-
-        *   [NHL Betting Lines](https://www.lineups.com/nhl/odds/)Submenu opener 
-
-                *   [NHL Stanley Cup](https://www.lineups.com/nhl/odds/stanley-cup/)
-        *   [NHL Norris Trophy Odds](https://www.lineups.com/nhl/odds/norris/)
-        *   [NHL Calder Trophy Odds](https://www.lineups.com/nhl/odds/calder/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NHL Line Combinations](https://www.lineups.com/nhl/line-combinations/)
-        *   [NHL Starting Goalies](https://www.lineups.com/nhl/starting-goalies/)
-        *   [NHL Standings](https://www.lineups.com/nhl/standings/)
-
-    *   STATS & ANALYSIS Submenu opener 
-
-                *   [NHL Team Rankings](https://www.lineups.com/nhl/team-rankings/)
-        *   [NHL Fantasy Projections](https://www.lineups.com/nhl/dfs-projections/)
-
-*   [Sports Betting](https://www.lineups.com/sports-betting/)Submenu opener 
-
-        *   [Sportsbook Promos HOT](https://www.lineups.com/sports-betting/promos/)Submenu opener 
-
-                *   [bet365 Bonus Code](https://www.lineups.com/sports-betting/bet365-bonus-code/)Submenu opener 
-        *   [BetRivers Bonus Code](https://www.lineups.com/sports-betting/betrivers-bonus-code/)
-        *   [BetMGM Bonus Code](https://www.lineups.com/sports-betting/betmgm-promo-code/)
-        *   [DraftKings Promo Code](https://www.lineups.com/sports-betting/draftkings-promo-code/)
-        *   [FanDuel Promo Code](https://www.lineups.com/sports-betting/fanduel-promo-code/)
-        *   [Fanatics Sportsbook Promo](https://www.lineups.com/sports-betting/fanatics-sportsbook-promo/)
-        *   [Hard Rock Bet Promo Code](https://www.lineups.com/sports-betting/hard-rock-bet-promo/)
-
-        *   [Best Sportsbooks & Sports Betting Sites](https://www.lineups.com/sports-betting/)
-    *   [Where is Sports Betting Legal in the US?](https://www.lineups.com/sports-betting/states/)
-    *   [Top Sports Betting Apps](https://www.lineups.com/sports-betting/)
-    *   [New Betting Sites](https://www.lineups.com/sports-betting/)
-    *   [Fastest Payout Betting Sites](https://www.lineups.com/sports-betting/fast-withdrawal/)Submenu opener 
-
-                *   [![Image 2: Venmo Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/venmo-logo-40x40-1.webp)Venmo Betting Sites](https://www.lineups.com/sports-betting/venmo/)
-        *   [![Image 3: PayPal Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/paypal-logo-40x40-1.webp)PayPal Betting Sites](https://www.lineups.com/sports-betting/paypal/)
-
-    *   [List of Online Sportsbooks](https://www.lineups.com/sports-betting/)
-    *   [Live Betting Sites](https://www.lineups.com/sports-betting/)
-
-        *   🍁 CANADA 🍁
-    *   [Canada Sports Betting](https://www.lineups.com/sports-betting/canada/)Submenu opener 
-
-                *   [Alberta Sports Betting NEW](https://www.lineups.com/sports-betting/canada/alberta/)
-        *   [Ontario Sports Betting](https://www.lineups.com/sports-betting/canada/ontario/)
-
-*   [Prediction Markets](https://www.lineups.com/prediction-markets/)Submenu opener 
-
-        *   TOP PREDICTION MARKETS
-    *   [![Image 4: Fanduel Predicts](https://www.lineups.com/wp-content/uploads/2026/08/fanduel-logo-40x40-2.webp)Fanduel Predicts TOP CHOICE](https://www.lineups.com/prediction-markets/fanduel-predicts-promo-code/)
-    *   [![Image 5: OG.com](https://www.lineups.com/wp-content/uploads/2026/08/og-com-logo-40x40-1.webp)OG.com](https://www.lineups.com/prediction-markets/og-com-promo-code/)
-    *   [![Image 6: Polymarket](https://www.lineups.com/wp-content/uploads/2026/08/polymarket-logo-40x40-1.webp)Polymarket](https://www.lineups.com/prediction-markets/polymarket-promo-code/)
-    *   [![Image 7: ProphetX](https://www.lineups.com/wp-content/uploads/2026/08/prophetx-logo-40x40-1.webp)ProphetX](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
-    *   [![Image 8: DraftKings Predictions](https://www.lineups.com/wp-content/uploads/2026/08/draftkings-logo-40x40-1.webp)DraftKings Predictions](https://www.lineups.com/prediction-markets/draftkings-predictions-promo-code/)
-    *   [![Image 9: Crypto.com](https://www.lineups.com/wp-content/uploads/2026/08/crypto-com-logo-40x40-1.webp)Crypto.com](https://www.lineups.com/prediction-markets/crypto-com-promo-code/)
-    *   [![Image 10: MooMoo](https://www.lineups.com/wp-content/uploads/2026/08/moomoo-5-1-110x110.png)MooMoo](https://www.lineups.com/prediction-markets/moomoo/)
-    *   [![Image 11: Gemini](https://www.lineups.com/wp-content/uploads/2026/10/gemini.svg)Gemini](https://www.lineups.com/prediction-markets/gemini-promo-code/)
-
-        *   Other Prediction Markets Platforms Submenu opener 
-
-                *   [Fanatics Market](https://www.lineups.com/prediction-markets/fanatics-markets-promo-code/)
-        *   [Forecastex](https://www.lineups.com/prediction-markets/forecastex-promo-code/)
-        *   [Kalshi](https://www.lineups.com/prediction-markets/kalshi-promo-code/)
-
-                *   [Novig](https://www.lineups.com/prediction-markets/novig-promo-code/)
-        *   [PredictIt](https://www.lineups.com/prediction-markets/predictit-promo-code/)
-        *   [Underdog Prediction](https://www.lineups.com/prediction-markets/underdog-prediction-market-promo-code/)
-
-    *   [Prediction Markets Tools](https://www.lineups.com/prediction-markets/tools/)Submenu opener 
-
-                *   [ArbBets Explained](https://www.lineups.com/prediction-markets/tools/arbbets/)
-        *   [Stand.trade Review](https://www.lineups.com/prediction-markets/tools/stand-trade/)
-        *   [Mention Metrix Review](https://www.lineups.com/prediction-markets/tools/mention-metrix/)
-
-                *   [Rainmaker AI Guide](https://www.lineups.com/prediction-markets/tools/rainmaker-ai/)
-        *   [Hashdive Review](https://www.lineups.com/prediction-markets/tools/hashdive/)
-
-*   [Online Casinos](https://www.lineups.com/online-casinos/)Submenu opener 
-
-        *   [Online Casino Bonuses](https://www.lineups.com/online-casinos/bonus/)
-    *   [Online Casino No Deposit Bonuses](https://www.lineups.com/online-casinos/no-deposit-bonus/)
-    *   [Casino Apps](https://www.lineups.com/online-casinos/apps/)
-    *   [Online Casino Games](https://www.lineups.com/online-casinos/games/)
-
-        *   Online Casino Reviews & Promo Codes Submenu opener 
-
-                *   [bet365 Casino](https://www.lineups.com/online-casinos/bet365-casino-bonus/)
-        *   [Bally Casino](https://www.lineups.com/online-casinos/bally-casino-promo-code/)
-        *   [BetMGM Casino](https://www.lineups.com/online-casinos/betmgm-casino-bonus-code/)
-        *   [BetRivers Casino](https://www.lineups.com/online-casinos/betrivers-casino-bonus-code/)
-        *   [Caesars Casino](https://www.lineups.com/online-casinos/caesars-casino-promo-code/)
-        *   [DraftKings Casino](https://www.lineups.com/online-casinos/draftkings-casino-promo-code/)
-        *   [Fanatics Casino](https://www.lineups.com/online-casinos/fanatics-casino-promo-code/)
-        *   [FanDuel Casino](https://www.lineups.com/online-casinos/fanduel-casino-promo-code/)
-        *   [Golden Nugget Casino](https://www.lineups.com/online-casinos/golden-nugget-casino-bonus-code/)
-        *   [Monopoly Casino](https://www.lineups.com/online-casinos/monopoly-casino-promo-code/)
-
-        *   WHERE TO PLAY ONLINE CASINO Submenu opener 
-
-                *   [Connecticut Online Casinos](https://www.lineups.com/online-casinos/connecticut/)
-        *   [Michigan Online Casinos](https://www.lineups.com/online-casinos/michigan/)
-        *   [New Jersey Online Casinos](https://www.lineups.com/online-casinos/new-jersey/)
-        *   [Pennsylvania Online Casinos](https://www.lineups.com/online-casinos/pennsylvania/)
-        *   [West Virginia Online Casinos](https://www.lineups.com/online-casinos/west-virginia/)
-
-    *   🍁 CANADA 🍁
-    *   [Canada Online Casinos](https://www.lineups.com/online-casinos/canada/)Submenu opener 
-
-                *   [Alberta Online Casinos NEW](https://www.lineups.com/online-casinos/canada/alberta/)
-        *   [Ontario Online Casinos](https://www.lineups.com/online-casinos/canada/ontario/)
-
-*   [Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/)Submenu opener 
-
-        *   [New Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/new/)
-    *   [Top Sweepstakes Casino Apps](https://www.lineups.com/sweepstakes-casinos/apps/)
-    *   [Sweepstakes Casino No Deposit Bonuses](https://www.lineups.com/sweepstakes-casinos/no-deposit-bonus/)
-    *   [Social Casinos](https://www.lineups.com/social-casinos/)
-
-        *   BEST BONUSES FOR YOU HOT Submenu opener 
-
-                *   [Crown Coins Promo Code](https://www.lineups.com/sweepstakes-casinos/crown-coins-casino/promo-code/)
-        *   [WOW Vegas Promo Codes](https://www.lineups.com/sweepstakes-casinos/wow-vegas/promo-code/)
-        *   [Megabonanza Casino Promo Code](https://www.lineups.com/sweepstakes-casinos/megabonanza/promo-code/)
-
-        *   [Sweepstakes Casino Games](https://www.lineups.com/sweepstakes-casinos/games/)Submenu opener 
-
-                *   [10 Best Chumba Slots](https://www.lineups.com/sweepstakes-casinos/chumba-casino/slots/)
-        *   [Top 5 Slots on MegaBonanza](https://www.lineups.com/sweepstakes-casinos/megabonanza/slots/)
-
-*   [Articles](https://www.lineups.com/articles/)
-
-![Image 12: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
-
-![Image 13: Coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000![Image 14: dropdown toggle](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/arrow-next.svg)Toggle gamification menu
-
-![Image 15: Reward coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)
-
-+0 coins
-
-![Image 16: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
-
-[--](https://www.lineups.com/profile/)[![Image 17](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)--](https://www.lineups.com/profile/?section=tab-history)
-
-![Image 18](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000 coins[Go to Rewards](https://www.lineups.com/profile/?section=tab-shop)
-
-[Don't break the chain. Log in tomorrow for more coins. You have completed your 7 day streak! 00 HRS 00 MIN 00 SEC](https://www.lineups.com/profile/?section=tab-earn)
-
-🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
-
-🎉 Check out the Bonus+ Shop to see what your Coins can get you.
-
-[Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/#refer)
-
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=08a152b32a)[Go to profile](https://www.lineups.com/profile/)
-
-Your free Bonus+ account
-
-🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
-
-[Sign up with email +500 ![Image 19](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/#register)
-
-Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are, how to earn them, and what you can redeem them for.
-
-[Earn Coins Guidelines](https://www.lineups.com/bonus-plus/earning-coins/)
-
-Already a member?[Login](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/#login)
-
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
-
-Notifications Your inbox All Notifications
-
-![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
-Your command centre for offers
-
- Loading notifications... 
-
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-# NBA Cup Player Props Today: Stephon Castle and Paul George Best Bets
-
- Our best NBA Cup Final player prop picks for Spurs vs. Celtics with plays on Stephon Castle and Paul George provided by Lineups.com. 
-
-![Image 24: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-760x400.jpg)
-
-![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
-
-3 mins read Published: Dec. 11, 2026 Updated: Dec. 11, 2026
-
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
-
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/&title=NBA%20Cup%20Player%20Props%20Today:%20Stephon%20Castle%20and%20Paul%20George%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Cup%20Player%20Props%20Today:%20Stephon%20Castle%20and%20Paul%20George%20Best%20Bets&body=https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
-
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
-
-Following a 13-game extravaganza Thursday, the spotlight shines bright on just a single game Friday – the Spurs-Celtics clash at TD Garden that will decide the winner of this season’s NBA Cup.
-
-The Spurs have a couple of potential absences – Dylan Harper and Victor Wembanyama – that would completely alter the outlook for the game.
-
-[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
-
-**Get $200** in Bonus Bets 
-
-**Get $200** in Bonus Bets 
-
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
-
-T&Cs Apply. View Here.
-
-- [x] 
-
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
-
- 
-
-*   Bet $5 ONCE, Get $20 in Bonus Bets Every Day for 10 days (Up to $200 Total)
-
-*   Available on Desktop, Android & iOS
-
-*   Easy Deposits, Fast Withdrawals
-
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
-
-With that in mind, let’s dive into a pair of player props for Friday’s NBA Cup showdown. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
-
-## **Best NBA Friday Props**
-
-*   Stephon Castle Over 16.5 Points
-*   Paul George Over 21.5 Points + Rebounds
-
-### **Stephon Castle (Spurs vs. Celtics) Over Points**
-
-As just alluded to, there’s a chance at least one of Harper or Wembanyama is sidelined for Friday’s matchup, and either scenario would be a positive development for Castle. The third-year wing is averaging a career-high 17.6 points with the help of career-best 40% three-point shooting, and he’s boasting a 24.1% usage rate and is putting up 17.5 field-goal + free-throw attempts per contest.
-
-Those numbers don’t take a potential Harper or Wemby absence into account. With Harper off the floor this season, Castle sports a 27.5% usage rate and is averaging 21.3 points per 36 minutes. Adding Wemby into that equation pushes those respective figures to a team-high 35.1% and 28.6, and with just Wemby off the court, Castle sits at 33.7% usage and 26.4 points per 36. The Celtics are far from an appealing matchup as a whole, but in what should be a tightly contested game, Castle has a very good shot at eclipsing 16.5 points for the 15th time in 25 games.
-
-**Original Line Publish:** 16.5
-
-### **Paul George (Celtics vs. Spurs) Over Points + Rebounds**
-
-George’s first season in Boston has gone well overall, posting his best scoring average, 18.6 points per contest, since the 2023-24 season with the Clippers and adding 5.3 rebounds per game as well. The veteran forward checks into Friday running hot, averaging 23.0 points + rebounds per contest over the last 12 games while putting up 18.0 field-goal + free-throw attempts per game.
-
-Despite some occasional scoring fluctuations, George has eclipsed 21.5 points + rebounds in 13 of 20 games, and he finished on the hook with 21 on one other occasion. George did struggle somewhat against the Spurs with 15 points + rebounds across 26 minutes on Nov. 29, but San Antonio has been a bit more vulnerable to fours over the last seven games while allowing 30.2 points + rebounds per contest in that span.
-
-**Original Line Publish:** 21.5
-
-_Photo Credit: REUTERS_
-
- 🔥 Get $4,000+ in Bonuses 
-
- Our top sportsbook offers right now 
-
- BetMGM 
-
- Up to $1,500 in Bonus Bets if First Wager Loses 
-
-[Claim Now](https://www.lineups.com/claim/betmgm-sportsbook/)
-
- Fanatics 
-
- Up to $1,000 In FanCash Matched Bets 
-
-[Claim Now](https://www.lineups.com/claim/fanatics-sportsbook/)
-
- bet365 
-
- Bet $10, Get $200 In Bonus Bets Win or Lose 
-
-[Claim Now](https://www.lineups.com/claim/bet365-sportsbook/)
-
-[See All Sportsbook Promos →](https://www.lineups.com/sports-betting/promos/)
-
-## Latest Betting News
-
-[![Image 35: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-
-[](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-#### [](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-
-[![Image 36: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-
-[](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-#### [](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)[NHL Goal Picks Today: Quinton Byfield, Michael Bunting & Andrei Svechnikov Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-
-[![Image 37: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-150x150.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-#### [](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[![Image 38: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-
-[](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)[NBA Player Props Today: Desmond Bane, James Harden and Ivica Zubac Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-
-[![Image 39: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-#### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NHL DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-About the Author
-
-[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
-
-[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
-
-Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
-
-*   Expert on:
-*   [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-*   [NBA Articles](https://www.lineups.com/nba-articles/)
-*   [NFL Articles](https://www.lineups.com/nfl-articles/)
-*   [WNBA Articles](https://www.lineups.com/wnba-articles/)
-*   [NBA Odds Articles](https://www.lineups.com/nba-odds-articles/)
-
-[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
-
- Related Stories 
-
-[![Image 42: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
-
- Our best DraftKings DFS value plays for Spurs vs. Celtics in the NBA Cup Final, built around salary, matchup, and recent form. 
-
-[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 11, 2026
-
-[![Image 43: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Goal Picks Today: Quinton Byfield, Michael Bunting & Andrei Svechnikov Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
-
- Check out the best NHL goal picks today for games on Friday, December 11 with Byfield, Bunting & Svechnikov as best bets. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
-
-[![Image 44: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-390x230.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
- Our top NBA DraftKings value plays, with Tyrese Haliburton, Scottie Barnes, and Josh Hart leading the best DFS picks. 
-
-[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 10, 2026
-
-[![Image 45: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA Player Props Today: Desmond Bane, James Harden and Ivica Zubac Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
-
- Our best NBA player prop picks and best bets for today's games with plays on Desmond Bane, James Harden and Ivica Zubac from Lineups.com. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 10, 2026
-
-[![Image 46: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
- Our top NHL DraftKings value plays with Mark Scheifele, Robert Thomas, and Steven Stamkos leading the best DFS picks. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 10, 2026
-
-[![Image 47: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Goal Picks Today: Connor McDavid, Kirill Kaprizov & Jimmy Snuggerud Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
-
- Check out the best NHL goal picks today for games on Thursday, December 10 with McDavid, Kaprizov & Snuggerud as best bets. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 10, 2026
-
-lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
-
-For U.S. problem gambling help: call 1-800-GAMBLER or visit ncpgambling.org 21+ only. Please play responsibly.
-
-For Alberta: 18+ only. Only play with operators authorised in your province. Gambling problem? Call the Addiction Helpline at 1-866-332-2322 (24/7). Please gamble responsibly.
-
-For Ontario: 19+ only. Only play with operators authorised in your province. Gambling problem? Call ConnexOntario at 1-866-531-2600 (24/7). Please gamble responsibly.
-
-Affiliate disclosure: Some links may earn us compensation. This doesn’t influence our editorial content. Offers and terms can change—always check the operator’s official terms.
-
-Sports
-
-[NFL](https://www.lineups.com/nfl/)
-
-[NBA](https://www.lineups.com/nba/)
-
-[MLB](https://www.lineups.com/mlb/)
-
-[NHL](https://www.lineups.com/nhl/)
-
-[College Football](https://www.lineups.com/college-football/)
-
-[College Basketball](https://www.lineups.com/college-basketball/)
-
-[WNBA](https://www.lineups.com/wnba/)
-
-[Soccer](https://www.lineups.com/soccer/)
-
-[Golf](https://www.lineups.com/golf/)
-
-[Tennis](https://www.lineups.com/tennis/)
-
-[UFC](https://www.lineups.com/ufc/)
-
-Betting & Predictions
-
-[Sports Betting](https://www.lineups.com/sports-betting/)
-
-[Prediction Markets](https://www.lineups.com/prediction-markets/)
-
-[DFS Sites](https://www.lineups.com/dfs-sites/)
-
-[Fantasy Football](https://www.lineups.com/fantasy-football/)
-
-Casino & Lottery
-
-[Online Casinos](https://www.lineups.com/online-casinos/)
-
-[List of Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/#list)
-
-[Social Casinos](https://www.lineups.com/social-casinos/)
-
-[Online Lottery](https://www.lineups.com/online-lottery/)
-
-Company
-
-[About Us](https://www.lineups.com/about/)
-
-[Contact](https://www.lineups.com/about/contact/)
-
-[Sitemap](https://www.lineups.com/sitemap/)
-
-[Our Experts](https://www.lineups.com/authors/)
-
-Terms
-
-[Terms Of Use](https://www.lineups.com/about/terms/)
-
-[Privacy Policy](https://www.lineups.com/about/privacy-policy/)
-
-[Responsible Gaming](https://www.lineups.com/responsible-gambling/)
-
-[License](https://www.lineups.com/about/license/)
-
-Lineups brings you sports odds, stats, schedules and expert guides to sports betting, online casinos and prediction markets.
-
-[Sports Calendar 2026](https://www.lineups.com/sports-events-calendar/)
-
-Search..
-
-You must be 21+ years old to wager. Bet within your means. If you have a gambling problem, call 1-800-GAMBLER. Copyright © 2026 Catena Operations Ltd. 
-
-[Visit our Facebook](https://www.facebook.com/lineups)
-
-[Visit our X](https://x.com/Lineups_US)
-
-[Visit our YouTube](https://www.youtube.com/@Lineups)
-
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-11 15:14 ET -->
 
 
 ---
@@ -1525,7 +276,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=08a152b32a)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=ff9e8cc747)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -1572,29 +323,33 @@ Your command centre for offers
 
 After a rare idle night Wednesday, the Association returns in full force Thursday with a massive 13-game slate before another dark night Friday.
 
-[![Image 36: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 36: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $200** in Bonus Bets 
+4.5/5 Rating
 
-**Get $200** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $20 in Bonus Bets Every Day for 10 days (Up to $200 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Let’s dive into a trio of player props that catch our eye for Thursday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -1610,13 +365,9 @@ Let’s dive into a trio of player props that catch our eye for Thursday’s act
 
 ![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10213.png)Desmond Bane
 
-[![Image 38: DraftKings](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/draftkings.svg)](https://lineups.go.metabet.io/bet/nba_mvp_east/58143/draftkings_ia)[To Win Eastern Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_east/58143/draftkings_ia)[+12000](https://lineups.go.metabet.io/bet/nba_mvp_east/58143/draftkings_ia)
+[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/58143/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/58143/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/58143/kalshi_sc)
 
-[![Image 39: DraftKings](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/draftkings.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/58143/draftkings_ia)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/58143/draftkings_ia)[+40000](https://lineups.go.metabet.io/bet/nba_mvp_finals/58143/draftkings_ia)
-
-[![Image 40: FanDuel](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/fanduel.svg)](https://lineups.go.metabet.io/bet/nba_clutch_player_of_the_year/58143/fanduel_ia)[To Win Clutch Player of the Year](https://lineups.go.metabet.io/bet/nba_clutch_player_of_the_year/58143/fanduel_ia)[+25000](https://lineups.go.metabet.io/bet/nba_clutch_player_of_the_year/58143/fanduel_ia)
-
-[![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/desmond_bane/player_58143 "Powered by MetaBet")[](https://www.metabet.io/odds)
+[![Image 39](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/desmond_bane/player_58143 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Bane is having a rock-solid second season in Orlando, and he’ll come into Thursday’s highly favorable matchup in the midst of a particularly impressive stretch of play. Bane is averaging 23.4 points + rebounds per contest in the last 11 games, a stretch where his long-range shooting (47.2%) has nearly matched his overall field-goal percentage (47.8%). The talented wing also has a 94.7% success rate from the line in the sample while averaging 16.2 field-goal + free-throw attempts per contest.
 
@@ -1628,15 +379,15 @@ The opposing Bulls have been easy to target throughout the season with essential
 
 [](https://www.lineups.com/)
 
-![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10192.png)James Harden
+![Image 40](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10192.png)James Harden
 
-[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_ia)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_ia)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_ia)
+[![Image 41: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/11801/kalshi_sc)
 
-[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_ia)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_ia)[4¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_ia)
+[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_sc)[To Win NBA Cup MVP](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_sc)[4¢](https://lineups.go.metabet.io/bet/nba_mvp_in_season_tournament/11801/kalshi_sc)
 
-[![Image 45: FanDuel](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/fanduel.svg)](https://lineups.go.metabet.io/bet/nba_mvp_east/11801/fanduel_ia)[To Win Eastern Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_east/11801/fanduel_ia)[+10000](https://lineups.go.metabet.io/bet/nba_mvp_east/11801/fanduel_ia)
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/11801/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/11801/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/11801/kalshi_sc)
 
-[![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/james_harden/player_11801 "Powered by MetaBet")[](https://www.metabet.io/odds)
+[![Image 44](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/james_harden/player_11801 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Harden’s offensive involvement and corresponding production are both down slightly this season, but The Beard can still light up a scoreboard on any given night and heads into Thursday’s matchup against the Heat on a significant uptick. Harden is averaging 31.7 points + assists per contest over the last six games, a stretch where he’s also putting up a robust 25.1 field-goal + free-throw attempts per game. Harden is making good use of those opportunities for the most part as well, draining 41.2% of his 8.5 three-point attempts per contest and connecting on 92% of his 8.3 free-throw tries during that period.
 
@@ -1648,15 +399,15 @@ Harden’s Thursday matchup is one that he’s already enjoyed plenty of success
 
 [](https://www.lineups.com/)
 
-![Image 47](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10201.png)Ivica Zubac
+![Image 45](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10201.png)Ivica Zubac
 
-[![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/56480/kalshi_ia)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/56480/kalshi_ia)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/56480/kalshi_ia)
+[![Image 46: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/56480/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/56480/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/56480/kalshi_sc)
 
-[![Image 49: FanDuel](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/fanduel.svg)](https://lineups.go.metabet.io/bet/nba_mvp_east/56480/fanduel_ia)[To Win Eastern Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_east/56480/fanduel_ia)[+25000](https://lineups.go.metabet.io/bet/nba_mvp_east/56480/fanduel_ia)
+[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/56480/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/56480/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/56480/kalshi_sc)
 
-[![Image 50: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/56480/kalshi_ia)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/56480/kalshi_ia)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/56480/kalshi_ia)
+[![Image 48: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/56480/underdog_sc)[To Win Defensive Player of the Year](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/56480/underdog_sc)[3¢](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/56480/underdog_sc)
 
-[![Image 51](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/ivica_zubac/player_56480 "Powered by MetaBet")[](https://www.metabet.io/odds)
+[![Image 49](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/ivica_zubac/player_56480 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Zubac is healthy and starting to play like it on the boards, pulling down an average of 12.3 rebounds per contest across 26.9 minutes per game over the last eight outings. The big man has at least 10 rebounds in seven of those games, with the only exception during the sample being his 19-minute outing against the Hawks two games ago. Zubac is in good position to keep up that red-hot stretch Thursday, considering the Wizards have been one of the league’s weakest teams against opposing frontcourt players.
 
@@ -1692,30 +443,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 52: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-150x150.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+[![Image 50: Jahmyr Gibbs](https://www.lineups.com/wp-content/uploads/2026/12/Jahmyr-Gibbs-150x150.jpg)](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
 
-[](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-#### [](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+[](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
+#### [](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)[NFL Week 14 Injury Report: Jahmyr Gibbs Doubtful For Lions, Abdul Carter Probable For Giants](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
 
-[![Image 53: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+[![Image 51: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/11/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
 
-[](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-#### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NHL DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)[NBA First Basket Picks Today (12/11/26): De’Aaron Fox +650](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
 
-[![Image 54: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+[![Image 52: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
 
-[](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
-#### [](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)[NHL Goal Picks Today: Connor McDavid, Kirill Kaprizov & Jimmy Snuggerud Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+[](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+#### [](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)[Spurs-Celtics NBA Cup Final Picks, Predictions & Odds for Friday, December 11, 2026](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
 
-[![Image 55: Leon Draisaitl](https://www.lineups.com/wp-content/uploads/2026/12/Leon-Draisaitl-150x150.jpg)](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+[![Image 53: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
 
-[](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
-#### [](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)[NHL Player Props Today: Leon Draisaitl, John Carlson and Joel Eriksson Ek Best Bets](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+[](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+#### [](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
 
-[![Image 56: Tre Singleton](https://www.lineups.com/wp-content/uploads/2026/12/Tre-Singleton-150x150.jpg)](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
+[![Image 54: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-150x150.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
-#### [](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)[Iowa State-Iowa Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
+[](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)[NBA Cup Player Props Today: Stephon Castle and Paul George Best Bets](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
 
 About the Author
 
@@ -1723,7 +474,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 57: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 58: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 55: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 56: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -1738,65 +489,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 59: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-390x230.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
- Our top NBA DraftKings value plays, with Tyrese Haliburton, Scottie Barnes, and Josh Hart leading the best DFS picks. 
-
-[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 10, 2026
-
-[![Image 60: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
-
- Our top NHL DraftKings value plays with Mark Scheifele, Robert Thomas, and Steven Stamkos leading the best DFS picks. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 10, 2026
-
-[![Image 61: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Goal Picks Today: Connor McDavid, Kirill Kaprizov & Jimmy Snuggerud Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
-
- Check out the best NHL goal picks today for games on Thursday, December 10 with McDavid, Kaprizov & Snuggerud as best bets. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 10, 2026
-
-[![Image 62: Leon Draisaitl](https://www.lineups.com/wp-content/uploads/2026/12/Leon-Draisaitl-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Player Props Today: Leon Draisaitl, John Carlson and Joel Eriksson Ek Best Bets](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
-
- Our best NHL player prop picks for today's slate of games with plays on Draisaitl, Carlson and Eriksson Ek with odds from Lineups.com. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 10, 2026
-
-[![Image 63: Tre Singleton](https://www.lineups.com/wp-content/uploads/2026/12/Tre-Singleton-390x230.jpg)](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Iowa State-Iowa Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
-
- Check out the Iowa State vs. Iowa college basketball Cy-Hawk game preview with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
-
-[![Image 64: Cousins, Mason](https://www.lineups.com/wp-content/uploads/2026/12/Cousins-Mason-390x230.jpg)](https://www.lineups.com/articles/vikings-patriots-picks-predictions-odds-nfl-week-14/)
+[![Image 57: Jahmyr Gibbs](https://www.lineups.com/wp-content/uploads/2026/12/Jahmyr-Gibbs-390x230.jpg)](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Vikings-Patriots Picks, Predictions & Odds: NFL Week 14](https://www.lineups.com/articles/vikings-patriots-picks-predictions-odds-nfl-week-14/)
+[NFL Week 14 Injury Report: Jahmyr Gibbs Doubtful For Lions, Abdul Carter Probable For Giants](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
 
- Check out the Thursday Night Football NFL Week 14 game preview for Vikings vs. Patriots with picks, predictions and odds from Lineups.com. 
+ The latest NFL Week 14 injury report, including Jahmyr Gibbs for the Lions and Abdul Carter probable for the Giants. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
+[Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 11, 2026
+
+[![Image 58: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/11/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/11/26): De'Aaron Fox +650](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
+
+ Our NBA first basket pick for Spurs vs. Celtics on 12/11 is De'Aaron Fox. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 11, 2026
+
+[![Image 59: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Spurs-Celtics NBA Cup Final Picks, Predictions & Odds for Friday, December 11, 2026](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+
+ Check out the Spurs vs. Celtics NBA Cup Final game preview on Friday, December 11 with picks, predictions and odds from Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
+
+[![Image 60: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+
+ Our best DraftKings DFS value plays for Spurs vs. Celtics in the NBA Cup Final, built around salary, matchup, and recent form. 
+
+[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 11, 2026
+
+[![Image 61: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-390x230.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA Cup Player Props Today: Stephon Castle and Paul George Best Bets](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+
+ Our best NBA Cup Final player prop picks for Spurs vs. Celtics with plays on Stephon Castle and Paul George provided by Lineups.com. 
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 11, 2026
+
+[![Image 62: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
+
+[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NHL Goal Picks Today: Quinton Byfield, Michael Bunting & Andrei Svechnikov Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
+
+ Check out the best NHL goal picks today for games on Friday, December 11 with Byfield, Bunting & Svechnikov as best bets. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -2163,7 +914,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=ff9e8cc747)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=08a152b32a)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -2177,16 +928,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
-[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)9 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+ Loading notifications... 
 
-![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2194,45 +945,49 @@ Your command centre for offers
 
  Our best NBA player prop picks and predictions for todays NBA Cup games with plays on Queta and Harper provided by Lineups.com. 
 
-![Image 26: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/DylanHarper-760x400.jpg)
+![Image 24: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/DylanHarper-760x400.jpg)
 
-![Image 27: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
 2 mins read Published: Dec. 8, 2026 Updated: Dec. 8, 2026
 
-![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/&title=NBA%20Cup%20Player%20Props%20Today:%20Neemias%20Queta%20and%20Dylan%20Harper%20Best%20Bets)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Cup%20Player%20Props%20Today:%20Neemias%20Queta%20and%20Dylan%20Harper%20Best%20Bets&body=https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/)
+[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/&title=NBA%20Cup%20Player%20Props%20Today:%20Neemias%20Queta%20and%20Dylan%20Harper%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Cup%20Player%20Props%20Today:%20Neemias%20Queta%20and%20Dylan%20Harper%20Best%20Bets&body=https://www.lineups.com/articles/nba-cup-player-props-today-neemias-queta-and-dylan-harper-best-bets/)
 
-[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 35: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
 
 We’re back to NBA Cup play Tuesday, as we have exciting Celtics-Hawks and Spurs-Grizzlies semifinal matchups on tap.
 
-[![Image 36: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $200** in Bonus Bets 
+4.5/5 Rating
 
-**Get $200** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $20 in Bonus Bets Every Day for 10 days (Up to $200 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Let’s dive into a trio of player props that catch our eye for Tuesday’s NBA Cup action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -2243,18 +998,6 @@ Let’s dive into a trio of player props that catch our eye for Tuesday’s NBA 
 
 ### **Neemias Queta (Celtics vs. Hawks) Over Points + Rebounds**
 
-[](https://www.lineups.com/)
-
-![Image 37](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10189.png)Neemias Queta
-
-[![Image 38: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/kalshi_ia)[O/U Points Scored (vs. SAN)](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/kalshi_ia)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/kalshi_ia)
-
-[![Image 39: DraftKings](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/draftkings.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/draftkings_ia)[O/U Total Rebounds (vs. SAN)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/draftkings_ia)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/draftkings_ia)
-
-[![Image 40: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/kalshi_ia)[O/U Total Assists (vs. SAN)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/kalshi_ia)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/kalshi_ia)
-
-[![Image 41](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/neemias_queta/player_107161 "Powered by MetaBet")[](https://www.metabet.io/odds)
-
 The big names on the Celtics naturally steal most of the headlines, but Queta has been offering steady complementary production as a scorer and on the boards throughout the season. The big man is averaging a career-high 10.6 points per game, complementing them with 7.3 boards per contest. Queta comes into Tuesday’s NBA Cup clash producing at an even better clip, as he’s supplied 21.2 points + rebounds across 25.6 minutes per contest in the last nine games.
 
 One of the performances boosting those numbers significant was Queta’s 11-point, 22-rebound double-double against these same Hawks five games ago, an outing in which he saw a robust 33 minutes. Atlanta has been targetable with centers all season, surrendering the third-highest offensive efficiency rating to fives (35.7) and allowing 38.6 points + rebounds per game to the position. Then, the Hawks are also conceding the sixth-most points in the paint per home game (50.2), and Queta is scoring 72.6% of his points in that part of the floor.
@@ -2262,18 +1005,6 @@ One of the performances boosting those numbers significant was Queta’s 11-poin
 **Original Line Publish:** 14.5
 
 ### **Dylan Harper (Spurs vs. Grizzlies) Over Points + Rebounds + Assists**
-
-[](https://www.lineups.com/)
-
-![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10218.png)Dylan Harper
-
-[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/kalshi_ia)[O/U Points Scored (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/kalshi_ia)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/681339/kalshi_ia)
-
-[![Image 44: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/polymarket_ia)[O/U Total Rebounds (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/polymarket_ia)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/681339/polymarket_ia)
-
-[![Image 45: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/kalshi_ia)[O/U Total Assists (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/kalshi_ia)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/681339/kalshi_ia)
-
-[![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/dylan_harper/player_258777 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
 Harper has blossomed in his second season after an already impressive rookie campaign a year ago, and he checks into Tuesday’s showdown against the Grizzlies playing perhaps the best basketball of his nascent career. The 2025 second overall pick is averaging 24.7 points, 4.8 rebounds and 3.8 assists per contest and shot a blistering 58.7% from the field and 86.4% from the free-throw line over his last six games. Harper has put up 21.0 field-goal + free-throw attempts in the sample as well, affording him momentum in every sense.
 
@@ -2309,30 +1040,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 47: Jahmyr Gibbs](https://www.lineups.com/wp-content/uploads/2026/12/Jahmyr-Gibbs-150x150.jpg)](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
-
-[](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
-#### [](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)[NFL Week 14 Injury Report: Jahmyr Gibbs Doubtful For Lions, Abdul Carter Probable For Giants](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
-
-[![Image 48: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/11/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
-
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)[NBA First Basket Picks Today (12/11/26): De’Aaron Fox +650](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
-
-[![Image 49: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+[![Image 35: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
 
 [](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
 #### [](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)[Spurs-Celtics NBA Cup Final Picks, Predictions & Odds for Friday, December 11, 2026](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
 
-[![Image 50: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+[![Image 36: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
 
 [](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
 #### [](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
 
-[![Image 51: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-150x150.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+[![Image 37: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-150x150.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
 
 [](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
 #### [](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)[NBA Cup Player Props Today: Stephon Castle and Paul George Best Bets](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+
+[![Image 38: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
+
+[](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
+#### [](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)[NHL Goal Picks Today: Quinton Byfield, Michael Bunting & Andrei Svechnikov Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
+
+[![Image 39: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-150x150.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+[](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+#### [](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
 
 About the Author
 
@@ -2340,7 +1071,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 52: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 53: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -2355,27 +1086,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 54: Jahmyr Gibbs](https://www.lineups.com/wp-content/uploads/2026/12/Jahmyr-Gibbs-390x230.jpg)](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NFL Week 14 Injury Report: Jahmyr Gibbs Doubtful For Lions, Abdul Carter Probable For Giants](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
-
- The latest NFL Week 14 injury report, including Jahmyr Gibbs for the Lions and Abdul Carter probable for the Giants. 
-
-[Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 11, 2026
-
-[![Image 55: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/11/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
-
-[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA First Basket Picks Today (12/11/26): De'Aaron Fox +650](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
-
- Our NBA first basket pick for Spurs vs. Celtics on 12/11 is De'Aaron Fox. See the opening tip strategy, his first basket stats and the latest odds. 
-
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 11, 2026
-
-[![Image 56: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+[![Image 42: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2385,7 +1096,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
 
-[![Image 57: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+[![Image 43: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2395,7 +1106,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 11, 2026
 
-[![Image 58: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-390x230.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+[![Image 44: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-390x230.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2405,7 +1116,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 11, 2026
 
-[![Image 59: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
+[![Image 45: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2414,6 +1125,26 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Check out the best NHL goal picks today for games on Friday, December 11 with Byfield, Bunting & Svechnikov as best bets. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
+
+[![Image 46: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-390x230.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+ Our top NBA DraftKings value plays, with Tyrese Haliburton, Scottie Barnes, and Josh Hart leading the best DFS picks. 
+
+[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 10, 2026
+
+[![Image 47: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA Player Props Today: Desmond Bane, James Harden and Ivica Zubac Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+
+ Our best NBA player prop picks and best bets for today's games with plays on Desmond Bane, James Harden and Ivica Zubac from Lineups.com. 
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 10, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -2827,29 +1558,33 @@ Your command centre for offers
 
 Prior to the NBA Cup resuming Tuesday with a pair of semi-final matchups, we have a compact four-game slate on tap Monday. The night could feature Stephen Curry’s return to action after a nine-game absence, and there are several questionable defenses taking the floor as well.
 
-[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $200** in Bonus Bets 
+4.5/5 Rating
 
-**Get $200** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $20 in Bonus Bets Every Day for 10 days (Up to $200 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Let’s dive into a trio of player props that catch our eye for Monday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -3016,6 +1751,1201 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Check out the best NHL goal picks today for games on Friday, December 11 with Byfield, Bunting & Svechnikov as best bets. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
+
+lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
+
+For U.S. problem gambling help: call 1-800-GAMBLER or visit ncpgambling.org 21+ only. Please play responsibly.
+
+For Alberta: 18+ only. Only play with operators authorised in your province. Gambling problem? Call the Addiction Helpline at 1-866-332-2322 (24/7). Please gamble responsibly.
+
+For Ontario: 19+ only. Only play with operators authorised in your province. Gambling problem? Call ConnexOntario at 1-866-531-2600 (24/7). Please gamble responsibly.
+
+Affiliate disclosure: Some links may earn us compensation. This doesn’t influence our editorial content. Offers and terms can change—always check the operator’s official terms.
+
+Sports
+
+[NFL](https://www.lineups.com/nfl/)
+
+[NBA](https://www.lineups.com/nba/)
+
+[MLB](https://www.lineups.com/mlb/)
+
+[NHL](https://www.lineups.com/nhl/)
+
+[College Football](https://www.lineups.com/college-football/)
+
+[College Basketball](https://www.lineups.com/college-basketball/)
+
+[WNBA](https://www.lineups.com/wnba/)
+
+[Soccer](https://www.lineups.com/soccer/)
+
+[Golf](https://www.lineups.com/golf/)
+
+[Tennis](https://www.lineups.com/tennis/)
+
+[UFC](https://www.lineups.com/ufc/)
+
+Betting & Predictions
+
+[Sports Betting](https://www.lineups.com/sports-betting/)
+
+[Prediction Markets](https://www.lineups.com/prediction-markets/)
+
+[DFS Sites](https://www.lineups.com/dfs-sites/)
+
+[Fantasy Football](https://www.lineups.com/fantasy-football/)
+
+Casino & Lottery
+
+[Online Casinos](https://www.lineups.com/online-casinos/)
+
+[List of Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/#list)
+
+[Social Casinos](https://www.lineups.com/social-casinos/)
+
+[Online Lottery](https://www.lineups.com/online-lottery/)
+
+Company
+
+[About Us](https://www.lineups.com/about/)
+
+[Contact](https://www.lineups.com/about/contact/)
+
+[Sitemap](https://www.lineups.com/sitemap/)
+
+[Our Experts](https://www.lineups.com/authors/)
+
+Terms
+
+[Terms Of Use](https://www.lineups.com/about/terms/)
+
+[Privacy Policy](https://www.lineups.com/about/privacy-policy/)
+
+[Responsible Gaming](https://www.lineups.com/responsible-gambling/)
+
+[License](https://www.lineups.com/about/license/)
+
+Lineups brings you sports odds, stats, schedules and expert guides to sports betting, online casinos and prediction markets.
+
+[Sports Calendar 2026](https://www.lineups.com/sports-events-calendar/)
+
+Search..
+
+You must be 21+ years old to wager. Bet within your means. If you have a gambling problem, call 1-800-GAMBLER. Copyright © 2026 Catena Operations Ltd. 
+
+[Visit our Facebook](https://www.facebook.com/lineups)
+
+[Visit our X](https://x.com/Lineups_US)
+
+[Visit our YouTube](https://www.youtube.com/@Lineups)
+
+
+
+---
+## SOURCE: https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/
+
+Title: NBA Player Props Today: Sengun, Hayes and Towns Best Bets
+
+URL Source: https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/
+
+Published Time: 2026-12-06T05:55:39-05:00
+
+Markdown Content:
+[Skip to content](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/#main-site-content)
+
+[To Top](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/#top)
+
+- [x] 
+
+[![Image 1: Lineups Logo](https://www.lineups.com/wp-content/uploads/2026/09/Logo.svg)Lineups](https://www.lineups.com/) Toggle Menu  
+
+*   [NFL Week 14](https://www.lineups.com/nfl/)Submenu opener 
+
+        *   [NFL Schedule TODAY](https://www.lineups.com/nfl/schedule/)
+    *   [NFL Betting Sites TOP](https://www.lineups.com/sports-betting/nfl/)Submenu opener 
+
+                *   [NFL Betting Promos](https://www.lineups.com/sports-betting/nfl/promos/)
+        *   [NFL Betting Trends](https://www.lineups.com/nfl/odds/betting-trends/)
+
+    *   [NFL Articles](https://www.lineups.com/nfl-articles/)
+
+        *   [NFL Betting Odds](https://www.lineups.com/nfl/odds/)Submenu opener 
+
+                *   [Sunday Night Football Odds](https://www.lineups.com/nfl/odds/snf/)
+        *   [Monday Night Football Odds](https://www.lineups.com/nfl/odds/mnf/)
+        *   [Thursday Night Football Odds](https://www.lineups.com/nfl/odds/tnf/)
+        *   [NFL Player Props Odds](https://www.lineups.com/nfl/odds/player-props/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NFL Depth Charts](https://www.lineups.com/nfl/depth-charts/)
+        *   [NFL Teams](https://www.lineups.com/nfl/teams/)
+        *   [NFL Rosters](https://www.lineups.com/nfl/roster/)
+        *   [NFL Players](https://www.lineups.com/nfl/players/)
+        *   [NFL Standings](https://www.lineups.com/nfl/standings/)
+        *   [NFL Injuries](https://www.lineups.com/nfl/player-injuries/)
+        *   [NFL Matchups](https://www.lineups.com/nfl/matchups/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [NFL Team Stats](https://www.lineups.com/nfl/team-stats/)
+        *   [NFL Redzone Stats](https://www.lineups.com/nfl/redzone/)
+        *   [NFL Snap Counts](https://www.lineups.com/nfl/snap-counts/)
+        *   [NFL Time of Possession](https://www.lineups.com/nfl/time-of-possession/)
+        *   [NFL Team Rankings](https://www.lineups.com/nfl/team-rankings/)
+        *   [NFL Projections](https://www.lineups.com/nfl/dfs-projections/)
+
+*   [NBA](https://www.lineups.com/nba/)Submenu opener 
+
+        *   [NBA Schedule TODAY](https://www.lineups.com/nba/schedule/)
+    *   BETTING & ODDS GET READY Submenu opener 
+
+                *   [NBA Betting Sites](https://www.lineups.com/sports-betting/nba/)
+        *   [NBA Odds](https://www.lineups.com/nba/odds/)
+        *   [NBA Betting Trends](https://www.lineups.com/nba/odds/betting-trends/)
+
+    *   [NBA Articles](https://www.lineups.com/nba-articles/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NBA Starting Lineups](https://www.lineups.com/nba/lineups/)
+        *   [NBA Rosters](https://www.lineups.com/nba/roster/)
+        *   [NBA Teams](https://www.lineups.com/nba/teams/)
+        *   [NBA Players](https://www.lineups.com/nba/players/)
+        *   [NBA Matchups](https://www.lineups.com/nba/matchups/)
+        *   [NBA Depth Charts](https://www.lineups.com/nba/depth-charts/)
+        *   [NBA Injuries](https://www.lineups.com/nba/player-injuries/)
+        *   [NBA Standings](https://www.lineups.com/nba/standings/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [NBA Team Stats](https://www.lineups.com/nba/team-stats/)
+        *   [NBA Team Rankings](https://www.lineups.com/nba/team-rankings/)
+        *   [NBA Projected Minutes](https://www.lineups.com/nba/nba-player-minutes-per-game/)
+        *   [NBA Fantasy Projections](https://www.lineups.com/nba/nba-fantasy-basketball-projections/)
+
+*   [MLB](https://www.lineups.com/mlb/)Submenu opener 
+
+        *   [MLB Schedule TODAY](https://www.lineups.com/mlb/schedule/)
+    *   BETTING & ODDS GET READY Submenu opener 
+
+                *   [Best MLB Betting Sites](https://www.lineups.com/sports-betting/mlb/)
+        *   [MLB Odds](https://www.lineups.com/mlb/odds/)
+        *   [MLB Betting Trends](https://www.lineups.com/mlb/odds/betting-trends/)
+
+    *   [MLB Articles](https://www.lineups.com/mlb-articles/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [MLB Starting Lineups](https://www.lineups.com/mlb/lineups/)
+        *   [MLB Probable Pitchers](https://www.lineups.com/mlb/probable-pitchers/)
+        *   [MLB Rosters](https://www.lineups.com/mlb/roster/)
+        *   [MLB Teams](https://www.lineups.com/mlb/teams/)
+        *   [MLB Players](https://www.lineups.com/mlb/players/)
+        *   [MLB Matchups](https://www.lineups.com/mlb/matchups/)
+        *   [MLB Depth Charts](https://www.lineups.com/mlb/depth-charts/)
+        *   [MLB Injuries](https://www.lineups.com/mlb/player-injuries/)
+        *   [MLB Standings](https://www.lineups.com/mlb/standings/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [MLB Team Stats](https://www.lineups.com/mlb/team-stats/)
+        *   [MLB Team Rankings](https://www.lineups.com/mlb/team-rankings/)
+        *   [MLB Fantasy Projections](https://www.lineups.com/mlb/fantasy-baseball-dfs-projections/)
+
+*   [NHL](https://www.lineups.com/nhl/)Submenu opener 
+
+        *   [NHL Schedule TODAY](https://www.lineups.com/nhl/schedule/)
+    *   [NHL Betting Sites](https://www.lineups.com/sports-betting/nhl/)Submenu opener 
+
+                *   [NHL Betting Trends](https://www.lineups.com/nhl/odds/betting-trends/)
+
+    *   [NHL Articles](https://www.lineups.com/nhl-articles/)
+
+        *   [NHL Betting Lines](https://www.lineups.com/nhl/odds/)Submenu opener 
+
+                *   [NHL Stanley Cup](https://www.lineups.com/nhl/odds/stanley-cup/)
+        *   [NHL Norris Trophy Odds](https://www.lineups.com/nhl/odds/norris/)
+        *   [NHL Calder Trophy Odds](https://www.lineups.com/nhl/odds/calder/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NHL Line Combinations](https://www.lineups.com/nhl/line-combinations/)
+        *   [NHL Starting Goalies](https://www.lineups.com/nhl/starting-goalies/)
+        *   [NHL Standings](https://www.lineups.com/nhl/standings/)
+
+    *   STATS & ANALYSIS Submenu opener 
+
+                *   [NHL Team Rankings](https://www.lineups.com/nhl/team-rankings/)
+        *   [NHL Fantasy Projections](https://www.lineups.com/nhl/dfs-projections/)
+
+*   [Sports Betting](https://www.lineups.com/sports-betting/)Submenu opener 
+
+        *   [Sportsbook Promos HOT](https://www.lineups.com/sports-betting/promos/)Submenu opener 
+
+                *   [bet365 Bonus Code](https://www.lineups.com/sports-betting/bet365-bonus-code/)Submenu opener 
+        *   [BetRivers Bonus Code](https://www.lineups.com/sports-betting/betrivers-bonus-code/)
+        *   [BetMGM Bonus Code](https://www.lineups.com/sports-betting/betmgm-promo-code/)
+        *   [DraftKings Promo Code](https://www.lineups.com/sports-betting/draftkings-promo-code/)
+        *   [FanDuel Promo Code](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+        *   [Fanatics Sportsbook Promo](https://www.lineups.com/sports-betting/fanatics-sportsbook-promo/)
+        *   [Hard Rock Bet Promo Code](https://www.lineups.com/sports-betting/hard-rock-bet-promo/)
+
+        *   [Best Sportsbooks & Sports Betting Sites](https://www.lineups.com/sports-betting/)
+    *   [Where is Sports Betting Legal in the US?](https://www.lineups.com/sports-betting/states/)
+    *   [Top Sports Betting Apps](https://www.lineups.com/sports-betting/)
+    *   [New Betting Sites](https://www.lineups.com/sports-betting/)
+    *   [Fastest Payout Betting Sites](https://www.lineups.com/sports-betting/fast-withdrawal/)Submenu opener 
+
+                *   [![Image 2: Venmo Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/venmo-logo-40x40-1.webp)Venmo Betting Sites](https://www.lineups.com/sports-betting/venmo/)
+        *   [![Image 3: PayPal Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/paypal-logo-40x40-1.webp)PayPal Betting Sites](https://www.lineups.com/sports-betting/paypal/)
+
+    *   [List of Online Sportsbooks](https://www.lineups.com/sports-betting/)
+    *   [Live Betting Sites](https://www.lineups.com/sports-betting/)
+
+        *   🍁 CANADA 🍁
+    *   [Canada Sports Betting](https://www.lineups.com/sports-betting/canada/)Submenu opener 
+
+                *   [Alberta Sports Betting NEW](https://www.lineups.com/sports-betting/canada/alberta/)
+        *   [Ontario Sports Betting](https://www.lineups.com/sports-betting/canada/ontario/)
+
+*   [Prediction Markets](https://www.lineups.com/prediction-markets/)Submenu opener 
+
+        *   TOP PREDICTION MARKETS
+    *   [![Image 4: Fanduel Predicts](https://www.lineups.com/wp-content/uploads/2026/08/fanduel-logo-40x40-2.webp)Fanduel Predicts TOP CHOICE](https://www.lineups.com/prediction-markets/fanduel-predicts-promo-code/)
+    *   [![Image 5: OG.com](https://www.lineups.com/wp-content/uploads/2026/08/og-com-logo-40x40-1.webp)OG.com](https://www.lineups.com/prediction-markets/og-com-promo-code/)
+    *   [![Image 6: Polymarket](https://www.lineups.com/wp-content/uploads/2026/08/polymarket-logo-40x40-1.webp)Polymarket](https://www.lineups.com/prediction-markets/polymarket-promo-code/)
+    *   [![Image 7: ProphetX](https://www.lineups.com/wp-content/uploads/2026/08/prophetx-logo-40x40-1.webp)ProphetX](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+    *   [![Image 8: DraftKings Predictions](https://www.lineups.com/wp-content/uploads/2026/08/draftkings-logo-40x40-1.webp)DraftKings Predictions](https://www.lineups.com/prediction-markets/draftkings-predictions-promo-code/)
+    *   [![Image 9: Crypto.com](https://www.lineups.com/wp-content/uploads/2026/08/crypto-com-logo-40x40-1.webp)Crypto.com](https://www.lineups.com/prediction-markets/crypto-com-promo-code/)
+    *   [![Image 10: MooMoo](https://www.lineups.com/wp-content/uploads/2026/08/moomoo-5-1-110x110.png)MooMoo](https://www.lineups.com/prediction-markets/moomoo/)
+    *   [![Image 11: Gemini](https://www.lineups.com/wp-content/uploads/2026/10/gemini.svg)Gemini](https://www.lineups.com/prediction-markets/gemini-promo-code/)
+
+        *   Other Prediction Markets Platforms Submenu opener 
+
+                *   [Fanatics Market](https://www.lineups.com/prediction-markets/fanatics-markets-promo-code/)
+        *   [Forecastex](https://www.lineups.com/prediction-markets/forecastex-promo-code/)
+        *   [Kalshi](https://www.lineups.com/prediction-markets/kalshi-promo-code/)
+
+                *   [Novig](https://www.lineups.com/prediction-markets/novig-promo-code/)
+        *   [PredictIt](https://www.lineups.com/prediction-markets/predictit-promo-code/)
+        *   [Underdog Prediction](https://www.lineups.com/prediction-markets/underdog-prediction-market-promo-code/)
+
+    *   [Prediction Markets Tools](https://www.lineups.com/prediction-markets/tools/)Submenu opener 
+
+                *   [ArbBets Explained](https://www.lineups.com/prediction-markets/tools/arbbets/)
+        *   [Stand.trade Review](https://www.lineups.com/prediction-markets/tools/stand-trade/)
+        *   [Mention Metrix Review](https://www.lineups.com/prediction-markets/tools/mention-metrix/)
+
+                *   [Rainmaker AI Guide](https://www.lineups.com/prediction-markets/tools/rainmaker-ai/)
+        *   [Hashdive Review](https://www.lineups.com/prediction-markets/tools/hashdive/)
+
+*   [Online Casinos](https://www.lineups.com/online-casinos/)Submenu opener 
+
+        *   [Online Casino Bonuses](https://www.lineups.com/online-casinos/bonus/)
+    *   [Online Casino No Deposit Bonuses](https://www.lineups.com/online-casinos/no-deposit-bonus/)
+    *   [Casino Apps](https://www.lineups.com/online-casinos/apps/)
+    *   [Online Casino Games](https://www.lineups.com/online-casinos/games/)
+
+        *   Online Casino Reviews & Promo Codes Submenu opener 
+
+                *   [bet365 Casino](https://www.lineups.com/online-casinos/bet365-casino-bonus/)
+        *   [Bally Casino](https://www.lineups.com/online-casinos/bally-casino-promo-code/)
+        *   [BetMGM Casino](https://www.lineups.com/online-casinos/betmgm-casino-bonus-code/)
+        *   [BetRivers Casino](https://www.lineups.com/online-casinos/betrivers-casino-bonus-code/)
+        *   [Caesars Casino](https://www.lineups.com/online-casinos/caesars-casino-promo-code/)
+        *   [DraftKings Casino](https://www.lineups.com/online-casinos/draftkings-casino-promo-code/)
+        *   [Fanatics Casino](https://www.lineups.com/online-casinos/fanatics-casino-promo-code/)
+        *   [FanDuel Casino](https://www.lineups.com/online-casinos/fanduel-casino-promo-code/)
+        *   [Golden Nugget Casino](https://www.lineups.com/online-casinos/golden-nugget-casino-bonus-code/)
+        *   [Monopoly Casino](https://www.lineups.com/online-casinos/monopoly-casino-promo-code/)
+
+        *   WHERE TO PLAY ONLINE CASINO Submenu opener 
+
+                *   [Connecticut Online Casinos](https://www.lineups.com/online-casinos/connecticut/)
+        *   [Michigan Online Casinos](https://www.lineups.com/online-casinos/michigan/)
+        *   [New Jersey Online Casinos](https://www.lineups.com/online-casinos/new-jersey/)
+        *   [Pennsylvania Online Casinos](https://www.lineups.com/online-casinos/pennsylvania/)
+        *   [West Virginia Online Casinos](https://www.lineups.com/online-casinos/west-virginia/)
+
+    *   🍁 CANADA 🍁
+    *   [Canada Online Casinos](https://www.lineups.com/online-casinos/canada/)Submenu opener 
+
+                *   [Alberta Online Casinos NEW](https://www.lineups.com/online-casinos/canada/alberta/)
+        *   [Ontario Online Casinos](https://www.lineups.com/online-casinos/canada/ontario/)
+
+*   [Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/)Submenu opener 
+
+        *   [New Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/new/)
+    *   [Top Sweepstakes Casino Apps](https://www.lineups.com/sweepstakes-casinos/apps/)
+    *   [Sweepstakes Casino No Deposit Bonuses](https://www.lineups.com/sweepstakes-casinos/no-deposit-bonus/)
+    *   [Social Casinos](https://www.lineups.com/social-casinos/)
+
+        *   BEST BONUSES FOR YOU HOT Submenu opener 
+
+                *   [Crown Coins Promo Code](https://www.lineups.com/sweepstakes-casinos/crown-coins-casino/promo-code/)
+        *   [WOW Vegas Promo Codes](https://www.lineups.com/sweepstakes-casinos/wow-vegas/promo-code/)
+        *   [Megabonanza Casino Promo Code](https://www.lineups.com/sweepstakes-casinos/megabonanza/promo-code/)
+
+        *   [Sweepstakes Casino Games](https://www.lineups.com/sweepstakes-casinos/games/)Submenu opener 
+
+                *   [10 Best Chumba Slots](https://www.lineups.com/sweepstakes-casinos/chumba-casino/slots/)
+        *   [Top 5 Slots on MegaBonanza](https://www.lineups.com/sweepstakes-casinos/megabonanza/slots/)
+
+*   [Articles](https://www.lineups.com/articles/)
+
+![Image 12: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
+
+![Image 13: Coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000![Image 14: dropdown toggle](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/arrow-next.svg)Toggle gamification menu
+
+![Image 15: Reward coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)
+
++0 coins
+
+![Image 16: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
+
+[--](https://www.lineups.com/profile/)[![Image 17](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)--](https://www.lineups.com/profile/?section=tab-history)
+
+![Image 18](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000 coins[Go to Rewards](https://www.lineups.com/profile/?section=tab-shop)
+
+[Don't break the chain. Log in tomorrow for more coins. You have completed your 7 day streak! 00 HRS 00 MIN 00 SEC](https://www.lineups.com/profile/?section=tab-earn)
+
+🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
+
+🎉 Check out the Bonus+ Shop to see what your Coins can get you.
+
+[Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/#refer)
+
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=ff9e8cc747)[Go to profile](https://www.lineups.com/profile/)
+
+Your free Bonus+ account
+
+🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
+
+[Sign up with email +500 ![Image 19](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/#register)
+
+Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are, how to earn them, and what you can redeem them for.
+
+[Earn Coins Guidelines](https://www.lineups.com/bonus-plus/earning-coins/)
+
+Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/#login)
+
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+
+Notifications Your inbox All Notifications
+
+![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+Your command centre for offers
+
+ Loading notifications... 
+
+![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+# NBA Player Props Today: Alperen Sengun, Jaxson Hayes and Karl-Anthony Towns Best Bets
+
+ Our best NBA player prop picks for today’s games with plays on Alperen Sengun, Jaxson Hayes and Karl-Anthony Towns. 
+
+![Image 24: Alperen Sengun](https://www.lineups.com/wp-content/uploads/2026/12/Alperen-Sengun-760x400.jpg)
+
+![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
+
+3 mins read Published: Dec. 6, 2026 Updated: Dec. 6, 2026
+
+![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+
+[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/&title=NBA%20Player%20Props%20Today:%20Alperen%20Sengun,%20Jaxson%20Hayes%20and%20Karl-Anthony%20Towns%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Alperen%20Sengun,%20Jaxson%20Hayes%20and%20Karl-Anthony%20Towns%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-alperen-sengun-jaxson-hayes-and-karl-anthony-towns-best-bets/)
+
+[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+
+Following an exciting two days of NBA Cup quartertfinal-round clashes, the Association is back to a normal all-day Sunday slate. We have some talented big men in particularly favorable spots, helping inform today’s suggestions.
+
+[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+
+**Get $200** in Bonus Bets 
+
+**Get $200** in Bonus Bets 
+
+[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+
+T&Cs Apply. View Here.
+
+- [x] 
+
+ 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+
+ 
+
+*   Bet $5 ONCE, Get $20 in Bonus Bets Every Day for 10 days (Up to $200 Total)
+
+*   Available on Desktop, Android & iOS
+
+*   Easy Deposits, Fast Withdrawals
+
+[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+
+Let’s dive into a trio of player props that catch our eye for Sunday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
+
+## **Best NBA Sunday Props**
+
+*   Alperen Sengun Over 34.5 Points + Rebounds + Assists 
+*   Jaxson Hayes Over 17.5 Points + Rebounds + Assists
+*   Karl-Anthony Towns Over 37.5 Points + Rebounds + Assists
+
+### **Alperen Sengun (Rockets vs. Suns) Over Points + Rebounds + Assists**
+
+We’ll waste no time Sunday by capitalizing on the very favorable matchup for Sengun that he’ll draw in what is the opening game of the slate. The versatile big man is enjoying a career-best season as a scorer, averaging a career-high 22.1 points on 55.6% shooting, including 45.5% from behind the arc. The latter pair of figures also represent new high-water marks for Sengun, who’s also been at his best at home with 40.6 points + rebounds + assists on 58.0% shooting across 35.0 minutes per game.
+
+The opposing Suns just gave up a 23-point, 11-rebound, 11-assist triple-double to Sengun four games ago, and Phoenix comes in allowing the fourth-highest offensive efficiency rating to centers (34.9). The Suns are also conceding 58.3% shooting to the position, including 48.3% from three-point range, and no team has surrendered more rebounds per contest to centers than the 16.3 that Phoenix is allowing. Houston has a solid 115.5-point implied team total for Sunday’s contest as well, furthering Sengun’s case.
+
+**Original Line Publish:** 34.5
+
+### **Jaxson Hayes (Jazz vs. Bucks) Over Points + Rebounds + Assists**
+
+Jusuf Nurkic has now drawn four consecutive starts since making his delayed season debut Nov. 27, but the veteran big man has topped out at 22 minutes thus far. That’s left a solid amount of opportunity for Hayes as his primary backup, and the one-time first-round pick of the Pelicans has responded by posting 16.6 points + rebounds across 23.8 minutes per game in that span despite a one-point outlier tally versus the Suns on Nov. 29.
+
+Hayes is coming off a 16-point, 10-rebound double-double over 25 minutes in a tough matchup against the Trail Blazers on Wednesday, and Sunday, he’ll be in an even better on-paper spot to deliver a strong return. The Bucks rank No. 25 in offensive efficiency rating allowed to centers (33.8), surrendering the fifth-most points (22.6) and third-most rebounds (16.1) per game to the position as well. Then, Milwaukee is also yielding the second-highest offensive efficiency rating to second-unit players (48.7) and has surrendered an NBA-high 56.6 total rebounds per game overall, so Hayes should have a good opportunity to get over the 17.5 with enough time off the bench.
+
+**Original Line Publish:** 17.5
+
+### **Karl-Anthony Towns (Knicks vs. Wizards) Over Points + Rebounds + Assists**
+
+KAT is off the injury report after missing Wednesday’s game against the Wizards due to an Achilles strain, and he should therefore be well-rested after last having taken the floor Tuesday. Towns still has his double-double streak going, having opened the season with 20 such performances. The big man comes into Sunday’s matchup with a head of steam, as he’s averaging 40.2 points + rebounds + assists across 34.1 minutes per contest in the last eight games.
+
+The Wizards have been a boon for center production this season, as Washington is allowing an Eastern Conference-high offensive efficiency rating to the position (36.6). The Wizards are also surrendering the second-most rebounds per game to the position (16.2), and Washington is also conceding 56.0% shooting, including 40.0% three-point shooting, to fives, while Towns’ 54.0% success rate from the floor is his highest since the 2017-18 season. Finally, the Wizards are allowing the sixth-most points in the paint per road game (52.0), furthering Towns’ case.
+
+**Original Line Publish**: 37.5
+
+_Photo Credit: REUTERS_
+
+ 🔥 Get $4,000+ in Bonuses 
+
+ Our top sportsbook offers right now 
+
+ BetMGM 
+
+ Up to $1,500 in Bonus Bets if First Wager Loses 
+
+[Claim Now](https://www.lineups.com/claim/betmgm-sportsbook/)
+
+ Fanatics 
+
+ Up to $1,000 In FanCash Matched Bets 
+
+[Claim Now](https://www.lineups.com/claim/fanatics-sportsbook/)
+
+ bet365 
+
+ Bet $10, Get $200 In Bonus Bets Win or Lose 
+
+[Claim Now](https://www.lineups.com/claim/bet365-sportsbook/)
+
+[See All Sportsbook Promos →](https://www.lineups.com/sports-betting/promos/)
+
+## Latest Betting News
+
+[![Image 35: Jahmyr Gibbs](https://www.lineups.com/wp-content/uploads/2026/12/Jahmyr-Gibbs-150x150.jpg)](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
+
+[](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
+#### [](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)[NFL Week 14 Injury Report: Jahmyr Gibbs Doubtful For Lions, Abdul Carter Probable For Giants](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
+
+[![Image 36: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/11/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)[NBA First Basket Picks Today (12/11/26): De’Aaron Fox +650](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
+
+[![Image 37: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+
+[](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+#### [](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)[Spurs-Celtics NBA Cup Final Picks, Predictions & Odds for Friday, December 11, 2026](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+
+[![Image 38: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-150x150.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+
+[](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+#### [](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+
+[![Image 39: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-150x150.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+
+[](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)[NBA Cup Player Props Today: Stephon Castle and Paul George Best Bets](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+
+About the Author
+
+[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
+
+[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+
+Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
+
+*   Expert on:
+*   [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+*   [NBA Articles](https://www.lineups.com/nba-articles/)
+*   [NFL Articles](https://www.lineups.com/nfl-articles/)
+*   [WNBA Articles](https://www.lineups.com/wnba-articles/)
+*   [NBA Odds Articles](https://www.lineups.com/nba-odds-articles/)
+
+[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
+
+ Related Stories 
+
+[![Image 42: Jahmyr Gibbs](https://www.lineups.com/wp-content/uploads/2026/12/Jahmyr-Gibbs-390x230.jpg)](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
+
+[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NFL Week 14 Injury Report: Jahmyr Gibbs Doubtful For Lions, Abdul Carter Probable For Giants](https://www.lineups.com/articles/nfl-week-14-injury-report-jahmyr-gibbs-doubtful-for-lions-abdul-carter-probable-for-giants/)
+
+ The latest NFL Week 14 injury report, including Jahmyr Gibbs for the Lions and Abdul Carter probable for the Giants. 
+
+[Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 11, 2026
+
+[![Image 43: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/11/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/11/26): De'Aaron Fox +650](https://www.lineups.com/articles/nba-first-basket-picks-today-12-11-26-deaaron-fox-650/)
+
+ Our NBA first basket pick for Spurs vs. Celtics on 12/11 is De'Aaron Fox. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 11, 2026
+
+[![Image 44: Wembanyama](https://www.lineups.com/wp-content/uploads/2026/12/Wemby-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Spurs-Celtics NBA Cup Final Picks, Predictions & Odds for Friday, December 11, 2026](https://www.lineups.com/articles/spurs-celtics-nba-cup-final-picks-predictions-odds-for-friday-december-11-2026/)
+
+ Check out the Spurs vs. Celtics NBA Cup Final game preview on Friday, December 11 with picks, predictions and odds from Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
+
+[![Image 45: Jayson Tatum](https://www.lineups.com/wp-content/uploads/2026/12/JaysonTatum-390x230.jpg)](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Spurs-Celtics DFS Picks: Best Value Plays, NBA Cup Final](https://www.lineups.com/articles/spurs-celtics-dfs-picks-best-value-plays-nba-cup-final/)
+
+ Our best DraftKings DFS value plays for Spurs vs. Celtics in the NBA Cup Final, built around salary, matchup, and recent form. 
+
+[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 11, 2026
+
+[![Image 46: Paul George](https://www.lineups.com/wp-content/uploads/2026/12/pg13-390x230.jpg)](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA Cup Player Props Today: Stephon Castle and Paul George Best Bets](https://www.lineups.com/articles/nba-cup-player-props-today-stephon-castle-and-paul-george-best-bets/)
+
+ Our best NBA Cup Final player prop picks for Spurs vs. Celtics with plays on Stephon Castle and Paul George provided by Lineups.com. 
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 11, 2026
+
+[![Image 47: Quinton Byfield](https://www.lineups.com/wp-content/uploads/2026/12/Quinton-Byfield-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
+
+[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NHL Goal Picks Today: Quinton Byfield, Michael Bunting & Andrei Svechnikov Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-quinton-byfield-michael-bunting-andrei-svechnikov-best-bets/)
+
+ Check out the best NHL goal picks today for games on Friday, December 11 with Byfield, Bunting & Svechnikov as best bets. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 11, 2026
+
+lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
+
+For U.S. problem gambling help: call 1-800-GAMBLER or visit ncpgambling.org 21+ only. Please play responsibly.
+
+For Alberta: 18+ only. Only play with operators authorised in your province. Gambling problem? Call the Addiction Helpline at 1-866-332-2322 (24/7). Please gamble responsibly.
+
+For Ontario: 19+ only. Only play with operators authorised in your province. Gambling problem? Call ConnexOntario at 1-866-531-2600 (24/7). Please gamble responsibly.
+
+Affiliate disclosure: Some links may earn us compensation. This doesn’t influence our editorial content. Offers and terms can change—always check the operator’s official terms.
+
+Sports
+
+[NFL](https://www.lineups.com/nfl/)
+
+[NBA](https://www.lineups.com/nba/)
+
+[MLB](https://www.lineups.com/mlb/)
+
+[NHL](https://www.lineups.com/nhl/)
+
+[College Football](https://www.lineups.com/college-football/)
+
+[College Basketball](https://www.lineups.com/college-basketball/)
+
+[WNBA](https://www.lineups.com/wnba/)
+
+[Soccer](https://www.lineups.com/soccer/)
+
+[Golf](https://www.lineups.com/golf/)
+
+[Tennis](https://www.lineups.com/tennis/)
+
+[UFC](https://www.lineups.com/ufc/)
+
+Betting & Predictions
+
+[Sports Betting](https://www.lineups.com/sports-betting/)
+
+[Prediction Markets](https://www.lineups.com/prediction-markets/)
+
+[DFS Sites](https://www.lineups.com/dfs-sites/)
+
+[Fantasy Football](https://www.lineups.com/fantasy-football/)
+
+Casino & Lottery
+
+[Online Casinos](https://www.lineups.com/online-casinos/)
+
+[List of Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/#list)
+
+[Social Casinos](https://www.lineups.com/social-casinos/)
+
+[Online Lottery](https://www.lineups.com/online-lottery/)
+
+Company
+
+[About Us](https://www.lineups.com/about/)
+
+[Contact](https://www.lineups.com/about/contact/)
+
+[Sitemap](https://www.lineups.com/sitemap/)
+
+[Our Experts](https://www.lineups.com/authors/)
+
+Terms
+
+[Terms Of Use](https://www.lineups.com/about/terms/)
+
+[Privacy Policy](https://www.lineups.com/about/privacy-policy/)
+
+[Responsible Gaming](https://www.lineups.com/responsible-gambling/)
+
+[License](https://www.lineups.com/about/license/)
+
+Lineups brings you sports odds, stats, schedules and expert guides to sports betting, online casinos and prediction markets.
+
+[Sports Calendar 2026](https://www.lineups.com/sports-events-calendar/)
+
+Search..
+
+You must be 21+ years old to wager. Bet within your means. If you have a gambling problem, call 1-800-GAMBLER. Copyright © 2026 Catena Operations Ltd. 
+
+[Visit our Facebook](https://www.facebook.com/lineups)
+
+[Visit our X](https://x.com/Lineups_US)
+
+[Visit our YouTube](https://www.youtube.com/@Lineups)
+
+
+
+---
+## SOURCE: https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/
+
+Title: NBA Player Prop Picks: Isaiah Joe & Cedric Coward Best Bets
+
+URL Source: https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/
+
+Published Time: 2026-12-05T06:23:20-05:00
+
+Markdown Content:
+[Skip to content](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/#main-site-content)
+
+[To Top](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/#top)
+
+- [x] 
+
+[![Image 1: Lineups Logo](https://www.lineups.com/wp-content/uploads/2026/09/Logo.svg)Lineups](https://www.lineups.com/) Toggle Menu  
+
+*   [NFL Week 14](https://www.lineups.com/nfl/)Submenu opener 
+
+        *   [NFL Schedule TODAY](https://www.lineups.com/nfl/schedule/)
+    *   [NFL Betting Sites TOP](https://www.lineups.com/sports-betting/nfl/)Submenu opener 
+
+                *   [NFL Betting Promos](https://www.lineups.com/sports-betting/nfl/promos/)
+        *   [NFL Betting Trends](https://www.lineups.com/nfl/odds/betting-trends/)
+
+    *   [NFL Articles](https://www.lineups.com/nfl-articles/)
+
+        *   [NFL Betting Odds](https://www.lineups.com/nfl/odds/)Submenu opener 
+
+                *   [Sunday Night Football Odds](https://www.lineups.com/nfl/odds/snf/)
+        *   [Monday Night Football Odds](https://www.lineups.com/nfl/odds/mnf/)
+        *   [Thursday Night Football Odds](https://www.lineups.com/nfl/odds/tnf/)
+        *   [NFL Player Props Odds](https://www.lineups.com/nfl/odds/player-props/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NFL Depth Charts](https://www.lineups.com/nfl/depth-charts/)
+        *   [NFL Teams](https://www.lineups.com/nfl/teams/)
+        *   [NFL Rosters](https://www.lineups.com/nfl/roster/)
+        *   [NFL Players](https://www.lineups.com/nfl/players/)
+        *   [NFL Standings](https://www.lineups.com/nfl/standings/)
+        *   [NFL Injuries](https://www.lineups.com/nfl/player-injuries/)
+        *   [NFL Matchups](https://www.lineups.com/nfl/matchups/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [NFL Team Stats](https://www.lineups.com/nfl/team-stats/)
+        *   [NFL Redzone Stats](https://www.lineups.com/nfl/redzone/)
+        *   [NFL Snap Counts](https://www.lineups.com/nfl/snap-counts/)
+        *   [NFL Time of Possession](https://www.lineups.com/nfl/time-of-possession/)
+        *   [NFL Team Rankings](https://www.lineups.com/nfl/team-rankings/)
+        *   [NFL Projections](https://www.lineups.com/nfl/dfs-projections/)
+
+*   [NBA](https://www.lineups.com/nba/)Submenu opener 
+
+        *   [NBA Schedule TODAY](https://www.lineups.com/nba/schedule/)
+    *   BETTING & ODDS GET READY Submenu opener 
+
+                *   [NBA Betting Sites](https://www.lineups.com/sports-betting/nba/)
+        *   [NBA Odds](https://www.lineups.com/nba/odds/)
+        *   [NBA Betting Trends](https://www.lineups.com/nba/odds/betting-trends/)
+
+    *   [NBA Articles](https://www.lineups.com/nba-articles/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NBA Starting Lineups](https://www.lineups.com/nba/lineups/)
+        *   [NBA Rosters](https://www.lineups.com/nba/roster/)
+        *   [NBA Teams](https://www.lineups.com/nba/teams/)
+        *   [NBA Players](https://www.lineups.com/nba/players/)
+        *   [NBA Matchups](https://www.lineups.com/nba/matchups/)
+        *   [NBA Depth Charts](https://www.lineups.com/nba/depth-charts/)
+        *   [NBA Injuries](https://www.lineups.com/nba/player-injuries/)
+        *   [NBA Standings](https://www.lineups.com/nba/standings/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [NBA Team Stats](https://www.lineups.com/nba/team-stats/)
+        *   [NBA Team Rankings](https://www.lineups.com/nba/team-rankings/)
+        *   [NBA Projected Minutes](https://www.lineups.com/nba/nba-player-minutes-per-game/)
+        *   [NBA Fantasy Projections](https://www.lineups.com/nba/nba-fantasy-basketball-projections/)
+
+*   [MLB](https://www.lineups.com/mlb/)Submenu opener 
+
+        *   [MLB Schedule TODAY](https://www.lineups.com/mlb/schedule/)
+    *   BETTING & ODDS GET READY Submenu opener 
+
+                *   [Best MLB Betting Sites](https://www.lineups.com/sports-betting/mlb/)
+        *   [MLB Odds](https://www.lineups.com/mlb/odds/)
+        *   [MLB Betting Trends](https://www.lineups.com/mlb/odds/betting-trends/)
+
+    *   [MLB Articles](https://www.lineups.com/mlb-articles/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [MLB Starting Lineups](https://www.lineups.com/mlb/lineups/)
+        *   [MLB Probable Pitchers](https://www.lineups.com/mlb/probable-pitchers/)
+        *   [MLB Rosters](https://www.lineups.com/mlb/roster/)
+        *   [MLB Teams](https://www.lineups.com/mlb/teams/)
+        *   [MLB Players](https://www.lineups.com/mlb/players/)
+        *   [MLB Matchups](https://www.lineups.com/mlb/matchups/)
+        *   [MLB Depth Charts](https://www.lineups.com/mlb/depth-charts/)
+        *   [MLB Injuries](https://www.lineups.com/mlb/player-injuries/)
+        *   [MLB Standings](https://www.lineups.com/mlb/standings/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [MLB Team Stats](https://www.lineups.com/mlb/team-stats/)
+        *   [MLB Team Rankings](https://www.lineups.com/mlb/team-rankings/)
+        *   [MLB Fantasy Projections](https://www.lineups.com/mlb/fantasy-baseball-dfs-projections/)
+
+*   [NHL](https://www.lineups.com/nhl/)Submenu opener 
+
+        *   [NHL Schedule TODAY](https://www.lineups.com/nhl/schedule/)
+    *   [NHL Betting Sites](https://www.lineups.com/sports-betting/nhl/)Submenu opener 
+
+                *   [NHL Betting Trends](https://www.lineups.com/nhl/odds/betting-trends/)
+
+    *   [NHL Articles](https://www.lineups.com/nhl-articles/)
+
+        *   [NHL Betting Lines](https://www.lineups.com/nhl/odds/)Submenu opener 
+
+                *   [NHL Stanley Cup](https://www.lineups.com/nhl/odds/stanley-cup/)
+        *   [NHL Norris Trophy Odds](https://www.lineups.com/nhl/odds/norris/)
+        *   [NHL Calder Trophy Odds](https://www.lineups.com/nhl/odds/calder/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NHL Line Combinations](https://www.lineups.com/nhl/line-combinations/)
+        *   [NHL Starting Goalies](https://www.lineups.com/nhl/starting-goalies/)
+        *   [NHL Standings](https://www.lineups.com/nhl/standings/)
+
+    *   STATS & ANALYSIS Submenu opener 
+
+                *   [NHL Team Rankings](https://www.lineups.com/nhl/team-rankings/)
+        *   [NHL Fantasy Projections](https://www.lineups.com/nhl/dfs-projections/)
+
+*   [Sports Betting](https://www.lineups.com/sports-betting/)Submenu opener 
+
+        *   [Sportsbook Promos HOT](https://www.lineups.com/sports-betting/promos/)Submenu opener 
+
+                *   [bet365 Bonus Code](https://www.lineups.com/sports-betting/bet365-bonus-code/)Submenu opener 
+        *   [BetRivers Bonus Code](https://www.lineups.com/sports-betting/betrivers-bonus-code/)
+        *   [BetMGM Bonus Code](https://www.lineups.com/sports-betting/betmgm-promo-code/)
+        *   [DraftKings Promo Code](https://www.lineups.com/sports-betting/draftkings-promo-code/)
+        *   [FanDuel Promo Code](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+        *   [Fanatics Sportsbook Promo](https://www.lineups.com/sports-betting/fanatics-sportsbook-promo/)
+        *   [Hard Rock Bet Promo Code](https://www.lineups.com/sports-betting/hard-rock-bet-promo/)
+
+        *   [Best Sportsbooks & Sports Betting Sites](https://www.lineups.com/sports-betting/)
+    *   [Where is Sports Betting Legal in the US?](https://www.lineups.com/sports-betting/states/)
+    *   [Top Sports Betting Apps](https://www.lineups.com/sports-betting/)
+    *   [New Betting Sites](https://www.lineups.com/sports-betting/)
+    *   [Fastest Payout Betting Sites](https://www.lineups.com/sports-betting/fast-withdrawal/)Submenu opener 
+
+                *   [![Image 2: Venmo Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/venmo-logo-40x40-1.webp)Venmo Betting Sites](https://www.lineups.com/sports-betting/venmo/)
+        *   [![Image 3: PayPal Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/paypal-logo-40x40-1.webp)PayPal Betting Sites](https://www.lineups.com/sports-betting/paypal/)
+
+    *   [List of Online Sportsbooks](https://www.lineups.com/sports-betting/)
+    *   [Live Betting Sites](https://www.lineups.com/sports-betting/)
+
+        *   🍁 CANADA 🍁
+    *   [Canada Sports Betting](https://www.lineups.com/sports-betting/canada/)Submenu opener 
+
+                *   [Alberta Sports Betting NEW](https://www.lineups.com/sports-betting/canada/alberta/)
+        *   [Ontario Sports Betting](https://www.lineups.com/sports-betting/canada/ontario/)
+
+*   [Prediction Markets](https://www.lineups.com/prediction-markets/)Submenu opener 
+
+        *   TOP PREDICTION MARKETS
+    *   [![Image 4: Fanduel Predicts](https://www.lineups.com/wp-content/uploads/2026/08/fanduel-logo-40x40-2.webp)Fanduel Predicts TOP CHOICE](https://www.lineups.com/prediction-markets/fanduel-predicts-promo-code/)
+    *   [![Image 5: OG.com](https://www.lineups.com/wp-content/uploads/2026/08/og-com-logo-40x40-1.webp)OG.com](https://www.lineups.com/prediction-markets/og-com-promo-code/)
+    *   [![Image 6: Polymarket](https://www.lineups.com/wp-content/uploads/2026/08/polymarket-logo-40x40-1.webp)Polymarket](https://www.lineups.com/prediction-markets/polymarket-promo-code/)
+    *   [![Image 7: ProphetX](https://www.lineups.com/wp-content/uploads/2026/08/prophetx-logo-40x40-1.webp)ProphetX](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+    *   [![Image 8: DraftKings Predictions](https://www.lineups.com/wp-content/uploads/2026/08/draftkings-logo-40x40-1.webp)DraftKings Predictions](https://www.lineups.com/prediction-markets/draftkings-predictions-promo-code/)
+    *   [![Image 9: Crypto.com](https://www.lineups.com/wp-content/uploads/2026/08/crypto-com-logo-40x40-1.webp)Crypto.com](https://www.lineups.com/prediction-markets/crypto-com-promo-code/)
+    *   [![Image 10: MooMoo](https://www.lineups.com/wp-content/uploads/2026/08/moomoo-5-1-110x110.png)MooMoo](https://www.lineups.com/prediction-markets/moomoo/)
+    *   [![Image 11: Gemini](https://www.lineups.com/wp-content/uploads/2026/10/gemini.svg)Gemini](https://www.lineups.com/prediction-markets/gemini-promo-code/)
+
+        *   Other Prediction Markets Platforms Submenu opener 
+
+                *   [Fanatics Market](https://www.lineups.com/prediction-markets/fanatics-markets-promo-code/)
+        *   [Forecastex](https://www.lineups.com/prediction-markets/forecastex-promo-code/)
+        *   [Kalshi](https://www.lineups.com/prediction-markets/kalshi-promo-code/)
+
+                *   [Novig](https://www.lineups.com/prediction-markets/novig-promo-code/)
+        *   [PredictIt](https://www.lineups.com/prediction-markets/predictit-promo-code/)
+        *   [Underdog Prediction](https://www.lineups.com/prediction-markets/underdog-prediction-market-promo-code/)
+
+    *   [Prediction Markets Tools](https://www.lineups.com/prediction-markets/tools/)Submenu opener 
+
+                *   [ArbBets Explained](https://www.lineups.com/prediction-markets/tools/arbbets/)
+        *   [Stand.trade Review](https://www.lineups.com/prediction-markets/tools/stand-trade/)
+        *   [Mention Metrix Review](https://www.lineups.com/prediction-markets/tools/mention-metrix/)
+
+                *   [Rainmaker AI Guide](https://www.lineups.com/prediction-markets/tools/rainmaker-ai/)
+        *   [Hashdive Review](https://www.lineups.com/prediction-markets/tools/hashdive/)
+
+*   [Online Casinos](https://www.lineups.com/online-casinos/)Submenu opener 
+
+        *   [Online Casino Bonuses](https://www.lineups.com/online-casinos/bonus/)
+    *   [Online Casino No Deposit Bonuses](https://www.lineups.com/online-casinos/no-deposit-bonus/)
+    *   [Casino Apps](https://www.lineups.com/online-casinos/apps/)
+    *   [Online Casino Games](https://www.lineups.com/online-casinos/games/)
+
+        *   Online Casino Reviews & Promo Codes Submenu opener 
+
+                *   [bet365 Casino](https://www.lineups.com/online-casinos/bet365-casino-bonus/)
+        *   [Bally Casino](https://www.lineups.com/online-casinos/bally-casino-promo-code/)
+        *   [BetMGM Casino](https://www.lineups.com/online-casinos/betmgm-casino-bonus-code/)
+        *   [BetRivers Casino](https://www.lineups.com/online-casinos/betrivers-casino-bonus-code/)
+        *   [Caesars Casino](https://www.lineups.com/online-casinos/caesars-casino-promo-code/)
+        *   [DraftKings Casino](https://www.lineups.com/online-casinos/draftkings-casino-promo-code/)
+        *   [Fanatics Casino](https://www.lineups.com/online-casinos/fanatics-casino-promo-code/)
+        *   [FanDuel Casino](https://www.lineups.com/online-casinos/fanduel-casino-promo-code/)
+        *   [Golden Nugget Casino](https://www.lineups.com/online-casinos/golden-nugget-casino-bonus-code/)
+        *   [Monopoly Casino](https://www.lineups.com/online-casinos/monopoly-casino-promo-code/)
+
+        *   WHERE TO PLAY ONLINE CASINO Submenu opener 
+
+                *   [Connecticut Online Casinos](https://www.lineups.com/online-casinos/connecticut/)
+        *   [Michigan Online Casinos](https://www.lineups.com/online-casinos/michigan/)
+        *   [New Jersey Online Casinos](https://www.lineups.com/online-casinos/new-jersey/)
+        *   [Pennsylvania Online Casinos](https://www.lineups.com/online-casinos/pennsylvania/)
+        *   [West Virginia Online Casinos](https://www.lineups.com/online-casinos/west-virginia/)
+
+    *   🍁 CANADA 🍁
+    *   [Canada Online Casinos](https://www.lineups.com/online-casinos/canada/)Submenu opener 
+
+                *   [Alberta Online Casinos NEW](https://www.lineups.com/online-casinos/canada/alberta/)
+        *   [Ontario Online Casinos](https://www.lineups.com/online-casinos/canada/ontario/)
+
+*   [Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/)Submenu opener 
+
+        *   [New Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/new/)
+    *   [Top Sweepstakes Casino Apps](https://www.lineups.com/sweepstakes-casinos/apps/)
+    *   [Sweepstakes Casino No Deposit Bonuses](https://www.lineups.com/sweepstakes-casinos/no-deposit-bonus/)
+    *   [Social Casinos](https://www.lineups.com/social-casinos/)
+
+        *   BEST BONUSES FOR YOU HOT Submenu opener 
+
+                *   [Crown Coins Promo Code](https://www.lineups.com/sweepstakes-casinos/crown-coins-casino/promo-code/)
+        *   [WOW Vegas Promo Codes](https://www.lineups.com/sweepstakes-casinos/wow-vegas/promo-code/)
+        *   [Megabonanza Casino Promo Code](https://www.lineups.com/sweepstakes-casinos/megabonanza/promo-code/)
+
+        *   [Sweepstakes Casino Games](https://www.lineups.com/sweepstakes-casinos/games/)Submenu opener 
+
+                *   [10 Best Chumba Slots](https://www.lineups.com/sweepstakes-casinos/chumba-casino/slots/)
+        *   [Top 5 Slots on MegaBonanza](https://www.lineups.com/sweepstakes-casinos/megabonanza/slots/)
+
+*   [Articles](https://www.lineups.com/articles/)
+
+![Image 12: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
+
+![Image 13: Coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000![Image 14: dropdown toggle](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/arrow-next.svg)Toggle gamification menu
+
+![Image 15: Reward coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)
+
++0 coins
+
+![Image 16: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
+
+[--](https://www.lineups.com/profile/)[![Image 17](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)--](https://www.lineups.com/profile/?section=tab-history)
+
+![Image 18](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000 coins[Go to Rewards](https://www.lineups.com/profile/?section=tab-shop)
+
+[Don't break the chain. Log in tomorrow for more coins. You have completed your 7 day streak! 00 HRS 00 MIN 00 SEC](https://www.lineups.com/profile/?section=tab-earn)
+
+🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
+
+🎉 Check out the Bonus+ Shop to see what your Coins can get you.
+
+[Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/#refer)
+
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=08a152b32a)[Go to profile](https://www.lineups.com/profile/)
+
+Your free Bonus+ account
+
+🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
+
+[Sign up with email +500 ![Image 19](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/#register)
+
+Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are, how to earn them, and what you can redeem them for.
+
+[Earn Coins Guidelines](https://www.lineups.com/bonus-plus/earning-coins/)
+
+Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/#login)
+
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+
+Notifications Your inbox All Notifications
+
+![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+Your command centre for offers
+
+ Loading notifications... 
+
+![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+# NBA Player Props Today: Isaiah Joe and Cedric Coward Best Bets
+
+ Check out the best NBA player prop picks today for games on Saturday, December 5 with Joe & Coward as best bets. 
+
+![Image 24: Cedric Coward](https://www.lineups.com/wp-content/uploads/2026/12/Cedric-Coward-760x400.jpg)
+
+![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
+
+2 mins read Published: Dec. 5, 2026 Updated: Dec. 5, 2026
+
+![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+
+[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/&title=NBA%20Player%20Props%20Today:%20Isaiah%20Joe%20and%20Cedric%20Coward%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Isaiah%20Joe%20and%20Cedric%20Coward%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-isaiah-joe-and-cedric-coward-best-bets/)
+
+[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+
+We’re set for another two-game NBA Cup Quarterfinals slate Saturday, with Celtics-Pistons and Grizzlies-Trail Blazers clashes on tap.
+
+[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+
+**Get $200** in Bonus Bets 
+
+**Get $200** in Bonus Bets 
+
+[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+
+T&Cs Apply. View Here.
+
+- [x] 
+
+ 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+
+ 
+
+*   Bet $5 ONCE, Get $20 in Bonus Bets Every Day for 10 days (Up to $200 Total)
+
+*   Available on Desktop, Android & iOS
+
+*   Easy Deposits, Fast Withdrawals
+
+[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+
+Let’s dive into a player prop apiece from each game that catch our eye for Saturday’s NBA Cup action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
+
+## **Best NBA Saturday Props**
+
+*   Isaiah Joe Over 14.5 Points + Assists 
+*   Cedric Coward Over 24.5 Points + Rebounds
+
+### **Isaiah Joe (Pistons vs. Celtics) Over Points + Assists**
+
+Cade Cunningham will sit out another game Saturday due to his lingering knee problems, meaning Joe should be in line for a third consecutive start. The veteran has already been gathering some momentum even prior to his current stint with the first unit, as he’s averaging 23.2 points + assists with 48.1% shooting, including 42.4% from behind the arc, over the last six contests overall.
+
+Joe is averaging 16.2 field-goal + free-throw attempts per game in that span as well, so the usage is certainly there. The matchup against the Celtics isn’t the most appealing on paper of course, but Joe doesn’t need to do much to get to 15 combined points + assists. Joe collected 10 points + assists against Boston in just 19 minutes off the bench Opening Night, and he’s averaging 19.1 points + assists across 27.3 minutes per home game.
+
+**Original Line Publish:** 14.5
+
+### **Cedric Coward (Grizzlies vs. Trail Blazers) Over Points + Rebounds**
+
+Coward is putting together career-best numbers virtually across the board – his 15.9 points, 8.0 rebounds, 3.3 assists and 1.4 steals per contest, as well as his 40.2% success rate from three-point range, are all new high-water marks. Coward has been even better over the last 11 games – the last seven which Cameron Boozer has missed with an ankle injury – averaging 26.3 points + rebounds on 48.0% shooting while putting up 17.4 field-goal + free-throw attempts per contest in that span.
+
+Coward already has one successful encounter with the Trail Blazers this season, as he delivered 24 points + rebounds on 50.0% shooting, including 60.0% from behind the arc, in just 27 minutes back on Oct. 29. He’s also averaging 31.5 points + rebounds per 36 minutes with Boozer off the floor this season, a scenario where he also has a 26.9% usage rate. The fact Portland is also surrendering the second-most points per game to two-guards (26.6), adding to the appeal of the Over in what should be a highly competitive game.
+
+**Original Line Publish:** 24.5
+
+_Photo Credit: REUTERS_
+
+ 🔥 Get $4,000+ in Bonuses 
+
+ Our top sportsbook offers right now 
+
+ BetMGM 
+
+ Up to $1,500 in Bonus Bets if First Wager Loses 
+
+[Claim Now](https://www.lineups.com/claim/betmgm-sportsbook/)
+
+ Fanatics 
+
+ Up to $1,000 In FanCash Matched Bets 
+
+[Claim Now](https://www.lineups.com/claim/fanatics-sportsbook/)
+
+ bet365 
+
+ Bet $10, Get $200 In Bonus Bets Win or Lose 
+
+[Claim Now](https://www.lineups.com/claim/bet365-sportsbook/)
+
+[See All Sportsbook Promos →](https://www.lineups.com/sports-betting/promos/)
+
+## Latest Betting News
+
+[![Image 35: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-150x150.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+[](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+#### [](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+[![Image 36: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+
+[](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)[NBA Player Props Today: Desmond Bane, James Harden and Ivica Zubac Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+
+[![Image 37: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+[](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+#### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)[NHL DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+[![Image 38: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+
+[](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+#### [](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)[NHL Goal Picks Today: Connor McDavid, Kirill Kaprizov & Jimmy Snuggerud Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+
+[![Image 39: Leon Draisaitl](https://www.lineups.com/wp-content/uploads/2026/12/Leon-Draisaitl-150x150.jpg)](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+
+[](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+#### [](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)[NHL Player Props Today: Leon Draisaitl, John Carlson and Joel Eriksson Ek Best Bets](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+
+About the Author
+
+[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
+
+[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+
+Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
+
+*   Expert on:
+*   [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+*   [NBA Articles](https://www.lineups.com/nba-articles/)
+*   [NFL Articles](https://www.lineups.com/nfl-articles/)
+*   [WNBA Articles](https://www.lineups.com/wnba-articles/)
+*   [NBA Odds Articles](https://www.lineups.com/nba-odds-articles/)
+
+[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
+
+ Related Stories 
+
+[![Image 42: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-390x230.jpg)](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nba-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+ Our top NBA DraftKings value plays, with Tyrese Haliburton, Scottie Barnes, and Josh Hart leading the best DFS picks. 
+
+[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 10, 2026
+
+[![Image 43: james harden](https://www.lineups.com/wp-content/uploads/2026/12/james-harden-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA Player Props Today: Desmond Bane, James Harden and Ivica Zubac Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-james-harden-and-ivica-zubac-best-bets/)
+
+ Our best NBA player prop picks and best bets for today's games with plays on Desmond Bane, James Harden and Ivica Zubac from Lineups.com. 
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 10, 2026
+
+[![Image 44: Mark Scheifele](https://www.lineups.com/wp-content/uploads/2026/12/Mark-Scheifele-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NHL DFS Picks: Best Value Plays for Thursday, December 10, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-10-2026/)
+
+ Our top NHL DraftKings value plays with Mark Scheifele, Robert Thomas, and Steven Stamkos leading the best DFS picks. 
+
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 10, 2026
+
+[![Image 45: Kirill Kaprizov](https://www.lineups.com/wp-content/uploads/2026/12/Kirill-Kaprizov-1-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+
+[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NHL Goal Picks Today: Connor McDavid, Kirill Kaprizov & Jimmy Snuggerud Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-kirill-kaprizov-jimmy-snuggerud-best-bets/)
+
+ Check out the best NHL goal picks today for games on Thursday, December 10 with McDavid, Kaprizov & Snuggerud as best bets. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 10, 2026
+
+[![Image 46: Leon Draisaitl](https://www.lineups.com/wp-content/uploads/2026/12/Leon-Draisaitl-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+
+[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NHL Player Props Today: Leon Draisaitl, John Carlson and Joel Eriksson Ek Best Bets](https://www.lineups.com/articles/nhl-player-props-today-leon-draisaitl-john-carlson-and-joel-eriksson-ek-best-bets/)
+
+ Our best NHL player prop picks for today's slate of games with plays on Draisaitl, Carlson and Eriksson Ek with odds from Lineups.com. 
+
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 10, 2026
+
+[![Image 47: Tre Singleton](https://www.lineups.com/wp-content/uploads/2026/12/Tre-Singleton-390x230.jpg)](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
+
+[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Iowa State-Iowa Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/iowa-state-iowa-picks-predictions-odds-college-basketball/)
+
+ Check out the Iowa State vs. Iowa college basketball Cy-Hawk game preview with picks, predictions and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 09, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 

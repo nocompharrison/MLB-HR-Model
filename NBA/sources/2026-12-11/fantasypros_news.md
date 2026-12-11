@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-11 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-11 15:14 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Victor Wembanyama](https://images.fantasypros.com/images/players/nba/5971/headshot/100x100.png)](https://www.fantasypros.com/nba/players/victor-wembanyama.php)
+C - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/victor-wembanyama.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/victor-wembanyama.php)  
+[» More News](https://www.fantasypros.com/nba/news/victor-wembanyama.php)
+[Victor Wembanyama (knee) goes through shootaround Friday ](https://www.fantasypros.com/nba/news/625806/victor-wembanyama-knee-goes-through-shootaround-friday.php)  
+
+Fri, Dec 11th 12:34pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Victor Wembanyama went through shootaround on Friday. (Source: [Maxime Aubin on Twitter](https://x.com/MaximeAubin1/status/2131440023824208363))
+**_Fantasy Impact:_** Wembanyama remains listed as questionable for Friday's game against the Celtics. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Brandin Podziemski](https://images.fantasypros.com/images/players/nba/6003/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandin-podziemski.php)
+G - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/brandin-podziemski.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/brandin-podziemski.php)  
+[» More News](https://www.fantasypros.com/nba/news/brandin-podziemski.php)
+[Brandin Podziemski scores 23 points in win](https://www.fantasypros.com/nba/news/625784/bradin-podziemski-scores-23-points-win.php)  
+
+Fri, Dec 11th 11:18am EST  
+By [Luke Monaldo](https://www.fantasypros.com/news/correspondents/luke-monaldo.php)
+Brandin Podziemski scored 23 points (9-9 FG, 3-3 3PT, 2-4 FT) to go along with seven rebounds and seven assists in the Warriors 142-117 win over the Nuggets.
+**_Fantasy Impact:_** Thursday night marked the third time in the last four games that Podziemski has finished with 21+ points. He was a perfect 9-of-9 from the field, including 3-of-3 from deep. He has been able to absorb the return of Steph Curry in the scoring department, but it remains to be seen how his PPG will be affected by the return of Jimmy Butler, possibly as soon as next month. His 7/7 rebounds/assists line shows he can contribute in other categories, even if his scoring takes a step back upon Butler's impending return.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Yaxel Lendeborg](https://images.fantasypros.com/images/players/nba/6515/headshot/100x100.png)](https://www.fantasypros.com/nba/players/yaxel-lendeborg.php)
+F - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/yaxel-lendeborg.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/yaxel-lendeborg.php)  
+[» More News](https://www.fantasypros.com/nba/news/yaxel-lendeborg.php)
+[Yaxel Lendeborg dishes career-high eight assists in win](https://www.fantasypros.com/nba/news/625781/yaxel-lendeborg-dishes-career-high-eight-assists-win.php)  
+
+Fri, Dec 11th 11:06am EST  
+By [Luke Monaldo](https://www.fantasypros.com/news/correspondents/luke-monaldo.php)
+Yaxel Lendeborg scored 25 points (11-13 FG, 0-2 3PT, 3-3 FT) to go along with nine rebounds and eight assists in the Warriors 142-117 win over the Nuggets.
+**_Fantasy Impact:_** The rookie bounced back from a poor shooting night on Monday to score 22+ for the third time in four games. His nine rebounds were his second straight game with nine and his eighth straight game pulling down at least seven boards. The eight assists were a career high and his highest total since November 19. The sky continues to be the limit for the rookie as he heats up again. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jaime Jaquez Jr.](https://images.fantasypros.com/images/players/nba/5485/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaime-jaquez-jr.php)
 F - MIL
 [» Rankings](https://www.fantasypros.com/nba/players/jaime-jaquez-jr.php)  
@@ -245,48 +287,6 @@ Brandon Miller scored 11 points (4-13 FG, 3-7 3PT, 0-2 FT) to go along with five
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Mikal Bridges](https://images.fantasypros.com/images/players/nba/3474/headshot/100x100.png)](https://www.fantasypros.com/nba/players/mikal-bridges.php)
-F - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/mikal-bridges.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/mikal-bridges.php)  
-[» More News](https://www.fantasypros.com/nba/news/mikal-bridges.php)
-[Mikal Bridges scores 20 points Thursday ](https://www.fantasypros.com/nba/news/625724/mikal-bridges-scores-20-points-thursday.php)  
-
-Fri, Dec 11th 1:27am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Mikal Bridges scored 20 points (9-14 FG, 1-4 3PT, 1-2 FT) to go along with four rebounds, two assists and one steal in the Knicks 114-103 win over the Hornets. 
-**_Fantasy Impact:_** Bridges has continued to become more involved as a scorer across the past handful of games for New York. He'll look to keep it going on Saturday against the Heat. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Karl-Anthony Towns](https://images.fantasypros.com/images/players/nba/3012/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)
-C - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/karl-anthony-towns.php)  
-[» More News](https://www.fantasypros.com/nba/news/karl-anthony-towns.php)
-[Karl-Anthony Towns records double-double Thursday ](https://www.fantasypros.com/nba/news/625723/karl-anthony-towns-records-double-double-thursday.php)  
-
-Fri, Dec 11th 1:25am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Karl-Anthony Towns scored 33 points (8-16 FG, 3-5 3PT, 14-15 FT) to go along with 10 rebounds, six assists three steals and two blocks in the Knicks 114-103 win over the Hornets. 
-**_Fantasy Impact:_** Towns showed out on both ends of the floor Thursday night. He scored 13 points in the final quarter to help New York end its five-game losing streak. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jordan Poole](https://images.fantasypros.com/images/players/nba/4514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-poole.php)
-G - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/jordan-poole.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jordan-poole.php)  
-[» More News](https://www.fantasypros.com/nba/news/jordan-poole.php)
-[Jordan Poole traded to Nets ](https://www.fantasypros.com/nba/news/625722/jordan-poole-traded-to-nets.php)  
-
-Fri, Dec 11th 12:14am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Pelicans traded Jordan Poole and Trey Murphy III to the Nets for Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks. (Source: [Shams Charania on Twitter](https://x.com/ShamsCharania/status/2131251433874026953))
-**_Fantasy Impact:_** Poole had recently started to take on a bigger role off the bench with New Orleans. He should step into a similar role with Brooklyn. 
-Category: [Transactions](https://www.fantasypros.com/nba/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Articles ](https://www.fantasypros.com/nba/articles/)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ Waiver Wire Articles ](https://www.fantasypros.com/nba/articles/waiver-wire.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a6598979a9f9a999c9e9f9a66uokewi0e0y64626e6o6e666i6m6o6e)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a6598979a9f9a999c9e9f9a66uokewi0e0y64626e6o6e666i6m6o6e)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
