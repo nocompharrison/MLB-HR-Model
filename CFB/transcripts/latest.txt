@@ -1,63 +1,28 @@
-# CFB transcripts | week 14 | updated 2026-12-05 08:34 ET
+# CFB transcripts | week 15 | updated 2026-12-10 20:01 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 30 files in CFB/transcripts/week-14:
-CFB/transcripts/week-14/1tKTsKTtddE_Cover3_ACC_Championship_Preview_Predictions_Wake_Forest_vs_Miami.txt
-CFB/transcripts/week-14/6_SUNVdCCkU_BettingPros_3_BEST_BETS_for_Friday_College_Football_Conference_Championship_Picks.txt
-CFB/transcripts/week-14/A4ngIrOm6lc_BBOC_Indiana_vs_UCLA_2026_Big_10_Championship_BETTING_PICKS.txt
-CFB/transcripts/week-14/ApJSQl5paQo_BBOC_Texas_Tech_vs_Utah_2026_Big_12_Championship_BETTING_PICKS.txt
-CFB/transcripts/week-14/CuXAQeGtWJc_WagerTalk_CFB_Conference_Championship_Best_Bets_SEC_SWAC_Picks_and_Predictions_D.txt
-CFB/transcripts/week-14/GwgruPFgGh4_TCE_FCS_Conference_Championships_Playoff_Preview_Picks.txt
-CFB/transcripts/week-14/JJnRCGoIF9U_SportsLine_College_Football_Bets_NBA_Cup_Picks_NFL_Picks_Early_Edge.txt
-CFB/transcripts/week-14/LKjvUEDUF24_PickDawgz_CFB_Picks_for_Today_12_5_26_Saturday_Best_CFB_Bets_are_ON_DECK.txt
-CFB/transcripts/week-14/Lkd4OVbRbjE_PickDawgz_NCAAB_NCAAF_Picks_and_Predictions_12_5_26_The_Lowdown_With_Jeremy_Conn.txt
-CFB/transcripts/week-14/OWuPp-2EodE_PickDawgz_College_Football_Picks_Predictions_For_Today_Saturday_12_5_26_FREE_Col.txt
-CFB/transcripts/week-14/Onz-huHpjFc_Cover3_CONFERENCE_CHAMPIONSHIP_LOCKS_Best_Bets_Against_The_Spread_Picks_Money.txt
-CFB/transcripts/week-14/Pmj-JAJkHj8_BBOC_Toledo_vs_Buffalo_2026_MAC_Championship_BETTING_PICKS.txt
-CFB/transcripts/week-14/UhhxfAbUoaU_BBOC_2026_College_Football_Conference_Championships_Best_Bets_Game_Previews.txt
-CFB/transcripts/week-14/Y8FANAFLjGs_BBOC_North_Dakota_State_vs_New_Mexico_2026_Mountain_West_Championship_BETTI.txt
-CFB/transcripts/week-14/ZLwxQ863wJ0_HitTheBooks_CFB_Conference_Championship_Week_Best_Bets_Presented_By_FanDuel.txt
-CFB/transcripts/week-14/Zh0x2LDpCJw_Cover3_Big_12_Championship_Preview_Predictions_Texas_Tech_vs_Utah.txt
-CFB/transcripts/week-14/b7NibQzAgmY_CallingOurShot_College_Football_Conference_Championship_Picks_and_Predictions.txt
-CFB/transcripts/week-14/ekMA_GUOH9o_BettingPros_4_BEST_BETS_for_Saturday_College_Football_Championship_Picks_Predictio.txt
-CFB/transcripts/week-14/j7iZEsQtYTM_BBOC_Louisiana_Tech_vs_Georgia_Southern_2026_Sun_Belt_Championship_BETTING.txt
-CFB/transcripts/week-14/mfi1Gcr0CTE_SportsLine_College_Football_Picks_and_Bets_Conference_Championships.txt
-CFB/transcripts/week-14/oH11I6g2zSI_WagerTalk_Chiefs_vs_Rams_Texas_Tech_vs_Utah_BEST_Bets_Thursday_Night_Football_CF.txt
-CFB/transcripts/week-14/pGXkD4R3OAo_BBOC_Jacksonville_State_vs_Liberty_2026_Conference_USA_Championship_BETTING.txt
-CFB/transcripts/week-14/r32xWrmZYFI_BBOC_College_Football_Conference_Championships_Best_Bets_Picks_Group_of_6_B.txt
-CFB/transcripts/week-14/t08ITxyKKqE_TCE_FCS_Playoffs_Round_2_Preview_Picks.txt
-CFB/transcripts/week-14/tOmf3DH-Biw_VSiN_College_Football_Conference_Championships_Expert_Picks_Best_Bets_COMPI.txt
-CFB/transcripts/week-14/v1vYA4ZAdCM_PickDawgz_Free_CFB_Betting_Picks_Predictions_Today_12_05_2026_Brian_s_Take_it_to.txt
-CFB/transcripts/week-14/vrZA2oOSSsQ_BBOC_Miami_vs_Wake_Forest_ACC_Championship_BETTING_PICKS.txt
-CFB/transcripts/week-14/xJ4fDw7wpxU_BBOC_Texas_vs_Georgia_SEC_Championship_BETTING_PICKS.txt
-CFB/transcripts/week-14/ya7oQRdYTyE_PickDawgz_GEORGIA_VS_TEXAS_12_5_26_NCAAF_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDIC.txt
-CFB/transcripts/week-14/zgUOHo5aYqk_SportsLine_College_Football_BEST_BETS_Friday_Conference_Championship_Games.txt
+# 3 files in CFB/transcripts/week-15:
+CFB/transcripts/week-15/FDTMyFB5WaY_SportsLine_Monday_Night_Football_Picks_College_Basketball_Bets_NHL_Early_Edge.txt
+CFB/transcripts/week-15/oVfE4sBOUqU_HitTheBooks_CFP_Reactions_Bowl_Bets_More_Presented_By_FanDuel.txt
+CFB/transcripts/week-15/ps2GSm4LLXw_VSiN_College_Football_Playoff_Round_1_Expert_Picks_Best_Bets_COMPILATION.txt
 
 # this run:
-NONE    channel Cover3: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-14/vrZA2oOSSsQ_BBOC_Miami_vs_Wake_Forest_ACC_Championship_BETTING_PICKS.txt  (1,669 words)
-NEW     CFB/transcripts/week-14/A4ngIrOm6lc_BBOC_Indiana_vs_UCLA_2026_Big_10_Championship_BETTING_PICKS.txt  (1,278 words)
-NEW     CFB/transcripts/week-14/xJ4fDw7wpxU_BBOC_Texas_vs_Georgia_SEC_Championship_BETTING_PICKS.txt  (1,208 words)
-NEW     CFB/transcripts/week-14/ApJSQl5paQo_BBOC_Texas_Tech_vs_Utah_2026_Big_12_Championship_BETTING_PICKS.txt  (1,722 words)
-NONE    channel HitTheBooks: nothing new in the date window (or everything already saved)
-NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-14/t08ITxyKKqE_TCE_FCS_Playoffs_Round_2_Preview_Picks.txt  (11,132 words)
+DEFER   Cover3 3IpC5T-tWts DeBoer STAYING At Alabama | Ranking Bowl Games | Best & Wors  (still rate-limited after a new IP - will retry next run)
+NONE    channel BBOC: nothing new in the date window (or everything already saved)
+NEW     CFB/transcripts/week-15/oVfE4sBOUqU_HitTheBooks_CFP_Reactions_Bowl_Bets_More_Presented_By_FanDuel.txt  (11,421 words)
+NEW     CFB/transcripts/week-15/ps2GSm4LLXw_VSiN_College_Football_Playoff_Round_1_Expert_Picks_Best_Bets_COMPILATION.txt  (2,726 words)
+NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SplitZoneDuo: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-14/ekMA_GUOH9o_BettingPros_4_BEST_BETS_for_Saturday_College_Football_Championship_Picks_Predictio.txt  (3,418 words)
-NEW     CFB/transcripts/week-14/6_SUNVdCCkU_BettingPros_3_BEST_BETS_for_Friday_College_Football_Conference_Championship_Picks.txt  (2,540 words)
+NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-14/JJnRCGoIF9U_SportsLine_College_Football_Bets_NBA_Cup_Picks_NFL_Picks_Early_Edge.txt  (10,054 words)
-NEW     CFB/transcripts/week-14/zgUOHo5aYqk_SportsLine_College_Football_BEST_BETS_Friday_Conference_Championship_Games.txt  (4,135 words)
+NEW     CFB/transcripts/week-15/FDTMyFB5WaY_SportsLine_Monday_Night_Football_Picks_College_Basketball_Bets_NHL_Early_Edge.txt  (8,948 words)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-14/ya7oQRdYTyE_PickDawgz_GEORGIA_VS_TEXAS_12_5_26_NCAAF_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDIC.txt  (479 words)
-NEW     CFB/transcripts/week-14/OWuPp-2EodE_PickDawgz_College_Football_Picks_Predictions_For_Today_Saturday_12_5_26_FREE_Col.txt  (2,376 words)
-NEW     CFB/transcripts/week-14/LKjvUEDUF24_PickDawgz_CFB_Picks_for_Today_12_5_26_Saturday_Best_CFB_Bets_are_ON_DECK.txt  (3,099 words)
-NEW     CFB/transcripts/week-14/v1vYA4ZAdCM_PickDawgz_Free_CFB_Betting_Picks_Predictions_Today_12_05_2026_Brian_s_Take_it_to.txt  (308 words)
-NEW     CFB/transcripts/week-14/Lkd4OVbRbjE_PickDawgz_NCAAB_NCAAF_Picks_and_Predictions_12_5_26_The_Lowdown_With_Jeremy_Conn.txt  (1,591 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-14/b7NibQzAgmY_CallingOurShot_College_Football_Conference_Championship_Picks_and_Predictions.txt  (3,611 words)
+NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
+NOTE    deferred videos are picked up automatically on the next scheduled run
