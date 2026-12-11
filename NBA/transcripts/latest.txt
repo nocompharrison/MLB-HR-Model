@@ -1,14 +1,16 @@
-# NBA transcripts | 2026-12-11 | updated 2026-12-11 15:17 ET
+# NBA transcripts | 2026-12-11 | updated 2026-12-11 16:05 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 17 files in NBA/transcripts/2026-12-11:
+# 19 files in NBA/transcripts/2026-12-11:
 NBA/transcripts/2026-12-11/0eYVwCHRilc_SportsLine_NBA_Cup_Picks_NFL_Picks_Army_Navy_Picks_Early_Edge.txt
 NBA/transcripts/2026-12-11/1C8lfdJMMMc_PickDawgz_Spurs_vs_Celtics_Predictions_Picks_12_11_26_NBA_Best_Bets_Predictions.txt
+NBA/transcripts/2026-12-11/4nMFiEsyMFM_WagerTalk_NBA_Cup_Final_Picks_Spurs_vs_Celtics_Predictions_Best_Bets_Profit_Pick.txt
 NBA/transcripts/2026-12-11/5dQin-wGFRI_ActionNetwork_NBA_Cup_Championship_Picks_Player_Props_Best_Bets_for_Friday_12_11_Buc.txt
 NBA/transcripts/2026-12-11/6HxHedi2b1A_MattyChucks_Spurs_vs_Celtics_NBA_Cup_Final_Best_Bets.txt
 NBA/transcripts/2026-12-11/7A8-iNN6oEE_PickDawgz_SAN_ANTONIO_SPURS_VS_BOSTON_CELTICS_FREE_NBA_PICK_PREDICTION_The_Yang.txt
 NBA/transcripts/2026-12-11/98g6V8iKPbw_PickDawgz_NBA_Picks_Predictions_For_Today_Friday_12_11_26_FREE_NBA_Best_Bets_and.txt
 NBA/transcripts/2026-12-11/9Q5K6GbUTkc_WagerTalk_NBA_Cup_Final_Picks_Spurs_vs_Celtics_Predictions_Best_Bets_Profit_Pick.txt
 NBA/transcripts/2026-12-11/9gUs6ocxY_g_NBAGamblingPod_NBA_Cup_Title_Game_Picks_12_11_26_NBA_Bets_Player_Props_and_Prediction.txt
+NBA/transcripts/2026-12-11/IMYkcs1nkzg_WagerTalk_NBA_Cup_Finals_Spurs_vs_Celtics_Picks_Predictions_Marco_D_Angelo.txt
 NBA/transcripts/2026-12-11/LiAyL6WDdps_PickDawgz_NBA_Picks_Friday_12_11_26_Jay_s_NBA_Jam_Session.txt
 NBA/transcripts/2026-12-11/MPffW4rsZW4_CallingOurShot_San_Antonio_Spurs_vs_Boston_Celtics_Best_Picks_and_Predictions.txt
 NBA/transcripts/2026-12-11/U5Hg-nZ2qD0_SportsLine_NBA_Picks_Today_BEST_BETS_for_Spurs_vs_Celtics.txt
@@ -20,22 +22,19 @@ NBA/transcripts/2026-12-11/qaroO2Aw4Dw_LockedOnNBA_NUGGETS_POSTCAST_Nuggets_NO_S
 NBA/transcripts/2026-12-11/tjZbyTvKR-Q_LockedOnNBA_GAMENIGHT_Murphy_Porter_Jr_Swapped_Lakers_Collapse_Pistons_Big_Win.txt
 
 # this run:
-NEW     NBA/transcripts/2026-12-11/5dQin-wGFRI_ActionNetwork_NBA_Cup_Championship_Picks_Player_Props_Best_Bets_for_Friday_12_11_Buc.txt  (12,412 words)
 UPCOMING ActionNetwork mz8VNWlC3rg Top NBA Picks, Player Props & Best Bets for Saturday 12/12!   (not aired yet - scheduled for 12/11/26 11:00PM)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-DEFER   WagerTalk IMYkcs1nkzg NBA Cup Finals: Spurs vs Celtics Picks & Predictions | Marco  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NOCAPS  WagerTalk 4nMFiEsyMFM NBA Cup Final Picks: Spurs vs Celtics Predictions & Best Bet  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
-NEW     NBA/transcripts/2026-12-11/9Q5K6GbUTkc_WagerTalk_NBA_Cup_Final_Picks_Spurs_vs_Celtics_Predictions_Best_Bets_Profit_Pick.txt  (2,635 words)
-NEW     NBA/transcripts/2026-12-11/VCzURvgLh8c_WagerTalk_NBA_Cup_Finals_Spurs_vs_Celtics_Best_Bets_Picks_Predictions_Boston_Ste.txt  (1,599 words)
+NEW     NBA/transcripts/2026-12-11/4nMFiEsyMFM_WagerTalk_NBA_Cup_Final_Picks_Spurs_vs_Celtics_Predictions_Best_Bets_Profit_Pick.txt  (2,667 words)
+NEW     NBA/transcripts/2026-12-11/IMYkcs1nkzg_WagerTalk_NBA_Cup_Finals_Spurs_vs_Celtics_Picks_Predictions_Marco_D_Angelo.txt  (1,235 words)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-11/jK64GR-M_Zc_LockedOnNBA_What_the_Trey_Murphy_For_Michael_Porter_Jr_TRADE_Means_For_the_Nets_Pe.txt  (6,030 words)
+NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -43,16 +42,12 @@ UPCOMING JayMoney Fg8kxS7JnuM Sunday NBA Talk With Jay Money Members Show  (not 
 UPCOMING JayMoney SOrb0DC93Hk Saturday NBA Talk With Jay Money Members Show  (not aired yet - scheduled for 12/12/26 1:00PM)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-11/0eYVwCHRilc_SportsLine_NBA_Cup_Picks_NFL_Picks_Army_Navy_Picks_Early_Edge.txt  (8,590 words)
-NEW     NBA/transcripts/2026-12-11/U5Hg-nZ2qD0_SportsLine_NBA_Picks_Today_BEST_BETS_for_Spurs_vs_Celtics.txt  (1,364 words)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-11/U6YXJT1tle8_SlopRules_Top_NBA_Bets_for_Friday_December_11_2026.txt  (1,765 words)
-NEW     NBA/transcripts/2026-12-11/6HxHedi2b1A_MattyChucks_Spurs_vs_Celtics_NBA_Cup_Final_Best_Bets.txt  (1,415 words)
+NONE    channel SlopRules: nothing new in the date window (or everything already saved)
+NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-DEFER   PickDawgz lcxZcPD8DP4 NBA Picks and Predictions 12/11/26 : The Lowdown With Jeremy  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
-NEW     NBA/transcripts/2026-12-11/LiAyL6WDdps_PickDawgz_NBA_Picks_Friday_12_11_26_Jay_s_NBA_Jam_Session.txt  (1,051 words)
-NEW     NBA/transcripts/2026-12-11/98g6V8iKPbw_PickDawgz_NBA_Picks_Predictions_For_Today_Friday_12_11_26_FREE_NBA_Best_Bets_and.txt  (3,146 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
