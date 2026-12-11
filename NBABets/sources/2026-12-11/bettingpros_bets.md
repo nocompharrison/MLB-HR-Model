@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/best-spurs-vs-celtics-nba-props-picks-friday-december-11-2026/ | fetched: 2026-12-11 11:10 ET -->
+<!-- source: https://www.bettingpros.com/articles/best-spurs-vs-celtics-nba-props-picks-friday-december-11-2026/ | fetched: 2026-12-11 15:19 ET -->
 
 Title: Best Spurs vs. Celtics NBA Props & Picks (Friday)
 
@@ -724,13 +724,13 @@ Join
 
 [NBA Picks & Predictions: Spurs vs. Celtics (Friday)](https://www.bettingpros.com/articles/nba-picks-predictions-spurs-vs-celtics-friday/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
+[8 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
 
 [![Image 28: Article image](https://www.bettingpros.com/img/week-14-rashee-rice-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-week-14-picks-predictions-and-parlays/)
 
 [NFL Week 14 Picks, Predictions and Parlays](https://www.bettingpros.com/articles/nfl-week-14-picks-predictions-and-parlays/)
 
-[17 hours ago](https://www.bettingpros.com/articles/author/mike-maher/)
+[21 hours ago](https://www.bettingpros.com/articles/author/mike-maher/)
 
 [![Image 29: Article image](https://www.bettingpros.com/img/tommy_devito_patriots_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-thursday-night-football-player-props-bets-vikings-vs-patriots-week-14-2026/)
 
@@ -884,6 +884,4 @@ Confirm My Choices
 Allow All
 
 [![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
-
-![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797005411-EZ256A51-BTAQ&halo_id=060ixfkju6a65989e979c66666666666666uooywi0e0y646m626i000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797005411-EZ256A51-BTAQ)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797005411-EZ256A51-BTAQ&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797005411-EZ256A51-BTAQ%26auid%3DAU1D-0100-001797005411-EZ256A51-BTAQ&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797005411-EZ256A51-BTAQ&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797005411-EZ256A51-BTAQ&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797005411-EZ256A51-BTAQ&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797005411-EZ256A51-BTAQ&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797005411-EZ256A51-BTAQ%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzAwNTQxMS1FWjI1NkE1MS1CVEFR&id=AU1D-0100-001797005411-EZ256A51-BTAQ&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797005411-EZ256A51-BTAQ)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797005411-EZ256A51-BTAQ&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797005411-EZ256A51-BTAQ%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
