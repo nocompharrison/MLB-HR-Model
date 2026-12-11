@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-11 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-11 18:33 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,13 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Jerami Grant](https://www.rotowire.com/basketball/player/jerami-grant-3588)[Cleared from injury report](https://www.rotowire.com/basketball/headlines/jerami-grant-news-cleared-from-injury-report-543177)
+**F** Memphis Grizzlies
+December 11, 2026
+Grant (calf) is off the [injury report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_00PM.pdf) for Saturday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
 [Dean Wade](https://www.rotowire.com/basketball/player/dean-wade-4893)[Ruled out for Saturday](https://www.rotowire.com/basketball/headlines/dean-wade-injury-ruled-out-for-saturday-543175)
 **F** Philadelphia 76ers
@@ -192,13 +199,6 @@ December 11, 2026
 **C** Orlando Magic
 December 11, 2026
 Carter closed Thursday's 106-101 loss to Chicago with 18 points (7-11 FG, 0-1 3Pt, 4-5 FT), 11 rebounds and one block in 31 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Nikola Topic](https://www.rotowire.com/basketball/player/nikola-topic-6256)[Sees brief action in victory](https://www.rotowire.com/basketball/headlines/nikola-topic-news-sees-brief-action-in-victory-543150)
-**G** Oklahoma City Thunder
-December 11, 2026
-Topic closed with one assist in one minute during Thursday's 123-104 win over the Suns.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

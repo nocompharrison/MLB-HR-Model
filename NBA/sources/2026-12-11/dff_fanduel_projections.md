@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-11 18:04 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-11 18:33 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Fri, Dec 11, 2026, 5:25 PM ET
+_Updated At:_ Fri, Dec 11, 2026, 6:25 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 1 GAME SLATE:
 FRI 8:00PM ET · SA @ BOS
@@ -27,8 +27,8 @@ SA @ BOS · 1 Game Slate · 8:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) D. White  PG/SG · $7400 FPTS 27.0 VALUE 3.6x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Derrick White   |  $7.4k  | EXP.  | BOS  | SA  | 26  |  27.0  | 3.65  |   | 31.4  | 27.9  | 28.0  | 213.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) P. Pritchard  PG/SG · $4800 FPTS 25.9 VALUE 5.4x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Payton Pritchard   |  $4.8k  |   | BOS  | SA  | 26  |  25.9  | 5.39  |   | 26.4  | 24.0  | 24.4  | 213.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SA.svg) D. Vassell  PF · $6600 FPTS 24.3 VALUE 3.7x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SA.svg) Devin Vassell   |  $6.6k  | EXP.  | SA  | BOS  | 13  |  24.3  | 3.68  |   | 33.0  | 30.5  | 27.3  | 213.5  | 107.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/SA.svg) J. Champagnie  PF/PF · $5200 FPTS 22.3 VALUE 4.3x  | PF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SA.svg) Julian Champagnie   |  $5.2k  |   | SA  | BOS  | 13  |  22.3  | 4.29  |   | 24.4  | 24.8  | 22.3  | 213.5  | 107.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) N. Queta  C · $3600 FPTS 21.8 VALUE 6.0x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Neemias Queta   |  $3.6k  | EXP.  | BOS  | SA  | 15  |  21.8  | 6.05  |   | 18.0  | 25.8  | 24.4  | 213.5  | 106  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) N. Queta  C · $3600 FPTS 23.0 VALUE 6.4x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Neemias Queta   |  $3.6k  | EXP.  | BOS  | SA  | 15  |  23.0  | 6.40  |   | 18.0  | 25.8  | 24.4  | 213.5  | 106  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/SA.svg) J. Champagnie  PF/PF · $5200 FPTS 21.5 VALUE 4.1x  | PF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SA.svg) Julian Champagnie   |  $5.2k  |   | SA  | BOS  | 13  |  21.5  | 4.14  |   | 24.4  | 24.8  | 22.3  | 213.5  | 107.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) M. Robinson  C · $2800 FPTS 19.1 VALUE 6.8x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Mitchell Robinson   |  $2.8k  |   | BOS  | SA  | 15  |  19.1  | 6.82  |   | 17.1  | 17.7  | 16.8  | 213.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Sam Hauser  SF · $2400 FPTS 12.0 VALUE 5.0x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Sam Hauser   |  $2.4k  |   | BOS  | SA  | 5  |  12.0  | 5.02  |   | 13.6  | 14.8  | 15.0  | 213.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) B. Scheierman  SG/SF · $1600 FPTS 11.7 VALUE 7.3x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Baylor Scheierman   |  $1.6k  |   | BOS  | SA  | 3  |  11.7  | 7.28  |   | 15.4  | 12.0  | 14.0  | 213.5  | 106  |  
