@@ -1,4 +1,4 @@
-# CBB transcripts | 2026-12-12 | updated 2026-12-12 11:18 ET
+# CBB transcripts | 2026-12-12 | updated 2026-12-12 17:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 11 files in CBB/transcripts/2026-12-12:
 CBB/transcripts/2026-12-12/1AKvcAxNYtg_TCE_College_Basketball_Best_Bets_For_December_12th_Spread_Moneyline_Bettin.txt
@@ -16,7 +16,7 @@ CBB/transcripts/2026-12-12/yhNbHIRBFCE_FieldOf68_PREVIEW_Why_Kansas_has_the_EDGE
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
 NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
-NONE    channel FieldOf68: nothing new in the date window (or everything already saved)
+UPCOMING FieldOf68 Jm6PMSZ73rw REACTION TO AN INSANE SATURDAY! Louisville-Kentucky, Kansas-  (not aired yet - scheduled for 12/12/26 10:00PM)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
