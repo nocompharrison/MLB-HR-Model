@@ -1,7 +1,7 @@
-# NBABets transcripts | 2026-12-11 | updated 2026-12-11 18:51 ET
+# NBABets transcripts | 2026-12-12 | updated 2026-12-12 11:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 1 files in NBABets/transcripts/2026-12-11:
-NBABets/transcripts/2026-12-11/DYYF0Sidhio_ChrisBets_Dec_11th_NBA_Cup_Championship_Betting_Angles_ChrisBeCappinn_Show.txt
+# 0 files in NBABets/transcripts/2026-12-12:
+
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -14,7 +14,7 @@ FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no vid
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork mz8VNWlC3rg Top NBA Picks, Player Props & Best Bets for Saturday 12/12!   (not aired yet - scheduled for 12/11/26 11:00PM)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
