@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-12 | updated 2026-12-12 18:34 ET
+# NBA transcripts | 2026-12-12 | updated 2026-12-12 18:49 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 13 files in NBA/transcripts/2026-12-12:
 NBA/transcripts/2026-12-12/9m4xXe6Zt_c_PickDawgz_NBA_Alternate_Line_Prediction_12_12_26_The_Extendo_Clip.txt
