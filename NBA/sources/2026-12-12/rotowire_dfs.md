@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 16:34 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 12
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and PRA, plus odds from top sportsbooks and betting apps for Saturday's Dec. 12 NBA slate.
@@ -41,8 +41,8 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 ### Top News
 All MLB NBA NFL NHL
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
-Uncertain about Week 14 status
+[Parker Washington](https://www.rotowire.com/football/player/parker-washington-16690)
+Ruled out for Week 14
 NFL
 Jacksonville Jaguars
   * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
@@ -50,11 +50,6 @@ Jacksonville Jaguars
 Suffers fractured thumb
 NBA
 Dallas Mavericks
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Parker Washington](https://www.rotowire.com/football/player/parker-washington-16690)
-At practice again Saturday
-NFL
-Jacksonville Jaguars
   * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
 [Lamar Jackson](https://www.rotowire.com/football/player/lamar-jackson-12561)
 Door not closed on return this season
@@ -65,6 +60,11 @@ Baltimore Ravens
 Will miss next 7-14 days
 NHL
 Minnesota Wild
+  * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
+[Nathan MacKinnon](https://www.rotowire.com/hockey/player/nathan-mackinnon-4075)
+Ahead of schedule
+NHL
+Colorado Avalanche
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -100,6 +100,16 @@ Detroit Tigers
 Suffers fractured thumb
 NBA
 Dallas Mavericks
+  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)
+Iffy for Sunday
+NBA
+Boston Celtics
+  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)
+Questionable for Sunday
+NBA
+Boston Celtics
   * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
 [Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)
 Won't play Sunday
@@ -110,27 +120,12 @@ Chicago Bulls
 Expected to play Sunday
 NBA
 Brooklyn Nets
-  * ![Golden State Warriors](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)
-Won't play Saturday
-NBA
-Golden State Warriors
-  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Kawhi Leonard](https://www.rotowire.com/basketball/player/kawhi-leonard-3195)
-Limited to individual workouts Saturday
-NBA
-Toronto Raptors
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
-Uncertain about Week 14 status
-NFL
-Jacksonville Jaguars
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
 [Parker Washington](https://www.rotowire.com/football/player/parker-washington-16690)
-At practice again Saturday
+Ruled out for Week 14
 NFL
 Jacksonville Jaguars
   * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
@@ -138,16 +133,21 @@ Jacksonville Jaguars
 Door not closed on return this season
 NFL
 Baltimore Ravens
-  * ![Pittsburgh Steelers](https://assets.rotowire.com/images/teamlogo/football/PIT.svg?v=12)
-[Rico Dowdle](https://www.rotowire.com/football/player/rico-dowdle-14657)
-Receives questionable tag
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Daniel Jones](https://www.rotowire.com/football/player/daniel-jones-13491)
+Elevated from practice squad
 NFL
-Pittsburgh Steelers
-  * ![Indianapolis Colts](https://assets.rotowire.com/images/teamlogo/football/IND.svg?v=12)
-[Seth McGowan](https://www.rotowire.com/football/player/seth-mcgowan-19303)
-Won't play Sunday
+Atlanta Falcons
+  * ![Miami Dolphins](https://assets.rotowire.com/images/teamlogo/football/MIA.svg?v=12)
+[Kyle McCord](https://www.rotowire.com/football/player/kyle-mccord-18498)
+Will start Sunday
 NFL
-Indianapolis Colts
+Miami Dolphins
+  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
+[Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
+Questionable for Week 14
+NFL
+Jacksonville Jaguars
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
@@ -161,6 +161,11 @@ Minnesota Wild
 Ahead of schedule
 NHL
 Colorado Avalanche
+  * ![Vancouver Canucks](https://assets.rotowire.com/images/teamlogo/hockey/100VAN.png?v=5)
+[Elias Pettersson](https://www.rotowire.com/hockey/player/elias-pettersson-5418)
+Removed from IR
+NHL
+Vancouver Canucks
   * ![Nashville Predators](https://assets.rotowire.com/images/teamlogo/hockey/100NSH.png?v=5)
 [Juuse Saros](https://www.rotowire.com/hockey/player/juuse-saros-4729)
 Set to face Kraken
@@ -171,11 +176,6 @@ Nashville Predators
 In goal Saturday
 NHL
 Winnipeg Jets
-  * ![Tampa Bay Lightning](https://assets.rotowire.com/images/teamlogo/hockey/100TBL.png?v=5)
-[Andrei Vasilevskiy](https://www.rotowire.com/hockey/player/andrei-vasilevskiy-3989)
-Leads Lightning on ice
-NHL
-Tampa Bay Lightning
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 16:34 ET -->
 
 # NBA DFS Picks Today
 December 12, 2026
@@ -23,6 +23,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, December 12 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (ATL @ POR) Charlotte Hornets (CHA @ WSH) Cleveland Cavaliers (GSW @ CLE) Denver Nuggets (DEN @ UTA) Golden State Warriors (GSW @ CLE) Memphis Grizzlies (MIL @ MEM) Miami Heat (NYK @ MIA) Milwaukee Bucks (MIL @ MEM) Minnesota Timberwolves (MIN @ PHX) New York Knicks (NYK @ MIA) Orlando Magic (ORL @ PHI) Philadelphia 76ers (ORL @ PHI) Phoenix Suns (MIN @ PHX) Portland Trail Blazers (ATL @ POR) Utah Jazz (DEN @ UTA) Washington Wizards (CHA @ WSH)
+Milwaukee BucksMIL @ MEM - 5:00 PM ET
+**[Gary Trent](https://www.rotowire.com/basketball/player/gary-trent-4433)** _F_ OUT4:18 PM ET
+#### Ruled out for Saturday
+Trent (groin) won't play Saturday against the Grizzlies.
+Analysis
+Trent has been an inconsistent part of the Bucks' rotation this season, so his absence from the active roster won't influence fantasy leagues. His next chance to play will come Monday in Dallas.
 Minnesota TimberwolvesMIN @ PHX - 9:00 PM ET
 **[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)** _F_ Q1:10 PM ET
 #### Now questionable for Saturday
@@ -47,13 +53,7 @@ Golden State WarriorsGSW @ CLE - 8:00 PM ET
 Green (shoulder) is listed as out for Saturday's game in Cleveland.
 Analysis
 Green was initially listed as questionable for this contest because of a neck issue but has since been downgraded to out due to right shoulder impingement. Charles Bassey (quadriceps), who is questionable, could find himself in the starting lineup for the ninth time this season. However, if Bassey can't suit up, Al Horford and Georges Niang would be the favorites to split time in the middle.
-Washington WizardsCHA @ WSH - 7:00 PM ET
-**[Deandre Ayton](https://www.rotowire.com/basketball/player/deandre-ayton-4372)** _C_ Q12:33 PM ET
-#### Back on injury report
-Ayton (illness) is listed as questionable for Saturday's game versus the Hornets.
-Analysis
-Ayton has been battling an illness. While he was recently removed from the injury report, it appears he's now in jeopardy of missing the meeting with Charlotte. If that happens, Khris Middleton, Will Riley and Tre Johnson could see more minutes.
-Show 2 more (2 remaining)
+Show 3 more (3 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,9 +63,9 @@ DraftKings FanDuel
 Main Slate - 6 games - 7:00 PM Dec 13 - Main Slate - 4 games - 5:00 PM (lineups pending) Dec 13 - Main Slate - 2 games - 3:00 PM (lineups pending) Main Slate - 2 games - 9:30 PM Dec 13 - Main Slate - 2 games - 7:00 PM (lineups pending) Main Slate - 2 games - 7:30 PM Main Slate - 2 games - 8:30 PM Showdown - ATL @ POR - 11:00 PM Dec 13 - Showdown - NOP @ SAC - 10:00 PM (lineups pending) Showdown - ATL @ POR - 10:00 PM Dec 13 - Showdown - BOS @ BKN - 3:00 PM (lineups pending) Showdown - CHA @ WSH - 7:00 PM Dec 13 - Showdown - DET @ IND - 5:00 PM (lineups pending) Dec 13 - Showdown - HOU @ CHI - 6:00 PM (lineups pending) Showdown - MIL @ MEM - 5:00 PM Dec 13 - Showdown - NOP @ SAC - 9:00 PM (lineups pending) Showdown - NYK @ MIA - 8:30 PM Dec 13 - Showdown - TOR @ OKC - 3:30 PM (lineups pending) Main Slate - 6 games - 7:00 PM Dec 13 - Main Slate - 4 games - 5:00 PM (lineups pending) All games (6) CHA @ WSH - 7:00 PM ET ORL @ PHI - 7:30 PM ET GSW @ CLE - 8:00 PM ET NYK @ MIA - 8:30 PM ET MIN @ PHX - 9:00 PM ET DEN @ UTA - 9:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **CHA @ WSH**
-O/U 216.57:00 PM ET
+O/U 215.57:00 PM ET
 HornetsExpectedAway
-_Implied_**109.0** _Spread_**-1.5**  
+_Implied_**108.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $5,500  | 30.3  |  
@@ -74,7 +74,7 @@ _Implied_**109.0** _Spread_**-1.5**
 | SF  | Brandon Miller  | $6,800  | 33.9  |  
 | SG  | Grayson Allen  | $4,900  | 26.1  |  
 WizardsExpectedHome
-_Implied_**107.5** _Spread_**+1.5**  
+_Implied_**107.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 21.2  |  
@@ -143,9 +143,9 @@ _Implied_**112.0** _Spread_**-2.5**
 | SF  | Myron Gardner  | $3,100  | 11.2  |  
 | SG  | Klay Thompson  | $5,000  | 26.1  |  
 **MIN @ PHX**
-O/U 216.59:00 PM ET
+O/U 215.59:00 PM ET
 TimberwolvesExpectedAway
-_Implied_**109.0** _Spread_**-1.5**  
+_Implied_**108.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Rudy Gobert  | $6,200  | 28.9  |  
@@ -154,7 +154,7 @@ _Implied_**109.0** _Spread_**-1.5**
 | SF  | Jonathan Kuminga  | $6,700  | 33.4  |  
 | SG  | Ayo Dosunmu  | $7,700  | 33.9  |  
 SunsExpectedHome
-_Implied_**107.5** _Spread_**+1.5**  
+_Implied_**107.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Khaman Maluach  | $4,000  | 23.1  |  

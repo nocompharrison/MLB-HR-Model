@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 16:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,30 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/paul-george-injury-iffy-for-sunday-543247)
+**F** Boston Celtics
+Rest
+December 12, 2026
+George (rest) is listed as questionable for Sunday's game against the Nets, [Jack Simone of BostonSportsJournal.com](https://x.com/JackSimoneNBA/status/2131857638635999455?a=rnD-4ALL8Jx9p7PSnPA&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Gary Trent](https://www.rotowire.com/basketball/player/gary-trent-4433)[Ruled out for Saturday](https://www.rotowire.com/basketball/headlines/gary-trent-injury-ruled-out-for-saturday-543246)
+**F** Milwaukee Bucks
+Groin
+December 12, 2026
+Trent (groin) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_00PM.pdf) Saturday against the Grizzlies.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/neemias-queta-injury-questionable-for-sunday-543245)
+**C** Boston Celtics
+Rest
+December 12, 2026
+Queta (rest) is questionable for Sunday's game in Brooklyn, [Jack Simone of BostonSportsJournal.com](https://x.com/JackSimoneNBA/status/2131857638635999455) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
 [Leonard Miller](https://www.rotowire.com/basketball/player/leonard-miller-5804)[Battling illness](https://www.rotowire.com/basketball/headlines/leonard-miller-injury-battling-illness-543244)
 **F** Chicago Bulls
@@ -174,29 +198,6 @@ Wembanyama put up 30 points (12-22 FG, 2-9 3Pt, 4-6 FT), 14 rebounds and one ass
 Hamstring
 December 11, 2026
 Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, [NBA reporter Matthew Tynan](https://x.com/matthew_tynan/status/2131580639786999994?s=12) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)[Ruled out for Saturday](https://www.rotowire.com/basketball/headlines/jrue-holiday-injury-ruled-out-for-saturday-543188)
-**G** Portland Trail Blazers
-Shoulder
-December 11, 2026
-Holiday (shoulder) [won't play](https://x.com/TrailBlazersPR/status/2131556816903700656) in Saturday's game against the Hawks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304)[Doubtful for Saturday](https://www.rotowire.com/basketball/headlines/damian-lillard-injury-doubtful-for-saturday-543187)
-**G** Portland Trail Blazers
-Calf
-December 11, 2026
-Lillard (calf) is [doubtful](https://x.com/TrailBlazersPR/status/2131556816903700656) for Saturday's game against the Hawks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)[Good to go Friday](https://www.rotowire.com/basketball/headlines/dylan-harper-news-good-to-go-friday-543186)
-**G** San Antonio Spurs
-December 11, 2026
-Harper (ankle) is available for Friday's NBA Cup Final against the Celtics, [Brett Siegel of ClutchPoints.com](https://x.com/BrettSiegelNBA/status/2131545960782221569) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

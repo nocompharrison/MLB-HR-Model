@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-12 16:04 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-12 16:34 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sat, Dec 12, 2026, 2:37 PM ET
+_Updated At:_ Sat, Dec 12, 2026, 4:29 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 8 GAME SLATE:
 SAT 5:00PM ET · All Day
@@ -39,9 +39,9 @@ All Day · 8 Game Slate · 5:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) D. Clingan  C · $7500 FPTS 37.0 VALUE 4.9x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Donovan Clingan   |  $7.5k  | EXP.  | POR  | ATL  | 20  |  37.0  | 4.93  |   | 36.3  | 36.5  | 34.8  | 226.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) D. Daniels  SG/SG · $7300 FPTS 36.9 VALUE 5.1x  | SG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) Dyson Daniels   |  $7.3k  | EXP.  | ATL  | POR  | 7  |  36.9  | 5.06  |   | 34.6  | 36.7  | 35.8  | 226.5  | 112.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/UTA.svg) K. George  PG · $7300 FPTS 36.2 VALUE 5.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/UTA.svg) Keyonte George   |  $7.3k  | EXP.  | UTA  | DEN  | 20  |  36.2  | 4.96  |   | 39.1  | 35.3  | 35.9  | 236.5  | 115  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cam Spencer  PG/PG · $6100 FPTS 36.2 VALUE 5.9x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cam Spencer   |  $6.1k  | EXP.  | MEM  | MIL  | 28  |  36.2  | 5.93  |   | 29.6  | 30.0  | 26.5  | 226.5  | 117.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Kel'el Ware  PF · $7100 FPTS 36.0 VALUE 5.1x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Kel'el Ware   |  $7.1k  | EXP.  | MIL  | MEM  | 11  |  36.0  | 5.07  |   | 42.0  | 33.7  | 26.4  | 226.5  | 109  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) J. Harden  PG · $7000 FPTS 35.9 VALUE 5.1x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) James Harden   |  $7.0k  | EXP.  | CLE  | GSW  | 19  |  35.9  | 5.13  |   | 33.2  | 37.7  | 34.4  | 233.5  | 118.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cam Spencer  PG/PG · $6100 FPTS 35.8 VALUE 5.9x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cam Spencer   |  $6.1k  | EXP.  | MEM  | MIL  | 28  |  35.8  | 5.87  |   | 29.6  | 30.0  | 26.5  | 226.5  | 117.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) T. Herro  PG/PG · $6900 FPTS 35.3 VALUE 5.1x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Tyler Herro   |  $6.9k  | EXP.  | MIL  | MEM  | 11  |  35.3  | 5.12  |   | 31.9  | 37.7  | 34.9  | 226.5  | 109  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
