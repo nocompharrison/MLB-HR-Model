@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 18:49 ET -->
 
 # NBA DFS Picks Today
 December 12, 2026
@@ -23,6 +23,24 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, December 12 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (ATL @ POR) Charlotte Hornets (CHA @ WSH) Cleveland Cavaliers (GSW @ CLE) Denver Nuggets (DEN @ UTA) Golden State Warriors (GSW @ CLE) Memphis Grizzlies (MIL @ MEM) Miami Heat (NYK @ MIA) Milwaukee Bucks (MIL @ MEM) Minnesota Timberwolves (MIN @ PHX) New York Knicks (NYK @ MIA) Orlando Magic (ORL @ PHI) Philadelphia 76ers (ORL @ PHI) Phoenix Suns (MIN @ PHX) Portland Trail Blazers (ATL @ POR) Utah Jazz (DEN @ UTA) Washington Wizards (CHA @ WSH)
+Cleveland CavaliersGSW @ CLE - 8:00 PM ET
+**[Craig Porter](https://www.rotowire.com/basketball/player/craig-porter-6062)** _G_ 6:41 PM ET
+#### Good to go Saturday
+Porter (illness) is available for Saturday's game against the Warriors.
+Analysis
+Porter missed Thursday's 139-89 loss to Miami due to an illness, but he's feeling better and will provide depth in Cleveland's backcourt. Meleek Thomas, who missed the last two games due to an illness, is also available, so Porter's presence may not have much of an impact on the rotation.
+Washington WizardsCHA @ WSH - 7:00 PM ET
+**[Deandre Ayton](https://www.rotowire.com/basketball/player/deandre-ayton-4372)** _C_ 6:40 PM ET
+#### Available to play
+Ayton (illness) is available for Saturday's game against the Hornets.
+Analysis
+Ayton will be available for minimal minutes off the bench behind Alex Sarr. The big man is averaging 3.5 points and 3.9 rebounds in 12.4 minutes per game this season.
+Cleveland CavaliersGSW @ CLE - 8:00 PM ET
+**[Meleek Thomas](https://www.rotowire.com/basketball/player/meleek-thomas-6989)** _G_ 6:38 PM ET
+#### Available Saturday
+Thomas (illness) is available for Saturday's game against the Warriors.
+Analysis
+Thomas missed Cleveland's previous two outings due to an illness, but he's finally over the ailment and ready to suit back up. His presence could siphon playing time from Sam Merrill and Jaylon Tyson off the bench.
 Orlando MagicORL @ PHI - 7:30 PM ET
 **[Alex Morales](https://www.rotowire.com/basketball/player/alex-morales-5764)** _G_ OUT6:04 PM ET
 #### Won't play Saturday
@@ -35,25 +53,7 @@ Milwaukee BucksMIL @ MEM - 5:00 PM ET
 Nance is in the starting lineup for Saturday's game against Memphis.
 Analysis
 Nance will get the nod to make his second start of the season Saturday after pouring in a season-high 10 points during Milwaukee's last game against the Raptors. The 26-year-old contributed seven points, three rebounds, three assists and a steal during his only other start this year.
-Milwaukee BucksMIL @ MEM - 5:00 PM ET
-**[Gary Trent](https://www.rotowire.com/basketball/player/gary-trent-4433)** _F_ OUT4:18 PM ET
-#### Ruled out for Saturday
-Trent (groin) won't play Saturday against the Grizzlies.
-Analysis
-Trent has been an inconsistent part of the Bucks' rotation this season, so his absence from the active roster won't influence fantasy leagues. His next chance to play will come Monday in Dallas.
-Minnesota TimberwolvesMIN @ PHX - 9:00 PM ET
-**[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)** _F_ Q1:10 PM ET
-#### Now questionable for Saturday
-Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix.
-Analysis
-Shannon recently appeared on the injury report because of a knee issue. While he has been on the floor, he is now in jeopardy of missing Saturday's meeting with the Suns due to a left wrist contusion. With Anthony Edwards (knee) and LaMelo Ball (ankle) both sidelined, Shannon has played a pivotal role for Minnesota, starting in the Timberwolves' last six contests. However, if the 26-year-old can't suit up against Phoenix, Bones Hyland would likely replace him in the starting lineup.
-Miami HeatNYK @ MIA - 8:30 PM ET
-**[Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)** _F_ OUT12:58 PM ET
-#### Ruled out against Knicks
-Larsson (ankle) is listed as out for Saturday's game versus the Knicks.
-Analysis
-Larsson was listed as doubtful, though he has since been downgraded to out. His next opportunity to play will come Monday in Chicago. In the meantime, Myron Gardner should be considered the favorite to replace Larsson in the starting lineup versus the defending champs.
-Show 5 more (5 remaining)
+Show 5 more (8 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,9 +63,9 @@ DraftKings FanDuel
 Main Slate - 6 games - 7:00 PM Dec 13 - Main Slate - 4 games - 5:00 PM (lineups pending) Dec 13 - Main Slate - 2 games - 3:00 PM (lineups pending) Main Slate - 2 games - 9:30 PM Dec 13 - Main Slate - 2 games - 7:00 PM (lineups pending) Main Slate - 2 games - 7:30 PM Main Slate - 2 games - 8:30 PM Showdown - ATL @ POR - 11:00 PM Dec 13 - Showdown - NOP @ SAC - 10:00 PM (lineups pending) Showdown - ATL @ POR - 10:00 PM Dec 13 - Showdown - BOS @ BKN - 3:00 PM (lineups pending) Showdown - CHA @ WSH - 7:00 PM Dec 13 - Showdown - DET @ IND - 5:00 PM (lineups pending) Dec 13 - Showdown - HOU @ CHI - 6:00 PM (lineups pending) Showdown - MIL @ MEM - 5:00 PM Dec 13 - Showdown - NOP @ SAC - 9:00 PM (lineups pending) Showdown - NYK @ MIA - 8:30 PM Dec 13 - Showdown - TOR @ OKC - 3:30 PM (lineups pending) Main Slate - 6 games - 7:00 PM Dec 13 - Main Slate - 4 games - 5:00 PM (lineups pending) All games (6) CHA @ WSH - 7:00 PM ET ORL @ PHI - 7:30 PM ET GSW @ CLE - 8:00 PM ET NYK @ MIA - 8:30 PM ET MIN @ PHX - 9:00 PM ET DEN @ UTA - 9:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **CHA @ WSH**
-O/U 215.57:00 PM ET
-HornetsExpectedAway
-_Implied_**108.5** _Spread_**-1.5**  
+O/U 216.57:00 PM ET
+HornetsConfirmedAway
+_Implied_**109.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $5,500  | 30.3  |  
@@ -73,8 +73,8 @@ _Implied_**108.5** _Spread_**-1.5**
 | PG  | Coby White  | $6,400  | 34.2  |  
 | SF  | Brandon Miller  | $6,800  | 33.9  |  
 | SG  | Grayson Allen  | $4,900  | 26.1  |  
-WizardsExpectedHome
-_Implied_**107.0** _Spread_**+1.5**  
+WizardsConfirmedHome
+_Implied_**107.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 21.2  |  
@@ -85,7 +85,7 @@ _Implied_**107.0** _Spread_**+1.5**
 **ORL @ PHI**
 O/U 212.57:30 PM ET
 MagicExpectedAway
-_Implied_**105.0** _Spread_**+2.5**  
+_Implied_**105.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Goga Bitadze  | $4,200  | 24.4  |  
@@ -94,7 +94,7 @@ _Implied_**105.0** _Spread_**+2.5**
 | SF  | Franz Wagner  | $9,300  | 46.4  |  
 | SG  | Desmond Bane  | $6,400  | 32.5  |  
 76ersExpectedHome
-_Implied_**107.5** _Spread_**-2.5**  
+_Implied_**107.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,700  | 39.8  |  
@@ -150,7 +150,7 @@ _Implied_**108.5** _Spread_**-1.5**
 | --- | --- | --- | --- |  
 | C  | Rudy Gobert  | $6,200  | 28.8  |  
 | PF  | Jaden McDaniels  | $7,900  | 35.8  |  
-| PG  | Terrence ShannonQ  | $6,100  | 28.9  |  
+| PG  | Bones Hyland  | $5,900  | 32.2  |  
 | SF  | Jonathan Kuminga  | $6,700  | 33.4  |  
 | SG  | Ayo Dosunmu  | $7,700  | 33.9  |  
 SunsExpectedHome

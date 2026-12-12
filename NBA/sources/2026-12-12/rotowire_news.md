@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,43 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Craig Porter](https://www.rotowire.com/basketball/player/craig-porter-6062)[Good to go Saturday](https://www.rotowire.com/basketball/headlines/craig-porter-news-good-to-go-saturday-543266)
+**G** Cleveland Cavaliers
+December 12, 2026
+Porter (illness) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf) for Saturday's game against the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Deandre Ayton](https://www.rotowire.com/basketball/player/deandre-ayton-4372)[Available to play](https://www.rotowire.com/basketball/headlines/deandre-ayton-news-available-to-play-543265)
+**C** Washington Wizards
+December 12, 2026
+Ayton (illness) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf) for Saturday's game against the Hornets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Meleek Thomas](https://www.rotowire.com/basketball/player/meleek-thomas-6989)[Available Saturday](https://www.rotowire.com/basketball/headlines/meleek-thomas-news-available-saturday-543264)
+**G** Cleveland Cavaliers
+December 12, 2026
+Thomas (illness) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf) for Saturday's game against the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[De'Aaron Fox](https://www.rotowire.com/basketball/player/deaaron-fox-4116)[Ruled out for Sunday](https://www.rotowire.com/basketball/headlines/deaaron-fox-injury-ruled-out-for-sunday-543263)
+**G** San Antonio Spurs
+Hamstring
+December 12, 2026
+Fox (hamstring) is out for Sunday's game against the Clippers, [Paul Garcia of ProjectSpurs.com](https://x.com/PaulGarciaNBA/status/2131888536559251818) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/dylan-harper-injury-questionable-for-sunday-543262)
+**G** San Antonio Spurs
+Ankle
+December 12, 2026
+Harper (ankle) is listed as questionable for Sunday's game against the Clippers, [Paul Garcia of ProjectSpurs.com](https://x.com/PaulGarciaNBA/status/2131888536559251818) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
 [Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/victor-wembanyama-injury-questionable-for-sunday-543261)
 **C** San Antonio Spurs
@@ -166,45 +203,6 @@ Shannon (wrist) is listed as [questionable](https://ak-static.cms.nba.com/refere
 Ankle
 December 12, 2026
 Larsson (ankle) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_45PM.pdf) for Saturday's game versus the Knicks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[De'Anthony Melton](https://www.rotowire.com/basketball/player/deanthony-melton-4368)[Upgraded to probable](https://www.rotowire.com/basketball/headlines/deanthony-melton-injury-upgraded-to-probable-543221)
-**G** Golden State Warriors
-Back
-December 12, 2026
-Melton (back) is listed as [probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf) for Saturday's game versus the Cavaliers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Won't play Saturday](https://www.rotowire.com/basketball/headlines/draymond-green-injury-wont-play-saturday-543219)
-**C** Golden State Warriors
-Shoulder
-December 12, 2026
-Green (shoulder) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf) for Saturday's game in Cleveland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Deandre Ayton](https://www.rotowire.com/basketball/player/deandre-ayton-4372)[Back on injury report](https://www.rotowire.com/basketball/headlines/deandre-ayton-injury-back-on-injury-report-543217)
-**C** Washington Wizards
-Achilles
-December 12, 2026
-Ayton (illness) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_15PM.pdf) for Saturday's game versus the Hornets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Kawhi Leonard](https://www.rotowire.com/basketball/player/kawhi-leonard-3195)[Limited to individual workouts Saturday](https://www.rotowire.com/basketball/headlines/kawhi-leonard-injury-limited-to-individual-workouts-saturday-543214)
-**F** Toronto Raptors
-Knee
-December 12, 2026
-Leonard (knee) did not practice Saturday, though he participated in individual workouts, [Josh Lewenberg of TSN.ca](https://x.com/JLew1050/status/2131788211001397524?a=tQ1HOjGGBISATAAZ4lQ&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)[Heading to G League](https://www.rotowire.com/basketball/headlines/baba-miller-news-heading-to-g-league-543205)
-**F** Los Angeles Clippers
-December 12, 2026
-Miller was [assigned](https://gleague.nba.com/transactions) to the G League's San Diego Clippers on Friday.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

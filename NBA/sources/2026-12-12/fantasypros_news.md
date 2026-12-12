@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-12 18:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-12 18:49 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,20 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Tobias Harris](https://images.fantasypros.com/images/players/nba/2252/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tobias-harris.php)
+F - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/tobias-harris.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/tobias-harris.php)  
+[» More News](https://www.fantasypros.com/nba/news/tobias-harris.php)
+[Tobias Harris to make season debut on Sunday](https://www.fantasypros.com/nba/news/626076/tobias-harris-to-make-season-debut-on-sunday.php)  
+
+Sat, Dec 12th 6:30pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Tobias Harris is expected to make his season-debut on Sunday against the Clippers. (Source: [Shams Charania on X](https://x.com/shamscharania/status/2131886569631973785?a=pwBJn5Xx6zOOENdHfY8&s=46))
+**_Fantasy Impact:_** Harris is coming off of a calf injury that has sidelined him up until this point. He has some fantasy upside on a powerful and capable Spurs squad, but his true role remains to be seen.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Grant Nelson](https://images.fantasypros.com/images/players/nba/6444/headshot/100x100.png)](https://www.fantasypros.com/nba/players/grant-nelson.php)
 F - BKN
 [» Rankings](https://www.fantasypros.com/nba/players/grant-nelson.php)  
@@ -268,19 +282,6 @@ Sat, Dec 12th 1:41pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Jordan Poole is expected to make his debuts for the Nets against the Celtics on Sunday. (Source: [Erik Slater on Twitter](https://x.com/ErikSlater_/status/2131813332470624281?a=ACQDyNlIbLd02zs-9CM&s=20))
 **_Fantasy Impact:_** Poole will likely remain in a reserve role with Brooklyn. 
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Trey Murphy III](https://images.fantasypros.com/images/players/nba/5372/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trey-murphy.php)
-F - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/trey-murphy.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/trey-murphy.php)  
-[» More News](https://www.fantasypros.com/nba/news/trey-murphy.php)
-[Trey Murphy III to make debut for Nets Sunday ](https://www.fantasypros.com/nba/news/626034/trey-murphy-iii-to-make-debut-nets-sunday.php)  
-
-Sat, Dec 12th 1:40pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Trey Murphy III is expected to make his debuts for the Nets against the Celtics on Sunday. (Source: [Erik Slater on Twitter](https://x.com/ErikSlater_/status/2131813332470624281?a=ACQDyNlIbLd02zs-9CM&s=20))
-**_Fantasy Impact:_** It is unclear what immediate role Murphy will play. He will likely eventually start. 
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)

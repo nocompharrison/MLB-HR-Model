@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 18:49 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 12
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and PRA, plus odds from top sportsbooks and betting apps for Saturday's Dec. 12 NBA slate.
@@ -40,6 +40,11 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)
+Questionable for Sunday
+NBA
+San Antonio Spurs
   * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
 [Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
 Questionable for Sunday
@@ -60,11 +65,6 @@ San Francisco 49ers
 Ruled out for Week 14
 NFL
 Jacksonville Jaguars
-  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
-Suffers fractured thumb
-NBA
-Dallas Mavericks
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -95,6 +95,11 @@ Colorado Rockies
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)
+Questionable for Sunday
+NBA
+San Antonio Spurs
   * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
 [Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
 Questionable for Sunday
@@ -111,15 +116,10 @@ Suffers fractured thumb
 NBA
 Dallas Mavericks
   * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)
-Expected to make season debut on Sunday
+[De'Aaron Fox](https://www.rotowire.com/basketball/player/deaaron-fox-4116)
+Ruled out for Sunday
 NBA
 San Antonio Spurs
-  * ![Brooklyn Nets](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)
-Questionable for Sunday
-NBA
-Brooklyn Nets
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -167,15 +167,15 @@ Ahead of schedule
 NHL
 Colorado Avalanche
   * ![Detroit Red Wings](https://assets.rotowire.com/images/teamlogo/hockey/100DET.png?v=5)
-[Daniil Tarasov](https://www.rotowire.com/hockey/player/daniil-tarasov-5563)
-Back in goal Saturday
+[John Gibson](https://www.rotowire.com/hockey/player/john-gibson-3768)
+Not suiting up Saturday
 NHL
 Detroit Red Wings
-  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
-[Charlie McAvoy](https://www.rotowire.com/hockey/player/charlie-mcavoy-5143)
-Finally finds back of net Saturday
+  * ![Utah Mammoth](https://assets.rotowire.com/images/teamlogo/hockey/100UTA.png?v=5)
+[Karel Vejmelka](https://www.rotowire.com/hockey/player/karel-vejmelka-6428)
+Expected starter Saturday
 NHL
-Boston Bruins
+Utah Mammoth
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
