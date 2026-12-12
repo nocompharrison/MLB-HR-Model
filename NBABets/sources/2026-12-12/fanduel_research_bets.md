@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-saturday-dec-12 | fetched: 2026-12-12 18:07 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-saturday-dec-12 | fetched: 2026-12-12 18:36 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 4 Best NBA Player Prop Bets for Saturday, Dec. 12
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-7h
+8h
 Link
 ![NBA Props Today: 4 Best NBA Player Prop Bets for Saturday, Dec. 12](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8c6237d9ba9ea42026787fa58bd87a5b0b569f43-7627x5085.jpg%3Frect%3D1220%2C48%2C6407%2C3170%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -32,7 +32,7 @@ _Magic at 76ers — 7:30 p.m. ET_
 Desmond Bane - Made Threes
 Desmond Bane Over
 O 3.5
-+108
++112
 Dec 13 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/orlando-magic-@-philadelphia-76ers-36418353)
 Odds/lines subject to change
 [Desmond Bane](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster) has been a reliable perimeter scoring option for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds), connecting on 20 three-pointers across his last five appearances. He played 34 or more minutes in four of those games, including a seven-triple performance against Dallas and a five-triple outing against Chicago. 
@@ -55,7 +55,7 @@ _Knicks at Heat — 8:30 p.m. ET_
 Klay Thompson - Made Threes
 Klay Thompson Under
 U 3.5
--140
+-142
 Dec 13 1:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-miami-heat-36418359)
 Odds/lines subject to change
 [Klay Thompson](https://sportsbook.fanduel.com/teams/nba/roster/klay-thompson-200) is shooting 40.2% from deep this season for the [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/roster), but his playing time is a concern at this relatively demanding threshold. 
@@ -110,12 +110,12 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Saturday, Dec. 12](https://www.fanduel.com/research/nba-props-today-saturday-dec-12)
-7h
+8h
 NBA prop bets to target today. What are the best NBA player props for Saturday?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-12)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Finals Odds Update: Spurs In Their Own Tier](https://www.fanduel.com/research/nba-finals-odds-update-spurs-thunder-celtics-dec-11)
-21h
+22h
 NBA Finals odds update. Who are the current NBA title favorites?
 [](https://www.fanduel.com/research/nba-finals-odds-update-spurs-thunder-celtics-dec-11)
 [NBA](https://www.fanduel.com/research/nba)
@@ -125,7 +125,7 @@ NBA MVP odds update. What do the NBA MVP odds look like as of Friday, December 1
 [](https://www.fanduel.com/research/nba-mvp-odds-update-wembanyama-doncic-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Spurs vs. Celtics Prediction: NBA Cup Final Picks and Player Props](https://www.fanduel.com/research/spurs-celtics-prediction-picks-props-nba-cup-final)
-24h
+1d
 NBA Cup Final picks and prediction for Spurs vs. Celtics. What are today's best NBA bets?
 [](https://www.fanduel.com/research/spurs-celtics-prediction-picks-props-nba-cup-final)
 

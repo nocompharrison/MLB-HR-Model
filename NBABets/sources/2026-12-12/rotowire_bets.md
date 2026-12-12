@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 18:07 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 18:36 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 12
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and PRA, plus odds from top sportsbooks and betting apps for Saturday's Dec. 12 NBA slate.
@@ -68,6 +68,11 @@ Dallas Mavericks
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
+  * ![New York Mets](https://assets.rotowire.com/images/teamlogo/baseball/100NYM.png?v=8)
+[Rafael Montero](https://www.rotowire.com/baseball/player/rafael-montero-12735)
+Lands with Mets
+MLB
+New York Mets
   * ![Pittsburgh Pirates](https://assets.rotowire.com/images/teamlogo/baseball/100PIT.png?v=8)
 [Zac Leigh](https://www.rotowire.com/baseball/player/zac-leigh-21324)
 Shipped to Pittsburgh
@@ -87,11 +92,6 @@ MLB
 Latches on with Colorado
 MLB
 Colorado Rockies
-  * ![Detroit Tigers](https://assets.rotowire.com/images/teamlogo/baseball/100DET.png?v=8)
-[Joey Estes](https://www.rotowire.com/baseball/player/joey-estes-16363)
-Signs MiLB deal with Detroit
-MLB
-Detroit Tigers
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
@@ -110,16 +110,16 @@ Detroit Pistons
 Suffers fractured thumb
 NBA
 Dallas Mavericks
+  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)
+Expected to make season debut on Sunday
+NBA
+San Antonio Spurs
   * ![Brooklyn Nets](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
 [Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)
 Questionable for Sunday
 NBA
 Brooklyn Nets
-  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)
-Iffy for Sunday
-NBA
-Boston Celtics
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -166,14 +166,14 @@ Minnesota Wild
 Ahead of schedule
 NHL
 Colorado Avalanche
+  * ![Detroit Red Wings](https://assets.rotowire.com/images/teamlogo/hockey/100DET.png?v=5)
+[Daniil Tarasov](https://www.rotowire.com/hockey/player/daniil-tarasov-5563)
+Back in goal Saturday
+NHL
+Detroit Red Wings
   * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
 [Charlie McAvoy](https://www.rotowire.com/hockey/player/charlie-mcavoy-5143)
 Finally finds back of net Saturday
-NHL
-Boston Bruins
-  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
-[Morgan Geekie](https://www.rotowire.com/hockey/player/morgan-geekie-5478)
-Two points in Saturday's loss
 NHL
 Boston Bruins
 
