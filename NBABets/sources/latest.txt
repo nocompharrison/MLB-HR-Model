@@ -1,8 +1,8 @@
-# NBA betting sources | Sat 12/12/2026 | updated 2026-12-12 16:08 ET
+# NBA betting sources | Sat 12/12/2026 | updated 2026-12-12 16:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NBABets/sources/2026-12-12/covers_top_picks.md       32,806 chars                       https://www.covers.com/nba/top-picks-dec-12-2026
-OK      NBABets/sources/2026-12-12/covers_ats_picks.md       UPDATED (changed since 2026-12-12 12:10) 26,004 chars https://www.covers.com/nba/against-the-spread-predictions-picks-dec-12-2026
-OK      NBABets/sources/2026-12-12/rotowire_bets.md          UPDATED (changed since 2026-12-12 12:10) 23,620 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227
-OK      NBABets/sources/2026-12-12/fanduel_research_bets.md  UPDATED (changed since 2026-12-12 12:10) 14,096 chars [today's 1 article(s)] https://www.fanduel.com/research/nba-props-today-saturday-dec-12
+OK      NBABets/sources/2026-12-12/covers_top_picks.md       no changes since 2026-12-12 16:08  https://www.covers.com/nba/top-picks-dec-12-2026
+OK      NBABets/sources/2026-12-12/covers_ats_picks.md       no changes since 2026-12-12 16:08  https://www.covers.com/nba/against-the-spread-predictions-picks-dec-12-2026
+OK      NBABets/sources/2026-12-12/rotowire_bets.md          UPDATED (changed since 2026-12-12 16:08) 23,518 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227
+OK      NBABets/sources/2026-12-12/fanduel_research_bets.md  UPDATED (changed since 2026-12-12 16:08) 14,096 chars [today's 1 article(s)] https://www.fanduel.com/research/nba-props-today-saturday-dec-12
 OK      NBABets/sources/2026-12-12/bettingpros_bets.md       no changes since 2026-12-12 12:10  https://www.bettingpros.com/articles/sports/nba/
