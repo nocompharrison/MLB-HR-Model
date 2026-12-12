@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 17:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,46 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Jordan Poole](https://www.rotowire.com/basketball/player/jordan-poole-4791)[Marked questionable](https://www.rotowire.com/basketball/headlines/jordan-poole-injury-marked-questionable-543254)
+**G** Brooklyn Nets
+Not Injury Related
+December 12, 2026
+Poole (trade pending) is considered questionable for Sunday's game against the Celtics, [C.J. Holmes of the New York Daily News](https://x.com/HolmesScribe/status/2131866644817514903?a=YqMditRuL86mX1qz-nU&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/trey-murphy-injury-questionable-for-sunday-543253)
+**F** Brooklyn Nets
+Undisclosed
+December 12, 2026
+Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, [C.J. Holmes of the New York Daily News](https://x.com/HolmesScribe/status/2131866644817514903) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124)[Remaining out Sunday](https://www.rotowire.com/basketball/headlines/paul-reed-injury-remaining-out-sunday-543251)
+**C** Detroit Pistons
+Ankle
+December 12, 2026
+Reed (ankle) has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_30PM.pdf)for Sunday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Javonte Green](https://www.rotowire.com/basketball/player/javonte-green-4588)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/javonte-green-injury-wont-play-sunday-543250)
+**F** Detroit Pistons
+Groin
+December 12, 2026
+Green (groin) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_30PM.pdf) for Sunday's game in Indiana.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Ruled out for Sunday](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-ruled-out-for-sunday-543249)
+**C** Detroit Pistons
+Ankle
+December 12, 2026
+Duren (ankle) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_30PM.pdf) Sunday against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
 [Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/paul-george-injury-iffy-for-sunday-543247)
 **F** Boston Celtics
@@ -162,42 +202,6 @@ Scheierman chipped in 14 points (5-11 FG, 4-7 3Pt), 10 rebounds, two assists, on
 **F** San Antonio Spurs
 December 12, 2026
 Barnes totaled two rebounds over 14 minutes during Friday's 94-84 loss to Boston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Julian Champagnie](https://www.rotowire.com/basketball/player/julian-champagnie-5728)[Modest production continues](https://www.rotowire.com/basketball/headlines/julian-champagnie-news-modest-production-continues-543194)
-**F** San Antonio Spurs
-December 12, 2026
-Champagnie totaled five points (2-5 FG, 1-4 3Pt), five rebounds, three assists and one block across 30 minutes before fouling out of Friday's 94-84 loss to the Celtics.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)[Clunky performance Friday](https://www.rotowire.com/basketball/headlines/dylan-harper-news-clunky-performance-friday-543193)
-**G** San Antonio Spurs
-December 12, 2026
-Harper supplied 11 points (5-14 FG, 0-3 3Pt, 1-1 FT), four rebounds, seven assists and one steal across 32 minutes during Friday's 94-84 loss to the Celtics.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)[Leads Celtics to NBA Cup title](https://www.rotowire.com/basketball/headlines/paul-george-news-leads-celtics-to-nba-cup-title-543192)
-**F** Boston Celtics
-December 11, 2026
-George put up 22 points (8-17 FG, 4-9 3Pt, 2-2 FT), six rebounds, five assists and a steal in 36 minutes during Friday's 94-84 NBA Cup win over the Spurs.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Scores 30 points with 14 boards](https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-scores-30-points-with-14-boards-543191)
-**C** San Antonio Spurs
-December 11, 2026
-Wembanyama put up 30 points (12-22 FG, 2-9 3Pt, 4-6 FT), 14 rebounds and one assist across 39 minutes in Friday's 94-84 NBA Cup loss to the Celtics.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[De'Aaron Fox](https://www.rotowire.com/basketball/player/deaaron-fox-4116)[Headed to locker room](https://www.rotowire.com/basketball/headlines/deaaron-fox-injury-headed-to-locker-room-543190)
-**G** San Antonio Spurs
-Hamstring
-December 11, 2026
-Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, [NBA reporter Matthew Tynan](https://x.com/matthew_tynan/status/2131580639786999994?s=12) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

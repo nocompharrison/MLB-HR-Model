@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 17:04 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 12
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and PRA, plus odds from top sportsbooks and betting apps for Saturday's Dec. 12 NBA slate.
@@ -40,6 +40,16 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)
+Ruled out for Sunday
+NBA
+Detroit Pistons
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Mike Evans](https://www.rotowire.com/football/player/mike-evans-9253)
+Likely to play in Week 14
+NFL
+San Francisco 49ers
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
 [Parker Washington](https://www.rotowire.com/football/player/parker-washington-16690)
 Ruled out for Week 14
@@ -55,16 +65,6 @@ Dallas Mavericks
 Door not closed on return this season
 NFL
 Baltimore Ravens
-  * ![Minnesota Wild](https://assets.rotowire.com/images/teamlogo/hockey/100MIN.png?v=5)
-[Kirill Kaprizov](https://www.rotowire.com/hockey/player/kirill-kaprizov-5278)
-Will miss next 7-14 days
-NHL
-Minnesota Wild
-  * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
-[Nathan MacKinnon](https://www.rotowire.com/hockey/player/nathan-mackinnon-4075)
-Ahead of schedule
-NHL
-Colorado Avalanche
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -95,6 +95,11 @@ Detroit Tigers
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)
+Ruled out for Sunday
+NBA
+Detroit Pistons
   * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
 Suffers fractured thumb
@@ -115,14 +120,14 @@ Boston Celtics
 Won't play Sunday
 NBA
 Chicago Bulls
-  * ![Brooklyn Nets](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)
-Expected to play Sunday
-NBA
-Brooklyn Nets
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Mike Evans](https://www.rotowire.com/football/player/mike-evans-9253)
+Likely to play in Week 14
+NFL
+San Francisco 49ers
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
 [Parker Washington](https://www.rotowire.com/football/player/parker-washington-16690)
 Ruled out for Week 14
@@ -133,21 +138,16 @@ Jacksonville Jaguars
 Door not closed on return this season
 NFL
 Baltimore Ravens
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Daniel Jones](https://www.rotowire.com/football/player/daniel-jones-13491)
-Elevated from practice squad
-NFL
-Atlanta Falcons
-  * ![Miami Dolphins](https://assets.rotowire.com/images/teamlogo/football/MIA.svg?v=12)
-[Kyle McCord](https://www.rotowire.com/football/player/kyle-mccord-18498)
-Will start Sunday
-NFL
-Miami Dolphins
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
-Questionable for Week 14
+[Jakobi Meyers](https://www.rotowire.com/football/player/jakobi-meyers-13517)
+Ready for Week 14
 NFL
 Jacksonville Jaguars
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Deebo Samuel](https://www.rotowire.com/football/player/deebo-samuel-13429)
+Likely to return Sunday
+NFL
+San Francisco 49ers
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)

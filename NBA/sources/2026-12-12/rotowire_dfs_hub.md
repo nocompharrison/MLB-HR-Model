@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 17:04 ET -->
 
 # NBA DFS Picks Today
 December 12, 2026
@@ -24,6 +24,12 @@ Saturday, December 12 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (ATL @ POR) Charlotte Hornets (CHA @ WSH) Cleveland Cavaliers (GSW @ CLE) Denver Nuggets (DEN @ UTA) Golden State Warriors (GSW @ CLE) Memphis Grizzlies (MIL @ MEM) Miami Heat (NYK @ MIA) Milwaukee Bucks (MIL @ MEM) Minnesota Timberwolves (MIN @ PHX) New York Knicks (NYK @ MIA) Orlando Magic (ORL @ PHI) Philadelphia 76ers (ORL @ PHI) Phoenix Suns (MIN @ PHX) Portland Trail Blazers (ATL @ POR) Utah Jazz (DEN @ UTA) Washington Wizards (CHA @ WSH)
 Milwaukee BucksMIL @ MEM - 5:00 PM ET
+**[Pete Nance](https://www.rotowire.com/basketball/player/pete-nance-6050)** _F_ 4:39 PM ET
+#### Starting Saturday
+Nance is in the starting lineup for Saturday's game against Memphis.
+Analysis
+Nance will get the nod to make his second start of the season Saturday after pouring in a season-high 10 points during Milwaukee's last game against the Raptors. The 26-year-old contributed seven points, three rebounds, three assists and a steal during his only other start this year.
+Milwaukee BucksMIL @ MEM - 5:00 PM ET
 **[Gary Trent](https://www.rotowire.com/basketball/player/gary-trent-4433)** _F_ OUT4:18 PM ET
 #### Ruled out for Saturday
 Trent (groin) won't play Saturday against the Grizzlies.
@@ -47,13 +53,7 @@ Golden State WarriorsGSW @ CLE - 8:00 PM ET
 Melton (back) is listed as probable for Saturday's game versus the Cavaliers.
 Analysis
 Melton didn't suit up for Thursday's 142-117 win over the Nuggets. He was initially listed as questionable for Saturday's meeting with Cleveland, though it now seems he will be back on the floor after missing one game due to low back tightness. The 28-year-old veteran has appeared in 22 regular-season games for the Warriors in 2026-27, including nine starts, averaging 9.6 points, 3.9 rebounds, 3.2 assists and 1.5 steals over 23.2 minutes per outing.
-Golden State WarriorsGSW @ CLE - 8:00 PM ET
-**[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)** _C_ OUT _Top_ 12:43 PM ET
-#### Won't play Saturday
-Green (shoulder) is listed as out for Saturday's game in Cleveland.
-Analysis
-Green was initially listed as questionable for this contest because of a neck issue but has since been downgraded to out due to right shoulder impingement. Charles Bassey (quadriceps), who is questionable, could find himself in the starting lineup for the ninth time this season. However, if Bassey can't suit up, Al Horford and Georges Niang would be the favorites to split time in the middle.
-Show 3 more (3 remaining)
+Show 4 more (4 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,9 +63,9 @@ DraftKings FanDuel
 Main Slate - 6 games - 7:00 PM Dec 13 - Main Slate - 4 games - 5:00 PM (lineups pending) Dec 13 - Main Slate - 2 games - 3:00 PM (lineups pending) Main Slate - 2 games - 9:30 PM Dec 13 - Main Slate - 2 games - 7:00 PM (lineups pending) Main Slate - 2 games - 7:30 PM Main Slate - 2 games - 8:30 PM Showdown - ATL @ POR - 11:00 PM Dec 13 - Showdown - NOP @ SAC - 10:00 PM (lineups pending) Showdown - ATL @ POR - 10:00 PM Dec 13 - Showdown - BOS @ BKN - 3:00 PM (lineups pending) Showdown - CHA @ WSH - 7:00 PM Dec 13 - Showdown - DET @ IND - 5:00 PM (lineups pending) Dec 13 - Showdown - HOU @ CHI - 6:00 PM (lineups pending) Showdown - MIL @ MEM - 5:00 PM Dec 13 - Showdown - NOP @ SAC - 9:00 PM (lineups pending) Showdown - NYK @ MIA - 8:30 PM Dec 13 - Showdown - TOR @ OKC - 3:30 PM (lineups pending) Main Slate - 6 games - 7:00 PM Dec 13 - Main Slate - 4 games - 5:00 PM (lineups pending) All games (6) CHA @ WSH - 7:00 PM ET ORL @ PHI - 7:30 PM ET GSW @ CLE - 8:00 PM ET NYK @ MIA - 8:30 PM ET MIN @ PHX - 9:00 PM ET DEN @ UTA - 9:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **CHA @ WSH**
-O/U 215.57:00 PM ET
+O/U 216.57:00 PM ET
 HornetsExpectedAway
-_Implied_**108.5** _Spread_**-1.5**  
+_Implied_**109.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $5,500  | 30.3  |  
@@ -74,7 +74,7 @@ _Implied_**108.5** _Spread_**-1.5**
 | SF  | Brandon Miller  | $6,800  | 33.9  |  
 | SG  | Grayson Allen  | $4,900  | 26.1  |  
 WizardsExpectedHome
-_Implied_**107.0** _Spread_**+1.5**  
+_Implied_**107.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 21.2  |  
@@ -103,9 +103,9 @@ _Implied_**108.0** _Spread_**-2.5**
 | SF  | LeBron James  | $7,500  | 37.7  |  
 | SG  | VJ Edgecombe  | $6,500  | 29.8  |  
 **GSW @ CLE**
-O/U 233.58:00 PM ET
+O/U 234.58:00 PM ET
 WarriorsExpectedAway
-_Implied_**115.5** _Spread_**+2.5**  
+_Implied_**116.0** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Charles BasseyQ  | $5,000  | 33.3  |  
@@ -114,7 +114,7 @@ _Implied_**115.5** _Spread_**+2.5**
 | SF  | Gui Santos  | $4,700  | 21.0  |  
 | SG  | Brandin Podziemski  | $6,700  | 31.3  |  
 CavaliersExpectedHome
-_Implied_**118.0** _Spread_**-2.5**  
+_Implied_**118.5** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jarrett Allen  | $6,200  | 34.1  |  

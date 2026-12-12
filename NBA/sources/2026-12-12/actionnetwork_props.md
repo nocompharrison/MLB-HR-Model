@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12 | fetched: 2026-12-12 16:34 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12 | fetched: 2026-12-12 17:04 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -122,17 +122,17 @@ Evan Mobley Under 24.5 Points, Rebounds & Assists (-110)
 NBA
 [NBA Best Bets for Heat vs Knicks, Blazers vs Hawks, More (Saturday, December 12)](https://www.actionnetwork.com/nba/nba-best-bets-for-heat-vs-knicks-blazers-vs-hawks-more-saturday-december-12)
 Action Network Staff
-5 hours ago
+6 hours ago
 [![Bucks vs Grizzlies Predictions, Odds, NBA Picks: Addition By Subtraction](https://images.actionnetwork.com/blog/2026/12/Bucks-vs-Grizzlies-12_12_26.jpg)](https://www.actionnetwork.com/nba/milwaukee-bucks-vs-memphis-grizzlies-prediction-pick-odds-nba-saturday-december-12)
 NBA
 [Bucks vs Grizzlies Predictions, Odds, NBA Picks: Addition By Subtraction](https://www.actionnetwork.com/nba/milwaukee-bucks-vs-memphis-grizzlies-prediction-pick-odds-nba-saturday-december-12)
 Andrew O'Connor-Watts
-10 mins ago
+40 mins ago
 [![Knicks vs Heat Prediction, Pick, NBA Odds for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/Knicks-vs-Heat-12.12.26.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-miami-heat-prediction-pick-odds-nba-saturday-december-12)
 NBA
 [Knicks vs Heat Prediction, Pick, NBA Odds for Saturday, December 12](https://www.actionnetwork.com/nba/new-york-knicks-vs-miami-heat-prediction-pick-odds-nba-saturday-december-12)
 Matt Moore
-6 hours ago
+7 hours ago
 [![Magic vs 76ers Prediction, Pick, NBA Odds for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/Magic-vs-76ers-12.12.26.jpg)](https://www.actionnetwork.com/nba/orlando-magic-vs-philadelphia-76ers-prediction-pick-odds-nba-saturday-december-12)
 NBA
 [Magic vs 76ers Prediction, Pick, NBA Odds for Saturday, December 12](https://www.actionnetwork.com/nba/orlando-magic-vs-philadelphia-76ers-prediction-pick-odds-nba-saturday-december-12)
@@ -147,7 +147,7 @@ Matt Moore
 NBA
 [NBA Moneyline Parlay: +260 Prediction for Saturday, December 12](https://www.actionnetwork.com/nba/nba-moneyline-parlay-260-prediction-for-saturday-december-12)
 Ryan Minion
-4 hours ago
+5 hours ago
 [![Warriors vs Cavaliers Prediction, Pick, NBA Odds for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/Warriors-vs-Cavaliers-12_12_26.jpg)](https://www.actionnetwork.com/nba/golden-state-warriors-vs-cleveland-cavaliers-prediction-pick-odds-nba-saturday-december-12)
 NBA
 [Warriors vs Cavaliers Prediction, Pick, NBA Odds for Saturday, December 12](https://www.actionnetwork.com/nba/golden-state-warriors-vs-cleveland-cavaliers-prediction-pick-odds-nba-saturday-december-12)
@@ -157,17 +157,17 @@ Brandon Kravitz
 NBA
 [Timberwolves vs Suns Prediction, Pick, NBA Odds for Saturday, December 12](https://www.actionnetwork.com/nba/minnesota-timberwolves-vs-phoenix-suns-prediction-pick-odds-nba-saturday-december-12)
 Michael Arinze
-5 hours ago
+6 hours ago
 [![Hawks vs Trail Blazers Prediction, Pick, NBA Odds for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/Hawks-vs-Trail-Blazers-12_12_26.jpg)](https://www.actionnetwork.com/nba/atlanta-hawks-vs-portland-trail-blazers-prediction-pick-odds-nba-saturday-december-12)
 NBA
 [Hawks vs Trail Blazers Prediction, Pick, NBA Odds for Saturday, December 12](https://www.actionnetwork.com/nba/atlanta-hawks-vs-portland-trail-blazers-prediction-pick-odds-nba-saturday-december-12)
 Brandon Kravitz
-6 hours ago
+7 hours ago
 [![Nuggets vs Jazz Prediction, Pick, NBA Odds for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/Nuggets-vs-Jazz-12_12_26.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-utah-jazz-prediction-pick-odds-nba-saturday-december-12)
 NBA
 [Nuggets vs Jazz Prediction, Pick, NBA Odds for Saturday, December 12](https://www.actionnetwork.com/nba/denver-nuggets-vs-utah-jazz-prediction-pick-odds-nba-saturday-december-12)
 Action Network Staff
-4 hours ago
+5 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -175,5 +175,5 @@ Evan Abrams
 TODAY / 12:03 AM EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=670d129e-ff5c-4a63-b5c2-5c104afa5416&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2b2e176d-d7bb-4f96-882b-d0016e9147de&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=203&tw_session_id=1797109365148-272533771&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=670d129e-ff5c-4a63-b5c2-5c104afa5416&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2b2e176d-d7bb-4f96-882b-d0016e9147de&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=203&tw_session_id=1797109365148-272533771&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c4b21149-6c47-47e0-873e-a5d4218c05d1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2b2e176d-d7bb-4f96-882b-d0016e9147de&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12&tw_engaged_ms=7481&tw_iframe_status=0&tw_pid_src=2&tw_session_count=203&tw_session_id=1797109365148-272533771&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c4b21149-6c47-47e0-873e-a5d4218c05d1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2b2e176d-d7bb-4f96-882b-d0016e9147de&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12&tw_engaged_ms=7481&tw_iframe_status=0&tw_pid_src=2&tw_session_count=203&tw_session_id=1797109365148-272533771&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c2ddfb41-abad-4971-8288-46b2c42d4f1d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=729301be-a44e-4b78-93ab-cf7a4a3932a2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=203&tw_session_id=1797109365148-272533771&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c2ddfb41-abad-4971-8288-46b2c42d4f1d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=729301be-a44e-4b78-93ab-cf7a4a3932a2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=203&tw_session_id=1797109365148-272533771&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=113bafee-298d-4abf-b000-0db6859749f1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=729301be-a44e-4b78-93ab-cf7a4a3932a2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12&tw_engaged_ms=7482&tw_iframe_status=0&tw_pid_src=2&tw_session_count=203&tw_session_id=1797109365148-272533771&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=113bafee-298d-4abf-b000-0db6859749f1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=729301be-a44e-4b78-93ab-cf7a4a3932a2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-for-karl-anthony-towns-evan-mobley-on-saturday-december-12&tw_engaged_ms=7482&tw_iframe_status=0&tw_pid_src=2&tw_session_count=203&tw_session_id=1797109365148-272533771&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
