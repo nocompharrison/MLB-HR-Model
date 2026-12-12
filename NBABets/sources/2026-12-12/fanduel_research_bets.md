@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-saturday-dec-12 | fetched: 2026-12-12 18:36 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-saturday-dec-12 | fetched: 2026-12-12 18:51 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -43,7 +43,7 @@ _Warriors at Cavaliers — 8:00 p.m. ET_
 Stephen Curry - Made Threes
 Stephen Curry Over
 O 4.5
-+116
++114
 Dec 13 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-cleveland-cavaliers-36418352)
 Odds/lines subject to change
 [Stephen Curry](https://sportsbook.fanduel.com/teams/nba/roster/stephen-curry-195) has wasted little time finding his shooting rhythm since returning to the [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/roster) lineup, making 15 of 24 three-point attempts in his two December appearances. 
@@ -55,7 +55,7 @@ _Knicks at Heat — 8:30 p.m. ET_
 Klay Thompson - Made Threes
 Klay Thompson Under
 U 3.5
--142
+-140
 Dec 13 1:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-miami-heat-36418359)
 Odds/lines subject to change
 [Klay Thompson](https://sportsbook.fanduel.com/teams/nba/roster/klay-thompson-200) is shooting 40.2% from deep this season for the [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/roster), but his playing time is a concern at this relatively demanding threshold. 
