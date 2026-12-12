@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 18:34 ET -->
 
 # NBA DFS Picks Today
 December 12, 2026
@@ -23,6 +23,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, December 12 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (ATL @ POR) Charlotte Hornets (CHA @ WSH) Cleveland Cavaliers (GSW @ CLE) Denver Nuggets (DEN @ UTA) Golden State Warriors (GSW @ CLE) Memphis Grizzlies (MIL @ MEM) Miami Heat (NYK @ MIA) Milwaukee Bucks (MIL @ MEM) Minnesota Timberwolves (MIN @ PHX) New York Knicks (NYK @ MIA) Orlando Magic (ORL @ PHI) Philadelphia 76ers (ORL @ PHI) Phoenix Suns (MIN @ PHX) Portland Trail Blazers (ATL @ POR) Utah Jazz (DEN @ UTA) Washington Wizards (CHA @ WSH)
+Orlando MagicORL @ PHI - 7:30 PM ET
+**[Alex Morales](https://www.rotowire.com/basketball/player/alex-morales-5764)** _G_ OUT6:04 PM ET
+#### Won't play Saturday
+Morales (thumb) is out for Saturday's game against the 76ers.
+Analysis
+Morales typically isn't in Orlando's rotation, so his playing status won't impact fantasy leagues. His next chance to suit up will come Monday in a rematch with the 76ers.
 Milwaukee BucksMIL @ MEM - 5:00 PM ET
 **[Pete Nance](https://www.rotowire.com/basketball/player/pete-nance-6050)** _F_ 4:39 PM ET
 #### Starting Saturday
@@ -47,13 +53,7 @@ Miami HeatNYK @ MIA - 8:30 PM ET
 Larsson (ankle) is listed as out for Saturday's game versus the Knicks.
 Analysis
 Larsson was listed as doubtful, though he has since been downgraded to out. His next opportunity to play will come Monday in Chicago. In the meantime, Myron Gardner should be considered the favorite to replace Larsson in the starting lineup versus the defending champs.
-Golden State WarriorsGSW @ CLE - 8:00 PM ET
-**[De'Anthony Melton](https://www.rotowire.com/basketball/player/deanthony-melton-4368)** _G_ P12:50 PM ET
-#### Upgraded to probable
-Melton (back) is listed as probable for Saturday's game versus the Cavaliers.
-Analysis
-Melton didn't suit up for Thursday's 142-117 win over the Nuggets. He was initially listed as questionable for Saturday's meeting with Cleveland, though it now seems he will be back on the floor after missing one game due to low back tightness. The 28-year-old veteran has appeared in 22 regular-season games for the Warriors in 2026-27, including nine starts, averaging 9.6 points, 3.9 rebounds, 3.2 assists and 1.5 steals over 23.2 minutes per outing.
-Show 4 more (4 remaining)
+Show 5 more (5 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -83,9 +83,9 @@ _Implied_**107.0** _Spread_**+1.5**
 | SF  | AJ Dybantsa  | $6,900  | 32.4  |  
 | SG  | Kyshawn George  | $6,700  | 32.5  |  
 **ORL @ PHI**
-O/U 213.57:30 PM ET
+O/U 212.57:30 PM ET
 MagicExpectedAway
-_Implied_**105.5** _Spread_**+2.5**  
+_Implied_**105.0** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Goga Bitadze  | $4,200  | 24.4  |  
@@ -94,7 +94,7 @@ _Implied_**105.5** _Spread_**+2.5**
 | SF  | Franz Wagner  | $9,300  | 46.4  |  
 | SG  | Desmond Bane  | $6,400  | 32.5  |  
 76ersExpectedHome
-_Implied_**108.0** _Spread_**-2.5**  
+_Implied_**107.5** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,700  | 39.8  |  

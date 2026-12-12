@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,28 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/victor-wembanyama-injury-questionable-for-sunday-543261)
+**C** San Antonio Spurs
+Hip
+December 12, 2026
+Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, [Paul Garcia of ProjectSpurs.com](https://x.com/PaulGarciaNBA/status/2131888536559251818) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Off injury report for Sunday](https://www.rotowire.com/basketball/headlines/luke-kornet-news-off-injury-report-for-sunday-543260)
+**C** San Antonio Spurs
+December 12, 2026
+Kornet (personal) is not listed on the injury report for Sunday's game against the Clippers, [Paul Garcia of ProjectSpurs.com](https://x.com/PaulGarciaNBA/status/2131888536559251818) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Expected to make season debut on Sunday](https://www.rotowire.com/basketball/headlines/tobias-harris-news-expected-to-make-season-debut-on-sunday-543259)
+**F** San Antonio Spurs
+December 12, 2026
+Harris (calf) is expected to make his season debut on Sunday versus the Clippers, [Shams Charania of ESPN](https://x.com/ShamsCharania/status/2131886569631973785) reportts.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
 [Collin Murray-Boyles](https://www.rotowire.com/basketball/player/collin-murray-boyles-6585)[Battling bruised shin](https://www.rotowire.com/basketball/headlines/collin-murray-boyles-injury-battling-bruised-shin-543256)
 **F** Toronto Raptors
@@ -183,27 +205,6 @@ Leonard (knee) did not practice Saturday, though he participated in individual w
 **F** Los Angeles Clippers
 December 12, 2026
 Miller was [assigned](https://gleague.nba.com/transactions) to the G League's San Diego Clippers on Friday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Kasparas Jakucionis](https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557)[Assigned to G League](https://www.rotowire.com/basketball/headlines/kasparas-jakucionis-news-assigned-to-g-league-543200)
-**G** Milwaukee Bucks
-December 12, 2026
-Jakucionis was [assigned](https://gleague.nba.com/transactions) to the G League's Wisconsin Herd on Friday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Payton Pritchard](https://www.rotowire.com/basketball/player/payton-pritchard-5131)[Cools off in victory Friday](https://www.rotowire.com/basketball/headlines/payton-pritchard-news-cools-off-in-victory-friday-543198)
-**G** Boston Celtics
-December 12, 2026
-Pritchard ended Friday's 94-84 victory over the Spurs with seven points (3-13 FG, 1-7 3Pt), one rebound, two assists, one block and one steal across 27 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)[Secures MVP honors](https://www.rotowire.com/basketball/headlines/jayson-tatum-news-secures-mvp-honors-543197)
-**F** Boston Celtics
-December 12, 2026
-Tatum ended Friday's 94-84 victory over the Spurs with 14 points (5-21 FG, 0-7 3Pt, 4-5 FT), 18 rebounds and seven assists across 41 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-12 18:04 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-12 18:34 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sat, Dec 12, 2026, 5:59 PM ET
+_Updated At:_ Sat, Dec 12, 2026, 6:25 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 5 GAME SLATE:
 SAT 7:00PM ET · Main
@@ -35,12 +35,12 @@ Main · 5 Game Slate · 7:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) J. McDaniels  SF · $7300 FPTS 35.2 VALUE 4.8x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Jaden McDaniels   |  $7.3k  | EXP.  | MIN  | PHO  | 22  |  35.2  | 4.83  |   | 32.4  | 39.3  | 35.9  | 215.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) Trae Young  PG · $6900 FPTS 35.1 VALUE 5.1x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) Trae Young   |  $6.9k  | EXP.  | WAS  | CHA  | 23  |  35.1  | 5.09  |   | 39.4  | 36.5  | 36.0  | 215.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Naz Reid  PF/C · $6900 FPTS 34.6 VALUE 5.0x  | PF/C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Naz Reid   |  $6.9k  | EXP.  | CHA  | WAS  | 12  |  34.6  | 5.01  |   | 32.8  | 34.5  | 33.1  | 215.5  | 108.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) AJ Dybantsa  SF/PF · $7200 FPTS 34.5 VALUE 4.8x  | SF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) AJ Dybantsa   |  $7.2k  | EXP.  | WAS  | CHA  | 13  |  34.5  | 4.80  |   | 36.2  | 38.5  | 33.2  | 215.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Coby White  PG · $6200 FPTS 33.9 VALUE 5.5x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Coby White   |  $6.2k  | EXP.  | CHA  | WAS  | 9  |  33.9  | 5.48  |   | 38.2  | 33.8  | 27.7  | 215.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) B. Miller  SG · $6400 FPTS 33.7 VALUE 5.3x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHA.svg) Brandon Miller   |  $6.4k  | EXP.  | CHA  | WAS  | 18  |  33.7  | 5.27  |   | 23.1  | 27.9  | 30.4  | 215.5  | 108.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) AJ Dybantsa  SF/PF · $7200 FPTS 33.3 VALUE 4.6x  | SF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) AJ Dybantsa   |  $7.2k  | EXP.  | WAS  | CHA  | 13  |  33.3  | 4.62  |   | 36.2  | 38.5  | 33.2  | 215.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu  SG/PG · $7200 FPTS 32.7 VALUE 4.5x  | SG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu   |  $7.2k  | EXP.  | MIN  | PHO  | 1  |  32.7  | 4.55  |   | 27.9  | 29.5  | 31.1  | 215.5  | 108.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) K. George  SG/SF · $6800 FPTS 32.1 VALUE 4.7x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) Kyshawn George   |  $6.8k  | EXP.  | WAS  | CHA  | 9  |  32.1  | 4.72  |   | 37.9  | 36.2  | 34.1  | 215.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Rudy Gobert  C · $6100 FPTS 31.8 VALUE 5.2x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Rudy Gobert   |  $6.1k  | EXP.  | MIN  | PHO  | 19  |  31.8  | 5.21  |   | 31.3  | 26.6  | 27.3  | 215.5  | 108.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) K. George  SG/SF · $6800 FPTS 31.6 VALUE 4.7x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/WAS.svg) Kyshawn George   |  $6.8k  | EXP.  | WAS  | CHA  | 9  |  31.6  | 4.65  |   | 37.9  | 36.2  | 34.1  | 215.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) D. Mitchell  PG · $6500 FPTS 31.4 VALUE 4.8x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Davion Mitchell   |  $6.5k  | EXP.  | MIA  | NY  | 4  |  31.4  | 4.83  |   | 28.7  | 31.3  | 34.3  | 221.5  | 112  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) J. Allen  C/PF · $6100 FPTS 31.4 VALUE 5.1x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) Jarrett Allen   |  $6.1k  | EXP.  | CLE  | GSW  | 15  |  31.4  | 5.14  |   | 35.8  | 32.0  | 30.8  | 233.5  | 118  |  
 Log In or create a free account to see all players
