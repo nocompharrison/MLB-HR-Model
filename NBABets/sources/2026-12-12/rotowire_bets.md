@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 12:10 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 16:08 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 12
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and PRA, plus odds from top sportsbooks and betting apps for Saturday's Dec. 12 NBA slate.
@@ -42,12 +42,17 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 All MLB NBA NFL NHL
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
 [Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
-Nearing return, but MNF status TBD
+Uncertain about Week 14 status
 NFL
 Jacksonville Jaguars
+  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
+Suffers fractured thumb
+NBA
+Dallas Mavericks
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
 [Parker Washington](https://www.rotowire.com/football/player/parker-washington-16690)
-Close to returning, but MNF status TBD
+At practice again Saturday
 NFL
 Jacksonville Jaguars
   * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
@@ -55,16 +60,11 @@ Jacksonville Jaguars
 Door not closed on return this season
 NFL
 Baltimore Ravens
-  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)
-Secures MVP honors
-NBA
-Boston Celtics
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[J.K. Dobbins](https://www.rotowire.com/football/player/jk-dobbins-14418)
-Slated to be active Monday night
-NFL
-Jacksonville Jaguars
+  * ![Minnesota Wild](https://assets.rotowire.com/images/teamlogo/hockey/100MIN.png?v=5)
+[Kirill Kaprizov](https://www.rotowire.com/hockey/player/kirill-kaprizov-5278)
+Will miss next 7-14 days
+NHL
+Minnesota Wild
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -95,42 +95,42 @@ Detroit Tigers
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
-  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)
-Secures MVP honors
+  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
+Suffers fractured thumb
 NBA
-Boston Celtics
-  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)
-Clunky performance Friday
+Dallas Mavericks
+  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)
+Won't play Sunday
 NBA
-San Antonio Spurs
-  * ![Los Angeles Clippers](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)
-Heading to G League
+Chicago Bulls
+  * ![Brooklyn Nets](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)
+Expected to play Sunday
 NBA
-Los Angeles Clippers
-  * ![Milwaukee Bucks](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Bogoljub Markovic](https://www.rotowire.com/basketball/player/bogoljub-markovic-6554)
-Assigned to Herd on Friday
+Brooklyn Nets
+  * ![Golden State Warriors](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)
+Won't play Saturday
 NBA
-Milwaukee Bucks
-  * ![Milwaukee Bucks](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Kasparas Jakucionis](https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557)
-Assigned to G League
+Golden State Warriors
+  * ![Toronto Raptors](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Kawhi Leonard](https://www.rotowire.com/basketball/player/kawhi-leonard-3195)
+Limited to individual workouts Saturday
 NBA
-Milwaukee Bucks
+Toronto Raptors
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
 [Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
-Nearing return, but MNF status TBD
+Uncertain about Week 14 status
 NFL
 Jacksonville Jaguars
   * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
 [Parker Washington](https://www.rotowire.com/football/player/parker-washington-16690)
-Close to returning, but MNF status TBD
+At practice again Saturday
 NFL
 Jacksonville Jaguars
   * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
@@ -138,43 +138,44 @@ Jacksonville Jaguars
 Door not closed on return this season
 NFL
 Baltimore Ravens
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[J.K. Dobbins](https://www.rotowire.com/football/player/jk-dobbins-14418)
-Slated to be active Monday night
+  * ![Pittsburgh Steelers](https://assets.rotowire.com/images/teamlogo/football/PIT.svg?v=12)
+[Rico Dowdle](https://www.rotowire.com/football/player/rico-dowdle-14657)
+Receives questionable tag
 NFL
-Jacksonville Jaguars
-  * ![](https://assets.rotowire.com/images/teamlogo/football/fa.svg?v=12)
-[Brandon Aiyuk](https://www.rotowire.com/football/player/brandon-aiyuk-14386)
-Won't debut with Commanders this week
+Pittsburgh Steelers
+  * ![Indianapolis Colts](https://assets.rotowire.com/images/teamlogo/football/IND.svg?v=12)
+[Seth McGowan](https://www.rotowire.com/football/player/seth-mcgowan-19303)
+Won't play Sunday
 NFL
+Indianapolis Colts
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
-  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
-[Jeremy Swayman](https://www.rotowire.com/hockey/player/jeremy-swayman-5623)
-Battling New Jersey
+  * ![Minnesota Wild](https://assets.rotowire.com/images/teamlogo/hockey/100MIN.png?v=5)
+[Kirill Kaprizov](https://www.rotowire.com/hockey/player/kirill-kaprizov-5278)
+Will miss next 7-14 days
 NHL
-Boston Bruins
-  * ![Chicago BlackHawks](https://assets.rotowire.com/images/teamlogo/hockey/100CHI.png?v=5)
-[Spencer Knight](https://www.rotowire.com/hockey/player/spencer-knight-6003)
-Defending crease Saturday
+Minnesota Wild
+  * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
+[Nathan MacKinnon](https://www.rotowire.com/hockey/player/nathan-mackinnon-4075)
+Ahead of schedule
 NHL
-Chicago BlackHawks
-  * ![Dallas Stars](https://assets.rotowire.com/images/teamlogo/hockey/100DAL.png?v=5)
-[Jake Oettinger](https://www.rotowire.com/hockey/player/jake-oettinger-5514)
-Dueling Blues
+Colorado Avalanche
+  * ![Nashville Predators](https://assets.rotowire.com/images/teamlogo/hockey/100NSH.png?v=5)
+[Juuse Saros](https://www.rotowire.com/hockey/player/juuse-saros-4729)
+Set to face Kraken
 NHL
-Dallas Stars
-  * ![Edmonton Oilers](https://assets.rotowire.com/images/teamlogo/hockey/100EDM.png?v=5)
-[Devon Levi](https://www.rotowire.com/hockey/player/devon-levi-6575)
-Facing Senators on Saturday
+Nashville Predators
+  * ![Winnipeg Jets](https://assets.rotowire.com/images/teamlogo/hockey/100WPG.png?v=5)
+[Nico Daws](https://www.rotowire.com/hockey/player/nico-daws-6259)
+In goal Saturday
 NHL
-Edmonton Oilers
-  * ![Toronto Maple Leafs](https://assets.rotowire.com/images/teamlogo/hockey/100TOR.png?v=5)
-[Anthony Stolarz](https://www.rotowire.com/hockey/player/anthony-stolarz-4035)
-Tending twine Saturday
+Winnipeg Jets
+  * ![Tampa Bay Lightning](https://assets.rotowire.com/images/teamlogo/hockey/100TBL.png?v=5)
+[Andrei Vasilevskiy](https://www.rotowire.com/hockey/player/andrei-vasilevskiy-3989)
+Leads Lightning on ice
 NHL
-Toronto Maple Leafs
+Tampa Bay Lightning
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
