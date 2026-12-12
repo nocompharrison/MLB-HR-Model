@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-saturday-dec-12 | fetched: 2026-12-12 16:36 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-saturday-dec-12 | fetched: 2026-12-12 17:06 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -32,7 +32,7 @@ _Magic at 76ers — 7:30 p.m. ET_
 Desmond Bane - Made Threes
 Desmond Bane Over
 O 3.5
-+102
++108
 Dec 13 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/orlando-magic-@-philadelphia-76ers-36418353)
 Odds/lines subject to change
 [Desmond Bane](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster) has been a reliable perimeter scoring option for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds), connecting on 20 three-pointers across his last five appearances. He played 34 or more minutes in four of those games, including a seven-triple performance against Dallas and a five-triple outing against Chicago. 
@@ -55,7 +55,7 @@ _Knicks at Heat — 8:30 p.m. ET_
 Klay Thompson - Made Threes
 Klay Thompson Under
 U 3.5
--136
+-130
 Dec 13 1:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-miami-heat-36418359)
 Odds/lines subject to change
 [Klay Thompson](https://sportsbook.fanduel.com/teams/nba/roster/klay-thompson-200) is shooting 40.2% from deep this season for the [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/roster), but his playing time is a concern at this relatively demanding threshold. 
@@ -120,12 +120,12 @@ NBA Finals odds update. Who are the current NBA title favorites?
 [](https://www.fanduel.com/research/nba-finals-odds-update-spurs-thunder-celtics-dec-11)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA MVP Odds Update: Wembanyama, Doncic Have Pulled Away](https://www.fanduel.com/research/nba-mvp-odds-update-wembanyama-doncic-2026)
-20h
+21h
 NBA MVP odds update. What do the NBA MVP odds look like as of Friday, December 11th?
 [](https://www.fanduel.com/research/nba-mvp-odds-update-wembanyama-doncic-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Spurs vs. Celtics Prediction: NBA Cup Final Picks and Player Props](https://www.fanduel.com/research/spurs-celtics-prediction-picks-props-nba-cup-final)
-22h
+23h
 NBA Cup Final picks and prediction for Spurs vs. Celtics. What are today's best NBA bets?
 [](https://www.fanduel.com/research/spurs-celtics-prediction-picks-props-nba-cup-final)
 
