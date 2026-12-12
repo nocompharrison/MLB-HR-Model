@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-12 12:06 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-12 16:04 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -163,6 +163,7 @@ ABC
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Kyrie Irving](https://www.espn.com/nba/player/_/id/6442/kyrie-irving) | G | Dec 14 | Day-To-Day | Dec 12: Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports. |
 | [Dereck Lively II](https://www.espn.com/nba/player/_/id/4683688/dereck-lively-ii) | C | Dec 22 | Out | Dec 7: Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks. |
 | [Tarik Biberovic](https://www.espn.com/nba/player/_/id/5148538/tarik-biberovic) | F | Dec 19 | Out | Dec 1: Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic. |
 | [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 14 | Out | Nov 26: De Larrea (knee) is out for Friday's game against the Suns. |
@@ -187,9 +188,9 @@ ABC
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [De'Anthony Melton](https://www.espn.com/nba/player/_/id/4066436/deanthony-melton) | G | Dec 12 | Day-To-Day | Dec 11: Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness. |
+| [De'Anthony Melton](https://www.espn.com/nba/player/_/id/4066436/deanthony-melton) | G | Dec 12 | Day-To-Day | Dec 12: Melton (back) is listed as probable for Saturday's game versus the Cavaliers. |
+| [Draymond Green](https://www.espn.com/nba/player/_/id/6589/draymond-green) | F | Dec 14 | Out | Dec 12: Green (shoulder) is listed as out for Saturday's game in Cleveland. |
 | [Charles Bassey](https://www.espn.com/nba/player/_/id/4397886/charles-bassey) | C | Dec 12 | Day-To-Day | Dec 11: Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness. |
-| [Draymond Green](https://www.espn.com/nba/player/_/id/6589/draymond-green) | F | Dec 12 | Day-To-Day | Dec 11: Green is questionable for Saturday's game against the Cavaliers due to a stiff neck. |
 | [Moses Moody](https://www.espn.com/nba/player/_/id/4432171/moses-moody) | G | Jan 15 | Out | Dec 10: Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks. |
 | [Jimmy Butler III](https://www.espn.com/nba/player/_/id/6430/jimmy-butler-iii) | F | Jan 15 | Out | Dec 10: Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks. |
 | [Kristaps Porzingis](https://www.espn.com/nba/player/_/id/3102531/kristaps-porzingis) | C | Jan 2 | Out | Nov 6: Porzingis announced on his social media that he's stepping away from basketball. |
@@ -228,7 +229,7 @@ ABC
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Pelle Larsson](https://www.espn.com/nba/player/_/id/4601025/pelle-larsson) | G | Dec 12 | Day-To-Day | Dec 11: Larsson (ankle) is doubtful for Saturday's game against the Knicks. |
+| [Pelle Larsson](https://www.espn.com/nba/player/_/id/4601025/pelle-larsson) | G | Dec 14 | Out | Dec 12: Larsson (ankle) is listed as out for Saturday's game versus the Knicks. |
 
 ![Image 35: Milwaukee Bucks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mil.png&h=40&w=40)Milwaukee Bucks
 
@@ -242,6 +243,7 @@ ABC
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Terrence Shannon Jr.](https://www.espn.com/nba/player/_/id/4432847/terrence-shannon-jr) | G | Dec 12 | Day-To-Day | Dec 12: Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix. |
 | [Joan Beringer](https://www.espn.com/nba/player/_/id/5279133/joan-beringer) | F | Dec 12 | Day-To-Day | Dec 11: Beringer (knee) is listed as questionable for Saturday's game against the Suns. |
 | [Jaylen Clark](https://www.espn.com/nba/player/_/id/4432247/jaylen-clark) | G | Dec 12 | Out | Dec 11: Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports. |
 | [LaMelo Ball](https://www.espn.com/nba/player/_/id/4432816/lamelo-ball) | G | Dec 14 | Out | Dec 11: Ball (ankle) has been cleared for full-contact, 5-on-5 work, but he will remain sidelined for Saturday's game in Phoenix, Dane Moore of 'The Dane Moore NBA Podcast' reports. |
@@ -254,7 +256,6 @@ ABC
 | --- | --- | --- | --- | --- |
 | [Karlo Matkovic](https://www.espn.com/nba/player/_/id/4997538/karlo-matkovic) | F | Dec 13 | Out | Dec 10: Matkovic (Achilles) has been ruled out for Thursday's game against the Nets. |
 | [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Dec 13 | Out | Dec 10: Mathurin (foot) is out for Thursday's game against the Nets. |
-| [Julian Reese](https://www.espn.com/nba/player/_/id/4683742/julian-reese) | F | Dec 11 | Day-To-Day | Nov 25: The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday. |
 
 ![Image 38: New York Knicks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ny.png&h=40&w=40)New York Knicks
 
@@ -329,7 +330,7 @@ ABC
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Kawhi Leonard](https://www.espn.com/nba/player/_/id/6450/kawhi-leonard) | F | Dec 22 | Out | Dec 10: Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports. |
+| [Kawhi Leonard](https://www.espn.com/nba/player/_/id/6450/kawhi-leonard) | F | Dec 22 | Out | Dec 12: Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports. |
 | [Trayce Jackson-Davis](https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis) | F | Dec 22 | Out | Dec 7: Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports. |
 
 ![Image 47: Utah Jazz](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/utah.png&h=40&w=40)Utah Jazz
@@ -345,6 +346,7 @@ ABC
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Deandre Ayton](https://www.espn.com/nba/player/_/id/4278129/deandre-ayton) | C | Dec 12 | Day-To-Day | Dec 12: Ayton (illness) is listed as questionable for Saturday's game versus the Hornets. |
 | [Tristan Vukcevic](https://www.espn.com/nba/player/_/id/4997537/tristan-vukcevic) | F | Dec 14 | Out | Dec 2: Vukcevic (hip) has been ruled out for Thursday's game at Miami. |
 | [Justin Champagnie](https://www.espn.com/nba/player/_/id/4432907/justin-champagnie) | F | Feb 25 | Out | Oct 28: Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic. |
 | [Jamir Watkins](https://www.espn.com/nba/player/_/id/4606840/jamir-watkins) | G | Apr 2 | Out | Jul 30: The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL. |
@@ -353,33 +355,49 @@ Data Provided by Rotowire
 
 Sponsored Headlines
 
-[](https://trk.theharmonycorner.com/dde2165f-52cf-497f-b773-7005aa3b35bf)["Where Did You Get That Book?" Mom's Friends All Want Her Memoir Harmony Corner | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://trk.theharmonycorner.com/dde2165f-52cf-497f-b773-7005aa3b35bf "\"Where Did You Get That Book?\" Mom's Friends All Want Her Memoir")
+[](https://giftst.trending-gadgets.org/)[Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026 Trending Gadgets | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://giftst.trending-gadgets.org/ "Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026")
 
-[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)[How Two QBs Are Redefining Tailgate Season Ariat | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready "How Two QBs Are Redefining Tailgate Season")
+[](https://netiverysharble.com/dd366be1-7d7e-4ea3-893d-29f35e3047f0)[Sleep Apnea? What Nobody Tells You Before Starting CPAP The Rest Report | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://netiverysharble.com/dd366be1-7d7e-4ea3-893d-29f35e3047f0 "Sleep Apnea? What Nobody Tells You Before Starting CPAP")
 
-[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
 
-[](https://wellnesstodayonline.net/eight-tubs-187-a-month-and-you-still-grip-the-stair-rail)[Label-Readers Over 50 Are Clearing Their Supplement Shelf No proprietary blends: every dose of all eight actives is printed on the label. One sachet a day, with 90 days to decide.Healthy Living | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://wellnesstodayonline.net/eight-tubs-187-a-month-and-you-still-grip-the-stair-rail "Label-Readers Over 50 Are Clearing Their Supplement Shelf")
+[](https://wishes.wishlistwire.com/)[23 Must-Have Gadgets That Are Selling Out This Month (Perfect Gifts)Wishlist Wire | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://wishes.wishlistwire.com/ "23 Must-Have Gadgets That Are Selling Out This Month (Perfect Gifts)")
 
-[](https://wellnesstodayonline.net/eight-tubs-187-a-month-and-you-still-grip-the-stair-rail)[Why People Over 50 Are Swapping Eight Tubs for One Sachet Movement coaches put eight actives in one sachet you stir into your morning coffee. Founding Member pre-orders close November 20.Healthy Living | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://wellnesstodayonline.net/eight-tubs-187-a-month-and-you-still-grip-the-stair-rail "Why People Over 50 Are Swapping Eight Tubs for One Sachet")
+[](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153)[North Charleston: Unsold Rings Are Almost Given Away [Closing Sale]Maggie Jewelry | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "North Charleston: Unsold Rings Are Almost Given Away [Closing Sale]")
 
-[](https://www.goodrx.com/video-collection/multiple-sclerosis-resource-center/what-age-is-multiple-sclerosis-usually-diagnosed)[What Age Range Is MS Usually Diagnosed?GoodRx is NOT insurance.GoodRx | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Watch Now](https://www.goodrx.com/video-collection/multiple-sclerosis-resource-center/what-age-is-multiple-sclerosis-usually-diagnosed "What Age Range Is MS Usually Diagnosed?")
+[](https://pacrata.com/products/mens-simple-patchwork-lapel-button-long-sleeve-sweatshirt)[The Cozy Polo Sweatshirt Men Can't Stop Wearing Pacrata | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Shop Now](https://pacrata.com/products/mens-simple-patchwork-lapel-button-long-sleeve-sweatshirt "The Cozy Polo Sweatshirt Men Can't Stop Wearing")
 
 ### NBA News
 
-[![Image 49: Luka Doncic gifts over 140 espresso machines to Lakers players and staff](https://a.espncdn.com/combiner/i?img=/photo/2026/1212/r1758925_608x342_16-9.jpg&w=220) ## Luka Doncic gifts over 140 espresso machines to Lakers players and staff The superstar guard was in a gift-giving mood on Friday. * 1h * ESPN staff](https://www.espn.com/nba/story/_/id/50757826/luka-doncic-espresso-machine-gifts-lakers)
+[![Image 49: Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody](https://a.espncdn.com/combiner/i?img=/photo/2026/1130/r1753402_600x400_3-2.jpg&w=220) ## Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody Draymond Green will miss a second consecutive game when the Warriors open a five-game road trip against the Cavaliers. Golden State says the forward has a right shoulder impingement. * 1h * Anthony Slater](https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game)
 
-[![Image 50: Wetzel: Betting cases test leagues' fight against corruption](https://a.espncdn.com/combiner/i?img=/photo/2026/1207/r1756733_1296x729_16-9.jpg&w=220) ## Wetzel: Betting cases test leagues' fight against corruption Wetzel says it's troubling that the NBA apparently knew of Jontay Porter's gambling back in 2021. * 4h * Dan Wetzel](https://www.espn.com/espn/betting/story/_/id/50724364/betting-cases-test-fight-corruption)
+[![Image 50: Mavs' Kyrie Irving has thumb fracture but won't need surgery](https://a.espncdn.com/combiner/i?img=/photo/2026/1022/r1734397_2_1296x729_16-9.jpg&w=220) ## Mavs' Kyrie Irving has thumb fracture but won't need surgery Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced. * 2h](https://www.espn.com/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery)
 
-[![Image 51: San Antonio plays Los Angeles, aims for 6th straight home win](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910102.png?templateId=espn.all.awayhome.1x1.1) ## San Antonio plays Los Angeles, aims for 6th straight home win Los Angeles Clippers (5-18, 14th in the Western Conference) vs. San Antonio Spurs (20-5, first in the Western Conference) * 8h](https://www.espn.com/nba/preview/_/gameId/401910102)
+[![Image 51: Fantasy basketball adds and NBA bets: Wendell Carter Jr., Dillon Brooks stand out](https://a.espncdn.com/combiner/i?img=/photo/2026/1212/r1759059_1296x729_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: Wendell Carter Jr., Dillon Brooks stand out Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 3h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50761239/fantasy-basketball-tips-nba-betting-picks-today)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[](https://content.consumerexperts.com/us/windows/2026-windows-program)[This low-cost window service is taking the US by storm! (check prices now)ConsumerExperts.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://content.consumerexperts.com/us/windows/2026-windows-program "This low-cost window service is taking the US by storm! (check prices now)")
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)
 
-[](https://zekear.com/preview/products/interactive-fitness-projector-indoor-workout-agility-training-game)[What If Your Next Workout Felt More Like Playing A Video Game?Follow colorful projected challenges, move your feet, and enjoy a whole new way to stay active at home.Zekear | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Shop Now](https://zekear.com/preview/products/interactive-fitness-projector-indoor-workout-agility-training-game "What If Your Next Workout Felt More Like Playing A Video Game?")
+Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+[[Video 1](https://videos.taboola.com/taboola/video/fetch/q_auto:low/https%3A%2F%2Fcdn.taboola.com%2Flibtrc%2Fstatic%2Fvideo%2Fv1791353876%2Frofw2fc0hv0xwnmdfy99.mp4)](https://getresparked.com/54db68e5-2217-45bd-a8d0-b1c5f5b59ea6)[Walmart Sold Out: Get The #1 DIY Gift Before Black Friday Resparked | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://getresparked.com/54db68e5-2217-45bd-a8d0-b1c5f5b59ea6 "Walmart Sold Out: Get The #1 DIY Gift Before Black Friday")
 
 ![Image 52: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
