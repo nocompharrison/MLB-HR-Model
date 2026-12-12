@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 12:06 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,13 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
+[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)[Heading to G League](https://www.rotowire.com/basketball/headlines/baba-miller-news-heading-to-g-league-543205)
+**F** Los Angeles Clippers
+December 12, 2026
+Miller was [assigned](https://gleague.nba.com/transactions) to the G League's San Diego Clippers on Friday.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
 [Kasparas Jakucionis](https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557)[Assigned to G League](https://www.rotowire.com/basketball/headlines/kasparas-jakucionis-news-assigned-to-g-league-543200)
 **G** Milwaukee Bucks
@@ -190,14 +197,6 @@ Brown (hamstring) won't play Saturday against the Magic, [Kyle Neubeck of AllPHL
 Groin
 December 11, 2026
 McBride (groin) is out for Saturday's game against Miami, [Stefan Bondy of The New York Post](https://x.com/SbondyNBA/status/2131506717456281804) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)[Ruled out for Saturday](https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-ruled-out-for-saturday-543172)
-**G** New York Knicks
-Foot
-December 11, 2026
-Clarkson (foot) is out for Saturday's game against Miami, [Stefan Bondy of The New York Post](https://x.com/SbondyNBA/status/2131506717456281804) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

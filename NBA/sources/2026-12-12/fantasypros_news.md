@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-12 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-12 12:06 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,90 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Luke Kennard](https://images.fantasypros.com/images/players/nba/3331/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luke-kennard.php)
+G - PHO
+[» Rankings](https://www.fantasypros.com/nba/players/luke-kennard.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/luke-kennard.php)  
+[» More News](https://www.fantasypros.com/nba/news/luke-kennard.php)
+[Luke Kennard (back) doubtful Saturday](https://www.fantasypros.com/nba/news/626019/luke-kennard-back-doubtful-saturday.php)  
+
+Sat, Dec 12th 11:22am EST  
+By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
+Luke Kennard is listed as doubtful for Saturday's game against the Minnesota Timberwolves. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_10_45AM.pdf))
+**_Fantasy Impact:_** Kennard is expected to miss his second consecutive game due to cervical-thoracic soreness. If he's officially ruled out, Collin Gillespie and Jordan Goodwin could see increased playing time off the bench.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jusuf Nurkic](https://images.fantasypros.com/images/players/nba/2899/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jusuf-nurkic.php)
+C - UTH
+[» Rankings](https://www.fantasypros.com/nba/players/jusuf-nurkic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jusuf-nurkic.php)  
+[» More News](https://www.fantasypros.com/nba/news/jusuf-nurkic.php)
+[Jusuf Nurkic (illness) questionable Saturday](https://www.fantasypros.com/nba/news/626018/jusuf-nurkic-illness-questionable-saturday.php)  
+
+Sat, Dec 12th 11:18am EST  
+By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
+Jusuf Nurkic is listed as questionable for Saturday's game against the Denver Nuggets. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_10_45AM.pdf))
+**_Fantasy Impact:_** Nurkic is dealing with an illness that could keep him sidelined for Saturday's contest. If he's unable to suit up, Jaxson Hayes, Kyle Filipowski and Mo Bamba are candidates to see increased playing time at center.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Svi Mykhailiuk](https://images.fantasypros.com/images/players/nba/3541/headshot/100x100.png)](https://www.fantasypros.com/nba/players/sviatoslav-mykhailiuk.php)
+G - UTH
+[» Rankings](https://www.fantasypros.com/nba/players/sviatoslav-mykhailiuk.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/sviatoslav-mykhailiuk.php)  
+[» More News](https://www.fantasypros.com/nba/news/sviatoslav-mykhailiuk.php)
+[Svi Mykhailiuk (calf) questionable Saturday](https://www.fantasypros.com/nba/news/626017/svi-mykhailiuk-calf-questionable-saturday.php)  
+
+Sat, Dec 12th 11:16am EST  
+By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
+Svi Mykhailiuk is listed as questionable for Saturday's game against the Denver Nuggets. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_10_45AM.pdf))
+**_Fantasy Impact:_** Mykhailiuk has missed the Utah Jazz's last five games due to a left calf strain and could be sidelined for another contest. If he's unable to suit up, Cam Thomas and Brice Sensabaugh could see increased playing time.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jrue Holiday](https://images.fantasypros.com/images/players/nba/2365/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jrue-holiday.php)
+G - POR
+[» Rankings](https://www.fantasypros.com/nba/players/jrue-holiday.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jrue-holiday.php)  
+[» More News](https://www.fantasypros.com/nba/news/jrue-holiday.php)
+[Jrue Holiday (shoulder) ruled out Saturday](https://www.fantasypros.com/nba/news/626016/jrue-holiday-shoulder-ruled-out-saturday.php)  
+
+Sat, Dec 12th 11:13am EST  
+By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
+Jrue Holiday has been ruled out for Saturday's game against the Atlanta Hawks. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_10_45AM.pdf))
+**_Fantasy Impact:_** Holiday will miss his third consecutive game while recovering from a left shoulder strain. His next opportunity to return comes Tuesday against the Indiana Pacers. With him sidelined, Scoot Henderson and Sidy Cissoko should see additional playing time, especially with Damian Lillard (calf) listed as doubtful for Saturday's contest.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Damian Lillard](https://images.fantasypros.com/images/players/nba/2761/headshot/100x100.png)](https://www.fantasypros.com/nba/players/damian-lillard.php)
+G - POR
+[» Rankings](https://www.fantasypros.com/nba/players/damian-lillard.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/damian-lillard.php)  
+[» More News](https://www.fantasypros.com/nba/news/damian-lillard.php)
+[Damian Lillard (calf) doubtful Saturday](https://www.fantasypros.com/nba/news/626015/damian-lillard-calf-doubtful-saturday.php)  
+
+Sat, Dec 12th 11:11am EST  
+By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
+Damian Lillard is listed as doubtful for Saturday's game against the Atlanta Hawks. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_10_45AM.pdf))
+**_Fantasy Impact:_** Lillard has not played since November 25 due to a right calf injury and is expected to miss Saturday's contest. If he's officially ruled out, his next opportunity to return will come Tuesday against the Indiana Pacers. In his absence, Scoot Henderson and Sidy Cissoko should continue seeing increased playing time.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Yang Hansen](https://images.fantasypros.com/images/players/nba/6361/headshot/100x100.png)](https://www.fantasypros.com/nba/players/yang-hansen.php)
+C - POR
+[» Rankings](https://www.fantasypros.com/nba/players/yang-hansen.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/yang-hansen.php)  
+[» More News](https://www.fantasypros.com/nba/news/yang-hansen.php)
+[Yang Hansen (ankle) questionable Saturday](https://www.fantasypros.com/nba/news/626014/yang-hansen-ankle-questionable-saturday.php)  
+
+Sat, Dec 12th 11:08am EST  
+By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
+Yang Hansen is listed as questionable for Saturday's game against the Atlanta Hawks. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_10_45AM.pdf))
+**_Fantasy Impact:_** Hansen has not played since November 25 due to a left ankle sprain but is listed as questionable for the first time since suffering the injury, suggesting he's nearing a return. Regardless of his availability, Donovan Clingan and Robert Williams III are expected to continue handling the majority of the minutes at center.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
 G - SAS
 [» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
@@ -203,90 +287,6 @@ Kyle Kuzma (adductor) won't play in Saturday's game against the Memphis Grizzlie
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Gary Trent Jr.](https://images.fantasypros.com/images/players/nba/3535/headshot/100x100.png)](https://www.fantasypros.com/nba/players/gary-trent-jr.php)
-G - MIL
-[» Rankings](https://www.fantasypros.com/nba/players/gary-trent-jr.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/gary-trent-jr.php)  
-[» More News](https://www.fantasypros.com/nba/news/gary-trent-jr.php)
-[Gary Trent Jr. (adductor) questionable for Saturday](https://www.fantasypros.com/nba/news/625940/gary-trent-jr-adductor-questionable-saturday.php)  
-
-Fri, Dec 11th 8:09pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Gary Trent Jr. (adductor) is questionable for Saturday's game against the Memphis Grizzlies. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_00PM.pdf))
-**_Fantasy Impact:_** The veteran is uncertain to play on Saturday. He's currently considered questionable to play due to an adductor injury, but either way, fantasy managers shouldn't have high hopes that he will be a productive fantasy asset anytime soon.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dylan Harper](https://images.fantasypros.com/images/players/nba/6307/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dylan-harper.php)
-G - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/dylan-harper.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dylan-harper.php)  
-[» More News](https://www.fantasypros.com/nba/news/dylan-harper.php)
-[Dylan Harper (ankle) off injury report Friday](https://www.fantasypros.com/nba/news/625927/dylan-harper-ankle-off-injury-report-friday.php)  
-
-Fri, Dec 11th 7:41pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Dylan Harper (ankle) is off of the injury report for Friday night’s matchup between the San Antonio Spurs and Boston Celtics according to Jared Weiss. (Source: [Jared Weiss on Twitter](https://x.com/jaredweissnba/status/2131545945708097968?a=jcl-sXuTXRRozrbQkrU&s=46))
-**_Fantasy Impact:_** Harper is back testing his injured ankle without any issues prior to tip-off, offering head coach Mitch Johnson another impactful option in the San Antonio starting five against the Celtics Friday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
-G - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
-[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
-[Jaylen Brown (hamstring) remains out Saturday ](https://www.fantasypros.com/nba/news/625912/jaylen-brown-hamstring-remains-out-saturday.php)  
-
-Fri, Dec 11th 5:15pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jaylen Brown (hamstring) has been ruled out for Saturday’s matchup between the Philadelphia 76ers and Orlando Magic according to Kyle Neubeck. (Source: [Kyle Neubeck on Twitter](https://x.com/kyleneubeck/status/2131509488083738876?a=nzoiKAFgyzl4FwAj6rw&s=46))
-**_Fantasy Impact:_** Brown will miss a seventh straight contest while counting to ramp up activity for head coach Nick Nurse, with Dominick Barlow to likely see increased minutes against the Magic Saturday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Meleek Thomas](https://images.fantasypros.com/images/players/nba/6619/headshot/100x100.png)](https://www.fantasypros.com/nba/players/meleek-thomas.php)
-G - CLE
-[» Rankings](https://www.fantasypros.com/nba/players/meleek-thomas.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/meleek-thomas.php)  
-[» More News](https://www.fantasypros.com/nba/news/meleek-thomas.php)
-[Meleek Thomas (illness) listed questionable Saturday ](https://www.fantasypros.com/nba/news/625885/meleek-thomas-illness-listed-questionable-saturday.php)  
-
-Fri, Dec 11th 3:59pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Meleek Thomas is listed as questionable for Saturday's game against the Warriors. 
-**_Fantasy Impact:_** Thomas did not play in Thursday’s game due to an illness. He'll need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Craig Porter Jr.](https://images.fantasypros.com/images/players/nba/6027/headshot/100x100.png)](https://www.fantasypros.com/nba/players/craig-porter-jr.php)
-G - CLE
-[» Rankings](https://www.fantasypros.com/nba/players/craig-porter-jr.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/craig-porter-jr.php)  
-[» More News](https://www.fantasypros.com/nba/news/craig-porter-jr.php)
-[Craig Porter Jr. (illness) listed questionable Saturday ](https://www.fantasypros.com/nba/news/625883/craig-porter-jr-illness-listed-questionable-saturday.php)  
-
-Fri, Dec 11th 3:58pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Craig Porter Jr. is listed as questionable for Saturday's game against the Warriors. 
-**_Fantasy Impact:_** Porter did not play in Thursday’s game due to an illness. He'll need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Charles Bassey](https://images.fantasypros.com/images/players/nba/5265/headshot/100x100.png)](https://www.fantasypros.com/nba/players/charles-bassey.php)
-C - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/charles-bassey.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/charles-bassey.php)  
-[» More News](https://www.fantasypros.com/nba/news/charles-bassey.php)
-[Charles Bassey (quad) listed questionable Saturday ](https://www.fantasypros.com/nba/news/625880/charles-bassey-quad-listed-questionable-saturday.php)  
-
-Fri, Dec 11th 3:54pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Charles Bassey is listed as questionable for Saturday’s game against the Cavaliers.
-**_Fantasy Impact:_** Bassey is on the injury report with a quad issue. His status will need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Articles ](https://www.fantasypros.com/nba/articles/)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ Waiver Wire Articles ](https://www.fantasypros.com/nba/articles/waiver-wire.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659b999c989f9a9d96966666uokewi0e0y6g666i646o6e6k606000)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a659b999c989f9a9d96966666uokewi0e0y6g666i646o6e6k606000)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 

@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-12 11:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-12 12:06 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sat, Dec 12, 2026, 10:41 AM ET
+_Updated At:_ Sat, Dec 12, 2026, 11:25 AM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 8 GAME SLATE:
 SAT 5:00PM ET · All Day
@@ -30,8 +30,8 @@ All Day · 8 Game Slate · 5:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) J. Murray  PG · $8400 FPTS 41.1 VALUE 4.9x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Jamal Murray   |  $8.4k  | EXP.  | DEN  | UTA  | 22  |  41.1  | 4.89  |   | 40.9  | 42.4  | 43.5  | 234.5  | 120  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) J. Brunson  PG · $8300 FPTS 40.7 VALUE 4.9x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Jalen Brunson   |  $8.3k  | EXP.  | NY  | MIA  | 26  |  40.7  | 4.90  |   | 37.3  | 37.8  | 39.5  | 223.5  | 110.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) S. Curry  PG · $8000 FPTS 39.5 VALUE 4.9x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Stephen Curry   |  $8.0k  | EXP.  | GSW  | CLE  | 6  |  39.5  | 4.93  |   | 35.7  | 42.0  | 40.3  | 233.5  | 115  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo  C · $8200 FPTS 38.3 VALUE 4.7x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo   |  $8.2k  | EXP.  | MIA  | NY  | 3  |  38.3  | 4.67  |   | 39.0  | 39.5  | 40.8  | 223.5  | 113  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) T. Maxey  PG · $8100 FPTS 38.3 VALUE 4.7x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) Tyrese Maxey   |  $8.1k  | EXP.  | PHI  | ORL  | 5  |  38.3  | 4.73  |   | 39.7  | 35.9  | 39.9  | 213.5  | 108.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo  C · $8200 FPTS 38.3 VALUE 4.7x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo   |  $8.2k  | EXP.  | MIA  | NY  | 3  |  38.3  | 4.67  |   | 39.0  | 39.5  | 40.8  | 223.5  | 113  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHO.svg) D. Booker  SG · $7600 FPTS 38.2 VALUE 5.0x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHO.svg) Devin Booker   |  $7.6k  | EXP.  | PHO  | MIN  | 13  |  38.2  | 5.02  |   | 34.4  | 36.1  | 37.1  | 215.5  | 106.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) C. Coward  SG/SF · $6700 FPTS 38.0 VALUE 5.7x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cedric Coward   |  $6.7k  | EXP.  | MEM  | MIL  | 23  |  38.0  | 5.67  |   | 30.4  | 33.2  | 33.5  | 226.5  | 118  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Y. Lendeborg  SF/SF · $7700 FPTS 37.4 VALUE 4.8x  | SF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Yaxel Lendeborg   |  $7.7k  | EXP.  | GSW  | CLE  | 1  |  37.4  | 4.85  |   | 36.9  | 35.9  | 36.0  | 233.5  | 115  |  
@@ -41,8 +41,8 @@ All Day · 8 Game Slate · 5:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/UTA.svg) K. George  PG · $7300 FPTS 36.2 VALUE 5.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/UTA.svg) Keyonte George   |  $7.3k  | EXP.  | UTA  | DEN  | 20  |  36.2  | 4.96  |   | 39.1  | 35.3  | 35.9  | 234.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Kel'el Ware  PF · $7100 FPTS 36.0 VALUE 5.1x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Kel'el Ware   |  $7.1k  | EXP.  | MIL  | MEM  | 11  |  36.0  | 5.07  |   | 42.0  | 33.7  | 26.4  | 226.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cam Spencer  PG/PG · $6100 FPTS 35.8 VALUE 5.9x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cam Spencer   |  $6.1k  | EXP.  | MEM  | MIL  | 28  |  35.8  | 5.87  |   | 29.6  | 30.0  | 26.5  | 226.5  | 118  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) T. Herro  PG/PG · $6900 FPTS 35.3 VALUE 5.1x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Tyler Herro   |  $6.9k  | EXP.  | MIL  | MEM  | 11  |  35.3  | 5.12  |   | 31.9  | 37.7  | 34.9  | 226.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) J. Harden  PG · $7000 FPTS 35.3 VALUE 5.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) James Harden   |  $7.0k  | EXP.  | CLE  | GSW  | 19  |  35.3  | 5.05  |   | 33.2  | 37.7  | 34.4  | 233.5  | 118.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) T. Herro  PG/PG · $6900 FPTS 35.3 VALUE 5.1x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIL.svg) Tyler Herro   |  $6.9k  | EXP.  | MIL  | MEM  | 11  |  35.3  | 5.12  |   | 31.9  | 37.7  | 34.9  | 226.5  | 108.5  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
 ## Industry Leading NBA DFS Projections 

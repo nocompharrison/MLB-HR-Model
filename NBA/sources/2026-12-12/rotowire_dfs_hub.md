@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 12:06 ET -->
 
 # NBA DFS Picks Today
 December 12, 2026
@@ -28,7 +28,7 @@ Milwaukee BucksMIL @ MEM - 5:00 PM ET
 #### Assigned to Herd on Friday
 Markovic was assigned to the G League's Wisconsin Herd on Friday.
 Analysis
-After being recalled Tuesday, Markovic is returning to the G League. He has played sparingly for the Bucks during the 2026-27 campaign, averaging 4.3 minutes per contest in three games. However, the 21-year-old has thrived in his 11 G League Tip-Off Tournament appearances, posting 20.0 points, 8.4 rebounds and 2.2 assists over 31.4 minutes per outing.
+After being recalled Tuesday, Markovic is returning to the G League. He has played sparingly for the Bucks during the 2026-27 campaign, averaging 4.3 minutes per contest in three games. However, the 21-year-old has thrived in his 11 G League Tip-Off Tournament appearances for the Herd, posting 20.0 points, 8.4 rebounds and 2.2 assists over 31.4 minutes per outing.
 Milwaukee BucksMIL @ MEM - 5:00 PM ET
 **[Kasparas Jakucionis](https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557)** _G_ 10:39 AM ET
 #### Assigned to G League
@@ -144,9 +144,9 @@ _Implied_**107.5** _Spread_**+1.5**
 | SF  | Dillon Brooks  | $5,400  | 25.6  |  
 | SG  | Devin Booker  | $8,400  | 38.7  |  
 **DEN @ UTA**
-O/U 235.59:30 PM ET
+O/U 236.59:30 PM ET
 NuggetsExpectedAway
-_Implied_**121.0** _Spread_**-6.5**  
+_Implied_**121.5** _Spread_**-6.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Nikola Jokic  | $11,600  | 57.0  |  
@@ -155,7 +155,7 @@ _Implied_**121.0** _Spread_**-6.5**
 | SF  | Cameron Johnson  | $5,100  | 22.1  |  
 | SG  | Christian Braun  | $5,600  | 26.2  |  
 JazzExpectedHome
-_Implied_**114.5** _Spread_**+6.5**  
+_Implied_**115.0** _Spread_**+6.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jusuf NurkicQ  | $6,200  | 28.1  |  
