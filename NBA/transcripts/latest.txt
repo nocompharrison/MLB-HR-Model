@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-12 | updated 2026-12-12 16:06 ET
+# NBA transcripts | 2026-12-12 | updated 2026-12-12 16:34 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 13 files in NBA/transcripts/2026-12-12:
 NBA/transcripts/2026-12-12/9m4xXe6Zt_c_PickDawgz_NBA_Alternate_Line_Prediction_12_12_26_The_Extendo_Clip.txt
@@ -16,13 +16,13 @@ NBA/transcripts/2026-12-12/qsCRUpdSmgY_PickDawgz_NBA_Picks_Saturday_12_12_26_Jay
 NBA/transcripts/2026-12-12/yirdb-uxAsQ_PickDawgz_NEW_YORK_KNICKS_VS_MIAMI_HEAT_FREE_NBA_PICK_PREDICTION_The_Yang_Angle.txt
 
 # this run:
-NEW     NBA/transcripts/2026-12-12/mz8VNWlC3rg_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Saturday_12_12_Buckets_Podcas.txt  (6,054 words)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-12/aMQ7qw2NP20_ShipItNation_NBA_DFS_Picks_Today_Saturday_12_12_NBA_DFS_Process_DraftKings_FanDuel.txt  (1,799 words)
+NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
@@ -31,8 +31,8 @@ NONE    channel LockedOnNBA: nothing new in the date window (or everything alrea
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-12/SOrb0DC93Hk_JayMoney_The_Only_Hawks_vs_Blazers_Betting_Guide_You_Need.txt  (5,582 words)
-NEW     NBA/transcripts/2026-12-12/RDb1wwBp208_LandYourBets_My_3_Best_NBA_Player_Prop_Bets_For_Saturday_Plus_8_Strong_Leans_Free_N.txt  (5,795 words)
+NONE    channel JayMoney: nothing new in the date window (or everything already saved)
+NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
