@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-12 16:34 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-12 18:04 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -9,14 +9,14 @@ Markdown Content:
 
 Skip to main content Skip to navigation
 
-[](https://www.espn.com/nba/game/_/gameId/401910090/bucks-grizzlies)
+[](https://www.espn.com/nba/game/_/gameId/401910090)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910090/bucks-grizzlies)[Tickets](https://www.vividseats.com/memphis-grizzlies-tickets-fedexforum-12-12-2026/production/7431774?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910090)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910090)
 
-*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mil.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIL  5-20  
-*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  16-9  
+*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mil.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIL  10  
+*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  21  
 
-5:00 PM
+3:56 - 1st
 
 NBA TV
 
@@ -27,7 +27,7 @@ NBA TV
 *   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cha.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHA  5-17  
 *   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/wsh.png&w=32&h=32&scale=crop&cquality=40&location=origin)WSH  9-15  
 
-7:00 PM
+4:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910092/magic-76ers)
 
@@ -36,7 +36,7 @@ NBA TV
 *   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/orl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ORL  11-11  
 *   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phi.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHI  18-7  
 
-7:30 PM
+4:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910093/warriors-cavaliers)
 
@@ -45,7 +45,7 @@ NBA TV
 *   ![Image 8](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/gs.png&w=32&h=32&scale=crop&cquality=40&location=origin)GS  13-10  
 *   ![Image 9](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cle.png&w=32&h=32&scale=crop&cquality=40&location=origin)CLE  10-14  
 
-8:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910094/knicks-heat)
 
@@ -54,7 +54,7 @@ NBA TV
 *   ![Image 10](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ny.png&w=32&h=32&scale=crop&cquality=40&location=origin)NY  13-11  
 *   ![Image 11](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mia.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIA  15-8  
 
-8:30 PM
+5:30 PM
 
 ABC
 
@@ -65,7 +65,7 @@ ABC
 *   ![Image 12](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/min.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIN  18-7  
 *   ![Image 13](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  10-13  
 
-9:00 PM
+6:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910096/nuggets-jazz)
 
@@ -74,7 +74,7 @@ ABC
 *   ![Image 14](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/den.png&w=32&h=32&scale=crop&cquality=40&location=origin)DEN  12-10  
 *   ![Image 15](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/utah.png&w=32&h=32&scale=crop&cquality=40&location=origin)UTAH  7-18  
 
-9:30 PM
+6:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910097/hawks-trail-blazers)
 
@@ -83,7 +83,7 @@ ABC
 *   ![Image 16](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/atl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ATL  14-9  
 *   ![Image 17](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/por.png&w=32&h=32&scale=crop&cquality=40&location=origin)POR  15-9  
 
-10:00 PM
+7:00 PM
 
 [Full Scoreboard »](https://www.espn.com/nba/scoreboard)
 
@@ -148,6 +148,8 @@ ABC
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Leonard Miller](https://www.espn.com/nba/player/_/id/5044385/leonard-miller) | F | Dec 13 | Day-To-Day | Dec 12: Miller is questionable for Sunday's game against the Rockets due to illness. |
+| [Norman Powell](https://www.espn.com/nba/player/_/id/2595516/norman-powell) | G | Dec 14 | Out | Dec 12: Powell (hamstring management) is out for Sunday's game against the Rockets. |
 | [Caleb Wilson](https://www.espn.com/nba/player/_/id/5095151/caleb-wilson) | F | Dec 21 | Out | Dec 10: Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports. |
 
 ![Image 25: Cleveland Cavaliers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cle.png&h=40&w=40)Cleveland Cavaliers
@@ -355,55 +357,59 @@ Data Provided by Rotowire
 
 Sponsored Headlines
 
-[](https://giftst.trending-gadgets.org/)[Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026 Trending Gadgets | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://giftst.trending-gadgets.org/ "Best Christmas Gift: Here Are 23+ Of The Coolest Gifts For 2026")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials Oregon Officials Are Banning From Kitchens Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials Oregon Officials Are Banning From Kitchens")
 
 Undo
 
-[](https://netiverysharble.com/dd366be1-7d7e-4ea3-893d-29f35e3047f0)[Sleep Apnea? What Nobody Tells You Before Starting CPAP The Rest Report | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://netiverysharble.com/dd366be1-7d7e-4ea3-893d-29f35e3047f0 "Sleep Apnea? What Nobody Tells You Before Starting CPAP")
+[](https://tracking.maggie-jewelry.com/cf/r/6afd86547343366960d66c54)[The Dalles: Unsold Flat Caps Are Almost Given Away [Closing Sale]Ashford & Sons | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://tracking.maggie-jewelry.com/cf/r/6afd86547343366960d66c54 "The Dalles: Unsold Flat Caps Are Almost Given Away [Closing Sale]")
 
 Undo
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
 
 Undo
 
-[](https://wishes.wishlistwire.com/)[23 Must-Have Gadgets That Are Selling Out This Month (Perfect Gifts)Wishlist Wire | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://wishes.wishlistwire.com/ "23 Must-Have Gadgets That Are Selling Out This Month (Perfect Gifts)")
+[](https://www.espn.com/nba/injuries)[Custom portfolios just launched. Here's what makes it different Meet Custom portfolios. You choose your investments from thousands of stocks and ETFs, and then let Betterment's automation handle the rebalancing, dividend reinvesting, and tax strategies for you.Betterment | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.espn.com/nba/injuries "Custom portfolios just launched. Here's what makes it different")
 
 Undo
 
-[](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153)[North Charleston: Unsold Rings Are Almost Given Away [Closing Sale]Maggie Jewelry | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "North Charleston: Unsold Rings Are Almost Given Away [Closing Sale]")
+[](https://www.espn.com/nba/injuries)[Invest with all the control and none of the busywork Meet Custom portfolios. You choose your investments from thousands of stocks and ETFs, and then let Betterment's automation handle the rebalancing, dividend reinvesting, and tax strategies for you.Betterment | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.espn.com/nba/injuries "Invest with all the control and none of the busywork")
 
 Undo
 
-[](https://pacrata.com/products/mens-simple-patchwork-lapel-button-long-sleeve-sweatshirt)[The Cozy Polo Sweatshirt Men Can't Stop Wearing Pacrata | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Shop Now](https://pacrata.com/products/mens-simple-patchwork-lapel-button-long-sleeve-sweatshirt "The Cozy Polo Sweatshirt Men Can't Stop Wearing")
+[](https://www.espn.com/nba/injuries)[One Resort, Endless Possibilities Uncover a Legendary Destination Atlantis Paradise Island | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Book Now](https://www.espn.com/nba/injuries "One Resort, Endless Possibilities")
 
 Undo
 
-[](https://www.goodrx.com/video-collection/multiple-sclerosis-resource-center/key-signs-your-ms-treatment-is-working)[Key Signs Your MS Treatment Is Working GoodRx | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Watch Now](https://www.goodrx.com/video-collection/multiple-sclerosis-resource-center/key-signs-your-ms-treatment-is-working "Key Signs Your MS Treatment Is Working")
+[](https://netiverysharble.com/dd366be1-7d7e-4ea3-893d-29f35e3047f0)[Sleep Apnea? What Nobody Tells You Before Starting CPAP Rebecca had spent 24 years fitting CPAP masks. One night, her husband recorded her sleeping. What she saw made her run a study on herself.The Rest Report | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Read More](https://netiverysharble.com/dd366be1-7d7e-4ea3-893d-29f35e3047f0 "Sleep Apnea? What Nobody Tells You Before Starting CPAP")
 
 Undo
 
-[](https://www.goodrx.com/video-collection/multiple-sclerosis-resource-center/living-well-with-multiple-sclerosis-5-healthy-lifestyle-tweaks)[Living Well With Multiple Sclerosis: 5 Tips GoodRx | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Watch Now](https://www.goodrx.com/video-collection/multiple-sclerosis-resource-center/living-well-with-multiple-sclerosis-5-healthy-lifestyle-tweaks "Living Well With Multiple Sclerosis: 5 Tips")
+[](https://www.highspeedinternet.com/view-plans-and-deals-spectrum)[Get $1,000 Off iPhone 18 Pro Find amazing deals with Spectrum Internet and save!Highspeedinternet.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Save Now](https://www.highspeedinternet.com/view-plans-and-deals-spectrum "Get $1,000 Off iPhone 18 Pro")
 
 Undo
 
-[](https://torchband.com/torchbandheadlight)[A headlamp designed to illuminate more than a flashlight Torchband | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://torchband.com/torchbandheadlight "A headlamp designed to illuminate more than a flashlight")
+[](https://tracking.maggie-jewelry.com/cf/r/6afd86547343366960d66c54)[Handcrafted Flat Caps in The Dalles Are Basically Given Away For Free (See Why)Ashford & Sons | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://tracking.maggie-jewelry.com/cf/r/6afd86547343366960d66c54 "Handcrafted Flat Caps in The Dalles Are Basically Given Away For Free (See Why)")
 
 Undo
 
 ### NBA News
 
-[![Image 49: Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody](https://a.espncdn.com/combiner/i?img=/photo/2026/1130/r1753402_600x400_3-2.jpg&w=220) ## Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody Draymond Green will miss a second consecutive game when the Warriors open a five-game road trip against the Cavaliers. Golden State says the forward has a right shoulder impingement. * 1h * Anthony Slater](https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game)
+[![Image 49: Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody](https://a.espncdn.com/combiner/i?img=/photo/2026/1130/r1753402_600x400_3-2.jpg&w=220) ## Warriors' Draymond Green to miss 2nd straight game; no setbacks for Moses Moody Draymond Green will miss a second consecutive game when the Warriors open a five-game road trip against the Cavaliers. Golden State says the forward has a right shoulder impingement. * 2h * Anthony Slater](https://www.espn.com/nba/story/_/id/50762210/warriors-draymond-green-ruled-second-straight-game)
 
-[![Image 50: Mavs' Kyrie Irving has thumb fracture but won't need surgery](https://a.espncdn.com/combiner/i?img=/photo/2026/1022/r1734397_2_1296x729_16-9.jpg&w=220) ## Mavs' Kyrie Irving has thumb fracture but won't need surgery Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced. * 2h](https://www.espn.com/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery)
+[![Image 50: Mavs' Kyrie Irving has thumb fracture but won't need surgery](https://a.espncdn.com/combiner/i?img=/photo/2026/1022/r1734397_2_1296x729_16-9.jpg&w=220) ## Mavs' Kyrie Irving has thumb fracture but won't need surgery Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced. * 3h](https://www.espn.com/nba/story/_/id/50761975/mavs-kyrie-irving-thumb-fracture-need-surgery)
 
-[![Image 51: Fantasy basketball adds and NBA bets: Wendell Carter Jr., Dillon Brooks stand out](https://a.espncdn.com/combiner/i?img=/photo/2026/1212/r1759059_1296x729_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: Wendell Carter Jr., Dillon Brooks stand out Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 3h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50761239/fantasy-basketball-tips-nba-betting-picks-today)
+[![Image 51: Fantasy basketball adds and NBA bets: Wendell Carter Jr., Dillon Brooks stand out](https://a.espncdn.com/combiner/i?img=/photo/2026/1212/r1759059_1296x729_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: Wendell Carter Jr., Dillon Brooks stand out Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 4h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50761239/fantasy-basketball-tips-nba-betting-picks-today)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)
+[](https://www.highspeedinternet.com/view-plans-and-deals-spectrum)[Get Up to $2,500 to Switch Today!Find amazing deals with Spectrum Internet and save!Highspeedinternet.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Save Now](https://www.highspeedinternet.com/view-plans-and-deals-spectrum "Get Up to $2,500 to Switch Today!")
+
+Undo
+
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)
 
 Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
 
@@ -429,11 +435,7 @@ Read More
 
 Undo
 
-[](https://getresparked.com/54db68e5-2217-45bd-a8d0-b1c5f5b59ea6)[Walmart Sold Out: Get The #1 DIY Gift Before Black Friday Resparked | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://getresparked.com/54db68e5-2217-45bd-a8d0-b1c5f5b59ea6 "Walmart Sold Out: Get The #1 DIY Gift Before Black Friday")
-
-Undo
-
-[](https://rhs.search.yahoo.com/rhs)[Search for mobile phone plan packages USA Yahoo Search | Mobile phone plans | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://rhs.search.yahoo.com/rhs "Search for mobile phone plan packages USA")
+[](https://ultraproteinsecrets.com/defender)[Forget The Gym. After 60, Leg Strength Comes From One Daily Move Ultra Protein Secrets | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://ultraproteinsecrets.com/defender "Forget The Gym. After 60, Leg Strength Comes From One Daily Move")
 
 Undo
 

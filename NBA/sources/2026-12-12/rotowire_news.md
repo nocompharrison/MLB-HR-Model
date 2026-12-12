@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 17:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-12 18:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,22 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Collin Murray-Boyles](https://www.rotowire.com/basketball/player/collin-murray-boyles-6585)[Battling bruised shin](https://www.rotowire.com/basketball/headlines/collin-murray-boyles-injury-battling-bruised-shin-543256)
+**F** Toronto Raptors
+Lower Leg
+December 12, 2026
+Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, [Josh Lewenberg of TSN.ca](https://x.com/JLew1050/status/2131872810444132371?a=3lHWv-lx4kmg8FxgPmA&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/tyrese-haliburton-injury-questionable-for-sunday-543255)
+**G** Indiana Pacers
+Calf
+December 12, 2026
+Haliburton is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_00PM.pdf) for Sunday's meeting with the Pistons due to tightness in his right calf.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
 [Jordan Poole](https://www.rotowire.com/basketball/player/jordan-poole-4791)[Marked questionable](https://www.rotowire.com/basketball/headlines/jordan-poole-injury-marked-questionable-543254)
 **G** Brooklyn Nets
@@ -188,20 +204,6 @@ Pritchard ended Friday's 94-84 victory over the Spurs with seven points (3-13 FG
 **F** Boston Celtics
 December 12, 2026
 Tatum ended Friday's 94-84 victory over the Spurs with 14 points (5-21 FG, 0-7 3Pt, 4-5 FT), 18 rebounds and seven assists across 41 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Baylor Scheierman](https://www.rotowire.com/basketball/player/baylor-scheierman-6280)[Double-doubles in win](https://www.rotowire.com/basketball/headlines/baylor-scheierman-news-double-doubles-in-win-543196)
-**F** Boston Celtics
-December 12, 2026
-Scheierman chipped in 14 points (5-11 FG, 4-7 3Pt), 10 rebounds, two assists, one block and one steal over 28 minutes during Friday's 94-84 win over San Antonio.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Harrison Barnes](https://www.rotowire.com/basketball/player/harrison-barnes-3305)[Scoreless again in loss](https://www.rotowire.com/basketball/headlines/harrison-barnes-news-scoreless-again-in-loss-543195)
-**F** San Antonio Spurs
-December 12, 2026
-Barnes totaled two rebounds over 14 minutes during Friday's 94-84 loss to Boston.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

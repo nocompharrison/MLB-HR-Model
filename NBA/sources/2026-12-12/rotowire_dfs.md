@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 17:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-12 18:04 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 12
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and PRA, plus odds from top sportsbooks and betting apps for Saturday's Dec. 12 NBA slate.
@@ -40,6 +40,11 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
+Questionable for Sunday
+NBA
+Indiana Pacers
   * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
 [Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)
 Ruled out for Sunday
@@ -60,11 +65,6 @@ Jacksonville Jaguars
 Suffers fractured thumb
 NBA
 Dallas Mavericks
-  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
-[Lamar Jackson](https://www.rotowire.com/football/player/lamar-jackson-12561)
-Door not closed on return this season
-NFL
-Baltimore Ravens
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -95,6 +95,11 @@ Detroit Tigers
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
+Questionable for Sunday
+NBA
+Indiana Pacers
   * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
 [Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)
 Ruled out for Sunday
@@ -105,21 +110,16 @@ Detroit Pistons
 Suffers fractured thumb
 NBA
 Dallas Mavericks
+  * ![Brooklyn Nets](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)
+Questionable for Sunday
+NBA
+Brooklyn Nets
   * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
 [Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)
 Iffy for Sunday
 NBA
 Boston Celtics
-  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)
-Questionable for Sunday
-NBA
-Boston Celtics
-  * ![Chicago Bulls](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)
-Won't play Sunday
-NBA
-Chicago Bulls
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
@@ -138,19 +138,24 @@ Jacksonville Jaguars
 Door not closed on return this season
 NFL
 Baltimore Ravens
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Jakobi Meyers](https://www.rotowire.com/football/player/jakobi-meyers-13517)
-Ready for Week 14
+  * ![Miami Dolphins](https://assets.rotowire.com/images/teamlogo/football/MIA.svg?v=12)
+[Malik Willis](https://www.rotowire.com/football/player/malik-willis-15872)
+Not activated from IR
 NFL
-Jacksonville Jaguars
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Deebo Samuel](https://www.rotowire.com/football/player/deebo-samuel-13429)
-Likely to return Sunday
+Miami Dolphins
+  * ![New York Giants](https://assets.rotowire.com/images/teamlogo/football/NYG.svg?v=12)
+[Tyrone Tracy](https://www.rotowire.com/football/player/tyrone-tracy-17967)
+Activated from injured reserve
 NFL
-San Francisco 49ers
+New York Giants
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
+  * ![New Jersey Devils](https://assets.rotowire.com/images/teamlogo/hockey/100NJD.png?v=5)
+[Jack Hughes](https://www.rotowire.com/hockey/player/jack-hughes-5963)
+Two-point effort in Saturday's win
+NHL
+New Jersey Devils
   * ![Minnesota Wild](https://assets.rotowire.com/images/teamlogo/hockey/100MIN.png?v=5)
 [Kirill Kaprizov](https://www.rotowire.com/hockey/player/kirill-kaprizov-5278)
 Will miss next 7-14 days
@@ -161,21 +166,16 @@ Minnesota Wild
 Ahead of schedule
 NHL
 Colorado Avalanche
-  * ![Vancouver Canucks](https://assets.rotowire.com/images/teamlogo/hockey/100VAN.png?v=5)
-[Elias Pettersson](https://www.rotowire.com/hockey/player/elias-pettersson-5418)
-Removed from IR
+  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
+[Charlie McAvoy](https://www.rotowire.com/hockey/player/charlie-mcavoy-5143)
+Finally finds back of net Saturday
 NHL
-Vancouver Canucks
-  * ![Nashville Predators](https://assets.rotowire.com/images/teamlogo/hockey/100NSH.png?v=5)
-[Juuse Saros](https://www.rotowire.com/hockey/player/juuse-saros-4729)
-Set to face Kraken
+Boston Bruins
+  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
+[Morgan Geekie](https://www.rotowire.com/hockey/player/morgan-geekie-5478)
+Two points in Saturday's loss
 NHL
-Nashville Predators
-  * ![Winnipeg Jets](https://assets.rotowire.com/images/teamlogo/hockey/100WPG.png?v=5)
-[Nico Daws](https://www.rotowire.com/hockey/player/nico-daws-6259)
-In goal Saturday
-NHL
-Winnipeg Jets
+Boston Bruins
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 17:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-12 18:04 ET -->
 
 # NBA DFS Picks Today
 December 12, 2026
@@ -63,18 +63,18 @@ DraftKings FanDuel
 Main Slate - 6 games - 7:00 PM Dec 13 - Main Slate - 4 games - 5:00 PM (lineups pending) Dec 13 - Main Slate - 2 games - 3:00 PM (lineups pending) Main Slate - 2 games - 9:30 PM Dec 13 - Main Slate - 2 games - 7:00 PM (lineups pending) Main Slate - 2 games - 7:30 PM Main Slate - 2 games - 8:30 PM Showdown - ATL @ POR - 11:00 PM Dec 13 - Showdown - NOP @ SAC - 10:00 PM (lineups pending) Showdown - ATL @ POR - 10:00 PM Dec 13 - Showdown - BOS @ BKN - 3:00 PM (lineups pending) Showdown - CHA @ WSH - 7:00 PM Dec 13 - Showdown - DET @ IND - 5:00 PM (lineups pending) Dec 13 - Showdown - HOU @ CHI - 6:00 PM (lineups pending) Showdown - MIL @ MEM - 5:00 PM Dec 13 - Showdown - NOP @ SAC - 9:00 PM (lineups pending) Showdown - NYK @ MIA - 8:30 PM Dec 13 - Showdown - TOR @ OKC - 3:30 PM (lineups pending) Main Slate - 6 games - 7:00 PM Dec 13 - Main Slate - 4 games - 5:00 PM (lineups pending) All games (6) CHA @ WSH - 7:00 PM ET ORL @ PHI - 7:30 PM ET GSW @ CLE - 8:00 PM ET NYK @ MIA - 8:30 PM ET MIN @ PHX - 9:00 PM ET DEN @ UTA - 9:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **CHA @ WSH**
-O/U 216.57:00 PM ET
+O/U 215.57:00 PM ET
 HornetsExpectedAway
-_Implied_**109.0** _Spread_**-1.5**  
+_Implied_**108.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $5,500  | 30.3  |  
 | PF  | Naz Reid  | $7,000  | 35.1  |  
-| PG  | Coby White  | $6,400  | 34.1  |  
+| PG  | Coby White  | $6,400  | 34.2  |  
 | SF  | Brandon Miller  | $6,800  | 33.9  |  
 | SG  | Grayson Allen  | $4,900  | 26.1  |  
 WizardsExpectedHome
-_Implied_**107.5** _Spread_**+1.5**  
+_Implied_**107.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 21.2  |  
@@ -91,7 +91,7 @@ _Implied_**105.5** _Spread_**+2.5**
 | C  | Goga Bitadze  | $4,200  | 24.4  |  
 | PF  | Wendell Carter  | $5,700  | 28.5  |  
 | PG  | Jalen Suggs  | $5,500  | 27.0  |  
-| SF  | Franz Wagner  | $9,300  | 46.5  |  
+| SF  | Franz Wagner  | $9,300  | 46.4  |  
 | SG  | Desmond Bane  | $6,400  | 32.5  |  
 76ersExpectedHome
 _Implied_**108.0** _Spread_**-2.5**  
@@ -100,12 +100,12 @@ _Implied_**108.0** _Spread_**-2.5**
 | C  | Joel Embiid  | $8,700  | 39.8  |  
 | PF  | Dominick Barlow  | $4,300  | 22.6  |  
 | PG  | Tyrese Maxey  | $8,200  | 39.4  |  
-| SF  | LeBron James  | $7,500  | 37.7  |  
+| SF  | LeBron James  | $7,500  | 37.8  |  
 | SG  | VJ Edgecombe  | $6,500  | 29.8  |  
 **GSW @ CLE**
-O/U 234.58:00 PM ET
+O/U 233.58:00 PM ET
 WarriorsExpectedAway
-_Implied_**116.0** _Spread_**+2.5**  
+_Implied_**115.5** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Charles BasseyQ  | $5,000  | 33.3  |  
@@ -114,7 +114,7 @@ _Implied_**116.0** _Spread_**+2.5**
 | SF  | Gui Santos  | $4,700  | 21.0  |  
 | SG  | Brandin Podziemski  | $6,700  | 31.3  |  
 CavaliersExpectedHome
-_Implied_**118.5** _Spread_**-2.5**  
+_Implied_**118.0** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jarrett Allen  | $6,200  | 34.1  |  
@@ -123,18 +123,18 @@ _Implied_**118.5** _Spread_**-2.5**
 | SF  | Peyton Watson  | $5,300  | 26.8  |  
 | SG  | Donovan Mitchell  | $8,600  | 44.3  |  
 **NYK @ MIA**
-O/U 221.58:30 PM ET
+O/U 222.58:30 PM ET
 KnicksExpectedAway
-_Implied_**109.5** _Spread_**+2.5**  
+_Implied_**110.0** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Karl-Anthony Towns  | $9,000  | 48.5  |  
 | PF  | OG AnunobyQ  | $6,300  | 29.1  |  
 | PG  | Jalen Brunson  | $8,500  | 41.5  |  
 | SF  | Mikal Bridges  | $5,100  | 23.6  |  
-| SG  | Josh Hart  | $6,200  | 28.9  |  
+| SG  | Josh Hart  | $6,200  | 29.0  |  
 HeatExpectedHome
-_Implied_**112.0** _Spread_**-2.5**  
+_Implied_**112.5** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Bam Adebayo  | $8,000  | 39.6  |  
@@ -148,7 +148,7 @@ TimberwolvesExpectedAway
 _Implied_**108.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Rudy Gobert  | $6,200  | 28.9  |  
+| C  | Rudy Gobert  | $6,200  | 28.8  |  
 | PF  | Jaden McDaniels  | $7,900  | 35.8  |  
 | PG  | Terrence ShannonQ  | $6,100  | 28.9  |  
 | SF  | Jonathan Kuminga  | $6,700  | 33.4  |  
@@ -159,7 +159,7 @@ _Implied_**107.0** _Spread_**+1.5**
 | --- | --- | --- | --- |  
 | C  | Khaman Maluach  | $4,000  | 23.1  |  
 | PF  | Miles Bridges  | $6,500  | 30.0  |  
-| PG  | Dejounte Murray  | $6,000  | 30.1  |  
+| PG  | Dejounte Murray  | $6,000  | 30.2  |  
 | SF  | Dillon Brooks  | $5,400  | 25.6  |  
 | SG  | Devin Booker  | $8,400  | 38.7  |  
 **DEN @ UTA**
@@ -195,14 +195,14 @@ AllGuardsForwardsCenters
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Charles BasseyQGSW - C  | @ CLE  | $5,000  | 27  | 33.3  | **6.67**  |  
 | 2  |  Goga BitadzeORL - C  | @ PHI  | $4,200  | 26  | 24.4  | **5.81**  |  
-| 3  |  Khaman MaluachPHX - C  | vs MIN  | $4,000  | 25  | 23.0  | **5.76**  |  
+| 3  |  Khaman MaluachPHX - C  | vs MIN  | $4,000  | 25  | 23.1  | **5.76**  |  
 | 4  |  Moussa DiabateCHA - C  | @ WSH  | $5,500  | 32  | 30.3  | **5.50**  |  
-| 5  |  Jarrett AllenCLE - C  | vs GSW  | $6,200  | 31  | 34.1  | **5.49**  |  
+| 5  |  Jarrett AllenCLE - C  | vs GSW  | $6,200  | 31  | 34.1  | **5.50**  |  
 | 6  |  Bones HylandMIN - PG  | @ PHX  | $5,900  | 26  | 32.2  | **5.46**  |  
 | 7  |  Anthony BlackORL - PG  | @ PHI  | $5,400  | 29  | 29.3  | **5.43**  |  
-| 8  |  Al HorfordGSW - C  | @ CLE  | $3,400  | 21  | 18.5  | **5.43**  |  
+| 8  |  Al HorfordGSW - C  | @ CLE  | $3,400  | 21  | 18.4  | **5.42**  |  
 | 9  |  Karl-Anthony TownsNYK - C  | @ MIA  | $9,000  | 33  | 48.5  | **5.39**  |  
-| 10  |  Andrew WigginsMIA - SF  | vs NYK  | $3,600  | 26  | 19.3  | **5.36**  |  
+| 10  |  Andrew WigginsMIA - SF  | vs NYK  | $3,600  | 26  | 19.3  | **5.37**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -220,27 +220,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MurrayBlackHorfordSarrWatsonConwellThomasSantos
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MurrayWatsonBlackSarrThomasSuggsHyland
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** CHA@WAS, GSW@CLE, DEN@UTA, NYK@MIA, MIN@PHX, ORL@PHI  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Dejounte MurrayPHX · PG · MIN@PHX  | $6,000  | 8.7  | 30.1  | **49.2**  |   | +8.9  | +26  | 97  |  
-| 2  |  Anthony BlackORL · PG/SG · ORL@PHI  | $5,400  | 8.7  | 29.3  | **45.9**  |   | +9.4  | +17  | 96  |  
-| 3  |  Al HorfordGSW · C · GSW@CLE  | $3,400  | 3.6  | 18.5  | **31.8**  |   | +8.1  | +15  | 93  |  
-| 4  |  Alex SarrWAS · C · CHA@WAS  | $4,600  | 3.6  | 21.2  | **37.6**  |   | +6.2  | +31  | 93  |  
-| 5  |  Peyton WatsonCLE · SF/PF · GSW@CLE  | $5,300  | 7.6  | 26.8  | **42.9**  |   | +7.0  | +16  | 92  |  
-| 6  |  Ryan ConwellMIA · PG/SG · NYK@MIA  | $3,700  | 2.5  | 19.5  | **32.3**  |   | +6.6  | +18  | 92  |  
-| 7  |  Cam ThomasUTA · PG/SG · DEN@UTA  | $3,700  | 1.5  | 17.3  | **30.3**  |   | +4.6  | +25  | 91  |  
-| 8  |  Coby WhiteCHA · PG/SG · CHA@WAS  | $6,400  | 13.0  | 34.1  | **51.0**  |   | +8.1  | +11  | 90  |  
-| 9  |  Gui SantosGSW · SF/PF · GSW@CLE  | $4,700  | 4.8  | 21.0  | **36.1**  |   | +4.1  | +19  | 89  |  
-| 10  |  Bones HylandMIN · PG/SG · MIN@PHX  | $5,900  | 14.4  | 32.2  | **50.7**  |   | +11.0  | +9  | 89  |  
-| 11  |  Grayson AllenCHA · SG · CHA@WAS  | $4,900  | 7.3  | 26.1  | **39.8**  |   | +6.5  | +8  | 83  |  
-| 12  |  Goga BitadzeORL · C · ORL@PHI  | $4,200  | 8.3  | 24.4  | **38.5**  |   | +9.7  | +3  | 80  |  
-| 13  |  Aaron GordonDEN · PF/C · DEN@UTA  | $5,300  | 6.1  | 23.4  | **37.9**  |   | +2.0  | +12  | 79  |  
-| 14  |  Jamal MurrayDEN · PG · DEN@UTA  | $8,400  | 18.2  | 41.7  | **58.7**  |   | +3.0  | +9  | 79  |  
-| 15  |  Mikal BridgesNYK · SF · NYK@MIA  | $5,100  | 8.4  | 23.6  | **39.1**  |   | +4.5  | +7  | 78  |  
+| 1  |  Dejounte MurrayPHX · PG · MIN@PHX  | $6,000  | 8.7  | 30.2  | **49.2**  |   | +8.9  | +25  | 97  |  
+| 2  |  Peyton WatsonCLE · SF/PF · GSW@CLE  | $5,300  | 5.4  | 26.8  | **42.9**  |   | +7.0  | +23  | 94  |  
+| 3  |  Anthony BlackORL · PG/SG · ORL@PHI  | $5,400  | 8.7  | 29.3  | **45.9**  |   | +9.4  | +16  | 94  |  
+| 4  |  Alex SarrWAS · C · CHA@WAS  | $4,600  | 3.6  | 21.2  | **37.6**  |   | +6.1  | +29  | 94  |  
+| 5  |  Grayson AllenCHA · SG · CHA@WAS  | $4,900  | 5.8  | 26.1  | **39.8**  |   | +6.4  | +12  | 89  |  
+| 6  |  Cam ThomasUTA · PG/SG · DEN@UTA  | $3,700  | 1.5  | 17.3  | **30.3**  |   | +4.5  | +23  | 89  |  
+| 7  |  Jalen SuggsORL · PG · ORL@PHI  | $5,500  | 5.7  | 27.0  | **41.9**  |   | +4.8  | +18  | 88  |  
+| 8  |  Bones HylandMIN · PG/SG · MIN@PHX  | $5,900  | 14.4  | 32.2  | **50.7**  |   | +11.0  | +7  | 88  |  
+| 9  |  Kyle FilipowskiUTA · PF/C · DEN@UTA  | $3,300  | 0.3  | 14.8  | **26.8**  |   | +3.6  | +27  | 87  |  
+| 10  |  Gui SantosGSW · SF/PF · GSW@CLE  | $4,700  | 3.9  | 21.0  | **36.1**  |   | +4.0  | +22  | 86  |  
+| 11  |  Coby WhiteCHA · PG/SG · CHA@WAS  | $6,400  | 14.0  | 34.2  | **51.0**  |   | +8.2  | +6  | 85  |  
+| 12  |  Kevin PorterORL · PG/SG · ORL@PHI  | $3,300  | 1.1  | 16.4  | **27.3**  |   | +4.0  | +14  | 84  |  
+| 13  |  Jordan GoodwinPHX · SG/SF · MIN@PHX  | $4,300  | 5.3  | 22.4  | **35.6**  |   | +6.0  | +8  | 83  |  
+| 14  |  Trey LylesMIN · PF/C · MIN@PHX  | $4,300  | 1.6  | 17.9  | **31.6**  |   | +2.0  | +26  | 82  |  
+| 15  |  Joel EmbiidPHI · C · ORL@PHI  | $8,700  | 21.0  | 39.8  | **61.2**  |   | +3.9  | +8  | 80  |  
 Show all 104 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 6 games slate · 2026-12-12.
 ## **NBA Injury Report**
