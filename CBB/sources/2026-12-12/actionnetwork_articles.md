@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-12 10:07 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-12 11:13 ET -->
 
 
 ---
@@ -200,35 +200,35 @@ Santa Clara vs. Murray State
 NCAAB
 [College Basketball Player Props: 3 Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 Alex Hinton
-24 mins ago
-[![Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+1 hour ago
+[![Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+[Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 Ryan Minion
-5 hours ago
+6 hours ago
 [![UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/indiana_hoosiers_121126.jpg)](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-5 hours ago
-[![Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+[Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 Sean Paul
-5 hours ago
-[![UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+[UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-4 hours ago
+6 hours ago
 [![Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/AndrejStojakovic-12112026.jpg)](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 Greg Waddell
-4 hours ago
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1655c971-2da2-4ecb-90ed-967000c04444&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=450c23d0-1ac7-418b-b6f4-e9d1a9cb8538&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-6-ncaab-picks-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1655c971-2da2-4ecb-90ed-967000c04444&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=450c23d0-1ac7-418b-b6f4-e9d1a9cb8538&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-6-ncaab-picks-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=a1a55055-4654-44cb-92ba-eac5c80400b4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=450c23d0-1ac7-418b-b6f4-e9d1a9cb8538&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-6-ncaab-picks-saturday-december-12&tw_engaged_ms=7440&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=a1a55055-4654-44cb-92ba-eac5c80400b4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=450c23d0-1ac7-418b-b6f4-e9d1a9cb8538&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-6-ncaab-picks-saturday-december-12&tw_engaged_ms=7440&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4d3a83d8-6287-4d9f-80ee-85a27741fa6f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4acb3342-445c-4f6b-812b-37ab99a3eefa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-6-ncaab-picks-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4d3a83d8-6287-4d9f-80ee-85a27741fa6f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4acb3342-445c-4f6b-812b-37ab99a3eefa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-6-ncaab-picks-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d79f63da-5c57-4240-8802-ceb24889ff1a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4acb3342-445c-4f6b-812b-37ab99a3eefa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-6-ncaab-picks-saturday-december-12&tw_engaged_ms=7542&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d79f63da-5c57-4240-8802-ceb24889ff1a&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4acb3342-445c-4f6b-812b-37ab99a3eefa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-6-ncaab-picks-saturday-december-12&tw_engaged_ms=7542&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -318,35 +318,35 @@ College Basketball Player Props – Saturday, December 12
 NCAAB
 [College Basketball Best Bets: 6 NCAAB Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-6-ncaab-picks-saturday-december-12)
 Action Network Staff
-10 hours ago
-[![Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+11 hours ago
+[![Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+[Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 Ryan Minion
-5 hours ago
+6 hours ago
 [![UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/indiana_hoosiers_121126.jpg)](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-5 hours ago
-[![Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+[Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 Sean Paul
-5 hours ago
-[![UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+[UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-4 hours ago
+6 hours ago
 [![Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/AndrejStojakovic-12112026.jpg)](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 Greg Waddell
-4 hours ago
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2f01ae75-7621-43cc-b878-ec100c7880a7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=76cd686e-fd0b-4e60-9392-19426ab9dc6a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-player-props-3-picks-saturday-december-12&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2f01ae75-7621-43cc-b878-ec100c7880a7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=76cd686e-fd0b-4e60-9392-19426ab9dc6a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-player-props-3-picks-saturday-december-12&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bbbb78c8-d860-483e-be79-3ea502df59da&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=76cd686e-fd0b-4e60-9392-19426ab9dc6a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-player-props-3-picks-saturday-december-12&tw_engaged_ms=7249&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bbbb78c8-d860-483e-be79-3ea502df59da&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=76cd686e-fd0b-4e60-9392-19426ab9dc6a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-player-props-3-picks-saturday-december-12&tw_engaged_ms=7249&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fb4c2e85-30a6-49dc-8aec-dcce89fa40b0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=57e98f32-9d01-48cb-82b8-e64034566fe1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-player-props-3-picks-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fb4c2e85-30a6-49dc-8aec-dcce89fa40b0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=57e98f32-9d01-48cb-82b8-e64034566fe1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-player-props-3-picks-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=58eb7990-097d-4078-a582-5ec6065e62f0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=57e98f32-9d01-48cb-82b8-e64034566fe1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-player-props-3-picks-saturday-december-12&tw_engaged_ms=7094&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=58eb7990-097d-4078-a582-5ec6065e62f0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=57e98f32-9d01-48cb-82b8-e64034566fe1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-player-props-3-picks-saturday-december-12&tw_engaged_ms=7094&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -355,40 +355,40 @@ Greg Waddell
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12
+# Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12
 ![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
 [Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
 Contributing Writer 
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 12, 2026, 05:06 AM EST
+Dec 12, 2026, 10:52 AM EST
 Updated:
-Dec 12, 2026, 05:06 AM EST
+Dec 12, 2026, 10:52 AM EST
 Credit:
 Pictured: Florida Gators guard Boogie Fland. (Credit: Candice Ward-Imagn Images)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Georgia Tech Yellow Jackets take on the Florida Gators in Orlando, FL. Tip-off is set for 12 p.m. ET on ESPNU.
-Florida is favored by 23.5 points on the spread with a moneyline of -5700. The total is set at 156 points.
+Florida is favored by 23.5 points on the spread with a moneyline of -4600. The total is set at 156.5 points.
 Here’s my **Georgia Tech vs. Florida prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 12, 2026.
 * * *
 ## Georgia Tech vs Florida Prediction
 **Picks:[Florida -23.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3321035338&context=playbook-slack-quickslip&sport=basketball) | Florida 1H ATS**
 My**Georgia Tech vs Florida best bets** are on the Gators to cover the first-half and full-game spreads. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Georgia Tech vs Florida Odds
-[![Georgia Tech Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gt.png)](https://www.actionnetwork.com/ncaab/odds/georgia-tech-yellow-jackets)
+## Georgia Tech vs Florida Odds, Spread, Total
+[![G Tech Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gt.png)](https://www.actionnetwork.com/ncaab/odds/georgia-tech-yellow-jackets)
 Saturday, Dec 12
 12 p.m. ET
 ESPNU
 [![Florida Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fla.png)](https://www.actionnetwork.com/ncaab/odds/florida-gators)  
-| Georgia Tech Odds |  
+| G Tech Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +23.5 -110  |  156.5 -112o / -108u  | +2300  |  
+|  +23.5 -110  |  156.5 -110o / -110u  | +2000  |  
 | Florida Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -23.5 -110  |  156.5 -112o / -108u  | -5700  |  
+|  -23.5 -110  |  156.5 -110o / -110u  | -4600  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
   * **Georgia Tech vs Florida spread:** Georgia Tech +23.5 (-110), Florida -23.5 (-110)
@@ -397,7 +397,7 @@ Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/review
 
 
 * * *
-## Georgia Tech vs Florida College Basketball Preview
+## Georgia Tech vs Florida Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gt.png)
 ### Georgia Tech Basketball
 [Georgia Tech](https://www.actionnetwork.com/ncaab/odds/georgia-tech-yellow-jackets) underwent a complete program overhaul in the offseason, firing head coach Damon Stoudamire after an 11-20 (2-16 ACC) last-place finish and hiring former [Troy](https://www.actionnetwork.com/ncaab/odds/troy-trojans) head coach Scott Cross to rebuild a roster with zero returning starters.
@@ -437,7 +437,7 @@ Dec 19th
 /
 7:30 PM on TNT/truTV/HBO Max
 •
-11.0k bets
+11.1k bets
 MIA -5.5
 -130 (1.3u)
 ![Caesars](https://assets.actionnetwork.com/463646_Caesars.png)
@@ -460,7 +460,7 @@ Florida has been far better scoring on the perimeter this season, shooting 40.3%
 While the Gators have taken a slight step back offensively compared to last season, their defensive improvements stand out, with Florida’s opponents scoring just 67.4 points per game.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gt.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fla.png)
-## Georgia Tech vs. Florida Pick, Betting Analysis
+## Georgia Tech vs. Florida Expert College Basketball Picks, Best Bets
 Georgia Tech will have a very uphill battle in front of it in Saturday’s Hall of Fame Series versus a Gator squad boasting a ton of experience and physicality at both ends of the floor.
 The Yellow Jackets rely heavily on high-volume free-throw generation and transition pace to score, but Florida’s disciplined half-court defense limits opponent efficiency and closes possessions on the defensive glass.
 Georgia Tech relies heavily on Garland to initiate its offense, but I expect the Gators’ impressive perimeter length to disrupt the Yellow Jackets’ ball-screen timing, thus forcing them into late-clock isolation shots.
@@ -479,7 +479,7 @@ Tipoff Time:
 TV/Streaming:
 ESPNU
 G Tech vs Florida is scheduled for 12:00 PM EST live from Kia Center on Saturday. The game will be broadcast on ESPNU.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)[](https://twitter.com/intent/tweet?text=Georgia%20Tech%20vs%20Florida%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Saturday%2C%20Dec.%2012&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)[](https://twitter.com/intent/tweet?text=Georgia%20Tech%20vs%20Florida%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Saturday%2C%20Dec.%2012&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
 About the Author
 Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
@@ -489,15 +489,15 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Georgia Tech vs Florida Prediction
 Right Arrow
-Georgia Tech vs Florida Odds
+Georgia Tech vs Florida Odds, Spread, Total
 Right Arrow
-Georgia Tech vs Florida College Basketball Preview
+Georgia Tech vs Florida Betting Preview
 Right Arrow
 Georgia Tech Basketball
 Right Arrow
 Florida Basketball
 Right Arrow
-Georgia Tech vs. Florida Pick, Betting Analysis
+Georgia Tech vs. Florida Expert College Basketball Picks, Best Bets
 Right Arrow
 How To Watch G Tech vs Florida
 ### Top Stories
@@ -505,35 +505,35 @@ How To Watch G Tech vs Florida
 NCAAB
 [College Basketball Best Bets: 6 NCAAB Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-6-ncaab-picks-saturday-december-12)
 Action Network Staff
-10 hours ago
+11 hours ago
 [![College Basketball Player Props: 3 Picks for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/NCAAB-Player-Props-12.12.26.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 NCAAB
 [College Basketball Player Props: 3 Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 Alex Hinton
-24 mins ago
+1 hour ago
 [![UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/indiana_hoosiers_121126.jpg)](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-5 hours ago
-[![Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+[Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 Sean Paul
-5 hours ago
-[![UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+[UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-4 hours ago
+6 hours ago
 [![Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/AndrejStojakovic-12112026.jpg)](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 Greg Waddell
-4 hours ago
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0f26b425-fdd8-454e-ac8a-75120bfa468f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=fdd9ee24-fdd8-4c78-8a6f-09ff4dccd603&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0f26b425-fdd8-454e-ac8a-75120bfa468f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=fdd9ee24-fdd8-4c78-8a6f-09ff4dccd603&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d564597b-7253-4024-84eb-5798e088e29d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=fdd9ee24-fdd8-4c78-8a6f-09ff4dccd603&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7305&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d564597b-7253-4024-84eb-5798e088e29d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=fdd9ee24-fdd8-4c78-8a6f-09ff4dccd603&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7305&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0c727330-e2e5-4dc2-ae03-f76d9ad270c6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0be04238-4d66-48ed-b802-763f9c4c9a06&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0c727330-e2e5-4dc2-ae03-f76d9ad270c6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0be04238-4d66-48ed-b802-763f9c4c9a06&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8db3ab42-71fe-48ea-9d1d-5b2a8cf759da&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0be04238-4d66-48ed-b802-763f9c4c9a06&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7532&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8db3ab42-71fe-48ea-9d1d-5b2a8cf759da&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0be04238-4d66-48ed-b802-763f9c4c9a06&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgeorgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7532&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -648,35 +648,35 @@ How To Watch UCF vs Indiana
 NCAAB
 [College Basketball Best Bets: 6 NCAAB Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-6-ncaab-picks-saturday-december-12)
 Action Network Staff
-10 hours ago
+11 hours ago
 [![College Basketball Player Props: 3 Picks for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/NCAAB-Player-Props-12.12.26.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 NCAAB
 [College Basketball Player Props: 3 Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 Alex Hinton
-24 mins ago
-[![Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+1 hour ago
+[![Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+[Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 Ryan Minion
-5 hours ago
-[![Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+[Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 Sean Paul
-5 hours ago
-[![UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+[UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-4 hours ago
+6 hours ago
 [![Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/AndrejStojakovic-12112026.jpg)](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 Greg Waddell
-4 hours ago
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=712b93d7-a52f-4852-a7b5-fcf59e9de7ce&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e0005554-3636-4eee-b689-e43911be6c99&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=712b93d7-a52f-4852-a7b5-fcf59e9de7ce&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e0005554-3636-4eee-b689-e43911be6c99&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1b8e8999-79fe-4a15-9d7a-092fec6dc3aa&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e0005554-3636-4eee-b689-e43911be6c99&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7232&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1b8e8999-79fe-4a15-9d7a-092fec6dc3aa&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e0005554-3636-4eee-b689-e43911be6c99&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7232&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=3d68ff00-9e8b-4404-be6d-b14d304089c1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dee732f0-14b1-4087-93ae-328a3154021a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=3d68ff00-9e8b-4404-be6d-b14d304089c1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dee732f0-14b1-4087-93ae-328a3154021a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f9e232fe-7d6c-4bc0-a1d4-251ad9935b42&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dee732f0-14b1-4087-93ae-328a3154021a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7459&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f9e232fe-7d6c-4bc0-a1d4-251ad9935b42&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dee732f0-14b1-4087-93ae-328a3154021a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7459&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -685,25 +685,25 @@ Greg Waddell
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12
+# Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 12, 2026, 05:11 AM EST
+Dec 12, 2026, 10:30 AM EST
 Updated:
-Dec 12, 2026, 05:11 AM EST
+Dec 12, 2026, 10:30 AM EST
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [Wisconsin](https://www.actionnetwork.com/ncaab/odds/wisconsin-badgers) Badgers take on the [Villanova](https://www.actionnetwork.com/ncaab/odds/villanova-wildcats) Wildcats in Philadelphia, PA. Tip-off is set for 12 p.m. ET on FOX.
-Villanova is favored by 3.5 points on the spread with a moneyline of -168. The total is set at 144.5 points.
+Villanova is favored by 4.5 points on the spread with a moneyline of -198. The total is set at 144.5 points.
 Here’s my **Wisconsin vs. Villanova prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 12, 2026.
 * * *
 ## Wisconsin vs Villanova Prediction
 **Pick:[Villanova -3.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3321306941&context=playbook-slack-quickslip&sport=basketball) (Play to -4)**
 My**Wisconsin vs Villanova best bet** is on the Wildcats to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Wisconsin vs Villanova Odds
+## Wisconsin vs Villanova Odds, Spread, Total
 [![Wisconsin Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wis.png)](https://www.actionnetwork.com/ncaab/odds/wisconsin-badgers)
 Saturday, Dec 12
 12 p.m. ET
@@ -712,20 +712,20 @@ FOX
 | Wisconsin Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +3.5 -112  |  144.5 -110o / -110u  | +139  |  
+|  +4.5 -111  |  144.5 -108o / -112u  | +163  |  
 | Villanova Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -3.5 -108  |  144.5 -110o / -110u  | -168  |  
+|  -4.5 -108  |  144.5 -108o / -112u  | -198  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Wisconsin vs Villanova spread:** Wisconsin +3.5 (-112), Villanova -3.5 (-108)
-  * **Wisconsin vs Villanova over/under:** 144.5 (-110o / -110u)
-  * **Wisconsin vs Villanova moneyline:** Wisconsin +139, Villanova -168
+  * **Wisconsin vs Villanova spread:** Wisconsin +4.5 (-111), Villanova -4.5 (-108)
+  * **Wisconsin vs Villanova over/under:** 144.5 (-108o / -112u)
+  * **Wisconsin vs Villanova moneyline:** Wisconsin +163, Villanova -198
 
 
 * * *
-## Wisconsin vs Villanova College Basketball Preview
+## Wisconsin vs Villanova Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wis.png)
 ### Wisconsin Basketball
 Wisconsin is off to a very tough start this season. The Badgers are fresh off a tough home loss to [Purdue](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers), marking their fourth defeat of the season, with just one of their six wins coming against a high-major foe ([Northwestern](https://www.actionnetwork.com/ncaab/odds/northwestern-wildcats)).
@@ -747,10 +747,22 @@ Today
 /
 12:00 PM on FOX
 •
-3.8k bets
+5.3k bets
 VILL -4.5
 -110 (1u)
 Copy Bet
+![UNC](https://static.sprtactn.co/teamlogos/ncaab/100/nc.png)
+![GTWN](https://static.sprtactn.co/teamlogos/ncaab/100/gtown.png)
+UNC @ Georgetown Picks
+Today
+/
+12:00 PM on Peacock
+•
+5.1k bets
+GTWN -2.5
+-107 (1u)
+Copy Bet
+See All
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/vil.png)
 ### Villanova Basketball
 Villanova is a tough team to figure out, as it checks in with a 7-3 record. The Wildcats failed to cover their last two games against Saint Joe’s and [Temple](https://www.actionnetwork.com/ncaab/odds/temple-owls), but their three losses are all to NCAA Tournament-level teams: [Notre Dame](https://www.actionnetwork.com/ncaab/odds/notre-dame-fighting-irish), Pitt and [Kansas](https://www.actionnetwork.com/ncaab/odds/kansas-jayhawks).
@@ -761,7 +773,7 @@ I’m a big believer in Villanova’s defense winning it games. Suigo can strugg
 The Wildcats' rim protection is something elite and Wisconsin will have to launch and pray.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/wis.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/vil.png)
-## Wisconsin vs. Villanova Pick, Betting Analysis
+## Wisconsin vs. Villanova Expert College Basketball Picks, Best Bet
 I don’t think Wisconsin has fully bottomed out.
 This team is lean in the talent department, and it’ll get worse before it gets better.
 Losing to that brutal Purdue team is a bad sign for the Badgers
@@ -777,7 +789,7 @@ Tipoff Time:
 TV/Streaming:
 FOX
 Wisconsin vs Villanova is scheduled for 12:00 PM EST live from Xfinity Mobile Arena on Saturday. The game will be broadcast on FOX.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)[](https://twitter.com/intent/tweet?text=Wisconsin%20vs%20Villanova%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Saturday%2C%20Dec.%2012&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)[](https://twitter.com/intent/tweet?text=Wisconsin%20vs%20Villanova%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Saturday%2C%20Dec.%2012&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -787,15 +799,15 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Wisconsin vs Villanova Prediction
 Right Arrow
-Wisconsin vs Villanova Odds
+Wisconsin vs Villanova Odds, Spread, Total
 Right Arrow
-Wisconsin vs Villanova College Basketball Preview
+Wisconsin vs Villanova Betting Preview
 Right Arrow
 Wisconsin Basketball
 Right Arrow
 Villanova Basketball
 Right Arrow
-Wisconsin vs. Villanova Pick, Betting Analysis
+Wisconsin vs. Villanova Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch Wisconsin vs Villanova
 ### Top Stories
@@ -803,35 +815,35 @@ How To Watch Wisconsin vs Villanova
 NCAAB
 [College Basketball Best Bets: 6 NCAAB Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-6-ncaab-picks-saturday-december-12)
 Action Network Staff
-10 hours ago
+11 hours ago
 [![College Basketball Player Props: 3 Picks for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/NCAAB-Player-Props-12.12.26.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 NCAAB
 [College Basketball Player Props: 3 Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 Alex Hinton
-25 mins ago
-[![Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+1 hour ago
+[![Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+[Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 Ryan Minion
-5 hours ago
+6 hours ago
 [![UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/indiana_hoosiers_121126.jpg)](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-5 hours ago
-[![UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/MM.png)](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+[UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/unc-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-4 hours ago
+6 hours ago
 [![Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/AndrejStojakovic-12112026.jpg)](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 Greg Waddell
-4 hours ago
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=83c3a29a-8cdb-46aa-a796-ccac6125ae0a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d90309bc-ef44-49e5-8741-85716a6e43b5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=5&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=83c3a29a-8cdb-46aa-a796-ccac6125ae0a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d90309bc-ef44-49e5-8741-85716a6e43b5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=5&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=a785a830-df1d-4697-b4c4-726f06147fcb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d90309bc-ef44-49e5-8741-85716a6e43b5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7628&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=a785a830-df1d-4697-b4c4-726f06147fcb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d90309bc-ef44-49e5-8741-85716a6e43b5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7628&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=3a706db6-0eb0-4428-972d-0647f4cd2516&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=498d7014-c77c-4ab5-ae3a-12d47cfbff72&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=3a706db6-0eb0-4428-972d-0647f4cd2516&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=498d7014-c77c-4ab5-ae3a-12d47cfbff72&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=010c1033-c158-4b75-b713-716d693b5c5c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=498d7014-c77c-4ab5-ae3a-12d47cfbff72&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7191&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=010c1033-c158-4b75-b713-716d693b5c5c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=498d7014-c77c-4ab5-ae3a-12d47cfbff72&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7191&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -840,27 +852,27 @@ Greg Waddell
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# UNC vs Georgetown Prediction, Pick, College Basketball Odds for Saturday, Dec. 12
+# UNC vs Georgetown Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 12, 2026, 05:11 AM EST
+Dec 12, 2026, 10:56 AM EST
 Updated:
-Dec 12, 2026, 05:11 AM EST
+Dec 12, 2026, 10:56 AM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Michael Malone (UNC)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The UNC Tar Heels take on the [Georgetown](https://www.actionnetwork.com/ncaab/odds/georgetown-hoyas) Hoyas in Washington, DC. Tip-off is set for 12 p.m. ET on Peacock.
-Georgetown is favored by 1.5 points on the spread with a moneyline of -123. The total is set at 158.5 points.
+Georgetown is favored by 2.5 points on the spread with a moneyline of -136. The total is set at 159.5 points.
 Here’s my **UNC vs. Georgetown prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 12, 2026.
 * * *
 ## UNC vs Georgetown Prediction
 **Pick:[ UNC +1.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3320825991&context=playbook-slack-quickslip&sport=basketball)**
 My**UNC vs Georgetown best bet** is on the Tar Heels to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## UNC vs Georgetown Odds
+## UNC vs Georgetown Odds, Spread, Total
 [![UNC Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nc.png)](https://www.actionnetwork.com/ncaab/odds/north-carolina-tar-heels)
 Saturday, Dec 12
 12 p.m. ET
@@ -869,20 +881,20 @@ Peacock
 | UNC Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +1.5 -107  |  158.5 -107o / -113u  | +102  |  
+|  +2.5 -118  |  159.5 -108o / -111u  | +113  |  
 | Georgetown Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -1.5 -113  |  158.5 -107o / -113u  | -123  |  
+|  -2.5 -103  |  159.5 -108o / -111u  | -136  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **UNC vs Georgetown spread:** UNC +1.5 (-107), Georgetown -1.5 (-113)
-  * **UNC vs Georgetown over/under:** 158.5 (-107o / -113u)
-  * **UNC vs Georgetown moneyline:** UNC +102, Georgetown -123
+  * **UNC vs Georgetown spread:** UNC +2.5 (-118), Georgetown -2.5 (-136)
+  * **UNC vs Georgetown over/under:** 159.5 (-108o / -111u)
+  * **UNC vs Georgetown moneyline:** UNC +113, Georgetown -136
 
 
 * * *
-## UNC vs Georgetown College Basketball Preview
+## UNC vs Georgetown Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nc.png)
 ### UNC Basketball
 The Tar Heels have had an up and down season thus far under first-year head coach Micheal Malone. With many new faces on this team, roles have been hard to define and it seems the Tar Heels struggle to do the little things for the majority of the game, mainly rebounding.
@@ -896,7 +908,7 @@ Georgetown has made a living scoring from 2-point range, ranking top-25 in 2-poi
 Though the UNC defense has been shaky, the Heels are top-10 in 2-point field goal percentage, which should, on paper, make it tough for Georgetown.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nc.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gtown.png)
-## UNC vs. Georgetown Pick, Betting Analysis
+## UNC vs. Georgetown Expert College Basketball Picks, Best Bet
 This matchup is intriguing from many different angles. Both teams' strengths seem to be something the other team is weak at.
 Malone is missing a marquee victory this season, and though Georgetown is not an upper echelon team, I think a win in DC for the Tar Heels would be a statement as Malone tries to establish this program.
 The Tar Heels rebound well enough and guard Terrence Brown Jr. improves in a statement win for UNC.
@@ -912,7 +924,7 @@ Tipoff Time:
 TV/Streaming:
 Peacock
 UNC vs Georgetown is scheduled for 12:00 PM EST live from Capital One Arena on Saturday. The game will be broadcast on Peacock.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)[](https://twitter.com/intent/tweet?text=UNC%20vs%20Georgetown%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Saturday%2C%20Dec.%2012&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)[](https://twitter.com/intent/tweet?text=UNC%20vs%20Georgetown%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Saturday%2C%20Dec.%2012&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Carter Elliott • Betting Analyst
@@ -921,15 +933,15 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 UNC vs Georgetown Prediction
 Right Arrow
-UNC vs Georgetown Odds
+UNC vs Georgetown Odds, Spread, Total
 Right Arrow
-UNC vs Georgetown College Basketball Preview
+UNC vs Georgetown Betting Preview
 Right Arrow
 UNC Basketball
 Right Arrow
 Georgetown Basketball
 Right Arrow
-UNC vs. Georgetown Pick, Betting Analysis
+UNC vs. Georgetown Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch UNC vs Georgetown
 ### Top Stories
@@ -937,33 +949,33 @@ How To Watch UNC vs Georgetown
 NCAAB
 [College Basketball Best Bets: 6 NCAAB Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-6-ncaab-picks-saturday-december-12)
 Action Network Staff
-10 hours ago
+11 hours ago
 [![College Basketball Player Props: 3 Picks for Saturday, December 12](https://images.actionnetwork.com/blog/2026/12/NCAAB-Player-Props-12.12.26.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 NCAAB
 [College Basketball Player Props: 3 Picks for Saturday, December 12](https://www.actionnetwork.com/ncaab/college-basketball-player-props-3-picks-saturday-december-12)
 Alex Hinton
-25 mins ago
-[![Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+1 hour ago
+[![Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/BoogieFland-12102026.jpg)](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Georgia Tech vs Florida Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
+[Georgia Tech vs Florida Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/georgia-tech-yellow-jackets-vs-florida-gators-prediction-pick-odds-college-basketball-saturday-december-12)
 Ryan Minion
-5 hours ago
+6 hours ago
 [![UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/indiana_hoosiers_121126.jpg)](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [UCF vs Indiana Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/ucf-knights-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-saturday-december-12)
 Carter Elliott
-5 hours ago
-[![Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+6 hours ago
+[![Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/Luigi.png)](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
-[Wisconsin vs Villanova Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
+[Wisconsin vs Villanova Prediction, Odds, Start Time: Expert College Basketball Picks for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/wisconsin-badgers-vs-villanova-wildcats-prediction-pick-odds-college-basketball-saturday-december-12)
 Sean Paul
-5 hours ago
+6 hours ago
 [![Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://images.actionnetwork.com/blog/2026/12/AndrejStojakovic-12112026.jpg)](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 NCAAB
 [Penn State vs Illinois Prediction, Pick, College Basketball Odds for Saturday, Dec. 12](https://www.actionnetwork.com/ncaab/penn-state-nittany-lions-vs-illinois-fighting-illini-prediction-pick-odds-college-basketball-saturday-december-12)
 Greg Waddell
-4 hours ago
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=377e7d83-252e-48b7-92f5-9a983aa3f800&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e315f97b-2a38-430d-8115-84507243ab3d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=377e7d83-252e-48b7-92f5-9a983aa3f800&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e315f97b-2a38-430d-8115-84507243ab3d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=74330473-6ed5-4687-abf5-25d9953b235e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e315f97b-2a38-430d-8115-84507243ab3d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7249&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=74330473-6ed5-4687-abf5-25d9953b235e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e315f97b-2a38-430d-8115-84507243ab3d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7249&tw_iframe_status=0&tw_pid_src=2&tw_session_count=200&tw_session_id=1797087951491-589904541&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0ada9722-ebd4-4907-bb31-eb57f3c27600&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dab39807-5a38-4c7d-bfb0-65e75bd9e6a7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0ada9722-ebd4-4907-bb31-eb57f3c27600&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dab39807-5a38-4c7d-bfb0-65e75bd9e6a7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=16f92a67-77b7-4e2a-9db8-8b61262d3095&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dab39807-5a38-4c7d-bfb0-65e75bd9e6a7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7689&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=16f92a67-77b7-4e2a-9db8-8b61262d3095&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dab39807-5a38-4c7d-bfb0-65e75bd9e6a7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Func-tar-heels-vs-georgetown-hoyas-prediction-pick-odds-college-basketball-saturday-december-12&tw_engaged_ms=7689&tw_iframe_status=0&tw_pid_src=2&tw_session_count=201&tw_session_id=1797091379049-636732868&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

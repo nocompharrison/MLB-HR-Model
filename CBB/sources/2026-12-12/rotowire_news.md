@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-12 10:07 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-12 11:13 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,47 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[Andrej Stojakovic](https://www.rotowire.com/cbasketball/player/andrej-stojakovic-22364)
+Questionable for Saturday
+**G** Illinois
+Undisclosed
+December 12, 2026
+Stojakovic (undisclosed) is [questionable](https://bigten.org/sports/2026/11/24/MBB_1124263447.aspx) for Saturday's game against Penn State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[Zvonimir Ivisic](https://www.rotowire.com/cbasketball/player/zvonimir-ivisic-22481)
+Active versus Penn State
+**F** Illinois
+December 12, 2026
+Ivisic (shoulder) is not listed on [Illinois' injury report](https://bigten.org/sports/2026/11/24/MBB_1124263447.aspx) ahead of Saturday's showdown with Penn State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[Tomislav Ivisic](https://www.rotowire.com/cbasketball/player/tomislav-ivisic-23366)
+Active Saturday
+**F** Illinois
+December 12, 2026
+Ivisic (undisclosed) is not listed on [Illinois' injury report](https://bigten.org/sports/2026/11/24/MBB_1124263447.aspx) ahead of Saturday's game against Penn State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Tyrone Riley](https://www.rotowire.com/cbasketball/player/tyrone-riley-23761)
+Will be available Saturday
+**G** Oregon
+December 12, 2026
+Riley (hand) will be available for Saturday's game against Indiana State, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2131773716405313615) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![North Carolina State](https://assets.rotowire.com/images/teamlogo/cbasketball/North-Carolina-State.png?v=16)
+[Paul McNeil](https://www.rotowire.com/cbasketball/player/paul-mcneil-23556)
+Scores 22 points Friday
+**G** North Carolina State
+December 12, 2026
+McNeil supplied 22 points (7-13 FG, 5-10 3Pt, 3-3 FT), four rebounds, four assists and one steal across 32 minutes during Friday's 80-49 win over UNCG.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Oklahoma State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma-State.png?v=16)
 [Kanye Clary](https://www.rotowire.com/cbasketball/player/kanye-clary-20443)
 Remains game-time decision
@@ -172,48 +213,6 @@ December 11, 2026
 Combs racked up six points (1-5 FG, 1-4 3Pt, 3-6 FT), two rebounds and four assists in 31 minutes during Thursday's 73-61 loss to Iowa State.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa.png?v=16)
-[Tate Sage](https://www.rotowire.com/cbasketball/player/tate-sage-26140)
-Remains productive in loss
-**G** Iowa
-December 11, 2026
-Sage registered 10 points (3-6 FG, 2-4 3Pt, 2-3 FT), seven rebounds, two assists and one steal across 36 minutes during Thursday's 73-61 loss to Iowa State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa.png?v=16)
-[Isaia Howard](https://www.rotowire.com/cbasketball/player/isaia-howard-24328)
-Gets back in double figures in loss
-**G** Iowa
-December 11, 2026
-Howard closed Thursday's 73-61 loss to Iowa State with 12 points (3-5 FG, 2-4 3Pt, 4-6 FT) and nine rebounds over 34 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa.png?v=16)
-[Cooper Koch](https://www.rotowire.com/cbasketball/player/cooper-koch-23283)
-Rough shooting day in loss
-**F** Iowa
-December 11, 2026
-Koch recorded 15 points (5-13 FG, 1-8 3Pt, 4-4 FT), three rebounds and one steal over 35 minutes during Thursday's 73-61 loss to Iowa State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas.png?v=16)
-[Isaiah Johnson](https://www.rotowire.com/cbasketball/player/isaiah-johnson-26216)
-Expected to play vs. 'Canes
-**G** Texas
-Ankle
-December 11, 2026
-Johnson (ankle) is expected to play against Miami on Saturday, per [Zach Dimmitt of Texas On SI](https://www.si.com/college/texas/basketball/how-to-watch-no-3-texas-vs-no-16-miami-injuries-odds-more).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Jamarion Davis-Fleming](https://www.rotowire.com/cbasketball/player/jamarion-davis-fleming-26125)
-Sidelined vs. Johnnies
-**F** Alabama
-Undisclosed
-December 11, 2026
-Davis-Fleming (undisclosed) is out against St. John's on Saturday, per [Blake Byler of On3](https://www.on3.com/teams/alabama-crimson-tide/news/nate-oats-rules-out-three-alabama-players-for-game-against-st-johns/).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26auid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001792524870-TDHUFLEM-FU3N&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MjUyNDg3MC1UREhVRkxFTS1GVTNO&id=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a659b999c989f9a9d96966666uokewi0e0y6g666i646o6e6k606000)
+![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a659b999c989f9a9d96966666uokewi0e0y6g666i646o6e6k606000)
 
