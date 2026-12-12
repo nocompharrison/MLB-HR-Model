@@ -1,4 +1,4 @@
-# CBB transcripts | 2026-12-12 | updated 2026-12-12 11:14 ET
+# CBB transcripts | 2026-12-12 | updated 2026-12-12 11:18 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 11 files in CBB/transcripts/2026-12-12:
 CBB/transcripts/2026-12-12/1AKvcAxNYtg_TCE_College_Basketball_Best_Bets_For_December_12th_Spread_Moneyline_Bettin.txt
@@ -24,9 +24,7 @@ NONE    channel SGPN: nothing new in the date window (or everything already save
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-12/tRaAU2tcc7U_PickDawgz_NCAAB_Picks_and_Predictions_12_12_26_The_Lowdown_With_Jeremy_Conn.txt  (2,261 words)
-NEW     CBB/transcripts/2026-12-12/40oUtZ1BSGk_PickDawgz_College_Basketball_Picks_For_Today_12_12_26_RoddZ_with_Dawg_of_the_Day.txt  (710 words)
-NEW     CBB/transcripts/2026-12-12/BfEZmPCFwsU_PickDawgz_College_Basketball_Picks_Predictions_For_Today_Saturday_12_12_26_CBB_B.txt  (2,790 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
