@@ -1,42 +1,28 @@
-# NBA transcripts | 2026-12-11 | updated 2026-12-11 18:49 ET
+# NBA transcripts | 2026-12-12 | updated 2026-12-12 11:07 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 19 files in NBA/transcripts/2026-12-11:
-NBA/transcripts/2026-12-11/0eYVwCHRilc_SportsLine_NBA_Cup_Picks_NFL_Picks_Army_Navy_Picks_Early_Edge.txt
-NBA/transcripts/2026-12-11/1C8lfdJMMMc_PickDawgz_Spurs_vs_Celtics_Predictions_Picks_12_11_26_NBA_Best_Bets_Predictions.txt
-NBA/transcripts/2026-12-11/4nMFiEsyMFM_WagerTalk_NBA_Cup_Final_Picks_Spurs_vs_Celtics_Predictions_Best_Bets_Profit_Pick.txt
-NBA/transcripts/2026-12-11/5dQin-wGFRI_ActionNetwork_NBA_Cup_Championship_Picks_Player_Props_Best_Bets_for_Friday_12_11_Buc.txt
-NBA/transcripts/2026-12-11/6HxHedi2b1A_MattyChucks_Spurs_vs_Celtics_NBA_Cup_Final_Best_Bets.txt
-NBA/transcripts/2026-12-11/7A8-iNN6oEE_PickDawgz_SAN_ANTONIO_SPURS_VS_BOSTON_CELTICS_FREE_NBA_PICK_PREDICTION_The_Yang.txt
-NBA/transcripts/2026-12-11/98g6V8iKPbw_PickDawgz_NBA_Picks_Predictions_For_Today_Friday_12_11_26_FREE_NBA_Best_Bets_and.txt
-NBA/transcripts/2026-12-11/9Q5K6GbUTkc_WagerTalk_NBA_Cup_Final_Picks_Spurs_vs_Celtics_Predictions_Best_Bets_Profit_Pick.txt
-NBA/transcripts/2026-12-11/9gUs6ocxY_g_NBAGamblingPod_NBA_Cup_Title_Game_Picks_12_11_26_NBA_Bets_Player_Props_and_Prediction.txt
-NBA/transcripts/2026-12-11/IMYkcs1nkzg_WagerTalk_NBA_Cup_Finals_Spurs_vs_Celtics_Picks_Predictions_Marco_D_Angelo.txt
-NBA/transcripts/2026-12-11/LiAyL6WDdps_PickDawgz_NBA_Picks_Friday_12_11_26_Jay_s_NBA_Jam_Session.txt
-NBA/transcripts/2026-12-11/MPffW4rsZW4_CallingOurShot_San_Antonio_Spurs_vs_Boston_Celtics_Best_Picks_and_Predictions.txt
-NBA/transcripts/2026-12-11/U5Hg-nZ2qD0_SportsLine_NBA_Picks_Today_BEST_BETS_for_Spurs_vs_Celtics.txt
-NBA/transcripts/2026-12-11/U6YXJT1tle8_SlopRules_Top_NBA_Bets_for_Friday_December_11_2026.txt
-NBA/transcripts/2026-12-11/VCzURvgLh8c_WagerTalk_NBA_Cup_Finals_Spurs_vs_Celtics_Best_Bets_Picks_Predictions_Boston_Ste.txt
-NBA/transcripts/2026-12-11/_eF-gXjV9Mc_FantasyAces_4_0_Sweep_Best_NBA_Picks_Bets_for_Friday_12_11.txt
-NBA/transcripts/2026-12-11/jK64GR-M_Zc_LockedOnNBA_What_the_Trey_Murphy_For_Michael_Porter_Jr_TRADE_Means_For_the_Nets_Pe.txt
-NBA/transcripts/2026-12-11/qaroO2Aw4Dw_LockedOnNBA_NUGGETS_POSTCAST_Nuggets_NO_SHOW_Against_Warriors_WHAT_IS_GOING_ON.txt
-NBA/transcripts/2026-12-11/tjZbyTvKR-Q_LockedOnNBA_GAMENIGHT_Murphy_Porter_Jr_Swapped_Lakers_Collapse_Pistons_Big_Win.txt
+# 4 files in NBA/transcripts/2026-12-12:
+NBA/transcripts/2026-12-12/HmQig6fXaAw_LockedOnNBA_REACTION_Boston_Celtics_Are_NBA_CUP_CHAMPIONS_Jayson_Tatum_Named_MVP_N.txt
+NBA/transcripts/2026-12-12/USKRyQ_3OqQ_CallingOurShot_Saturday_s_NBA_Best_Picks_and_Predictions_for_December_12th.txt
+NBA/transcripts/2026-12-12/UvMhHR49wv4_FantasyAces_6_0_Sweep_Best_NBA_Picks_Bets_for_Saturday_12_12.txt
+NBA/transcripts/2026-12-12/qsCRUpdSmgY_PickDawgz_NBA_Picks_Saturday_12_12_26_Jay_s_NBA_Jam_Session.txt
+# also filed this run under the slate their titles name: NBA/transcripts/2026-12-11
 
 # this run:
-UPCOMING ActionNetwork mz8VNWlC3rg Top NBA Picks, Player Props & Best Bets for Saturday 12/12!   (not aired yet - scheduled for 12/11/26 11:00PM)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
-NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-11/Ic9cjTYqkgw_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_NBA_Cup_Final.txt  (9,379 words)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel Stokastic: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-11/o13T91eQVsI_Stokastic_NBA_DFS_Live_Before_Lock_Friday_12_11_26_DraftKings_FanDuel_NBA_Lineup.txt  (5,119 words)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-12/HmQig6fXaAw_LockedOnNBA_REACTION_Boston_Celtics_Are_NBA_CUP_CHAMPIONS_Jayson_Tatum_Named_MVP_N.txt  (6,939 words)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
-NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-12/USKRyQ_3OqQ_CallingOurShot_Saturday_s_NBA_Best_Picks_and_Predictions_for_December_12th.txt  (2,869 words)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
@@ -45,6 +31,12 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
-NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-12/UvMhHR49wv4_FantasyAces_6_0_Sweep_Best_NBA_Picks_Bets_for_Saturday_12_12.txt  (3,746 words)
+DEFER   PickDawgz yirdb-uxAsQ NEW YORK KNICKS VS MIAMI HEAT | FREE NBA PICK & PREDICTION |  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
+DEFER   PickDawgz nutwJRSXAy4 SUNS VS TIMBERWOLVES 12/12/26 | NBA FREE VALUE PLAY OF THE D  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
+DEFER   PickDawgz JxZCSRif6po NBA Picks Today 12/12/26 - Saturday NBA Bets are ON DECK!  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
+NOCAPS  PickDawgz 9m4xXe6Zt_c NBA Alternate Line Prediction 12/12/26 | The Extendo Clip  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
+NEW     NBA/transcripts/2026-12-12/qsCRUpdSmgY_PickDawgz_NBA_Picks_Saturday_12_12_26_Jay_s_NBA_Jam_Session.txt  (3,407 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
+NOTE    deferred videos are picked up automatically on the next scheduled run
