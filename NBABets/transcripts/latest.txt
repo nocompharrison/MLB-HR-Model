@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-13 | updated 2026-12-13 17:06 ET
+# NBABets transcripts | 2026-12-13 | updated 2026-12-13 18:07 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 0 files in NBABets/transcripts/2026-12-13:
 
@@ -8,7 +8,7 @@ NONE    channel CallingOurShot: nothing new in the date window (or everything al
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
+UPCOMING NBAGamblingPod z-wDQPnkMGw NBA Monday Picks - 12/14/26 | NBA Bets, Player Props and Pre  (not aired yet - scheduled for 12/13/26 9:00PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
@@ -16,5 +16,5 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 UPCOMING ActionNetwork reTkQh7Hjjw Top NBA Picks, Player Props & Best Bets for Monday 12/14! |   (not aired yet - scheduled for 12/13/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine Vj7WLvDXV54 Monday Night Football Picks + NBA Picks + NHL | Early Edge  (not aired yet - scheduled for 12/14/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
