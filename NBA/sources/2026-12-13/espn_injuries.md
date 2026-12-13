@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-13 16:34 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-13 18:04 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -9,32 +9,29 @@ Markdown Content:
 
 Skip to main content Skip to navigation
 
-[](https://www.espn.com/nba/game/_/gameId/401910098)
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910098)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910098)
-
-*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS  47  
-*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN  55  
-
-Halftime
-
 [](https://www.espn.com/nba/game/_/gameId/401910099)
 
 [Gamecast](https://www.espn.com/nba/game/_/gameId/401910099)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910099)
 
-*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  35  
-*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/okc.png&w=32&h=32&scale=crop&cquality=40&location=origin)OKC  45  
+*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  106  
+*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/okc.png&w=32&h=32&scale=crop&cquality=40&location=origin)OKC  113  
 
-6:32 - 2nd
+30.6 - 4th
 
-[](https://www.espn.com/nba/game/_/gameId/401910100/pistons-pacers)
+[](https://www.espn.com/nba/game/_/gameId/401910100)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910100/pistons-pacers)[Tickets](https://www.vividseats.com/indiana-pacers-tickets-gainbridge-fieldhouse-12-13-2026/production/7430994?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910100)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910100)
 
-*   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET  15-8  
-*   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ind.png&w=32&h=32&scale=crop&cquality=40&location=origin)IND  9-15  
+*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET  45  
+*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ind.png&w=32&h=32&scale=crop&cquality=40&location=origin)IND  56  
 
-2:00 PM
+2:22 - 2nd
+
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910098)
+
+[* ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS 115 * ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN 105](https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets)
+
+Final
 
 [](https://www.espn.com/nba/game/_/gameId/401910101/rockets-bulls)
 
@@ -43,7 +40,7 @@ Halftime
 *   ![Image 8](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/hou.png&w=32&h=32&scale=crop&cquality=40&location=origin)HOU  19-5  
 *   ![Image 9](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/chi.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHI  9-14  
 
-3:00 PM
+6:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910102/clippers-spurs)
 
@@ -52,7 +49,7 @@ Halftime
 *   ![Image 10](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lac.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAC  5-18  
 *   ![Image 11](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sa.png&w=32&h=32&scale=crop&cquality=40&location=origin)SA  20-5  
 
-4:00 PM
+7:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910103/pelicans-kings)
 
@@ -61,7 +58,7 @@ Halftime
 *   ![Image 12](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/no.png&w=32&h=32&scale=crop&cquality=40&location=origin)NO  7-18  
 *   ![Image 13](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sac.png&w=32&h=32&scale=crop&cquality=40&location=origin)SAC  3-20  
 
-6:00 PM
+9:00 PM
 
 [Full Scoreboard »](https://www.espn.com/nba/scoreboard)
 
@@ -176,7 +173,8 @@ Halftime
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Draymond Green](https://www.espn.com/nba/player/_/id/6589/draymond-green) | F | Dec 14 | Out | Dec 12: Green (shoulder) is listed as out for Saturday's game in Cleveland. |
+| [Gary Payton II](https://www.espn.com/nba/player/_/id/3134903/gary-payton-ii) | G | Dec 14 | Day-To-Day | Dec 13: Payton is questionable for Monday's game against the Grizzlies due to left knee swelling. |
+| [Draymond Green](https://www.espn.com/nba/player/_/id/6589/draymond-green) | F | Dec 14 | Day-To-Day | Dec 13: Green (shoulder) is listed as questionable for Monday's game against the Grizzlies. |
 | [Moses Moody](https://www.espn.com/nba/player/_/id/4432171/moses-moody) | G | Jan 15 | Out | Dec 10: Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks. |
 | [Jimmy Butler III](https://www.espn.com/nba/player/_/id/6430/jimmy-butler-iii) | F | Jan 15 | Out | Dec 10: Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks. |
 | [Kristaps Porzingis](https://www.espn.com/nba/player/_/id/3102531/kristaps-porzingis) | C | Jan 2 | Out | Nov 6: Porzingis announced on his social media that he's stepping away from basketball. |
@@ -217,7 +215,7 @@ Halftime
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Pelle Larsson](https://www.espn.com/nba/player/_/id/4601025/pelle-larsson) | G | Dec 14 | Out | Dec 12: Larsson (ankle) is listed as out for Saturday's game versus the Knicks. |
+| [Pelle Larsson](https://www.espn.com/nba/player/_/id/4601025/pelle-larsson) | G | Dec 14 | Day-To-Day | Dec 13: Larsson (ankle) is questionable for Monday's game against the Bulls. |
 
 ![Image 32: Milwaukee Bucks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mil.png&h=40&w=40)Milwaukee Bucks
 
@@ -266,8 +264,7 @@ Halftime
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Franz Wagner](https://www.espn.com/nba/player/_/id/4566434/franz-wagner) | F | Dec 14 | Day-To-Day | Dec 13: Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando. |
-| [Alex Morales](https://www.espn.com/nba/player/_/id/4593034/alex-morales) | G | Dec 14 | Out | Dec 12: Morales (thumb) is out for Saturday's game against the 76ers. |
+| [Franz Wagner](https://www.espn.com/nba/player/_/id/4566434/franz-wagner) | F | Dec 28 | Out | Dec 13: Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports. |
 | [Izaiyah Nelson](https://www.espn.com/nba/player/_/id/5107251/izaiyah-nelson) | F | Jan 1 | Out | Dec 10: Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports. |
 | [Noah Penda](https://www.espn.com/nba/player/_/id/5214637/noah-penda) | F | Dec 14 | Out | Dec 5: Penda (hamstring) has been ruled out for Sunday's game at Cleveland. |
 | [Jonathan Isaac](https://www.espn.com/nba/player/_/id/4065654/jonathan-isaac) | F | Dec 14 | Out | Dec 5: Isaac (knee) has been ruled out for Sunday's game against the Cavaliers. |
@@ -277,8 +274,9 @@ Halftime
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 14 | Out | Dec 11: Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports. |
-| [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 14 | Out | Dec 11: Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports. |
+| [Dominick Barlow](https://www.espn.com/nba/player/_/id/4870562/dominick-barlow) | F | Dec 14 | Day-To-Day | Dec 13: Barlow (knee) is listed as probable for Monday's game against the Magic. |
+| [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 17 | Out | Dec 13: Brown (hamstring) is listed as out for Monday's game versus Orlando. |
+| [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 17 | Out | Dec 13: Wade (hamstring) won't play in Monday's game against Orlando. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
 
 ![Image 39: Phoenix Suns](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phx.png&h=40&w=40)Phoenix Suns
@@ -301,7 +299,7 @@ Halftime
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Keegan Murray](https://www.espn.com/nba/player/_/id/4594327/keegan-murray) | F | Dec 13 | Day-To-Day | Dec 12: Murray (ankle) is listed as questionable for Sunday's game against the Pelicans. |
+| [Keegan Murray](https://www.espn.com/nba/player/_/id/4594327/keegan-murray) | F | Dec 16 | Out | Dec 13: Murray (ankle) is listed as out for Sunday's game versus New Orleans. |
 | [Ben Simmons](https://www.espn.com/nba/player/_/id/3907387/ben-simmons) | G | Oct 1 | Out | Oct 21: Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports. |
 
 ![Image 42: San Antonio Spurs](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sa.png&h=40&w=40)San Antonio Spurs
@@ -334,6 +332,7 @@ Halftime
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Kyshawn George](https://www.espn.com/nba/player/_/id/5174563/kyshawn-george) | F | Dec 14 | Day-To-Day | Dec 13: George (wrist) is listed as questionable for Monday's game against the Celtics. |
 | [Tristan Vukcevic](https://www.espn.com/nba/player/_/id/4997537/tristan-vukcevic) | F | Dec 14 | Out | Dec 2: Vukcevic (hip) has been ruled out for Thursday's game at Miami. |
 | [Justin Champagnie](https://www.espn.com/nba/player/_/id/4432907/justin-champagnie) | F | Feb 25 | Out | Oct 28: Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic. |
 | [Jamir Watkins](https://www.espn.com/nba/player/_/id/4606840/jamir-watkins) | G | Apr 2 | Out | Jul 30: The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL. |
@@ -342,65 +341,33 @@ Data Provided by Rotowire
 
 Sponsored Headlines
 
-[](https://priorityjusticeassist.com/cf/r/6b16e7bbc7b6ad1e63a0b908)[Guaranteed Timeshare Cancellation Stonegate Law Firm | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://priorityjusticeassist.com/cf/r/6b16e7bbc7b6ad1e63a0b908 "Guaranteed Timeshare Cancellation")
+[](https://related.trendingresults.net/topics/4331003/6738895)[New Small SUV for Elderly Leaves Others Behind - Take a Look!TrendingResults.net | Small SUVs | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://related.trendingresults.net/topics/4331003/6738895 "New Small SUV for Elderly Leaves Others Behind - Take a Look!")
 
-Undo
+[](https://koprez.wintercomfortathome.us/t01)[MDs Studied the Sharpest Minds Over 80. They All Say 2 Words. Guess Which?Institute for Longevity | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://koprez.wintercomfortathome.us/t01 "MDs Studied the Sharpest Minds Over 80. They All Say 2 Words. Guess Which?")
 
-[](https://wellnesstodayonline.net/eight-tubs-187-a-month-and-you-still-grip-the-stair-rail)[Why People Over 50 Are Swapping Eight Tubs for One Sachet Healthy Living | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://wellnesstodayonline.net/eight-tubs-187-a-month-and-you-still-grip-the-stair-rail "Why People Over 50 Are Swapping Eight Tubs for One Sachet")
+[](https://koprez.wintercomfortathome.us/t01)[MDs Studied the Sharpest Minds Over 80. They All Share This 1 Thing. Do You?Institute for Longevity Research | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://koprez.wintercomfortathome.us/t01 "MDs Studied the Sharpest Minds Over 80. They All Share This 1 Thing. Do You?")
 
-Undo
+[](https://koprez.wintercomfortathome.us/t01)[MDs Studied the Sharpest Minds Over 80. They All Say 2 Simple Words. Do You?Institute for Longevity Research | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://koprez.wintercomfortathome.us/t01 "MDs Studied the Sharpest Minds Over 80. They All Say 2 Simple Words. Do You?")
 
-[](https://wellnesstodayonline.net/he-watched-his-dad-struggle-with-his-socks)[Nobody Wants to Fix Their Joints. They Want This Instead Healthy Living | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://wellnesstodayonline.net/he-watched-his-dad-struggle-with-his-socks "Nobody Wants to Fix Their Joints. They Want This Instead")
+[](https://getresparked.com/54db68e5-2217-45bd-a8d0-b1c5f5b59ea6)[Walmart Sold Out: Get The #1 DIY Gift Before Black Friday I gave this to my best friend, and she still uses it to this day. The best Black Friday purchase ever!Resparked | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://getresparked.com/54db68e5-2217-45bd-a8d0-b1c5f5b59ea6 "Walmart Sold Out: Get The #1 DIY Gift Before Black Friday")
 
-Undo
-
-[](https://koprez.wintercomfortathome.us/t01)[MDs Studied the Sharpest Minds Over 80. They All Share This 1 Thing. Do You?Institute for Longevity Research | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://koprez.wintercomfortathome.us/t01 "MDs Studied the Sharpest Minds Over 80. They All Share This 1 Thing. Do You?")
-
-Undo
-
-[](https://kohler-renuity-bath.get-prices.io/)[Here's What A Walk-In Shower Actually Costs In 2026 See why so many homeowners are getting an affordable walk-in shower installed in as little as one day Renuity | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://kohler-renuity-bath.get-prices.io/ "Here's What A Walk-In Shower Actually Costs In 2026")
-
-Undo
-
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Oregon Is Cracking Down On Toxic Cookware - Here's The Safe Alternative A doctor threw out her non-stick pans, then spent six months failing to replace them. The answer came from a lab that can't risk contamination.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Oregon Is Cracking Down On Toxic Cookware - Here's The Safe Alternative")
-
-Undo
-
-[](https://www.blinkist.com/magazine/posts/warren-buffett-5-hour-rule-firstperson-tts)[Buffett's Real Edge Isn't Money. It's His 5-Hour Rule.He's spoken about it openly for decades. It costs nothing and requires no special talent. Yet almost nobody who hears about it actually does it.Blinkist Magazine | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.blinkist.com/magazine/posts/warren-buffett-5-hour-rule-firstperson-tts "Buffett's Real Edge Isn't Money. It's His 5-Hour Rule.")
-
-Undo
-
-[](https://related.trendingresults.net/topics/4331003/6738895)[New Small SUV for Elderly Leaves Others Behind - Take a Look!TrendingResults.net | Small SUVs | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://related.trendingresults.net/topics/4331003/6738895 "New Small SUV for Elderly Leaves Others Behind - Take a Look!")
-
-Undo
-
-[](https://mutedhours.com/)[Ear ringing after 50 tied to an everyday habit most people never question Ear.Wellness | Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://mutedhours.com/ "Ear ringing after 50 tied to an everyday habit most people never question")
-
-Undo
+[](https://koprez.wintercomfortathome.us/t01)[What Do Sharp 80-Year-Olds Say That You Don't? MDs Found 2 Words.Institute for Longevity | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://koprez.wintercomfortathome.us/t01 "What Do Sharp 80-Year-Olds Say That You Don't? MDs Found 2 Words.")
 
 ### NBA News
 
-[![Image 46: Fantasy basketball adds and NBA bets: New looks for Pelicans and Nets on display](https://a.espncdn.com/combiner/i?img=/photo/2026/1213/r1759436_576x324_16-9.jpg&w=220) ## Fantasy basketball adds and NBA bets: New looks for Pelicans and Nets on display Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 5h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50768792/fantasy-basketball-tips-nba-betting-picks-today)
+[![Image 46: Boston Celtics vs. Brooklyn Nets: Game Highlights](https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/ddc96c2d-eda4-4b7a-aacb-521f6ded8f06/ddc96c2d-eda4-4b7a-aacb-521f6ded8f06.jpg) ## Boston Celtics vs. Brooklyn Nets: Game Highlights Boston Celtics vs. Brooklyn Nets: Game Highlights * 10m](https://www.espn.com/video/clip/_/id/50774022/game-highlights)
 
-[![Image 47: McDaniels, Timberwolves take on the Jazz](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910113.png?templateId=espn.all.awayhome.1x1.1) ## McDaniels, Timberwolves take on the Jazz Minnesota Timberwolves (19-7, fourth in the Western Conference) vs. Utah Jazz (7-19, 13th in the Western Conference) * 14h](https://www.espn.com/nba/preview/_/gameId/401910113)
+[![Image 47: Sources: Spurs' De'Aaron Fox to miss several weeks with hamstring strain](https://a.espncdn.com/combiner/i?img=/photo/2026/1213/r1759623_600x400_3-2.jpg&w=220) ## Sources: Spurs' De'Aaron Fox to miss several weeks with hamstring strain Spurs guard De'Aaron Fox joined San Antonio's lengthy injury list and is expected to miss several weeks due to a right hamstring strain. * 12m](https://www.espn.com/nba/story/_/id/50773886/sourcesspurs-fox-hamstring-strain-miss-several-weeks)
 
-[![Image 48: Philadelphia takes on Orlando on 3-game losing streak](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910106.png?templateId=espn.all.awayhome.1x1.1) ## Philadelphia takes on Orlando on 3-game losing streak Philadelphia 76ers (18-8, first in the Eastern Conference) vs. Orlando Magic (12-11, sixth in the Eastern Conference) * 14h](https://www.espn.com/nba/preview/_/gameId/401910106)
+[![Image 48: Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain](https://a.espncdn.com/combiner/i?img=/photo/2026/1213/r1759254_600x400_3-2.jpg&w=220) ## Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain Orlando Magic star Franz Wagner will be reevaluated in 7-10 days with a left ankle sprain, sources told ESPN. * 39m](https://www.espn.com/nba/story/_/id/50773253/sourcesmagic-wagner-7-10-days-due-ankle-sprain)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials Oregon Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials Oregon Officials Are Banning From Kitchens")
+[](https://www.comparecredit.com/t/tb-capital-one-venture-one)[Put Your Interest on Pause with 15 Months of 0% Intro APR Pay Down Debt Without Giving Up Rewards. Enjoy 15 Months of 0% Intro APR on Balance Transfers.CompareCredit.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://www.comparecredit.com/t/tb-capital-one-venture-one "Put Your Interest on Pause with 15 Months of 0% Intro APR")
 
-Undo
-
-[](https://ultraproteinsecrets.com/defender)[Forget The Gym. After 60, Leg Strength Comes From One Daily Move Ultra Protein Secrets | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://ultraproteinsecrets.com/defender "Forget The Gym. After 60, Leg Strength Comes From One Daily Move")
-
-Undo
-
-[](https://masterpics.com/)[3D Photo Crystals - The Perfect Christmas Gift Up to 50% Off + Free Christmas delivery on all orders MASTERPICS 3D | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Shop Now](https://masterpics.com/ "3D Photo Crystals - The Perfect Christmas Gift")
-
-Undo
+[](https://www.novastello.com/products/womens-faux-fur-trapper-hat-with-ear-flaps-winter-oversized)[Winter Cold Is Here—Don't Wait to Grab This Cozy Faux Fur Hat!Novastello | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Order Now](https://www.novastello.com/products/womens-faux-fur-trapper-hat-with-ear-flaps-winter-oversized "Winter Cold Is Here—Don't Wait to Grab This Cozy Faux Fur Hat!")
 
 ![Image 49: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 17:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 18:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,68 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Julius Randle](https://www.rotowire.com/basketball/player/julius-randle-3574)[Racks up 26 points with eight boards](https://www.rotowire.com/basketball/headlines/julius-randle-news-racks-up-26-points-with-eight-boards-543435)
+**F** Brooklyn Nets
+December 13, 2026
+Randle tallied 26 points (8-12 FG, 2-3 3Pt, 8-10 FT), eight rebounds and four assists across 32 minutes during Sunday's 115-105 loss to the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Buddy Hield](https://www.rotowire.com/basketball/player/buddy-hield-3884)[Back in starting lineup vs. Houston](https://www.rotowire.com/basketball/headlines/buddy-hield-news-back-in-starting-lineup-vs-houston-543434)
+**G** Chicago Bulls
+December 13, 2026
+Hield is [listed in the starting lineup](https://x.com/chicagobulls/status/2132243180691059156) for Sunday's game against the Rockets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Gary Payton](https://www.rotowire.com/basketball/player/gary-payton-3919)[Questionable to play Monday](https://www.rotowire.com/basketball/headlines/gary-payton-injury-questionable-to-play-monday-543433)
+**G** Golden State Warriors
+Knee
+December 13, 2026
+Payton is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_15PM.pdf) for Monday's game against the Grizzlies due to left knee swelling.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Iffy for Monday](https://www.rotowire.com/basketball/headlines/draymond-green-injury-iffy-for-monday-543432)
+**C** Golden State Warriors
+Shoulder
+December 13, 2026
+Green (shoulder) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_15PM.pdf) for Monday's game against the Grizzlies.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)[Probable for Monday](https://www.rotowire.com/basketball/headlines/dominick-barlow-injury-probable-for-monday-543431)
+**C** Philadelphia 76ers
+Knee
+December 13, 2026
+Barlow (knee) is [listed as probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf) for Monday's game against the Magic.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)[Remains out Monday](https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-remains-out-monday-543430)
+**F** Philadelphia 76ers
+Hamstring
+December 13, 2026
+Brown (hamstring) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf) for Monday's game versus Orlando.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)[Questionable to play Monday](https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-questionable-to-play-monday-543429)
+**F** Miami Heat
+Ankle
+December 13, 2026
+Larsson (ankle) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf) for Monday's game against the Bulls.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Dean Wade](https://www.rotowire.com/basketball/player/dean-wade-4893)[Ruled out for Monday](https://www.rotowire.com/basketball/headlines/dean-wade-injury-ruled-out-for-monday-543428)
+**F** Philadelphia 76ers
+Hamstring
+December 13, 2026
+Wade (hamstring) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf) in Monday's game against Orlando.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)[Questionable for Monday](https://www.rotowire.com/basketball/headlines/kyshawn-george-news-questionable-for-monday-543426)
 **G** Washington Wizards
@@ -136,64 +198,6 @@ Middleton ended with two points (1-3 FG), six rebounds, three assists and three 
 **F** Washington Wizards
 December 13, 2026
 Coulibaly ended with seven points (2-7 FG, 1-3 3Pt, 2-2 FT) and two rebounds over 22 minutes in Saturday's 96-90 loss to Charlotte.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Grant Williams](https://www.rotowire.com/basketball/player/grant-williams-4814)[Commits four turnovers Saturday](https://www.rotowire.com/basketball/headlines/grant-williams-news-commits-four-turnovers-saturday-543395)
-**F** Charlotte Hornets
-December 13, 2026
-Williams ended with two points (1-4 FG, 0-2 3Pt), four rebounds, four assists and one block across 19 minutes in Saturday's 96-90 win over Washington.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Leonard Miller](https://www.rotowire.com/basketball/player/leonard-miller-5804)[Ruled out Sunday](https://www.rotowire.com/basketball/headlines/leonard-miller-injury-ruled-out-sunday-543393)
-**F** Chicago Bulls
-Illness
-December 13, 2026
-Miller (illness) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_00PM.pdf) for Sunday's game versus Houston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Quinten Post](https://www.rotowire.com/basketball/player/quinten-post-6299)[Scores two points Saturday](https://www.rotowire.com/basketball/headlines/quinten-post-news-scores-two-points-saturday-543383)
-**C** Memphis Grizzlies
-December 13, 2026
-Post finished with two points (1-1 FG) and one rebound across four minutes in Saturday's 136-103 win over Milwaukee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Caris LeVert](https://www.rotowire.com/basketball/player/caris-levert-3914)[Rough season continues Saturday](https://www.rotowire.com/basketball/headlines/caris-levert-news-rough-season-continues-saturday-543381)
-**G** Milwaukee Bucks
-December 13, 2026
-LeVert finished with zero points (0-1 FG) and one assist over five minutes in Saturday's 136-103 loss to Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Jericho Sims](https://www.rotowire.com/basketball/player/jericho-sims-5389)[Grabs six rebounds in loss](https://www.rotowire.com/basketball/headlines/jericho-sims-news-grabs-six-rebounds-in-loss-543379)
-**C** Milwaukee Bucks
-December 13, 2026
-Sims ended with two points (1-2 FG), six rebounds and one assist over 12 minutes in Saturday's 136-103 loss to Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Jaylen Wells](https://www.rotowire.com/basketball/player/jaylen-wells-6305)[Another quiet game Saturday](https://www.rotowire.com/basketball/headlines/jaylen-wells-news-another-quiet-game-saturday-543376)
-**F** Memphis Grizzlies
-December 13, 2026
-Wells finished with eight points (3-5 FG, 2-3 3Pt), four rebounds and three assists across 20 minutes in Saturday's 136-103 win over Milwaukee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Payton Pritchard](https://www.rotowire.com/basketball/player/payton-pritchard-5131)[Ruled out against Nets](https://www.rotowire.com/basketball/headlines/payton-pritchard-injury-ruled-out-against-nets-543372)
-**G** Boston Celtics
-Personal
-December 13, 2026
-Pritchard (personal) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_10_15AM.pdf) for Sunday's game versus Brooklyn.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)[Recalled to NBA](https://www.rotowire.com/basketball/headlines/baba-miller-news-recalled-to-nba-543370)
-**F** Los Angeles Clippers
-December 13, 2026
-The Clippers [recalled](https://gleague.nba.com/transactions) Miller from the G League's San Diego Clippers on Saturday.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
