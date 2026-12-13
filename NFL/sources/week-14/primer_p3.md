@@ -1,6 +1,6 @@
-<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/3/ | fetched: 2026-12-10 10:03 ET -->
+<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/3/ | fetched: 2026-12-13 09:33 ET -->
 
-![The Primer: Week 14 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/jordan_love_christian_watson/716x316.jpg)
+![The Primer: Week 14 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/primer_week_14_fantasy_football_2026/716x316.jpg)
 [
   * 1](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/1/)[
   * 2](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/)
@@ -76,7 +76,7 @@ BAL -2.5, O/U 43.5
 | [Bucky Irving](https://www.fantasypros.com/nfl/players/bucky-irving.php)  | RB  | RB1  |  
 | [Sean Tucker](https://www.fantasypros.com/nfl/players/sean-tucker.php)  | RB  | RB4  |  
 | [Emeka Egbuka](https://www.fantasypros.com/nfl/players/emeka-egbuka.php)  | WR  | WR3  |  
-| [Chris Godwin](https://www.fantasypros.com/nfl/players/chris-godwin.php)  | WR  | TBD  |  
+| [Chris Godwin](https://www.fantasypros.com/nfl/players/chris-godwin.php)  | WR  | WR5  |  
 | [Tez Johnson](https://www.fantasypros.com/nfl/players/tez-johnson.php)  | WR  | WR5  |  
 | [Ted Hurst III](https://www.fantasypros.com/nfl/players/ted-hurst.php)  | WR  | WR5  |  
 | [Cade Otton](https://www.fantasypros.com/nfl/players/cade-otton.php)  | TE  | TE1  |  
@@ -88,7 +88,7 @@ BAL -2.5, O/U 43.5
 | [Justice Hill](https://www.fantasypros.com/nfl/players/justice-hill.php)  | RB  | RB3/4  |  
 | [Zay Flowers](https://www.fantasypros.com/nfl/players/zay-flowers.php)  | WR  | WR1  |  
 | [Ja’Kobi Lane](https://www.fantasypros.com/nfl/players/jakobi-lane.php)  | WR  | WR5  |  
-| [Rashod Bateman](https://www.fantasypros.com/nfl/players/rashod-bateman.php)  | WR  | WR5  |  
+| [Rashod Bateman](https://www.fantasypros.com/nfl/players/rashod-bateman.php)  | WR  | Doubtful  |  
 | [Devontez Walker](https://www.fantasypros.com/nfl/players/devontez-walker.php)  | WR  | WR6  |  
 | [Mark Andrews](https://www.fantasypros.com/nfl/players/mark-andrews.php)  | TE  | TE2  |  
 #### **Must-Start**
@@ -127,10 +127,10 @@ LV -3, O/U 43.5
 | [Justin Herbert](https://www.fantasypros.com/nfl/players/justin-herbert.php)  | QB  | QB2  |  
 | [Omarion Hampton](https://www.fantasypros.com/nfl/players/omarion-hampton.php)  | RB  | RB2  |  
 | [Keaton Mitchell](https://www.fantasypros.com/nfl/players/keaton-mitchell.php)  | RB  | RB4  |  
-| [Kimani Vidal](https://www.fantasypros.com/nfl/players/kimani-vidal.php)  | RB  | TBD  |  
+| [Kimani Vidal](https://www.fantasypros.com/nfl/players/kimani-vidal.php)  | RB  | Out  |  
 | [Ladd McConkey](https://www.fantasypros.com/nfl/players/ladd-mcconkey.php)  | WR  | WR2/3  |  
 | [Quentin Johnston](https://www.fantasypros.com/nfl/players/quentin-johnston.php)  | WR  | WR5/6  |  
-| [Tre’ Harris](https://www.fantasypros.com/nfl/players/tre-harris.php)  | WR  | TBD  |  
+| [Tre’ Harris](https://www.fantasypros.com/nfl/players/tre-harris.php)  | WR  | WR4/5  |  
 | [Oronde Gadsden II](https://www.fantasypros.com/nfl/players/oronde-gadsden-ii.php)  | TE  | TE2/3  |  
 #### **Raiders Players & Weekly Rankings**  
 | Player  | Position  | Rank  |  
@@ -192,8 +192,8 @@ SF -5.5, O/U 46.5
 | [Christian McCaffrey](https://www.fantasypros.com/nfl/players/christian-mccaffrey.php)  | RB  | RB1  |  
 | [Kaelon Black](https://www.fantasypros.com/nfl/players/kaelon-black.php)  | RB  | RB3/4  |  
 | [Mike Evans](https://www.fantasypros.com/nfl/players/mike-evans.php)  | WR  | WR1/2  |  
-| [Deebo Samuel Sr.](https://www.fantasypros.com/nfl/players/deebo-samuel.php)  | WR  | TBD  |  
-| [Keenan Allen](https://www.fantasypros.com/nfl/players/keenan-allen.php)  | WR  | WR2/3  |  
+| [Deebo Samuel Sr.](https://www.fantasypros.com/nfl/players/deebo-samuel.php)  | WR  | WR3  |  
+| [Keenan Allen](https://www.fantasypros.com/nfl/players/keenan-allen.php)  | WR  | WR3  |  
 | [George Kittle](https://www.fantasypros.com/nfl/players/george-kittle.php)  | TE  | TE1  |  
 #### **Must-Start**
 These are no-brainer MUST starts.
@@ -211,7 +211,9 @@ Since Week 10, [Konata Mumpfield](https://www.fantasypros.com/nfl/players/konata
 #### **Fantasy Football Flex & Deep Plays to Consider**
 Let’s fill out those flex spots.
 **[Keenan Allen (WR)](https://www.fantasypros.com/nfl/players/keenan-allen.php)**
-Last week, without [Deebo Samuel](https://www.fantasypros.com/nfl/players/deebo-samuel.php), [Keenan Allen](https://www.fantasypros.com/nfl/players/keenan-allen.php) was the WR8 in weekly scoring. Allen had a 68.4% route share with a 20.6% target share, 99 receiving yards (3.81 YPRR), one red zone target, one deep target, and a 27.3% first-read share. I expect him to be heavily utilized again this week. Over the last five games, the Rams have ranked 15th in yards per target against perimeter wide receivers. Allen is a strong flex play this week who could easily be a solid WR2 this week.
+Last week, without Deebo Samuel, Keenan Allen was the WR8 in weekly scoring. Allen had a 68.4% route share with a 20.6% target share, 99 receiving yards (3.81 YPRR), one red zone target, one deep target, and a 27.3% first-read share. Deebo Samuel is questionable and could possibly play this week. That could ding Allen’s usage, but there’s also a possibility that he’s highly targeted this week with Mike Evans clearly not 100%. Allen is a solid flex play with some added volatility if Samuel is active. Over the last five games, the Rams have ranked 15th in yards per target against perimeter wide receivers.
+**[Deebo Samuel Sr. (WR)](https://www.fantasypros.com/nfl/players/deebo-samuel.php)**
+Since Week 10, with Keenan Allen on the roster, Deebo Samuel has finished as the WR5, WR44, and WR13 in weekly scoring. He has added 3.3 rushing attempts and 42.3 rushing yards per game (one rushing score) which has helped his fantasy production a ton. Through the air, he has added a 68% route share, a 15.6% target share, 2.03 YPRR, 46 receiving yards per game, two red zone targets, and a 23% first-read share. Samuel is a viable flex option this week again. Over the last five games, the Rams have ranked 15th in yards per target against perimeter wide receivers.
 **[Tyler Higbee (TE)](https://www.fantasypros.com/nfl/players/tyler-higbee.php)**
 Since Week 10, [Tyler Higbee](https://www.fantasypros.com/nfl/players/tyler-higbee.php) has been the TE26 in fantasy points per game with only one week with double-digit PPR points. Since Week 10, he has had a 49.4% route share, a 14.1% target share, 1.64 YPRR, 21.3 receiving yards per game, two red zone targets, and an 18.6% first-read share. Higbee is a low-ceiling but viable streaming option this week. Over their last five games, the 49ers have ranked 17th in yards per target allowed to tight ends while giving up the sixth-most receiving fantasy points per game to the position.
 #### **Concerning Starts & Players to Fade**
@@ -220,8 +222,6 @@ Players in consideration for lineups, but temper your expectations this week.
 Since Week 10, [Matthew Stafford](https://www.fantasypros.com/nfl/players/matthew-stafford.php) has been the QB28 in fantasy points per game. Across his last two games, he has amassed a grand total of 14.8 fantasy points. Across his last five games, he has one outing with multiple passing touchdowns. He hasn’t had more than 250 passing yards in a game since Week 5. I don’t have high expectations for Stafford this week. He’s a low-end QB2 again. Over their last five games, the 49ers have allowed the ninth-fewest yards per attempt, the 13th-lowest CPOE, and the 12th-lowest EPA per dropback.
 **[Kyren Williams (RB)](https://www.fantasypros.com/nfl/players/kyren-williams.php)**
 Sean McVay has acknowledged that [Kyren Williams](https://www.fantasypros.com/nfl/players/kyren-williams.php)‘ toe injury has impacted his workload in recent weeks. It’s good to hear that, but it doesn’t make anyone feel any better for fantasy purposes. Since Week 10, Williams has had a 51.7% snap rate while averaging 11.6 touches and 37.4 total yards. In these three games, he has had a 60.8% route share and 15.5% target share. He has also only had five of the 17 red zone rushing attempts in this span for the backfield. Corum has been the primary red zone back. Unless Williams scores a touchdown this week, he’ll likely disappoint for fantasy. Over their last five games, the 49ers have allowed the second-lowest explosive run rate, the seventh-lowest rushing success rate, the second-lowest rushing yards over expectation per attempt, and the second-fewest yards per target (fewest receiving yards).
-**[Deebo Samuel Sr. (WR)](https://www.fantasypros.com/nfl/players/deebo-samuel.php)**
-[Deebo Samuel](https://www.fantasypros.com/nfl/players/deebo-samuel.php) opened the week with a DNP (shoulder). I’m expecting him to miss Week 14, but I’ll update his outlook on Friday.
 [MIN vs. NE](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/#min-ne) | [KC vs. CIN](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/#kc-cin) | [ATL vs. CLE](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/#atl-cle) | [TEN vs. DET](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/#ten-det) | [CHI vs. MIA](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/#chi-mia) | [DEN vs. NYJ](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/#den-nyj) | [IND vs. PHI](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/#ind-phi) | [HOU vs. WAS](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/#hou-was) | [NO vs. CAR](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/3/) | [TB vs. BAL](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/3/#tb-bal) | [LAC vs. LV](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/3/#lac-lv) | [LAR vs. SF](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/3/#lar-sf) | [NYG vs. SEA](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/4/) | [BUF vs. GB](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/4/#buf-gb) | [PIT vs. JAC](https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/4/#pit-jac)
 [![FantasyPros Fantasy Football My Playbook](https://cdn.fantasypros.com/wp-content/uploads/Stat-Category-Leader-3.jpg)](https://www.fantasypros.com/nfl/myplaybook/intro.php)
 [
@@ -237,7 +237,7 @@ Rate this article
 BoomBust
 [ ![](https://www.fantasypros.com/assets/images/google-icon-mono.svg) Add FantasyPros on Google ](https://www.google.com/preferences/source?q=fantasypros.com)
 ## More Articles
-[ ![6 Fantasy Football Lineup Landmines: Start/Sit Advice \(Week 14\)](https://cdn.fantasypros.com/wp-content/images/jaylen_warren_steelers_11-1/265x117.jpg) 6 Fantasy Football Lineup Landmines: Start/Sit Advice (Week 14) ![fp-headshot](https://images.fantasypros.com/images/experts/mike-fanelli-20220210.jpg) by **Mike Fanelli** | 3 min read ](https://www.fantasypros.com/2026/12/6-fantasy-football-lineup-landmines-start-sit-advice-week-14-2026/) [ ![Fantasy Football Playoff Strength of Schedule: Best & Worst Matchups \(Weeks 15-17\)](https://cdn.fantasypros.com/wp-content/images/shedeur_sanders_browns_6-1/265x117.jpg) Fantasy Football Playoff Strength of Schedule: Best & Worst Matchups (Weeks 15-17) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 9 min read ](https://www.fantasypros.com/2026/12/fantasy-football-playoff-strength-of-schedule-best-worst-matchups-weeks-15-17-2026/) [ ![NFL DFS Lineup Advice: Picks & Predictions \(Week 14\)](https://cdn.fantasypros.com/wp-content/images/carnell_tate_titans_11/265x117.jpg) NFL DFS Lineup Advice: Picks & Predictions (Week 14) ![fp-headshot](https://images.fantasypros.com/images/experts/josh-shepardson-20170426.jpg) by **Josh Shepardson** | 6 min read ](https://www.fantasypros.com/2026/12/nfl-dfs-lineup-advice-picks-predictions-week-14-2026/) [ ![6 Fantasy Football Smash Starts: Week 14 \(2026\)](https://cdn.fantasypros.com/wp-content/images/kc_concepcion_browns_6-1/265x117.jpg) 6 Fantasy Football Smash Starts: Week 14 (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/mike-fanelli-20220210.jpg) by **Mike Fanelli** | 3 min read ](https://www.fantasypros.com/2026/12/6-fantasy-football-smash-starts-week-14-2026/)
+[ ![Fantasy Football Week 14 Player Grades & Start/Sit Advice \(2026\)](https://cdn.fantasypros.com/wp-content/images/chuba_hubbard_panthers_11-1-1/265x117.jpg) Fantasy Football Week 14 Player Grades & Start/Sit Advice (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 5 min read ](https://www.fantasypros.com/2026/12/fantasy-football-week-14-player-grades-start-sit-advice-2026/) [ ![Fantasy Football Rankings, Tiers & Start/Sit Advice \(Week 14\)](https://cdn.fantasypros.com/wp-content/images/Luther_Burden_Bears_5/265x117.jpg) Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 14) ![fp-headshot](https://cdn.fantasypros.com/wp-content/uploads/fitz_avatar.png) by **Pat Fitzmaurice** | 6 min read ](https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-14-2026/) [ ![Fantasy Football: Last-Minute Advice for Week 14 \(2026\)](https://cdn.fantasypros.com/wp-content/images/matthew_golden_packers_7-1/265x117.jpg) Fantasy Football: Last-Minute Advice for Week 14 (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 2 min read ](https://www.fantasypros.com/2026/12/fantasy-football-last-minute-advice-for-week-14-2026/) [ ![5 Fantasy Football Waiver Wire Stashes: Week 14 \(2026\)](https://cdn.fantasypros.com/wp-content/images/Harrison_Wallace_CARDINALS_1-1/265x117.jpg) 5 Fantasy Football Waiver Wire Stashes: Week 14 (2026) ![fp-headshot](https://pbs.twimg.com/profile_images/1590203434426310661/sFkRSYrI.jpg) by **Frank Ammirante** | 2 min read ](https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-14-2026/)
 ## About Author
 ![fp-headshot](https://wordpress.fantasypros.com/wp-content/uploads/dbro_avatar.png)
 [Derek Brown ](https://www.fantasypros.com/news/correspondents/derek-brown.php)
@@ -251,5 +251,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ Week 14 Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-rb.php)[ Rest of Season Rankings ](https://www.fantasypros.com/nfl/rankings/ros-half-point-ppr-overall.php)[ Rest of Season Rankings ](https://www.fantasypros.com/nfl/rankings/ros-overall.php)[ Half-PPR Cheatsheet ](https://www.fantasypros.com/nfl/cheatsheets/half-ppr.php)[ Draft Half PPR RB Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-rb-cheatsheets.php)[ Half PPR Tight End Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-te-cheatsheets.php)[ Half PPR Wide Receiver Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-wr-cheatsheets.php)[ Individual Defensive Player Cheat Sheet Rankings ](https://www.fantasypros.com/nfl/rankings/idp.php)[ Kicker Rankings Cheat Sheet ](https://www.fantasypros.com/nfl/rankings/k.php)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65979e969a9d9f989f979e66uokewi0e0y626m606e6k6o646o626m)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65989d9799969999969c9c66uokewi0e0y646k6266606666606i6i)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
