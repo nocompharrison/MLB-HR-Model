@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 16:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 17:06 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13
 Get the best NBA bets today, with expert player prop picks on points and three-pointers, plus odds from top sportsbooks for Sunday's six-game Dec. 13 NBA slate.
@@ -37,31 +37,31 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Bijan Robinson](https://www.rotowire.com/football/player/bijan-robinson-16739)
+Quiet again before short TD late
+NFL
+Atlanta Falcons
+  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
+[Saquon Barkley](https://www.rotowire.com/football/player/saquon-barkley-12507)
+Held in check by Indy
+NFL
+Philadelphia Eagles
+  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
+[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
+Targets return to action next week
+NFL
+Detroit Lions
+  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Franz Wagner](https://www.rotowire.com/basketball/player/franz-wagner-5370)
+To be re-evaluated in 7-10 days
+NBA
+Orlando Magic
   * ![Indianapolis Colts](https://assets.rotowire.com/images/teamlogo/football/IND.svg?v=12)
 [Jonathan Taylor](https://www.rotowire.com/football/player/jonathan-taylor-14455)
 Tops century mark in Week 14 romp
 NFL
 Indianapolis Colts
-  * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
-Won't play Sunday
-NBA
-Indiana Pacers
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Mike Evans](https://www.rotowire.com/football/player/mike-evans-9253)
-Active in Week 14
-NFL
-San Francisco 49ers
-  * ![Las Vegas Raiders](https://assets.rotowire.com/images/teamlogo/football/LV.svg?v=12)
-[Brock Bowers](https://www.rotowire.com/football/player/brock-bowers-17693)
-Returns to lineup Sunday
-NFL
-Las Vegas Raiders
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
-Trending toward playing Monday
-NFL
-Jacksonville Jaguars
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -92,6 +92,11 @@ MLB
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Franz Wagner](https://www.rotowire.com/basketball/player/franz-wagner-5370)
+To be re-evaluated in 7-10 days
+NBA
+Orlando Magic
   * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
 [Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
 Won't play Sunday
@@ -112,14 +117,24 @@ Golden State Warriors
 Sniffs double-double with 16/3/9 line
 NBA
 Cleveland Cavaliers
-  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Desmond Bane](https://www.rotowire.com/basketball/player/desmond-bane-5159)
-Solid in victory
-NBA
-Orlando Magic
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
+[Bijan Robinson](https://www.rotowire.com/football/player/bijan-robinson-16739)
+Quiet again before short TD late
+NFL
+Atlanta Falcons
+  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
+[Saquon Barkley](https://www.rotowire.com/football/player/saquon-barkley-12507)
+Held in check by Indy
+NFL
+Philadelphia Eagles
+  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
+[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
+Targets return to action next week
+NFL
+Detroit Lions
   * ![Indianapolis Colts](https://assets.rotowire.com/images/teamlogo/football/IND.svg?v=12)
 [Jonathan Taylor](https://www.rotowire.com/football/player/jonathan-taylor-14455)
 Tops century mark in Week 14 romp
@@ -130,21 +145,6 @@ Indianapolis Colts
 Active in Week 14
 NFL
 San Francisco 49ers
-  * ![Las Vegas Raiders](https://assets.rotowire.com/images/teamlogo/football/LV.svg?v=12)
-[Brock Bowers](https://www.rotowire.com/football/player/brock-bowers-17693)
-Returns to lineup Sunday
-NFL
-Las Vegas Raiders
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
-Trending toward playing Monday
-NFL
-Jacksonville Jaguars
-  * ![Chicago Bears](https://assets.rotowire.com/images/teamlogo/football/CHI.svg?v=12)
-[D'Andre Swift](https://www.rotowire.com/football/player/dandre-swift-14394)
-Sidelined for first time in 2026
-NFL
-Chicago Bears
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
