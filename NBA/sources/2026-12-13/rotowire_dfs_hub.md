@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-13 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-13 18:49 ET -->
 
 # NBA DFS Picks Today
 December 13, 2026
@@ -24,6 +24,18 @@ Sunday, December 13 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (12) All NBA news Boston Celtics (BOS @ BKN) Brooklyn Nets (BOS @ BKN) Chicago Bulls (HOU @ CHI) Detroit Pistons (DET @ IND) Houston Rockets (HOU @ CHI) Indiana Pacers (DET @ IND) Los Angeles Clippers (LAC @ SAN) New Orleans Pelicans (NOP @ SAC) Oklahoma City Thunder (TOR @ OKC) Sacramento Kings (NOP @ SAC) San Antonio Spurs (LAC @ SAN) Toronto Raptors (TOR @ OKC)
 San Antonio SpursLAC @ SAN - 7:00 PM ET
+**[Harrison Barnes](https://www.rotowire.com/basketball/player/harrison-barnes-3305)** _F_ 6:36 PM ET
+#### Gets starting nod Sunday
+Barnes will start Sunday's game against the Clippers, Jeff McDonald of the San Antonio Express-News reports.
+Analysis
+Barnes will earn his third start of the season due to Dylan Harper (ankle) and De'Aaron Fox (hamstring) both being sidelined. Barnes is averaging 7.0 points, 1.0 rebounds, 1.5 assists and 1.0 three-pointers in 20.5 minutes as a starter in 2026-27.
+San Antonio SpursLAC @ SAN - 7:00 PM ET
+**[Julian Champagnie](https://www.rotowire.com/basketball/player/julian-champagnie-5728)** _F_ 6:33 PM ET
+#### Starting vs. Clippers
+Champagnie is in the starting lineup for Sunday's game against the Clippers, Jeff McDonald of the San Antonio Express-News reports.
+Analysis
+The Spurs will be without De'Aaron Fox (hamstring) and Dylan Harper (ankle), so they've been forced to adjust their starting unit. Champagnie has started 11 times this season, averaging 12.5 points, 4.5 rebounds and 2.0 assists per game while shooting 37.8 percent from three-point range when deployed with the first unit.
+San Antonio SpursLAC @ SAN - 7:00 PM ET
 **[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)** _C_ _Top_ 6:19 PM ET
 #### Good to go Sunday
 Wembanyama (hip) is available for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.
@@ -41,19 +53,7 @@ San Antonio SpursLAC @ SAN - 7:00 PM ET
 Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.
 Analysis
 Harper will sit out Sunday's home tilt due to right ankle soreness. De'Aaron Fox (hamstring) is also sidelined, leaving Stephon Castle and Jordan McLaughlin as the primary playmakers against the Clippers.
-Boston CelticsBOS @ BKN - 3:00 PM ET
-**[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)** _F_ _Top_ 6:03 PM ET
-#### Leads Boston to another win
-Tatum ended with 36 points (10-24 FG, 5-13 3Pt, 11-13 FT), six rebounds, 11 assists and one steal across 38 minutes in Sunday's 115-105 victory over Brooklyn.
-Analysis
-Tatum had 12 points in the first half. However, the 28-year-old was considerably more productive in the second half, scoring 24 points, including a 20-point third quarter. Tatum, who recorded his seventh double-double of the 2026-27 campaign Sunday, helped the Celtics erase an 11-point deficit en route to a fifth consecutive win, with the club also capturing an NBA Cup championship during that stretch. He's producing at an MVP level and is now averaging 26.7 points, 7.2 rebounds, 6.9 assists and 1.0 steals over 35.0 minutes per contest in 23 regular-season appearances.
-Brooklyn NetsBOS @ BKN - 3:00 PM ET
-**[Julius Randle](https://www.rotowire.com/basketball/player/julius-randle-3574)** _F_ _Top_ 5:55 PM ET
-#### Racks up 26 points with eight boards
-Randle tallied 26 points (8-12 FG, 2-3 3Pt, 8-10 FT), eight rebounds and four assists across 32 minutes during Sunday's 115-105 loss to the Celtics.
-Analysis
-Randle finished as Brooklyn's leading scorer for the third straight game while shooting better than 54.0 percent from the field in back-to-back outings. He tied for the team high in dimes, though his six turnovers were also the most by a Net by a wide margin, giving Randle 15 combined miscues over his last three contests. Over that stretch, he's averaging 27.3 points, 7.3 rebounds, 4.0 assists, 2.0 steals and 1.7 three-pointers on 50.0/31.3/92.0 shooting splits in 35.2 minutes.
-Show 5 more (18 remaining)
+Show 5 more (20 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -99,9 +99,9 @@ BullsConfirmedHome
 | SF  | Matas Buzelis  | $6,300  | 28.6  |  
 | SG  | Buddy Hield  | $5,600  | 27.3  |  
 **LAC @ SAS**
-O/U 219.57:00 PM ET
-ClippersExpectedAway
-_Implied_**105.0** _Spread_**+9.5**  
+O/U 218.57:00 PM ET
+ClippersConfirmedAway
+_Implied_**104.5** _Spread_**+9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Brook Lopez  | $5,300  | 23.1  |  
@@ -110,7 +110,7 @@ _Implied_**105.0** _Spread_**+9.5**
 | SF  | Derrick Jones  | $4,600  | 19.4  |  
 | SG  | Brandon Ingram  | $6,900  | 32.6  |  
 SpursConfirmedHome
-_Implied_**114.5** _Spread_**-9.5**  
+_Implied_**114.0** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Victor Wembanyama  | $12,000  | 78.7  |  

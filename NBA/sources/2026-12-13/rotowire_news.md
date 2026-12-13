@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,36 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Harrison Barnes](https://www.rotowire.com/basketball/player/harrison-barnes-3305)[Gets starting nod Sunday](https://www.rotowire.com/basketball/headlines/harrison-barnes-news-gets-starting-nod-sunday-543447)
+**F** San Antonio Spurs
+December 13, 2026
+Barnes will start Sunday's game against the Clippers, [Jeff McDonald of the San Antonio Express-News](https://x.com/JMcDonald_SAEN/status/2132256097901904090) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Julian Champagnie](https://www.rotowire.com/basketball/player/julian-champagnie-5728)[Starting vs. Clippers](https://www.rotowire.com/basketball/headlines/julian-champagnie-news-starting-vs-clippers-543445)
+**F** San Antonio Spurs
+December 13, 2026
+Champagnie is in the starting lineup for Sunday's game against the Clippers, [Jeff McDonald of the San Antonio Express-News](https://x.com/JMcDonald_SAEN/status/2132256097901904090) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Gary Trent](https://www.rotowire.com/basketball/player/gary-trent-4433)[Listed probable for Monday](https://www.rotowire.com/basketball/headlines/gary-trent-injury-listed-probable-for-monday-543444)
+**F** Milwaukee Bucks
+Groin
+December 13, 2026
+Trent (groin) is [listed as probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_00PM.pdf) for Monday's game against the Mavericks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Kyle Kuzma](https://www.rotowire.com/basketball/player/kyle-kuzma-4167)[Iffy for Monday](https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-iffy-for-monday-543443)
+**F** Milwaukee Bucks
+Groin
+December 13, 2026
+Kuzma (groin) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_00PM.pdf) for Monday's game against the Mavericks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)[Doubtful to play Monday](https://www.rotowire.com/basketball/headlines/kyrie-irving-injury-doubtful-to-play-monday-543442)
 **G** Dallas Mavericks
@@ -170,34 +200,6 @@ Walter [will start](https://x.com/Raptors/status/2132205399067484360?s=20) Sunda
 **F** Toronto Raptors
 December 13, 2026
 Graves is [not listed](https://x.com/Raptors/status/2132205399067484360?s=20) in the starting lineup for Sunday's game against the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Aday Mara](https://www.rotowire.com/basketball/player/aday-mara-6932)[Starting versus Toronto](https://www.rotowire.com/basketball/headlines/aday-mara-news-starting-versus-toronto-543417)
-**C** Oklahoma City Thunder
-December 13, 2026
-Mara will start Sunday's game versus Toronto, [Brandon Rahbar of DailyThunder.com](https://x.com/BrandonRahbar/status/2132204857427931593?s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Mitchell Robinson](https://www.rotowire.com/basketball/player/mitchell-robinson-4426)[Starting versus Brooklyn](https://www.rotowire.com/basketball/headlines/mitchell-robinson-news-starting-versus-brooklyn-543413)
-**C** Boston Celtics
-December 13, 2026
-Robinson will start Sunday's game against the Nets, [Sean Grande of NBC Sports Boston](https://x.com/SeanGrandePBP/status/2132197737550471236?a=MIaM5v4eW46A3pTRDoU&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Ron Harper](https://www.rotowire.com/basketball/player/ron-harper-5661)[Earning first start of season Sunday](https://www.rotowire.com/basketball/headlines/ron-harper-news-earning-first-start-of-season-sunday-543412)
-**F** Boston Celtics
-December 13, 2026
-Harper is listed in the starting lineup for Sunday's game against the Nets, [Sean Grande of NBC Sports Boston](https://x.com/SeanGrandePBP/status/2132197737550471236?s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)[Starting in Nets' debut](https://www.rotowire.com/basketball/headlines/trey-murphy-news-starting-in-nets-debut-543410)
-**F** Brooklyn Nets
-December 13, 2026
-Murphy will start Sunday's game against the Celtics, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2132198060122075367?s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

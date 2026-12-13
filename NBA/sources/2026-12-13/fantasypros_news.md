@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-13 16:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-13 18:49 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Victor Wembanyama](https://images.fantasypros.com/images/players/nba/5971/headshot/100x100.png)](https://www.fantasypros.com/nba/players/victor-wembanyama.php)
+C - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/victor-wembanyama.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/victor-wembanyama.php)  
+[» More News](https://www.fantasypros.com/nba/news/victor-wembanyama.php)
+[Victor Wembanyama (hip) off injury report Sunday](https://www.fantasypros.com/nba/news/626306/victor-wembanyama-hip-off-injury-report-sunday.php)  
+
+Sun, Dec 13th 6:33pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Victor Wembanyama (hip) is off of the injury report for Sunday night’s matchup between the San Antonio Spurs and Los Angeles Clippers according to Marc Stein. (Source: [Marc Stein on Twitter](https://x.com/thesteinline/status/2132251509215973765?a=Y_HQSxTu8BzuriHHvSw&s=46))
+**_Fantasy Impact:_** Wembanyama is good to go after passing through pregame shootaround without any issues, boosting a San Antonio lineup that will be missing Dylan Harper and De’Aaron Fox against the Clippers Sunday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Dylan Harper](https://images.fantasypros.com/images/players/nba/6307/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dylan-harper.php)
+G - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/dylan-harper.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/dylan-harper.php)  
+[» More News](https://www.fantasypros.com/nba/news/dylan-harper.php)
+[Dylan Harper (ankle) ruled out Sunday ](https://www.fantasypros.com/nba/news/626305/dylan-harper-ankle-ruled-out-sunday.php)  
+
+Sun, Dec 13th 6:31pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Dylan Harper (ankle) has been ruled out for Sunday’s contest between the San Antonio Spurs and Los Angeles Clippers according to Marc Stein. (Source: [Marc Stein on Twitter](https://x.com/thesteinline/status/2132251509215973765?a=Y_HQSxTu8BzuriHHvSw&s=46))
+**_Fantasy Impact:_** Harper will receive the night off after being unable to pass pregame tests on the ankle, with Stephon Castle and Jordan McLaughlin in line for increased backcourt responsibilities against the Clippers Sunday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Tyrese Haliburton](https://images.fantasypros.com/images/players/nba/5082/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyrese-haliburton.php)
 G - IND
 [» Rankings](https://www.fantasypros.com/nba/players/tyrese-haliburton.php)  
@@ -256,34 +284,6 @@ Sun, Dec 13th 9:16am EST
 By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
 Onyeka Okongwu put up 22 points (8-13 FG, 2-6 3PT, 4-4 FT), five rebounds, and three assists in Saturday's 121-114 win over the Trail Blazers. 
 **_Fantasy Impact:_** Okongwu has turned in back-to-back big performances for the Hawks. He just missed a triple-double this past Tuesday before eclipsing 20 points for the fourth time this season in Saturday's win. Through five games here in December, Okongwu has averaged 15.4 points, 7.2 boards, and 3.2 assists while shooting 51.7% from the field. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kingston Flemings](https://images.fantasypros.com/images/players/nba/6507/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kingston-flemings.php)
-G - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/kingston-flemings.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kingston-flemings.php)  
-[» More News](https://www.fantasypros.com/nba/news/kingston-flemings.php)
-[Kingston Flemings dishes out 17 assists in historic night](https://www.fantasypros.com/nba/news/626217/kingston-flemings-dishes-out-17-assists-historic-night.php)  
-
-Sun, Dec 13th 9:11am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Kingston Flemings scored 16 points (5-11 FG, 6-6 FT) to go with 17 assists and four rebounds in Saturday's 121-114 win over the Trail Blazers. 
-**_Fantasy Impact:_** Flemings has shown plenty of promise this season, and the eighth-overall pick in this past summer's draft made a little history for himself Saturday night. The rookie out of Houston, who won't turn 20 until next month, dished out the most assists ever in a single NBA game by a teenager. Flemings has been seeing increased usage for the beaten-up Hawks, and he obviously has serious potential in at least one category. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Nickeil Alexander-Walker](https://images.fantasypros.com/images/players/nba/4492/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)
-G - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/nickeil-alexander-walker.php)  
-[» More News](https://www.fantasypros.com/nba/news/nickeil-alexander-walker.php)
-[Nickeil Alexander-Walker goes for 24 points in Saturday's win](https://www.fantasypros.com/nba/news/626216/nickeil-alexander-walker-goes-24-points-saturdays-win.php)  
-
-Sun, Dec 13th 9:00am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Nickeil Alexander-Walker scored 24 points (7-17 FG, 3-8 3PT, 7-7 FT) in Saturday's 121-114 win over the Trail Blazers.
-**_Fantasy Impact:_** Alexander-Walker reached 20 points for the third straight game Saturday night, leading the Hawks in scoring during a big comeback win on the road. Alexander-Walker is putting up 20.5 points and 3.1 treys per game while shooting over 90.0% from the free-throw line through 24 games this season. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
