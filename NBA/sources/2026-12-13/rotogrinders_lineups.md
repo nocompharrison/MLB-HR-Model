@@ -1,4 +1,4 @@
-<!-- source: https://rotogrinders.com/lineups/nba | fetched: 2026-12-13 11:04 ET -->
+<!-- source: https://rotogrinders.com/lineups/nba | fetched: 2026-12-13 16:04 ET -->
 
 Admin 
   * [NFL](https://rotogrinders.com/lineups/nfl?site=draftkings)
@@ -22,29 +22,25 @@ Max Salary: 12000
 3:00 PM ET
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/BOS.png) Boston Celtics
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/BKN.png) Brooklyn Nets
-[110.5](https://rotogrinders.com/nba/odds) (-324)
-212.5 O/U
-[102](https://rotogrinders.com/nba/odds) (+261)
-lineup not released
+[110.5](https://rotogrinders.com/nba/odds) (-316)
+213.5 O/U
+[103](https://rotogrinders.com/nba/odds) (+255)
 Starters
   * [Derrick White](https://rotogrinders.com/players/derrick-white-37858) PG $5.7K
+  * [Ron Harper](https://rotogrinders.com/players/ron-harper-3583585) SG/SF $3K
   * [Jordan Walsh](https://rotogrinders.com/players/jordan-walsh-4878181) SG $3.5K
-  * [Paul George](https://rotogrinders.com/players/paul-george-1245) SF/PF $7.4K
   * [Jayson Tatum](https://rotogrinders.com/players/jayson-tatum-37782) SF/PF $10K
-  * [Neemias Queta](https://rotogrinders.com/players/neemias-queta-3005606) C $5K
+  * [Mitchell Robinson](https://rotogrinders.com/players/mitchell-robinson-408821) C $3.7K
 
 Bench
-  * [Mitchell Robinson](https://rotogrinders.com/players/mitchell-robinson-408821) C $3.7K
   * [Baylor Scheierman](https://rotogrinders.com/players/baylor-scheierman-6412744) SG/SF $3.9K
   * [Sam Hauser](https://rotogrinders.com/players/sam-hauser-3022247) SF/PF $3.6K
   * [Hugo Gonzalez](https://rotogrinders.com/players/hugo-gonzalez-8998149) SG $3.1K
   * [Luka Garza](https://rotogrinders.com/players/luka-garza-3005208) C $3.1K
   * [Mike Conley](https://rotogrinders.com/players/mike-conley-1062) PG $3K
   * [Chris Cenac](https://rotogrinders.com/players/chris-cenac-12761261) C $3K
-  * [Ron Harper](https://rotogrinders.com/players/ron-harper-3583585) SG/SF $3K
 
 
-lineup not released
 Starters
   * [Mikel Brown](https://rotogrinders.com/players/mikel-brown-12761278) PG/SG $5.5K
   * [Trey Murphy](https://rotogrinders.com/players/trey-murphy-3005416) SG/SF $6.3K
@@ -66,37 +62,33 @@ Admin
 3:30 PM ET
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/TOR.png) Toronto Raptors
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/OKC.png) Oklahoma City Thunder
-[108.5](https://rotogrinders.com/nba/odds) (+164)
+[109.5](https://rotogrinders.com/nba/odds) (+136)
 222.5 O/U
-[114](https://rotogrinders.com/nba/odds) (-197)
-lineup not released
+[113](https://rotogrinders.com/nba/odds) (-162)
 Starters
   * [Immanuel Quickley](https://rotogrinders.com/players/immanuel-quickley-2439514) PG $7.1K
   * [RJ Barrett](https://rotogrinders.com/players/rj-barrett-1115150) SF $7.7K
-  * [Allen Graves](https://rotogrinders.com/players/allen-graves-12761742) SF/PF $4.7K
+  * [Ja'Kobe Walter](https://rotogrinders.com/players/ja-kobe-walter-6413261) SG/SF $4.9K
   * [Scottie Barnes](https://rotogrinders.com/players/scottie-barnes-3005154) PG/SF $9.9K
   * [Jakob Poeltl](https://rotogrinders.com/players/jakob-poeltl-35187) C $5.9K
 
 Bench
-  * [Collin Murray-Boyles](https://rotogrinders.com/players/collin-murray-boyles-8985962) PF/C $4.8K
-  * [Ja'Kobe Walter](https://rotogrinders.com/players/ja-kobe-walter-6413261) SG/SF $4.9K
   * [Jamal Shead](https://rotogrinders.com/players/jamal-shead-6413259) PG/SG $4.5K
+  * [Allen Graves](https://rotogrinders.com/players/allen-graves-12761742) SF/PF $4.7K
   * [Jamison Battle](https://rotogrinders.com/players/jamison-battle-6998287) SF/PF $4.1K
   * [Alijah Martin](https://rotogrinders.com/players/alijah-martin-8998663) SG $3.2K
   * [Nate Bittle](https://rotogrinders.com/players/nate-bittle-13656898) C $3K
   * [Kyle Anderson](https://rotogrinders.com/players/kyle-anderson-18615) SF/PF $3K
 
 
-lineup not released
 Starters
   * [Shai Gilgeous-Alexander](https://rotogrinders.com/players/shai-gilgeous-alexander-408990) PG $10.2K
   * [Jared McCain](https://rotogrinders.com/players/jared-mccain-6413162) PG/SG $5.3K
   * [Ajay Mitchell](https://rotogrinders.com/players/ajay-mitchell-6413121) PG/SF $6.1K
   * [Alex Caruso](https://rotogrinders.com/players/alex-caruso-37888) PF $5.2K
-  * [Isaiah Hartenstein](https://rotogrinders.com/players/isaiah-hartenstein-570142) C $6.2K
+  * [Aday Mara](https://rotogrinders.com/players/aday-mara-12761612) PF/C $5.8K
 
 Bench
-  * [Aday Mara](https://rotogrinders.com/players/aday-mara-12761612) PF/C $5.8K
   * [Kenrich Williams](https://rotogrinders.com/players/kenrich-williams-570179) SF/PF $4.3K
   * [Bennett Stirtz](https://rotogrinders.com/players/bennett-stirtz-12761611) PG/SG $4.2K
   * [Jaylin Williams](https://rotogrinders.com/players/jaylin-williams-3588097) C $4.4K
@@ -109,9 +101,9 @@ Admin
 5:00 PM ET
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/DET.png) Detroit Pistons
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/IND.png) Indiana Pacers
-[108.5](https://rotogrinders.com/nba/odds) (+103)
+[108](https://rotogrinders.com/nba/odds) (+110)
 218.5 O/U
-[110](https://rotogrinders.com/nba/odds) (-121)
+[110.5](https://rotogrinders.com/nba/odds) (-130)
 lineup not released
 Starters
   * [Daniss Jenkins](https://rotogrinders.com/players/daniss-jenkins-6447997) PG/SG $6.3K
@@ -132,14 +124,13 @@ Bench
 
 lineup not released
 Starters
-  * [Tyrese Haliburton](https://rotogrinders.com/players/tyrese-haliburton-2439613) PG $7.8K
   * [Andrew Nembhard](https://rotogrinders.com/players/andrew-nembhard-3587792) PG/SG $6K
   * [Aaron Nesmith](https://rotogrinders.com/players/aaron-nesmith-2439096) SG/SF $4.8K
+  * [Kelly Oubre](https://rotogrinders.com/players/kelly-oubre-18925) SG/SF $4.9K
   * [Pascal Siakam](https://rotogrinders.com/players/pascal-siakam-35186) PF $7.4K
   * [Ivica Zubac](https://rotogrinders.com/players/ivica-zubac-35226) C $6.2K
 
 Bench
-  * [Kelly Oubre](https://rotogrinders.com/players/kelly-oubre-18925) SG/SF $4.9K
   * [Obi Toppin](https://rotogrinders.com/players/obi-toppin-2439136) PF/C $3.9K
   * [T.J. McConnell](https://rotogrinders.com/players/t-j-mcconnell-18956) PG $4K
   * [Jay Huff](https://rotogrinders.com/players/jay-huff-3028281) C $3.5K
@@ -153,9 +144,9 @@ Admin
 6:00 PM ET
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/HOU.png) Houston Rockets
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/CHI.png) Chicago Bulls
-[118.5](https://rotogrinders.com/nba/odds) (-440)
-226.5 O/U
-[108](https://rotogrinders.com/nba/odds) (+343)
+[119](https://rotogrinders.com/nba/odds) (-440)
+227.5 O/U
+[108.5](https://rotogrinders.com/nba/odds) (+343)
 lineup not released
 Starters
   * [Fred VanVleet](https://rotogrinders.com/players/fred-vanvleet-36011) PG $6.1K
@@ -192,7 +183,6 @@ Bench
   * [Jordan Hawkins](https://rotogrinders.com/players/jordan-hawkins-4878506) SG $3.4K
   * [Dailyn Swain](https://rotogrinders.com/players/dailyn-swain-12761319) SF/PF $3.3K
   * [Zach Collins](https://rotogrinders.com/players/zach-collins-37866) C $3K
-  * [Leonard Miller](https://rotogrinders.com/players/leonard-miller-4874401) C $3K
 
 
 Admin 
@@ -245,9 +235,9 @@ Admin
 9:00 PM ET
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/NOP.png) New Orleans Pelicans
 ![](https://rical-images.s3.amazonaws.com/team-logos/nba/SAC.png) Sacramento Kings
-[118](https://rotogrinders.com/nba/odds) (-179)
-231.5 O/U
-[113.5](https://rotogrinders.com/nba/odds) (+150)
+[117.5](https://rotogrinders.com/nba/odds) (-179)
+230.5 O/U
+[113](https://rotogrinders.com/nba/odds) (+150)
 lineup not released
 Starters
   * [Jeremiah Fears](https://rotogrinders.com/players/jeremiah-fears-8985792) PG $6.7K
@@ -348,5 +338,5 @@ Actual Fantasy Points are listed in purple for all past games
   * (PLR) Projected Long Reliever listed below confirmed started
 
 
-![dot image pixel](https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Sun%2C%2013%20Dec%202026%2016%3A00%3A36%20GMT&n=5&b=NBA%20Starting%20Lineups%3A%20Today's%20Daily%20Lineups&.yp=10092656&f=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&enc=UTF-8&gpp=DBABLA~BVQqAAAAAAKA.QA&gpp_sid=7&yv=1.17.2&tagmgr=gtm)![](https://t.co/1/i/adsct?bci=5&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=10baaf56-4a5f-45ac-a7a4-222dabdf584c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=12&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=5&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=10baaf56-4a5f-45ac-a7a4-222dabdf584c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=12&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/1/i/adsct?bci=5&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=863bd2a7-09cd-47c5-8026-b708f02e6941&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=15&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=ofdnx&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=5&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=863bd2a7-09cd-47c5-8026-b708f02e6941&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=15&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=ofdnx&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9350e85c-da40-4b65-99ec-c6866945f260&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=9&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=173&tw_session_id=1797177637123-522098283&tw_session_start=1&twpid=tw.1792524900696.62101952620132280&txn_id=o9guv&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9350e85c-da40-4b65-99ec-c6866945f260&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=9&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=173&tw_session_id=1797177637123-522098283&tw_session_start=1&twpid=tw.1792524900696.62101952620132280&txn_id=o9guv&type=javascript&version=2.4.14)![](https://my.rtmark.net/img.gif?f=sync&partner=b8639fe8715744570833100e36388ff37b323eb7a8387a74003ddde2f849e30c&ttl=&rurl=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba)![](https://t.co/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b4a26c68-8359-40ab-a8a6-3681dac32532&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7653&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=o9guv&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b4a26c68-8359-40ab-a8a6-3681dac32532&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7653&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=o9guv&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=254be7cb-e031-47d1-a087-74e72da965a3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7655&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=254be7cb-e031-47d1-a087-74e72da965a3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7655&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=23451240-ce8b-44ee-af15-28e63fc01aae&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7657&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=ofdnx&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=23451240-ce8b-44ee-af15-28e63fc01aae&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=09eb2d24-1e5a-4a62-84a7-cd27255ea7c3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7657&tw_iframe_status=0&tw_pid_src=2&tw_session_count=173&tw_session_id=1797177637123-522098283&twpid=tw.1792524900696.62101952620132280&txn_id=ofdnx&type=javascript&version=2.4.14)
+![dot image pixel](https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Sun%2C%2013%20Dec%202026%2021%3A00%3A38%20GMT&n=5&b=NBA%20Starting%20Lineups%3A%20Today's%20Daily%20Lineups&.yp=10092656&f=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&enc=UTF-8&gpp=DBABLA~BVQqAAAAAAKA.QA&gpp_sid=7&yv=1.17.2&tagmgr=gtm)![](https://t.co/1/i/adsct?bci=5&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=490b1f0d-1273-425b-9a6d-6ced4e9e9b86&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=5&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=490b1f0d-1273-425b-9a6d-6ced4e9e9b86&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/1/i/adsct?bci=5&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=9514d61e-4380-445b-93f8-06f750cbf986&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=ofdnx&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=5&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=9514d61e-4380-445b-93f8-06f750cbf986&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=ofdnx&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=94d256fb-9990-4b7b-88b2-0b38e25bfd62&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=174&tw_session_id=1797195638308-24854493&tw_session_start=1&twpid=tw.1792524900696.62101952620132280&txn_id=o9guv&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=94d256fb-9990-4b7b-88b2-0b38e25bfd62&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=174&tw_session_id=1797195638308-24854493&tw_session_start=1&twpid=tw.1792524900696.62101952620132280&txn_id=o9guv&type=javascript&version=2.4.14)![](https://my.rtmark.net/img.gif?f=sync&partner=b8639fe8715744570833100e36388ff37b323eb7a8387a74003ddde2f849e30c&ttl=&rurl=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba)![](https://t.co/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=842b5359-0e2e-48c9-80a1-7155e60e8732&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7811&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=o9guv&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=842b5359-0e2e-48c9-80a1-7155e60e8732&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7811&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=o9guv&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=392ee75b-c578-47f5-93a2-6d7a43f97722&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7813&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=392ee75b-c578-47f5-93a2-6d7a43f97722&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7813&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=d69b67df-b76a-4000-9b43-0e8f65c33b8d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7814&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=ofdnx&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=5&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=d69b67df-b76a-4000-9b43-0e8f65c33b8d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d5f66f2d-f61a-4e0d-8bf4-9796be5302f5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Frotogrinders.com%2Flineups%2Fnba&tw_engaged_ms=7814&tw_iframe_status=0&tw_pid_src=2&tw_session_count=174&tw_session_id=1797195638308-24854493&twpid=tw.1792524900696.62101952620132280&txn_id=ofdnx&type=javascript&version=2.4.14)
 

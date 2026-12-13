@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-13 11:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-13 16:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,188 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Tyrese Haliburton](https://images.fantasypros.com/images/players/nba/5082/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyrese-haliburton.php)
+G - IND
+[» Rankings](https://www.fantasypros.com/nba/players/tyrese-haliburton.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/tyrese-haliburton.php)  
+[» More News](https://www.fantasypros.com/nba/news/tyrese-haliburton.php)
+[Tyrese Haliburton (calf) ruled out Sunday](https://www.fantasypros.com/nba/news/626267/tyrese-haliburton-calf-ruled-out-sunday.php)  
+
+Sun, Dec 13th 3:36pm EST  
+By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
+Tyrese Haliburton has been ruled out for Sunday's game against the Detroit Pistons. (Source: [Tony East on X](https://x.com/TonyREast/status/2132208886941896797?a=2BFc4BKaMsAUE9Sk8dc&s=20))
+**_Fantasy Impact:_** Haliburton began experiencing calf tightness during Saturday's practice and will be unable to play through the injury Sunday. Indiana Pacers head coach Rick Carlisle said Haliburton felt good in the morning but experienced discomfort later in the afternoon. An MRI came back clean, and he is currently undergoing treatment. His next opportunity to return comes Wednesday against the Golden State Warriors. With him sidelined, Kelly Oubre and T.J. McConnell are candidates for increased minutes.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
+G - LAL
+[» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/luka-doncic.php)  
+[» More News](https://www.fantasypros.com/nba/news/luka-doncic.php)
+[Luka Doncic (calf) practices Sunday](https://www.fantasypros.com/nba/news/626266/luka-doncic-calf-practices-sunday.php)  
+
+Sun, Dec 13th 3:36pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Luka Doncic (calf) practiced for the Los Angeles Lakers Sunday according to Jovan Buha. (Source: [Jovan Buha on Twitter ](https://x.com/jovanbuha/status/2132208422875722220?a=7C8S-4NFtCPoQJVldxU&s=46))
+**_Fantasy Impact:_** Doncic sat out Thursday night due to the calf injury, with the superstar wing looking to progress enough to return to the Lakers starting five for head coach JJ Redick Monday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Paul George](https://images.fantasypros.com/images/players/nba/2169/headshot/100x100.png)](https://www.fantasypros.com/nba/players/paul-george.php)
+F - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/paul-george.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/paul-george.php)  
+[» More News](https://www.fantasypros.com/nba/news/paul-george.php)
+[Paul George (rest) ruled out Sunday](https://www.fantasypros.com/nba/news/626257/paul-george-rest-ruled-out-sunday.php)  
+
+Sun, Dec 13th 2:41pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Paul George (rest) has been ruled out for Sunday’s matchup between the Boston Celtics and Brooklyn Nets the team announced. (Source: [Boston Celtics on Twitter ](https://x.com/celtics/status/2132182689415315933?a=Xd4BkbTh87sf2zLcsgI&s=46))
+**_Fantasy Impact:_** George will receive the first leg of a back-to-back off for head coach Joe Mazzulla, with Sam Hauser, Jordan Walsh, Baylor Scheierman, and Hugo Gonzalez to see increased minutes against the Nets Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Neemias Queta](https://images.fantasypros.com/images/players/nba/5349/headshot/100x100.png)](https://www.fantasypros.com/nba/players/neemias-queta.php)
+C - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/neemias-queta.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/neemias-queta.php)  
+[» More News](https://www.fantasypros.com/nba/news/neemias-queta.php)
+[Neemias Queta (rest) ruled out Sunday](https://www.fantasypros.com/nba/news/626256/neemias-queta-rest-ruled-out-sunday.php)  
+
+Sun, Dec 13th 2:38pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Neeimas Queta (rest) has been ruled out for Sunday’s contest between the Boston Celtics and Brooklyn Nets the team announced. (Source: [Boston Celtics on Twitter ](https://x.com/celtics/status/2132182689415315933?a=Xd4BkbTh87sf2zLcsgI&s=46))
+**_Fantasy Impact:_** Queta will sit out the first leg of a back-to-back for head coach Joe Mazzulla, with Mitchell Robinson and Luka Garza consume the available minutes at center against the Nets Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Collin Murray-Boyles](https://images.fantasypros.com/images/players/nba/6326/headshot/100x100.png)](https://www.fantasypros.com/nba/players/collin-murray-boyles.php)
+F - TOR
+[» Rankings](https://www.fantasypros.com/nba/players/collin-murray-boyles.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/collin-murray-boyles.php)  
+[» More News](https://www.fantasypros.com/nba/news/collin-murray-boyles.php)
+[Collin Murray-Boyles (shin) ruled out Sunday ](https://www.fantasypros.com/nba/news/626255/collin-murray-boyles-shin-ruled-out-sunday.php)  
+
+Sun, Dec 13th 2:32pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Collin Murray-Boyles (shin) has been ruled out for Sunday’s contest between the Toronto Raptors and Oklahoma City Thunder according to Brandon Rahbar. (Source: [Brandon Rahbar on Twitter ](https://x.com/brandonrahbar/status/2132191126484549635?a=m3N8UhsF8ZLYB_GAKW4&s=46))
+**_Fantasy Impact:_** Murray-Boyles will not suit up after carrying a questionable tag with the shin injury, with RJ Barrett to see even more minutes against the Thunder Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Isaiah Hartenstein](https://images.fantasypros.com/images/players/nba/3333/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-hartenstein.php)
+C - OKC
+[» Rankings](https://www.fantasypros.com/nba/players/isaiah-hartenstein.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/isaiah-hartenstein.php)  
+[» More News](https://www.fantasypros.com/nba/news/isaiah-hartenstein.php)
+[Isaiah Hartenstein (back) ruled out Sunday ](https://www.fantasypros.com/nba/news/626254/isaiah-hartenstein-back-ruled-out-sunday.php)  
+
+Sun, Dec 13th 2:28pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Isaiah Hartenstein (back) has been ruled out for Sunday’s contest between the Oklahoma City Thunder and Toronto Raptors according to Brandon Rahbar. (Source: [Brandon Rahbar on Twitter ](https://x.com/brandonrahbar/status/2132185512681373949?a=Nugj9QVs5-BEx8XOLZU&s=46))
+**_Fantasy Impact:_** Hartenstein will receive the afternoon off while dealing with back spasms, with Aday Mara and Jaylin Williams to see increased minutes against the Raptors Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![AJ Dybantsa](https://images.fantasypros.com/images/players/nba/6502/headshot/100x100.png)](https://www.fantasypros.com/nba/players/aj-dybantsa.php)
+F - WAS
+[» Rankings](https://www.fantasypros.com/nba/players/aj-dybantsa.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/aj-dybantsa.php)  
+[» More News](https://www.fantasypros.com/nba/news/aj-dybantsa.php)
+[AJ Dybantsa records double-double Saturday against Hornets](https://www.fantasypros.com/nba/news/626239/aj-dybantsa-records-double-double-saturday-against-hornets.php)  
+
+Sun, Dec 13th 12:52pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+AJ Dybantsa recorded a double-double for the Wizards Saturday, grabbing 10 rebounds and chipping in 12 points (4-13 FG, 0-3 3PT, 4-4 FT) while also dishing out one assist and blocking one shot in a 96-90 loss to the Hornets.
+**_Fantasy Impact:_** Dybantsa continues a solid stretch on both ends of the floor, grabbing six or more rebounds and scoring 12 or more points in each of his last five games. The rookie offers explosive potential in the Washington starting five on a nightly basis, averaging 17.1 points and 7.7 rebounds per game while carrying a usage rate of 23.9% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Trae Young](https://images.fantasypros.com/images/players/nba/3473/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trae-young.php)
+G - WAS
+[» Rankings](https://www.fantasypros.com/nba/players/trae-young.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/trae-young.php)  
+[» More News](https://www.fantasypros.com/nba/news/trae-young.php)
+[Trae Young leads offense Saturday against Hornets](https://www.fantasypros.com/nba/news/626238/trae-young-leads-offense-saturday-against-hornets.php)  
+
+Sun, Dec 13th 12:47pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Trae Young led the Wizards offense Saturday, scoring 16 points (6-16 FG, 2-6 3PT, 2-2 FT) while also dishing out four assists, blocking one shot, and grabbing one rebound in a 96-90 loss to the Hornets.
+**_Fantasy Impact:_** Young continues a solid stretch on the offensive end of the floor, finishing with four or more assists and 12 or more points in each of his last five games. The guard remains one of the more stable options in an underperforming Washington starting five to this point, averaging 17.5 points and 8.9 assists per game to go along with a usage rate of 21.7% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Anthony Davis](https://images.fantasypros.com/images/players/nba/2746/headshot/100x100.png)](https://www.fantasypros.com/nba/players/anthony-davis.php)
+F - WAS
+[» Rankings](https://www.fantasypros.com/nba/players/anthony-davis.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/anthony-davis.php)  
+[» More News](https://www.fantasypros.com/nba/news/anthony-davis.php)
+[Anthony Davis fills stat sheet in Saturday's loss to Hornets](https://www.fantasypros.com/nba/news/626237/anthony-davis-fills-stat-sheet-saturdays-loss-to-hornets.php)  
+
+Sun, Dec 13th 12:41pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Anthony Davis filled the stat sheet for the Wizards Saturday, recording three steals, dishing out two assists, grabbing 11 rebounds, blocking three shots, and chipping in 12 points (5-12 FG, 2-3 FT) in a 96-90 loss to the Hornets.
+**_Fantasy Impact:_** Davis continues a solid stretch on both ends of the floor, blocking one or more shots, dishing out two or more assists, grabbing 10 or more rebounds, and scoring 12 or more points in each of his last five games. The 33-year-old remains one of the more stable options in the Washington starting five to this point, averaging 24.5 points, 10.8 rebounds, and 1.5 blocks per game while posting a usage rate of 27.6% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Moussa Diabate](https://images.fantasypros.com/images/players/nba/5517/headshot/100x100.png)](https://www.fantasypros.com/nba/players/moussa-diabate.php)
+F - CHA
+[» Rankings](https://www.fantasypros.com/nba/players/moussa-diabate.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/moussa-diabate.php)  
+[» More News](https://www.fantasypros.com/nba/news/moussa-diabate.php)
+[Moussa Diabate posts double-double Saturday against Wizards](https://www.fantasypros.com/nba/news/626236/moussa-diabate-posts-double-double-saturday-against-wizards.php)  
+
+Sun, Dec 13th 12:36pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Moussa Diabate posted a double-double for the Hornets Saturday, grabbing 10 rebounds and chipping in 11 points (5-8 FG, 1-2 FT) while also dishing out one assist, recording two steals, and blocking one shot in a 96-90 win over the Wizards.
+**_Fantasy Impact:_** Diabate continues a modest stretch on both ends of the floor, finishing with seven or more rebounds and seven or more points in each of his last five contests. The forward has provided the Charlotte lineup with a reliable option alongside the impactful duo of Brandon Miller and Coby White to this point, averaging 10.6 points and 10.4 rebounds per game to go along with a 13.0% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Coby White](https://images.fantasypros.com/images/players/nba/4472/headshot/100x100.png)](https://www.fantasypros.com/nba/players/coby-white.php)
+G - CHA
+[» Rankings](https://www.fantasypros.com/nba/players/coby-white.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/coby-white.php)  
+[» More News](https://www.fantasypros.com/nba/news/coby-white.php)
+[Coby White fills stat sheet Saturday against Wizards](https://www.fantasypros.com/nba/news/626235/coby-white-fills-stat-sheet-saturday-against-wizards.php)  
+
+Sun, Dec 13th 12:32pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Coby White filled the stat sheet for the Hornets Saturday, dishing out eight assists, recording two steals, grabbing two rebounds, blocking one shot, and chipping in 16 points (6-20 FG, 2-9 3PT, 2-2 FT) in a 96-90 win over the Wizards.
+**_Fantasy Impact:_** White continues a steady stretch on both ends of the floor, dishing out two or more assists, grabbing two or more rebounds, and scoring 16 or more points in each of his last five games. The guard remains one of the few impactful options as part of a shorthanded Charlotte lineup to this point, averaging 17.7 points and 4.4 assists per game to go along with a 30.8% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Brandon Miller](https://images.fantasypros.com/images/players/nba/5982/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-miller.php)
+F - CHA
+[» Rankings](https://www.fantasypros.com/nba/players/brandon-miller.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/brandon-miller.php)  
+[» More News](https://www.fantasypros.com/nba/news/brandon-miller.php)
+[Brandon Miller leads offense in Saturday's win over Wizards](https://www.fantasypros.com/nba/news/626234/brandon-miller-leads-offense-saturdays-win-over-wizards.php)  
+
+Sun, Dec 13th 12:28pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Brandon Miller led the Hornets offense Saturday night, scoring 25 points (9-17 FG, 4-10 3PT, 3-3 FT) while also grabbing nine rebounds, blocking two shots, dishing out one assist, and recording one steal in a 96-90 win over the Wizards.
+**_Fantasy Impact:_** Miller continues a solid stretch on both ends of the floor, grabbing three or more rebounds and scoring 11 or more points in each of his last five contests. The 24-year-old remains one of the few reliable options as part of an underperforming Charlotte starting five, averaging 19.4 points and 4.4 rebounds per game while posting a usage rate of 30.1% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Payton Pritchard](https://images.fantasypros.com/images/players/nba/5097/headshot/100x100.png)](https://www.fantasypros.com/nba/players/payton-pritchard.php)
+G - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/payton-pritchard.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/payton-pritchard.php)  
+[» More News](https://www.fantasypros.com/nba/news/payton-pritchard.php)
+[Payton Pritchard (personal) ruled out Sunday](https://www.fantasypros.com/nba/news/626224/payton-pritchard-personal-ruled-out-sunday.php)  
+
+Sun, Dec 13th 11:22am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Payton Pritchard (personal) has been ruled out for Sunday’s contest between the Boston Celtics and Brooklyn Nets the team announced. (Source: [Boston Celtics on Twitter ](https://x.com/celtics/status/2132123080298561953?a=rCoSCrllTy8Iyo1J35Y&s=46))
+**_Fantasy Impact:_** Pritchard’s absence will result in Hugo Gonzalez, Jordan Walsh, and Baylor Scheierman likely seeing increased minutes against the Nets for head coach Joe Mazzulla Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Cam Spencer](https://images.fantasypros.com/images/players/nba/6196/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cam-spencer.php)
 G - MEM
 [» Rankings](https://www.fantasypros.com/nba/players/cam-spencer.php)  
@@ -103,188 +285,6 @@ By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php
 Nickeil Alexander-Walker scored 24 points (7-17 FG, 3-8 3PT, 7-7 FT) in Saturday's 121-114 win over the Trail Blazers.
 **_Fantasy Impact:_** Alexander-Walker reached 20 points for the third straight game Saturday night, leading the Hawks in scoring during a big comeback win on the road. Alexander-Walker is putting up 20.5 points and 3.1 treys per game while shooting over 90.0% from the free-throw line through 24 games this season. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Toumani Camara](https://images.fantasypros.com/images/players/nba/6016/headshot/100x100.png)](https://www.fantasypros.com/nba/players/toumani-camara.php)
-F - POR
-[» Rankings](https://www.fantasypros.com/nba/players/toumani-camara.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/toumani-camara.php)  
-[» More News](https://www.fantasypros.com/nba/news/toumani-camara.php)
-[Toumani Camara scores 20 in Saturday's loss](https://www.fantasypros.com/nba/news/626215/toumani-camara-scores-20-saturdays-loss.php)  
-
-Sun, Dec 13th 8:51am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Toumani Camara finished with 20 points (8-20 FG, 4-11 3PT), four rebounds, two steals, and one block in Saturday's 121-114 loss to the Hawks. 
-**_Fantasy Impact:_** Camara continues to step up his scoring of late. The 26-year-old forward has put up at least 17 points in 4-of-5 games so far this month, averaging 17.2 points and 5.2 boards per contest. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Ja Morant](https://images.fantasypros.com/images/players/nba/4469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ja-morant.php)
-G - POR
-[» Rankings](https://www.fantasypros.com/nba/players/ja-morant.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/ja-morant.php)  
-[» More News](https://www.fantasypros.com/nba/news/ja-morant.php)
-[Ja Morant puts up 20 points Saturday night](https://www.fantasypros.com/nba/news/626214/ja-morant-puts-up-20-points-saturday-night.php)  
-
-Sun, Dec 13th 8:48am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Ja Morant scored 20 points (7-13 FG, 2-4 3PT, 4-4 FT) and handed out seven assists in Saturday's 121-114 loss to the Hawks. 
-**_Fantasy Impact:_** With Damian Lillard (calf) and Jrue Holiday (shoulder) still out of action, Morant continues to put up solid stats for the Blazers. He's now gone for 20-plus points in three of his last six games, averaging 18.0 points and 4.2 assists during that stretch. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Deni Avdija](https://images.fantasypros.com/images/players/nba/5084/headshot/100x100.png)](https://www.fantasypros.com/nba/players/deni-avdija.php)
-F - POR
-[» Rankings](https://www.fantasypros.com/nba/players/deni-avdija.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/deni-avdija.php)  
-[» More News](https://www.fantasypros.com/nba/news/deni-avdija.php)
-[Deni Avdija approaches triple-double in Saturday's loss](https://www.fantasypros.com/nba/news/626213/deni-avdija-approaches-triple-double-saturdays-loss.php)  
-
-Sun, Dec 13th 8:40am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Deni Avdija finished with 25 points (10-21 FG, 3-7 3PT, 2-5 FT), 11 assists, eight rebounds, three steals, and one block in Saturday's 121-114 loss to the Hawks. 
-**_Fantasy Impact:_** Avdija put together an All-Star effort Saturday night, but it wasn't enough to stave off the Hawks. Avdija has scored at least 20 points in all five of his games so far this month while averaging 9.8 rebounds, 7.4 assists, and 1.4 steals in the process. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Donovan Clingan](https://images.fantasypros.com/images/players/nba/6159/headshot/100x100.png)](https://www.fantasypros.com/nba/players/donovan-clingan.php)
-C - POR
-[» Rankings](https://www.fantasypros.com/nba/players/donovan-clingan.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/donovan-clingan.php)  
-[» More News](https://www.fantasypros.com/nba/news/donovan-clingan.php)
-[Donovan Clingan goes for double-double in Saturday's loss](https://www.fantasypros.com/nba/news/626212/donovan-clingan-goes-double-double-saturdays-loss.php)  
-
-Sun, Dec 13th 8:35am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Donovan Clingan scored 10 points (5-9 FG) and grabbed 12 rebounds in Saturday's 121-114 loss to the Hawks. 
-**_Fantasy Impact:_** After coming up with only a combined 18 points and 16 rebounds over his previous two games, Clingan go back to double figures in both points and boards in this one. It was his fifth double-double over his last seven games. In that span, 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Scoot Henderson](https://images.fantasypros.com/images/players/nba/5446/headshot/100x100.png)](https://www.fantasypros.com/nba/players/scoot-henderson.php)
-G - POR
-[» Rankings](https://www.fantasypros.com/nba/players/scoot-henderson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/scoot-henderson.php)  
-[» More News](https://www.fantasypros.com/nba/news/scoot-henderson.php)
-[Scoot Henderson scores 19 off the bench Saturday](https://www.fantasypros.com/nba/news/626211/scoot-henderson-scores-19-off-bench-saturday.php)  
-
-Sun, Dec 13th 8:29am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Scoot Henderson scored 19 points (7-12 FG, 5-9 3PT) in Saturday's 121-114 loss to the Hawks. 
-**_Fantasy Impact:_** Henderson came off the bench for 25 minutes Saturday night and got his long-range shot going. The fourth-year guard has now put up at least 15 points in five of his last seven games, averaging 16.9 points 3.7 rebounds, and 3.3 assists during that span. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Franz Wagner](https://images.fantasypros.com/images/players/nba/5340/headshot/100x100.png)](https://www.fantasypros.com/nba/players/franz-wagner.php)
-F - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/franz-wagner.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/franz-wagner.php)  
-[» More News](https://www.fantasypros.com/nba/news/franz-wagner.php)
-[Franz Wagner suffers ankle injury Saturday ](https://www.fantasypros.com/nba/news/626203/franz-wagner-suffers-ankle-injury-saturday.php)  
-
-Sun, Dec 13th 2:36am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Franz Wagner left Saturday's game early against the 76ers with an ankle injury. (Source: [Orlando Magic on Twitter](https://x.com/Magic_PR/status/2131939041029271824))
-**_Fantasy Impact:_** Wagner sprained his left ankle early in the third quarter. If he misses time, Tristan da Silva will likely see more run in his place. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dominick Barlow](https://images.fantasypros.com/images/players/nba/5470/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dominick-barlow.php)
-F - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/dominick-barlow.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dominick-barlow.php)  
-[» More News](https://www.fantasypros.com/nba/news/dominick-barlow.php)
-[Dominick Barlow (knee) to be further evaluated ](https://www.fantasypros.com/nba/news/626202/dominick-barlow-knee-to-be-further-evaluated.php)  
-
-Sun, Dec 13th 2:35am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-76ers head coach Nick Nurse said that Dominick Barlow will undergo further evaluation on Sunday. (Source: [Derek Bodner](https://blacksky.community/profile/did:plc:3ptwjyxtszedewmllnzovqtd/post/3n4jjbobmsk2r))
-**_Fantasy Impact:_** Barlow suffered a non-contact right knee injury early in the third quarter. He has been starting in place of the injured Jaylen Brown. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Johnson](https://images.fantasypros.com/images/players/nba/5353/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-johnson-f-f.php)
-F - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-johnson-f-f.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-johnson-f-f.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-johnson-f-f.php)
-[Jalen Johnson suffers ankle injury Saturday ](https://www.fantasypros.com/nba/news/626201/jalen-johnson-suffers-ankle-injury-saturday.php)  
-
-Sun, Dec 13th 2:34am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jalen Johnson left Saturday's game early against the Trail Blazers with an ankle injury. (Source: [Brad Rowland](https://blacksky.community/profile/did:plc:yvy5ax23zpmoearxn6xsgqzf/post/3n4jjv74zds2u))
-**_Fantasy Impact:_** Johnson suffered the injury in the opening quarter. He'll likely be further evaluated. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Draymond Green](https://images.fantasypros.com/images/players/nba/2768/headshot/100x100.png)](https://www.fantasypros.com/nba/players/draymond-green.php)
-F - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/draymond-green.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/draymond-green.php)  
-[» More News](https://www.fantasypros.com/nba/news/draymond-green.php)
-[Draymond Green (shoulder) considered day-to-day ](https://www.fantasypros.com/nba/news/626200/draymond-green-shoulder-considered-day-to-day.php)  
-
-Sun, Dec 13th 2:32am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Warriors head coach Steve Kerr called the Draymond Green shoulder injury minor. (Source: [Anthony Slater on Twitter](https://x.com/anthonyVslater/status/2131895627134939160))
-**_Fantasy Impact:_** Green is considered day-to-day. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jimmy Butler III](https://images.fantasypros.com/images/players/nba/2052/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jimmy-butler.php)
-F - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/jimmy-butler.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jimmy-butler.php)  
-[» More News](https://www.fantasypros.com/nba/news/jimmy-butler.php)
-[Jimmy Butler III (knee) without timetable to return](https://www.fantasypros.com/nba/news/626199/jimmy-butler-iii-knee-without-timetable-to-return.php)  
-
-Sun, Dec 13th 2:31am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jimmy Butler III remains without a clear timetable to return. (Source: [Anthony Slater on Twitter](https://x.com/anthonyVslater/status/2131192672069308701))
-**_Fantasy Impact:_** The Warriors say Butler has increased intensity of his individual workouts. He is expected to graduate to portions of team practice in coming weeks.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Moses Moody](https://images.fantasypros.com/images/players/nba/5352/headshot/100x100.png)](https://www.fantasypros.com/nba/players/moses-moody.php)
-G - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/moses-moody.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/moses-moody.php)  
-[» More News](https://www.fantasypros.com/nba/news/moses-moody.php)
-[Moses Moody (knee) without timetable to return](https://www.fantasypros.com/nba/news/626198/moses-moody-knee-without-timetable-to-return.php)  
-
-Sun, Dec 13th 2:31am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Moses Moody remains without a clear timetable to return. (Source: [Anthony Slater on Twitter](https://x.com/anthonyVslater/status/2131192672069308701))
-**_Fantasy Impact:_** The Warriors say Moody took part in portions of team practice earlier this week for first time. He will increase the intensity in upcoming weeks.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Caleb Wilson](https://images.fantasypros.com/images/players/nba/6505/headshot/100x100.png)](https://www.fantasypros.com/nba/players/caleb-wilson.php)
-F - CHI
-[» Rankings](https://www.fantasypros.com/nba/players/caleb-wilson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/caleb-wilson.php)  
-[» More News](https://www.fantasypros.com/nba/news/caleb-wilson.php)
-[Caleb Wilson (hand) not yet cleared for contact ](https://www.fantasypros.com/nba/news/626197/caleb-wilson-hand-not-yet-cleared-contact.php)  
-
-Sun, Dec 13th 2:29am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Caleb Wilson has not been cleared for contact or practice. (Source: [K.C. Johnson on Twitter](https://x.com/KCJHoop/status/2131036229219016802))
-**_Fantasy Impact:_** Wilson has been dribbling, shooting and doing conditioning for the past week. He remains without a clear timetable to return. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Yang Hansen](https://images.fantasypros.com/images/players/nba/6361/headshot/100x100.png)](https://www.fantasypros.com/nba/players/yang-hansen.php)
-C - POR
-[» Rankings](https://www.fantasypros.com/nba/players/yang-hansen.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/yang-hansen.php)  
-[» More News](https://www.fantasypros.com/nba/news/yang-hansen.php)
-[Yang Hansen (ankle) available Saturday ](https://www.fantasypros.com/nba/news/626129/yang-hansen-ankle-available-saturday.php)  
-
-Sat, Dec 12th 9:07pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Yang Hansen is available for Saturday’s game against the Hawks. 
-**_Fantasy Impact:_** Hansen is good to go after being listed as questionable. He remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
