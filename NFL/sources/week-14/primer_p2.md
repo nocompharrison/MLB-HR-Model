@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/ | fetched: 2026-12-13 09:33 ET -->
+<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/ | fetched: 2026-12-13 11:48 ET -->
 
 ![The Primer: Week 14 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/primer_week_14_fantasy_football_2026/716x316.jpg)
 [
@@ -17,8 +17,8 @@ CHI -15.5, O/U 40.5
 | Player  | Position  | Rank  |  
 | --- | --- | --- |  
 | [Caleb Williams](https://www.fantasypros.com/nfl/players/caleb-williams.php)  | QB  | QB1  |  
-| [D’Andre Swift](https://www.fantasypros.com/nfl/players/dandre-swift.php)  | RB  | RB1  |  
-| [Kyle Monangai](https://www.fantasypros.com/nfl/players/kyle-monangai.php)  | RB  | RB3  |  
+| [D’Andre Swift](https://www.fantasypros.com/nfl/players/dandre-swift.php)  | RB  | Out  |  
+| [Kyle Monangai](https://www.fantasypros.com/nfl/players/kyle-monangai.php)  | RB  | RB1/2  |  
 | [Luther Burden](https://www.fantasypros.com/nfl/players/luther-burden-iii.php)  | WR  | WR2  |  
 | [Rome Odunze](https://www.fantasypros.com/nfl/players/rome-odunze.php)  | WR  | WR2  |  
 | [Kalif Raymond](https://www.fantasypros.com/nfl/players/kalif-raymond.php)  | WR  | WR6  |  
@@ -36,19 +36,18 @@ CHI -15.5, O/U 40.5
 #### **Must-Start**
 These are no-brainer MUST starts.
   * [Caleb Williams](https://www.fantasypros.com/nfl/players/caleb-williams.php)
-  * [D’Andre Swift](https://www.fantasypros.com/nfl/players/dandre-swift.php)
 
 
 #### **Strong Starts**
 Here are players that should be in starting consideration for most fantasy teams.
+**[Kyle Monangai (RB)](https://www.fantasypros.com/nfl/players/kyle-monangai.php)**
+Kyle Monangai will operate as Chicago’s workhorse today. I’m sure we’ll see other backs sprinkled in, but Monangai should handle the bulk of the work and the red zone opportunities. Since his return, he hasn’t been the same player, though with only a 4% explosive run rate, 2.25 yards after contact per attempt, and an 18% missed tackle rate. The yards after contact per attempt and missed tackle rates have been trending upward, though. Miami’s run defense could allow him to see some more juice in the per-touch numbers this week. Over their last five games, Miami has allowed the 13th-highest explosive run rate and third-highest missed tackle rate while ranking 17th in rushing yards. Monangai is an RB2 with RB1 upside.
 **[Luther Burden (WR)](https://www.fantasypros.com/nfl/players/luther-burden-iii.php)**
 Since Week 8, [Luther Burden](https://www.fantasypros.com/nfl/players/luther-burden-iii.php) has taken a step back with [Rome Odunze](https://www.fantasypros.com/nfl/players/rome-odunze.php) leading the way. Since Week 8, Burden has been the WR26 in fantasy points per game with a 68.8% route share, a 19.2% target share, 1.86 YPRR, 48.4 receiving yards per game, two red zone targets, two deep targets, and a 26.4% first-read share (leads the team). He might bounce back this week, though. Over their last five games, Miami has allowed the fourth-most yards per target and fantasy points per opportunity to perimeter wide receivers.
 **[Rome Odunze (WR)](https://www.fantasypros.com/nfl/players/rome-odunze.php)**
 Since Week 8, [Rome Odunze](https://www.fantasypros.com/nfl/players/rome-odunze.php) has been the WR8 in fantasy points per game. He is coming off back-to-back games with two receiving touchdowns. Since Week 8, he has had a 19.2% target share with 2.67 YPRR, 81.6 receiving yards per game, six red zone targets, 12 deep targets, and a 21.8% first-read share. Odunze has been awesome. Odunze should cook again this week. Over their last five games, Miami has allowed the fourth-most yards per target and fantasy points per opportunity to perimeter wide receivers.
 #### **Fantasy Football Flex & Deep Plays to Consider**
 Let’s fill out those flex spots.
-**[Kyle Monangai (RB)](https://www.fantasypros.com/nfl/players/kyle-monangai.php)**
-Since his Week 11 return, [Kyle Monangai](https://www.fantasypros.com/nfl/players/kyle-monangai.php) has had a 36.5% snap rate, 33.3% of the rushing work, and a 19.6% route share (3% target share). He has averaged only ten touches and 38.3 total yards. His two touchdowns in Week 12 fueled him to an RB18 finish that week. Since his return, he hasn’t been the same player, though with only a 4% explosive run rate, 2.25 yards after contact per attempt, and an 18% missed tackle rate. The yards after contact per attempt and missed tackle rates have been trending upward, though. Monangai is flex-viable again this week. Over their last five games, Miami has allowed the 13th-highest explosive run rate and third-highest missed tackle rate while ranking 17th in rushing yards.
 **[Jaylen Wright (RB)](https://www.fantasypros.com/nfl/players/jaylen-wright.php)**
 With Ollie Gordon out this week, I’m guessing Jaylen Wright will draw the start for Miami this week, but I wouldn’t be surprised to see Kaytron Allen mixed in some. This season, since Week 4, Wright has only had 4.7 touches and 7.6 total yards per game with a 16.7% snap rate. With his 36 carries, he has only managed 1.14 yards after contact per attempt and an 8% missed tackle rate with zero explosive runs. It’s a really small sample, but none of that is good. Wright is a volume-based flex this week who, if he finds the end zone, could pay off for fantasy. The Bears’ run defense continues to be gawd awful. Over their last five games, they have allowed the ninth-highest explosive run rate, the third-highest rushing yards over expectation per attempt, and the second-highest yards after contact per attempt and missed tackle rate. The Bears’ run defense could boost Wright’s efficiency some this week, and if he sees 12-14 touches and scores, he’s a solid play for Week 14. Yes, I know there are a lot of ifs, but there’s some sneaky upside here stepping into the unknown.
 **[Caleb Douglas (WR)](https://www.fantasypros.com/nfl/players/caleb-douglas.php)**
@@ -252,11 +251,11 @@ BoomBust
 [@dbro_ffb](https://x.com/dbro_ffb)
 Derek Brown is a senior fantasy football analyst at FantasyPros.
 Start here! New to FantasyPros? Sign up to get free, custom advice for your league!
-[![google logo](https://images.fantasypros.com/images/icons/social/google.png) Continue with Google](https://secure.fantasypros.com/accounts/google/login)[![apple logo](https://images.fantasypros.com/images/icons/social/apple.png) Continue with Apple](https://secure.fantasypros.com/accounts/apple/login)[![create logo](https://cdn.fantasypros.com/images/mainsite/reg-module-account-img.png) Create account](https://www.fantasypros.com/accounts/signup/)
+[![google logo](https://images.fantasypros.com/images/icons/social/google.png) Continue with Google](https://secure.fantasypros.com/accounts/google/login)[![apple logo](https://images.fantasypros.com/images/icons/social/apple.png) Continue with Apple](https://secure.fantasypros.com/accounts/apple/login)[![create logo](https://cdn.fantasypros.com/images/mainsite/reg-module-account-img.png) Create account](https://www.fantasypros.com/accounts/signup/?next=https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/2/)
 By registering or logging in, you agree to our [Terms of Use](https://www.fantasypros.com/about/legal/) and [Privacy Policy](https://www.fantasypros.com/about/privacy/)
 [![Polymarket](https://images.fantasypros.com/images/logos/polymarket_334_86.png)](https://secure.fantasypros.com/polymarket-offer/)[![Novig](https://images.fantasypros.com/images/logos/novig_black_320x86.png)](https://secure.fantasypros.com/novig-offer/)[![FanDuel Sportsbook](https://images.fantasypros.com/images/logos/fdsportsbook_252x72.png)](https://secure.fantasypros.com/fd-offer/)[![BetMGM](https://images.fantasypros.com/images/logos/betmgm-offer-logo_250x86.png)](https://secure.fantasypros.com/plans-free/?options=betmgm)
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ Week 14 Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-rb.php)[ Rest of Season Rankings ](https://www.fantasypros.com/nfl/rankings/ros-half-point-ppr-overall.php)[ Rest of Season Rankings ](https://www.fantasypros.com/nfl/rankings/ros-overall.php)[ Half-PPR Cheatsheet ](https://www.fantasypros.com/nfl/cheatsheets/half-ppr.php)[ Draft Half PPR RB Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-rb-cheatsheets.php)[ Half PPR Tight End Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-te-cheatsheets.php)[ Half PPR Wide Receiver Rankings ](https://www.fantasypros.com/nfl/rankings/half-point-ppr-wr-cheatsheets.php)[ Individual Defensive Player Cheat Sheet Rankings ](https://www.fantasypros.com/nfl/rankings/idp.php)[ Kicker Rankings Cheat Sheet ](https://www.fantasypros.com/nfl/rankings/k.php)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65989d9799969999969c9c66uokewi0e0y646k6266606666606i6i)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a65989d9799969999969c9c66uokewi0e0y646k6266606666606i6i&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001791468024-LHL4GK29-5315&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65989d9799969999969c9c66uokewi0e0y646k6266606666606i6i)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 

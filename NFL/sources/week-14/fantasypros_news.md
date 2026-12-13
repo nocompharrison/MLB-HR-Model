@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-13 09:33 ET -->
+<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-13 11:48 ET -->
 
 # Fantasy Football News
 ##  Latest Player Updates 
@@ -7,6 +7,104 @@
 All News Breaking News Rumors NFL Draft Game Recaps Injuries Transactions
 Teams Arizona Cardinals Atlanta Falcons Baltimore Ravens Buffalo Bills Carolina Panthers Chicago Bears Cincinnati Bengals Cleveland Browns Dallas Cowboys Denver Broncos Detroit Lions Green Bay Packers Houston Texans Indianapolis Colts Jacksonville Jaguars Kansas City Chiefs Las Vegas Raiders Los Angeles Chargers Los Angeles Rams Miami Dolphins Minnesota Vikings New England Patriots New Orleans Saints New York Giants New York Jets Philadelphia Eagles Pittsburgh Steelers San Francisco 49ers Seattle Seahawks Tampa Bay Buccaneers Tennessee Titans Washington Commanders
 Positions Quarterbacks Running Backs Wide Receivers Tight Ends Kickers Defensive Linemen Linebackers Defensive Backs
+[![Rashod Bateman](https://images.fantasypros.com/images/players/nfl/19794/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/rashod-bateman.php)
+WR - BAL
+[» Rankings](https://www.fantasypros.com/nfl/players/rashod-bateman.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/rashod-bateman.php)  
+[» More News](https://www.fantasypros.com/nfl/news/rashod-bateman.php)
+[Rashod Bateman (illness) officially inactive for Week 14 ](https://www.fantasypros.com/nfl/news/626230/rashod-bateman-illness-officially-inactive-week-14.php)  
+
+Sun, Dec 13th 11:41am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Ravens WR Rashod Bateman (illness) is officially inactive for a Week 14 matchup with Tampa Bay.
+**_Fantasy Impact:_** Bateman was considered doubtful to play as he continues to deal with an illness. His absence should open up more targets for rookie WR Ja'Kobi Lane.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Ollie Gordon II](https://images.fantasypros.com/images/players/nfl/25984/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/ollie-gordon.php)
+RB - MIA
+[» Rankings](https://www.fantasypros.com/nfl/players/ollie-gordon.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/ollie-gordon.php)  
+[» More News](https://www.fantasypros.com/nfl/news/ollie-gordon.php)
+[Ollie Gordon II (ankle) inactive for Week 14](https://www.fantasypros.com/nfl/news/626229/ollie-gordon-ii-ankle-inactive-week-14.php)  
+
+Sun, Dec 13th 11:40am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Ollie Gordon II (ankle) is officially inactive for Week 14 for the Miami Dolphins against the Chicago Bears according to Adam Schefter. (Source: [Adam Schefter on Twitter](https://x.com/adamschefter/status/2132151705194348879?a=xZw3p2FNfKyMUFCh068&s=46))
+**_Fantasy Impact:_** Gordon II will not suit up after not progressing enough throughout the week for head coach Jeff Hafley, with Jaylen Wright and Kaytron Allen in line for increased backfield work against the Bears Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![D'Andre Swift](https://images.fantasypros.com/images/players/nfl/19210/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/dandre-swift.php)
+RB - CHI
+[» Rankings](https://www.fantasypros.com/nfl/players/dandre-swift.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/dandre-swift.php)  
+[» More News](https://www.fantasypros.com/nfl/news/dandre-swift.php)
+[D’Andre Swift (knee) inactive for Week 14](https://www.fantasypros.com/nfl/news/626228/dandre-swift-knee-inactive-week-14.php)  
+
+Sun, Dec 13th 11:36am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+D’Andre Swift (knee) is officially inactive for Week 14 for the Chicago Bears against the Miami Dolphins. (Source: [Chicago Bears on Twitter](https://x.com/chicagobears/status/2132151629348503935?a=3VFLjekWAd8KFTI9gqU&s=46))
+**_Fantasy Impact:_** Swift will miss his first game of the season, with Kyle Monangai, Salvon Ahmed, and Roschon Johnson in line for increased backfield snaps against the Dolphins for head coach Ben Johnson Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kyle Pitts Sr.](https://images.fantasypros.com/images/players/nfl/20164/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/kyle-pitts.php)
+TE - ATL
+[» Rankings](https://www.fantasypros.com/nfl/players/kyle-pitts.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/kyle-pitts.php)  
+[» More News](https://www.fantasypros.com/nfl/news/kyle-pitts.php)
+[Kyle Pitts Sr. (foot) officially active for Week 14 ](https://www.fantasypros.com/nfl/news/626227/kyle-pitts-sr-foot-officially-active-week-14.php)  
+
+Sun, Dec 13th 11:36am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Falcons TE Kyle Pitts Sr. (foot) is officially active for a Week 14 matchup with the Browns.
+**_Fantasy Impact:_** Pitts was expected to test his injured foot in pregame warmups and was cleared to play against Cleveland. Barring any setbacks during the game, Pitts should see his usual amount of playing time. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Isiah Pacheco](https://images.fantasypros.com/images/players/nfl/24333/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/isiah-pacheco.php)
+RB - DET
+[» Rankings](https://www.fantasypros.com/nfl/players/isiah-pacheco.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/isiah-pacheco.php)  
+[» More News](https://www.fantasypros.com/nfl/news/isiah-pacheco.php)
+[Isiah Pacheco (back) active for Week 14](https://www.fantasypros.com/nfl/news/626226/isiah-pacheco-back-active-week-14.php)  
+
+Sun, Dec 13th 11:34am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Isiah Pacheco (back) is active for Week 14 for the Detroit Lions against the Tennessee Titans. (Source: [Detroit Lions on Twitter ](https://x.com/lions/status/2132151243753615616?a=NNVniEmRzgytD5b2h54&s=46))
+**_Fantasy Impact:_** Pacheco returns after being activated from injured reserve earlier in the week, boosting a Detroit backfield that will be without superstar RB1 Jahmyr Gibbs (ankle) against the Titans Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tank Dell](https://images.fantasypros.com/images/players/nfl/25361/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/nathaniel-dell.php)
+WR - HOU
+[» Rankings](https://www.fantasypros.com/nfl/players/nathaniel-dell.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/nathaniel-dell.php)  
+[» More News](https://www.fantasypros.com/nfl/news/nathaniel-dell.php)
+[Tank Dell (shoulder) officially active for Week 14](https://www.fantasypros.com/nfl/news/626225/tank-dell-shoulder-officially-active-week-14.php)  
+
+Sun, Dec 13th 11:33am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Texans WR Tank Dell (shoulder) is officially active for a Week 14 matchup with Washington.
+**_Fantasy Impact:_** Dell came into the weekend listed as questionable as he continues to nurse a shoulder injury. With Kayshon Boutte (hip) ruled out, Dell could see an increase in targets. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jahmyr Gibbs](https://images.fantasypros.com/images/players/nfl/22968/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jahmyr-gibbs.php)
+RB - DET
+[» Rankings](https://www.fantasypros.com/nfl/players/jahmyr-gibbs.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/jahmyr-gibbs.php)  
+[» More News](https://www.fantasypros.com/nfl/news/jahmyr-gibbs.php)
+[Jahmyr Gibbs (ankle) to be inactive in Week 14](https://www.fantasypros.com/nfl/news/626223/jahmyr-gibbs-ankle-to-be-inactive-week-14.php)  
+
+Sun, Dec 13th 11:14am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jahmyr Gibbs (ankle) will be inactive for Week 14 for the Detroit Lions against the Tennessee Titans according to Tom Pelissero. (Source: [Tom Pelissero on Twitter ](https://x.com/tompelissero/status/2132129625572532482?a=1NFaBpK_NLYOkzslKng&s=46))
+**_Fantasy Impact:_** Gibbs will miss his first contest of the season after suffering the ankle injury in Week 13 and struggling to increase time on the practice field ahead of Sunday’s contest, with Sione Vaki in line for increased snaps while Isiah Pacheco slots into the Detroit backfield as well for head coach Dan Campbell against the Titans Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Myles Garrett](https://images.fantasypros.com/images/players/nfl/16370/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/myles-garrett.php)
 DE - LAR
 [» Rankings](https://www.fantasypros.com/nfl/players/myles-garrett.php)  
@@ -46,48 +144,6 @@ Sun, Dec 13th 7:01am EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Josh Jacobs (finger/ankle) is expected to play for the Green Bay Packers Sunday night according to Ian Rapoport. (Source: [Ian Rapoport on Twitter](https://x.com/rapsheet/status/2132074137640448224?a=Dn3--AFzm1aucoUEQRs&s=46))
 **_Fantasy Impact:_** Jacobs will look to pass through pregame testing without any issues after entering with a questionable tag, with MarShawn Lloyd and Kaleb Johnson in line for increased backfield volume against the Bills Sunday night if Jacobs is unable to take the field.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kyle Pitts Sr.](https://images.fantasypros.com/images/players/nfl/20164/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/kyle-pitts.php)
-TE - ATL
-[» Rankings](https://www.fantasypros.com/nfl/players/kyle-pitts.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/kyle-pitts.php)  
-[» More News](https://www.fantasypros.com/nfl/news/kyle-pitts.php)
-[Kyle Pitts Sr. (foot) expected to play Sunday](https://www.fantasypros.com/nfl/news/626207/kyle-pitts-sr-foot-expected-to-play-sunday.php)  
-
-Sun, Dec 13th 6:57am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Kyle Pitts Sr. (foot) is expected to play Sunday for the Atlanta Falcons according to Ian Rapoport. (Source: [Ian Rapoport on Twitter ](https://x.com/rapsheet/status/2132073534180708682?a=v202KlzG3WgilrljjuA&s=46))
-**_Fantasy Impact:_** Pitts Sr. will test the injured foot during pregame activities after entering the weekend with a questionable designation, with the tight end poised to take the field barring any setbacks against the Browns Sunday. Austin Hooper would be in line for increased tight end snaps if Pitts Sr. is unable to suit up for head coach Kevin Stefanski.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![D'Andre Swift](https://images.fantasypros.com/images/players/nfl/19210/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/dandre-swift.php)
-RB - CHI
-[» Rankings](https://www.fantasypros.com/nfl/players/dandre-swift.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/dandre-swift.php)  
-[» More News](https://www.fantasypros.com/nfl/news/dandre-swift.php)
-[D’Andre Swift (knee) not expected to play Sunday](https://www.fantasypros.com/nfl/news/626206/dandre-swift-knee-not-expected-to-play-sunday.php)  
-
-Sun, Dec 13th 6:41am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-D’Andre Swift (knee) is not expected to play for the Chicago Bears according to Adam Schefter. (Source: [Adam Schefter on Twitter](https://x.com/adamschefter/status/2132068489670340768?a=UIFVPIfR1WghEDZmicg&s=46))
-**_Fantasy Impact:_** Swift entered with weekend with a questionable tag for head coach Ben Johnson, but barring any unforeseen developments looks poised to not suit up. Kyle Monangai, Salvon Ahmed, and Roschon Johnson would all be in line for increased backfield snaps against the Dolphins Sunday.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jahmyr Gibbs](https://images.fantasypros.com/images/players/nfl/22968/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jahmyr-gibbs.php)
-RB - DET
-[» Rankings](https://www.fantasypros.com/nfl/players/jahmyr-gibbs.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/jahmyr-gibbs.php)  
-[» More News](https://www.fantasypros.com/nfl/news/jahmyr-gibbs.php)
-[Jahmyr Gibbs (ankle) not expected to play Sunday](https://www.fantasypros.com/nfl/news/626205/jahmyr-gibbs-ankle-not-expected-to-play-sunday.php)  
-
-Sun, Dec 13th 6:37am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jahmyr Gibbs (ankle) is not expected to play for the Detroit Lions Sunday according to Adam Schefter. (Source: [Adam Schefter on Twitter ](https://x.com/adamschefter/status/2132068570951803379?a=0Wo3RSGNPM8AanQ3Pno&s=46))
-**_Fantasy Impact:_** Gibbs will test the injured ankle during pregame activities while pushing to take the field, with head coach Dan Campbell operating with a more cautious approach towards his superstar running back’s availability. Sione Vaki and Isiah Pacheco are in line for increased backfield snaps against the Titans Sunday.
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -228,62 +284,6 @@ Sun, Dec 13th 2:18am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Riley Patterson will kick for the Ravens in Sunday's game against the Buccaneers. (Source: [Jamison Hensley on Twitter](https://x.com/jamisonhensley/status/2131868647169606133))
 **_Fantasy Impact:_** Tyler Loop will remain on injured reserve. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tyler Loop](https://images.fantasypros.com/images/players/nfl/27534/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tyler-loop.php)
-K - BAL
-[» Rankings](https://www.fantasypros.com/nfl/players/tyler-loop.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/tyler-loop.php)  
-[» More News](https://www.fantasypros.com/nfl/news/tyler-loop.php)
-[Tyler Loop (groin) will not be activated for Week 14](https://www.fantasypros.com/nfl/news/626187/tyler-loop-groin-will-not-be-activated-week-14.php)  
-
-Sun, Dec 13th 2:17am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Ravens are not activating K Tyler Loop for Sunday's game against the Buccaneers. (Source: [Jamison Hensley on Twitter](https://x.com/jamisonhensley/status/2131868647169606133))
-**_Fantasy Impact:_** Loop will remain on injured reserve for at least one more week. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tyrone Tracy Jr.](https://images.fantasypros.com/images/players/nfl/22980/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tyrone-tracy-jr.php)
-RB - NYG
-[» Rankings](https://www.fantasypros.com/nfl/players/tyrone-tracy-jr.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/tyrone-tracy-jr.php)  
-[» More News](https://www.fantasypros.com/nfl/news/tyrone-tracy-jr.php)
-[Tyrone Tracy Jr. (hamstring) activated from IR](https://www.fantasypros.com/nfl/news/626186/tyrone-tracy-jr-hamstring-activated-from-ir.php)  
-
-Sun, Dec 13th 2:16am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Giants activated RB Tyrone Tracy Jr. from injured reserve. (Source: [Dan Salomone on Twitter](https://x.com/Dan_Salomone/status/2131868587694649371))
-**_Fantasy Impact:_** Tracy will return to a depth role in the Giants backfield. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Michael Dansby](https://images.fantasypros.com/images/players/nfl/28482/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/michael-dansby.php)
-CB - SEA
-[» Rankings](https://www.fantasypros.com/nfl/players/michael-dansby.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/michael-dansby.php)  
-[» More News](https://www.fantasypros.com/nfl/news/michael-dansby.php)
-[Michael Dansby elevated by Seahawks ](https://www.fantasypros.com/nfl/news/626185/michael-dansby-elevated-by-seahawks.php)  
-
-Sun, Dec 13th 2:15am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Seahawks elevated CB Michael Dansby for Sunday's game against the Giants. (Source: [Bob Condotta on Twitter](https://x.com/bcondotta/status/2131863249528500445))
-**_Fantasy Impact:_** Dansby will add depth in the secondary for Seattle. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Amar Johnson](https://images.fantasypros.com/images/players/nfl/27696/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/amar-johnson.php)
-RB - LAC
-[» Rankings](https://www.fantasypros.com/nfl/players/amar-johnson.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/amar-johnson.php)  
-[» More News](https://www.fantasypros.com/nfl/news/amar-johnson.php)
-[Amar Johnson elevated by Chargers ](https://www.fantasypros.com/nfl/news/626184/amar-johnson-elevated-by-chargers.php)  
-
-Sun, Dec 13th 2:14am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Chargers elevated Amar Johnson for Sunday's game against the Raiders. 
-**_Fantasy Impact:_** Johnson will add depth for the Chargers on Sunday. 
 Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

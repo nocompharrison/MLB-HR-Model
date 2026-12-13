@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/2026/12/fantasy-football-week-14-player-grades-start-sit-advice-2026/ | fetched: 2026-12-13 09:33 ET -->
+<!-- source: https://www.fantasypros.com/2026/12/fantasy-football-week-14-player-grades-start-sit-advice-2026/ | fetched: 2026-12-13 11:48 ET -->
 
 ![Fantasy Football Week 14 Player Grades & Start/Sit Advice \(2026\)](https://cdn.fantasypros.com/wp-content/images/chuba_hubbard_panthers_11-1-1/716x316.jpg)
 Josh Allen is the only A+ quarterback in our Week 14 fantasy football Quick Grades. James Cook III, Chuba Hubbard and Kenneth Walker III share the top running back grade, and Brock Bowers leads all tight ends at A+. Kyle Monangai earns a B+ against Miami and is a Week 14 start to consider if D’Andre Swift (C) sits. If Jahmyr Gibbs (B-) is inactive against Tennessee, Sione Vaki (C+) is Detroit’s first replacement to consider in deeper leagues.
@@ -281,7 +281,7 @@ BoomBust
 [@FantasyPros](https://x.com/FantasyPros)
 FantasyPros Staff Account
 Start here! New to FantasyPros? Sign up to get free, custom advice for your league!
-[![google logo](https://images.fantasypros.com/images/icons/social/google.png) Continue with Google](https://secure.fantasypros.com/accounts/google/login)[![apple logo](https://images.fantasypros.com/images/icons/social/apple.png) Continue with Apple](https://secure.fantasypros.com/accounts/apple/login)[![create logo](https://cdn.fantasypros.com/images/mainsite/reg-module-account-img.png) Create account](https://www.fantasypros.com/accounts/signup/)
+[![google logo](https://images.fantasypros.com/images/icons/social/google.png) Continue with Google](https://secure.fantasypros.com/accounts/google/login)[![apple logo](https://images.fantasypros.com/images/icons/social/apple.png) Continue with Apple](https://secure.fantasypros.com/accounts/apple/login)[![create logo](https://cdn.fantasypros.com/images/mainsite/reg-module-account-img.png) Create account](https://www.fantasypros.com/accounts/signup/?next=https://www.fantasypros.com/2026/12/fantasy-football-week-14-player-grades-start-sit-advice-2026/)
 By registering or logging in, you agree to our [Terms of Use](https://www.fantasypros.com/about/legal/) and [Privacy Policy](https://www.fantasypros.com/about/privacy/)
 [![Polymarket](https://images.fantasypros.com/images/logos/polymarket_334_86.png)](https://secure.fantasypros.com/polymarket-offer/)[![Novig](https://images.fantasypros.com/images/logos/novig_black_320x86.png)](https://secure.fantasypros.com/novig-offer/)[![FanDuel Sportsbook](https://images.fantasypros.com/images/logos/fdsportsbook_252x72.png)](https://secure.fantasypros.com/fd-offer/)[![BetMGM](https://images.fantasypros.com/images/logos/betmgm-offer-logo_250x86.png)](https://secure.fantasypros.com/plans-free/?options=betmgm)
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
