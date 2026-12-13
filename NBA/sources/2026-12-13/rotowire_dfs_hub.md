@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-13 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-13 16:34 ET -->
 
 # NBA DFS Picks Today
 December 13, 2026
@@ -68,20 +68,20 @@ PistonsExpectedAway
 _Implied_**109.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | John Collins  | $5,500  | 26.6  |  
-| PF  | Ausar Thompson  | $7,500  | 38.2  |  
-| PG  | Daniss Jenkins  | $6,300  | 31.2  |  
-| SF  | Duncan Robinson  | $5,000  | 25.9  |  
-| SG  | Isaiah Joe  | $6,400  | 31.6  |  
+| C  | John Collins  | $5,500  | 26.5  |  
+| PF  | Ausar Thompson  | $7,500  | 38.0  |  
+| PG  | Daniss Jenkins  | $6,300  | 31.0  |  
+| SF  | Duncan Robinson  | $5,000  | 25.8  |  
+| SG  | Isaiah Joe  | $6,400  | 31.4  |  
 PacersExpectedHome
 _Implied_**107.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Ivica Zubac  | $6,200  | 32.9  |  
-| PF  | Pascal Siakam  | $7,400  | 37.7  |  
-| PG  | Braden Smith  | $3,400  | 0.0  |  
-| SF  | Aaron Nesmith  | $4,800  | 22.3  |  
-| SG  | Andrew Nembhard  | $6,000  | 26.8  |  
+| C  | Ivica Zubac  | $6,200  | 33.3  |  
+| PF  | Pascal Siakam  | $7,400  | 38.5  |  
+| PG  | Braden Smith  | $3,400  | 16.4  |  
+| SF  | Aaron Nesmith  | $4,800  | 22.7  |  
+| SG  | Andrew Nembhard  | $6,000  | 27.3  |  
 **HOU @ CHI**
 O/U 227.56:00 PM ET
 RocketsExpectedAway
@@ -117,15 +117,15 @@ SpursExpectedHome
 _Implied_**113.5** _Spread_**-6.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Victor WembanyamaQ  | $12,000  | 68.3  |  
-| PF  | Julian Champagnie  | $4,800  | 26.1  |  
-| PG  | Stephon Castle  | $8,100  | 42.3  |  
+| C  | Victor WembanyamaQ  | $12,000  | 68.2  |  
+| PF  | Julian Champagnie  | $4,800  | 26.0  |  
+| PG  | Stephon Castle  | $8,100  | 42.2  |  
 | SF  | Devin Vassell  | $5,500  | 27.6  |  
 | SG  | Dylan HarperQ  | $7,000  | 31.1  |  
 **NOP @ SAC**
-O/U 230.59:00 PM ET
+O/U 229.59:00 PM ET
 PelicansExpectedAway
-_Implied_**117.5** _Spread_**-4.5**  
+_Implied_**117.0** _Spread_**-4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Yves Missi  | $4,600  | 17.2  |  
@@ -134,13 +134,13 @@ _Implied_**117.5** _Spread_**-4.5**
 | SF  | Michael Porter  | $7,600  | 35.1  |  
 | SG  | Jalen Green  | $5,200  | 26.8  |  
 KingsExpectedHome
-_Implied_**113.0** _Spread_**+4.5**  
+_Implied_**112.5** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Domantas Sabonis  | $8,600  | 42.0  |  
-| PF  | Keegan MurrayQ  | $5,800  | 26.6  |  
+| PF  | De'Andre Hunter  | $5,900  | 28.6  |  
 | PG  | Darius Acuff  | $9,200  | 43.2  |  
-| SF  | De'Andre Hunter  | $5,900  | 28.6  |  
+| SF  | Leaky Black  | $3,500  | 4.3  |  
 | SG  | Zach LaVine  | $6,500  | 26.7  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
@@ -153,16 +153,16 @@ Main slatesMain - 4 games - 5:00 PMMain - 2 games - 3:00 PMMain - 2 games - 7:00
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Ronald HollandDET - SF  | @ IND  | $3,700  | 26  | 25.9  | **7.01**  |  
-| 2  |  Victor WembanyamaSAS - C  | vs LAC  | $12,000  | 35  | 68.3  | **5.69**  |  
-| 3  |  Tre JonesCHI - PG  | vs HOU  | $5,700  | 28  | 31.6  | **5.54**  |  
-| 4  |  Julian ChampagnieSAS - SG  | vs LAC  | $4,800  | 32  | 26.1  | **5.43**  |  
-| 5  |  Ivica ZubacIND - C  | vs DET  | $6,200  | 32  | 32.9  | **5.30**  |  
-| 6  |  Derik QueenNOP - PF  | @ SAC  | $4,900  | 20  | 25.9  | **5.28**  |  
-| 7  |  Stephon CastleSAS - SG  | vs LAC  | $8,100  | 34  | 42.3  | **5.22**  |  
-| 8  |  Duncan RobinsonDET - SG  | @ IND  | $5,000  | 30  | 25.9  | **5.19**  |  
-| 9  |  Kevin HuerterDET - SG  | @ IND  | $4,700  | 30  | 24.3  | **5.17**  |  
-| 10  |  Jalen GreenNOP - PG  | @ SAC  | $5,200  | 29  | 26.8  | **5.15**  |  
+| 1  |  Ronald HollandDET - SF  | @ IND  | $3,700  | 26  | 25.8  | **6.98**  |  
+| 2  |  T.J. McConnellIND - PG  | vs DET  | $4,000  | 21  | 23.0  | **5.74**  |  
+| 3  |  Victor WembanyamaSAS - C  | vs LAC  | $12,000  | 35  | 68.2  | **5.69**  |  
+| 4  |  Tre JonesCHI - PG  | vs HOU  | $5,700  | 28  | 31.6  | **5.54**  |  
+| 5  |  Julian ChampagnieSAS - SG  | vs LAC  | $4,800  | 32  | 26.0  | **5.43**  |  
+| 6  |  Ivica ZubacIND - C  | vs DET  | $6,200  | 32  | 33.3  | **5.37**  |  
+| 7  |  Derik QueenNOP - PF  | @ SAC  | $4,900  | 20  | 25.9  | **5.29**  |  
+| 8  |  Stephon CastleSAS - SG  | vs LAC  | $8,100  | 34  | 42.2  | **5.22**  |  
+| 9  |  Pascal SiakamIND - PF  | vs DET  | $7,400  | 35  | 38.5  | **5.20**  |  
+| 10  |  Duncan RobinsonDET - SG  | @ IND  | $5,000  | 30  | 25.8  | **5.16**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -171,7 +171,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Early · Today · 3:00 PM ET · 2 games — 44 players projected Main · Today · 5:00 PM ET · 4 games — 92 players projected Night · Today · 7:00 PM ET · 2 games — 45 players projected Main · Mon 12/14 · 7:00 PM ET · 8 games — 69 players projected Turbo · Mon 12/14 · 8:00 PM ET · 3 games — 12 players projected Night · Mon 12/14 · 9:00 PM ET · 3 games — 11 players projected Today · 3:00 PM ET · BOS@BKN single game — 21 players projected Today · 3:30 PM ET · TOR@OKC single game — 23 players projected Today · 5:00 PM ET · DET@IND single game — 18 players projected Today · 6:00 PM ET · HOU@CHI single game — 29 players projected Today · 9:00 PM ET · NOP@SAC single game — 23 players projected Mon 12/14 · 7:00 PM ET · PHI@ORL single game — projections not yet available Mon 12/14 · 7:30 PM ET · WAS@BOS single game — 11 players projected Mon 12/14 · 8:30 PM ET · NYK@HOU single game — 17 players projected Mon 12/14 · 10:00 PM ET · NOP@LAL single game — 11 players projected
+Slate Early · Today · 3:00 PM ET · 2 games — 44 players projected Main · Today · 5:00 PM ET · 4 games — 93 players projected Night · Today · 7:00 PM ET · 2 games — 45 players projected Main · Mon 12/14 · 7:00 PM ET · 8 games — 69 players projected Turbo · Mon 12/14 · 8:00 PM ET · 3 games — 12 players projected Night · Mon 12/14 · 9:00 PM ET · 3 games — 11 players projected Today · 3:00 PM ET · BOS@BKN single game — 21 players projected Today · 3:30 PM ET · TOR@OKC single game — 23 players projected Today · 5:00 PM ET · DET@IND single game — 19 players projected Today · 6:00 PM ET · HOU@CHI single game — 29 players projected Today · 9:00 PM ET · NOP@SAC single game — 23 players projected Mon 12/14 · 7:00 PM ET · PHI@ORL single game — projections not yet available Mon 12/14 · 7:30 PM ET · WAS@BOS single game — 11 players projected Mon 12/14 · 8:30 PM ET · NYK@HOU single game — 17 players projected Mon 12/14 · 10:00 PM ET · NOP@LAL single game — 11 players projected
 TeamAll CHI DET HOU IND LAC NOP SAC SAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -180,27 +180,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)HollandFearsWembanyamaHieldToppinWatfordWagler
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)WembanyamaFearsHollandGreenMcLaughlinCastleOkoro
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** HOU@CHI, DET@IND, LAC@SAS, NOP@SAC  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Ronald HollandDET · SF/PF · DET@IND  | $3,700  | 6.7  | 25.9  | **40.7**  |   | +16.2  | +17  | 95  |  
-| 2  |  Jeremiah FearsNOP · PG · NOP@SAC  | $6,700  | 12.3  | 32.8  | **51.0**  |   | +7.2  | +17  | 90  |  
-| 3  |  Victor WembanyamaSAS · C · LAC@SAS  | $12,000  | 36.7  | 68.3  | **88.9**  |   | +11.1  | +16  | 90  |  
-| 4  |  Buddy HieldCHI · SG/SF · HOU@CHI  | $5,600  | 10.8  | 27.3  | **44.1**  |   | +7.3  | +11  | 85  |  
-| 5  |  Obi ToppinIND · PF/C · DET@IND  | $3,900  | 2.3  | 17.7  | **29.6**  |   | +3.8  | +19  | 85  |  
-| 6  |  Jalen GreenNOP · PG/SG · NOP@SAC  | $5,200  | 9.1  | 26.8  | **41.6**  |   | +7.4  | +9  | 85  |  
-| 7  |  Trendon WatfordNOP · PF/C · NOP@SAC  | $3,100  | 0.8  | 15.2  | **25.3**  |   | +4.6  | +18  | 85  |  
-| 8  |  Devin VassellSAS · PF · LAC@SAS  | $5,500  | 7.8  | 27.6  | **42.6**  |   | +6.5  | +15  | 85  |  
-| 9  |  Keaton WaglerLAC · PG/SG · LAC@SAS  | $3,800  | 2.8  | 18.5  | **30.3**  |   | +5.1  | +16  | 83  |  
-| 10  |  Marcus SmartHOU · PG/SG · HOU@CHI  | $3,700  | 0.5  | 15.6  | **26.0**  |   | +1.5  | +21  | 82  |  
-| 11  |  Kelly OubreIND · SG/SF · DET@IND  | $4,900  | 3.3  | 21.7  | **34.6**  |   | +2.3  | +20  | 82  |  
-| 12  |  Stephon CastleSAS · SG · LAC@SAS  | $8,100  | 16.6  | 42.3  | **58.6**  |   | +5.8  | +12  | 82  |  
-| 13  |  Derrick JonesLAC · SF · LAC@SAS  | $4,600  | 2.3  | 19.5  | **31.5**  |   | +1.2  | +20  | 80  |  
-| 14  |  Jordan McLaughlinSAS · PG · LAC@SAS  | $3,300  | 2.3  | 16.0  | **26.8**  |   | +4.8  | +12  | 79  |  
-| 15  |  Julian ChampagnieSAS · SG/SF · LAC@SAS  | $4,800  | 5.6  | 26.1  | **37.4**  |   | +5.8  | +8  | 78  |  
+| 1  |  Victor WembanyamaSAS · C · LAC@SAS  | $12,000  | 36.7  | 68.2  | **88.9**  |   | +11.9  | +18  | 96  |  
+| 2  |  Jeremiah FearsNOP · PG · NOP@SAC  | $6,700  | 12.3  | 32.8  | **51.0**  |   | +6.6  | +18  | 95  |  
+| 3  |  Ronald HollandDET · SF/PF · DET@IND  | $3,700  | 8.7  | 25.8  | **40.7**  |   | +14.7  | +10  | 89  |  
+| 4  |  Jalen GreenNOP · PG/SG · NOP@SAC  | $5,200  | 7.6  | 26.7  | **41.6**  |   | +6.3  | +15  | 88  |  
+| 5  |  Devin VassellSAS · PF · LAC@SAS  | $5,500  | 7.8  | 27.6  | **42.6**  |   | +5.5  | +16  | 87  |  
+| 6  |  Jordan McLaughlinSAS · PG · LAC@SAS  | $3,300  | 1.0  | 16.0  | **26.8**  |   | +3.2  | +19  | 86  |  
+| 7  |  Stephon CastleSAS · SG · LAC@SAS  | $8,100  | 16.6  | 42.2  | **58.6**  |   | +5.6  | +14  | 85  |  
+| 8  |  Trendon WatfordNOP · PF/C · NOP@SAC  | $3,100  | 0.8  | 15.2  | **25.3**  |   | +3.0  | +16  | 82  |  
+| 9  |  Isaac OkoroCHI · SG/SF · HOU@CHI  | $3,900  | 1.0  | 17.0  | **28.0**  |   | +0.8  | +20  | 79  |  
+| 10  |  Derik QueenNOP · PF/C · NOP@SAC  | $4,900  | 9.1  | 25.9  | **39.8**  |   | +6.4  | +5  | 79  |  
+| 11  |  Keaton WaglerLAC · PG/SG · LAC@SAS  | $3,800  | 3.8  | 18.5  | **30.3**  |   | +3.7  | +10  | 79  |  
+| 12  |  Julian ChampagnieSAS · SG/SF · LAC@SAS  | $4,800  | 5.6  | 26.0  | **37.4**  |   | +4.6  | +8  | 79  |  
+| 13  |  Kelly OubreIND · SG/SF · DET@IND  | $4,900  | 3.3  | 22.2  | **34.6**  |   | +1.2  | +18  | 78  |  
+| 14  |  Obi ToppinIND · PF/C · DET@IND  | $3,900  | 2.3  | 18.2  | **29.6**  |   | +2.3  | +15  | 77  |  
+| 15  |  Josh GiddeyCHI · PG · HOU@CHI  | $7,300  | 14.0  | 34.9  | **51.0**  |   | +2.8  | +9  | 74  |  
 Show all 69 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 5:00 PM ET · 4 games slate · 2026-12-13.
 ## **NBA Injury Report**

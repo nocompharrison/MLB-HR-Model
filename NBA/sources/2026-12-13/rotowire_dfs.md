@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 16:34 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13
 Get the best NBA bets today, with expert player prop picks on points and three-pointers, plus odds from top sportsbooks for Sunday's six-game Dec. 13 NBA slate.
@@ -37,6 +37,11 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Indianapolis Colts](https://assets.rotowire.com/images/teamlogo/football/IND.svg?v=12)
+[Jonathan Taylor](https://www.rotowire.com/football/player/jonathan-taylor-14455)
+Tops century mark in Week 14 romp
+NFL
+Indianapolis Colts
   * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
 [Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
 Won't play Sunday
@@ -57,11 +62,6 @@ Las Vegas Raiders
 Trending toward playing Monday
 NFL
 Jacksonville Jaguars
-  * ![Chicago Bears](https://assets.rotowire.com/images/teamlogo/football/CHI.svg?v=12)
-[D'Andre Swift](https://www.rotowire.com/football/player/dandre-swift-14394)
-Sidelined for first time in 2026
-NFL
-Chicago Bears
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -120,6 +120,11 @@ Orlando Magic
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Indianapolis Colts](https://assets.rotowire.com/images/teamlogo/football/IND.svg?v=12)
+[Jonathan Taylor](https://www.rotowire.com/football/player/jonathan-taylor-14455)
+Tops century mark in Week 14 romp
+NFL
+Indianapolis Colts
   * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
 [Mike Evans](https://www.rotowire.com/football/player/mike-evans-9253)
 Active in Week 14
@@ -140,11 +145,6 @@ Jacksonville Jaguars
 Sidelined for first time in 2026
 NFL
 Chicago Bears
-  * ![Miami Dolphins](https://assets.rotowire.com/images/teamlogo/football/MIA.svg?v=12)
-[Ollie Gordon](https://www.rotowire.com/football/player/ollie-gordon-18450)
-Inactive for Sunday's game
-NFL
-Miami Dolphins
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
@@ -163,16 +163,16 @@ Montreal Canadiens
 Earns shutout in OT win
 NHL
 Edmonton Oilers
+  * ![Columbus Blue Jackets](https://assets.rotowire.com/images/teamlogo/hockey/100CBJ.png?v=5)
+[Jet Greaves](https://www.rotowire.com/hockey/player/jet-greaves-6602)
+Between pipes Sunday
+NHL
+Columbus Blue Jackets
   * ![Philadelphia Flyers](https://assets.rotowire.com/images/teamlogo/hockey/100PHI.png?v=5)
 [Travis Konecny](https://www.rotowire.com/hockey/player/travis-konecny-4795)
 Deemed game-time call
 NHL
 Philadelphia Flyers
-  * ![Boston Bruins](https://assets.rotowire.com/images/teamlogo/hockey/100BOS.png?v=5)
-[Michael DiPietro](https://www.rotowire.com/hockey/player/michael-dipietro-5515)
-Battling defending champs
-NHL
-Boston Bruins
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 16:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 16:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
+[Keegan Murray](https://www.rotowire.com/basketball/player/keegan-murray-5699)[Ruled out Sunday](https://www.rotowire.com/basketball/headlines/keegan-murray-injury-ruled-out-sunday-543423)
+**F** Sacramento Kings
+Ankle
+December 13, 2026
+Murray (ankle) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_15PM.pdf) for Sunday's game versus New Orleans.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
 [Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/tyrese-haliburton-injury-wont-play-sunday-543422)
 **G** Indiana Pacers
@@ -185,13 +193,6 @@ Wiggins posted 12 points (5-16 FG, 2-7 3Pt), seven rebounds, one assist, one blo
 **C** Atlanta Hawks
 December 13, 2026
 Landale logged 19 points (7-8 FG, 5-5 3Pt), eight rebounds, two assists and one steal across 23 minutes during Saturday's 121-114 win over the Trail Blazers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Onyeka Okongwu](https://www.rotowire.com/basketball/player/onyeka-okongwu-5118)[Scores 22 points Saturday](https://www.rotowire.com/basketball/headlines/onyeka-okongwu-news-scores-22-points-saturday-543366)
-**C** Atlanta Hawks
-December 13, 2026
-Okongwu contributed 22 points (8-13 FG, 2-6 3Pt, 4-4 FT), five rebounds and three assists over 25 minutes during Saturday's 121-114 win over the Trail Blazers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
