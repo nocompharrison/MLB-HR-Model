@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-13 | updated 2026-12-13 18:05 ET
+# NBA transcripts | 2026-12-13 | updated 2026-12-13 18:34 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in NBA/transcripts/2026-12-13:
 NBA/transcripts/2026-12-13/4uiT5P58608_PickDawgz_NBA_Picks_Today_12_13_26_Best_Sunday_NBA_Bets_are_ON_DECK.txt
