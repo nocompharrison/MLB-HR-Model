@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-13 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-13 17:04 ET -->
 
 # NBA DFS Picks Today
 December 13, 2026
@@ -24,6 +24,18 @@ Sunday, December 13 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (12) All NBA news Boston Celtics (BOS @ BKN) Brooklyn Nets (BOS @ BKN) Chicago Bulls (HOU @ CHI) Detroit Pistons (DET @ IND) Houston Rockets (HOU @ CHI) Indiana Pacers (DET @ IND) Los Angeles Clippers (LAC @ SAN) New Orleans Pelicans (NOP @ SAC) Oklahoma City Thunder (TOR @ OKC) Sacramento Kings (NOP @ SAC) San Antonio Spurs (LAC @ SAN) Toronto Raptors (TOR @ OKC)
 Indiana PacersDET @ IND - 5:00 PM ET
+**[Braden Smith](https://www.rotowire.com/basketball/player/braden-smith-6997)** _G_ 4:44 PM ET
+#### Starting against Detroit
+Smith will start Sunday's game versus the Pistons.
+Analysis
+With Tyrese Haliburton (calf) unavailable, Smith will start against Detroit. In six starts during the 2026-27 campaign, the 23-year-old is averaging 7.2 points, 5.7 assists, 1.8 rebounds and 1.3 steals over 23.0 minutes per contest.
+Sacramento KingsNOP @ SAC - 9:00 PM ET
+**[Keegan Murray](https://www.rotowire.com/basketball/player/keegan-murray-5699)** _F_ OUT _Top_ 4:29 PM ET
+#### Ruled out Sunday
+Murray (ankle) is listed as out for Sunday's game versus New Orleans.
+Analysis
+Murray will get the night off Sunday and will presumably be back on the floor Wednesday versus the Thunder. Without Murray in the lineup, Leaky Black and Precious Achiuwa are candidates for more minutes.
+Indiana PacersDET @ IND - 5:00 PM ET
 **[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)** _G_ OUT _Top_ 3:27 PM ET
 #### Won't play Sunday
 Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.
@@ -41,19 +53,7 @@ Toronto RaptorsTOR @ OKC - 3:30 PM ET
 Walter will start Sunday's game against the Thunder.
 Analysis
 Walter came off the bench during Toronto's win over the Bucks on Dec. 10, but he'll rejoin the starting lineup with Allen Graves heading back to the bench. Across 23 appearances (20 starts) this season, Walter is averaging 11.0 points, 3.8 rebounds, 2.0 assists, 1.1 steals and 2.1 triples in 31.1 minutes, figures that represent career highs in every category.
-Toronto RaptorsTOR @ OKC - 3:30 PM ET
-**[Allen Graves](https://www.rotowire.com/basketball/player/allen-graves-6975)** _F_ 3:13 PM ET
-#### Shifting to bench Sunday
-Graves is not listed in the starting lineup for Sunday's game against the Thunder.
-Analysis
-Graves started the previous eight outings due to the Raptors battling through several injuries to their starters, but he'll slide back to the second unit versus Oklahoma City. During the eight-game stretch as a starter, Graves averaged 10.3 points, 5.8 rebounds, 1.6 steals and 1.6 three-pointers in 27.7 minutes.
-Oklahoma City ThunderTOR @ OKC - 3:30 PM ET
-**[Aday Mara](https://www.rotowire.com/basketball/player/aday-mara-6932)** _C_ 3:11 PM ET
-#### Starting versus Toronto
-Mara will start Sunday's game versus Toronto, Brandon Rahbar of DailyThunder.com reports.
-Analysis
-Isaiah Hartenstein (back) won't play, so Mara will enter the starting lineup. In six starts during the 2026-27 campaign, the 21-year-old rookie is averaging 13.3 points, 7.3 rebounds, 2.8 assists and 2.2 blocks across 26.8 minutes per contest.
-Show 5 more (10 remaining)
+Show 5 more (12 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,9 +63,8 @@ DraftKings FanDuel
 Dec 14 - Main Slate - 8 games - 7:00 PM (lineups pending) Main Slate - 4 games - 5:00 PM Main Slate - 2 games - 3:00 PM Dec 14 - Main Slate - 3 games - 9:00 PM (lineups pending) Main Slate - 2 games - 7:00 PM Dec 14 - Main Slate - 3 games - 8:00 PM (lineups pending) Dec 14 - Showdown - NOP @ LAL - 11:00 PM (lineups pending) Showdown - NOP @ SAC - 10:00 PM Showdown - BOS @ BKN - 3:00 PM Showdown - DET @ IND - 5:00 PM Showdown - HOU @ CHI - 6:00 PM Dec 14 - Showdown - NOP @ LAL - 10:00 PM (lineups pending) Showdown - NOP @ SAC - 9:00 PM Dec 14 - Showdown - NYK @ HOU - 8:30 PM (lineups pending) Dec 14 - Showdown - PHI @ ORL - 7:00 PM (lineups pending) Showdown - TOR @ OKC - 3:30 PM Dec 14 - Showdown - WSH @ BOS - 7:30 PM (lineups pending) Dec 14 - Main Slate - 8 games - 7:00 PM (lineups pending) Main Slate - 4 games - 5:00 PM All games (4) DET @ IND - 5:00 PM ET HOU @ CHI - 6:00 PM ET LAC @ SAS - 7:00 PM ET NOP @ SAC - 9:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **DET @ IND**
-O/U 216.55:00 PM ET
-PistonsExpectedAway
-_Implied_**109.0** _Spread_**-1.5**  
+5:00 PM ET
+PistonsConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | John Collins  | $5,500  | 26.5  |  
@@ -73,8 +72,7 @@ _Implied_**109.0** _Spread_**-1.5**
 | PG  | Daniss Jenkins  | $6,300  | 31.0  |  
 | SF  | Duncan Robinson  | $5,000  | 25.8  |  
 | SG  | Isaiah Joe  | $6,400  | 31.4  |  
-PacersExpectedHome
-_Implied_**107.5** _Spread_**+1.5**  
+PacersConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Ivica Zubac  | $6,200  | 33.3  |  

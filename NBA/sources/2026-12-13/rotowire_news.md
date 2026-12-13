@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 17:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,21 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)[Questionable for Monday](https://www.rotowire.com/basketball/headlines/kyshawn-george-news-questionable-for-monday-543426)
+**G** Washington Wizards
+December 13, 2026
+George (wrist) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_45PM.pdf) for Monday's game against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Franz Wagner](https://www.rotowire.com/basketball/player/franz-wagner-5370)[To be re-evaluated in 7-10 days](https://www.rotowire.com/basketball/headlines/franz-wagner-injury-to-be-re-evaluated-in-7-10-days-543424)
+**F** Orlando Magic
+Ankle
+December 13, 2026
+Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, [Shams Charania of ESPN](https://x.com/ShamsCharania/status/2132225307583418434?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
 [Keegan Murray](https://www.rotowire.com/basketball/player/keegan-murray-5699)[Ruled out Sunday](https://www.rotowire.com/basketball/headlines/keegan-murray-injury-ruled-out-sunday-543423)
 **F** Sacramento Kings
@@ -179,20 +194,6 @@ Pritchard (personal) is listed as [out](https://ak-static.cms.nba.com/referee/in
 **F** Los Angeles Clippers
 December 13, 2026
 The Clippers [recalled](https://gleague.nba.com/transactions) Miller from the G League's San Diego Clippers on Saturday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Aaron Wiggins](https://www.rotowire.com/basketball/player/aaron-wiggins-5412)[Delivers balanced effort off bench](https://www.rotowire.com/basketball/headlines/aaron-wiggins-news-delivers-balanced-effort-off-bench-543368)
-**F** Atlanta Hawks
-December 13, 2026
-Wiggins posted 12 points (5-16 FG, 2-7 3Pt), seven rebounds, one assist, one block and two steals across 34 minutes during Saturday's 121-114 victory over Portland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Jock Landale](https://www.rotowire.com/basketball/player/jock-landale-4562)[Thrives off bench Saturday](https://www.rotowire.com/basketball/headlines/jock-landale-news-thrives-off-bench-saturday-543367)
-**C** Atlanta Hawks
-December 13, 2026
-Landale logged 19 points (7-8 FG, 5-5 3Pt), eight rebounds, two assists and one steal across 23 minutes during Saturday's 121-114 win over the Trail Blazers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

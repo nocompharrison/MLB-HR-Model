@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-13 16:04 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-13 17:04 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sun, Dec 13, 2026, 3:51 PM ET
+_Updated At:_ Sun, Dec 13, 2026, 4:47 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 1 GAME SLATE:
 SUN 6:00PM ET · HOU @ CHI
@@ -34,11 +34,11 @@ HOU @ CHI · 1 Game Slate · 6:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) I. Okoro  SG/SF · $2800 FPTS 17.0 VALUE 6.0x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Isaac Okoro   |  $2.8k  | EXP.  | CHI  | HOU  | 10  |  17.0  | 6.05  |   | 14.6  | 17.6  | 15.8  | 227.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) M. Smart  PG · $2200 FPTS 15.5 VALUE 7.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) Marcus Smart   |  $2.2k  |   | HOU  | CHI  | 18  |  15.5  | 7.04  |   | 14.5  | 14.0  | 15.3  | 227.5  | 119  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Noa Essengue  PF · $1600 FPTS 14.0 VALUE 8.7x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Noa Essengue   |  $1.6k  |   | CHI  | HOU  | 1  |  14.0  | 8.73  |   | 14.6  | 13.3  | 11.9  | 227.5  | 108.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) J. Hawkins  SG · $1200 FPTS 14.0 VALUE 11.7x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Jordan Hawkins   |  $1.2k  |   | CHI  | HOU  | 10  |  14.0  | 11.67  |   | 14.9  | 14.4  | 11.0  | 227.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) P. Williams  SF · $1800 FPTS 13.1 VALUE 7.3x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Patrick Williams   |  $1.8k  |   | CHI  | HOU  | 5  |  13.1  | 7.27  |   | 12.3  | 12.3  | 14.3  | 227.5  | 108.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) J. Hawkins  SG · $1200 FPTS 12.9 VALUE 10.8x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Jordan Hawkins   |  $1.2k  |   | CHI  | HOU  | 10  |  12.9  | 10.75  |   | 14.9  | 14.4  | 11.0  | 227.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) S. Adams  C · $2000 FPTS 12.0 VALUE 6.0x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) Steven Adams   |  $2.0k  |   | HOU  | CHI  | 18  |  12.0  | 6.01  |   | 12.2  | 12.5  | 11.8  | 227.5  | 119  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) B. Bogdanovic  SF/SG · $1400 FPTS 5.4 VALUE 3.8x  | SF/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) Bogdan Bogdanovic   |  $1.4k  |   | HOU  | CHI  | 23  |  5.4  | 3.83  |   | 10.0  | 10.4  | 9.0  | 227.5  | 119  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) D. Swain  SF · $1000 FPTS 3.7 VALUE 3.7x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Dailyn Swain   |  $1.0k  |   | CHI  | HOU  | 5  |  3.7  | 3.72  |   | 6.7  | 6.9  | 6.9  | 227.5  | 108.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) D. Swain  SF · $1000 FPTS 4.7 VALUE 4.7x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Dailyn Swain   |  $1.0k  |   | CHI  | HOU  | 5  |  4.7  | 4.72  |   | 6.7  | 6.9  | 6.9  | 227.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Zach Collins  C · $1000 FPTS 2.8 VALUE 2.8x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Zach Collins   |  $1.0k  |   | CHI  | HOU  | 21  |  2.8  | 2.82  |   | 12.2  | 11.4  | 9.3  | 227.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) I. Crawford  SF · $1000 FPTS 1.1 VALUE 1.1x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) Isaiah Crawford   |  $1.0k  |   | HOU  | CHI  | 23  |  1.1  | 1.09  |   | 8.7  | 5.6  | 5.3  | 227.5  | 119  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) O. Tshiebwe  C · $1000 FPTS 1.0 VALUE 1.0x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/HOU.svg) Oscar Tshiebwe   |  $1.0k  |   | HOU  | CHI  | 18  |  1.0  | 0.98  |   | 12.4  | 7.6  | 8.6  | 227.5  | 119  |  
