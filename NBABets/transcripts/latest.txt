@@ -1,6 +1,6 @@
-# NBABets transcripts | 2026-12-12 | updated 2026-12-12 18:52 ET
+# NBABets transcripts | 2026-12-13 | updated 2026-12-13 11:09 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-12-12:
+# 0 files in NBABets/transcripts/2026-12-13:
 
 
 # this run:
