@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-13/ | fetched: 2026-12-13 17:06 ET -->
+<!-- source: https://www.bettingpros.com/articles/nba-picks-predictions-sunday-12-13/ | fetched: 2026-12-13 18:06 ET -->
 
 [![freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_728x90)
 # NBA Picks & Predictions: Sunday (12/13)
@@ -46,5 +46,4 @@ I know it always feels uncomfortable to take a bad team as road favorites, but t
 Zion Williamson has gone Over 23.5 points in five of his last six games and is set for a smash spot against one of the NBA’s worst teams. The Kings are atrocious defensively, ranking 29th in defensive rating.
 ### **How many NBA games are on Sunday, December 13?**
 There are six NBA games on Sunday, December 13, including Pelicans-Kings.
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65989d9799969999969c9c66uokewi0e0y646k6266606666606i6i)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 

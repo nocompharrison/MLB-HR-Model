@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 17:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 18:06 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13
 Get the best NBA bets today, with expert player prop picks on points and three-pointers, plus odds from top sportsbooks for Sunday's six-game Dec. 13 NBA slate.
@@ -37,34 +37,39 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Bijan Robinson](https://www.rotowire.com/football/player/bijan-robinson-16739)
-Quiet again before short TD late
+  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
+[Bucky Irving](https://www.rotowire.com/football/player/bucky-irving-17784)
+Records 58 scrimmage yards in win
 NFL
-Atlanta Falcons
-  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
-[Saquon Barkley](https://www.rotowire.com/football/player/saquon-barkley-12507)
-Held in check by Indy
+Tampa Bay Buccaneers
+  * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
+[Patrick Mahomes](https://www.rotowire.com/football/player/patrick-mahomes-11839)
+Dealing with hamstring issue
 NFL
-Philadelphia Eagles
-  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
-Targets return to action next week
+Kansas City Chiefs
+  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
+[Derrick Henry](https://www.rotowire.com/football/player/derrick-henry-10819)
+Salvages day with rush TD
 NFL
-Detroit Lions
-  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Franz Wagner](https://www.rotowire.com/basketball/player/franz-wagner-5370)
-To be re-evaluated in 7-10 days
-NBA
-Orlando Magic
-  * ![Indianapolis Colts](https://assets.rotowire.com/images/teamlogo/football/IND.svg?v=12)
-[Jonathan Taylor](https://www.rotowire.com/football/player/jonathan-taylor-14455)
-Tops century mark in Week 14 romp
+Baltimore Ravens
+  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
+[Baker Mayfield](https://www.rotowire.com/football/player/baker-mayfield-12619)
+Four-TD day in wild win
 NFL
-Indianapolis Colts
+Tampa Bay Buccaneers
+  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
+[Zay Flowers](https://www.rotowire.com/football/player/zay-flowers-16919)
+Eclipses century mark in narrow loss
+NFL
+Baltimore Ravens
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
+  * ![Atlanta Braves](https://assets.rotowire.com/images/teamlogo/baseball/100ATL.png?v=8)
+[Jurickson Profar](https://www.rotowire.com/baseball/player/jurickson-profar-11361)
+Removed from Winter League roster
+MLB
+Atlanta Braves
   * ![Boston Red Sox](https://assets.rotowire.com/images/teamlogo/baseball/100BOS.png?v=8)
 [Alexis Diaz](https://www.rotowire.com/baseball/player/alexis-diaz-17695)
 Links up with Boston
@@ -85,13 +90,14 @@ Pittsburgh Pirates
 Sent to Cubs
 MLB
 Chicago Cubs
-  * ![](https://assets.rotowire.com/images/teamlogo/baseball/100fa.png?v=8)
-[Rob Refsnyder](https://www.rotowire.com/baseball/player/rob-refsnyder-12619)
-Takes job in Cardinals front office
-MLB
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)
+Questionable for Monday
+NBA
+Washington Wizards
   * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
 [Franz Wagner](https://www.rotowire.com/basketball/player/franz-wagner-5370)
 To be re-evaluated in 7-10 days
@@ -112,39 +118,34 @@ New York Knicks
 Directs offense in victory
 NBA
 Golden State Warriors
-  * ![Cleveland Cavaliers](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[James Harden](https://www.rotowire.com/basketball/player/james-harden-3018)
-Sniffs double-double with 16/3/9 line
-NBA
-Cleveland Cavaliers
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
-  * ![Atlanta Falcons](https://assets.rotowire.com/images/teamlogo/football/ATL.svg?v=12)
-[Bijan Robinson](https://www.rotowire.com/football/player/bijan-robinson-16739)
-Quiet again before short TD late
+  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
+[Bucky Irving](https://www.rotowire.com/football/player/bucky-irving-17784)
+Records 58 scrimmage yards in win
 NFL
-Atlanta Falcons
-  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
-[Saquon Barkley](https://www.rotowire.com/football/player/saquon-barkley-12507)
-Held in check by Indy
+Tampa Bay Buccaneers
+  * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
+[Patrick Mahomes](https://www.rotowire.com/football/player/patrick-mahomes-11839)
+Dealing with hamstring issue
 NFL
-Philadelphia Eagles
-  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
-Targets return to action next week
+Kansas City Chiefs
+  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
+[Derrick Henry](https://www.rotowire.com/football/player/derrick-henry-10819)
+Salvages day with rush TD
 NFL
-Detroit Lions
-  * ![Indianapolis Colts](https://assets.rotowire.com/images/teamlogo/football/IND.svg?v=12)
-[Jonathan Taylor](https://www.rotowire.com/football/player/jonathan-taylor-14455)
-Tops century mark in Week 14 romp
+Baltimore Ravens
+  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
+[Baker Mayfield](https://www.rotowire.com/football/player/baker-mayfield-12619)
+Four-TD day in wild win
 NFL
-Indianapolis Colts
-  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
-[Mike Evans](https://www.rotowire.com/football/player/mike-evans-9253)
-Active in Week 14
+Tampa Bay Buccaneers
+  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
+[Zay Flowers](https://www.rotowire.com/football/player/zay-flowers-16919)
+Eclipses century mark in narrow loss
 NFL
-San Francisco 49ers
+Baltimore Ravens
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
@@ -163,16 +164,16 @@ Montreal Canadiens
 Earns shutout in OT win
 NHL
 Edmonton Oilers
-  * ![Columbus Blue Jackets](https://assets.rotowire.com/images/teamlogo/hockey/100CBJ.png?v=5)
-[Jet Greaves](https://www.rotowire.com/hockey/player/jet-greaves-6602)
-Between pipes Sunday
+  * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
+[Jackson Blake](https://www.rotowire.com/hockey/player/jackson-blake-6529)
+Raises point streak to 10
 NHL
-Columbus Blue Jackets
-  * ![Philadelphia Flyers](https://assets.rotowire.com/images/teamlogo/hockey/100PHI.png?v=5)
-[Travis Konecny](https://www.rotowire.com/hockey/player/travis-konecny-4795)
-Deemed game-time call
+Carolina Hurricanes
+  * ![Toronto Maple Leafs](https://assets.rotowire.com/images/teamlogo/hockey/100TOR.png?v=5)
+[Sergei Bobrovsky](https://www.rotowire.com/hockey/player/sergei-bobrovsky-3632)
+Starting against Anaheim
 NHL
-Philadelphia Flyers
+Toronto Maple Leafs
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
