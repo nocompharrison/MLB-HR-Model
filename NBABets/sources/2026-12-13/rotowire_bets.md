@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 18:51 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13
 Get the best NBA bets today, with expert player prop picks on points and three-pointers, plus odds from top sportsbooks for Sunday's six-game Dec. 13 NBA slate.
@@ -37,6 +37,21 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Carolina Panthers](https://assets.rotowire.com/images/teamlogo/football/CAR.svg?v=12)
+[Tetairoa McMillan](https://www.rotowire.com/football/player/tetairoa-mcmillan-18547)
+Hauls in sixth TD
+NFL
+Carolina Panthers
+  * ![Carolina Panthers](https://assets.rotowire.com/images/teamlogo/football/CAR.svg?v=12)
+[Chuba Hubbard](https://www.rotowire.com/football/player/chuba-hubbard-15242)
+Crushes Saints in big win
+NFL
+Carolina Panthers
+  * ![Carolina Panthers](https://assets.rotowire.com/images/teamlogo/football/CAR.svg?v=12)
+[Bryce Young](https://www.rotowire.com/football/player/bryce-young-16807)
+Fires four TDs in big Week 14 win
+NFL
+Carolina Panthers
   * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
 Doubtful to play Monday
@@ -45,21 +60,6 @@ Dallas Mavericks
   * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
 [Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
 Narrowly misses acrobatic TD in win
-NFL
-Cincinnati Bengals
-  * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
-[Travis Kelce](https://www.rotowire.com/football/player/travis-kelce-8783)
-Hits century mark in loss
-NFL
-Kansas City Chiefs
-  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)
-Good to go Sunday
-NBA
-San Antonio Spurs
-  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
-[Chase Brown](https://www.rotowire.com/football/player/chase-brown-16934)
-Best all-around effort of '26
 NFL
 Cincinnati Bengals
 
@@ -121,6 +121,21 @@ Washington Wizards
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![Carolina Panthers](https://assets.rotowire.com/images/teamlogo/football/CAR.svg?v=12)
+[Tetairoa McMillan](https://www.rotowire.com/football/player/tetairoa-mcmillan-18547)
+Hauls in sixth TD
+NFL
+Carolina Panthers
+  * ![Carolina Panthers](https://assets.rotowire.com/images/teamlogo/football/CAR.svg?v=12)
+[Chuba Hubbard](https://www.rotowire.com/football/player/chuba-hubbard-15242)
+Crushes Saints in big win
+NFL
+Carolina Panthers
+  * ![Carolina Panthers](https://assets.rotowire.com/images/teamlogo/football/CAR.svg?v=12)
+[Bryce Young](https://www.rotowire.com/football/player/bryce-young-16807)
+Fires four TDs in big Week 14 win
+NFL
+Carolina Panthers
   * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
 [Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
 Narrowly misses acrobatic TD in win
@@ -131,21 +146,6 @@ Cincinnati Bengals
 Hits century mark in loss
 NFL
 Kansas City Chiefs
-  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
-[Chase Brown](https://www.rotowire.com/football/player/chase-brown-16934)
-Best all-around effort of '26
-NFL
-Cincinnati Bengals
-  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Jared Goff](https://www.rotowire.com/football/player/jared-goff-10729)
-Efficient, mistake-free in win
-NFL
-Detroit Lions
-  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Jameson Williams](https://www.rotowire.com/football/player/jameson-williams-15849)
-Breaks loose for 100-yard effort, two TDs
-NFL
-Detroit Lions
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
@@ -164,16 +164,16 @@ Montreal Canadiens
 Earns shutout in OT win
 NHL
 Edmonton Oilers
+  * ![St. Louis Blues](https://assets.rotowire.com/images/teamlogo/hockey/100STL.png?v=5)
+[Robert Thomas](https://www.rotowire.com/hockey/player/robert-thomas-5428)
+Slated to return Sunday
+NHL
+St. Louis Blues
   * ![Carolina Hurricanes](https://assets.rotowire.com/images/teamlogo/hockey/100CAR.png?v=5)
 [Jackson Blake](https://www.rotowire.com/hockey/player/jackson-blake-6529)
 Raises point streak to 10
 NHL
 Carolina Hurricanes
-  * ![Toronto Maple Leafs](https://assets.rotowire.com/images/teamlogo/hockey/100TOR.png?v=5)
-[Sergei Bobrovsky](https://www.rotowire.com/hockey/player/sergei-bobrovsky-3632)
-Starting against Anaheim
-NHL
-Toronto Maple Leafs
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
