@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-13 | updated 2026-12-13 16:36 ET
+# NBABets transcripts | 2026-12-13 | updated 2026-12-13 17:06 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 0 files in NBABets/transcripts/2026-12-13:
 
@@ -14,7 +14,7 @@ FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no vid
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+UPCOMING ActionNetwork reTkQh7Hjjw Top NBA Picks, Player Props & Best Bets for Monday 12/14! |   (not aired yet - scheduled for 12/13/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
