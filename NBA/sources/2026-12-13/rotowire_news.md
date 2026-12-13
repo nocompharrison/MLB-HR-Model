@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-13 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,51 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)[Doubtful to play Monday](https://www.rotowire.com/basketball/headlines/kyrie-irving-injury-doubtful-to-play-monday-543442)
+**G** Dallas Mavericks
+Thumb
+December 13, 2026
+Irving (thumb) is [doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_00PM.pdf) for Monday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Sergio de Larrea](https://www.rotowire.com/basketball/player/sergio-de-larrea-6593)[Remains out for Monday](https://www.rotowire.com/basketball/headlines/sergio-de-larrea-injury-remains-out-for-monday-543440)
+**G** Dallas Mavericks
+Knee
+December 13, 2026
+De Larrea (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_00PM.pdf) for Monday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Good to go Sunday](https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-good-to-go-sunday-543439)
+**C** San Antonio Spurs
+December 13, 2026
+Wembanyama (hip) is available for Sunday's game against the Clippers, [Ohm Youngmisuk of ESPN.com](https://x.com/NotoriousOHM/status/2132251798345839052) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Upgraded to available](https://www.rotowire.com/basketball/headlines/tobias-harris-news-upgraded-to-available-543438)
+**F** San Antonio Spurs
+December 13, 2026
+Harris (calf) is available to make his season debut Sunday against the Clippers, [Ohm Youngmisuk of ESPN.com](https://x.com/NotoriousOHM/status/2132251798345839052) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)[Not playing Sunday](https://www.rotowire.com/basketball/headlines/dylan-harper-injury-not-playing-sunday-543437)
+**G** San Antonio Spurs
+Ankle
+December 13, 2026
+Harper (ankle) has been ruled out for Sunday's game against the Clippers, [Ohm Youngmisuk of ESPN.com](https://x.com/NotoriousOHM/status/2132251798345839052) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)[Leads Boston to another win](https://www.rotowire.com/basketball/headlines/jayson-tatum-news-leads-boston-to-another-win-543436)
+**F** Boston Celtics
+December 13, 2026
+Tatum ended with 36 points (10-24 FG, 5-13 3Pt, 11-13 FT), six rebounds, 11 assists and one steal across 38 minutes in Sunday's 115-105 victory over Brooklyn.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
 [Julius Randle](https://www.rotowire.com/basketball/player/julius-randle-3574)[Racks up 26 points with eight boards](https://www.rotowire.com/basketball/headlines/julius-randle-news-racks-up-26-points-with-eight-boards-543435)
 **F** Brooklyn Nets
@@ -153,51 +198,6 @@ Harper is listed in the starting lineup for Sunday's game against the Nets, [Sea
 **F** Brooklyn Nets
 December 13, 2026
 Murphy will start Sunday's game against the Celtics, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2132198060122075367?s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Collin Murray-Boyles](https://www.rotowire.com/basketball/player/collin-murray-boyles-6585)[Sidelined versus Thunder](https://www.rotowire.com/basketball/headlines/collin-murray-boyles-injury-sidelined-versus-thunder-543407)
-**F** Toronto Raptors
-Lower Leg
-December 13, 2026
-Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, [Clemente Almanza of USA Today](https://x.com/CAlmanza1007/status/2132189768712593808?a=EXUZrC8xiglmn6HzajA&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Isaiah Hartenstein](https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147)[Not playing Sunday](https://www.rotowire.com/basketball/headlines/isaiah-hartenstein-news-not-playing-sunday-543406)
-**C** Oklahoma City Thunder
-December 13, 2026
-Hartenstein (back) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_02_00PM.pdf) for Sunday's game against the Raptors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)[Won't play versus Brooklyn](https://www.rotowire.com/basketball/headlines/neemias-queta-injury-wont-play-versus-brooklyn-543403)
-**C** Boston Celtics
-Rest
-December 13, 2026
-Queta (rest) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_45PM.pdf) for Sunday's game versus the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)[Resting against Brooklyn](https://www.rotowire.com/basketball/headlines/paul-george-injury-resting-against-brooklyn-543402)
-**F** Boston Celtics
-Rest
-December 13, 2026
-George (rest) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_45PM.pdf) for Sunday's game versus the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Khris Middleton](https://www.rotowire.com/basketball/player/khris-middleton-3356)[Records three steals Saturday](https://www.rotowire.com/basketball/headlines/khris-middleton-news-records-three-steals-saturday-543399)
-**F** Washington Wizards
-December 13, 2026
-Middleton ended with two points (1-3 FG), six rebounds, three assists and three steals over 21 minutes in Saturday's 96-90 loss to Charlotte.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)[Scores seven points in loss](https://www.rotowire.com/basketball/headlines/bilal-coulibaly-news-scores-seven-points-in-loss-543398)
-**F** Washington Wizards
-December 13, 2026
-Coulibaly ended with seven points (2-7 FG, 1-3 3Pt, 2-2 FT) and two rebounds over 22 minutes in Saturday's 96-90 loss to Charlotte.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

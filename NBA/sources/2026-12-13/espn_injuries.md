@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-13 18:04 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-13 18:34 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -13,10 +13,10 @@ Skip to main content Skip to navigation
 
 [Gamecast](https://www.espn.com/nba/game/_/gameId/401910099)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910099)
 
-*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  106  
+*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  108  
 *   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/okc.png&w=32&h=32&scale=crop&cquality=40&location=origin)OKC  113  
 
-30.6 - 4th
+24.7 - 4th
 
 [](https://www.espn.com/nba/game/_/gameId/401910100)
 
@@ -25,7 +25,7 @@ Skip to main content Skip to navigation
 *   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET  45  
 *   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ind.png&w=32&h=32&scale=crop&cquality=40&location=origin)IND  56  
 
-2:22 - 2nd
+2:14 - 2nd
 
 [Gamecast](https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910098)
 
@@ -353,6 +353,12 @@ Sponsored Headlines
 
 [](https://koprez.wintercomfortathome.us/t01)[What Do Sharp 80-Year-Olds Say That You Don't? MDs Found 2 Words.Institute for Longevity | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://koprez.wintercomfortathome.us/t01 "What Do Sharp 80-Year-Olds Say That You Don't? MDs Found 2 Words.")
 
+[](https://betterlivingperspective.com/cb)[Dermatologist: The 1 Vitamin You Need If You Have Hair Loss The Follicle Renewal Institute | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://betterlivingperspective.com/cb "Dermatologist: The 1 Vitamin You Need If You Have Hair Loss")
+
+[](https://www.novastello.com/products/womens-faux-fur-trapper-hat-with-ear-flaps-winter-oversized)[Don't Let Another Freezing Day Go By Without This Fluffy Winter Essential!Novastello | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Order Now](https://www.novastello.com/products/womens-faux-fur-trapper-hat-with-ear-flaps-winter-oversized "Don't Let Another Freezing Day Go By Without This Fluffy Winter Essential!")
+
+[](https://wellnesstodayonline.net/eight-tubs-187-a-month-and-you-still-grip-the-stair-rail)[Why People Over 50 Are Swapping Eight Tubs for One Sachet Movement coaches put eight actives in one sachet you stir into your morning coffee. Founding Member pre-orders close November 20.Healthy Living | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://wellnesstodayonline.net/eight-tubs-187-a-month-and-you-still-grip-the-stair-rail "Why People Over 50 Are Swapping Eight Tubs for One Sachet")
+
 ### NBA News
 
 [![Image 46: Boston Celtics vs. Brooklyn Nets: Game Highlights](https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/ddc96c2d-eda4-4b7a-aacb-521f6ded8f06/ddc96c2d-eda4-4b7a-aacb-521f6ded8f06.jpg) ## Boston Celtics vs. Brooklyn Nets: Game Highlights Boston Celtics vs. Brooklyn Nets: Game Highlights * 10m](https://www.espn.com/video/clip/_/id/50774022/game-highlights)
@@ -368,6 +374,24 @@ Sponsored Headlines
 [](https://www.comparecredit.com/t/tb-capital-one-venture-one)[Put Your Interest on Pause with 15 Months of 0% Intro APR Pay Down Debt Without Giving Up Rewards. Enjoy 15 Months of 0% Intro APR on Balance Transfers.CompareCredit.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://www.comparecredit.com/t/tb-capital-one-venture-one "Put Your Interest on Pause with 15 Months of 0% Intro APR")
 
 [](https://www.novastello.com/products/womens-faux-fur-trapper-hat-with-ear-flaps-winter-oversized)[Winter Cold Is Here—Don't Wait to Grab This Cozy Faux Fur Hat!Novastello | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Order Now](https://www.novastello.com/products/womens-faux-fur-trapper-hat-with-ear-flaps-winter-oversized "Winter Cold Is Here—Don't Wait to Grab This Cozy Faux Fur Hat!")
+
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)
+
+Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
 
 ![Image 49: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

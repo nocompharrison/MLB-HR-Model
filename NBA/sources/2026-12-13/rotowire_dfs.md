@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390 | fetched: 2026-12-13 18:34 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13
 Get the best NBA bets today, with expert player prop picks on points and three-pointers, plus odds from top sportsbooks for Sunday's six-game Dec. 13 NBA slate.
@@ -37,31 +37,31 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
-  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
-[Bucky Irving](https://www.rotowire.com/football/player/bucky-irving-17784)
-Records 58 scrimmage yards in win
+  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
+Doubtful to play Monday
+NBA
+Dallas Mavericks
+  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
+[Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
+Narrowly misses acrobatic TD in win
 NFL
-Tampa Bay Buccaneers
+Cincinnati Bengals
   * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
-[Patrick Mahomes](https://www.rotowire.com/football/player/patrick-mahomes-11839)
-Dealing with hamstring issue
+[Travis Kelce](https://www.rotowire.com/football/player/travis-kelce-8783)
+Hits century mark in loss
 NFL
 Kansas City Chiefs
-  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
-[Derrick Henry](https://www.rotowire.com/football/player/derrick-henry-10819)
-Salvages day with rush TD
+  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)
+Good to go Sunday
+NBA
+San Antonio Spurs
+  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
+[Chase Brown](https://www.rotowire.com/football/player/chase-brown-16934)
+Best all-around effort of '26
 NFL
-Baltimore Ravens
-  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
-[Baker Mayfield](https://www.rotowire.com/football/player/baker-mayfield-12619)
-Four-TD day in wild win
-NFL
-Tampa Bay Buccaneers
-  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
-[Zay Flowers](https://www.rotowire.com/football/player/zay-flowers-16919)
-Eclipses century mark in narrow loss
-NFL
-Baltimore Ravens
+Cincinnati Bengals
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -93,59 +93,59 @@ Chicago Cubs
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Dallas Mavericks](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)
+Doubtful to play Monday
+NBA
+Dallas Mavericks
+  * ![San Antonio Spurs](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)
+Good to go Sunday
+NBA
+San Antonio Spurs
+  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)
+Leads Boston to another win
+NBA
+Boston Celtics
+  * ![Brooklyn Nets](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Julius Randle](https://www.rotowire.com/basketball/player/julius-randle-3574)
+Racks up 26 points with eight boards
+NBA
+Brooklyn Nets
   * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)
 Questionable for Monday
 NBA
 Washington Wizards
-  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Franz Wagner](https://www.rotowire.com/basketball/player/franz-wagner-5370)
-To be re-evaluated in 7-10 days
-NBA
-Orlando Magic
-  * ![Indiana Pacers](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)
-Won't play Sunday
-NBA
-Indiana Pacers
-  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Karl-Anthony Towns](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741)
-Keeps double-double streak alive
-NBA
-New York Knicks
-  * ![Golden State Warriors](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)
-Directs offense in victory
-NBA
-Golden State Warriors
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
-  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
-[Bucky Irving](https://www.rotowire.com/football/player/bucky-irving-17784)
-Records 58 scrimmage yards in win
+  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
+[Tee Higgins](https://www.rotowire.com/football/player/tee-higgins-14506)
+Narrowly misses acrobatic TD in win
 NFL
-Tampa Bay Buccaneers
+Cincinnati Bengals
   * ![Kansas City Chiefs](https://assets.rotowire.com/images/teamlogo/football/KC.svg?v=12)
-[Patrick Mahomes](https://www.rotowire.com/football/player/patrick-mahomes-11839)
-Dealing with hamstring issue
+[Travis Kelce](https://www.rotowire.com/football/player/travis-kelce-8783)
+Hits century mark in loss
 NFL
 Kansas City Chiefs
-  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
-[Derrick Henry](https://www.rotowire.com/football/player/derrick-henry-10819)
-Salvages day with rush TD
+  * ![Cincinnati Bengals](https://assets.rotowire.com/images/teamlogo/football/CIN.svg?v=12)
+[Chase Brown](https://www.rotowire.com/football/player/chase-brown-16934)
+Best all-around effort of '26
 NFL
-Baltimore Ravens
-  * ![Tampa Bay Buccaneers](https://assets.rotowire.com/images/teamlogo/football/TB.svg?v=12)
-[Baker Mayfield](https://www.rotowire.com/football/player/baker-mayfield-12619)
-Four-TD day in wild win
+Cincinnati Bengals
+  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
+[Jared Goff](https://www.rotowire.com/football/player/jared-goff-10729)
+Efficient, mistake-free in win
 NFL
-Tampa Bay Buccaneers
-  * ![Baltimore Ravens](https://assets.rotowire.com/images/teamlogo/football/BAL.svg?v=12)
-[Zay Flowers](https://www.rotowire.com/football/player/zay-flowers-16919)
-Eclipses century mark in narrow loss
+Detroit Lions
+  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
+[Jameson Williams](https://www.rotowire.com/football/player/jameson-williams-15849)
+Breaks loose for 100-yard effort, two TDs
 NFL
-Baltimore Ravens
+Detroit Lions
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)

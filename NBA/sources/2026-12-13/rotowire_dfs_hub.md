@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-13 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-13 18:34 ET -->
 
 # NBA DFS Picks Today
 December 13, 2026
@@ -23,37 +23,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, December 13 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (12) All NBA news Boston Celtics (BOS @ BKN) Brooklyn Nets (BOS @ BKN) Chicago Bulls (HOU @ CHI) Detroit Pistons (DET @ IND) Houston Rockets (HOU @ CHI) Indiana Pacers (DET @ IND) Los Angeles Clippers (LAC @ SAN) New Orleans Pelicans (NOP @ SAC) Oklahoma City Thunder (TOR @ OKC) Sacramento Kings (NOP @ SAC) San Antonio Spurs (LAC @ SAN) Toronto Raptors (TOR @ OKC)
+San Antonio SpursLAC @ SAN - 7:00 PM ET
+**[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)** _C_ _Top_ 6:19 PM ET
+#### Good to go Sunday
+Wembanyama (hip) is available for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.
+Analysis
+Wembanyama was questionable to suit up due to a left hip contusion, but he'll give it a go to help a short-handed Spurs team that'll be without starters De'Aaron Fox (hamstring) and Dylan Harper (ankle) on Sunday.
+San Antonio SpursLAC @ SAN - 7:00 PM ET
+**[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)** _F_ _Top_ 6:17 PM ET
+#### Upgraded to available
+Harris (calf) is available to make his season debut Sunday against the Clippers, Ohm Youngmisuk of ESPN.com reports.
+Analysis
+Harris was expected to be upgraded to available ahead of Sunday's game, and the veteran will add some much-needed depth to the frontcourt. His role could be minimal early on, as he hasn't played a game since last season, so he'll likely need a few games to ramp up his conditioning. Harris missed the first 25 games of the season due to a left calf strain.
+San Antonio SpursLAC @ SAN - 7:00 PM ET
+**[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)** _G_ OUT _Top_ 6:17 PM ET
+#### Not playing Sunday
+Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.
+Analysis
+Harper will sit out Sunday's home tilt due to right ankle soreness. De'Aaron Fox (hamstring) is also sidelined, leaving Stephon Castle and Jordan McLaughlin as the primary playmakers against the Clippers.
+Boston CelticsBOS @ BKN - 3:00 PM ET
+**[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)** _F_ _Top_ 6:03 PM ET
+#### Leads Boston to another win
+Tatum ended with 36 points (10-24 FG, 5-13 3Pt, 11-13 FT), six rebounds, 11 assists and one steal across 38 minutes in Sunday's 115-105 victory over Brooklyn.
+Analysis
+Tatum had 12 points in the first half. However, the 28-year-old was considerably more productive in the second half, scoring 24 points, including a 20-point third quarter. Tatum, who recorded his seventh double-double of the 2026-27 campaign Sunday, helped the Celtics erase an 11-point deficit en route to a fifth consecutive win, with the club also capturing an NBA Cup championship during that stretch. He's producing at an MVP level and is now averaging 26.7 points, 7.2 rebounds, 6.9 assists and 1.0 steals over 35.0 minutes per contest in 23 regular-season appearances.
 Brooklyn NetsBOS @ BKN - 3:00 PM ET
 **[Julius Randle](https://www.rotowire.com/basketball/player/julius-randle-3574)** _F_ _Top_ 5:55 PM ET
 #### Racks up 26 points with eight boards
 Randle tallied 26 points (8-12 FG, 2-3 3Pt, 8-10 FT), eight rebounds and four assists across 32 minutes during Sunday's 115-105 loss to the Celtics.
 Analysis
 Randle finished as Brooklyn's leading scorer for the third straight game while shooting better than 54.0 percent from the field in back-to-back outings. He tied for the team high in dimes, though his six turnovers were also the most by a Net by a wide margin, giving Randle 15 combined miscues over his last three contests. Over that stretch, he's averaging 27.3 points, 7.3 rebounds, 4.0 assists, 2.0 steals and 1.7 three-pointers on 50.0/31.3/92.0 shooting splits in 35.2 minutes.
-Chicago BullsHOU @ CHI - 6:00 PM ET
-**[Buddy Hield](https://www.rotowire.com/basketball/player/buddy-hield-3884)** _G_ 5:44 PM ET
-#### Back in starting lineup vs. Houston
-Hield is listed in the starting lineup for Sunday's game against the Rockets.
-Analysis
-Hield will earn his eighth start of the season due to Norman Powell (hamstring) being sidelined. Hield came off the bench in his last outing after starting the previous seven games. Over that stretch, he averaged 16.0 points, 4.6 rebounds, 2.7 assists, 1.0 steals and 4.1 three-pointers in 27.0 minutes.
-Indiana PacersDET @ IND - 5:00 PM ET
-**[Braden Smith](https://www.rotowire.com/basketball/player/braden-smith-6997)** _G_ 4:44 PM ET
-#### Starting against Detroit
-Smith will start Sunday's game versus the Pistons.
-Analysis
-With Tyrese Haliburton (calf) unavailable, Smith will start against Detroit. In six starts during the 2026-27 campaign, the 23-year-old is averaging 7.2 points, 5.7 assists, 1.8 rebounds and 1.3 steals over 23.0 minutes per contest.
-Sacramento KingsNOP @ SAC - 9:00 PM ET
-**[Keegan Murray](https://www.rotowire.com/basketball/player/keegan-murray-5699)** _F_ OUT _Top_ 4:29 PM ET
-#### Ruled out Sunday
-Murray (ankle) is listed as out for Sunday's game versus New Orleans.
-Analysis
-Murray will get the night off Sunday and will presumably be back on the floor Wednesday versus the Thunder. Without Murray in the lineup, Leaky Black and Precious Achiuwa are candidates for more minutes.
-Indiana PacersDET @ IND - 5:00 PM ET
-**[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)** _G_ OUT _Top_ 3:27 PM ET
-#### Won't play Sunday
-Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.
-Analysis
-Haliburton will miss Sunday's home tilt against Detroit due to right calf soreness. The absence is his 18th on the season, and it should allow Kelly Oubre to earn another start, while T.J. McConnell will see additional opportunities off the bench.
-Show 5 more (14 remaining)
+Show 5 more (18 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -99,25 +99,25 @@ BullsConfirmedHome
 | SF  | Matas Buzelis  | $6,300  | 28.6  |  
 | SG  | Buddy Hield  | $5,600  | 27.3  |  
 **LAC @ SAS**
-O/U 220.57:00 PM ET
+O/U 219.57:00 PM ET
 ClippersExpectedAway
-_Implied_**107.0** _Spread_**+6.5**  
+_Implied_**105.0** _Spread_**+9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Brook Lopez  | $5,300  | 23.3  |  
-| PF  | Rui Hachimura  | $5,500  | 24.9  |  
-| PG  | Darius Garland  | $7,200  | 32.1  |  
-| SF  | Derrick Jones  | $4,600  | 19.5  |  
-| SG  | Brandon Ingram  | $6,900  | 32.9  |  
-SpursExpectedHome
-_Implied_**113.5** _Spread_**-6.5**  
+| C  | Brook Lopez  | $5,300  | 23.1  |  
+| PF  | Rui Hachimura  | $5,500  | 24.6  |  
+| PG  | Darius Garland  | $7,200  | 31.7  |  
+| SF  | Derrick Jones  | $4,600  | 19.4  |  
+| SG  | Brandon Ingram  | $6,900  | 32.6  |  
+SpursConfirmedHome
+_Implied_**114.5** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Victor WembanyamaQ  | $12,000  | 68.1  |  
-| PF  | Julian Champagnie  | $4,800  | 26.0  |  
-| PG  | Stephon Castle  | $8,100  | 42.2  |  
-| SF  | Devin Vassell  | $5,500  | 27.5  |  
-| SG  | Dylan HarperQ  | $7,000  | 31.0  |  
+| C  | Victor Wembanyama  | $12,000  | 78.7  |  
+| PF  | Harrison Barnes  | $3,000  | 0.0  |  
+| PG  | Stephon Castle  | $8,100  | 48.9  |  
+| SF  | Julian Champagnie  | $4,800  | 29.6  |  
+| SG  | Devin Vassell  | $5,500  | 31.6  |  
 **NOP @ SAC**
 O/U 230.59:00 PM ET
 PelicansExpectedAway
@@ -125,17 +125,17 @@ _Implied_**117.5** _Spread_**-4.5**
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Yves Missi  | $4,600  | 17.2  |  
-| PF  | Zion Williamson  | $7,900  | 39.2  |  
-| PG  | Jeremiah Fears  | $6,700  | 32.8  |  
-| SF  | Michael Porter  | $7,600  | 35.1  |  
-| SG  | Jalen Green  | $5,200  | 26.8  |  
+| PF  | Zion Williamson  | $7,900  | 39.1  |  
+| PG  | Jeremiah Fears  | $6,700  | 32.7  |  
+| SF  | Michael Porter  | $7,600  | 35.0  |  
+| SG  | Jalen Green  | $5,200  | 26.7  |  
 KingsExpectedHome
 _Implied_**113.0** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Domantas Sabonis  | $8,600  | 42.6  |  
 | PF  | De'Andre Hunter  | $5,900  | 29.3  |  
-| PG  | Darius Acuff  | $9,200  | 44.4  |  
+| PG  | Darius Acuff  | $9,200  | 44.5  |  
 | SF  | Leaky Black  | $3,500  | 16.4  |  
 | SG  | Zach LaVine  | $6,500  | 27.5  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
@@ -150,15 +150,15 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Ronald HollandDET - SF  | @ IND  | $3,700  | 26  | 25.8  | **6.98**  |  
-| 2  |  T.J. McConnellIND - PG  | vs DET  | $4,000  | 21  | 23.0  | **5.74**  |  
-| 3  |  Victor WembanyamaSAS - C  | vs LAC  | $12,000  | 35  | 68.1  | **5.68**  |  
-| 4  |  Tre JonesCHI - PG  | vs HOU  | $5,700  | 28  | 31.6  | **5.55**  |  
-| 5  |  Julian ChampagnieSAS - SG  | vs LAC  | $4,800  | 32  | 26.0  | **5.42**  |  
-| 6  |  Ivica ZubacIND - C  | vs DET  | $6,200  | 32  | 33.3  | **5.37**  |  
-| 7  |  Derik QueenNOP - PF  | @ SAC  | $4,900  | 20  | 25.9  | **5.28**  |  
-| 8  |  Stephon CastleSAS - SG  | vs LAC  | $8,100  | 34  | 42.2  | **5.21**  |  
-| 9  |  Pascal SiakamIND - PF  | vs DET  | $7,400  | 35  | 38.5  | **5.20**  |  
-| 10  |  Duncan RobinsonDET - SG  | @ IND  | $5,000  | 30  | 25.8  | **5.16**  |  
+| 2  |  Victor WembanyamaSAS - C  | vs LAC  | $12,000  | 39  | 78.7  | **6.55**  |  
+| 3  |  Julian ChampagnieSAS - SG  | vs LAC  | $4,800  | 36  | 29.6  | **6.18**  |  
+| 4  |  Stephon CastleSAS - SG  | vs LAC  | $8,100  | 38  | 48.9  | **6.03**  |  
+| 5  |  Devin VassellSAS - PF  | vs LAC  | $5,500  | 37  | 31.6  | **5.75**  |  
+| 6  |  T.J. McConnellIND - PG  | vs DET  | $4,000  | 21  | 23.0  | **5.74**  |  
+| 7  |  Jordan McLaughlinSAS - PG  | vs LAC  | $3,300  | 22  | 18.6  | **5.65**  |  
+| 8  |  Tre JonesCHI - PG  | vs HOU  | $5,700  | 28  | 31.6  | **5.55**  |  
+| 9  |  Ivica ZubacIND - C  | vs DET  | $6,200  | 32  | 33.3  | **5.37**  |  
+| 10  |  Derik QueenNOP - PF  | @ SAC  | $4,900  | 20  | 25.9  | **5.28**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -167,7 +167,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Early · Today · 3:00 PM ET · 2 games — 44 players projected Main · Today · 5:00 PM ET · 4 games — 92 players projected Night · Today · 7:00 PM ET · 2 games — 44 players projected Main · Mon 12/14 · 7:00 PM ET · 8 games — 69 players projected Turbo · Mon 12/14 · 8:00 PM ET · 3 games — 12 players projected Night · Mon 12/14 · 9:00 PM ET · 3 games — 11 players projected Today · 3:00 PM ET · BOS@BKN single game — 21 players projected Today · 3:30 PM ET · TOR@OKC single game — 23 players projected Today · 5:00 PM ET · DET@IND single game — 19 players projected Today · 6:00 PM ET · HOU@CHI single game — 29 players projected Today · 9:00 PM ET · NOP@SAC single game — 22 players projected Mon 12/14 · 7:00 PM ET · PHI@ORL single game — projections not yet available Mon 12/14 · 7:30 PM ET · WAS@BOS single game — 11 players projected Mon 12/14 · 8:30 PM ET · NYK@HOU single game — 17 players projected Mon 12/14 · 10:00 PM ET · NOP@LAL single game — 11 players projected
+Slate Early · Today · 3:00 PM ET · 2 games — 44 players projected Main · Today · 5:00 PM ET · 4 games — 91 players projected Night · Today · 7:00 PM ET · 2 games — 43 players projected Main · Mon 12/14 · 7:00 PM ET · 8 games — 69 players projected Turbo · Mon 12/14 · 8:00 PM ET · 3 games — 12 players projected Night · Mon 12/14 · 9:00 PM ET · 3 games — 11 players projected Today · 3:00 PM ET · BOS@BKN single game — 21 players projected Today · 3:30 PM ET · TOR@OKC single game — 23 players projected Today · 5:00 PM ET · DET@IND single game — 19 players projected Today · 6:00 PM ET · HOU@CHI single game — 29 players projected Today · 9:00 PM ET · NOP@SAC single game — 22 players projected Mon 12/14 · 7:00 PM ET · PHI@ORL single game — projections not yet available Mon 12/14 · 7:30 PM ET · WAS@BOS single game — 11 players projected Mon 12/14 · 8:30 PM ET · NYK@HOU single game — 17 players projected Mon 12/14 · 10:00 PM ET · NOP@LAL single game — 11 players projected
 TeamAll CHI DET HOU IND LAC NOP SAC SAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -176,28 +176,28 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)WembanyamaFearsVassellHollandCastleMcLaughlinGiddey
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15+20CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)WembanyamaGreenHollandCastleGiddeyBlack
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** HOU@CHI, DET@IND, LAC@SAS, NOP@SAC  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Victor WembanyamaSAS · C · LAC@SAS  | $12,000  | 36.7  | 68.1  | **88.9**  |   | +10.0  | +22  | 99  |  
-| 2  |  Jeremiah FearsNOP · PG · NOP@SAC  | $6,700  | 12.3  | 32.8  | **50.3**  |   | +5.6  | +15  | 89  |  
-| 3  |  Devin VassellSAS · PF · LAC@SAS  | $5,500  | 7.8  | 27.5  | **42.6**  |   | +5.6  | +15  | 88  |  
-| 4  |  Ronald HollandDET · SF/PF · DET@IND  | $3,700  | 8.7  | 25.8  | **40.7**  |   | +15.4  | +8  | 87  |  
-| 5  |  Stephon CastleSAS · SG · LAC@SAS  | $8,100  | 16.6  | 42.2  | **58.6**  |   | +4.9  | +15  | 86  |  
-| 6  |  Jordan McLaughlinSAS · PG · LAC@SAS  | $3,300  | 1.0  | 16.0  | **26.8**  |   | +4.0  | +15  | 86  |  
-| 7  |  Buddy HieldCHI · SG/SF · HOU@CHI  | $5,600  | 10.8  | 27.3  | **44.0**  |   | +6.5  | +9  | 85  |  
-| 8  |  Josh GiddeyCHI · PG · HOU@CHI  | $7,300  | 13.5  | 35.0  | **52.5**  |   | +3.9  | +15  | 84  |  
-| 9  |  Jalen GreenNOP · PG/SG · NOP@SAC  | $5,200  | 9.1  | 26.8  | **41.6**  |   | +6.6  | +8  | 83  |  
-| 10  |  Keaton WaglerLAC · PG/SG · LAC@SAS  | $3,800  | 2.8  | 18.5  | **30.3**  |   | +4.3  | +12  | 81  |  
-| 11  |  Isaac OkoroCHI · SG/SF · HOU@CHI  | $3,900  | 1.0  | 17.0  | **28.0**  |   | +1.4  | +17  | 80  |  
-| 12  |  Trendon WatfordNOP · PF/C · NOP@SAC  | $3,100  | 0.8  | 15.2  | **25.3**  |   | +3.8  | +12  | 80  |  
-| 13  |  Kelly OubreIND · SG/SF · DET@IND  | $4,900  | 3.3  | 22.2  | **34.6**  |   | +1.5  | +15  | 78  |  
-| 14  |  Julian ChampagnieSAS · SG/SF · LAC@SAS  | $4,800  | 5.6  | 26.0  | **37.4**  |   | +4.9  | +7  | 78  |  
-| 15  |  Derik QueenNOP · PF/C · NOP@SAC  | $4,900  | 9.0  | 25.9  | **39.8**  |   | +6.7  | +3  | 77  |  
-Show all 72 players
+| 1  |  Victor WembanyamaSAS · C · LAC@SAS  | $12,000  | 42.1  | 78.7  | **96.6**  |   | +20.1  | +18  | 96  |  
+| 2  |  Jalen GreenNOP · PG/SG · NOP@SAC  | $5,200  | 7.6  | 26.7  | **41.6**  |   | +6.9  | +15  | 89  |  
+| 3  |  Ronald HollandDET · SF/PF · DET@IND  | $3,700  | 8.7  | 25.8  | **40.7**  |   | +15.2  | +10  | 86  |  
+| 4  |  Stephon CastleSAS · SG · LAC@SAS  | $8,100  | 21.7  | 48.9  | **64.7**  |   | +12.1  | +10  | 86  |  
+| 5  |  Buddy HieldCHI · SG/SF · HOU@CHI  | $5,600  | 10.8  | 27.3  | **44.0**  |   | +6.9  | +11  | 86  |  
+| 6  |  Josh GiddeyCHI · PG · HOU@CHI  | $7,300  | 13.5  | 35.0  | **52.5**  |   | +4.9  | +15  | 83  |  
+| 7  |  Leaky BlackSAC · SF · NOP@SAC  | $3,500  | 2.3  | 16.4  | **28.0**  |   | +3.8  | +17  | 81  |  
+| 8  |  Trendon WatfordNOP · PF/C · NOP@SAC  | $3,100  | 0.8  | 15.2  | **25.3**  |   | +3.5  | +17  | 81  |  
+| 9  |  Keaton WaglerLAC · PG/SG · LAC@SAS  | $3,800  | 3.5  | 18.4  | **30.3**  |   | +4.2  | +12  | 80  |  
+| 10  |  Isaac OkoroCHI · SG/SF · HOU@CHI  | $3,900  | 1.0  | 17.0  | **28.0**  |   | +1.3  | +21  | 79  |  
+| 11  |  Kelly OubreIND · SG/SF · DET@IND  | $4,900  | 3.3  | 22.2  | **34.6**  |   | +1.7  | +18  | 78  |  
+| 12  |  Obi ToppinIND · PF/C · DET@IND  | $3,900  | 2.3  | 18.2  | **29.6**  |   | +2.8  | +16  | 77  |  
+| 13  |  Carter BryantSAS · SF/PF · LAC@SAS  | $3,600  | 0.8  | 15.3  | **25.8**  |   | +0.9  | +19  | 76  |  
+| 14  |  Jeremiah FearsNOP · PG · NOP@SAC  | $6,700  | 12.3  | 32.7  | **48.0**  |   | +4.1  | +9  | 75  |  
+| 15  |  Marcus SmartHOU · PG/SG · HOU@CHI  | $3,700  | 0.5  | 15.6  | **26.0**  |   | +0.5  | +20  | 74  |  
+Show all 71 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 5:00 PM ET · 4 games slate · 2026-12-13.
 ## **NBA Injury Report**
 Stay on top of who may be out on today's NBA slate, and who could be the next man up to earn extra minutes in a player's absence. For the full list of injured players and their estimated return dates, visit our [NBA injury report](https://www.rotowire.com/basketball/injury-report.php).
