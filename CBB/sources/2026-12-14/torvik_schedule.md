@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261214 | fetched: 2026-12-14 11:17 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261214 | fetched: 2026-12-14 17:02 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -24,8 +24,8 @@ at 179 [Howard](https://barttorvik.com/team.php?team=Howard&year=2027)  | [Howar
 at 267 [Utah Tech](https://barttorvik.com/team.php?team=Utah+Tech&year=2027) ESPN+  | [Utah Tech -1.0,  
 70-69 (54%)](https://barttorvik.com/matchup.php?year=2027&t1l=Denver&t2l=Utah+Tech&)  | 47  | [](https://barttorvik.com/box.php?muid=DenverUtah+Tech12-14&year=2027)  |  
 |  11:00 AM  |  182 [Queens](https://barttorvik.com/team.php?team=Queens&year=2027)   
-at 314 [Sacred Heart](https://barttorvik.com/team.php?team=Sacred+Heart&year=2027) ESPN+  | [Queens -5.2,  
-87-81 (67%)](https://barttorvik.com/matchup.php?year=2027&t1l=Queens&t2l=Sacred+Heart&)  | 40  | [](https://barttorvik.com/box.php?muid=QueensSacred+Heart12-14&year=2027)  |  
+at 315 [Sacred Heart](https://barttorvik.com/team.php?team=Sacred+Heart&year=2027) ESPN+  | [Queens -5.2,  
+87-81 (67%)](https://barttorvik.com/matchup.php?year=2027&t1l=Queens&t2l=Sacred+Heart&)  | 44  | [Queens, 89-85](https://barttorvik.com/box.php?muid=QueensSacred+Heart12-14&year=2027)  |  
 |  09:00 PM  |  258 [Cal Baptist](https://barttorvik.com/team.php?team=Cal+Baptist&year=2027)   
 at 235 [UC Davis](https://barttorvik.com/team.php?team=UC+Davis&year=2027) MW+  | [UC Davis -4.2,  
 70-66 (67%)](https://barttorvik.com/matchup.php?year=2027&t1l=Cal+Baptist&t2l=UC+Davis&)  | 37  | [](https://barttorvik.com/box.php?muid=Cal+BaptistUC+Davis12-14&year=2027)  |  
@@ -48,9 +48,11 @@ at 245 [Southern Miss](https://barttorvik.com/team.php?team=Southern+Miss&year=2
 |  08:00 PM  |  0 [Buena Vista](https://barttorvik.com/team.php?team=Buena+Vista&year=2027)   
 at 197 [South Dakota St.](https://barttorvik.com/team.php?team=South+Dakota+St.&year=2027) Summit League Network  | [South Dakota St. (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Buena+Vista&t2l=South+Dakota+St.&)  | -8  | [](https://barttorvik.com/box.php?muid=Buena+VistaSouth+Dakota+St.12-14&year=2027)  |  
 |  12:00 PM  |  0 [Justice U.](https://barttorvik.com/team.php?team=Justice+U.&year=2027)   
-at 239 [Northern Arizona](https://barttorvik.com/team.php?team=Northern+Arizona&year=2027)  | [Northern Arizona (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Justice+U.&t2l=Northern+Arizona&)  | -11  | [](https://barttorvik.com/box.php?muid=Justice+U.Northern+Arizona12-14&year=2027)  |  
+at 239 [Northern Arizona](https://barttorvik.com/team.php?team=Northern+Arizona&year=2027)  | [Northern Arizona (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Justice+U.&t2l=Northern+Arizona&)  | -11  | [Northern Arizona, 93-65](https://barttorvik.com/box.php?muid=Justice+U.Northern+Arizona12-14&year=2027)  |  
 |  12:00 PM  |  0 [Mount Aloysius](https://barttorvik.com/team.php?team=Mount+Aloysius&year=2027)   
-at 335 [Mercyhurst](https://barttorvik.com/team.php?team=Mercyhurst&year=2027) NEC Front Row  | [Mercyhurst (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Mount+Aloysius&t2l=Mercyhurst&)  | -16  | [](https://barttorvik.com/box.php?muid=Mount+AloysiusMercyhurst12-14&year=2027)  |  
+at 335 [Mercyhurst](https://barttorvik.com/team.php?team=Mercyhurst&year=2027) NEC Front Row  | [Mercyhurst (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Mount+Aloysius&t2l=Mercyhurst&)  | -16  | [Mercyhurst, 87-51](https://barttorvik.com/box.php?muid=Mount+AloysiusMercyhurst12-14&year=2027)  |  
+| MOV Mean absolute error: 1.23 | Totals MAE: 5.8 | Score bias: -5.8 |  
+Record of favorites: 1-0 (expected: 1-0)   |  
 Compiled by [Bart Torvik](https://twitter.com/totally_t_bomb) from sacred data and [ secret](https://barttorvik.com/schedule.php?sort=line&date=20261214) formulas.   
   
   
