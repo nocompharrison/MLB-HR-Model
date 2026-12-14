@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-14 16:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-14 18:05 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -16,7 +16,7 @@ Skip to main content Skip to navigation
 *   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  10-14  
 *   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cha.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHA  6-17  
 
-7:00 PM
+4:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910105/nets-pistons)
 
@@ -25,7 +25,7 @@ Skip to main content Skip to navigation
 *   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN  8-16  
 *   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET  15-9  
 
-7:00 PM
+4:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910106/76ers-magic)
 
@@ -34,7 +34,7 @@ Skip to main content Skip to navigation
 *   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phi.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHI  18-8  
 *   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/orl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ORL  12-11  
 
-7:00 PM
+4:00 PM
 
 NBCSN
 
@@ -45,7 +45,7 @@ NBCSN
 *   ![Image 8](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/wsh.png&w=32&h=32&scale=crop&cquality=40&location=origin)WSH  9-16  
 *   ![Image 9](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS  17-8  
 
-7:30 PM
+4:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910108/heat-bulls)
 
@@ -54,7 +54,7 @@ NBCSN
 *   ![Image 10](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mia.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIA  16-8  
 *   ![Image 11](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/chi.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHI  10-14  
 
-8:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910109/bucks-mavericks)
 
@@ -63,7 +63,7 @@ NBCSN
 *   ![Image 12](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mil.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIL  5-21  
 *   ![Image 13](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/dal.png&w=32&h=32&scale=crop&cquality=40&location=origin)DAL  13-10  
 
-8:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910110/warriors-grizzlies)
 
@@ -72,7 +72,7 @@ NBCSN
 *   ![Image 14](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/gs.png&w=32&h=32&scale=crop&cquality=40&location=origin)GS  14-10  
 *   ![Image 15](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  17-9  
 
-8:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910111/knicks-rockets)
 
@@ -81,7 +81,7 @@ NBCSN
 *   ![Image 16](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ny.png&w=32&h=32&scale=crop&cquality=40&location=origin)NY  13-12  
 *   ![Image 17](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/hou.png&w=32&h=32&scale=crop&cquality=40&location=origin)HOU  19-6  
 
-8:30 PM
+5:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910112/hawks-suns)
 
@@ -90,7 +90,7 @@ NBCSN
 *   ![Image 18](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/atl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ATL  15-9  
 *   ![Image 19](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  10-14  
 
-9:00 PM
+6:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910113/timberwolves-jazz)
 
@@ -99,7 +99,7 @@ NBCSN
 *   ![Image 20](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/min.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIN  19-7  
 *   ![Image 21](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/utah.png&w=32&h=32&scale=crop&cquality=40&location=origin)UTAH  7-19  
 
-9:00 PM
+6:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910114/pelicans-lakers)
 
@@ -108,7 +108,7 @@ NBCSN
 *   ![Image 22](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/no.png&w=32&h=32&scale=crop&cquality=40&location=origin)NO  8-18  
 *   ![Image 23](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lal.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAL  18-6  
 
-10:00 PM
+7:00 PM
 
 NBA TV
 
@@ -256,6 +256,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Bronny James](https://www.espn.com/nba/player/_/id/4683774/bronny-james) | G | Dec 16 | Out | Dec 14: James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports. |
 | [Luka Doncic](https://www.espn.com/nba/player/_/id/3945274/luka-doncic) | G | Dec 16 | Out | Dec 13: Doncic (calf) is out for Monday's game against the Pelicans. |
 
 ![Image 41: Memphis Grizzlies](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mem.png&h=40&w=40)Memphis Grizzlies
@@ -291,8 +292,8 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Dec 14 | Out | Dec 13: Mathurin (foot) is out for Sunday's game against the Kings. |
-| [Karlo Matkovic](https://www.espn.com/nba/player/_/id/4997538/karlo-matkovic) | F | Dec 14 | Out | Dec 13: Matkovic (Achilles) has been ruled out for Sunday's game against the Kings. |
+| [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Dec 16 | Out | Dec 14: Mathurin (foot) has been ruled out for Monday's game against the Lakers. |
+| [Karlo Matkovic](https://www.espn.com/nba/player/_/id/4997538/karlo-matkovic) | F | Dec 16 | Out | Dec 14: Matkovic (Achilles) has been ruled out for Monday's game against the Lakers. |
 
 ![Image 45: New York Knicks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ny.png&h=40&w=40)New York Knicks
 
@@ -327,9 +328,9 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 17 | Out | Dec 14: Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports. |
 | [Joel Embiid](https://www.espn.com/nba/player/_/id/3059318/joel-embiid) | C | Dec 14 | Day-To-Day | Dec 14: Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports. |
 | [Dominick Barlow](https://www.espn.com/nba/player/_/id/4870562/dominick-barlow) | F | Dec 14 | Day-To-Day | Dec 13: Barlow (knee) is listed as probable for Monday's game against the Magic. |
-| [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 17 | Out | Dec 13: Brown (hamstring) is listed as out for Monday's game versus Orlando. |
 | [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 17 | Out | Dec 13: Wade (hamstring) won't play in Monday's game against Orlando. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
 
@@ -392,45 +393,59 @@ NBA TV
 
 Data Provided by Rotowire
 
-You May Like
+Sponsored Headlines
 
-[](https://menslabreport.com/adv1)[Men 50+: Explore This Modern 3-in-1 Chew (See If You Qualify)Men's Lab Report | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://menslabreport.com/adv1 "Men 50+: Explore This Modern 3-in-1 Chew (See If You Qualify)")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
 
-[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)[Get Tailgate Ready With Brock Purdy & Josh Hoover Ariat | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready "Get Tailgate Ready With Brock Purdy & Josh Hoover")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Oregon Is Cracking Down On Toxic Cookware - Here's The Safe Alternative Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Oregon Is Cracking Down On Toxic Cookware - Here's The Safe Alternative")
 
-[](https://l.ottoinsurance.com/n)[South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://l.ottoinsurance.com/n "South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)")
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)")
 
-[](https://tracking.smartestlifestyletrends.com/fe7de892-86e1-421c-b4ca-1d3d705d5da6)[South Carolina Service Helps Get New Bathroom If You Live In These Zip Codes Smart Lifestyle Trends | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://tracking.smartestlifestyletrends.com/fe7de892-86e1-421c-b4ca-1d3d705d5da6 "South Carolina Service Helps Get New Bathroom If You Live In These Zip Codes")
+[](https://netiverysharble.com/dd366be1-7d7e-4ea3-893d-29f35e3047f0)[Sleep Apnea? What Nobody Tells You Before Starting CPAP Rebecca had spent 24 years fitting CPAP masks. One night, her husband recorded her sleeping. What she saw made her run a study on herself.The Rest Report | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Read More](https://netiverysharble.com/dd366be1-7d7e-4ea3-893d-29f35e3047f0 "Sleep Apnea? What Nobody Tells You Before Starting CPAP")
 
-[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)[Brock Purdy & Josh Hoover Bring a New Look to Game Day Ariat | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Read More](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready "Brock Purdy & Josh Hoover Bring a New Look to Game Day")
+[](https://content.consumerexperts.com/us/showers/outdated-showers)[Upgrade Your Bathroom In As Little As 1-Day & Save $1000's Consumer Experts | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://content.consumerexperts.com/us/showers/outdated-showers "Upgrade Your Bathroom In As Little As 1-Day & Save $1000's")
 
-[](https://www.ethos.com/life/easy-term-life)[Over 50? You May Be Surprised How Low Life Insurance Rates Are Ethos Life Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.ethos.com/life/easy-term-life "Over 50? You May Be Surprised How Low Life Insurance Rates Are")
+[](https://related.trendingresults.net/topics/4331003/6738895)[New Small SUV for Elderly Leaves Others Behind - Take a Look!TrendingResults.net | Small SUVs | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://related.trendingresults.net/topics/4331003/6738895 "New Small SUV for Elderly Leaves Others Behind - Take a Look!")
 
-[](https://related.trendingresults.net/topics/4331003/6738895)[New Small SUV for Elderly Leaves Others Behind - Take a Look!TrendingResults.net | Small SUVs | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://related.trendingresults.net/topics/4331003/6738895 "New Small SUV for Elderly Leaves Others Behind - Take a Look!")
+[](https://ultraproteinsecrets.com/defender)[Forget The Gym. After 60, Leg Strength Comes From One Daily Move Ultra Nutrition Secrets | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://ultraproteinsecrets.com/defender "Forget The Gym. After 60, Leg Strength Comes From One Daily Move")
 
-[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
+[](https://freshstartinfo.org/april-15th-tax-relief-deadline)[The IRS Assigns Some Unpaid Tax Debts To Private Collectors. Fresh Start Options Are Still Open Americans who owe the IRS $10,000 or more may qualify for the Fresh Start Program. Eligibility is determined during the qualification process.Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Apply Now](https://freshstartinfo.org/april-15th-tax-relief-deadline "The IRS Assigns Some Unpaid Tax Debts To Private Collectors. Fresh Start Options Are Still Open")
 
-[](https://track.hevrock.com/99250edb-5ea3-47c0-892f-550e8e585dd5)[The Secret to Clearing Car Ice in Seconds Frostblaze | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)](https://track.hevrock.com/99250edb-5ea3-47c0-892f-550e8e585dd5 "The Secret to Clearing Car Ice in Seconds")
-
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
+[](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153)[The Dalles: Unsold Rings Are Almost Given Away [Closing Sale]Maggie Jewelry | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://tracking.maggie-jewelry.com/cf/r/6af2f4f312ec2fe437b7c153 "The Dalles: Unsold Rings Are Almost Given Away [Closing Sale]")
 
 ### NBA News
 
-[![Image 56: Fantasy adds, NBA bets to make for Monday: Go with Daniss Jenkins, Dillon Brooks](https://a.espncdn.com/combiner/i?img=/photo/2026/1214/r1759991_1296x729_16-9.jpg&w=220) ## Fantasy adds, NBA bets to make for Monday: Go with Daniss Jenkins, Dillon Brooks Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 1h * Andre Snellings](https://www.espn.com/fantasy/basketball/story/_/id/50782004/fantasy-basketball-tips-nba-betting-picks-today)
+[![Image 56: Sources: 76ers' Jaylen Brown targeting Thursday vs. Mavs for return](https://a.espncdn.com/combiner/i?img=/photo/2026/1126/r1751408_600x400_3-2.jpg&w=220) ## Sources: 76ers' Jaylen Brown targeting Thursday vs. Mavs for return 76ers forward Jaylen Brown is targeting Thursday's game against the Mavericks for his return from a left hamstring injury that has kept him out since Nov. 25. * 13m * Kris Rhim](https://www.espn.com/nba/story/_/id/50783027/sources76ers-brown-targeting-thursday-vs-mavs-return)
 
-[![Image 57: Risers and fallers: Barnes, Williamson reaching new heights; Time to drop DeRozan](https://a.espncdn.com/combiner/i?img=/photo/2026/1214/r1759969_1296x729_16-9.jpg&w=220) ## Risers and fallers: Barnes, Williamson reaching new heights; Time to drop DeRozan Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react. * 2h * Steve Alexander](https://www.espn.com/fantasy/basketball/story/_/id/50781460/fantasy-basketball-risers-fallers-keep-cut-add-today)
+[![Image 57: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1211/r1758499_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA. * 1h * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
 
-[![Image 58: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1211/r1758499_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season News, rumblings and analysis from ESPN's insiders on the latest happenings in the NBA. * 5h * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
+[![Image 58: Fantasy adds, NBA bets to make for Monday: Go with Daniss Jenkins, Dillon Brooks](https://a.espncdn.com/combiner/i?img=/photo/2026/1214/r1759991_1296x729_16-9.jpg&w=220) ## Fantasy adds, NBA bets to make for Monday: Go with Daniss Jenkins, Dillon Brooks Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 3h * Andre Snellings](https://www.espn.com/fantasy/basketball/story/_/id/50782004/fantasy-basketball-tips-nba-betting-picks-today)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[](https://l.ottoinsurance.com/n)[Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://l.ottoinsurance.com/n "Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)")
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
 
-[](https://www.homes.com/homes-for-sale/acreage)[View Homes for Sale with Acreage Homes.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.homes.com/homes-for-sale/acreage "View Homes for Sale with Acreage")
+[](https://ultraproteinsecrets.com/defender)[Protein Isn’t Enough - Here’s What Really Builds Muscle After 60 Ultra Nutrition Secrets | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://ultraproteinsecrets.com/defender "Protein Isn’t Enough - Here’s What Really Builds Muscle After 60")
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)
+
+Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
 
 ![Image 59: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

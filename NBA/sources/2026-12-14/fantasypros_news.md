@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-14 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-14 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,62 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Bennedict Mathurin](https://images.fantasypros.com/images/players/nba/5458/headshot/100x100.png)](https://www.fantasypros.com/nba/players/bennedict-mathurin.php)
+F - NOR
+[» Rankings](https://www.fantasypros.com/nba/players/bennedict-mathurin.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/bennedict-mathurin.php)  
+[» More News](https://www.fantasypros.com/nba/news/bennedict-mathurin.php)
+[Bennedict Mathurin (foot) ruled out Monday ](https://www.fantasypros.com/nba/news/626593/bennedict-mathurin-foot-ruled-out-monday.php)  
+
+Mon, Dec 14th 4:29pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Bennedict Mathurin has been ruled out for Monday’s game against the Lakers.
+**_Fantasy Impact:_** Mathurin remains off the fantasy radar in his current role when he is healthy. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Karlo Matkovic](https://images.fantasypros.com/images/players/nba/5501/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karlo-matkovic.php)
+F - NOR
+[» Rankings](https://www.fantasypros.com/nba/players/karlo-matkovic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/karlo-matkovic.php)  
+[» More News](https://www.fantasypros.com/nba/news/karlo-matkovic.php)
+[Karlo Matkovic (Achilles) ruled out Monday ](https://www.fantasypros.com/nba/news/626592/karlo-matkovic-achilles-ruled-out-monday.php)  
+
+Mon, Dec 14th 4:28pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Karlo Matkovic has been ruled out for Monday’s game against the Lakers.
+**_Fantasy Impact:_** Matkovic remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Bronny James](https://images.fantasypros.com/images/players/nba/6206/headshot/100x100.png)](https://www.fantasypros.com/nba/players/bronny-james.php)
+G - LAL
+[» Rankings](https://www.fantasypros.com/nba/players/bronny-james.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/bronny-james.php)  
+[» More News](https://www.fantasypros.com/nba/news/bronny-james.php)
+[Bronny James (illness) ruled out Monday ](https://www.fantasypros.com/nba/news/626591/bronny-james-illness-ruled-out-monday.php)  
+
+Mon, Dec 14th 4:28pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Bronny James has been ruled out for Monday's game against the Pelicans. 
+**_Fantasy Impact:_** James remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
+[Jaylen Brown (hamstring) expected to return Thursday ](https://www.fantasypros.com/nba/news/626590/jaylen-brown-hamstring-expected-to-return-thursday.php)  
+
+Mon, Dec 14th 4:27pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaylen Brown is targeting to return for Thursday’s game against the Mavericks. (Source: [Shams Charania on Twitter](https://x.com/ShamsCharania/status/2132574548143059365))
+**_Fantasy Impact:_** Brown has been able to return to individual practices. Dominick Barlow will return to his reserve role. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jaime Jaquez Jr.](https://images.fantasypros.com/images/players/nba/5485/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaime-jaquez-jr.php)
 F - MIL
 [» Rankings](https://www.fantasypros.com/nba/players/jaime-jaquez-jr.php)  
@@ -228,61 +284,6 @@ Mon, Dec 14th 1:57pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Draymond Green went through shootaround on Monday. 
 **_Fantasy Impact:_** Green remains listed as questionable. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Payton Pritchard](https://images.fantasypros.com/images/players/nba/5097/headshot/100x100.png)](https://www.fantasypros.com/nba/players/payton-pritchard.php)
-G - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/payton-pritchard.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/payton-pritchard.php)  
-[» More News](https://www.fantasypros.com/nba/news/payton-pritchard.php)
-[Payton Pritchard (personal) remains out Monday](https://www.fantasypros.com/nba/news/626566/payton-pritchard-personal-remains-out-monday.php)  
-
-Mon, Dec 14th 1:56pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Payton Pritchard (personal) remains out for Monday’s contest between the Boston Celtics and Washington Wizards the team announced. (Source: [Boston Celtics on Twitter ](https://x.com/celtics/status/2132533847288172581?a=R8cPwkVFOjxaZXDSMpY&s=46))
-**_Fantasy Impact:_** Pritchard will sit out for the second consecutive game with the personal issue, with Baylor Scheierman and Jordan Walsh likely to remain in increased roles against the Wizards Monday night.
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jayson Tatum](https://images.fantasypros.com/images/players/nba/3316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jayson-tatum.php)
-F - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/jayson-tatum.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jayson-tatum.php)  
-[» More News](https://www.fantasypros.com/nba/news/jayson-tatum.php)
-[Jayson Tatum (rest) ruled out Monday](https://www.fantasypros.com/nba/news/626564/jayson-tatum-rest-ruled-out-monday.php)  
-
-Mon, Dec 14th 1:53pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jayson Tatum (rest) has been ruled out for Monday’s matchup between the Boston Celtics and Washington Wizards the team announced. (Source: [Boston Celtics on Twitter ](https://x.com/celtics/status/2132533847288172581?a=R8cPwkVFOjxaZXDSMpY&s=46))
-**_Fantasy Impact:_** Tatum will receive the second leg of a back-to-back off for head coach Joe Mazzulla, with the returning Paul George to see plenty of usage against the Wizards Monday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Andre Drummond](https://images.fantasypros.com/images/players/nba/2718/headshot/100x100.png)](https://www.fantasypros.com/nba/players/andre-drummond.php)
-C - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/andre-drummond.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/andre-drummond.php)  
-[» More News](https://www.fantasypros.com/nba/news/andre-drummond.php)
-[Andre Drummond (illness) now questionable Monday ](https://www.fantasypros.com/nba/news/626554/andre-drummond-illness-now-questionable-monday.php)  
-
-Mon, Dec 14th 1:19pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Andre Drummond is now questionable for Monday's game against the Rockets. 
-**_Fantasy Impact:_** Drummond is a late addition to the injury report due to an illness. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Joel Embiid](https://images.fantasypros.com/images/players/nba/2905/headshot/100x100.png)](https://www.fantasypros.com/nba/players/joel-embiid.php)
-C - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/joel-embiid.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/joel-embiid.php)  
-[» More News](https://www.fantasypros.com/nba/news/joel-embiid.php)
-[Joel Embiid (hip) now probable Monday ](https://www.fantasypros.com/nba/news/626553/joel-embiid-hip-now-probable-monday.php)  
-
-Mon, Dec 14th 1:18pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Joel Embiid is now listed as probable for Monday’s game against the Magic.
-**_Fantasy Impact:_** Despite being a late addition to the injury report, Embiid is still likely to play. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

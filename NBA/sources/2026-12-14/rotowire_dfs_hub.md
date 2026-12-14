@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-14 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-14 18:05 ET -->
 
 # NBA DFS Picks Today
 December 14, 2026
@@ -24,37 +24,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Monday, December 14 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (22) All NBA news Atlanta Hawks (ATL @ PHX) Boston Celtics (WSH @ BOS) Brooklyn Nets (BKN @ DET) Charlotte Hornets (TOR @ CHA) Chicago Bulls (MIA @ CHI) Dallas Mavericks (MIL @ DAL) Detroit Pistons (BKN @ DET) Golden State Warriors (GSW @ MEM) Houston Rockets (NYK @ HOU) Los Angeles Lakers (NOP @ LAL) Memphis Grizzlies (GSW @ MEM) Miami Heat (MIA @ CHI) Milwaukee Bucks (MIL @ DAL) Minnesota Timberwolves (MIN @ UTA) New Orleans Pelicans (NOP @ LAL) New York Knicks (NYK @ HOU) Orlando Magic (PHI @ ORL) Philadelphia 76ers (PHI @ ORL) Phoenix Suns (ATL @ PHX) Toronto Raptors (TOR @ CHA) Utah Jazz (MIN @ UTA) Washington Wizards (WSH @ BOS)
-New Orleans PelicansNOP @ LAL - 10:00 PM ET
-**[Bennedict Mathurin](https://www.rotowire.com/basketball/player/bennedict-mathurin-5698)** _F_ OUT3:51 PM ET
-#### Ruled out Monday
-Mathurin (foot) has been ruled out for Monday's game against the Lakers.
+Detroit PistonsBKN @ DET - 7:00 PM ET
+**[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)** _C_ OUT _Top_ 5:39 PM ET
+#### Ruled out against Nets
+Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.
 Analysis
-Mathurin will remain on the inactive list for a fifth consecutive contest due to plantar fasciitis, and his next chance to play will come Wednesday against New York. The swingman's absence shouldn't cause any significant waves in the rotation.
-New Orleans PelicansNOP @ LAL - 10:00 PM ET
-**[Karlo Matkovic](https://www.rotowire.com/basketball/player/karlo-matkovic-5737)** _C_ OUT3:48 PM ET
+While Duren is inching closer to a return, he won't be on the floor against the Nets. With Paul Reed (ankle) sidelined, John Collins is expected to remain in the starting lineup at the five spot. Tolu Smith should also see more action from the bench.
+Toronto RaptorsTOR @ CHA - 7:00 PM ET
+**[Collin Murray-Boyles](https://www.rotowire.com/basketball/player/collin-murray-boyles-6585)** _F_ OUT5:38 PM ET
 #### Remains out Monday
-Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.
+Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.
 Analysis
-Matkovic hasn't seen game action since Nov. 30. During his absence, the backup big man has popped up on the injury report as probable a few times, but he ultimately doesn't get clearance. Even when he's available, Matkovic isn't guaranteed a major role.
-Philadelphia 76ersPHI @ ORL - 7:00 PM ET
-**[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)** _F_ OUT _Top_ 3:35 PM ET
-#### Eyeing Thursday return
-Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.
+Murray-Boyles will miss his second consecutive outing due to a lower-leg contusion. Nate Bittle and Jamison Battle should see a boost in opportunities off the Raptors' bench. Murray-Boyles' next chance to play will come against the Spurs on Wednesday.
+Dallas MavericksMIL @ DAL - 8:00 PM ET
+**[Moussa Cisse](https://www.rotowire.com/basketball/player/moussa-cisse-6688)** _C_ P5:05 PM ET
+#### Upgraded to probable Monday
+Cisse (shoulder) has been upgraded to probable for Monday's game against the Bucks.
 Analysis
-Brown hasn't played since Nov. 27 due to a left hamstring injury, though he could return as soon as Thursday. It wouldn't be surprising to see the star swingman face restrictions upon his return to action, but his presence would still leave fewer minutes for guys like Kentavious Caldwell-Pope and Jabari Walker.
-Orlando MagicPHI @ ORL - 7:00 PM ET
-**[Kevin Porter](https://www.rotowire.com/basketball/player/kevin-porter-4773)** _G_ 2:38 PM ET
-#### Scores efficiently off bench
-Porter produced 14 points (3-5 FG, 8-9 FT), one rebound, two assists and one steal over 17 minutes during Saturday's 118-100 win over the 76ers.
+Cisse was initially listed as questionable due to a right shoulder sprain but is now trending in the right direction Monday. However, his presence wouldn't significantly impact the rotation.
+Chicago BullsMIA @ CHI - 8:00 PM ET
+**[Leonard Miller](https://www.rotowire.com/basketball/player/leonard-miller-5804)** _F_ OUT4:58 PM ET
+#### Out Monday
+Miller (illness) has been ruled out for Monday's game against the Heat.
 Analysis
-Porter has scored 38 points in 39 minutes over his last two appearances, shooting 57.9 percent from the field. His offensive efficiency is encouraging, but limited playing time and inconsistent production in other categories temper his fantasy upside.
-Memphis GrizzliesGSW @ MEM - 8:00 PM ET
-**[Isaiah Stewart](https://www.rotowire.com/basketball/player/isaiah-stewart-5137)** _C_ 2:31 PM ET
-#### Extends streak of games with a block
-Stewart closed with 10 points (4-8 FG, 1-2 3Pt, 1-2 FT), four rebounds, one block and one steal in 19 minutes during Saturday's 136-103 win over the Bucks.
+Miller will miss a third consecutive contest due to an illness. The 23-year-old forward's next opportunity to return to action will come Wednesday against the Jazz.
+Los Angeles LakersNOP @ LAL - 10:00 PM ET
+**[Bronny James](https://www.rotowire.com/basketball/player/bronny-james-6251)** _G_ OUT4:04 PM ET
+#### Ruled out Monday
+James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.
 Analysis
-Stewart has recorded at least one block in four consecutive contests since shifting to the bench, averaging 9.3 points, 5.5 rebounds and 1.8 blocks in 19.5 minutes during that stretch. His rim protection provides category-specific streaming appeal.
-Show 5 more (55 remaining)
+James was a late addition to the injury report, though his absence shouldn't impact the rotation. His next chance to suit up will come Wednesday at Minnesota.
+Show 5 more (60 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -69,9 +69,9 @@ RaptorsExpectedAway
 _Implied_**106.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Jakob Poeltl  | $5,900  | 27.4  |  
+| C  | Jakob Poeltl  | $5,900  | 27.3  |  
 | PF  | Scottie Barnes  | $9,900  | 51.4  |  
-| PG  | Immanuel Quickley  | $7,300  | 33.7  |  
+| PG  | Immanuel Quickley  | $7,300  | 33.6  |  
 | SF  | Allen Graves  | $4,300  | 18.1  |  
 | SG  | Ja'Kobe Walter  | $4,700  | 23.4  |  
 HornetsExpectedHome
@@ -106,20 +106,20 @@ _Implied_**111.5** _Spread_**-9.5**
 **PHI @ ORL**
 O/U 210.57:00 PM ET
 76ersExpectedAway
-_Implied_**106.5** _Spread_**-2.5**  
+_Implied_**106.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel EmbiidP  | $8,500  | 38.9  |  
 | PF  | Dominick BarlowP  | $4,400  | 20.6  |  
 | PG  | Tyrese Maxey  | $8,300  | 37.2  |  
-| SF  | LeBron James  | $7,800  | 36.3  |  
+| SF  | LeBron James  | $7,800  | 36.2  |  
 | SG  | VJ Edgecombe  | $6,300  | 29.0  |  
 MagicExpectedHome
-_Implied_**104.0** _Spread_**+2.5**  
+_Implied_**104.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Goga Bitadze  | $4,700  | 24.9  |  
-| PF  | Wendell Carter  | $6,000  | 27.7  |  
+| PF  | Wendell Carter  | $6,000  | 27.8  |  
 | PG  | Jalen Suggs  | $6,200  | 27.4  |  
 | SF  | Tristan da Silva  | -  | 23.8  |  
 | SG  | Desmond Bane  | $6,900  | 33.3  |  
@@ -141,12 +141,12 @@ _Implied_**110.5** _Spread_**-8.5**
 | C  | Neemias Queta  | $5,100  | 32.8  |  
 | PF  | Paul George  | $7,700  | 45.3  |  
 | PG  | Derrick White  | $6,000  | 36.2  |  
-| SF  | Ron Harper  | $3,000  | 11.5  |  
+| SF  | Ron Harper  | $3,000  | 11.4  |  
 | SG  | Jordan Walsh  | $3,800  | 16.3  |  
 **MIA @ CHI**
-O/U 234.58:00 PM ET
+O/U 233.58:00 PM ET
 HeatExpectedAway
-_Implied_**121.5** _Spread_**-8.5**  
+_Implied_**121.0** _Spread_**-8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Bam Adebayo  | $8,000  | 41.4  |  
@@ -155,7 +155,7 @@ _Implied_**121.5** _Spread_**-8.5**
 | SF  | Pelle Larsson  | $4,500  | 19.8  |  
 | SG  | Klay Thompson  | $5,000  | 24.2  |  
 BullsExpectedHome
-_Implied_**113.0** _Spread_**+8.5**  
+_Implied_**112.5** _Spread_**+8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jalen Smith  | $6,300  | 29.8  |  
@@ -166,16 +166,16 @@ _Implied_**113.0** _Spread_**+8.5**
 **MIL @ DAL**
 O/U 232.58:00 PM ET
 BucksExpectedAway
-_Implied_**113.0** _Spread_**+6.5**  
+_Implied_**112.5** _Spread_**+7.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Kel'el Ware  | $6,700  | 37.4  |  
 | PF  | Ousmane Dieng  | $4,000  | 23.8  |  
 | PG  | Ryan Rollins  | $6,300  | 30.0  |  
 | SF  | Nate Ament  | $3,400  | 19.0  |  
-| SG  | Tyler Herro  | $7,500  | 41.0  |  
+| SG  | Tyler Herro  | $7,500  | 40.9  |  
 MavericksExpectedHome
-_Implied_**119.5** _Spread_**-6.5**  
+_Implied_**120.0** _Spread_**-7.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Daniel Gafford  | $5,200  | 34.0  |  
@@ -184,9 +184,9 @@ _Implied_**119.5** _Spread_**-6.5**
 | SF  | Zaccharie Risacher  | $4,000  | 18.3  |  
 | SG  | Caleb Martin  | $3,800  | 17.5  |  
 **GSW @ MEM**
-O/U 225.58:00 PM ET
+O/U 224.58:00 PM ET
 WarriorsExpectedAway
-_Implied_**112.0** _Spread_**+1.5**  
+_Implied_**111.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Draymond GreenQ  | $4,800  | 17.0  |  
@@ -195,7 +195,7 @@ _Implied_**112.0** _Spread_**+1.5**
 | SF  | Gui Santos  | $4,400  | 16.7  |  
 | SG  | Brandin Podziemski  | $6,800  | 31.9  |  
 GrizzliesExpectedHome
-_Implied_**113.5** _Spread_**-1.5**  
+_Implied_**113.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Zach Edey  | $5,000  | 23.6  |  
@@ -204,9 +204,9 @@ _Implied_**113.5** _Spread_**-1.5**
 | SF  | Jaylen Wells  | $4,200  | 19.2  |  
 | SG  | Cedric Coward  | $7,200  | 37.7  |  
 **NYK @ HOU**
-O/U 213.58:30 PM ET
+O/U 214.58:30 PM ET
 KnicksExpectedAway
-_Implied_**105.0** _Spread_**+3.5**  
+_Implied_**106.0** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Karl-Anthony Towns  | $8,800  | 42.1  |  
@@ -215,7 +215,7 @@ _Implied_**105.0** _Spread_**+3.5**
 | SF  | Mikal Bridges  | $5,500  | 24.3  |  
 | SG  | Josh Hart  | $5,900  | 25.3  |  
 RocketsExpectedHome
-_Implied_**108.5** _Spread_**-3.5**  
+_Implied_**108.5** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alperen SengunQ  | $9,500  | 46.9  |  
@@ -235,7 +235,7 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Daniel GaffordDAL - C  | vs MIL  | $5,200  | 30  | 34.0  | **6.54**  |  
-| 2  |  Neemias QuetaBOS - C  | vs WSH  | $5,100  | 30  | 32.7  | **6.42**  |  
+| 2  |  Neemias QuetaBOS - C  | vs WSH  | $5,100  | 30  | 32.8  | **6.42**  |  
 | 3  |  Cooper FlaggDAL - PG  | vs MIL  | $9,700  | 38  | 58.7  | **6.05**  |  
 | 4  |  Derrick WhiteBOS - PG  | vs WSH  | $6,000  | 36  | 36.2  | **6.04**  |  
 | 5  |  Ousmane DiengMIL - SF  | @ DAL  | $4,000  | 28  | 23.8  | **5.96**  |  
@@ -243,7 +243,7 @@ AllGuardsForwardsCenters
 | 7  |  Santi AldamaDAL - PF  | vs MIL  | $3,500  | 20  | 20.3  | **5.80**  |  
 | 8  |  Baylor ScheiermanBOS - SG  | vs WSH  | $3,900  | 28  | 22.6  | **5.79**  |  
 | 9  |  Morez JohnsonDAL - PF  | vs MIL  | $3,300  | 20  | 18.7  | **5.68**  |  
-| 10  |  Cam SpencerMEM - PG  | vs GSW  | $6,100  | 30  | 34.4  | **5.63**  |  
+| 10  |  Brayden BurriesMIL - PG  | @ DAL  | $5,300  | 28  | 29.9  | **5.63**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -252,7 +252,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 7:00 PM ET · 8 games — 170 players projected Turbo · Today · 8:00 PM ET · 3 games — 68 players projected Night · Today · 9:00 PM ET · 3 games — 65 players projected Main · Tue 12/15 · 8:00 PM ET · 2 games — projections not yet available Today · 7:00 PM ET · PHI@ORL single game — 23 players projected Today · 7:30 PM ET · WAS@BOS single game — 20 players projected Today · 8:30 PM ET · NYK@HOU single game — 20 players projected Today · 10:00 PM ET · NOP@LAL single game — 23 players projected Tue 12/15 · 8:00 PM ET · SAS@CLE single game — projections not yet available Tue 12/15 · 11:00 PM ET · DEN@POR single game — projections not yet available
+Slate Main · Today · 7:00 PM ET · 8 games — 170 players projected Turbo · Today · 8:00 PM ET · 3 games — 68 players projected Night · Today · 9:00 PM ET · 3 games — 63 players projected Main · Tue 12/15 · 8:00 PM ET · 2 games — projections not yet available Today · 7:00 PM ET · PHI@ORL single game — 23 players projected Today · 7:30 PM ET · WAS@BOS single game — 20 players projected Today · 8:30 PM ET · NYK@HOU single game — 20 players projected Today · 10:00 PM ET · NOP@LAL single game — 21 players projected Tue 12/15 · 8:00 PM ET · SAS@CLE single game — projections not yet available Tue 12/15 · 11:00 PM ET · DEN@POR single game — projections not yet available
 TeamAll BKN BOS CHA CHI DAL DET GSW HOU MEM MIA MIL NYK ORL PHI TOR WAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -261,27 +261,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−100+10+20CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)SarrAmentCowardQuetaEasonGonzalezWareBlack
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−100+10+20CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)CowardSarrQuetaAmentWareEasonGonzalezBlack
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** BKN@DET, WAS@BOS, TOR@CHA, MIA@CHI, MIL@DAL, GSW@MEM, NYK@HOU, PHI@ORL  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Alex SarrWAS · C · WAS@BOS  | $4,600  | 3.7  | 23.1  | **38.9**  |   | +8.2  | +30  | 97  |  
-| 2  |  Nate AmentMIL · SF/PF · MIL@DAL  | $3,400  | 3.3  | 19.0  | **31.8**  |   | +9.1  | +17  | 94  |  
-| 3  |  Cedric CowardMEM · SG · GSW@MEM  | $7,200  | 15.0  | 37.7  | **57.5**  |   | +9.6  | +16  | 94  |  
-| 4  |  Neemias QuetaBOS · C · WAS@BOS  | $5,100  | 13.4  | 32.7  | **51.9**  |   | +17.9  | +13  | 93  |  
-| 5  |  Reed SheppardHOU · PG/SG · NYK@HOU  | $4,200  | 4.0  | 20.2  | **34.8**  |   | +6.7  | +22  | 92  |  
-| 6  |  Tari EasonHOU · SF/PF · NYK@HOU  | $4,600  | 3.7  | 23.2  | **36.2**  |   | +5.5  | +18  | 89  |  
-| 7  |  Hugo GonzalezBOS · SG · WAS@BOS  | $3,500  | 0.8  | 14.8  | **26.5**  |   | +3.2  | +28  | 86  |  
-| 8  |  Kel'el WareMIL · PF/C · MIL@DAL  | $6,700  | 15.5  | 37.4  | **54.5**  |   | +9.9  | +7  | 86  |  
-| 9  |  Anthony BlackORL · PG/SG · PHI@ORL  | $5,700  | 8.7  | 29.4  | **44.4**  |   | +6.4  | +12  | 85  |  
-| 10  |  Kevin PorterORL · PG/SG · PHI@ORL  | $4,300  | 4.4  | 23.3  | **35.4**  |   | +6.7  | +11  | 85  |  
-| 11  |  Morez JohnsonDAL · PF/C · MIL@DAL  | $3,300  | 3.6  | 18.7  | **30.1**  |   | +8.1  | +8  | 84  |  
-| 12  |  Jordan WalshBOS · SG · WAS@BOS  | $3,800  | 2.8  | 16.3  | **28.3**  |   | +2.9  | +16  | 82  |  
-| 13  |  P.J. WashingtonDAL · PF/C · MIL@DAL  | $5,500  | 9.6  | 30.1  | **44.3**  |   | +7.6  | +7  | 82  |  
-| 14  |  Brayden BurriesMIL · PG/SG · MIL@DAL  | $5,300  | 10.0  | 29.8  | **44.3**  |   | +8.9  | +6  | 82  |  
-| 15  |  Marcus SmartHOU · PG/SG · NYK@HOU  | $3,700  | 4.8  | 20.2  | **32.3**  |   | +7.6  | +6  | 81  |  
+| 1  |  Cedric CowardMEM · SG · GSW@MEM  | $7,200  | 15.0  | 37.7  | **58.8**  |   | +10.5  | +18  | 96  |  
+| 2  |  Alex SarrWAS · C · WAS@BOS  | $4,600  | 4.9  | 23.1  | **38.9**  |   | +7.7  | +22  | 95  |  
+| 3  |  Neemias QuetaBOS · C · WAS@BOS  | $5,100  | 13.9  | 32.8  | **51.9**  |   | +17.4  | +11  | 92  |  
+| 4  |  Nate AmentMIL · SF/PF · MIL@DAL  | $3,400  | 3.3  | 19.0  | **31.8**  |   | +8.5  | +15  | 92  |  
+| 5  |  Reed SheppardHOU · PG/SG · NYK@HOU  | $4,200  | 4.0  | 20.2  | **34.8**  |   | +6.2  | +20  | 92  |  
+| 6  |  Kel'el WareMIL · PF/C · MIL@DAL  | $6,700  | 15.5  | 37.4  | **54.5**  |   | +9.6  | +6  | 87  |  
+| 7  |  Tari EasonHOU · SF/PF · NYK@HOU  | $4,600  | 3.7  | 23.2  | **36.2**  |   | +5.0  | +16  | 87  |  
+| 8  |  Hugo GonzalezBOS · SG · WAS@BOS  | $3,500  | 0.8  | 14.8  | **26.5**  |   | +2.6  | +25  | 85  |  
+| 9  |  Anthony BlackORL · PG/SG · PHI@ORL  | $5,700  | 8.7  | 29.4  | **44.4**  |   | +6.0  | +10  | 85  |  
+| 10  |  Jordan WalshBOS · SG · WAS@BOS  | $3,800  | 0.8  | 16.2  | **28.3**  |   | +2.4  | +25  | 85  |  
+| 11  |  Cooper FlaggDAL · PG/SF · MIL@DAL  | $9,700  | 26.1  | 58.7  | **72.6**  |   | +8.0  | +6  | 84  |  
+| 12  |  Kevin PorterORL · PG/SG · PHI@ORL  | $4,300  | 4.4  | 23.3  | **35.4**  |   | +6.1  | +9  | 84  |  
+| 13  |  Caleb MartinDAL · SG/SF · MIL@DAL  | $3,800  | 2.3  | 17.5  | **29.5**  |   | +3.6  | +16  | 84  |  
+| 14  |  Brayden BurriesMIL · PG/SG · MIL@DAL  | $5,300  | 10.0  | 29.9  | **44.3**  |   | +8.5  | +4  | 83  |  
+| 15  |  Morez JohnsonDAL · PF/C · MIL@DAL  | $3,300  | 3.6  | 18.7  | **30.1**  |   | +7.5  | +5  | 83  |  
 Show all 145 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 8 games slate · 2026-12-14.
 ## **NBA Injury Report**

@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14 | fetched: 2026-12-14 16:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14 | fetched: 2026-12-14 18:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -137,58 +137,58 @@ Kingston Flemings Over 16.5 Points & Assists (-125)
 NBA
 [NBA Best Bets for 76ers vs Magic, Knicks vs Rockets, More (Monday, Dec. 14)](https://www.actionnetwork.com/nba/nba-best-bets-for-magic-vs-sixers-rockets-vs-knicks-more-monday-december-14)
 Action Network Staff
-1 hour ago
-[![NBA Predictions for Lakers vs Pelicans, Suns vs Hawks \(Monday, Dec. 14\)](https://images.actionnetwork.com/blog/2026/12/NBAPredictions1214.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-lakers-vs-pelicans-suns-vs-hawks-monday-dec-14)
+3 hours ago
+[![NBA Parlay Picks: SGPs for Hawks-Suns \(+1400\), Pelicans-Lakers \(+2100\) Tonight](https://images.actionnetwork.com/blog/2026/12/alexanderwalker_reeves_121426.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-sgps-for-hawks-suns-1400-pelicans-lakers-2100-tonight)
 NBA
-[NBA Predictions for Lakers vs Pelicans, Suns vs Hawks (Monday, Dec. 14)](https://www.actionnetwork.com/nba/nba-predictions-for-lakers-vs-pelicans-suns-vs-hawks-monday-dec-14)
+[NBA Parlay Picks: SGPs for Hawks-Suns (+1400), Pelicans-Lakers (+2100) Tonight](https://www.actionnetwork.com/nba/nba-parlay-picks-sgps-for-hawks-suns-1400-pelicans-lakers-2100-tonight)
+Alex Hinton
+1 hour ago
+[![NBA Predictions for Pelicans vs Lakers, Hawks vs Suns, More \(Monday, Dec. 14\)](https://images.actionnetwork.com/blog/2026/12/NBAPredictions1214.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-lakers-vs-pelicans-suns-vs-hawks-monday-dec-14)
+NBA
+[NBA Predictions for Pelicans vs Lakers, Hawks vs Suns, More (Monday, Dec. 14)](https://www.actionnetwork.com/nba/nba-predictions-for-lakers-vs-pelicans-suns-vs-hawks-monday-dec-14)
 Matt Moore
-2 hours ago
+1 hour ago
 [![NBA Prop Ladders & Escalators for Steph Curry \(+240\), Kingston Flemings \(+264\) Tonight](https://images.actionnetwork.com/blog/2026/12/NBA-Props-Escalators-12_14_26.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-steph-curry-240-kingston-flemings-264-tonight)
 NBA
 [NBA Prop Ladders & Escalators for Steph Curry (+240), Kingston Flemings (+264) Tonight](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-steph-curry-240-kingston-flemings-264-tonight)
 Ameer Tyree
-1 hour ago
+3 hours ago
 [![76ers vs Magic Prediction, Pick, NBA Odds for Monday, December 14](https://images.actionnetwork.com/blog/2026/12/76ers-vs-Magic-12_14_26.jpg)](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-orlando-magic-prediction-pick-odds-nba-monday-december-14)
 NBA
 [76ers vs Magic Prediction, Pick, NBA Odds for Monday, December 14](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-orlando-magic-prediction-pick-odds-nba-monday-december-14)
 Doug Kezirian
-6 hours ago
+8 hours ago
 [![Knicks vs Rockets Prediction, Pick, NBA Odds for Monday, December 14](https://images.actionnetwork.com/blog/2026/12/Knicks-Rockets-NBA-12_14.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-houston-rockets-prediction-pick-nba-odds-for-monday-december-14)
 NBA
 [Knicks vs Rockets Prediction, Pick, NBA Odds for Monday, December 14](https://www.actionnetwork.com/nba/new-york-knicks-vs-houston-rockets-prediction-pick-nba-odds-for-monday-december-14)
 Matt Moore
-5 hours ago
+7 hours ago
 [![Wizards vs Celtics Prediction, Pick, NBA Odds for Monday, December 14](https://images.actionnetwork.com/blog/2026/12/Wizards-vs-Celtics-12.14.26.jpg)](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-monday-december-14)
 NBA
 [Wizards vs Celtics Prediction, Pick, NBA Odds for Monday, December 14](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-monday-december-14)
 Doug Kezirian
-6 hours ago
+8 hours ago
 [![Heat vs Bulls Prediction, Pick, NBA Odds for Monday, December 14](https://images.actionnetwork.com/blog/2026/12/Heat-Bulls-NBA-12_14.jpg)](https://www.actionnetwork.com/nba/miami-heat-vs-chicago-bulls-prediction-pick-nba-odds-monday-december-14)
 NBA
 [Heat vs Bulls Prediction, Pick, NBA Odds for Monday, December 14](https://www.actionnetwork.com/nba/miami-heat-vs-chicago-bulls-prediction-pick-nba-odds-monday-december-14)
 Brandon Kravitz
-6 hours ago
+8 hours ago
 [![Warriors vs Grizzlies Prediction, Pick, NBA Odds for Monday, December 14](https://images.actionnetwork.com/blog/2026/12/Warriors-vs-Grizzlies-12_14_26.jpg)](https://www.actionnetwork.com/nba/golden-state-warriors-vs-memphis-grizzlies-prediction-pick-odds-nba-monday-december-14)
 NBA
 [Warriors vs Grizzlies Prediction, Pick, NBA Odds for Monday, December 14](https://www.actionnetwork.com/nba/golden-state-warriors-vs-memphis-grizzlies-prediction-pick-odds-nba-monday-december-14)
 Michael Fiddle
-6 hours ago
+8 hours ago
 [![Hawks vs Suns Prediction, Pick, NBA Odds for Monday, December 14](https://images.actionnetwork.com/blog/2026/12/Hawks-vs-Suns-12_14_26.jpg)](https://www.actionnetwork.com/nba/atlanta-hawks-vs-phoenix-suns-prediction-pick-odds-nba-monday-december-14)
 NBA
 [Hawks vs Suns Prediction, Pick, NBA Odds for Monday, December 14](https://www.actionnetwork.com/nba/atlanta-hawks-vs-phoenix-suns-prediction-pick-odds-nba-monday-december-14)
 Matt Moore
-6 hours ago
+8 hours ago
 [![Raptors vs Hornets Prediction, Pick, NBA Odds for Monday, December 14](https://images.actionnetwork.com/blog/2026/12/Raptors-vs-Hornets-12_14_26.jpg)](https://www.actionnetwork.com/nba/toronto-raptors-vs-charlotte-hornets-prediction-pick-odds-nba-monday-december-14)
 NBA
 [Raptors vs Hornets Prediction, Pick, NBA Odds for Monday, December 14](https://www.actionnetwork.com/nba/toronto-raptors-vs-charlotte-hornets-prediction-pick-odds-nba-monday-december-14)
 Action Network Staff
-5 hours ago
-[![Pelicans vs Lakers Prediction, Pick, NBA Odds for Monday, December 14](https://images.actionnetwork.com/blog/2026/12/Pelicans-Lakers-NBA-12_14.jpg)](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-los-angeles-lakers-prediction-pick-nba-odds-for-monday-december-14)
-NBA
-[Pelicans vs Lakers Prediction, Pick, NBA Odds for Monday, December 14](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-los-angeles-lakers-prediction-pick-nba-odds-for-monday-december-14)
-Matt Moore
-5 hours ago
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5c25ece2-64f5-463e-b092-770475feef9d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4994db41-25ac-458e-b506-5de094a60f05&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=209&tw_session_id=1797282177290-693965432&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5c25ece2-64f5-463e-b092-770475feef9d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4994db41-25ac-458e-b506-5de094a60f05&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=209&tw_session_id=1797282177290-693965432&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=acf3306a-c4a0-4667-9072-accfb1c44878&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4994db41-25ac-458e-b506-5de094a60f05&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14&tw_engaged_ms=7422&tw_iframe_status=0&tw_pid_src=2&tw_session_count=209&tw_session_id=1797282177290-693965432&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=acf3306a-c4a0-4667-9072-accfb1c44878&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4994db41-25ac-458e-b506-5de094a60f05&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14&tw_engaged_ms=7422&tw_iframe_status=0&tw_pid_src=2&tw_session_count=209&tw_session_id=1797282177290-693965432&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fb9c2353-30eb-4a6e-a54c-5f8a1fff84e6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b1135b73-1161-4b5e-9a0a-27190f07ec4c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=211&tw_session_id=1797289364912-295727468&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fb9c2353-30eb-4a6e-a54c-5f8a1fff84e6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b1135b73-1161-4b5e-9a0a-27190f07ec4c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=211&tw_session_id=1797289364912-295727468&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=34dca274-c428-4f56-a63a-05aa58bed338&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b1135b73-1161-4b5e-9a0a-27190f07ec4c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14&tw_engaged_ms=7411&tw_iframe_status=0&tw_pid_src=2&tw_session_count=211&tw_session_id=1797289364912-295727468&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=34dca274-c428-4f56-a63a-05aa58bed338&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b1135b73-1161-4b5e-9a0a-27190f07ec4c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14&tw_engaged_ms=7411&tw_iframe_status=0&tw_pid_src=2&tw_session_count=211&tw_session_id=1797289364912-295727468&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
