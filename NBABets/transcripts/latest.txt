@@ -1,20 +1,22 @@
-# NBABets transcripts | 2026-12-13 | updated 2026-12-13 18:51 ET
+# NBABets transcripts | 2026-12-14 | updated 2026-12-14 11:11 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-12-13:
-
+# 1 files in NBABets/transcripts/2026-12-14:
+NBABets/transcripts/2026-12-14/wiRpzfjFZnU_ChrisBets_Dec_14th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod z-wDQPnkMGw NBA Monday Picks - 12/14/26 | NBA Bets, Player Props and Pre  (not aired yet - scheduled for 12/13/26 9:00PM)
+NEW     NBABets/transcripts/2026-12-14/wiRpzfjFZnU_ChrisBets_Dec_14th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (3,670 words)
+UPCOMING NBAGamblingPod c0jU85ToZb8 NBA Tuesday Picks - 12/15/26 | NBA Bets, Player Props and Pr  (not aired yet - scheduled for 12/14/26 9:05PM)
+NOCAPS  NBAGamblingPod z-wDQPnkMGw NBA Monday Picks - 12/14/26 | NBA Bets, Player Props and Pre  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork reTkQh7Hjjw Top NBA Picks, Player Props & Best Bets for Monday 12/14! |   (not aired yet - scheduled for 12/13/26 11:00PM)
+UPCOMING ActionNetwork JYolHvJX4cM Top NBA Picks, Player Props & Best Bets for Tuesday 12/15! |  (not aired yet - scheduled for 12/14/26 11:00PM)
+NOCAPS  ActionNetwork reTkQh7Hjjw Top NBA Picks, Player Props & Best Bets for Monday 12/14! |   (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine Vj7WLvDXV54 Monday Night Football Picks + NBA Picks + NHL | Early Edge  (not aired yet - scheduled for 12/14/26 10:00AM)
+NOCAPS  SportsLine Vj7WLvDXV54 Monday Night Football Picks + NBA Picks + NHL | Early Edge  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
