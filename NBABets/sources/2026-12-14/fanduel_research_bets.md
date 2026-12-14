@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-14 11:11 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-14 16:12 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 4 Best NBA Player Prop Bets for Monday, Dec. 14
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-1h
+6h
 Link
 ![NBA Props Today: 4 Best NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F4c7a7316648b77d98f737d91d229912806bd5e33-3878x2586.jpg%3Frect%3D0%2C30%2C3878%2C1919%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -35,8 +35,8 @@ _Please note: lines and projections are subject to change throughout the day aft
 Nets at Pistons — 7:00 p.m. ET
 Julius Randle - Points
 Julius Randle Over
-O 21.5
--104
+O 22.5
+-106
 Dec 15 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-detroit-pistons-36432461)
 Odds/lines subject to change
 [Julius Randle](https://sportsbook.fanduel.com/teams/nba/roster/julius-randle-2255) is averaging 22.6 points per game this season and has scored 26, 32 and 24 points in his last three outings. He attempted 25 free throws across those games, giving him a useful source of scoring beyond his field goal attempts. Both Brooklyn and the [Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/roster) are playing on the second night of a back-to-back, but Randle’s recent scoring volume makes this line appealing.
@@ -45,7 +45,7 @@ Odds/lines subject to change
 Goga Bitadze - Points
 Goga Bitadze Under
 U 7.5
--102
+-104
 Dec 15 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-orlando-magic-36432465)
 Odds/lines subject to change
 [Goga Bitadze](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster) is averaging 4.8 points per game this season for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds). He’s at 5.8 points per game across his last five appearances. He has failed to reach nine points in each of his last 10 games. The matchup with the [Philadelphia 76ers](https://sportsbook.fanduel.com/teams/nba/philadelphia-76ers/odds) also carries a modest 210.5-point game total, and additional playing time does not necessarily translate into more scoring opportunities for Bitadze, who is mostly a screener, rebounder and defender on this Magic squad.
@@ -54,7 +54,7 @@ Warriors at Grizzlies — 8:00 p.m. ET
 Cam Spencer - Assists
 Cam Spencer Under
 U 7.5
-+108
++104
 Dec 15 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-memphis-grizzlies-36432467)
 Odds/lines subject to change
 [Cam Spencer](https://sportsbook.fanduel.com/teams/nba/roster/cam-spencer-3360) is averaging 5.7 assists per game but has been shouldered with a heavy offensive burden lately due to the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/odds) being short-handed. Still, he’s gotten to eight assists only once across his past five outings. Even factoring in Spencer’s recent bump in usage, this line looks a tough high. Against the [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/roster) today, Spencer to go under 7.5 assists is my favorite player prop of the night.
@@ -62,8 +62,8 @@ Odds/lines subject to change
 Hawks at Suns — 9:00 p.m. ET
 Dillon Brooks - Points
 Dillon Brooks Over
-O 17.5
--114
+O 18.5
+-106
 Dec 15 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/atlanta-hawks-@-phoenix-suns-36432470)
 Odds/lines subject to change
 [Dillon Brooks](https://sportsbook.fanduel.com/teams/nba/roster/dillon-brooks-2556) has taken on a substantial offensive role with the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster) of late, registering a 26.3% usage rate while averaging 30.6 minutes over his last 10 games. Brooks has averaged 20.9 points during that span, clearing this line six times. He scored 28 points against Minnesota’s elite D on Saturday, and his recent offensive involvement makes the over worth a look today against the [Atlanta Hawks](https://sportsbook.fanduel.com/teams/nba/atlanta-hawks/roster).
@@ -106,22 +106,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
-1h
+6h
 NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
-2h
+7h
 Get today's best NBA picks and predictions for Monday, December 14, including spread bets, totals and expert analysis.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Lakers vs. Pelicans Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/lakers-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-14-2026)
-4h
+9h
 Find Lakers vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Dec. 14 NBA matchup.
 [](https://www.fanduel.com/research/lakers-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-14-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/jazz-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-14-2026)
-4h
+9h
 Find Jazz vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 14 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-14-2026)
 
@@ -141,7 +141,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+7h
 Link
 ![NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9e8fb1513d1ca41cfc89e283bab925d6b85e7049-2703x1805.jpg%3Frect%3D42%2C0%2C2621%2C1297%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -161,8 +161,8 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 Wizards at Celtics — 7:30 p.m. ET
 Spread
 Washington Wizards
-+9.5
--110
++7.5
+-108
 Dec 15 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/washington-wizards-@-boston-celtics-36432469)
 Odds/lines subject to change
 The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds) are playing the second leg of a back-to-back after beating Brooklyn on the road on Sunday while the [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/odds) had a day off yesterday. 
@@ -173,8 +173,8 @@ The Wizards have plenty of offensive limitations, but their rest advantage and a
 Heat at Bulls — 8:00 p.m. ET
 Total Points
 Under
-U 234.5
--112
+U 233.5
+-115
 Dec 15 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-chicago-bulls-36432462)
 Odds/lines subject to change
 While the [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/odds) and [Chicago Bulls](https://sportsbook.fanduel.com/teams/nba/chicago-bulls/odds) rank second and third in pace, respectively, Chicago sits 22nd in offensive efficiency (110.4 points per 100 possessions) and is playing for the second consecutive night. 
@@ -185,7 +185,7 @@ Chicago’s potential fatigue and inconsistent scoring make the under appealing,
 Timberwolves at Jazz — 9:00 p.m. ET
 Moneyline
 Utah Jazz
-+168
++156
 Dec 15 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-utah-jazz-36432463)
 Odds/lines subject to change
 The [Minnesota Timberwolves](https://sportsbook.fanduel.com/teams/nba/minnesota-timberwolves/odds) boast the NBA’s second-best defensive rating (105.0), but the [Utah Jazz](https://sportsbook.fanduel.com/teams/nba/utah-jazz/odds) have some encouraging underlying defensive numbers despite their 7-19 record. 
@@ -211,22 +211,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
-1h
+6h
 NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
-2h
+7h
 Get today's best NBA picks and predictions for Monday, December 14, including spread bets, totals and expert analysis.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Lakers vs. Pelicans Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/lakers-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-14-2026)
-4h
+9h
 Find Lakers vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Dec. 14 NBA matchup.
 [](https://www.fanduel.com/research/lakers-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-14-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/jazz-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-14-2026)
-4h
+9h
 Find Jazz vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 14 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-14-2026)
 
@@ -235,7 +235,7 @@ Find Jazz vs. Timberwolves predictions, betting odds, moneyline, spread, over/un
 ---
 ## SOURCE: https://www.fanduel.com/research/nba-predictions-odds-12-14-2026
 
-Title: NBA Predictions, Odds and Betting Lines - December 14 | FanDuel Research
+Title: NBA Predictions, Odds and Betting Lines - December 14
 
 URL Source: https://www.fanduel.com/research/nba-predictions-odds-12-14-2026
 
@@ -575,7 +575,7 @@ START YOUR OWN WINNING STREAK
 
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
 
-5h
+10h
 
 Subscribe to our newsletter
 
@@ -587,14 +587,14 @@ I confirm I am 21+ years of age
 
 ![Image 54: NBA Predictions, Odds and Betting Lines - December 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdb708a1fe64f7e30f9094ff5962ac6f55e904f3c-6581x4387.jpg%3Frect%3D0%2C566%2C6581%2C3256%26w%3D964%26h%3D477&w=1920&q=100)
 
-The Philadelphia 76ers and the Orlando Magic hit the court in one of many exciting matchups on the NBA slate today.
+In a Monday NBA schedule that has plenty of thrilling contests, the Toronto Raptors versus the Charlotte Hornets is a game to catch.
 
-Don't miss out on all of the NBA action today. We've got the inside scoop on the betting odds you need to know.
+Curious about the betting odds for today's NBA action? Look no further! We have you covered with all of the information you need.
 
 ### Orlando Magic vs. Philadelphia 76ers
 
 *   **Projected Favorite:** Magic (61.38% win probability)
-*   **Spread:** 76ers (-1.5)
+*   **Spread:** 76ers (-2.5)
 *   **Total:** 210.5
 *   **Moneyline:** 76ers -126, Magic +108
 *   **Time:** 7:00 PM ET
@@ -607,7 +607,7 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 *   **Projected Favorite:** Pistons (86.02% win probability)
 *   **Spread:** Pistons (-8.5)
 *   **Total:** 212.5
-*   **Moneyline:** Pistons -300, Nets +245
+*   **Moneyline:** Pistons -335, Nets +270
 *   **Time:** 7:00 PM ET
 *   **TV Channel:** WMYD, DAZN-DET, YES, DAZN-YES
 
@@ -618,7 +618,7 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 *   **Projected Favorite:** Hornets (58.04% win probability)
 *   **Spread:** Raptors (-1.5)
 *   **Total:** 210.5
-*   **Moneyline:** Raptors -120, Hornets +102
+*   **Moneyline:** Raptors -108, Hornets -108
 *   **Time:** 7:00 PM ET
 *   **TV Channel:** WAXN, DAZN-CHA, Sportsnet, SN+
 
@@ -627,9 +627,9 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 ### Boston Celtics vs. Washington Wizards
 
 *   **Projected Favorite:** Celtics (85.08% win probability)
-*   **Spread:** Celtics (-10.5)
+*   **Spread:** Celtics (-7.5)
 *   **Total:** 212.5
-*   **Moneyline:** Celtics -370, Wizards +295
+*   **Moneyline:** Celtics -290, Wizards +235
 *   **Time:** 7:30 PM ET
 *   **TV Channel:** NBCS-BOS, PCK-BOS, MNMT, Monumental+
 
@@ -638,9 +638,9 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 ### Chicago Bulls vs. Miami Heat
 
 *   **Projected Favorite:** Heat (75.69% win probability)
-*   **Spread:** Heat (-7.5)
-*   **Total:** 234.5
-*   **Moneyline:** Heat -310, Bulls +250
+*   **Spread:** Heat (-8.5)
+*   **Total:** 233.5
+*   **Moneyline:** Heat -330, Bulls +265
 *   **Time:** 8:00 PM ET
 *   **TV Channel:** CHSN, CHSN App, WPLG, Local10+
 
@@ -649,8 +649,8 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 ### Dallas Mavericks vs. Milwaukee Bucks
 
 *   **Projected Favorite:** Mavericks (74.50% win probability)
-*   **Spread:** Mavericks (-7.5)
-*   **Total:** 231.5
+*   **Spread:** Mavericks (-6.5)
+*   **Total:** 232.5
 *   **Moneyline:** Mavericks -270, Bucks +220
 *   **Time:** 8:00 PM ET
 *   **TV Channel:** KFAA, WFAA, MavsTV, WCGV, Bucks+
@@ -660,9 +660,9 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 ### Memphis Grizzlies vs. Golden State Warriors
 
 *   **Projected Favorite:** Grizzlies (60.32% win probability)
-*   **Spread:** Warriors (-1.5)
-*   **Total:** 223.5
-*   **Moneyline:** Warriors -118, Grizzlies +100
+*   **Spread:** Grizzlies (-1.5)
+*   **Total:** 224.5
+*   **Moneyline:** Grizzlies -112, Warriors -104
 *   **Time:** 8:00 PM ET
 *   **TV Channel:** DAZN-MEM, NBCS-BA, PCK-GSW
 
@@ -671,9 +671,9 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 ### Houston Rockets vs. New York Knicks
 
 *   **Projected Favorite:** Rockets (56.15% win probability)
-*   **Spread:** Rockets (-4.5)
-*   **Total:** 211.5
-*   **Moneyline:** Rockets -178, Knicks +150
+*   **Spread:** Rockets (-3.5)
+*   **Total:** 213.5
+*   **Moneyline:** Rockets -152, Knicks +128
 *   **Time:** 8:30 PM ET
 *   **TV Channel:** SCHN, SCHN+, MSG, DAZN-MSG
 
@@ -684,7 +684,7 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 *   **Projected Favorite:** Suns (55.27% win probability)
 *   **Spread:** Suns (-1.5)
 *   **Total:** 222.5
-*   **Moneyline:** Suns -126, Hawks +108
+*   **Moneyline:** Suns -116, Hawks -102
 *   **Time:** 9:00 PM ET
 *   **TV Channel:** AZFamily, Suns+, WANF, Peachtree Sports Network, Prime-ATL
 
@@ -694,8 +694,8 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 
 *   **Projected Favorite:** Timberwolves (77.00% win probability)
 *   **Spread:** Timberwolves (-4.5)
-*   **Total:** 224.5
-*   **Moneyline:** Timberwolves -196, Jazz +164
+*   **Total:** 225.5
+*   **Moneyline:** Timberwolves -184, Jazz +154
 *   **Time:** 9:00 PM ET
 *   **TV Channel:** DAZN-MIN, KJZZ, Jazz+
 
@@ -705,8 +705,8 @@ Don't miss out on all of the NBA action today. We've got the inside scoop on the
 
 *   **Projected Favorite:** Lakers (84.83% win probability)
 *   **Spread:** Lakers (-6.5)
-*   **Total:** 228.5
-*   **Moneyline:** Lakers -275, Pelicans +225
+*   **Total:** 226.5
+*   **Moneyline:** Lakers -270, Pelicans +220
 *   **Time:** 10:00 PM ET
 *   **TV Channel:** NBA TV, Spectrum SportsNet, Spectrum SportsNet+, Gulf Coast Sports, Pelicans+
 
@@ -738,41 +738,41 @@ I confirm I am 21+ years of age
 
 ### Recent Stories
 
-[FanDuel Launches 2026 FanDuel Replay and Chance to Win Bonus Bets](https://www.fanduel.com/research/fanduel-launches-2026-fanduel-replay-and-chance-to-win-bonus-bets)
-
-27m
-
-![Image 57: FanDuel Launches 2026 FanDuel Replay and Chance to Win Bonus Bets](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5296bef23e45924bbbd2a1b6b15c3707b1dffd31-3600x2400.png%3Frect%3D0%2C224%2C3600%2C1952%26w%3D332%26h%3D180&w=330&q=100)
-
-[NBA Props Today: 4 Best NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
-
-1h
-
-![Image 58: NBA Props Today: 4 Best NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F4c7a7316648b77d98f737d91d229912806bd5e33-3878x2586.jpg%3Frect%3D116%2C0%2C3646%2C1977%26w%3D332%26h%3D180&w=330&q=100)
-
-[NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
+[Steelers vs. Jaguars Props: 3 NFL Picks and Prop Bets for MNF Tonight](https://www.fanduel.com/research/steelers-jaguars-props-nfl-picks-prop-bets-mnf-tonight)
 
 2h
 
-![Image 59: NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9e8fb1513d1ca41cfc89e283bab925d6b85e7049-2703x1805.jpg%3Frect%3D156%2C0%2C2392%2C1297%26w%3D332%26h%3D180&w=330&q=100)
+![Image 57: Steelers vs. Jaguars Props: 3 NFL Picks and Prop Bets for MNF Tonight](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fa7378246dd3b9612fb8a8ff52a6226e33f6ef376-4799x3200.jpg%3Frect%3D0%2C51%2C4799%2C2602%26w%3D332%26h%3D180&w=330&q=100)
 
-[Sharks vs Canucks NHL Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/sharks-vs-canucks-prediction-nhl-odds-12-14-2026)
+[NHL Picks Today: NHL Predictions, Props and Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/nhl-picks-today-predictions-props-monday-dec-14)
 
-2h
+3h
 
-![Image 60: Sharks vs Canucks NHL Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff5cd34bbe2609872d100c4be9343036f7673f1c5-5070x3380.jpg%3Frect%3D0%2C316%2C5070%2C2749%26w%3D332%26h%3D180&w=330&q=100)
+![Image 58: NHL Picks Today: NHL Predictions, Props and Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F880d8dfe99e24083f5b9bad2483e3165b42a9122-3600x2400.jpg%3Frect%3D113%2C0%2C3375%2C1830%26w%3D332%26h%3D180&w=330&q=100)
 
-[Canadiens vs Oilers NHL Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/canadiens-vs-oilers-prediction-nhl-odds-12-14-2026)
+[College Basketball Picks and Predictions Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/college-basketball-picks-predictions-today-monday-dec-14)
 
-2h
+3h
 
-![Image 61: Canadiens vs Oilers NHL Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff79d73e443887f34a521653a2dfc1e7b1b28cbe5-2999x2000.jpg%3Frect%3D0%2C187%2C2999%2C1626%26w%3D332%26h%3D180&w=330&q=100)
+![Image 59: College Basketball Picks and Predictions Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F4f69d25461f98ee4533d1e31b3605207aeca9dad-3500x2333.jpg%3Frect%3D139%2C0%2C3318%2C1799%26w%3D332%26h%3D180&w=330&q=100)
 
-[Avalanche vs Mammoth NHL Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/avalanche-vs-mammoth-prediction-nhl-odds-12-14-2026)
+[NFL Odds Week 15: Schedule, Betting Odds for Every Game](https://www.fanduel.com/research/nfl-odds-week-15-schedule-betting-odds-for-every-game)
 
-2h
+4h
 
-![Image 62: Avalanche vs Mammoth NHL Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8ab824c227207382c5643d4003e655ac83bcaf31-6000x4000.jpg%3Frect%3D0%2C374%2C6000%2C3253%26w%3D332%26h%3D180&w=330&q=100)
+![Image 60: NFL Odds Week 15: Schedule, Betting Odds for Every Game](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5f451863c32e8cbfd29a3600503d15f287b4bebe-4421x2948.jpg%3Frect%3D231%2C0%2C3766%2C2042%26w%3D332%26h%3D180&w=330&q=100)
+
+[Super Bowl Odds Update After Week 14: 49ers, Bills in Their Own Tier](https://www.fanduel.com/research/super-bowl-odds-update-after-week-14-49ers-bills-bears)
+
+5h
+
+![Image 61: Super Bowl Odds Update After Week 14: 49ers, Bills in Their Own Tier](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9e563465946a66b31d7ea914e473d61b61597954-3463x2310.jpg%3Frect%3D0%2C246%2C3000%2C1627%26w%3D332%26h%3D180&w=330&q=100)
+
+[NFL MVP Odds Update: Brock Purdy Is Pulling Away](https://www.fanduel.com/research/nfl-mvp-odds-update-brock-purdy-joe-burrow-josh-allen-week-15)
+
+5h
+
+![Image 62: NFL MVP Odds Update: Brock Purdy Is Pulling Away](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd22c9d9b69956172c6b9921b04cf3c4ab3b5ca12-4957x3305.jpg%3Frect%3D872%2C0%2C3890%2C2109%26w%3D332%26h%3D180&w=330&q=100)
 
 Show more news
 
@@ -780,21 +780,21 @@ Show more news
 
 [View All](https://sportsbook.fanduel.com/promotions)
 
-![Image 63: NFL SGP Profit Boost](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F8%2F2026-12-08_14-57-54_600x300.jpg&w=1920&q=100)
+![Image 63: Responsible Gaming Holiday Sweepstakes](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F11%2F25%2F2026-11-25_15-42-30_600x300.jpg&w=1920&q=100)
 
-[More Info](https://la.sportsbook.fanduel.com/promotions?promoCode=LONFLPBT121426)[Log in](https://sportsbook.fanduel.com/login)
+[More Info](https://va.sportsbook.fanduel.com/promotions?promoCode=VASBKRGHSWP1231)[Check My Spend](https://account.va.sportsbook.fanduel.com/my-spend)
 
-![Image 64: NHL Holiday Giveaway](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F9%2F2026-12-09_18-26-34_600x300.jpg&w=1920&q=100)
+![Image 64: Amazon Prime Video: Thursday Night Football](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F9%2F16%2F2026-09-16_17-31-11_600x300.jpg&w=1920&q=100)
 
-[More Info](https://nc.sportsbook.fanduel.com/promotions?promoCode=NHLHOLGA121126ST)[Log In](https://sportsbook.fanduel.com/navigation/nhl)
+[More Info](https://mi.sportsbook.fanduel.com/promotions?promoCode=APVTNFSTATIC0917)[Learn More](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
 
-![Image 65: Faceoff First Game Bonus Promotion](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F2%2F2026-12-02_21-20-52_600x300.jpg&w=1920&q=100)
+![Image 65: Track Your Bets on Prime Video](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F10%2F23%2F2026-10-23_19-47-59_600x300.jpg&w=1920&q=100)
 
-[More Info](https://in.sportsbook.fanduel.com/promotions?promoCode=FONCPAGG10120726)[Play Now](https://sportsbook.fanduel.com/faceoff)
+[More Info](https://co.sportsbook.fanduel.com/promotions?promoCode=NBAPRIMEST26)[Learn More](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
 
 ![Image 66: Refer-A-Friend Get Bonus Bets](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F9%2F29%2F2026-09-29_18-54-00_600x300.jpg&w=1920&q=100)
 
-[More Info](https://wv.sportsbook.fanduel.com/promotions?promoCode=RAF121126STAT)[Invite friends](https://sportsbook.fanduel.com/refer)
+[More Info](https://nj.sportsbook.fanduel.com/promotions?promoCode=RAF121126STAT)[Invite friends](https://sportsbook.fanduel.com/refer)
 
 *   ### ABOUT
 
@@ -976,7 +976,7 @@ START YOUR OWN WINNING STREAK
 # Mavericks vs. Bucks Prediction, Odds, Picks, Best Bets for Dec. 14
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-4h
+9h
 Link
 ![Mavericks vs. Bucks Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F533686bec2720d1cd589d83f0242114ef15a5981-5510x3674.jpg%3Frect%3D0%2C474%2C5510%2C2726%26w%3D964%26h%3D477&w=1920&q=100)
 ## Mavericks vs. Bucks Game Info
@@ -986,7 +986,7 @@ Link
   * **Coverage:**
 
 
-The Milwaukee Bucks (5-21) will look to stop a three-game losing streak when they visit the Dallas Mavericks (13-10) on Monday, December 14, 2026 at American Airlines Center as 7.5-point underdogs. The matchup airs at 8 p.m. ET on Dallas Mavericks. The matchup has an over/under of 231.5 points.
+The Milwaukee Bucks (5-21) are 7.5-point underdogs as they try to break a three-game road slide when they take on the Dallas Mavericks (13-10) on Monday, December 14, 2026 at American Airlines Center. The matchup airs at 8 p.m. ET on Dallas Mavericks. The matchup has an over/under set at 232.5 points.
 ## Mavericks vs. Bucks Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -996,30 +996,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Mavericks win (74.5%)
 ## Mavericks vs. Bucks Betting Trends
-  * The Mavericks have put together a 13-10-0 record against the spread this season.
-  * The Bucks have 12 wins against the spread in 25 games this season.
-  * Mavericks games have finished with a final combined score above the over/under nine times out of 25 chances this season.
-  * Bucks games this year have eclipsed the over/under 56% of the time (14 out of 25 games with a set point total).
-  * Dallas has done a better job covering the spread at home (8-5-0) than it has in road games (5-5-0).
-  * The Mavericks have exceeded the total in a lower percentage of home games (30.8%) than road games (50%).
-  * Milwaukee has performed better against the spread on the road (6-5-0) than at home (6-8-0) this season.
-  * Bucks games have finished above the over/under 57.1% of the time at home (eight of 14), and 54.5% of the time on the road (six of 11).
+  * The Mavericks have covered the spread 13 times this season (13-10-0).
+  * The Bucks are 13-13-0 against the spread this season.
+  * This season, Mavericks games have hit the over nine times out of 26 chances.
+  * The Bucks have eclipsed the over/under 57.7% of the time this season (15 of 26 games with a set point total).
+  * When playing at home, Dallas sports a better record against the spread (8-5-0) compared to its ATS record on the road (5-5-0).
+  * The Mavericks have hit the over on the total in a lower percentage of home games (30.8%) than road tilts (50%).
+  * Milwaukee has the same winning percentage against the spread (.500) at home (7-7-0 record) and on the road (6-6-0) this year.
+  * In terms of the over/under, Bucks games have gone over less frequently at home (eight of 14, 57.1%) than away (seven of 12, 58.3%).
 
 
 ## Mavericks Leaders
-  * Cooper Flagg is averaging 25.2 points, 7.0 assists and 6.5 boards.
-  * Kyrie Irving's numbers on the season are 20.2 points, 3.7 rebounds and 5.0 assists per game, shooting 42.5% from the floor and 32.7% from beyond the arc, with an average of 2.7 made treys.
-  * Daniel Gafford's numbers on the season are 10.0 points, 5.8 boards and 2.1 assists per game, shooting 68.4% from the field (first in NBA).
-  * P.J. Washington's numbers on the season are 14.0 points, 6.7 boards and 1.2 assists per game, shooting 43.9% from the field and 36.1% from beyond the arc, with an average of 2.3 made 3-pointers.
-  * Zaccharie Risacher averages 8.3 points, 4.6 boards and 1.2 assists, shooting 44.8% from the floor.
+  * Cooper Flagg averages 25.2 points, 6.5 rebounds and 7 assists.
+  * Kyrie Irving is averaging 20.2 points, 3.7 rebounds and 5 assists. Defensively, he averages 1.1 steals and 0.5 blocked shots.
+  * Daniel Gafford averages 10 points, 5.8 boards and 2.1 assists, shooting 68.4% from the floor (first in league).
+  * P.J. Washington is averaging 14 points, 6.7 boards and 1.2 assists.
+  * Zaccharie Risacher averages 8.3 points, 4.6 boards and 1.2 assists, shooting 44.8% from the field.
 
 
 ## Bucks Leaders
-  * Tyler Herro averages 21.7 points for the Bucks, plus 4.2 boards and 4.7 assists.
-  * Per game, Kel'el Ware provides the Bucks 10.6 points, 7.7 rebounds and 1.2 assists. He also averages 0.8 steals and 1.3 blocks (10th in NBA).
-  * The Bucks receive 11.7 points per game from Brayden Burries, plus 5.6 rebounds and 2.7 assists.
-  * Jaime Jaquez Jr. averages 14.8 points, 5.0 boards and 3.0 assists. He is sinking 47.8% of his shots from the field and 37.0% from beyond the arc, with 1.7 treys per game.
-  * Per game, Ryan Rollins gets the Bucks 11.0 points, 4.2 boards and 4.1 assists, plus 1.1 steals and 0.3 blocks.
+  * Tyler Herro averages 21.7 points, 4.2 boards and 4.7 assists. He is also sinking 45.7% of his shots from the floor and 40.7% from 3-point range, with 3 triples per game.
+  * Kel'el Ware averages 10.6 points, 7.7 boards and 1.2 assists. He is also draining 47.6% of his shots from the field.
+  * The Bucks are receiving 11.7 points, 5.6 boards and 2.7 assists per game from Brayden Burries.
+  * The Bucks are getting 14.8 points, 5 rebounds and 3 assists per game from Jaime Jaquez Jr.
+  * The Bucks receive 11 points per game from Ryan Rollins, plus 4.2 rebounds and 4.1 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1029,22 +1029,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
-1h
+6h
 NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
-2h
+7h
 Get today's best NBA picks and predictions for Monday, December 14, including spread bets, totals and expert analysis.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Lakers vs. Pelicans Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/lakers-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-14-2026)
-4h
+9h
 Find Lakers vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Dec. 14 NBA matchup.
 [](https://www.fanduel.com/research/lakers-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-14-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/jazz-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-14-2026)
-4h
+9h
 Find Jazz vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 14 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-14-2026)
 
@@ -1064,7 +1064,7 @@ START YOUR OWN WINNING STREAK
 # Rockets vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 14
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-4h
+9h
 Link
 ![Rockets vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F10d0ac998d9598662c191b03851b72c842c83199-7933x5289.jpg%3Frect%3D0%2C683%2C7933%2C3925%26w%3D964%26h%3D477&w=1920&q=100)
 ## Rockets vs. Knicks Game Info
@@ -1074,7 +1074,7 @@ Link
   * **Coverage:** SCHN, SCHN+, MSG, and DAZN-MSG
 
 
-The Houston Rockets (19-6) host the New York Knicks (13-12) after winning nine home games in a row. The Rockets are favored by 4.5 points in the matchup, which tips at 8:30 p.m. ET on Monday, December 14, 2026. The matchup has an over/under of 212.5 points.
+The Houston Rockets (19-6) are 3.5-point favorites as they attempt to build on a nine-game home winning streak when they take on the New York Knicks (13-12) on Monday, December 14, 2026 at Toyota Center. The matchup airs at 8:30 p.m. ET on SCHN, SCHN+, MSG, and DAZN-MSG. The matchup has an over/under of 213.5.
 ## Rockets vs. Knicks Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1084,30 +1084,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Rockets win (56.2%)
 ## Rockets vs. Knicks Betting Trends
-  * The Rockets have covered the spread 15 times over 24 games with a set spread.
-  * The Knicks are 11-13-0 against the spread this season.
+  * The Rockets have put together a record of 15-10-0 against the spread this season.
+  * Against the spread, the Knicks are 10-15-0 this year.
   * This season, Rockets games have hit the over 15 times.
-  * The Knicks have eclipsed the over/under 41.7% of the time this season (10 of 24 games with a set point total).
-  * Houston has done a better job covering the spread when playing at home (9-5-0) than it has in road games (6-4-0).
-  * The Rockets have eclipsed the total in a lower percentage of home games (57.1%) than road tilts (70%).
-  * This season, New York is 6-7-0 at home against the spread (.462 winning percentage). On the road, it is 5-6-0 ATS (.455).
-  * Looking at the over/under, Knicks games have finished over more frequently at home (six of 13, 46.2%) than away (four of 11, 36.4%).
+  * The Knicks have eclipsed the over/under 40% of the time this year (10 of 25 games with a set point total).
+  * Houston has covered the spread in a higher percentage of its home games than road games. It has covered nine times in 14 opportunities at home, and it has covered six times in 11 opportunities in away games.
+  * When playing at home, the Rockets eclipse the over/under 57.1% of the time (eight of 14 games). They hit the over more often in road games, eclipsing the total in 63.6% of games (seven of 11).
+  * In 2026-27 against the spread, New York has a lower winning percentage at home (.385, 5-8-0 record) than on the road (.417, 5-7-0).
+  * In 2026-27, a higher percentage of the Knicks' games have finished above the over/under at home (46.2%, six of 13) compared to on the road (33.3%, four of 12).
 
 
 ## Rockets Leaders
-  * Alperen Sengun's numbers on the season are 22.4 points, 9.0 boards and 7.5 assists per contest, shooting 56.3% from the floor.
-  * Kevin Durant's numbers on the season are 21.5 points, 5.0 boards and 4.0 assists per contest, shooting 52.5% from the floor and 41.0% from beyond the arc, with an average of 1.7 made treys.
-  * Amen Thompson is averaging 17.1 points, 6.8 rebounds and 3.0 assists. Defensively, he averages 1.0 steal and 0.6 blocked shots.
-  * Jabari Smith Jr. is averaging 15.5 points, 6.3 boards and 1.9 assists.
-  * Fred VanVleet is averaging 12.5 points, 2.7 boards and 5.9 assists.
+  * Alperen Sengun is averaging 22.4 points, 9 boards and 7.5 assists. Defensively, he averages 0.8 steals and 0.8 blocked shots.
+  * Kevin Durant is averaging 21.5 points, 5 boards and 4 assists. At the other end, he averages 0.5 steals and 0.8 blocked shots.
+  * Amen Thompson is averaging 17.1 points, 6.8 boards and 3 assists. At the other end, he averages 1 steal and 0.6 blocked shots.
+  * Jabari Smith Jr. averages 15.5 points, 6.3 boards and 1.9 assists, shooting 47.4% from the floor and 41.1% from downtown, with 2.3 made treys per game.
+  * Fred VanVleet averages 12.5 points, 2.7 rebounds and 5.9 assists, shooting 41.7% from the floor and 37% from beyond the arc, with 2.6 made 3-pointers per game.
 
 
 ## Knicks Leaders
-  * Karl-Anthony Towns averages 21.7 points, 13.2 boards and 4.1 assists. He is also sinking 54.1% of his shots from the field and 38.6% from beyond the arc, with 1.9 triples per contest.
-  * Jalen Brunson's numbers on the season are 25.6 points, 3.0 rebounds and 6.0 assists per contest. He is making 42.7% of his shots from the field and 36.2% from beyond the arc, with an average of 2.6 treys.
-  * OG Anunoby's numbers on the season are 16.4 points, 5.6 rebounds and 2.1 assists per contest. He is making 40.2% of his shots from the floor and 34.2% from beyond the arc, with an average of 2.2 triples.
-  * The Knicks are receiving 10.4 points, 3.8 rebounds and 2.8 assists per game from Mikal Bridges.
-  * Josh Hart's numbers on the season are 7.9 points, 6.5 rebounds and 4.4 assists per game. He is making 37.8% of his shots from the floor and 31.8% from 3-point range, with an average of 1.4 treys.
+  * Karl-Anthony Towns is averaging 21.7 points, 13.2 boards and 4.1 assists for the Knicks.
+  * The Knicks get 25.6 points per game from Jalen Brunson, plus 3 rebounds and 6 assists.
+  * OG Anunoby's numbers on the season are 16.4 points, 5.6 rebounds and 2.1 assists per game. He is draining 40.2% of his shots from the floor and 34.2% from 3-point range, with an average of 2.2 treys.
+  * The Knicks are getting 10.4 points, 3.8 boards and 2.8 assists per game from Mikal Bridges.
+  * The Knicks get 7.9 points per game from Josh Hart, plus 6.5 rebounds and 4.4 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1117,22 +1117,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
-1h
+6h
 NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
-2h
+7h
 Get today's best NBA picks and predictions for Monday, December 14, including spread bets, totals and expert analysis.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Lakers vs. Pelicans Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/lakers-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-14-2026)
-4h
+9h
 Find Lakers vs. Pelicans predictions, betting odds, moneyline, spread, over/under and more for the Dec. 14 NBA matchup.
 [](https://www.fanduel.com/research/lakers-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-14-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 14](https://www.fanduel.com/research/jazz-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-14-2026)
-4h
+9h
 Find Jazz vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 14 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-14-2026)
 
