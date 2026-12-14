@@ -1,2 +1,114 @@
-TITLE	FanDuel NBA lineup plan - 12/13/2026  (built 5:29 PM)			
-READY	0 entries ready. No reserved NBA entries to fill - reserve your entries on FanDuel, then press Rebuild plan.			
+TITLE	FanDuel lineup plan - 12/14/2026  (built 6:48 PM)			
+READY	8 of 8 entries ready.   |   PLAYING Best 4 Avg: 8 games (7+) -> slate rule Best 4 Avg (the AI: Tournament switch only applies to 4-6 game slates)			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 42) ($5, 8/20 entered, LEAGUE)			entry 3784903431
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Bro Code -> Best 4 Avg (slate rule) | PLAYING Best 4 Avg: 8 games (7+) -> slate rule Best 4 Avg (the AI: Tournament switch only applies to 4-6 game slates)			
+ROW	Tyler Herro	PG	6800	38.51
+ROW	Cedric Coward	SG	6800	36.81
+ROW	Paul George	SF	6600	43.09
+ROW	Cooper Flagg	PF	10700	53.60
+ROW	Daniel Gafford	C	5500	31.95
+ROW	Immanuel Quickley	G/F	6700	37.29
+ROW	Neemias Queta	F/C	4500	30.30
+ROW	Desmond Bane	UTIL	6100	34.20
+ROW	Derrick White	UTIL	5900	38.33
+TOTAL	Total		59600	344.08
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3784904108
+HEAD	Optimal Lineup - Weighted = AVG = FantasyLabs = DailyFantasyFuel = AI: League	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = AVG = FantasyLabs = DailyFantasyFuel = AI: League (support 66%)			
+ROW	Tyler Herro	PG	6800	38.51
+ROW	Cedric Coward	SG	6800	36.81
+ROW	Paul George	SF	6600	43.09
+ROW	Cooper Flagg	PF	10700	53.60
+ROW	Daniel Gafford	C	5500	31.95
+ROW	Immanuel Quickley	G/F	6700	37.29
+ROW	Neemias Queta	F/C	4500	30.30
+ROW	Desmond Bane	UTIL	6100	34.20
+ROW	Derrick White	UTIL	5900	38.33
+TOTAL	Total		59600	344.08
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3784904110
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #2: SportsLine (support 50%)			
+ROW	Immanuel Quickley	PG	6700	37.29
+ROW	Ausar Thompson	SG	7900	37.45
+ROW	Cedric Coward	SF	6800	36.81
+ROW	Scottie Barnes	PF	11200	52.43
+ROW	Neemias Queta	C	4500	30.30
+ROW	Desmond Bane	G/F	6100	34.20
+ROW	Paul George	F/C	6600	43.09
+ROW	Derrick White	UTIL	5900	38.33
+ROW	Duncan Robinson	UTIL	4300	25.80
+TOTAL	Total		60000	335.70
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3784904113
+HEAD	Optimal Lineup - Market	Pos	Salary	Projection
+WHY	Leagues pool #3: Market (support 48%)			
+ROW	Immanuel Quickley	PG	6700	37.29
+ROW	Derrick White	SG	5900	38.33
+ROW	Cooper Flagg	SF	10700	53.60
+ROW	Giannis Antetokounmpo	PF	11700	56.55
+ROW	Neemias Queta	C	4500	30.30
+ROW	PJ Washington	G/F	5500	30.09
+ROW	Paul George	F/C	6600	43.09
+ROW	Zach Edey	UTIL	4300	25.68
+ROW	Naji Marshall	UTIL	4100	24.30
+TOTAL	Total		60000	339.23
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3784904250
+HEAD	Optimal Lineup - MKT-only shadow	Pos	Salary	Projection
+WHY	Leagues pool #4: MKT-only shadow (support 47%)			
+ROW	Kevin Porter	PG	4000	23.93
+ROW	Derrick White	SG	5900	38.33
+ROW	Duncan Robinson	SF	4300	25.80
+ROW	Cooper Flagg	PF	10700	53.60
+ROW	Neemias Queta	C	4500	30.30
+ROW	Paul George	G/F	6600	43.09
+ROW	PJ Washington	F/C	5500	30.09
+ROW	Giannis Antetokounmpo	UTIL	11700	56.55
+ROW	Tyler Herro	UTIL	6800	38.51
+TOTAL	Total		60000	340.19
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3784904252
+HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
+WHY	Leagues pool #5: Sims Optimal (support 40%)			
+ROW	Tyler Herro	PG	6800	38.51
+ROW	Cam Spencer	SG	6700	35.51
+ROW	Cedric Coward	SF	6800	36.81
+ROW	Cooper Flagg	PF	10700	53.60
+ROW	Daniel Gafford	C	5500	31.95
+ROW	Coby White	G/F	6600	33.59
+ROW	Paul George	F/C	6600	43.09
+ROW	Davion Mitchell	UTIL	6300	33.51
+ROW	Kevin Porter	UTIL	4000	23.93
+TOTAL	Total		60000	330.50
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3784904255
+HEAD	Optimal Lineup - Weighted = AVG = FantasyLabs = DailyFantasyFuel = AI: League	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = AVG = FantasyLabs = DailyFantasyFuel = AI: League (support 66%) - REUSED, more entries than usable pool lineups			
+ROW	Tyler Herro	PG	6800	38.51
+ROW	Cedric Coward	SG	6800	36.81
+ROW	Paul George	SF	6600	43.09
+ROW	Cooper Flagg	PF	10700	53.60
+ROW	Daniel Gafford	C	5500	31.95
+ROW	Immanuel Quickley	G/F	6700	37.29
+ROW	Neemias Queta	F/C	4500	30.30
+ROW	Desmond Bane	UTIL	6100	34.20
+ROW	Derrick White	UTIL	5900	38.33
+TOTAL	Total		59600	344.08
+END				
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE)			entry 3784903889
+HEAD	Optimal Lineup - Weighted = AVG = FantasyLabs = DailyFantasyFuel = AI: League	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = AVG = FantasyLabs = DailyFantasyFuel = AI: League (support 66%) - REUSED, more entries than usable pool lineups			
+ROW	Tyler Herro	PG	6800	38.51
+ROW	Cedric Coward	SG	6800	36.81
+ROW	Paul George	SF	6600	43.09
+ROW	Cooper Flagg	PF	10700	53.60
+ROW	Daniel Gafford	C	5500	31.95
+ROW	Immanuel Quickley	G/F	6700	37.29
+ROW	Neemias Queta	F/C	4500	30.30
+ROW	Desmond Bane	UTIL	6100	34.20
+ROW	Derrick White	UTIL	5900	38.33
+TOTAL	Total		59600	344.08
+END				
