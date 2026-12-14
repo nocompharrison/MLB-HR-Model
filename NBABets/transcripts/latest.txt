@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-14 | updated 2026-12-14 18:39 ET
+# NBABets transcripts | 2026-12-14 | updated 2026-12-14 18:54 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 4 files in NBABets/transcripts/2026-12-14:
 NBABets/transcripts/2026-12-14/9PWwEXZ8dLo_JayMoney_Monday_NBA_Talk_With_Jay_Money_Shark_12_14_26_Free_NBA_Picks.txt
@@ -9,7 +9,8 @@ NBABets/transcripts/2026-12-14/z-wDQPnkMGw_NBAGamblingPod_NBA_Monday_Picks_12_14
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-NONE    channel JayMoney: nothing new in the date window (or everything already saved)
+UPCOMING JayMoney 4rmGQsJzu0Y Wednesday NBA Talk With Jay Money & Shark 12/16/26 Free NBA   (not aired yet - scheduled for 12/16/26 1:00PM)
+UPCOMING JayMoney tr9mA5XxpaM Late Night Members Show Tuesday NBA Picks  (not aired yet - scheduled for 12/15/26 12:10AM)
 NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 UPCOMING NBAGamblingPod c0jU85ToZb8 NBA Tuesday Picks - 12/15/26 | NBA Bets, Player Props and Pr  (not aired yet - scheduled for 12/14/26 9:05PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
