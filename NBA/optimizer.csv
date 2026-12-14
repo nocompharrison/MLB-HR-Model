@@ -1,34 +1,34 @@
 0,PLAYER,SALARY,PROJ,POS,PG,SG,SF,PF,PG/SG,SG/SF,SF/PF,PF/C,C,Team,,,,,Total,,Max,Min,,All (Exclude?),Count,,Locks?,Skip Google,Today's Schedule
-1,Giannis Antetokounmpo,11700,54.8,PF,,46165,,1,,,,,,MIA,,Salary,Score,Players,PG,2,2,2,,ATL,0,,,,Toronto Raptors vs Charlotte Hornets 7:00p
-0,Cooper Flagg,10700,52.7,SF/PF,,,,,,,0,,,DAL,,60000,328.09999999999997,24442,SG,46165,2,2,,BKN,0,,,,Brooklyn Nets vs Detroit Pistons 7:00p
-0,Scottie Barnes,11200,59.6,PF,,,,0,,,,,,TOR,,,,,SF,1,2,2,,BOS,0,2,,,Philadelphia 76ers vs Orlando Magic 7:00p
-0,Paul George,6600,45.7,SF,,,0,,,,,,,BOS,,60000,,9,PF,1,2,2,,CHA,1,3,,,Washington Wizards vs Boston Celtics 7:30p
-0,Alperen Sengun,9800,0,C,,,,,,,,,0,HOU,,,,,C,3,1,1,,CHI,0,46168,,,Miami Heat vs Chicago Bulls 8:00p
-1,Joel Embiid,9100,40.5,C,,,,,,,,,1,PHI,,,,,PG/SG,3,4,2,,CLE,0,46166,,,Milwaukee Bucks vs Dallas Mavericks 8:00p
-1,Karl-Anthony Towns,9700,38.2,C,,,,,,,,,1,NY,,,,,SG/SF,46165,4,1,,DAL,0,1,,,Golden State Warriors vs Memphis Grizzlies 8:00p
-0,Kel'el Ware,6900,30.7,C,,,,,,,,,0,MIL,,,,,SF/PF,3,4,1,,DEN,0,4,,,New York Knicks vs Houston Rockets 8:30p
-0,Tyler Herro,6800,36.5,SG/PG,,,,,0,,p,,,MIL,,,,,PF/C,3,3,1,,DET,0,46166,,,Atlanta Hawks vs Phoenix Suns 9:00p
-0,Cedric Coward,6800,36.5,SG/SF,,,,,,0,,,,MEM,,,,,Total,46174,46168,,,GSW,1,2,,,Minnesota Timberwolves vs Utah Jazz 9:00p
-0,Anthony Davis,10200,44.3,PF/C,,,,,,,,0,,WAS,Optimal Lineup - SportsLine,Pos,Salary,Projection,12/13/26 2:29 PM,,,,,HOU,0,,,,New Orleans Pelicans vs Los Angeles Lakers 10:00p
-0,Stephen Curry,8100,34.1,PG,0,,,,,,,,,GSW,Josh Giddey,PG,6800,34.2,,,,,,IND,0,,,,
-1,Tyrese Maxey,8300,42.5,PG,1,,,,,,,,,PHI,Ausar Thompson,SG,7800,43.5,,,,,,LAC,0,,,,
-0,Jalen Brunson,8400,0,PG,0,,,,,,,,,NY,Kevin Durant,SF,7000,37.2,,,,,,LAL,0,,,,
-0,Kevin Durant,7000,36.4,SF,,,0,,,,,,,HOU,Jayson Tatum,PF,9900,53.4,,,,,,MEM,1,,,,
-0,Ausar Thompson,7900,44.3,SF/SG,,,,,,0,,,,DET,Ivica Zubac,C,5900,30.3,,,,,,MIA,2,,,,
-1,Immanuel Quickley,6700,37.9,PG,1,,,,,,,,,TOR,Amen Thompson,G/F,6600,33.3,,,,,,MIL,0,,,,
-1,Bam Adebayo,8200,39.3,C,,,,,,,,,1,MIA,Kevin Huerter,F/C,4100,26.4,,,,,,MIN,0,,,,
-1,Yaxel Lendeborg,7900,36.1,PF/SF,,,,,,,1,,,GSW,Daniss Jenkins,UTIL,6200,34.4,,,,,,NO,0,,,,
-0,Neemias Queta,4500,31.2,C,,,,,,,,,0,BOS,Derrick White,UTIL,5700,35.4,,,,,,NY,1,,,,
-0,Desmond Bane,6100,37,SG,,0,,,,,,,,ORL,Total,,60000,328.09999999999997,,,,,,OKC,0,,,,
-0,Derrick White,5900,46.7,PG/SG,,,,,0,,,,,BOS,,,,,,,,,,ORL,0,,,,
-0,Julius Randle,8000,33,PF,,,,0,,,,,,BKN,,,,,,,,,,PHI,2,,,,
+0,Giannis Antetokounmpo,11700,54.8,PF,,46165,,0,,,,,,MIA,,Salary,Score,Players,PG,1,2,2,,ATL,0,,,,Toronto Raptors vs Charlotte Hornets 7:00p
+0,Cooper Flagg,10700,52.7,SF/PF,,,,,,,0,,,DAL,,60000,366.5,24442,SG,46166,2,2,,BKN,0,,,,Brooklyn Nets vs Detroit Pistons 7:00p
+1,Scottie Barnes,11200,59.6,PF,,,,1,,,,,,TOR,,,,,SF,1,2,2,,BOS,3,4,,,Philadelphia 76ers vs Orlando Magic 7:00p
+1,Paul George,6600,45.7,SF,,,1,,,,,,,BOS,,60000,,9,PF,1,2,2,,CHA,0,2,,,Washington Wizards vs Boston Celtics 7:30p
+0,Alperen Sengun,9800,0,C,,,,,,,,,0,HOU,,,,,C,1,1,1,,CHI,0,46171,,,Miami Heat vs Chicago Bulls 8:00p
+0,Joel Embiid,9100,40.5,C,,,,,,,,,0,PHI,,,,,PG/SG,2,4,2,,CLE,0,46170,,,Milwaukee Bucks vs Dallas Mavericks 8:00p
+0,Karl-Anthony Towns,9700,38.2,C,,,,,,,,,0,NY,,,,,SG/SF,46169,4,1,,DAL,0,4,,,Golden State Warriors vs Memphis Grizzlies 8:00p
+0,Kel'el Ware,6900,30.7,C,,,,,,,,,0,MIL,,,,,SF/PF,2,4,1,,DEN,0,2,,,New York Knicks vs Houston Rockets 8:30p
+0,Tyler Herro,6800,36.5,SG/PG,,,,,0,,p,,,MIL,,,,,PF/C,1,3,1,,DET,2,46170,,,Atlanta Hawks vs Phoenix Suns 9:00p
+1,Cedric Coward,6800,36.5,SG/SF,,,,,,1,,,,MEM,,,,,Total,46174,46168,,,GSW,0,1,,,Minnesota Timberwolves vs Utah Jazz 9:00p
+0,Anthony Davis,10200,44.3,PF/C,,,,,,,,0,,WAS,Optimal Lineup - SportsLine,Pos,Salary,Projection,12/14/26 6:46 PM,,,,,HOU,0,,,,New Orleans Pelicans vs Los Angeles Lakers 10:00p
+0,Stephen Curry,8100,34.1,PG,0,,,,,,,,,GSW,Immanuel Quickley,PG,6700,37.9,,,,,,IND,0,,,,
+0,Tyrese Maxey,8300,42.5,PG,0,,,,,,,,,PHI,Ausar Thompson,SG,7900,44.3,,,,,,LAC,0,,,,
+0,Jalen Brunson,8400,0,PG,0,,,,,,,,,NY,Cedric Coward,SF,6800,36.5,,,,,,LAL,0,,,,
+0,Kevin Durant,7000,36.4,SF,,,0,,,,,,,HOU,Scottie Barnes,PF,11200,59.6,,,,,,MEM,1,,,,
+1,Ausar Thompson,7900,44.3,SF/SG,,,,,,1,,,,DET,Neemias Queta,C,4500,31.2,,,,,,MIA,0,,,,
+1,Immanuel Quickley,6700,37.9,PG,1,,,,,,,,,TOR,Desmond Bane,G/F,6100,37,,,,,,MIL,0,,,,
+0,Bam Adebayo,8200,39.3,C,,,,,,,,,0,MIA,Paul George,F/C,6600,45.7,,,,,,MIN,0,,,,
+0,Yaxel Lendeborg,7900,36.1,PF/SF,,,,,,,0,,,GSW,Derrick White,UTIL,5900,46.7,,,,,,NO,0,,,,
+1,Neemias Queta,4500,31.2,C,,,,,,,,,1,BOS,Duncan Robinson,UTIL,4300,27.6,,,,,,NY,0,,,,
+1,Desmond Bane,6100,37,SG,,1,,,,,,,,ORL,Total,,60000,366.5,,,,,,OKC,0,,,,
+1,Derrick White,5900,46.7,PG/SG,,,,,1,,,,,BOS,,,,,,,,,,ORL,1,,,,
+0,Julius Randle,8000,33,PF,,,,0,,,,,,BKN,,,,,,,,,,PHI,0,,,,
 0,LeBron James,7800,36.9,PF,,,,0,,,,,,PHI,,,,,,,,,,PHO,0,,,,
-1,Cam Spencer,6700,28.7,SG/PG,,,,,1,,,,,MEM,,,,,,,,,,POR,0,,,,
+0,Cam Spencer,6700,28.7,SG/PG,,,,,0,,,,,MEM,,,,,,,,,,POR,0,,,,
 0,Amen Thompson,6400,32.4,SG/PG,,,,,0,,,,,HOU,,,,,,,,,,SAC,0,,,,
 0,AJ Dybantsa,7100,34.1,SF/PF,,,,,,,0,,,WAS,,,,,,,,,,SA,0,,,,
-0,Coby White,6600,28.6,PG,0,,,,,,,,,CHA,,,,,,,,,,TOR,1,,,,
+0,Coby White,6600,28.6,PG,0,,,,,,,,,CHA,,,,,,,,,,TOR,2,,,,
 0,Josh Giddey,6800,34.9,PG,0,,,,,,,,,CHI,,,,,,,,,,UTA,0,,,,
-1,Brandon Miller,6600,31.7,SF,,,1,,,,,,,CHA,,,,,,,,,,WAS,0,,,,
+0,Brandon Miller,6600,31.7,SF,,,0,,,,,,,CHA,,,,,,,,,,WAS,0,,,,
 0,Trae Young,7100,32.5,PG,0,,,,,,,,,WAS,,,,,,,,,,,9,,,,
 0,Naz Reid,6800,28.5,PF/C,,,,,,,,0,,CHA,,,,,,,,,,,,,,,
 0,Daniel Gafford,5500,26.8,C,,,,,,,,,0,DAL,,,,,,,,,,,,,,,
@@ -59,7 +59,7 @@
 0,Danny Wolf,5300,22.6,PF/C,,,,,,,,0,,BKN,,,,,,,,,,,,,,,
 0,Zach Edey,4300,23.6,C,,,,,,,,,0,MEM,,,,,,,,,,,,,,,
 0,Mikal Bridges,5400,22.7,SF/SG,,,,,,0,,,,NY,,,,,,,,,,,,,,,
-0,Duncan Robinson,4300,27.6,SG/SF,,,,,,0,,,,DET,,,,,,,,,,,,,,,
+1,Duncan Robinson,4300,27.6,SG/SF,,,,,,1,,,,DET,,,,,,,,,,,,,,,
 0,Tre Jones,5500,22.5,PG/SG,,,,,0,,,,,CHI,,,,,,,,,,,,,,,
 0,Kevin Porter,4000,23.84,PG,0,,,,,,,,,ORL,,,,,,,,,,,,,,,
 0,Tristan da Silva,4100,19.8,SF/PF,,,,,,,0,,,ORL,,,,,,,,,,,,,,,
