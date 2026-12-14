@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-14 18:10 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-14 18:53 ET -->
 
 
 ---
@@ -52,7 +52,6 @@ The Raptors are the better team, and they beat the Hornets 117-111 when these te
 Scottie Barnes is averaging 28.7 points per game and has gone over 26.5 points in eight of his last 10 games. One of those games came against these Hornets on December 7, when he scored a career-high 54 points.
 ### **How many NBA games are on Monday, December 14?**
 There are 11 NBA games scheduled for Monday, December 14, including the Raptors at the Hornets.
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979c9b9c9e979d979f9e66uokewi0e0y626i6g6i6m626k626o6m)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 

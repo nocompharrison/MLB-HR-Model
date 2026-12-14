@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-14 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-14 18:53 ET -->
 
 
 ---
@@ -35,8 +35,8 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 Wizards at Celtics — 7:30 p.m. ET
 Spread
 Washington Wizards
-+8.5
--112
++7.5
+-106
 Dec 15 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/washington-wizards-@-boston-celtics-36432469)
 Odds/lines subject to change
 The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds) are playing the second leg of a back-to-back after beating Brooklyn on the road on Sunday while the [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/odds) had a day off yesterday. 
@@ -48,7 +48,7 @@ Heat at Bulls — 8:00 p.m. ET
 Total Points
 Under
 U 233.5
--115
+-114
 Dec 15 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-chicago-bulls-36432462)
 Odds/lines subject to change
 While the [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/odds) and [Chicago Bulls](https://sportsbook.fanduel.com/teams/nba/chicago-bulls/odds) rank second and third in pace, respectively, Chicago sits 22nd in offensive efficiency (110.4 points per 100 possessions) and is playing for the second consecutive night. 
@@ -90,7 +90,7 @@ Get today's best NBA picks and predictions for Monday, December 14, including sp
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-monday-dec-14)
-1h
+2h
 NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
@@ -120,7 +120,7 @@ START YOUR OWN WINNING STREAK
 # Best NBA Props Today: 4 NBA Player Prop Bets for Monday, Dec. 14
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-1h
+2h
 Link
 ![Best NBA Props Today: 4 NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F3f269414b53d555c96c8b5eac393da89e78c1785-3600x2400.jpg%3Frect%3D31%2C0%2C3539%2C1751%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -141,7 +141,7 @@ Nets at Pistons — 7:00 p.m. ET
 Julius Randle - Points
 Julius Randle Over
 O 22.5
--102
++100
 Dec 15 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-detroit-pistons-36432461)
 Odds/lines subject to change
 [Julius Randle](https://sportsbook.fanduel.com/teams/nba/roster/julius-randle-2255) is averaging 22.6 points per game this season and has scored 26, 32 and 24 points in his last three outings. He attempted 25 free throws across those games, giving him a useful source of scoring beyond his field goal attempts. Both Brooklyn and the [Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/roster) are playing on the second night of a back-to-back, but Randle’s recent scoring volume makes this line appealing.
@@ -150,7 +150,7 @@ Odds/lines subject to change
 Goga Bitadze - Points
 Goga Bitadze Under
 U 7.5
--108
+-106
 Dec 15 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-orlando-magic-36432465)
 Odds/lines subject to change
 [Goga Bitadze](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster) is averaging 4.8 points per game this season for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds). He’s at 5.8 points per game across his last five appearances. He has failed to reach nine points in each of his last 10 games. The matchup with the [Philadelphia 76ers](https://sportsbook.fanduel.com/teams/nba/philadelphia-76ers/odds) also carries a modest 210.5-point game total, and additional playing time does not necessarily translate into more scoring opportunities for Bitadze, who is mostly a screener, rebounder and defender on this Magic squad.
@@ -216,7 +216,7 @@ Get today's best NBA picks and predictions for Monday, December 14, including sp
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-monday-dec-14)
-1h
+2h
 NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
@@ -267,7 +267,7 @@ Nets at Pistons — 7:00 p.m. ET
 Julius Randle - Points
 Julius Randle Over
 O 22.5
--102
++100
 Dec 15 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-detroit-pistons-36432461)
 Odds/lines subject to change
 [Julius Randle](https://sportsbook.fanduel.com/teams/nba/roster/julius-randle-2255) is averaging 22.6 points per game this season and has scored 26, 32 and 24 points in his last three outings. He attempted 25 free throws across those games, giving him a useful source of scoring beyond his field goal attempts. Both Brooklyn and the [Detroit Pistons](https://sportsbook.fanduel.com/teams/nba/detroit-pistons/roster) are playing on the second night of a back-to-back, but Randle’s recent scoring volume makes this line appealing.
@@ -276,7 +276,7 @@ Odds/lines subject to change
 Goga Bitadze - Points
 Goga Bitadze Under
 U 7.5
--108
+-106
 Dec 15 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-orlando-magic-36432465)
 Odds/lines subject to change
 [Goga Bitadze](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster) is averaging 4.8 points per game this season for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds). He’s at 5.8 points per game across his last five appearances. He has failed to reach nine points in each of his last 10 games. The matchup with the [Philadelphia 76ers](https://sportsbook.fanduel.com/teams/nba/philadelphia-76ers/odds) also carries a modest 210.5-point game total, and additional playing time does not necessarily translate into more scoring opportunities for Bitadze, who is mostly a screener, rebounder and defender on this Magic squad.
@@ -342,7 +342,7 @@ Get today's best NBA picks and predictions for Monday, December 14, including sp
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-monday-dec-14)
-1h
+2h
 NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
@@ -392,8 +392,8 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 Wizards at Celtics — 7:30 p.m. ET
 Spread
 Washington Wizards
-+8.5
--112
++7.5
+-106
 Dec 15 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/washington-wizards-@-boston-celtics-36432469)
 Odds/lines subject to change
 The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds) are playing the second leg of a back-to-back after beating Brooklyn on the road on Sunday while the [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/odds) had a day off yesterday. 
@@ -405,7 +405,7 @@ Heat at Bulls — 8:00 p.m. ET
 Total Points
 Under
 U 233.5
--115
+-114
 Dec 15 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-chicago-bulls-36432462)
 Odds/lines subject to change
 While the [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/odds) and [Chicago Bulls](https://sportsbook.fanduel.com/teams/nba/chicago-bulls/odds) rank second and third in pace, respectively, Chicago sits 22nd in offensive efficiency (110.4 points per 100 possessions) and is playing for the second consecutive night. 
@@ -447,7 +447,7 @@ Get today's best NBA picks and predictions for Monday, December 14, including sp
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Props Today: 4 NBA Player Prop Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-props-today-monday-dec-14)
-1h
+2h
 NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
