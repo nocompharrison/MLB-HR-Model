@@ -1,26 +1,53 @@
-# CBB transcripts | 2026-12-13 | updated 2026-12-13 17:09 ET
+# CBB transcripts | 2026-12-14 | updated 2026-12-14 11:23 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 5 files in CBB/transcripts/2026-12-13:
-CBB/transcripts/2026-12-13/BxO5rYv8Yqs_PickDawgz_College_Basketball_Picks_Predictions_Today_12_13_26_Ron_s_Bank_Shot_Br.txt
-CBB/transcripts/2026-12-13/NZ0LvDcizoM_TCE_College_Basketball_PICKS_ONLY_Sunday_December_13th_TCE_Trims.txt
-CBB/transcripts/2026-12-13/aPzxlff859o_TCE_College_Basketball_Picks_For_December_13th_NCAA_Basketball_Banter_Best.txt
-CBB/transcripts/2026-12-13/kSUL9mJlXUc_PickDawgz_College_Basketball_Picks_for_Today_12_13_26_Sunday_Best_College_Basket.txt
-CBB/transcripts/2026-12-13/x0G6KegpS6g_TCE_College_Basketball_Best_Bets_For_December_13th_Spread_Moneyline_Bettin.txt
+# 11 files in CBB/transcripts/2026-12-14:
+CBB/transcripts/2026-12-14/6GSifuMF4WI_TCE_College_Basketball_PICKS_ONLY_Monday_December_14th_TCE_Trims.txt
+CBB/transcripts/2026-12-14/6Wpxs1SvBqY_WagerTalk_Can_Beavers_Stay_Unbeaten_Arizona_State_vs_Oregon_State_Picks_Today_Mo.txt
+CBB/transcripts/2026-12-14/O5yIn-0TMXE_BBOC_College_Basketball_Picks_Best_Bets_for_Monday_Tuesday_Wednesday.txt
+CBB/transcripts/2026-12-14/PqV9ob3qOxw_TCE_College_Basketball_Best_Bets_For_December_14th_Spread_Moneyline_Bettin.txt
+CBB/transcripts/2026-12-14/QIKf0lpLhSk_PickDawgz_College_Basketball_Picks_for_Today_12_14_26_Monday_Best_College_Basket.txt
+CBB/transcripts/2026-12-14/RXUc5gQ6Roo_WagerTalk_BEST_CBB_Picks_TODAY_Stetson_vs_Cincinnati_Arizona_State_vs_Oregon_Sta.txt
+CBB/transcripts/2026-12-14/S8UKZfSH-P4_CBSCollegeBB_UConn_NEEDED_a_victory_like_that_over_No_5_Kansas_Colben_Landrew_GOES.txt
+CBB/transcripts/2026-12-14/ZCeh4SPRPLI_CBSCollegeBB_Who_is_better_right_now_Kentucky_or_Louisville_Wildcats_beat_Cardinals.txt
+CBB/transcripts/2026-12-14/h4-vSJx26_g_TCE_College_Basketball_Picks_For_December_14th_NCAA_Basketball_Banter_Best.txt
+CBB/transcripts/2026-12-14/is5bpfVub-I_LockedOnCBB_SHOCKWAVE_LSU_hands_Houston_FIRST_loss_as_Brice_Dessert_and_Donovan_De.txt
+CBB/transcripts/2026-12-14/wUGqNcZzgpU_ActionNetwork_College_Basketball_Picks_Predictions_Best_Bets_For_Monday_Tuesday_Wedn.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-13
 
 # this run:
-NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
-UPCOMING CBSCollegeBB grqkf9XQ25o Kentucky outlasts Louisville: Zoom Diallo! A signature UConn  (not aired yet - scheduled for 12/13/26 8:30PM)
-UPCOMING FieldOf68 Ou7p_U86n2o REACTION TO THE WEEKEND'S ACTION! USC's HUGE win, LSU-Housto  (not aired yet - scheduled for 12/13/26 10:00PM)
-DEFER   FieldOf68 rW9encaXQVg TOP DOGS: Breaking down UConn's win over Kansas | Colben Lan  (YouTube rate limit - stopping transcript pulls this run)
-DEFER   FieldOf68 j0WIkRTR69k EXCLUSIVE: Frank Martin opens up on his UMass exit and what   (YouTube rate limit hit earlier this run)
+NEW     CBB/transcripts/2026-12-14/is5bpfVub-I_LockedOnCBB_SHOCKWAVE_LSU_hands_Houston_FIRST_loss_as_Brice_Dessert_and_Donovan_De.txt  (7,557 words)
+DEFER   CBSCollegeBB qxShfL0VJOQ College Basketball AP Top 25 Preview: Can LSU jump all the w  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+DEFER   CBSCollegeBB grqkf9XQ25o LSU is 11-0, handles Houston; Kentucky outlasts Louisville;   (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2026-12-14/S8UKZfSH-P4_CBSCollegeBB_UConn_NEEDED_a_victory_like_that_over_No_5_Kansas_Colben_Landrew_GOES.txt  (2,390 words)
+NEW     CBB/transcripts/2026-12-14/ZCeh4SPRPLI_CBSCollegeBB_Who_is_better_right_now_Kentucky_or_Louisville_Wildcats_beat_Cardinals.txt  (2,340 words)
+NEW     CBB/transcripts/2026-12-13/hmCDqptUBbc_CBSCollegeBB_No_one_does_THAT_to_Houston_s_defense_It_s_going_to_change_the_way_peo.txt  (2,824 words)
+NOCAPS  FieldOf68 UKbG7uwWyJA A-10 INSIDER: Fordham's Amir Lindsey on growing up in Framin  (no captions; Groq: still live - audio not final yet)
+NEW     CBB/transcripts/2026-12-13/Ou7p_U86n2o_FieldOf68_REACTION_TO_THE_WEEKEND_S_ACTION_USC_s_HUGE_win_LSU_Houston_and_MUCH_M.txt  (15,060 words)
+NEW     CBB/transcripts/2026-12-13/Oe4grkKAXec_FieldOf68_Kentucky_just_saved_their_SEASON_against_Louisville_Mark_Pope_s_got_M.txt  (1,624 words)
+NEW     CBB/transcripts/2026-12-13/0y5XaXnEPlk_FieldOf68_Norm_Roberts_Why_Kansas_is_still_trending_UP_Jayhawks_fall_at_UConn_AF.txt  (1,857 words)
+NEW     CBB/transcripts/2026-12-13/SR8uYFA5inE_FieldOf68_UCLA_is_good_enough_to_WIN_the_Big_Ten_Bruins_just_keep_WINNING_AFTER.txt  (1,725 words)
+NEW     CBB/transcripts/2026-12-13/JAxuwdcOPEw_FieldOf68_Why_Texas_Tech_needs_JT_Toppin_back_BADLY_Red_Raiders_fall_to_USC_AFT.txt  (1,515 words)
+NEW     CBB/transcripts/2026-12-13/nlMhihE0UBE_FieldOf68_USC_knocks_off_Texas_Tech_in_a_THRILLER_The_Trojans_are_a_LEGIT_Big_Te.txt  (1,219 words)
+NEW     CBB/transcripts/2026-12-13/PMIEhHt6wX0_FieldOf68_Here_s_what_went_WRONG_for_Houston_against_LSU_They_HAVE_to_get_more_o.txt  (1,330 words)
+NEW     CBB/transcripts/2026-12-13/SfzDc5F4YTQ_FieldOf68_LSU_knocks_off_No_1_Houston_This_team_is_a_LEGIT_Final_Four_threat_AFT.txt  (2,309 words)
+NEW     CBB/transcripts/2026-12-13/mc-hJU_OpX8_FieldOf68_EXCLUSIVE_Frank_Martin_opens_up_on_his_UMass_exit_and_what_really_happ.txt  (7,863 words)
+NEW     CBB/transcripts/2026-12-13/rW9encaXQVg_FieldOf68_TOP_DOGS_Breaking_down_UConn_s_win_over_Kansas_Colben_Landrew_has_aris.txt  (9,514 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel TCE: nothing new in the date window (or everything already saved)
-NONE    channel BBOC: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-14/PqV9ob3qOxw_TCE_College_Basketball_Best_Bets_For_December_14th_Spread_Moneyline_Bettin.txt  (1,362 words)
+NEW     CBB/transcripts/2026-12-14/6GSifuMF4WI_TCE_College_Basketball_PICKS_ONLY_Monday_December_14th_TCE_Trims.txt  (6,613 words)
+NEW     CBB/transcripts/2026-12-14/h4-vSJx26_g_TCE_College_Basketball_Picks_For_December_14th_NCAA_Basketball_Banter_Best.txt  (14,147 words)
+NEW     CBB/transcripts/2026-12-14/O5yIn-0TMXE_BBOC_College_Basketball_Picks_Best_Bets_for_Monday_Tuesday_Wednesday.txt  (8,715 words)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-14/wUGqNcZzgpU_ActionNetwork_College_Basketball_Picks_Predictions_Best_Bets_For_Monday_Tuesday_Wedn.txt  (8,724 words)
+DEFER   WagerTalk xEzV-Mi9ALs College Basketball Picks Today: Monday Best Bets & Odds | Fu  (per-channel cap of 6 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2026-12-14/6Wpxs1SvBqY_WagerTalk_Can_Beavers_Stay_Unbeaten_Arizona_State_vs_Oregon_State_Picks_Today_Mo.txt  (2,113 words)
+NEW     CBB/transcripts/2026-12-14/RXUc5gQ6Roo_WagerTalk_BEST_CBB_Picks_TODAY_Stetson_vs_Cincinnati_Arizona_State_vs_Oregon_Sta.txt  (1,652 words)
+NEW     CBB/transcripts/2026-12-13/mPAa00yjj3o_WagerTalk_College_Basketball_BEST_Bets_TODAY_Nebraska_vs_Missouri_Gonzaga_vs_Cre.txt  (1,323 words)
+NEW     CBB/transcripts/2026-12-13/JOpVSpFLwak_WagerTalk_College_Basketball_BEST_Bets_TODAY_Kansas_vs_UConn_Gonzaga_vs_Creighto.txt  (1,713 words)
+NEW     CBB/transcripts/2026-12-13/upbf7VD5EHg_WagerTalk_College_Basketball_BEST_Bets_TODAY_Miami_vs_Texas_Kansas_vs_UConn_Sean.txt  (1,719 words)
+NOCAPS  WagerTalk JrU4J37oR0s College Basketball Picks Today: Monday Best Bets & Odds | Fu  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-14/QIKf0lpLhSk_PickDawgz_College_Basketball_Picks_for_Today_12_14_26_Monday_Best_College_Basket.txt  (2,092 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -28,4 +55,5 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
