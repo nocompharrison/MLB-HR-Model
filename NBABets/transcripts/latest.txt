@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-14 | updated 2026-12-14 18:11 ET
+# NBABets transcripts | 2026-12-14 | updated 2026-12-14 18:39 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 4 files in NBABets/transcripts/2026-12-14:
 NBABets/transcripts/2026-12-14/9PWwEXZ8dLo_JayMoney_Monday_NBA_Talk_With_Jay_Money_Shark_12_14_26_Free_NBA_Picks.txt
@@ -8,7 +8,7 @@ NBABets/transcripts/2026-12-14/z-wDQPnkMGw_NBAGamblingPod_NBA_Monday_Picks_12_14
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NEW     NBABets/transcripts/2026-12-14/wVj7l_oKShM_whatslaps_NBA_Coaches_have_an_ANGER_Problem.txt  (2,406 words)
+NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 UPCOMING NBAGamblingPod c0jU85ToZb8 NBA Tuesday Picks - 12/15/26 | NBA Bets, Player Props and Pr  (not aired yet - scheduled for 12/14/26 9:05PM)
@@ -21,4 +21,3 @@ UPCOMING ActionNetwork JYolHvJX4cM Top NBA Picks, Player Props & Best Bets for T
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 UPCOMING SportsLine ep5otmXnZqA NBA Bets + College Basketball Picks + NHL | Early Edge  (not aired yet - scheduled for 12/15/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
