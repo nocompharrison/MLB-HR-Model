@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-14 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-14 18:49 ET -->
 
 # NBA DFS Picks Today
 December 14, 2026
@@ -24,37 +24,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Monday, December 14 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (22) All NBA news Atlanta Hawks (ATL @ PHX) Boston Celtics (WSH @ BOS) Brooklyn Nets (BKN @ DET) Charlotte Hornets (TOR @ CHA) Chicago Bulls (MIA @ CHI) Dallas Mavericks (MIL @ DAL) Detroit Pistons (BKN @ DET) Golden State Warriors (GSW @ MEM) Houston Rockets (NYK @ HOU) Los Angeles Lakers (NOP @ LAL) Memphis Grizzlies (GSW @ MEM) Miami Heat (MIA @ CHI) Milwaukee Bucks (MIL @ DAL) Minnesota Timberwolves (MIN @ UTA) New Orleans Pelicans (NOP @ LAL) New York Knicks (NYK @ HOU) Orlando Magic (PHI @ ORL) Philadelphia 76ers (PHI @ ORL) Phoenix Suns (ATL @ PHX) Toronto Raptors (TOR @ CHA) Utah Jazz (MIN @ UTA) Washington Wizards (WSH @ BOS)
-Chicago BullsMIA @ CHI - 8:00 PM ET
-**[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)** _G_ _Top_ 6:29 PM ET
-#### Will be limited Monday
-Powell (hamstring) will play under a minutes restriction in Monday's game against the Heat, Gavin Dorsey of Roundtable Network reports.
-Analysis
-Powell is returning from a one-game absence Monday and has missed eight of Chicago's last nine games due to a hamstring strain. He'll continue operating under a minutes restriction for now, leaving additional minutes available for Buddy Hield.
-Atlanta HawksATL @ PHX - 9:00 PM ET
-**[Jalen Johnson](https://www.rotowire.com/basketball/player/jalen-johnson-5329)** _F_ OUT _Top_ 6:24 PM ET
-#### Expected to miss at least 10 days
-Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.
-Analysis
-Johnson suffered the ankle injury in Saturday's win over Portland and is set to join CJ McCollum (calf), Mouhamed Gueye (foot) and Asa Newell (toe) on the inactive list for the time being. Luguentz Dort (shoulder), Aaron Wiggins and Zuby Ejiofor are all candidates for increased playing time in Johnson's stead.
 Philadelphia 76ersPHI @ ORL - 7:00 PM ET
-**[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)** _C_ 6:21 PM ET
-#### Available to suit up Monday
-Barlow (knee) is listed as available for Monday's game versus Orlando.
+**[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)** _C_ 6:45 PM ET
+#### Not starting Monday
+Barlow will come off the bench in Monday's game against the Magic, Kris Rhim reports.
 Analysis
-Barlow was in danger of missing this contest because of a right knee sprain, though that won't be the case. The 23-year-old is having the best season of his career, averaging 10.1 points, 5.4 rebounds and 1.3 blocks over 19.3 minutes per outing.
-Washington WizardsWSH @ BOS - 7:30 PM ET
-**[Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)** _G_ _Top_ 6:19 PM ET
-#### Good to go Monday
-George (wrist) is available for Monday's game against the Celtics.
+Barlow started the previous three contests due to Jaylen Brown (hamstring) and Dean Wade (hamstring) both being sidelined, but the former we'll head back to a reserve role in a rematch against Orlando.
+Philadelphia 76ersPHI @ ORL - 7:00 PM ET
+**[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)** _G_ 6:43 PM ET
+#### Starting versus Magic
+Caldwell-Pope will start Monday's game versus Orlando, Khris Rhim of ESPN reports.
 Analysis
-George was listed as questionable due to a left wrist contusion, but the 2024 first-round pick will suit up and keep his perfect attendance so far in 2026-27.
-Dallas MavericksMIL @ DAL - 8:00 PM ET
-**[Moussa Cisse](https://www.rotowire.com/basketball/player/moussa-cisse-6688)** _C_ 6:09 PM ET
-#### Available to play Monday
-Cisse (shoulder) is listed as available for Monday's game versus Milwaukee.
+Caldwell-Pope will start after coming off the bench in the 76ers' previous three contests. In five starts during the 2026-27 campaign, the 33-year-old has averaged 9.2 points, 3.6 rebounds and 2.0 assists while shooting 52.6 percent from behind the arc over 31.4 minutes per game.
+Brooklyn NetsBKN @ DET - 7:00 PM ET
+**[Noah Clowney](https://www.rotowire.com/basketball/player/noah-clowney-5901)** _F_ 6:40 PM ET
+#### Drawing second start of season Monday
+Clowney is listed in the starting lineup for Monday's game against the Pistons.
 Analysis
-Cisse wasn't a lock to suit up Monday due to a right shoulder sprain. He was initially listed as questionable, and after being upgraded to probable, he now has the green light to play against the Bucks. The 24-year-old is averaging 3.5 minutes per contest in his 13 regular-season appearances in 2026-27, so his availability shouldn't have much of an effect on the rotation.
-Show 5 more (66 remaining)
+Clowney will earn his second start of the campaign due to Trey Murphy (knees) sitting out the second half of the Nets' back-to-back set. In his lone start on Nov. 14, Clowney played 35 minutes and posted 15 points, seven rebounds, three assists, three blocks and three triples.
+Toronto RaptorsTOR @ CHA - 7:00 PM ET
+**[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)** _F_ 6:39 PM ET
+#### Starting Monday
+Battle will start Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.
+Analysis
+RJ Barrett (injury management) is sitting out the second leg of this back-to-back set, opening the door for Battle to step into an expanded role. The 25-year-old forward has averaged 14.5 points and 6.0 rebounds in 32.0 minutes per contest over two starts so far this season.
+Philadelphia 76ersPHI @ ORL - 7:00 PM ET
+**[Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572)** _C_ _Top_ 6:37 PM ET
+#### Available against Orlando
+Embiid (hip) is listed as available for Monday's game versus the Magic.
+Analysis
+Embiid popped up on the injury report because of left hip soreness, though it won't prevent him from suiting up for Monday's rematch with Orlando. In two meetings with the Magic during the 2026-27 campaign, the 32-year-old veteran is averaging 20.0 points, 8.5 rebounds, 6.0 assists, 2.0 blocks and 1.5 steals over 35.5 minutes per game.
+Show 5 more (73 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -65,16 +65,16 @@ Main Slate - 8 games - 7:00 PM Dec 15 - Main Slate - 2 games - 8:00 PM (lineups 
 Implied total vs. the slate _Lowest_ _Highest_
 **TOR @ CHA**
 O/U 211.57:00 PM ET
-RaptorsExpectedAway
+RaptorsConfirmedAway
 _Implied_**106.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jakob Poeltl  | $5,900  | 28.1  |  
 | PF  | Scottie Barnes  | $9,900  | 51.7  |  
 | PG  | Immanuel Quickley  | $7,300  | 34.8  |  
-| SF  | Allen Graves  | $4,300  | 19.8  |  
+| SF  | Jamison Battle  | $4,200  | 19.9  |  
 | SG  | Ja'Kobe Walter  | $4,700  | 23.5  |  
-HornetsExpectedHome
+HornetsConfirmedHome
 _Implied_**105.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -85,8 +85,8 @@ _Implied_**105.0** _Spread_**+1.5**
 | SG  | Grayson Allen  | $5,200  | 24.9  |  
 **BKN @ DET**
 O/U 213.57:00 PM ET
-NetsExpectedAway
-_Implied_**102.0** _Spread_**+9.5**  
+NetsConfirmedAway
+_Implied_**102.5** _Spread_**+8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Day'Ron Sharpe  | $6,400  | 32.0  |  
@@ -94,8 +94,8 @@ _Implied_**102.0** _Spread_**+9.5**
 | PG  | Mikel Brown  | $5,400  | 26.4  |  
 | SF  | Noah Clowney  | $4,200  | 20.0  |  
 | SG  | Danny Wolf  | $5,300  | 28.3  |  
-PistonsExpectedHome
-_Implied_**111.5** _Spread_**-9.5**  
+PistonsConfirmedHome
+_Implied_**111.0** _Spread_**-8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | John Collins  | $5,600  | 25.7  |  
@@ -105,17 +105,17 @@ _Implied_**111.5** _Spread_**-9.5**
 | SG  | Isaiah Joe  | $6,000  | 29.6  |  
 **PHI @ ORL**
 O/U 210.57:00 PM ET
-76ersExpectedAway
-_Implied_**106.0** _Spread_**-1.5**  
+76ersConfirmedAway
+_Implied_**106.5** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Joel EmbiidP  | $8,500  | 38.8  |  
-| PF  | Dominick Barlow  | $4,400  | 20.6  |  
+| C  | Joel Embiid  | $8,500  | 38.8  |  
+| PF  | LeBron James  | $7,800  | 36.3  |  
 | PG  | Tyrese Maxey  | $8,300  | 37.2  |  
-| SF  | LeBron James  | $7,800  | 36.3  |  
+| SF  | Kentavious Caldwell-Pope  | $3,900  | 13.5  |  
 | SG  | VJ Edgecombe  | $6,300  | 29.0  |  
-MagicExpectedHome
-_Implied_**104.5** _Spread_**+1.5**  
+MagicConfirmedHome
+_Implied_**104.0** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Goga Bitadze  | $4,700  | 24.9  |  
@@ -204,18 +204,18 @@ _Implied_**113.0** _Spread_**-1.5**
 | SF  | Jaylen Wells  | $4,200  | 19.2  |  
 | SG  | Cedric Coward  | $7,200  | 37.7  |  
 **NYK @ HOU**
-O/U 215.58:30 PM ET
+O/U 216.58:30 PM ET
 KnicksExpectedAway
-_Implied_**106.0** _Spread_**+3.5**  
+_Implied_**107.0** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Karl-Anthony Towns  | $8,800  | 42.1  |  
 | PF  | OG Anunoby  | $6,500  | 28.1  |  
-| PG  | Jalen BrunsonQ  | $8,600  | 38.5  |  
+| PG  | Jalen Brunson  | $8,600  | 38.5  |  
 | SF  | Mikal Bridges  | $5,500  | 24.3  |  
 | SG  | Josh Hart  | $5,900  | 25.3  |  
 RocketsExpectedHome
-_Implied_**109.5** _Spread_**-3.5**  
+_Implied_**109.5** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alperen SengunQ  | $9,500  | 46.9  |  

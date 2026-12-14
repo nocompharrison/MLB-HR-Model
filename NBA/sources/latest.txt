@@ -1,18 +1,18 @@
-# NBA sources | Mon 12/14/2026 | updated 2026-12-14 18:34 ET
+# NBA sources | Mon 12/14/2026 | updated 2026-12-14 18:49 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NBA/sources/2026-12-14/rotowire_news.md              UPDATED (changed since 2026-12-14 18:05) 18,314 chars https://www.rotowire.com/basketball/news.php
-OK      NBA/sources/2026-12-14/fantasypros_news.md           UPDATED (changed since 2026-12-14 18:05) 25,609 chars https://www.fantasypros.com/nba/player-news.php
-OK      NBA/sources/2026-12-14/rotowire_lineups.md           UPDATED (changed since 2026-12-14 18:05) 40,326 chars https://www.rotowire.com/basketball/nba-lineups.php
-OK      NBA/sources/2026-12-14/rotogrinders_lineups.md       UPDATED (changed since 2026-12-14 18:05) 46,219 chars https://rotogrinders.com/lineups/nba
-OK      NBA/sources/2026-12-14/espn_injuries.md              UPDATED (changed since 2026-12-14 18:05) 51,715 chars (via Jina) https://www.espn.com/nba/injuries
+OK      NBA/sources/2026-12-14/rotowire_news.md              UPDATED (changed since 2026-12-14 18:34) 18,364 chars https://www.rotowire.com/basketball/news.php
+OK      NBA/sources/2026-12-14/fantasypros_news.md           no changes since 2026-12-14 18:34  https://www.fantasypros.com/nba/player-news.php
+OK      NBA/sources/2026-12-14/rotowire_lineups.md           UPDATED (changed since 2026-12-14 18:34) 40,166 chars https://www.rotowire.com/basketball/nba-lineups.php
+OK      NBA/sources/2026-12-14/rotogrinders_lineups.md       UPDATED (changed since 2026-12-14 18:34) 46,111 chars https://rotogrinders.com/lineups/nba
+OK      NBA/sources/2026-12-14/espn_injuries.md              UPDATED (changed since 2026-12-14 18:34) 51,751 chars (via Jina) https://www.espn.com/nba/injuries
 OK      NBA/sources/2026-12-14/cbs_injuries.md               no changes since 2026-12-14 18:05  https://www.cbssports.com/nba/injuries/
-OK      NBA/sources/2026-12-14/dff_fanduel_projections.md    UPDATED (changed since 2026-12-14 18:05) 12,121 chars https://www.dailyfantasyfuel.com/nba/projections/fanduel
-OK      NBA/sources/2026-12-14/rotowire_dfs_hub.md           UPDATED (changed since 2026-12-14 18:05) 22,734 chars https://www.rotowire.com/basketball/nba-dfs-picks-today.php
-OK      NBA/sources/2026-12-14/rotowire_dfs.md               UPDATED (changed since 2026-12-14 18:05) 22,330 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-dec-14-151656
+OK      NBA/sources/2026-12-14/dff_fanduel_projections.md    UPDATED (changed since 2026-12-14 18:34) 12,121 chars https://www.dailyfantasyfuel.com/nba/projections/fanduel
+OK      NBA/sources/2026-12-14/rotowire_dfs_hub.md           UPDATED (changed since 2026-12-14 18:34) 22,706 chars https://www.rotowire.com/basketball/nba-dfs-picks-today.php
+OK      NBA/sources/2026-12-14/rotowire_dfs.md               UPDATED (changed since 2026-12-14 18:34) 22,309 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-dec-14-151656
 FAILED  NBA/sources/2026-12-14/fantasypros_dfs.md            no article dated today yet (browser saw 137 links, Jina 124) https://www.fantasypros.com/content/nba/nba-dfs/
-OK      NBA/sources/2026-12-14/rotoballer_dfs.md             UPDATED (changed since 2026-12-14 18:05) 85,232 chars [today's article] https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-14-26/2020942
-OK      NBA/sources/2026-12-14/fanduel_research_props.md     UPDATED (changed since 2026-12-14 18:05) 13,182 chars [today's article] https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14
-OK      NBA/sources/2026-12-14/actionnetwork_props.md        UPDATED (changed since 2026-12-14 18:05) 20,578 chars [today's article] https://www.actionnetwork.com/nba/nba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14
-OK      NBA/sources/2026-12-14/rotoballer_betting.md         UPDATED (changed since 2026-12-14 18:05) 143,649 chars [2 of 2 articles combined] https://www.rotoballer.com/category/sports-betting-picks
-OK      NBA/sources/2026-12-14/lineups_nba.md                UPDATED (changed since 2026-12-14 18:05) 254,654 chars [6 of 6 articles combined] https://www.lineups.com/nba-articles/
+OK      NBA/sources/2026-12-14/rotoballer_dfs.md             UPDATED (changed since 2026-12-14 18:34) 84,821 chars [today's article] https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-14-26/2020942
+OK      NBA/sources/2026-12-14/fanduel_research_props.md     UPDATED (changed since 2026-12-14 18:34) 13,182 chars [today's article] https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14
+OK      NBA/sources/2026-12-14/actionnetwork_props.md        UPDATED (changed since 2026-12-14 18:34) 20,582 chars [today's article] https://www.actionnetwork.com/nba/nba-player-props-picks-for-steph-curry-tristan-da-silva-more-monday-dec-14
+OK      NBA/sources/2026-12-14/rotoballer_betting.md         UPDATED (changed since 2026-12-14 18:34) 144,199 chars [2 of 2 articles combined] https://www.rotoballer.com/category/sports-betting-picks
+OK      NBA/sources/2026-12-14/lineups_nba.md                no changes since 2026-12-14 18:34  https://www.lineups.com/nba-articles/

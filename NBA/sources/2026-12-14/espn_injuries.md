@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-14 18:34 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-14 18:49 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -415,13 +415,23 @@ Undo
 
 [](https://www.shopperadvocate.com/which-hair-dryer-works-best-for-frizz-free-styling)[Why Buyers Are Ditching $400 Dryers in 2026 A 20-year Hollywood stylist tested 3 of 2026's top-rated hair dryers. One smaller, quieter model is replacing pricey name-brand competitors in bathrooms across the country. See what verified buyers are saying.Shopper Advocate | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://www.shopperadvocate.com/which-hair-dryer-works-best-for-frizz-free-styling "Why Buyers Are Ditching $400 Dryers in 2026")
 
+Undo
+
 [](https://blavity.com/menace-ii-society-actor-samuel-monroe-jr-dies-at-52)['Menace II Society' Actor Samuel Monroe Jr. Dies At 52 Amid Ongoing Conservatorship Battle - Blavity Blavity.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://blavity.com/menace-ii-society-actor-samuel-monroe-jr-dies-at-52 "'Menace II Society' Actor Samuel Monroe Jr. Dies At 52 Amid Ongoing Conservatorship Battle - Blavity")
+
+Undo
 
 [](https://www.goodhousekeeping.com/entertainment/g39609526/top-bald-celebrities)[30+ Photos of Bald Celebrities When They Had Hair There are plenty of other leading men who look better rocking a chrome dome.Good Housekeeping | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.goodhousekeeping.com/entertainment/g39609526/top-bald-celebrities "30+ Photos of Bald Celebrities When They Had Hair")
 
+Undo
+
 [](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
 
+Undo
+
 [](https://www.espn.com/nba/injuries)[One Resort, Endless Possibilities Uncover a Legendary Destination Atlantis Paradise Island | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Book Now](https://www.espn.com/nba/injuries "One Resort, Endless Possibilities")
+
+Undo
 
 ### NBA News
 
@@ -466,6 +476,8 @@ Read More
 Undo
 
 [](https://rhs.search.yahoo.com/rhs)[Search for soc2 type II compliance assessment Research soc2 type II compliance assessment on Yahoo. View top results now.Yahoo Search | SOC2 type II audit | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://rhs.search.yahoo.com/rhs "Search for soc2 type II compliance assessment")
+
+Undo
 
 ![Image 59: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

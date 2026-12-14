@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-14 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-14 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,55 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)[Starting versus Magic](https://www.rotowire.com/basketball/headlines/kentavious-caldwell-pope-news-starting-versus-magic-543617)
+**G** Philadelphia 76ers
+December 14, 2026
+Caldwell-Pope will start Monday's game versus Orlando, [Khris Rhim ](https://x.com/krisrhim1/status/2132621449861230636?a=0pPnYQYXqVbzKOGdt_0&s=20)reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Noah Clowney](https://www.rotowire.com/basketball/player/noah-clowney-5901)[Drawing second start of season Monday](https://www.rotowire.com/basketball/headlines/noah-clowney-news-drawing-second-start-of-season-monday-543616)
+**F** Brooklyn Nets
+December 14, 2026
+Clowney is [listed in the starting lineup](https://x.com/BrooklynNets/status/2132620482759258300?s=20) for Monday's game against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)[Starting Monday](https://www.rotowire.com/basketball/headlines/jamison-battle-news-starting-monday-543615)
+**F** Toronto Raptors
+December 14, 2026
+Battle will start Monday's game against the Hornets, [Josh Lewenberg of TSN.ca](https://x.com/JLew1050/status/2132620021310333432?a=Ac3FUOC07L4amrPybZM&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572)[Available against Orlando](https://www.rotowire.com/basketball/headlines/joel-embiid-news-available-against-orlando-543614)
+**C** Philadelphia 76ers
+December 14, 2026
+Embiid (hip) is listed as [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_30PM.pdf) for Monday's game versus the Magic.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Jalen Brunson](https://www.rotowire.com/basketball/player/jalen-brunson-4405)[Good to go Monday](https://www.rotowire.com/basketball/headlines/jalen-brunson-news-good-to-go-monday-543613)
+**G** New York Knicks
+December 14, 2026
+Brunson (wrist) is available for Monday's game against the Rockets, [Stefan Bondy of The New York Post](https://x.com/SbondyNBA/status/2132619405490041148?a=W3tkg9t86pL0WT05qPc&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Santi Aldama](https://www.rotowire.com/basketball/player/santi-aldama-5428)[Starting vs. Bucks](https://www.rotowire.com/basketball/headlines/santi-aldama-news-starting-vs-bucks-543612)
+**F** Dallas Mavericks
+December 14, 2026
+Aldama will start Monday's game against Milwaukee, [Christian Clark of The Athletic](https://x.com/christianpclark/status/2132616223695552964?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)[Will be limited Monday](https://www.rotowire.com/basketball/headlines/norman-powell-news-will-be-limited-monday-543611)
+**G** Chicago Bulls
+December 14, 2026
+Powell (hamstring) will play under a minutes restriction in Monday's game against the Heat, [Gavin Dorsey of Roundtable Network](https://x.com/gjdorsey7/status/2132617804750696820?a=j9ZU4kZSp9oqQku_niE&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
 [Jalen Johnson](https://www.rotowire.com/basketball/player/jalen-johnson-5329)[Expected to miss at least 10 days](https://www.rotowire.com/basketball/headlines/jalen-johnson-injury-expected-to-miss-at-least-10-days-543610)
 **F** Atlanta Hawks
@@ -150,57 +199,6 @@ Brown (hamstring) is targeting Thursday's game against Dallas for his return to 
 **G** Orlando Magic
 December 14, 2026
 Porter produced 14 points (3-5 FG, 8-9 FT), one rebound, two assists and one steal over 17 minutes during Saturday's 118-100 win over the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Isaiah Stewart](https://www.rotowire.com/basketball/player/isaiah-stewart-5137)[Extends streak of games with a block](https://www.rotowire.com/basketball/headlines/isaiah-stewart-news-extends-streak-of-games-with-a-block-543592)
-**C** Memphis Grizzlies
-December 14, 2026
-Stewart closed with 10 points (4-8 FG, 1-2 3Pt, 1-2 FT), four rebounds, one block and one steal in 19 minutes during Saturday's 136-103 win over the Bucks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Jerami Grant](https://www.rotowire.com/basketball/player/jerami-grant-3588)[Scores seven points in return](https://www.rotowire.com/basketball/headlines/jerami-grant-news-scores-seven-points-in-return-543590)
-**F** Memphis Grizzlies
-December 14, 2026
-Grant (calf) ended with seven points (2-8 FG, 1-4 3Pt, 2-3 FT), two assists and one rebound over 17 minutes during Saturday's 136-103 win over Milwaukee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Svi Mykhailiuk](https://www.rotowire.com/basketball/player/svi-mykhailiuk-4457)[Knocks down three triples in return](https://www.rotowire.com/basketball/headlines/svi-mykhailiuk-news-knocks-down-three-triples-in-return-543589)
-**G** Utah Jazz
-December 14, 2026
-Mykhailiuk (calf) logged nine points (3-6 FG, 3-5 3Pt) and one assist in 18 minutes during Saturday's 137-123 loss to the Nuggets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Returns from lengthy absence](https://www.rotowire.com/basketball/headlines/tobias-harris-news-returns-from-lengthy-absence-543588)
-**F** San Antonio Spurs
-December 14, 2026
-Harris closed with six points (2-5 FG, 1-1 3Pt, 1-2 FT), four rebounds, one assist, one block and one steal in 15 minutes during Sunday's 111-106 overtime win over the Clippers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Gary Trent](https://www.rotowire.com/basketball/player/gary-trent-4433)[Cleared to play Monday](https://www.rotowire.com/basketball/headlines/gary-trent-news-cleared-to-play-monday-543587)
-**F** Milwaukee Bucks
-December 14, 2026
-Trent (groin) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf) for Monday's game against the Mavericks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Kyle Kuzma](https://www.rotowire.com/basketball/player/kyle-kuzma-4167)[Won't suit up Monday](https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-wont-suit-up-monday-543586)
-**F** Milwaukee Bucks
-Groin
-December 14, 2026
-Kuzma (adductor) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf) for Monday's game at Dallas.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Fred VanVleet](https://www.rotowire.com/basketball/player/fred-vanvleet-3935)[Sitting out Monday's contest](https://www.rotowire.com/basketball/headlines/fred-vanvleet-injury-sitting-out-mondays-contest-543584)
-**G** Houston Rockets
-Knee
-December 14, 2026
-VanVleet (knee) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf) for Monday's game against the Knicks.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
