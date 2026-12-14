@@ -1,5 +1,6 @@
-<!-- source: https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-14-26/2020942 | fetched: 2026-12-14 11:05 ET -->
+<!-- source: https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-14-26/2020942 | fetched: 2026-12-14 16:05 ET -->
 
+![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=6%2C7&gpp_string=DBABzw~1YNY~BVQqAAAAAgA&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=1YNY)
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
 [](https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-14-26/2020942)
@@ -526,114 +527,114 @@ Think your access is wrong? Contact us here
   * [NHL](https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-14-26/2020942)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball26 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Jaylen Brown4 min ago   
+Targeting Thursday Return Against Dallas](https://www.rotoballer.com/player-news/jaylen-brown-targeting-return-thursday-vs-mavericks/2021394)
+[![](https://upload.wikimedia.org/wikipedia/en/4/4a/Milwaukee_Bucks_logo.svg) Jaime Jaquez Jr.22 min ago   
+Sidelined on Monday](https://www.rotoballer.com/player-news/jaime-jaquez-jr-sidelined-on-monday/2021405)
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Fred VanVleet48 min ago   
+Unavailable Against Knicks](https://www.rotoballer.com/player-news/fred-vanvleet-unavailable-against-knicks/2021390)
+[![](https://upload.wikimedia.org/wikipedia/en/4/4a/Milwaukee_Bucks_logo.svg) Jaime Jaquez Jr.1 h ago   
+Out vs. Mavericks Monday](https://www.rotoballer.com/player-news/jaime-jaquez-jr-ankle-out-vs-mavericks-monday/2021384)
+[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Jayson Tatum1 h ago   
+Sidelined on Monday](https://www.rotoballer.com/player-news/payton-pritchard-mitchell-robinson-and-jayson-tatum-vs-wizards-monday/2021276)
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston1 h ago   
+in Concussion Protocol](https://www.rotoballer.com/player-news/denzel-boston-in-concussion-protocol/2021372)
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) RJ Barrett1 h ago   
+Resting on Monday](https://www.rotoballer.com/player-news/rj-barrett-right-hamstring-out-vs-charlotte-monday/2021315)
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Quinshon Judkins1 h ago   
+Remains in Concussion Protocol](https://www.rotoballer.com/player-news/quinshon-judkins-remains-in-concussion-protocol/2021365)
+[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson1 h ago   
+Rejects Tanking Narrative](https://www.rotoballer.com/player-news/bijan-robinson-rejects-tanking-narrative/2021349)
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Alperen Sengün1 h ago   
+Alperen Sengun Questionable vs. Knicks Monday](https://www.rotoballer.com/player-news/alperen-sengun-questionable-illness-vs-knicks-monday/2021362)
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten1 h ago   
+has a Real Chance to Play on Monday Night](https://www.rotoballer.com/player-news/bhayshul-tuten-has-a-real-chance-to-play-monday-night-adamschefter/2021334)
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Tucker Kraft2 h ago   
+Suffers Significant MCL Tear, Likely Out for the Season](https://www.rotoballer.com/player-news/tucker-kraft-suffered-a-significant-mcl-tear-likely-out-for-season/2021303)
+[![](https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_of_the_Detroit_Pistons.svg) Jalen Duren2 h ago   
+Doubtful vs. Nets Monday](https://www.rotoballer.com/player-news/jalen-duren-right-hamstring-left-ankle-doubtful-vs-nets-monday/2021320)
+[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Trey Murphy III2 h ago   
+Out vs. Pistons Monday](https://www.rotoballer.com/player-news/trey-murphy-iii-bilateral-patellar-tendinopathy-out-vs-pistons-monday/2021299)
+[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Paolo Banchero3 h ago   
+Ramping Up with Non-Contact Work](https://www.rotoballer.com/player-news/paolo-banchero-right-high-ankle-sprain-ramping-up-with-non-contact-work/2021284)
+[![](https://upload.wikimedia.org/wikipedia/en/f/fb/Miami_Heat_logo.svg) Pelle Larsson3 h ago   
+Available vs. Chicago Monday](https://www.rotoballer.com/player-news/pelle-larsson-ankle-available-vs-chicago-monday/2021279)
+[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Joel Embiid3 h ago   
+Probable vs. Magic Monday](https://www.rotoballer.com/player-news/joel-embiid-left-hip-probable-vs-magic-monday/2021270)
+[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Matthew Stafford3 h ago   
+Could Require Elbow Surgery](https://www.rotoballer.com/player-news/matthew-stafford-could-require-surgery/2021256)
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Andre Drummond4 h ago   
+Questionable vs. Houston Monday](https://www.rotoballer.com/player-news/andre-drummond-illness-questionable-vs-houston-monday/2021229)
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Raheim Sanders5 h ago   
+Carries Streaming Upside in Expanded Role](https://www.rotoballer.com/player-news/raheim-sanders-carries-streaming-upside-in-expanded-role/2021158)
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball5 h ago   
 Trending Toward a Return vs. Utah on Monday](https://www.rotoballer.com/player-news/lamelo-ball-trending-toward-a-return-vs-utah-on-monday/2021125)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Vladimir Tarasenko1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Ted Hurst III5 h ago   
+Emerges as Streaming Option After Two-Score Game](https://www.rotoballer.com/player-news/ted-hurst-iii-emerges-as-streaming-option-after-two-score-game/2021103)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Vladimir Tarasenko6 h ago   
 Nets Game-Winner Sunday](https://www.rotoballer.com/player-news/vladimir-tarasenko-nets-game-winner-sunday/2021081)
-[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Drake Maye1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Drake Maye6 h ago   
 Will Not Play in Week 15, Timeline Remains Unknown](https://www.rotoballer.com/player-news/drake-maye-will-not-return-this-week-timeline-remains-unknown-per-hc-vrabel/2021031)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Logan Stankoven1 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Logan Stankoven6 h ago   
 Gets Back on Track Sunday](https://www.rotoballer.com/player-news/logan-stankoven-gets-back-on-track-sunday/2021068)
-[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Tommy DeVito1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) Tommy DeVito6 h ago   
 Expected to Play in Week 15](https://www.rotoballer.com/player-news/tommy-devito-ribs-expected-to-play-in-week-15/2020997)
-[![](https://upload.wikimedia.org/wikipedia/en/d/dc/Phoenix_Suns_logo.svg) Khaman Maluach1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/dc/Phoenix_Suns_logo.svg) Khaman Maluach6 h ago   
 Questionable Against Atlanta](https://www.rotoballer.com/player-news/khaman-maluach-questionable-against-atlanta/2021059)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jackson Blake1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) TreVeyon Henderson6 h ago   
+Eligible to Return from Injured Reserve in Week 15](https://www.rotoballer.com/player-news/treveyon-henderson-illness-eligible-to-return-from-injured-reserve/2020988)
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jackson Blake6 h ago   
 Extends Point Streak to 10 Games](https://www.rotoballer.com/player-news/jackson-blake-extends-point-streak-to-10-games/2021054)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Jalen Brunson1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Jalen Brunson6 h ago   
 Listed as Questionable for Monday](https://www.rotoballer.com/player-news/jalen-brunson-listed-as-questionable-for-monday/2021048)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brayden Point1 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Brayden Point6 h ago   
 Racks Up Four Points Sunday](https://www.rotoballer.com/player-news/brayden-point-racks-up-four-points-sunday/2021042)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jackson LaCombe1 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jackson LaCombe6 h ago   
 Delivers Two Assists Against Maple Leafs](https://www.rotoballer.com/player-news/jackson-lacombe-delivers-two-assists-against-maple-leafs/2021036)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Draymond Green1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Draymond Green6 h ago   
 Iffy for Monday](https://www.rotoballer.com/player-news/draymond-green-iffy-for-monday/2021026)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) LaMelo Ball6 h ago   
 Questionable for Monday](https://www.rotoballer.com/player-news/lamelo-ball-questionable-for-monday/2021012)
-[![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Kansas_City_Chiefs_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Patrick Mahomes1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Kansas_City_Chiefs_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Patrick Mahomes6 h ago   
 Says he'll be Ready to Go in Week 15](https://www.rotoballer.com/player-news/patrick-mahomes-appears-to-have-avoided-a-serious-injury/2020969)
-[![](https://upload.wikimedia.org/wikipedia/en/2/24/Atlanta_Hawks_logo.svg) Jalen Johnson1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/24/Atlanta_Hawks_logo.svg) Jalen Johnson6 h ago   
 Ruled Out for Monday](https://www.rotoballer.com/player-news/jalen-johnson-ruled-out-for-monday/2021003)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Leo Carlsson1 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Leo Carlsson6 h ago   
 Amasses Three Points in Sunday's Win](https://www.rotoballer.com/player-news/leo-carlsson-amasses-three-points-in-sundays-win/2021000)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jaren Jackson Jr.1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Jaren Jackson Jr.6 h ago   
 Upgraded to Questionable for Monday](https://www.rotoballer.com/player-news/jaren-jackson-jr-upgraded-to-questionable-for-monday/2020993)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Matthew Golden9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Matthew Golden14 h ago   
 Posts First Multi-Touchdown Outing](https://www.rotoballer.com/player-news/matthew-golden-posts-first-multi-touchdown-outing/2020858)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Tucker Kraft9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Tucker Kraft14 h ago   
 Avoids Serious Injury but May Not Play Again in 2026](https://www.rotoballer.com/player-news/tucker-krafts-knee-injury-could-be-season-ending/2020840)
-[![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Buffalo_Bills_logo_1974-present.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) James Cook III9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Buffalo_Bills_logo_1974-present.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) James Cook III14 h ago   
 Continues Historic Run](https://www.rotoballer.com/player-news/james-cook-continues-historic-run/2020835)
-[![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Buffalo_Bills_logo_1974-present.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Allen10 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Buffalo_Bills_logo_1974-present.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Josh Allen15 h ago   
 Dices Up Green Bay's Defense in Comeback Win](https://www.rotoballer.com/player-news/josh-allen-dices-up-green-bay-defense-in-comeback-win/2020829)
-[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Matthew Stafford11 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Zach Charbonnet16 h ago   
+Handles High-Volume Role Again in Blowout Win](https://www.rotoballer.com/player-news/zach-charbonnet-handles-high-volume-role-again-in-blowout-win/2020821)
+[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Matthew Stafford16 h ago   
 Not Discussing Injury Details After Rams' Loss to 49ers](https://www.rotoballer.com/player-news/matthew-stafford-not-discussing-injury-details-after-rams-loss-to-49ers/2020792)
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Baker Mayfield12 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Washington Commanders16 h ago   
+Dan Quinn's Future in Washington is Up in the Air](https://www.rotoballer.com/player-news/dan-quinns-future-in-washington-is-up-in-the-air/2020811)
+[![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Baker Mayfield17 h ago   
 Plays Hero in Comeback Win Over Ravens](https://www.rotoballer.com/player-news/baker-mayfield-plays-hero-in-comeback-win-over-ravens/2020805)
-[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Bo Nix12 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Bo Nix17 h ago   
 Throws for Over 300 Yards in Comeback Victory](https://www.rotoballer.com/player-news/bo-nix-throws-for-over-300-yards-in-comeback-victory/2020796)
-[![](https://upload.wikimedia.org/wikipedia/commons/a/a6/Los_Angeles_Chargers_logo.svg) Justin Herbert12 h ago   
-Bounces Back in Big Way in Win Over Raiders](https://www.rotoballer.com/player-news/justin-herbert-bounces-back-in-big-way-in-win-over-raiders/2020767)
-[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Amon-Ra St. Brown12 h ago   
-is Extremely Active in Victory](https://www.rotoballer.com/player-news/amon-ra-st-brown-is-extremely-active-in-victory/2020758)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/New_Orleans_Saints_logo.svg) Spencer Rattler13 h ago   
-Puts Up Huge Week 14 Performance](https://www.rotoballer.com/player-news/spencer-rattler-puts-up-huge-week-14-performance/2020727)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Jaylen Brown13 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Jaylen Brown18 h ago   
 Remains Out Monday](https://www.rotoballer.com/player-news/jaylen-brown-remains-out-monday/2020725)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/0c/Washington_Commanders_logo.svg) Jacory Croskey-Merritt13 h ago   
-Posts Career-High Rushing Yardage Vs. Texans](https://www.rotoballer.com/player-news/jacory-croskey-merritt-posts-career-high-rushing-yardage-vs-texans/2020722)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Chase Brown13 h ago   
-Breaks Out in Week 14 Win](https://www.rotoballer.com/player-news/chase-brown-breaks-out-in-week-14-win/2020719)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Luka Dončić13 h ago   
-Luka Doncic Ruled Out Again Monday](https://www.rotoballer.com/player-news/luka-doncic-ruled-out-again-monday/2020717)
-[![](https://upload.wikimedia.org/wikipedia/en/1/16/Baltimore_Ravens_logo.svg) Zay Flowers13 h ago   
-Shows Off Big-Play Ability in Week 14](https://www.rotoballer.com/player-news/zay-flowers-shows-off-big-play-ability-in-week-14/2020707)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving13 h ago   
-Doubtful for Monday](https://www.rotoballer.com/player-news/kyrie-irving-doubtful-for-monday/2020703)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Zach LaVine13 h ago   
-Returns to the Starting Lineup Sunday](https://www.rotoballer.com/player-news/zach-lavine-returns-to-the-starting-lineup-sunday/2020684)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Bennedict Mathurin14 h ago   
-Out Against Kings](https://www.rotoballer.com/player-news/bennedict-mathurin-out-against-kings/2020671)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Karlo Matković14 h ago   
-Karlo Matkovic Downgraded to Out Sunday](https://www.rotoballer.com/player-news/karlo-matkovic-downgraded-to-out-sunday/2020667)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Jaxon Smith-Njigba14 h ago   
-has Unbelievable Performance in Week 14](https://www.rotoballer.com/player-news/jaxon-smith-njigba-posts-unbelievable-performance-in-week-14/2020648)
-[![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers14 h ago   
-Received Seven Stitches on Finger](https://www.rotoballer.com/player-news/malik-nabers-has-seven-stitches-on-his-right-ring-finger-after-being-stepped-on-at/2020636)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Brock Purdy15 h ago   
-Remains a Strong QB1 After 49ers Clinch NFC West](https://www.rotoballer.com/player-news/brock-purdy-remains-a-strong-qb1-after-49ers-clinch-nfc-west/2020625)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving15 h ago   
-Day-to-Day with Fractured Left Thumb](https://www.rotoballer.com/player-news/kyrie-irving-day-to-day-with-fractured-left-thumb-plans-to-play-with-splint/2019866)
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/San_Antonio_Spurs.svg) De'Aaron Fox15 h ago   
-De'Aaron Fox Out for Several Weeks](https://www.rotoballer.com/player-news/deaaron-fox-out-for-several-weeks/2020605)
-[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Franz Wagner15 h ago   
-to be Re-Evaluated in 7-10 Days](https://www.rotoballer.com/player-news/franz-wagner-left-ankle-sprain-to-be-re-evaluated-in-7-10-days/2020484)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c7/SacramentoKings.svg) Keegan Murray16 h ago   
-Won't Play Against the Pelicans](https://www.rotoballer.com/player-news/keegan-murray-wont-play-against-the-pelicans/2020597)
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/San_Antonio_Spurs.svg) Tobias Harris16 h ago   
-Available for Season Debut Against Clippers](https://www.rotoballer.com/player-news/tobias-harris-available-vs-clippers-makes-season-debut/2020568)
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/San_Antonio_Spurs.svg) Dylan Harper16 h ago   
-Ruled Out Against Clippers](https://www.rotoballer.com/player-news/dylan-harper-ruled-out-vs-clippers/2020565)
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/San_Antonio_Spurs.svg) Victor Wembanyama16 h ago   
-Cleared to Play Sunday](https://www.rotoballer.com/player-news/victor-wembanyama-will-be-available-vs-clippers/2020562)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kyle Capobianco16 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kyle Capobianco21 h ago   
 Activated From Long-Term Injured Reserve](https://www.rotoballer.com/player-news/kyle-capobianco-activated-from-long-term-injured-reserve/2020558)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ryan Pulock17 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Ryan Pulock22 h ago   
 Misses Road Trip](https://www.rotoballer.com/player-news/ryan-pulock-misses-road-trip/2020554)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Cam York17 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Cam York22 h ago   
 Iffy for Monday](https://www.rotoballer.com/player-news/cam-york-iffy-for-monday/2020550)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Travis Konecny17 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Travis Konecny22 h ago   
 a Game-Time Call Monday Due to Illness](https://www.rotoballer.com/player-news/travis-konecny-a-game-time-call-monday-due-to-illness/2020544)
-[![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Kansas_City_Chiefs_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Patrick Mahomes17 h ago   
-Expects to Be Available in Week 15](https://www.rotoballer.com/player-news/patrick-mahomes-hamstring-expects-to-be-ready-next-week/2020525)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kevin Korchinski17 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Kevin Korchinski22 h ago   
 Blackhawks Activate Kevin Korchinski From Injured Reserve](https://www.rotoballer.com/player-news/blackhawks-activate-kevin-korchinski-from-injured-reserve/2020536)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Oliver Ekman-Larsson17 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Oliver Ekman-Larsson22 h ago   
 Moved to Injured Reserve](https://www.rotoballer.com/player-news/oliver-ekman-larsson-moved-to-injured-reserve/2020534)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Drake London17 h ago   
-has Another Huge Game in Week 14 Loss](https://www.rotoballer.com/player-news/drake-london-posts-another-huge-game-in-week-14-loss/2020529)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Bennedict Mathurin21 h ago   
-Questionable Vs. Kings On Sunday](https://www.rotoballer.com/player-news/bennedict-mathurin-questionable-vs-kings-on-sunday/2020405)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jonas Brodin1 d ago   
 Expected to Return Tuesday](https://www.rotoballer.com/player-news/jonas-brodin-expected-to-return-tuesday/2020236)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Nikita Kucherov1 d ago   
@@ -654,11 +655,11 @@ on Track to Return Saturday](https://www.rotoballer.com/player-news/josh-norris-
 Sits Out Saturday's Game](https://www.rotoballer.com/player-news/robert-thomas-sits-out-saturdays-game/2020006)
 [![](https://upload.wikimedia.org/wikipedia/en/5/58/San_Francisco_Giants_Logo.svg) Kenley Jansen3 d ago   
 Undergoes Hernia Surgery](https://www.rotoballer.com/player-news/kenley-jansen-undergoes-hernia-surgery/2018164)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/mlb/mlb.png) MLB3 d ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/mlb/mlb.png) MLB4 d ago   
 MLBPA Rejects Proposal for 154 Games, Expanded Playoffs, Salary Cap](https://www.rotoballer.com/player-news/mlbpa-rejected-proposal-that-included-changing-season-length-to-154-games-expanded/2017710)
 [Power your platform with our news](https://www.rotoballer.com/free-fantasy-sports-news-widgets-and-apis/335167)
 [View all NFL News](https://www.rotoballer.com/player-news?sport=nfl)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-RotoBaller-small.png)](https://www.rotoballer.com/x)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
 ####  [RANKINGS](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) HALF-PPR STD PPR
 QB
 RB
@@ -759,9 +760,9 @@ RP
 28
 [View All Players](https://www.rotoballer.com/fantasy-baseball-rankings/440514)
 #### [MORE RECENT ARTICLES](https://www.rotoballer.com/category/nfl/fantasy-football-advice-analysis)
-[ Wide Receiver Waiver Wire Pickups (Week 15) ](https://www.rotoballer.com/wr-waiver-wire-pickups-fantasy-football-week-15-2026/2020709)
-[ Quarterback Waiver Wire Pickups (Week 15) ](https://www.rotoballer.com/quarterback-qb-waiver-wire-pickups-week-15-fantasy-football-2026/2020641)
-[ Week 15 Waiver Wire Pickups and Stashes  ](https://www.rotoballer.com/week-15-fantasy-football-waiver-wire-pickups-stashes-all-positions-2026/2020819)
+[ Players To Cut Before Week 15? ](https://www.rotoballer.com/cut-list-rankings-fantasy-football-drops-before-week-15-2026/2020734)
+[ Waiver Wire Express - Week 15 Lightning Round ](https://www.rotoballer.com/waiver-wire-express-week-15-fantasy-football-pickups-adds-2026/2020548)
+[ Waiver Wire Rankings: All Positions ](https://www.rotoballer.com/waiver-wire-rankings-fantasy-football-week-15-2026/2020893)
 [ Biggest Week 14 Fantasy Football Busts ](https://www.rotoballer.com/biggest-busts-fantasy-football-week-14-disappointments-2026/2020650)
 ##### friends of rotoballer
 [![](https://cdn.rotoballer.com/2021/06/siriusxm-fantasy-sports-radio1.png)](https://www.siriusxm.com/fantasysportsradio/weeklyschedule) ![](https://cdn.rotoballer.com/2021/06/sportsdata.io-logo.png)![](https://www.rotoballer.com/wp-content/uploads/2026/03/Novig-black-logo.png) ![](https://cdn.rotoballer.com/2021/06/dfs-army-logo.png)![](https://cdn.rotoballer.com/2017/05/real-time-fantasy-sports-1.png)![](https://cdn.rotoballer.com/2021/06/fleaflicker-logo.png) [![](https://cdn.rotoballer.com/2021/04/prize-picks-logo.png)](https://www.rotoballer.com/prize) ![](https://www.rotoballer.com/wp-content/uploads/2023/09/ffpc-logo-small.png)![](https://www.rotoballer.com/wp-content/uploads/2026/09/Fantasy-Genius-logo.png)![](https://cdn.rotoballer.com/2024/08/sharp-app-logo.png)![](https://cdn.rotoballer.com/2023/05/LineStar-DFS-App-Logo.png) ![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-logo.png)
@@ -779,9 +780,10 @@ RP
 
 [ ![](https://www.rotoballer.com/wp-content/uploads/2024/11/twitter-logo-X-black-icon.png) ](https://twitter.com/rotoballer) [ ![](https://www.rotoballer.com/wp-content/uploads/2020/01/reddit-round-icon.png) ](https://www.reddit.com/user/RotoBaller) [ ![](https://www.rotoballer.com/wp-content/uploads/2020/01/facebook-round-icon.png) ](https://www.facebook.com/rotoballin)
 We Are Your Secret Weapon | Copyright © 2011 - 2026 | Win Big with RotoBaller
-![](https://lantern.roeye.com/track.php?fingerprint=330773f7-2a09-44cc-ae38-d47e48159776&referrer=&landingpage=https%3A%2F%2Fwww.rotoballer.com%2Ftodays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-14-26%2F2020942&useragent=Mozilla%2F5.0%20\(X11%3B%20Linux%20x86_64\)%20AppleWebKit%2F537.36%20Chrome%2F116.0.0.0%20Safari%2F537.36&site=128693)
+![](https://lantern.roeye.com/track.php?fingerprint=330773f7-2a09-44cc-ae38-d47e48159776&referrer=&landingpage=https%3A%2F%2Fwww.rotoballer.com%2Ftodays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-14-26%2F2020942&useragent=Mozilla%2F5.0%20\(X11%3B%20Linux%20x86_64\)%20AppleWebKit%2F537.36%20Chrome%2F116.0.0.0%20Safari%2F537.36&site=128693)![](https://pixel.rubiconproject.com/token?pid=49096&us_privacy=1YNY)
 Information from your device can be used to personalize your ad experience.   
   
 [Do not sell or share my personal information.](https://www.rotoballer.com/)
 A Raptive Partner Site
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&halo_id=060ixdaju6a65979c9b9c9e979d979f9e66uokewi0e0y626i6g6i6m626k626o6m)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a65979c9b9c9e979d979f9e66uokewi0e0y626i6g6i6m626k626o6m&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)
 
