@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-14 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-14 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,43 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[Jalen Johnson](https://www.rotowire.com/basketball/player/jalen-johnson-5329)[Expected to miss at least 10 days](https://www.rotowire.com/basketball/headlines/jalen-johnson-injury-expected-to-miss-at-least-10-days-543610)
+**F** Atlanta Hawks
+Ankle
+December 14, 2026
+Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, [Kevin Chouinard of the Hawks' official site](https://x.com/KLChouinard/status/2132615705358938327) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)[Available to suit up Monday](https://www.rotowire.com/basketball/headlines/dominick-barlow-news-available-to-suit-up-monday-543609)
+**C** Philadelphia 76ers
+December 14, 2026
+Barlow (knee) is listed as [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf) for Monday's game versus Orlando.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)[Good to go Monday](https://www.rotowire.com/basketball/headlines/kyshawn-george-news-good-to-go-monday-543608)
+**G** Washington Wizards
+December 14, 2026
+George (wrist) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf) for Monday's game against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Moussa Cisse](https://www.rotowire.com/basketball/player/moussa-cisse-6688)[Available to play Monday](https://www.rotowire.com/basketball/headlines/moussa-cisse-news-available-to-play-monday-543607)
+**C** Dallas Mavericks
+December 14, 2026
+Cisse (shoulder) is listed as [available](https://x.com/MavsPR/status/2132611592953217106?a=FDD877WD3qaY_j4aDg4&s=20) for Monday's game versus Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)[Ruled out Monday](https://www.rotowire.com/basketball/headlines/kyrie-irving-injury-ruled-out-monday-543606)
+**G** Dallas Mavericks
+Thumb
+December 14, 2026
+Irving (thumb) has been [ruled out](https://x.com/MavsPR/status/2132611592953217106?a=v6nvKgMrJ5qKzkAn23w&s=20) for Monday's game against Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
 [Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Ruled out against Nets](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-ruled-out-against-nets-543605)
 **C** Detroit Pistons
@@ -164,43 +201,6 @@ Kuzma (adductor) has been [ruled out](https://ak-static.cms.nba.com/referee/inju
 Knee
 December 14, 2026
 VanVleet (knee) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf) for Monday's game against the Knicks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Jaime Jaquez](https://www.rotowire.com/basketball/player/jaime-jaquez-5960)[Out Monday](https://www.rotowire.com/basketball/headlines/jaime-jaquez-injury-out-monday-543583)
-**F** Milwaukee Bucks
-Ankle
-December 14, 2026
-Jaquez (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf) for Monday's game against the Mavericks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)[Iffy to face New York Monday](https://www.rotowire.com/basketball/headlines/alperen-sengun-injury-iffy-to-face-new-york-monday-543582)
-**C** Houston Rockets
-Illness
-December 14, 2026
-Sengun (illness) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf) for Monday's game against New York.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Bam Adebayo](https://www.rotowire.com/basketball/player/bam-adebayo-4153)[Secures fourth December double-double](https://www.rotowire.com/basketball/headlines/bam-adebayo-news-secures-fourth-december-double-double-543579)
-**C** Miami Heat
-December 14, 2026
-Adebayo racked up 11 points (3-9 FG, 0-3 3Pt, 5-6 FT), 14 rebounds, two assists and one block in 31 minutes during Saturday's 104-98 victory over New York.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Jaden McDaniels](https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221)[Offensive struggles persist](https://www.rotowire.com/basketball/headlines/jaden-mcdaniels-news-offensive-struggles-persist-543578)
-**F** Minnesota Timberwolves
-December 14, 2026
-McDaniels totaled 11 points (5-9 FG, 1-3 3Pt), four rebounds and four assists in 30 minutes during Saturday's 131-119 win over Phoenix.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Corey Kispert](https://www.rotowire.com/basketball/player/corey-kispert-5387)[Grabs eight boards again Saturday](https://www.rotowire.com/basketball/headlines/corey-kispert-news-grabs-eight-boards-again-saturday-543576)
-**F** Atlanta Hawks
-December 14, 2026
-Kispert notched 10 points (3-9 FG, 2-6 3Pt, 2-3 FT), eight rebounds and one assist over 20 minutes during Saturday's 121-114 win over the Trail Blazers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

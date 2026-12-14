@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-14 18:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-14 18:34 ET -->
 
 
 ---
@@ -3477,16 +3477,18 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)2
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
- Loading notifications... 
+[![Image 23: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)3 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
 
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+[![Image 25: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)12 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+
+![Image 27](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3494,19 +3496,19 @@ Your command centre for offers
 
  Our NBA first basket pick for Raptors vs. Hornets on 12/14 is Scottie Barnes. See the opening tip strategy, his first basket stats and the latest odds. 
 
-![Image 24: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-760x400.jpg)
+![Image 28: Scottie Barnes](https://www.lineups.com/wp-content/uploads/2026/12/Scottie-Barnes-760x400.jpg)
 
-![Image 25: Patrick Monnin Avatar](https://www.lineups.com/wp-content/uploads/2026/10/Patrick-Monnin-Lineups-Author-500x500-1-120x120.webp)
+![Image 29: Patrick Monnin Avatar](https://www.lineups.com/wp-content/uploads/2026/10/Patrick-Monnin-Lineups-Author-500x500-1-120x120.webp)
 
 [Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)
 
 2 mins read Published: Dec. 14, 2026 Updated: Dec. 14, 2026
 
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 30: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/&title=NBA%20First%20Basket%20Picks%20Today%20(12/14/26):%20Scottie%20Barnes%20+500)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20First%20Basket%20Picks%20Today%20(12/14/26):%20Scottie%20Barnes%20+500&body=https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/)
+[![Image 31: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/)[![Image 32: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/)[![Image 33: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/)[![Image 34: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/&title=NBA%20First%20Basket%20Picks%20Today%20(12/14/26):%20Scottie%20Barnes%20+500)[![Image 35: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20First%20Basket%20Picks%20Today%20(12/14/26):%20Scottie%20Barnes%20+500&body=https://www.lineups.com/articles/nba-first-basket-picks-today-12-14-26-scottie-barnes-500/)
 
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/pmonnin21)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:patrick.monnin@catenamedia.com)
+[![Image 36: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/pmonnin21)[![Image 37: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:patrick.monnin@catenamedia.com)
 
 We’re currently up **10.75 units** on the season after **30 picks**. Now that we have a little more data on individual teams and players, we should be able to start honing in on individual trends. At least that’s what we’ll call it. I know everyone hates to admit it, but so much of this prop is a crapshoot either way. You should be trying to have some fun with it.
 
@@ -3584,27 +3586,27 @@ For more on how the market works, plus jump ball and opening-play strategy, see 
 
 ## Latest Betting News
 
-[![Image 34: Devin Bush](https://www.lineups.com/wp-content/uploads/2026/12/Devin-Bush-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-devin-bush-carted-off-for-bears-tucker-kraft-out-for-packers/)
+[![Image 38: Devin Bush](https://www.lineups.com/wp-content/uploads/2026/12/Devin-Bush-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-devin-bush-carted-off-for-bears-tucker-kraft-out-for-packers/)
 
 [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-devin-bush-carted-off-for-bears-tucker-kraft-out-for-packers/)
 #### [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-devin-bush-carted-off-for-bears-tucker-kraft-out-for-packers/)[NFL Monday Medical Report Recap: Devin Bush Carted Off For Bears, Tucker Kraft Out For Packers](https://www.lineups.com/articles/nfl-monday-medical-report-recap-devin-bush-carted-off-for-bears-tucker-kraft-out-for-packers/)
 
-[![Image 35: Connor McDavid](https://www.lineups.com/wp-content/uploads/2026/12/Connor-McDavid-1-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-shane-pinto-ivar-stenberg-best-bets/)
+[![Image 39: Connor McDavid](https://www.lineups.com/wp-content/uploads/2026/12/Connor-McDavid-1-150x150.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-shane-pinto-ivar-stenberg-best-bets/)
 
 [](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-shane-pinto-ivar-stenberg-best-bets/)
 #### [](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-shane-pinto-ivar-stenberg-best-bets/)[NHL Goal Picks Today: Connor McDavid, Shane Pinto & Ivar Stenberg Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-shane-pinto-ivar-stenberg-best-bets/)
 
-[![Image 36: Josh Giddey](https://www.lineups.com/wp-content/uploads/2026/12/Josh-Giddey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-josh-giddey-davion-mitchell-and-onyeka-okongwu-best-bets/)
+[![Image 40: Josh Giddey](https://www.lineups.com/wp-content/uploads/2026/12/Josh-Giddey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-josh-giddey-davion-mitchell-and-onyeka-okongwu-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-josh-giddey-davion-mitchell-and-onyeka-okongwu-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-josh-giddey-davion-mitchell-and-onyeka-okongwu-best-bets/)[NBA Player Props Today: Josh Giddey, Davion Mitchell and Onyeka Okongwu Best Bets](https://www.lineups.com/articles/nba-player-props-today-josh-giddey-davion-mitchell-and-onyeka-okongwu-best-bets/)
 
-[![Image 37: Warren, Jaylen](https://www.lineups.com/wp-content/uploads/2026/12/Warren-Jaylen-150x150.jpg)](https://www.lineups.com/articles/steelers-jaguars-picks-predictions-odds-nfl-week-14/)
+[![Image 41: Warren, Jaylen](https://www.lineups.com/wp-content/uploads/2026/12/Warren-Jaylen-150x150.jpg)](https://www.lineups.com/articles/steelers-jaguars-picks-predictions-odds-nfl-week-14/)
 
 [](https://www.lineups.com/articles/steelers-jaguars-picks-predictions-odds-nfl-week-14/)
 #### [](https://www.lineups.com/articles/steelers-jaguars-picks-predictions-odds-nfl-week-14/)[Steelers-Jaguars Picks, Predictions & Odds: NFL Week 14](https://www.lineups.com/articles/steelers-jaguars-picks-predictions-odds-nfl-week-14/)
 
-[![Image 38: Pat Freiermuth](https://www.lineups.com/wp-content/uploads/2026/12/Pat-Freiermuth-150x150.jpg)](https://www.lineups.com/articles/steelers-jaguars-touchdown-picks-pat-freiermuth-brenton-strange-anytime-td-bets-nfl-week-14/)
+[![Image 42: Pat Freiermuth](https://www.lineups.com/wp-content/uploads/2026/12/Pat-Freiermuth-150x150.jpg)](https://www.lineups.com/articles/steelers-jaguars-touchdown-picks-pat-freiermuth-brenton-strange-anytime-td-bets-nfl-week-14/)
 
 [](https://www.lineups.com/articles/steelers-jaguars-touchdown-picks-pat-freiermuth-brenton-strange-anytime-td-bets-nfl-week-14/)
 #### [](https://www.lineups.com/articles/steelers-jaguars-touchdown-picks-pat-freiermuth-brenton-strange-anytime-td-bets-nfl-week-14/)[Steelers-Jaguars Touchdown Picks: Pat Freiermuth & Brenton Strange Anytime TD Bets, NFL Week 14](https://www.lineups.com/articles/steelers-jaguars-touchdown-picks-pat-freiermuth-brenton-strange-anytime-td-bets-nfl-week-14/)
@@ -3615,7 +3617,7 @@ About the Author
 
 [Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)
 
-[![Image 39: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/pmonnin21)[![Image 40: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:patrick.monnin@catenamedia.com)
+[![Image 43: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/pmonnin21)[![Image 44: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:patrick.monnin@catenamedia.com)
 
 With over a half-decade of editorial experience, Patrick has built his career covering the online gambling industry. From sports betting and iGaming to the rise of sweepstakes casinos and prediction markets, his industry analysis has been featured on outlets such as Legal Sports Report, Bonus.com, Gaming Today, Lineups, and more. He currently serves as an editor at Lineups, where he focuses on tracking the industry's continued expansion into new markets and emerging verticals.
 
@@ -3627,7 +3629,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
  Related Stories 
 
-[![Image 41: Devin Bush](https://www.lineups.com/wp-content/uploads/2026/12/Devin-Bush-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-devin-bush-carted-off-for-bears-tucker-kraft-out-for-packers/)
+[![Image 45: Devin Bush](https://www.lineups.com/wp-content/uploads/2026/12/Devin-Bush-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-devin-bush-carted-off-for-bears-tucker-kraft-out-for-packers/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3637,7 +3639,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 14, 2026
 
-[![Image 42: Connor McDavid](https://www.lineups.com/wp-content/uploads/2026/12/Connor-McDavid-1-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-shane-pinto-ivar-stenberg-best-bets/)
+[![Image 46: Connor McDavid](https://www.lineups.com/wp-content/uploads/2026/12/Connor-McDavid-1-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-connor-mcdavid-shane-pinto-ivar-stenberg-best-bets/)
 
 [NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3647,7 +3649,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 14, 2026
 
-[![Image 43: Josh Giddey](https://www.lineups.com/wp-content/uploads/2026/12/Josh-Giddey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-josh-giddey-davion-mitchell-and-onyeka-okongwu-best-bets/)
+[![Image 47: Josh Giddey](https://www.lineups.com/wp-content/uploads/2026/12/Josh-Giddey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-josh-giddey-davion-mitchell-and-onyeka-okongwu-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3657,7 +3659,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 14, 2026
 
-[![Image 44: Warren, Jaylen](https://www.lineups.com/wp-content/uploads/2026/12/Warren-Jaylen-390x230.jpg)](https://www.lineups.com/articles/steelers-jaguars-picks-predictions-odds-nfl-week-14/)
+[![Image 48: Warren, Jaylen](https://www.lineups.com/wp-content/uploads/2026/12/Warren-Jaylen-390x230.jpg)](https://www.lineups.com/articles/steelers-jaguars-picks-predictions-odds-nfl-week-14/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3667,7 +3669,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 13, 2026
 
-[![Image 45: Pat Freiermuth](https://www.lineups.com/wp-content/uploads/2026/12/Pat-Freiermuth-390x230.jpg)](https://www.lineups.com/articles/steelers-jaguars-touchdown-picks-pat-freiermuth-brenton-strange-anytime-td-bets-nfl-week-14/)
+[![Image 49: Pat Freiermuth](https://www.lineups.com/wp-content/uploads/2026/12/Pat-Freiermuth-390x230.jpg)](https://www.lineups.com/articles/steelers-jaguars-touchdown-picks-pat-freiermuth-brenton-strange-anytime-td-bets-nfl-week-14/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3677,7 +3679,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)December 13, 2026
 
-[![Image 46: trevor Lawrence](https://www.lineups.com/wp-content/uploads/2026/12/trevor-Lawrence-390x230.jpg)](https://www.lineups.com/articles/steelers-jaguars-dfs-picks-best-value-plays-nfl-week-14/)
+[![Image 50: trevor Lawrence](https://www.lineups.com/wp-content/uploads/2026/12/trevor-Lawrence-390x230.jpg)](https://www.lineups.com/articles/steelers-jaguars-dfs-picks-best-value-plays-nfl-week-14/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 

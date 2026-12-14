@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14 | fetched: 2026-12-14 18:05 ET -->
+<!-- source: https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14 | fetched: 2026-12-14 18:34 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions) 
@@ -41,7 +41,7 @@ Odds/lines subject to change
 Goga Bitadze - Points
 Goga Bitadze Under
 U 7.5
--108
+-106
 Dec 15 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-orlando-magic-36432465)
 Odds/lines subject to change
 [Goga Bitadze](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster) is averaging 4.8 points per game this season for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/odds). He’s at 5.8 points per game across his last five appearances. He has failed to reach nine points in each of his last 10 games. The matchup with the [Philadelphia 76ers](https://sportsbook.fanduel.com/teams/nba/philadelphia-76ers/odds) also carries a modest 210.5-point game total, and additional playing time does not necessarily translate into more scoring opportunities for Bitadze, who is mostly a screener, rebounder and defender on this Magic squad.
@@ -50,7 +50,7 @@ Warriors at Grizzlies — 8:00 p.m. ET
 Cam Spencer - Assists
 Cam Spencer Under
 U 7.5
-+110
++104
 Dec 15 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-memphis-grizzlies-36432467)
 Odds/lines subject to change
 [Cam Spencer](https://sportsbook.fanduel.com/teams/nba/roster/cam-spencer-3360) is averaging 5.7 assists per game but has been shouldered with a heavy offensive burden lately due to the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/odds) being short-handed. Still, he’s gotten to eight assists only once across his past five outings. Even factoring in Spencer’s recent bump in usage, this line looks a tough high. Against the [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/roster) today, Spencer to go under 7.5 assists is my favorite player prop of the night.
@@ -102,7 +102,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions and Picks for Tonight: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-predictions-picks-tonight-monday-dec-14)
-16m
+1h
 Get today's best NBA picks and predictions for Monday, December 14, including spread bets, totals and expert analysis.
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
@@ -117,7 +117,7 @@ NBA player props to target today. What are the top NBA prop bets for Monday?
 [](https://www.fanduel.com/research/nba-props-today-4-best-nba-player-prop-bets-for-monday-dec-14)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bets for Monday, Dec. 14](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
-8h
+9h
 Get today's best NBA picks and predictions for Monday, December 14, including spread bets, totals and expert analysis.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-14)
 

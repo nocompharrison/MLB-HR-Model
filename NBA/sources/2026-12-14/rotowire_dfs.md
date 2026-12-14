@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-dec-14-151656 | fetched: 2026-12-14 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-dec-14-151656 | fetched: 2026-12-14 18:34 ET -->
 
 # Best NBA Bets Today: Player Props and Picks for Monday, Dec. 14
 Get the best NBA bets today, with expert player prop picks on points + assists and points, plus odds from top sportsbooks and betting apps for Monday's Dec. 14 NBA slate.
@@ -28,17 +28,17 @@ Immanuel Quickley Over 17.5 Points-111
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
 [Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $4.50](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:01 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:30 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [John Collins](https://www.rotowire.com/basketball/player/john-collins-4159) over 13.5 points (-125) vs. Brooklyn Nets
 _FanDuel, 4:53 PM ET_
 **Alex Barutha:** It's not often I trust Collins, but [Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124) is out and [Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703) isn't ready for a return. Over the past three games, Collins is averaging 17.0 points on some hot shooting, but that has a good chance to continue against a defense as bad as Brooklyn's. The Nets allow the third-most points per game on spot-up attempts and the 12th-most points in transition -- Collins' two most frequent playtypes.
 ![FanDuel](https://objects.kaxmedia.com/auto/o/148014/a68085dd6d.png)
 NBA Player Prop | BKN @ DET
-John Collins Over 13.5 Points-125
+John Collins Over 13.5 Points-128
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
-[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $4](https://bet.rotowire.com/fanduel/offer/12454)
+[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $3.91](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:01 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:30 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHOR
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)
@@ -50,6 +50,21 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
+  * ![Atlanta Hawks](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[Jalen Johnson](https://www.rotowire.com/basketball/player/jalen-johnson-5329)
+Expected to miss at least 10 days
+NBA
+Atlanta Hawks
+  * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)
+Good to go Monday
+NBA
+Washington Wizards
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Mike Evans](https://www.rotowire.com/football/player/mike-evans-9253)
+Logs 'DNP' on practice estimate
+NFL
+San Francisco 49ers
   * ![Los Angeles Rams](https://assets.rotowire.com/images/teamlogo/football/LAR.svg?v=12)
 [Puka Nacua](https://www.rotowire.com/football/player/puka-nacua-16790)
 Reinstated from suspension
@@ -60,21 +75,6 @@ Los Angeles Rams
 Ruled out against Nets
 NBA
 Detroit Pistons
-  * ![Los Angeles Rams](https://assets.rotowire.com/images/teamlogo/football/LAR.svg?v=12)
-[Davante Adams](https://www.rotowire.com/football/player/davante-adams-9455)
-TBD on when practice window will open
-NFL
-Los Angeles Rams
-  * ![Houston Rockets](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)
-Iffy to face New York Monday
-NBA
-Houston Rockets
-  * ![Minnesota Timberwolves](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Jaden McDaniels](https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221)
-Offensive struggles persist
-NBA
-Minnesota Timberwolves
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
@@ -106,6 +106,16 @@ Colorado Rockies
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
+  * ![Atlanta Hawks](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[Jalen Johnson](https://www.rotowire.com/basketball/player/jalen-johnson-5329)
+Expected to miss at least 10 days
+NBA
+Atlanta Hawks
+  * ![Washington Wizards](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)
+Good to go Monday
+NBA
+Washington Wizards
   * ![Detroit Pistons](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
 [Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)
 Ruled out against Nets
@@ -121,19 +131,14 @@ Houston Rockets
 Offensive struggles persist
 NBA
 Minnesota Timberwolves
-  * ![Denver Nuggets](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Nikola Jokic](https://www.rotowire.com/basketball/player/nikola-jokic-3612)
-Dishes out 10 assists in Utah
-NBA
-Denver Nuggets
-  * ![Atlanta Hawks](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Nickeil Alexander-Walker](https://www.rotowire.com/basketball/player/nickeil-alexander-walker-4765)
-Paces Atlanta with 24 points
-NBA
-Atlanta Hawks
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Mike Evans](https://www.rotowire.com/football/player/mike-evans-9253)
+Logs 'DNP' on practice estimate
+NFL
+San Francisco 49ers
   * ![Los Angeles Rams](https://assets.rotowire.com/images/teamlogo/football/LAR.svg?v=12)
 [Puka Nacua](https://www.rotowire.com/football/player/puka-nacua-16790)
 Reinstated from suspension
@@ -149,16 +154,11 @@ Los Angeles Rams
 Plans to play next Monday
 NFL
 Kansas City Chiefs
-  * ![Green Bay Packers](https://assets.rotowire.com/images/teamlogo/football/GB.svg?v=12)
-[Tucker Kraft](https://www.rotowire.com/football/player/tucker-kraft-16649)
-Coach confirms MCL surgery likely on tap
+  * ![San Francisco 49ers](https://assets.rotowire.com/images/teamlogo/football/SF.svg?v=12)
+[Deebo Samuel](https://www.rotowire.com/football/player/deebo-samuel-13429)
+Limited on Monday practice estimate
 NFL
-Green Bay Packers
-  * ![Cleveland Browns](https://assets.rotowire.com/images/teamlogo/football/CLE.svg?v=12)
-[Quinshon Judkins](https://www.rotowire.com/football/player/quinshon-judkins-18516)
-Still in protocol heading into Week 15
-NFL
-Cleveland Browns
+San Francisco 49ers
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
