@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/betting/nba/picks/ | fetched: 2026-12-15 18:09 ET -->
+<!-- source: https://www.rotowire.com/betting/nba/picks/ | fetched: 2026-12-15 18:38 ET -->
 
 
 ---
@@ -26,11 +26,11 @@ _FanDuel, 2:48 PM ET_
 **Alex Barutha:** Avdija has already scored 28 points against the Nuggets this season in a prior game. Over his past 5 games overall, he's averaging 24.4 points and 7.4 assists. Denver is a fairly easy target, as they're allowing the 8th-most PPG and most APG this season.
 ![FanDuel](https://objects.kaxmedia.com/auto/o/148014/a68085dd6d.png)
 NBA Player Prop | DEN @ POR
-Deni Avdija Over 40.5 Pts+Reb+Ast-106
+Deni Avdija Over 40.5 Pts+Reb+Ast-108
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
-[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $4.72](https://bet.rotowire.com/fanduel/offer/12454)
+[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $4.63](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:07 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:36 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Deni Avdija**](https://www.rotowire.com/basketball/player/deni-avdija-5152)**double-double vs. Denver Nuggets (+161)**
 _DraftKings Sportsbook, Noon ET_
 **Nick Whalen:** We'll take a bit of a longshot on Avdija, who has three double-doubles in his last five games. In the other two games in that span, he fell just one rebound short. Given the opponent, and the Blazers' injury report, both assists and rebounds could be in play. 
@@ -39,11 +39,10 @@ _DraftKings Sportsbook, Noon ET_
 **Nick Whalen:** The Spurs are down [De'Aaron Fox](https://www.rotowire.com/basketball/player/deaaron-fox-4116) and [Keldon Johnson](https://www.rotowire.com/basketball/player/keldon-johnson-4782) and could also be without [Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549), who's listed as questionable. Matchup-wise, the Spurs are only 4.5-point favorites, but they're facing a vulnerable Cavs team that's just 2-8 SU in its last 10 games and ranks dead-last in defense and dead-last in NET rating in that span. Beyond that, the Cavs are allowing the second-most assists and second-most points per game in that span.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | SAS @ CLE
-Stephon Castle Over 31.5 Pts+Reb+Ast-110
+Stephon Castle Over 31.5 Pts+Reb+Ast
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.55](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
-Estimate only. Odds can change and excludes fees.
-Odds as of 6:07 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+$5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Scoot Henderson**](https://www.rotowire.com/basketball/player/scoot-henderson-5377)**over 2.5 assists vs. Denver Nuggets (-124)**
 _DraftKings Sportsbook, Noon ET_
 **Nick Whalen:** With both [Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304) and [Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029) sidelined, Henderson should take on a larger role tonight against a Nuggets team that's struggling defensively and giving up the most assisted baskets per game over the last 10. With Lillard and Holiday _off_ the floor, Henderson is putting up 5.8 assists per 36 minutes.
@@ -53,7 +52,7 @@ Scoot Henderson Over 2.5 Assists-142
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
 [Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $3.52](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:07 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:36 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)

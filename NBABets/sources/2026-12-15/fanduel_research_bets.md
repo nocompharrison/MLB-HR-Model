@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-15 18:09 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-15 18:38 ET -->
 
 
 ---
@@ -36,7 +36,7 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 _Spurs at Cavs, 8 p.m. ET_
 Moneyline
 Cleveland Cavaliers
-+188
++164
 Dec 16 1:11am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829)
 Odds/lines subject to change
 Despite their recent struggles, the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/odds) have a rest advantage against the [San Antonio Spurs](https://sportsbook.fanduel.com/teams/nba/san-antonio-spurs/odds), who needed overtime to beat the Clippers on Sunday. Cleveland has had two days off, and San Antonio will likely be without two rotation players in its backcourt and on the wing, with another guard questionable.
@@ -46,7 +46,7 @@ At +162, the Cavs are an intriguing home underdog given the scheduling and injur
 _Nuggets at Blazers, 11 p.m. ET_
 Moneyline
 Portland Trail Blazers
-+108
++110
 Dec 16 4:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Odds/lines subject to change
 Despite their recent skid, the [Portland Trail Blazers](https://sportsbook.fanduel.com/teams/nba/portland-trail-blazers/odds) have a favorable matchup against a [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds) defense that has surrendered 118.0 points per 100 possessions over its last 10 games, compared to Portland’s 109.2 defensive rating over that stretch.
@@ -143,7 +143,7 @@ _Nuggets at Blazers, 11 p.m. ET_
 Donovan Clingan - Pts + Reb
 Donovan Clingan Over
 O 24.5
--130
+-128
 Dec 16 4:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Odds/lines subject to change
 While [Donovan Clingan](https://sportsbook.fanduel.com/teams/nba/roster/donovan-clingan-3294/player-props) is averaging 22.5 combined points and rebounds this season, his recent workload and the [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds)‘ struggles on the glass give him a path to clearing this line.
@@ -245,7 +245,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### [Trail Blazers Moneyline (+106)](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Moneyline
 Portland Trail Blazers
-+108
++110
 Dec 16 4:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Odds/lines subject to change
 Despite their recent skid, the [Portland Trail Blazers](https://sportsbook.fanduel.com/teams/nba/portland-trail-blazers/odds) have a favorable matchup against a [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds) defense that has surrendered 118.0 points per 100 possessions over its last 10 games, compared to Portland’s 109.2 defensive rating over that stretch.
@@ -255,7 +255,7 @@ Portland already earned a 118-110 win in Denver on November 2, and its ability t
 Donovan Clingan - Pts + Reb
 Donovan Clingan Over
 O 24.5
--130
+-128
 Dec 16 4:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Odds/lines subject to change
 While [Donovan Clingan](https://sportsbook.fanduel.com/teams/nba/roster/donovan-clingan-3294/player-props) is averaging 22.5 combined points and rebounds this season, his recent workload and Denver’s struggles on the glass give him a path to clearing this line.
@@ -322,7 +322,7 @@ START YOUR OWN WINNING STREAK
 # Spurs vs. Cavaliers: NBA Prediction, Picks and Prop Bets (Dec. 15)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-7h
+8h
 Link
 ![Spurs vs. Cavaliers: NBA Prediction, Picks and Prop Bets \(Dec. 15\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F47530918b553f26a050d830fbfc583c489dd8278-5633x3169.jpg%3Frect%3D302%2C0%2C5030%2C2489%26w%3D964%26h%3D477&w=1920&q=100)
 **Spurs vs. Cavs Top Bets at a Glance**
@@ -340,7 +340,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### [Cavaliers Moneyline (+162)](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829)
 Moneyline
 Cleveland Cavaliers
-+188
++164
 Dec 16 1:11am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829)
 Odds/lines subject to change
 Despite their recent struggles, the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/odds) have a rest advantage against the [San Antonio Spurs](https://sportsbook.fanduel.com/teams/nba/san-antonio-spurs/odds), who needed overtime to beat the Clippers on Sunday. Cleveland has had two days off, and San Antonio will likely be without two rotation players in its backcourt and on the wing, with another guard questionable.
@@ -420,8 +420,8 @@ START YOUR OWN WINNING STREAK
 21h
 Link
 ![NBA Predictions, Odds and Betting Lines - December 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc587b46d707fa4083b7eaaaade6b41289db91b80-6413x4276.jpg%3Frect%3D0%2C552%2C6413%2C3173%26w%3D964%26h%3D477&w=1920&q=100)
-Today's NBA lineup has plenty of excitement, including a matchup between the Denver Nuggets and the Portland Trail Blazers.
-Curious about the wagering odds for today's NBA action? Look no further! We have you covered with all of the information you need.
+There is no shortage of excitement on today's NBA schedule, including the Denver Nuggets squaring off against the Portland Trail Blazers.
+Prior to today's NBA games, get a sneak peek at the betting odds right here.
 ### Cleveland Cavaliers vs. San Antonio Spurs
   * **Projected Favorite:** Spurs (60.35% win probability)
   * **Spread:** Spurs (-5.5)
@@ -436,7 +436,7 @@ Curious about the wagering odds for today's NBA action? Look no further! We have
   * **Projected Favorite:** Trail Blazers (56.49% win probability)
   * **Spread:** Nuggets (-1.5)
   * **Total:** 234.5
-  * **Moneyline:** Nuggets -126, Trail Blazers +108
+  * **Moneyline:** Nuggets -130, Trail Blazers +110
   * **Time:** 11:00 PM ET
   * **TV Channel:** NBC/Peacock, ALT, ALT+
 
@@ -485,7 +485,7 @@ START YOUR OWN WINNING STREAK
 # Cavaliers vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 15
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Cavaliers vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7dd83a85346f886bce462ee144d92453bf2f7ca2-3769x2513.jpg%3Frect%3D0%2C325%2C3769%2C1865%26w%3D964%26h%3D477&w=1920&q=100)
 ## Cavaliers vs. Spurs Game Info
