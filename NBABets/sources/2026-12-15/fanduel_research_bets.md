@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-15 16:11 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-15 18:09 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Picks and Predictions for Today: Best Bet for Every Game (Dec. 15)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-3h
+5h
 Link
 ![NBA Picks and Predictions for Today: Best Bet for Every Game \(Dec. 15\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdd862e85d1d4767fa9e730cd4e5868eb4639b199-8192x5462.jpg%3Frect%3D0%2C323%2C8192%2C4054%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -46,7 +46,7 @@ At +162, the Cavs are an intriguing home underdog given the scheduling and injur
 _Nuggets at Blazers, 11 p.m. ET_
 Moneyline
 Portland Trail Blazers
-+110
++108
 Dec 16 4:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Odds/lines subject to change
 Despite their recent skid, the [Portland Trail Blazers](https://sportsbook.fanduel.com/teams/nba/portland-trail-blazers/odds) have a favorable matchup against a [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds) defense that has surrendered 118.0 points per 100 possessions over its last 10 games, compared to Portland’s 109.2 defensive rating over that stretch.
@@ -76,22 +76,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 16](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
-1h
+3h
 Preview NBA games for Wednesday, December 16, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Dec. 15)](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
-3h
+5h
 NBA picks and best bets for today. How should you handle Tuesday's two-game NBA slate?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday, Dec. 15](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
-4h
+6h
 NBA player prop bets to target on Tuesday. Which props stand out on tonight's two-game slate?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
-4h
+6h
 Nuggets vs. Trail Blazers NBA prediction and best bets for today.
 [](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
 
@@ -111,7 +111,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: Best NBA Player Prop Bets for Tuesday, Dec. 15
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-4h
+6h
 Link
 ![NBA Props Today: Best NBA Player Prop Bets for Tuesday, Dec. 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F96bb6c9fb2e4128dca7e134bd7c5873a018a235d-3050x2033.jpg%3Frect%3D653%2C0%2C2138%2C1058%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -130,8 +130,8 @@ _Please note: lines and projections are subject to change throughout the day aft
 _Spurs at Cavs, 8 p.m. ET_
 Evan Mobley - Points
 Evan Mobley Under
-U 15.5
--120
+U 14.5
+-104
 Dec 16 1:11am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829)
 Odds/lines subject to change
 Although [Evan Mobley](https://sportsbook.fanduel.com/teams/nba/roster/evan-mobley-2965) scored 25 points against Golden State on Saturday, he is averaging 15.0 points over his last 10 appearances and has stayed below 16 points in five of those contests.
@@ -143,7 +143,7 @@ _Nuggets at Blazers, 11 p.m. ET_
 Donovan Clingan - Pts + Reb
 Donovan Clingan Over
 O 24.5
--128
+-130
 Dec 16 4:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Odds/lines subject to change
 While [Donovan Clingan](https://sportsbook.fanduel.com/teams/nba/roster/donovan-clingan-3294/player-props) is averaging 22.5 combined points and rebounds this season, his recent workload and the [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds)‘ struggles on the glass give him a path to clearing this line.
@@ -191,22 +191,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 16](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
-1h
+3h
 Preview NBA games for Wednesday, December 16, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Dec. 15)](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
-3h
+5h
 NBA picks and best bets for today. How should you handle Tuesday's two-game NBA slate?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday, Dec. 15](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
-4h
+6h
 NBA player prop bets to target on Tuesday. Which props stand out on tonight's two-game slate?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
-4h
+6h
 Nuggets vs. Trail Blazers NBA prediction and best bets for today.
 [](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
 
@@ -226,7 +226,7 @@ START YOUR OWN WINNING STREAK
 # Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-4h
+6h
 Link
 ![Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F359de4bb30e394f38bd2911bf3e7de8c1487885e-6889x4593.jpg%3Frect%3D43%2C0%2C6772%2C3351%26w%3D964%26h%3D477&w=1920&q=100)
 **Nuggets vs. Blazers Top Bets at a Glance**
@@ -245,7 +245,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### [Trail Blazers Moneyline (+106)](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Moneyline
 Portland Trail Blazers
-+110
++108
 Dec 16 4:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Odds/lines subject to change
 Despite their recent skid, the [Portland Trail Blazers](https://sportsbook.fanduel.com/teams/nba/portland-trail-blazers/odds) have a favorable matchup against a [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds) defense that has surrendered 118.0 points per 100 possessions over its last 10 games, compared to Portland’s 109.2 defensive rating over that stretch.
@@ -255,7 +255,7 @@ Portland already earned a 118-110 win in Denver on November 2, and its ability t
 Donovan Clingan - Pts + Reb
 Donovan Clingan Over
 O 24.5
--128
+-130
 Dec 16 4:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-portland-trail-blazers-36433830)
 Odds/lines subject to change
 While [Donovan Clingan](https://sportsbook.fanduel.com/teams/nba/roster/donovan-clingan-3294/player-props) is averaging 22.5 combined points and rebounds this season, his recent workload and Denver’s struggles on the glass give him a path to clearing this line.
@@ -287,22 +287,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 16](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
-1h
+3h
 Preview NBA games for Wednesday, December 16, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Dec. 15)](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
-3h
+5h
 NBA picks and best bets for today. How should you handle Tuesday's two-game NBA slate?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday, Dec. 15](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
-4h
+6h
 NBA player prop bets to target on Tuesday. Which props stand out on tonight's two-game slate?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
-4h
+6h
 Nuggets vs. Trail Blazers NBA prediction and best bets for today.
 [](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
 
@@ -322,7 +322,7 @@ START YOUR OWN WINNING STREAK
 # Spurs vs. Cavaliers: NBA Prediction, Picks and Prop Bets (Dec. 15)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-5h
+7h
 Link
 ![Spurs vs. Cavaliers: NBA Prediction, Picks and Prop Bets \(Dec. 15\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F47530918b553f26a050d830fbfc583c489dd8278-5633x3169.jpg%3Frect%3D302%2C0%2C5030%2C2489%26w%3D964%26h%3D477&w=1920&q=100)
 **Spurs vs. Cavs Top Bets at a Glance**
@@ -349,8 +349,8 @@ At +162, the Cavs are an intriguing home underdog given the scheduling and injur
 ### [Evan Mobley Under 15.5 Points (-112)](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829)
 Evan Mobley - Points
 Evan Mobley Under
-U 15.5
--120
+U 14.5
+-104
 Dec 16 1:11am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/san-antonio-spurs-@-cleveland-cavaliers-36433829)
 Odds/lines subject to change
 Although Evan Mobley scored 25 points against Golden State on Saturday, he is averaging 15.0 points over his last 10 appearances and has stayed below 16 points in five of those contests. 
@@ -382,22 +382,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 16](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
-1h
+3h
 Preview NBA games for Wednesday, December 16, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Dec. 15)](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
-3h
+5h
 NBA picks and best bets for today. How should you handle Tuesday's two-game NBA slate?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday, Dec. 15](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
-4h
+6h
 NBA player prop bets to target on Tuesday. Which props stand out on tonight's two-game slate?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
-4h
+6h
 Nuggets vs. Trail Blazers NBA prediction and best bets for today.
 [](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
 
@@ -417,7 +417,7 @@ START YOUR OWN WINNING STREAK
 # NBA Predictions, Odds and Betting Lines - December 15
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+21h
 Link
 ![NBA Predictions, Odds and Betting Lines - December 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc587b46d707fa4083b7eaaaade6b41289db91b80-6413x4276.jpg%3Frect%3D0%2C552%2C6413%2C3173%26w%3D964%26h%3D477&w=1920&q=100)
 Today's NBA lineup has plenty of excitement, including a matchup between the Denver Nuggets and the Portland Trail Blazers.
@@ -450,22 +450,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 16](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
-1h
+3h
 Preview NBA games for Wednesday, December 16, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Dec. 15)](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
-3h
+5h
 NBA picks and best bets for today. How should you handle Tuesday's two-game NBA slate?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday, Dec. 15](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
-4h
+6h
 NBA player prop bets to target on Tuesday. Which props stand out on tonight's two-game slate?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
-4h
+6h
 Nuggets vs. Trail Blazers NBA prediction and best bets for today.
 [](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
 
@@ -485,7 +485,7 @@ START YOUR OWN WINNING STREAK
 # Cavaliers vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 15
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-17h
+19h
 Link
 ![Cavaliers vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7dd83a85346f886bce462ee144d92453bf2f7ca2-3769x2513.jpg%3Frect%3D0%2C325%2C3769%2C1865%26w%3D964%26h%3D477&w=1920&q=100)
 ## Cavaliers vs. Spurs Game Info
@@ -538,22 +538,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 16](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
-1h
+3h
 Preview NBA games for Wednesday, December 16, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Dec. 15)](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
-3h
+5h
 NBA picks and best bets for today. How should you handle Tuesday's two-game NBA slate?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: Best NBA Player Prop Bets for Tuesday, Dec. 15](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
-4h
+6h
 NBA player prop bets to target on Tuesday. Which props stand out on tonight's two-game slate?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
-4h
+6h
 Nuggets vs. Trail Blazers NBA prediction and best bets for today.
 [](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
 
