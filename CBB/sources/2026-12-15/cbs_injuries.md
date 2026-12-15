@@ -1,10 +1,8 @@
-<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-15 11:17 ET -->
+<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-15 17:03 ET -->
 
 Title: COLLEGEBASKETBALL Injury Report and Status 2026-27
 
 URL Source: https://www.cbssports.com/college-basketball/injuries/
-
-Published Time: Mon, 30 Nov 2026 06:47:26 GMT
 
 Markdown Content:
 site: media | arena: collegebasketball | pageType: | section: | slug: | sport: collegebasketball | route: player_injuries_by_team | 6-keys: media/spln/collegebasketball/reg/free/injury 
@@ -169,7 +167,7 @@ Shows & Podcasts
 
     *   [![Image 60: Cover 3 College Football Podcast](https://sportshub.cbsistatic.com/i/2019/02/25/0122b719-7b0e-4a83-b090-27d4b3a46596/uploads-2f1542740556573-dugdv2yi25w-d478c70738c008409d54bb592dc54cc3-2fcover3-podcast-v1.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/cover-3-college-football-podcast/)
     *   [![Image 61: With the First Pick](https://sportshub.cbsistatic.com/i/2023/03/03/ed602b0f-7697-4217-8350-921bc5d0970c/wtfp-logo-01.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/with-the-first-pick-nfl-draft-podcast/)
-    *   [![Image 62: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
+    *   [![Image 62: The Early Edge: A Daily SportsLine Betting Podcast](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
 *   [NBA](https://www.cbssports.com/nba/)
 
@@ -606,22 +604,6 @@ Explore Fantasy
     *   [Must-Draft Players](https://www.cbssports.com/features/2026-fantasy-football-must-draft-players)
     *   [College Pick'Em](https://picks.cbssports.com/college-football/pickem)
 
-Games You May Like
-
-[Play Now](https://www.cbssports.com/fantasy/games/football/)
-
-    *   [![Image 196: Football Pick'em](https://sportshub.cbsistatic.com/i/2024/07/24/18601814-a8fb-4e01-becf-20a84735af93/football-pickem-logo-2.jpg?crop=1:1&width=96&format=webp)](https://picks.cbssports.com/football/lobby)
-    *   [![Image 197: Fantasy Football](https://sportshub.cbsistatic.com/i/2024/08/02/37d45d84-3e6c-4bef-ae3c-e3a7ec249748/ff-logo-200x200-2.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/fantasy/games/football/)
-    *   [![Image 198: UFC Pickem](https://sportshub.cbsistatic.com/i/2026/06/08/e3e73af2-539b-4475-be15-3a182076d813/ufc-challenge-fantasy-navigation-1080x1080.png?crop=1:1&width=96&format=webp)](https://smart.link/hwnw5mkfxelz2)
-
-Shows & Podcasts
-
-[See All](https://www.cbssports.com/podcasts/)
-
-    *   [![Image 199: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
-    *   [![Image 200: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
-    *   [![Image 201: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
-
 *   [Betting](https://www.cbssports.com/betting/)
 
  
@@ -634,14 +616,13 @@ Explore Betting
     *   [Betting Apps](https://www.cbssports.com/betting/news/best-betting-apps/)
     *   [Sportsbook Promos](https://www.cbssports.com/betting/news/sportsbook-promos/)
     *   [SportsLine](https://www.sportsline.com/)
-    *   [Kalshi Promo Code](https://www.cbssports.com/betting/news/kalshi-promo-code/)
     *   [Polymarket Promo Code](https://www.cbssports.com/prediction/news/polymarket-promo-code/)
     *   [DraftKings Promo Code](https://www.cbssports.com/betting/news/draftkings-promo-code/)
     *   [States](https://www.cbssports.com/betting/news/u-s-sports-betting-where-all-50-states-stand-on-legalizing-online-sports-betting-sites-proposed-legislation/)
     *   [Sports](https://www.cbssports.com/betting/news/sports-betting-beginners-guide/)
     *   [Guides](https://www.cbssports.com/betting/news/betting-strategies/)
-
     *   [DFS Apps](https://www.cbssports.com/betting/news/best-dfs-apps/)
+
     *   [Prediction Markets](https://www.cbssports.com/prediction/)
     *   [Betting Sites](https://www.cbssports.com/betting/news/best-betting-sites/)
     *   [FanDuel Promo Code](https://www.cbssports.com/betting/news/fanduel-promo-code/)
@@ -662,28 +643,24 @@ Shows & Podcasts
 
 [See All](https://www.cbssports.com/podcasts/)
 
-    *   [![Image 202: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
-    *   [![Image 203: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
-    *   [![Image 204: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
+[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=494693)
 
-[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=777153)
-
-[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=777153&login=confirmed)
+[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=494693&login=confirmed)
 
 Fantasy & Games
 
 [See All](https://www.cbssports.com/fantasy/games/my-teams/)
 
-*   [![Image 205: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) # #](https://www.cbssports.com/college-basketball/injuries/#)
+*   [![Image 196: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) # #](https://www.cbssports.com/college-basketball/injuries/#)
 
-[![Image 206: Play Fantasy Games](https://sportshub.cbsistatic.com/i/2024/08/29/3a2964f3-2965-450f-b569-526782d318a8/dynamic-1.png?crop=1:1&width=100&format=webp) Build a franchise, control your destiny, play like the pros Play Now](https://www.cbssports.com/fantasy/games/)
+[![Image 197: Play Fantasy Games](https://sportshub.cbsistatic.com/i/2024/08/29/3a2964f3-2965-450f-b569-526782d318a8/dynamic-1.png?crop=1:1&width=100&format=webp) Build a franchise, control your destiny, play like the pros Play Now](https://www.cbssports.com/fantasy/games/)
 
 Video Settings
 
 *      More live games and exclusives  [Log Out](https://www.cbssports.com/watch/paramount/logout)[Connect](https://www.cbssports.com/watch/paramount/login) 
 *      TV Provider More live games & exclusives  Log Out  Connect   
 
-[![Image 207: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg)](https://www.cbssports.com/college-basketball/)
+[![Image 198: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg)](https://www.cbssports.com/college-basketball/)
 
 *   [News](https://www.cbssports.com/college-basketball/)
 *   [Scores](https://www.cbssports.com/college-basketball/scoreboard/)
@@ -708,13 +685,11 @@ Video Settings
 
 # College Basketball Injuries
 
- More [Pick'em Games](https://picks.cbssports.com/)[Fantasy Sports](https://www.cbssports.com/fantasy/games/)[Free Sports TV](https://www.cbssports.com/watch/live)[Best Betting Apps](https://www.cbssports.com/betting/news/best-betting-apps/)[Best Prediction Apps](https://www.cbssports.com/prediction/news/best-prediction-market-apps/)[March Madness](https://picks.cbssports.com/college-basketball/ncaa-tournament/bracket)[CBS Sports App](https://www.cbssports.com/features/cbs-sports-app) Company [About Us](https://www.cbssports.com/info/aboutus)[Careers](https://www.viacomcbs.com/careers/experienced)[About Paramount](https://www.paramount.com/)[Paramount+](https://www.paramountplus.com/)[CBS TV](https://www.cbs.com/?ftag=TVE-24-10aag2f) Regulation [Terms Of Use](https://legalterms.cbsinteractive.com/terms-of-use)[Privacy Policy](https://privacy.paramount.com/policy)[Minors' Privacy Policy](https://privacy.paramount.com/childrens)Your Privacy Choices[Closed Captioning](https://www.cbs.com/closed-captioning/)[California Notice](https://privacy.paramount.com/en/policy#additional-information-us-states) Contact Us [Help](https://help.cbssports.com/)[Customer Care](https://help.cbssports.com/s/contact-us) Social Media [YouTube](https://www.youtube.com/CBSSports)[TikTok](https://www.tiktok.com/@cbssports)[Instagram](https://instagram.com/cbssports/)[Facebook](https://www.facebook.com/cbssports/)[X](https://twitter.com/cbssports/)[Threads](https://www.threads.net/@cbssports)[Flipboard](https://flipboard.com/@cbssports/?utm_source=cbssports&utm_medium=follow&utm_campaign=tools) Account [Manage My Account](https://www.cbssports.com/settings/)[Newsletters](https://www.cbssports.com/settings/newsletters)[My Teams](https://www.cbssports.com/fantasy/games/my-teams/)[Forgot Password](https://www.cbssports.com/get-pass)
+ More [Pick'em Games](https://picks.cbssports.com/)[Fantasy Sports](https://www.cbssports.com/fantasy/games/)[Free Sports TV](https://www.cbssports.com/watch/live)[Best Betting Apps](https://www.cbssports.com/betting/news/best-betting-apps/)[Best Prediction Apps](https://www.cbssports.com/prediction/news/best-prediction-market-apps/)[March Madness](https://picks.cbssports.com/college-basketball/ncaa-tournament/bracket)[CBS Sports App](https://www.cbssports.com/features/cbs-sports-app) Company [About Us](https://www.cbssports.com/info/aboutus)[Careers](https://www.viacomcbs.com/careers/experienced)[About Paramount](https://www.paramount.com/)[Paramount+](https://www.paramountplus.com/)[CBS TV](https://www.cbs.com/?ftag=TVE-24-10aag2f) Regulation [Terms Of Use](https://legalterms.cbsinteractive.com/terms-of-use)[Privacy Policy](https://privacy.paramount.com/policy)[Minors' Privacy Policy](https://privacy.paramount.com/childrens)[Your Privacy Choices](https://www.cbssports.com/college-basketball/injuries/#onetrust-pc-sdk)[Closed Captioning](https://www.cbs.com/closed-captioning/)[California Notice](https://privacy.paramount.com/en/policy#additional-information-us-states) Contact Us [Help](https://help.cbssports.com/)[Customer Care](https://help.cbssports.com/s/contact-us) Social Media [YouTube](https://www.youtube.com/CBSSports)[TikTok](https://www.tiktok.com/@cbssports)[Instagram](https://instagram.com/cbssports/)[Facebook](https://www.facebook.com/cbssports/)[X](https://twitter.com/cbssports/)[Threads](https://www.threads.net/@cbssports)[Flipboard](https://flipboard.com/@cbssports/?utm_source=cbssports&utm_medium=follow&utm_campaign=tools) Account [Manage My Account](https://www.cbssports.com/settings/)[Newsletters](https://www.cbssports.com/settings/newsletters)[My Teams](https://www.cbssports.com/fantasy/games/my-teams/)[Forgot Password](https://www.cbssports.com/get-pass)
 
 © 2026 CBS Interactive Inc. All rights reserved.
 
 The content on this site is for entertainment purposes only and CBS Sports makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event. Odds and lines subject to change. There is no gambling offered on this site. This site contains commercial content and CBS Sports may be compensated for the links provided on this site.
 
 Images by Getty Images and Imagn
-
-Your Privacy Choices![Image 208](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)
 

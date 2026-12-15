@@ -1,4 +1,4 @@
-<!-- source: https://fanduel.com/research/college-basketball-picks-predictions-today-tuesday-dec-15 | fetched: 2026-12-15 11:17 ET -->
+<!-- source: https://fanduel.com/research/college-basketball-picks-predictions-today-tuesday-dec-15 | fetched: 2026-12-15 17:03 ET -->
 
 ![NCAAB icon](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8877645a457f4b548a131eb1f11f968fe53e066c-16x16.svg&w=100&q=100)NCAAB NewsChevronDown
 [Home](https://fanduel.com/research/ncaab)[March Madness](https://fanduel.com/research/ncaab/march-madness-odds-picks-predictions)[CBB Betting Content](https://fanduel.com/research/ncaab/news)[College Basketball Odds](https://sportsbook.fanduel.com/navigation/ncaab)[College Basketball DFS](https://www.fanduel.com/contests/ncaab)[NCAAB Predictions](https://fanduel.com/research/ncaab/predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # College Basketball Picks and Predictions Today: 3 Best Bets for Tuesday, Dec. 15
 ![Austan Kas](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://fanduel.com/research/author/austan-kas)
-2h
+8h
 Link
 ![College Basketball Picks and Predictions Today: 3 Best Bets for Tuesday, Dec. 15](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F810f8524a4bccfb28a7f9993c671290136bcd67a-5431x3621.jpg%3Frect%3D939%2C289%2C4492%2C2223%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best College Basketball Picks in Summary**
@@ -31,7 +31,7 @@ _[College basketball odds](https://sportsbook.fanduel.com/navigation/ncaab) via 
 North Carolina vs. NC State — 7:00 p.m. ET
 Moneyline
 NC State
--111
+-126
 Dec 16 12:00am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/north-carolina-@-nc-state-36438767)
 Odds/lines subject to change
 The [NC State Wolfpack](https://sportsbook.fanduel.com/teams/college-basketball/north-carolina-state-wolfpack/odds) have gotten off to a 9-2 start this season, and their offensive efficiency gives them the edge in tonight’s neutral-site clash with the [North Carolina Tar Heels](https://sportsbook.fanduel.com/teams/college-basketball/north-carolina-tar-heels/odds).
@@ -41,7 +41,7 @@ Between NC State's ability to generate second-chance opportunities and its 38.6%
 Drake vs. Evansville — 8:00 p.m. ET
 Moneyline
 Evansville
-+140
++142
 Dec 16 1:00am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/drake-@-evansville-36439032)
 Odds/lines subject to change
 I'm intrigued by the plus-money odds attached to the [Evansville Purple Aces](https://sportsbook.fanduel.com/teams/college-basketball/evansville-purple-aces/odds) in tonight's Missouri Valley Conference matchup with the [Drake Bulldogs](https://sportsbook.fanduel.com/teams/college-basketball/drake-bulldogs/odds).
@@ -52,7 +52,7 @@ With Evansville playing at home and holding some edges over Drake, they are an i
 Clemson vs. South Carolina — 9:00 p.m. ET
 Total Points
 Under
-U 135.5
+U 134.5
 -110
 Dec 16 2:00am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/clemson-@-south-carolina-36438769)
 Odds/lines subject to change
@@ -81,12 +81,12 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Tuesday, Dec. 15](https://fanduel.com/research/college-basketball-picks-predictions-today-tuesday-dec-15)
-2h
+8h
 Get today's best college basketball picks and predictions for Tuesday, December 15, featuring expert NCAAB betting analysis, odds and player props.
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-tuesday-dec-15)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: Best Bets for Monday, Dec. 14](https://fanduel.com/research/college-basketball-picks-predictions-today-monday-dec-14)
-22h
+1d
 Get today's best college basketball picks and predictions for Monday, December 14, featuring expert NCAAB betting analysis, odds and player props.
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-monday-dec-14)
 [NCAAB](https://fanduel.com/research/ncaab)

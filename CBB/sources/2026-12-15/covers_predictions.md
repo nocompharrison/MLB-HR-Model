@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/picks/ncaab | fetched: 2026-12-15 11:17 ET -->
+<!-- source: https://www.covers.com/picks/ncaab | fetched: 2026-12-15 17:03 ET -->
 
 Filters 
 Reset
@@ -879,6 +879,11 @@ Predicted Score
 Our experts and prediction models are hard at work analyzing the data. Check back shortly for today's picks, or explore our Computer Picks for inspiration.
 [NCAAB Coverage](https://www.covers.com/ncaab/betting-news) [NCAAB Odds](https://www.covers.com/sport/basketball/ncaab/odds)
 ##  Latest headlines [ Read more ](https://www.covers.com/ncaab)
+![](https://img.covers.com/cms/covers/04c06b20-48df-49ee-ab98-c88c4d2aaf46.webp)
+NCAAB
+12/15/2026 12:18 ET
+[College Basketball Against the Spread Picks: Tuesday, Dec. 15](https://www.covers.com/ncaab/against-the-spread-predictions-picks-dec-15-2026)
+[ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/against-the-spread-predictions-picks-dec-15-2026)
 ![](https://img.covers.com/cms/covers/789c6aa1-eb5a-4505-be71-319a8fb7e6fb.webp)
 NCAAB
 12/14/2026 03:11 ET
@@ -894,16 +899,16 @@ NCAAB
 12/14/2026 12:53 ET
 [College Basketball Predictions and Moneyline Picks: Monday, Dec. 14](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-14-2026)
 [ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-14-2026)
-![](https://img.covers.com/cms/covers/6e87f367-de82-4f60-98bb-fb734e43a222.webp)
-NCAAB
-12/13/2026 11:45 ET
-[College Basketball Predictions and Moneyline Picks: Sunday, Dec. 13](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-13-2026)
-[ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-13-2026)
   * Visit all available NCAAB odds [View now ](https://www.covers.com/sport/basketball/ncaab/odds)
   * Visit NCAAB Scores + Matchups [View now ](https://www.covers.com/sports/ncaab/matchups)
 
 
 ##  Latest headlines [ Read more ](https://www.covers.com/ncaab)
+![](https://img.covers.com/cms/covers/04c06b20-48df-49ee-ab98-c88c4d2aaf46.webp)
+NCAAB
+12/15/2026 12:18 ET
+[College Basketball Against the Spread Picks: Tuesday, Dec. 15](https://www.covers.com/ncaab/against-the-spread-predictions-picks-dec-15-2026)
+[ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/against-the-spread-predictions-picks-dec-15-2026)
 ![](https://img.covers.com/cms/covers/789c6aa1-eb5a-4505-be71-319a8fb7e6fb.webp)
 NCAAB
 12/14/2026 03:11 ET
@@ -919,11 +924,6 @@ NCAAB
 12/14/2026 12:53 ET
 [College Basketball Predictions and Moneyline Picks: Monday, Dec. 14](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-14-2026)
 [ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-14-2026)
-![](https://img.covers.com/cms/covers/6e87f367-de82-4f60-98bb-fb734e43a222.webp)
-NCAAB
-12/13/2026 11:45 ET
-[College Basketball Predictions and Moneyline Picks: Sunday, Dec. 13](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-13-2026)
-[ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/moneyline-predictions-picks-dec-13-2026)
 ## Free College Basketball Computer Picks & Expert Picks
 Our computer picks table uses a variety of variables such as a team's recent play, home/away splits, injuries and the betting odds for each game for its predictions. The table displays how our computer picks have fared over the past 100 games of the college basketball season. Our computer's algorithm picks the [moneyline](https://www.covers.com/guides/how-to-bet-moneylines), [spread](https://www.covers.com/guides/point-spread-betting), and [total](https://www.covers.com/guides/over-under-totals-betting) winner for each [NCAAB game](https://www.covers.com/ncaab).
 ## How To Use Our College Basketball Picks

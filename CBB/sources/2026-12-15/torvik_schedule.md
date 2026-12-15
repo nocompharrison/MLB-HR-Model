@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261215 | fetched: 2026-12-15 11:17 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261215 | fetched: 2026-12-15 17:03 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -17,7 +17,7 @@ at 264 [Monmouth](https://barttorvik.com/team.php?team=Monmouth&year=2027) FloSp
 |  09:00 PM  |  107 [Clemson](https://barttorvik.com/team.php?team=Clemson&year=2027)   
 at 78 [South Carolina](https://barttorvik.com/team.php?team=South+Carolina&year=2027) ESPN2  | [South Carolina -6.1,  
 70-64 (74%)](https://barttorvik.com/matchup.php?year=2027&t1l=Clemson&t2l=South+Carolina&)  | 54  | [](https://barttorvik.com/box.php?muid=ClemsonSouth+Carolina12-15&year=2027)  |  
-|  08:30 PM  |  125 [Pacific](https://barttorvik.com/team.php?team=Pacific&year=2027)   
+|  09:00 PM  |  125 [Pacific](https://barttorvik.com/team.php?team=Pacific&year=2027)   
 at 186 [New Mexico St.](https://barttorvik.com/team.php?team=New+Mexico+St.&year=2027) ESPN+  | [New Mexico St. -1.7,  
 66-65 (57%)](https://barttorvik.com/matchup.php?year=2027&t1l=Pacific&t2l=New+Mexico+St.&)  | 53  | [](https://barttorvik.com/box.php?muid=PacificNew+Mexico+St.12-15&year=2027)  |  
 |  08:00 PM  |  160 [Drake](https://barttorvik.com/team.php?team=Drake&year=2027)   
@@ -114,15 +114,15 @@ at 71 [Maryland](https://barttorvik.com/team.php?team=Maryland&year=2027) BTN  |
 at 69 [VCU](https://barttorvik.com/team.php?team=VCU&year=2027) ESPN+  | [VCU -25.5,  
 79-54 (98%)](https://barttorvik.com/matchup.php?year=2027&t1l=Central+Connecticut&t2l=VCU&)  | 22  | [](https://barttorvik.com/box.php?muid=Central+ConnecticutVCU12-15&year=2027)  |  
 |  12:00 PM  |  0 [LeTourneau](https://barttorvik.com/team.php?team=LeTourneau&year=2027)   
-at 220 [UT Arlington](https://barttorvik.com/team.php?team=UT+Arlington&year=2027) ESPN+  | [UT Arlington (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=LeTourneau&t2l=UT+Arlington&)  | -5  | [](https://barttorvik.com/box.php?muid=LeTourneauUT+Arlington12-15&year=2027)  |  
+at 220 [UT Arlington](https://barttorvik.com/team.php?team=UT+Arlington&year=2027) ESPN+  | [UT Arlington (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=LeTourneau&t2l=UT+Arlington&)  | -5  | [UT Arlington, 102-60](https://barttorvik.com/box.php?muid=LeTourneauUT+Arlington12-15&year=2027)  |  
 |  12:00 PM  |  0 [Bryan](https://barttorvik.com/team.php?team=Bryan&year=2027)   
-at 213 [Samford](https://barttorvik.com/team.php?team=Samford&year=2027) ESPN+  | [Samford (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Bryan&t2l=Samford&)  | -8  | [](https://barttorvik.com/box.php?muid=BryanSamford12-15&year=2027)  |  
+at 213 [Samford](https://barttorvik.com/team.php?team=Samford&year=2027) ESPN+  | [Samford (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Bryan&t2l=Samford&)  | -8  | [Samford, 86-51](https://barttorvik.com/box.php?muid=BryanSamford12-15&year=2027)  |  
 |  07:00 PM  |  0 [Westminster (MO)](https://barttorvik.com/team.php?team=Westminster+%28MO%29&year=2027)   
 at 275 [Lindenwood](https://barttorvik.com/team.php?team=Lindenwood&year=2027) ESPN+  | [Lindenwood (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Westminster+%28MO%29&t2l=Lindenwood&)  | -8  | [](https://barttorvik.com/box.php?muid=Westminster+%28MO%29Lindenwood12-15&year=2027)  |  
 |  07:00 PM  |  0 [Bluefield Univ.](https://barttorvik.com/team.php?team=Bluefield+Univ.&year=2027)   
 at 232 [Radford](https://barttorvik.com/team.php?team=Radford&year=2027)  | [Radford (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Bluefield+Univ.&t2l=Radford&)  | -9  | [](https://barttorvik.com/box.php?muid=Bluefield+Univ.Radford12-15&year=2027)  |  
 |  12:00 PM  |  0 [Allen](https://barttorvik.com/team.php?team=Allen&year=2027)   
-at 243 [Presbyterian](https://barttorvik.com/team.php?team=Presbyterian&year=2027) ESPN+  | [Presbyterian (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Allen&t2l=Presbyterian&)  | -9  | [](https://barttorvik.com/box.php?muid=AllenPresbyterian12-15&year=2027)  |  
+at 243 [Presbyterian](https://barttorvik.com/team.php?team=Presbyterian&year=2027) ESPN+  | [Presbyterian (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Allen&t2l=Presbyterian&)  | -9  | [Presbyterian, 107-65](https://barttorvik.com/box.php?muid=AllenPresbyterian12-15&year=2027)  |  
 |  07:30 PM  |  0 [Our Lady of the Lake](https://barttorvik.com/team.php?team=Our+Lady+of+the+Lake&year=2027)   
 at 279 [UTSA](https://barttorvik.com/team.php?team=UTSA&year=2027) ESPN+  | [UTSA (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Our+Lady+of+the+Lake&t2l=UTSA&)  | -10  | [](https://barttorvik.com/box.php?muid=Our+Lady+of+the+LakeUTSA12-15&year=2027)  |  
 |  05:00 PM  |  0 [Texas Col.](https://barttorvik.com/team.php?team=Texas+Col.&year=2027)   
@@ -130,7 +130,7 @@ at 299 [Prairie View A&M](https://barttorvik.com/team.php?team=Prairie+View+A%26
 |  08:00 PM  |  0 [LeMoyne-Owen](https://barttorvik.com/team.php?team=LeMoyne-Owen&year=2027)   
 at 276 [Alabama A&M](https://barttorvik.com/team.php?team=Alabama+A%26M&year=2027) SWAC TV  | [Alabama A&M (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=LeMoyne-Owen&t2l=Alabama+A%26M&)  | -11  | [](https://barttorvik.com/box.php?muid=LeMoyne-OwenAlabama+A%26M12-15&year=2027)  |  
 |  11:00 AM  |  0 [Regis (MA)](https://barttorvik.com/team.php?team=Regis+%28MA%29&year=2027)   
-at 327 [Stonehill](https://barttorvik.com/team.php?team=Stonehill&year=2027) NESN  | [Stonehill (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Regis+%28MA%29&t2l=Stonehill&)  | -14  | [](https://barttorvik.com/box.php?muid=Regis+%28MA%29Stonehill12-15&year=2027)  |  
+at 327 [Stonehill](https://barttorvik.com/team.php?team=Stonehill&year=2027) NESN  | [Stonehill (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Regis+%28MA%29&t2l=Stonehill&)  | -14  | [Stonehill, 100-46](https://barttorvik.com/box.php?muid=Regis+%28MA%29Stonehill12-15&year=2027)  |  
 |  07:00 PM  |  0 [Lesley](https://barttorvik.com/team.php?team=Lesley&year=2027)   
 at 360 [Holy Cross](https://barttorvik.com/team.php?team=Holy+Cross&year=2027) ESPN+  | [Holy Cross (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Lesley&t2l=Holy+Cross&)  | -14  | [](https://barttorvik.com/box.php?muid=LesleyHoly+Cross12-15&year=2027)  |  
 Compiled by [Bart Torvik](https://twitter.com/totally_t_bomb) from sacred data and [ secret](https://barttorvik.com/schedule.php?sort=line&date=20261215) formulas.   

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-15 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-15 17:03 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,93 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
+[Cade Tyson](https://www.rotowire.com/cbasketball/player/cade-tyson-20936)
+Sits out practice Monday
+**G** Minnesota
+Illness
+December 15, 2026
+Tyson (illness) sat out Minnesota's practice on Monday for the Gophers, per [Andy Greder of the Twin Cities Pioneer Press](https://x.com/andygreder/status/2132936988496195621?a=LIy4ch_nhlmm6yrCjUs&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Grand Canyon](https://assets.rotowire.com/images/teamlogo/cbasketball/Grand-Canyon.png?v=16)
+[Ezra Ausar](https://www.rotowire.com/cbasketball/player/ezra-ausar-20635)
+Joins Grand Canyon
+**F** Grand Canyon
+December 15, 2026
+Ausar will join Grand Canyon mid-season, per [Joe Tipton of On3.com](https://x.com/JoeTipton/status/2132936562232926217?a=-niQpLiJnYw7jx4LduM&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Kentucky](https://assets.rotowire.com/images/teamlogo/cbasketball/Kentucky.png?v=16)
+[Ousmane N'Diaye](https://www.rotowire.com/cbasketball/player/ousmane-ndiaye-27893)
+Sidelined at practice
+**F** Kentucky
+Undisclosed
+December 15, 2026
+N'Diaye has been sidelined for Kentucky's practices so far this week, per [Ben Roberts of Inside Kentucky](https://x.com/InsideKentucky/status/2132932096398135302).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Creighton](https://assets.rotowire.com/images/teamlogo/cbasketball/Creighton.png?v=16)
+[Fredrick King](https://www.rotowire.com/cbasketball/player/fredrick-king-20519)
+Eligibility stripped
+**C** Creighton
+Not Injury Related
+December 15, 2026
+King is now ineligible following a court ruling, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2132917628184477988).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Marquette](https://assets.rotowire.com/images/teamlogo/cbasketball/Marquette.png?v=16)
+[Colin Porter](https://www.rotowire.com/cbasketball/player/colin-porter-21121)
+Ineligible to play
+**G** Marquette
+Not Injury Related
+December 15, 2026
+Porter has been ruled ineligible to play mid-season due to a Kentucky court ruling, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2132917628184477988).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
+[Skyy Clark](https://www.rotowire.com/cbasketball/player/skyy-clark-20391)
+Suddenly deemed ineligible
+**G** Louisiana State
+Undisclosed
+December 15, 2026
+Clark has been ruled ineligible to play mid-season due to a Kentucky court order, per [Matt Norlander of CBSSports.com](https://x.com/MattNorlander/status/2132918933506105384?a=X875yJRBgaXdRjhxA4o&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
+[Mark Mitchell](https://www.rotowire.com/cbasketball/player/mark-mitchell-20347)
+Ruled ineligible mid-season
+**G** Missouri
+Not Injury Related
+December 15, 2026
+Mitchell has been deemed ineligible to play this season due to a new court ruling, per [Pete Thamel of ESPN](https://x.com/PeteThamel/status/2132916952989647154?a=Rb1Mo2--koAKVYos_Ps&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Louisville](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisville.png?v=16)
+[Seth Trimble](https://www.rotowire.com/cbasketball/player/seth-trimble-20370)
+Suddenly ineligible
+**G** Louisville
+Ankle
+December 15, 2026
+Trimble (ankle/not injury related) is now ineligible to play due to a court ruling overturning his and several other athletes' eligibility, per [Pete Thamel of ESPN](https://x.com/PeteThamel/status/2132916952989647154?a=Rb1Mo2--koAKVYos_Ps&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Nebraska](https://assets.rotowire.com/images/teamlogo/cbasketball/Nebraska.png?v=16)
+[Trevan Leonhardt](https://www.rotowire.com/cbasketball/player/trevan-leonhardt-21864)
+Poised to return Thursday
+**G** Nebraska
+December 15, 2026
+Leonhardt (illness) is back at practice and will return to the Huskers' lineup for the Thursday clash with Mount St. Mary's, per [Robin Washut of On3.com](https://x.com/RobinWashut/status/2132891249866887221).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
+[Micah Handlogten](https://www.rotowire.com/cbasketball/player/micah-handlogten-20774)
+Set to debut Tuesday night
+**C** Mississippi
+December 15, 2026
+Handlogten (not injury related) will make his Ole Miss debut Tuesday night against Youngstown State, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2132894768006885523).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Oregon State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon-State.png?v=16)
 [Daniel Freitag](https://www.rotowire.com/cbasketball/player/daniel-freitag-23458)
 Scores 23, grabs eight boards
@@ -131,86 +218,6 @@ Out Monday
 Knee
 December 14, 2026
 Fleming (knee) is [out](https://x.com/GoBearcatsMBB/status/2132619168939696373) for Monday's game against Stetson.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas A&M](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-A&M.png?v=16)
-[PJ Haggerty](https://www.rotowire.com/cbasketball/player/pj-haggerty-20436)
-Drops 20 vs. Seminoles
-**G** Texas A&M
-December 14, 2026
-Haggerty closed Saturday's 95-90 win over Florida State with 21 points (7-14 FG, 0-1 3Pt, 7-9 FT), four rebounds, one assist and two steals across 25 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Virginia Tech](https://assets.rotowire.com/images/teamlogo/cbasketball/Virginia-Tech.png?v=16)
-[Butta Johnson](https://www.rotowire.com/cbasketball/player/butta-johnson-21563)
-Scores 17 points Sunday
-**G** Virginia Tech
-December 14, 2026
-Johnson amassed 17 points (6-10 FG, 3-6 3Pt, 2-2 FT), five rebounds and one assist in 23 minutes during Sunday's 86-48 win over Radford.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Virginia](https://assets.rotowire.com/images/teamlogo/cbasketball/Virginia.png?v=16)
-[Thijs De Ridder](https://www.rotowire.com/cbasketball/player/thijs-de-ridder-26151)
-Shooting woes continue
-**F** Virginia
-December 14, 2026
-De Ridder produced four points (1-5 FG, 0-2 3Pt, 2-2 FT), two rebounds, two assists and three steals across 19 minutes during Sunday's 92-54 win over Western Carolina.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Virginia](https://assets.rotowire.com/images/teamlogo/cbasketball/Virginia.png?v=16)
-[Sam Lewis](https://www.rotowire.com/cbasketball/player/sam-lewis-22915)
-Explodes for 27 points Sunday
-**G** Virginia
-December 14, 2026
-Lewis amassed 27 points (9-14 FG, 3-7 3Pt, 6-8 FT), three rebounds, four assists and two blocks across 27 minutes during Sunday's 92-54 victory over Western Carolina.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado.png?v=16)
-[Alex Dickeson](https://www.rotowire.com/cbasketball/player/alex-dickeson-27880)
-Tallies season-high 17 points
-**G** Colorado
-December 13, 2026
-Dickeson registered 17 points (7-12 FG, 2-7 3Pt, 1-1 FT), one rebound, five assists, one block and three steals in 33 minutes during Saturday's 72-70 loss to Central Arkansas.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado.png?v=16)
-[Barrington Hargress](https://www.rotowire.com/cbasketball/player/barrington-hargress-22067)
-Scores 20, dishes out 6
-**G** Colorado
-December 13, 2026
-Hargress logged 20 points (8-20 FG, 3-13 3Pt, 1-3 FT), three rebounds, six assists and two steals across 37 minutes during Saturday's 72-70 loss to Central Arkansas.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
-[Leroy Blyden](https://www.rotowire.com/cbasketball/player/leroy-blyden-27543)
-Leads Jayhawks with 19
-**G** Kansas
-December 13, 2026
-Blyden racked up 19 points (6-11 FG, 4-7 3Pt, 3-3 FT), one rebound and three assists in 30 minutes during Saturday's 84-77 loss to UConn.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
-[Tyran Stokes](https://www.rotowire.com/cbasketball/player/tyran-stokes-28068)
-Posts fourth double double
-**G** Kansas
-December 13, 2026
-Stokes had 15 points (5-12 FG, 2-4 3Pt, 3-4 FT), 12 rebounds, three assists and two blocks across 33 minutes during Saturday's 84-77 loss to UConn.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa State](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa-State.png?v=16)
-[Dominykas Pleta](https://www.rotowire.com/cbasketball/player/dominykas-pleta-25195)
-Posts double double off bench
-**F** Iowa State
-December 13, 2026
-Pleta recorded 12 points (4-6 FG, 4-5 FT), 10 rebounds and one steal over 16 minutes during Sunday's 93-42 victory over North Carolina Central.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa State](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa-State.png?v=16)
-[Blake Buchanan](https://www.rotowire.com/cbasketball/player/blake-buchanan-22353)
-Records first double double
-**F** Iowa State
-December 13, 2026
-Buchanan contributed 17 points (8-9 FG, 1-3 FT), 11 rebounds, one assist, three blocks and three steals across 24 minutes during Sunday's 93-42 win over North Carolina Central.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
