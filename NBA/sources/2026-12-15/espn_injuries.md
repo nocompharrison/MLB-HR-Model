@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-15 18:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-15 18:34 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -327,6 +327,12 @@ Sponsored Headlines
 
 [](https://rhs.search.yahoo.com/rhs)[Search for unlimited cellular plan packages USA Yahoo Search | Unlimited cellular | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://rhs.search.yahoo.com/rhs "Search for unlimited cellular plan packages USA")
 
+[](https://www.homes.com/homes-for-sale/acreage)[View Homes for Sale with Acreage Homes.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.homes.com/homes-for-sale/acreage "View Homes for Sale with Acreage")
+
+[](https://rhs.search.yahoo.com/rhs)[Search for new SUVs crossovers Yahoo Search | New SUV crossover | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://rhs.search.yahoo.com/rhs "Search for new SUVs crossovers")
+
+[](https://mutedhours.com/)[Ear ringing after 50 tied to an everyday habit most people never question Ear.Wellness | Today | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://mutedhours.com/ "Ear ringing after 50 tied to an everyday habit most people never question")
+
 ### NBA News
 
 [![Image 38: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1211/r1758499_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline. * 2h * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
@@ -342,6 +348,8 @@ Sponsored Headlines
 [](https://lucinn.com/pages/itchy-skin-after-shower)[What Happens When Skin Barrier Weakens [Learn More]Lucinn | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://lucinn.com/pages/itchy-skin-after-shower "What Happens When Skin Barrier Weakens [Learn More]")
 
 [](https://try.dowjanes.com/moneymoves)[5 Money Moves Women+ Over 50 Are Making Right Now Dow Janes | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://try.dowjanes.com/moneymoves "5 Money Moves Women+ Over 50 Are Making Right Now")
+
+[](https://www.telidesk.com/freebusinessphone)[It's Affordable and Actually Works www.telidesk.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.telidesk.com/freebusinessphone "It's Affordable and Actually Works")
 
 ![Image 40: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

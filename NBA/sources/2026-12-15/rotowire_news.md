@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-15 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-15 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,101 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)[Iffy for Wednesday's tilt vs. Bucks](https://www.rotowire.com/basketball/headlines/alperen-sengun-injury-iffy-for-wednesdays-tilt-vs-bucks-543848)
+**C** Houston Rockets
+Illness
+December 15, 2026
+Sengun (illness) is [questionable to play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_45PM.pdf) in Wednesday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Karim Lopez](https://www.rotowire.com/basketball/player/karim-lopez-6915)[Out with hamstring strain](https://www.rotowire.com/basketball/headlines/karim-lopez-injury-out-with-hamstring-strain-543847)
+**F** Memphis Grizzlies
+Hamstring
+December 15, 2026
+Lopez (hamstring) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_15PM.pdf) for Wednesday's game against the Heat.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Isaiah Hartenstein](https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/isaiah-hartenstein-injury-questionable-for-wednesday-543846)
+**C** Oklahoma City Thunder
+Back
+December 15, 2026
+Hartenstein (back) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_45PM.pdf) for Wednesday's game against the Kings.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Fred VanVleet](https://www.rotowire.com/basketball/player/fred-vanvleet-3935)[Not listed on injury report](https://www.rotowire.com/basketball/headlines/fred-vanvleet-news-not-listed-on-injury-report-543845)
+**G** Houston Rockets
+December 15, 2026
+VanVleet (knee) has been removed from the [injury report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf) ahead of Wednesday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Karlo Matkovic](https://www.rotowire.com/basketball/player/karlo-matkovic-5737)[Set to miss sixth straight game](https://www.rotowire.com/basketball/headlines/karlo-matkovic-injury-set-to-miss-sixth-straight-game-543844)
+**C** New Orleans Pelicans
+Achilles
+December 15, 2026
+Matkovic (Achilles) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_45PM.pdf) in Wednesday's game against the Knicks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-questionable-for-wednesday-543843)
+**F** Minnesota Timberwolves
+Wrist
+December 15, 2026
+Shannon (wrist) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf) for Wednesday's meeting with the Lakers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Bennedict Mathurin](https://www.rotowire.com/basketball/player/bennedict-mathurin-5698)[Remains out Wednesday](https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-remains-out-wednesday-543842)
+**F** New Orleans Pelicans
+Foot
+December 15, 2026
+Mathurin (foot) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_45PM.pdf) for Wednesday's game against the Knicks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Jaylen Clark](https://www.rotowire.com/basketball/player/jaylen-clark-5972)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/jaylen-clark-injury-iffy-for-wednesday-543841)
+**F** Minnesota Timberwolves
+Hamstring
+December 15, 2026
+Clark (hamstring) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf) to play Wednesday against the Lakers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
+[Bronny James](https://www.rotowire.com/basketball/player/bronny-james-6251)[Won't play Wednesday](https://www.rotowire.com/basketball/headlines/bronny-james-injury-wont-play-wednesday-543840)
+**G** Los Angeles Lakers
+Illness
+December 15, 2026
+James (illness) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf) for Wednesday's game in Minnesota.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Joan Beringer](https://www.rotowire.com/basketball/player/joan-beringer-6576)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/joan-beringer-injury-iffy-for-wednesday-543839)
+**C** Minnesota Timberwolves
+Knee
+December 15, 2026
+Beringer (knee) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf) to play Wednesday against the Lakers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
+[Luka Doncic](https://www.rotowire.com/basketball/player/luka-doncic-4396)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/luka-doncic-injury-questionable-for-wednesday-543838)
+**G** Los Angeles Lakers
+Calf
+December 15, 2026
+Doncic (calf) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf) for Wednesday's game in Minnesota.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Nikola Jovic](https://www.rotowire.com/basketball/player/nikola-jovic-5640)[Dealing with elbow soreness](https://www.rotowire.com/basketball/headlines/nikola-jovic-injury-dealing-with-elbow-soreness-543837)
+**F** Miami Heat
+Elbow
+December 15, 2026
+Jovic (elbow) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_45PM.pdf) for Wednesday's game against the Grizzlies.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
 [Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)[Sidelined vs. Pelicans](https://www.rotowire.com/basketball/headlines/mohamed-diawara-injury-sidelined-vs-pelicans-543836)
 **F** New York Knicks
@@ -113,101 +208,6 @@ Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, 
 Calf
 December 15, 2026
 Haliburton (calf) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15PM.pdf) for Wednesday's game against the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Nate Ament](https://www.rotowire.com/basketball/player/nate-ament-6965)[Listed questionable for Wednesday](https://www.rotowire.com/basketball/headlines/nate-ament-injury-listed-questionable-for-wednesday-543822)
-**F** Milwaukee Bucks
-Back
-December 15, 2026
-Ament (back) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00PM.pdf) for Wednesday's game against the Rockets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124)[Remains out Wednesday](https://www.rotowire.com/basketball/headlines/paul-reed-injury-remains-out-wednesday-543821)
-**C** Detroit Pistons
-Ankle
-December 15, 2026
-Reed (ankle) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00PM.pdf) in Wednesday's game against the Suns.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Javonte Green](https://www.rotowire.com/basketball/player/javonte-green-4588)[Out again Wednesday](https://www.rotowire.com/basketball/headlines/javonte-green-injury-out-again-wednesday-543820)
-**F** Detroit Pistons
-Groin
-December 15, 2026
-Green (adductor) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00PM.pdf) for Wednesday's game versus the Suns.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-iffy-for-wednesday-543819)
-**C** Detroit Pistons
-Ankle
-December 15, 2026
-Duren (ankle/hamstring) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00PM.pdf) for Wednesday's game against the Suns.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Jaime Jaquez](https://www.rotowire.com/basketball/player/jaime-jaquez-5960)[Ruled out for Wednesday](https://www.rotowire.com/basketball/headlines/jaime-jaquez-injury-ruled-out-for-wednesday-543818)
-**F** Milwaukee Bucks
-Ankle
-December 15, 2026
-Jaquez (left ankle inflammation) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00PM.pdf) for Wednesday's game against the Rockets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/draymond-green-injury-questionable-for-wednesday-543817)
-**C** Golden State Warriors
-Shoulder
-December 15, 2026
-Green (shoulder) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00PM.pdf) for Wednesday's game against the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Kyle Kuzma](https://www.rotowire.com/basketball/player/kyle-kuzma-4167)[Probable for Wednesday](https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-probable-for-wednesday-543816)
-**F** Milwaukee Bucks
-Groin
-December 15, 2026
-Kuzma (right adductor injury management) is [probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_00PM.pdf) for Wednesday's game against the Rockets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Alex Sarr](https://www.rotowire.com/basketball/player/alex-sarr-6240)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/alex-sarr-injury-iffy-for-wednesday-543814)
-**C** Washington Wizards
-Foot
-December 15, 2026
-Sarr (foot) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_45PM.pdf) for Wednesday's game against the Celtics.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[P.J. Washington](https://www.rotowire.com/basketball/player/pj-washington-4781)[Doubtful for Wednesday](https://www.rotowire.com/basketball/headlines/pj-washington-injury-doubtful-for-wednesday-543813)
-**F** Dallas Mavericks
-Hand
-December 15, 2026
-Washington (finger) is [doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_30PM.pdf) for Wednesday's game against the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/kyrie-irving-injury-questionable-for-wednesday-543812)
-**G** Dallas Mavericks
-Thumb
-December 15, 2026
-Irving (thumb) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_30PM.pdf) for Wednesday's game against the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Collin Murray-Boyles](https://www.rotowire.com/basketball/player/collin-murray-boyles-6585)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/collin-murray-boyles-injury-questionable-for-wednesday-543811)
-**F** Toronto Raptors
-Lower Leg
-December 15, 2026
-Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per [Vivek Jacob of the Raptors' official site](https://x.com/vivekmjacob/status/2132946926685364576).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[RJ Barrett](https://www.rotowire.com/basketball/player/rj-barrett-4767)[Off injury report for Wednesday](https://www.rotowire.com/basketball/headlines/rj-barrett-news-off-injury-report-for-wednesday-543810)
-**F** Toronto Raptors
-December 15, 2026
-Barrett (hamstring) is off the injury report for Wednesday's game against the Spurs, per [Vivek Jacob of the Raptors' official site](https://x.com/vivekmjacob/status/2132946926685364576).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
