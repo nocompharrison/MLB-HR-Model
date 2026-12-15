@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-15 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-15 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Evan Mobley](https://images.fantasypros.com/images/players/nba/5316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/evan-mobley.php)
+F - CLE
+[» Rankings](https://www.fantasypros.com/nba/players/evan-mobley.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/evan-mobley.php)  
+[» More News](https://www.fantasypros.com/nba/news/evan-mobley.php)
+[Evan Mobley (illness) listed questionable Tuesday ](https://www.fantasypros.com/nba/news/626797/evan-mobley-illness-listed-questionable-tuesday.php)  
+
+Tue, Dec 15th 4:02pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Evan Mobley is listed as questionable for Tuesday’s matchup with the Spurs.
+**_Fantasy Impact:_** Mobley is a late addition to the injury report. His status will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![CJ McCollum](https://images.fantasypros.com/images/players/nba/2814/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cj-mccollum.php)
+G - ATL
+[» Rankings](https://www.fantasypros.com/nba/players/cj-mccollum.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/cj-mccollum.php)  
+[» More News](https://www.fantasypros.com/nba/news/cj-mccollum.php)
+[CJ McCollum (calf) progresses to basketball activities ](https://www.fantasypros.com/nba/news/626796/cj-mccollum-calf-progresses-to-basketball-activities.php)  
+
+Tue, Dec 15th 4:00pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+CJ McCollum has progressed to basketball activities. (Source: [Atlanta Hawks on Twitter](https://x.com/ATLHawks/status/2132909980122755383?a=e3Zf-ZNp5kTSin7ei2U&s=20))
+**_Fantasy Impact:_** McCollum is nearing his return. He will be re-evaluated in 10-14 days.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Damian Lillard](https://images.fantasypros.com/images/players/nba/2761/headshot/100x100.png)](https://www.fantasypros.com/nba/players/damian-lillard.php)
+G - POR
+[» Rankings](https://www.fantasypros.com/nba/players/damian-lillard.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/damian-lillard.php)  
+[» More News](https://www.fantasypros.com/nba/news/damian-lillard.php)
+[Damian Lillard being investigated for possible blood clot](https://www.fantasypros.com/nba/news/626795/damian-lillard-being-investigated-possible-blood-clot.php)  
+
+Tue, Dec 15th 3:56pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The NBA’s fitness to play program is investigating Damian Lillard for a possible blood clot. (Source: [Shams Charania on Twitter](https://x.com/ShamsCharania/status/2132928538903032245?a=rh0612X-qOzTYitr5eI&s=20))
+**_Fantasy Impact:_** The possible clot is in the same right calf that he dealt with last year. He remains without a timetable to return. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Darryn Peterson](https://images.fantasypros.com/images/players/nba/6503/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darryn-peterson.php)
 G - UTH
 [» Rankings](https://www.fantasypros.com/nba/players/darryn-peterson.php)  
@@ -242,48 +284,6 @@ Tue, Dec 15th 10:30am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Mikel Brown Jr. scored 22 points (8-16 FG, 3-7 3PT, 3-3 FT) to go along with two rebounds, eight assists and two steals in the Nets 108-106 win over the Pistons. 
 **_Fantasy Impact:_** Brown recorded his fourth 20 point game since becoming a full-time starter in November. He has continued to gain more momentum as of late. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Julius Randle](https://images.fantasypros.com/images/players/nba/2852/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julius-randle.php)
-F - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/julius-randle.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/julius-randle.php)  
-[» More News](https://www.fantasypros.com/nba/news/julius-randle.php)
-[Julius Randle records double-double Monday ](https://www.fantasypros.com/nba/news/626759/julius-randle-records-double-double-monday.php)  
-
-Tue, Dec 15th 10:28am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Julius Randle scored 25 points (9-21 FG, 3-8 3PT, 4-5 FT) to go along with 11 rebounds and one assist in the Nets 108-106 win over the Pistons. 
-**_Fantasy Impact:_** Randle connected on the game-winner for Brooklyn. He recorded his second double-double of the season with the lone knock on him being the six turnovers he committed. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Quentin Grimes](https://images.fantasypros.com/images/players/nba/5336/headshot/100x100.png)](https://www.fantasypros.com/nba/players/quentin-grimes.php)
-G - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/quentin-grimes.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/quentin-grimes.php)  
-[» More News](https://www.fantasypros.com/nba/news/quentin-grimes.php)
-[Quentin Grimes knocks down five shots from deep Monday ](https://www.fantasypros.com/nba/news/626758/quentin-grimes-knocks-down-five-shots-from-deep-monday.php)  
-
-Tue, Dec 15th 10:25am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Quentin Grimes scored 19 points (6-12 FG, 5-9 3PT, 2-2 FT) to go along with eight rebounds, five assists and two steals in the Lakers 111-103 win over the Pelicans. 
-**_Fantasy Impact:_** Grimes took advantage of another spot start in place of Luka Doncic. He has scored at least 19 points in consecutive games and remains on the streaming radar when in the starting lineup. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Austin Reaves](https://images.fantasypros.com/images/players/nba/5342/headshot/100x100.png)](https://www.fantasypros.com/nba/players/austin-reaves.php)
-G - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/austin-reaves.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/austin-reaves.php)  
-[» More News](https://www.fantasypros.com/nba/news/austin-reaves.php)
-[Austin Reaves records double-double Monday ](https://www.fantasypros.com/nba/news/626757/austin-reaves-records-double-double-monday.php)  
-
-Tue, Dec 15th 10:23am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Austin Reaves scored 31 points (11-24 FG, 1-9 3PT, 8-10 FT) to go along with three rebounds and 10 assists in the Lakers 111-103 win over the Pelicans. 
-**_Fantasy Impact:_** Reaves took over more of a playmaking role with Luka Doncic sidelined. He recorded his first double-double of the season in the win. Reaves has scored at least 30 points in two straight games with Doncic sidelined. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
