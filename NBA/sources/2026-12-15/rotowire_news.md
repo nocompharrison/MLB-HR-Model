@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-15 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-15 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)[Ruled out Tuesday](https://www.rotowire.com/basketball/headlines/dylan-harper-injury-ruled-out-tuesday-543849)
+**G** San Antonio Spurs
+Ankle
+December 15, 2026
+Harper (ankle) won't play in Tuesday's game against the Cavaliers, [Matt Guzman of SI.com](https://x.com/mattgzman/status/2132981547150328296) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
 [Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)[Iffy for Wednesday's tilt vs. Bucks](https://www.rotowire.com/basketball/headlines/alperen-sengun-injury-iffy-for-wednesdays-tilt-vs-bucks-543848)
 **C** Houston Rockets
@@ -200,14 +208,6 @@ Murphy (knees) is [not listed](https://ak-static.cms.nba.com/referee/injury/Inju
 Ankle
 December 15, 2026
 Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per [Kellan Olson of ArizonaSports.com](https://x.com/KellanOlson/status/2132963070435860943).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/tyrese-haliburton-injury-questionable-for-wednesday-543823)
-**G** Indiana Pacers
-Calf
-December 15, 2026
-Haliburton (calf) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15PM.pdf) for Wednesday's game against the Warriors.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

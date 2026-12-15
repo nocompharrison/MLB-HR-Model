@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15 | fetched: 2026-12-15 18:34 ET -->
+<!-- source: https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15 | fetched: 2026-12-15 18:49 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
@@ -71,13 +71,18 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [Spurs vs. Cavs Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/spurs-cavaliers-prediction-picks-tonight-dec-15)
+6m
+Spurs vs. Cavaliers NBA prediction and best bets for today.
+[](https://www.fanduel.com/research/spurs-cavaliers-prediction-picks-tonight-dec-15)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Predictions, Odds and Betting Lines - December 16](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
 3h
 Preview NBA games for Wednesday, December 16, with predictions, odds, betting lines and stats.
 [](https://www.fanduel.com/research/nba-predictions-odds-12-16-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Dec. 15)](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
-5h
+6h
 NBA picks and best bets for today. How should you handle Tuesday's two-game NBA slate?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-dec-15)
 [NBA](https://www.fanduel.com/research/nba)
@@ -85,9 +90,4 @@ NBA picks and best bets for today. How should you handle Tuesday's two-game NBA 
 6h
 NBA player prop bets to target on Tuesday. Which props stand out on tonight's two-game slate?
 [](https://www.fanduel.com/research/nba-props-today-tuesday-dec-15)
-[NBA](https://www.fanduel.com/research/nba)
-## [Nuggets vs. Blazers Prediction, Picks and Prop Bets for Tonight](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
-6h
-Nuggets vs. Trail Blazers NBA prediction and best bets for today.
-[](https://www.fanduel.com/research/nuggets-blazers-prediction-picks-prop-bets-tonight-dec-15)
 

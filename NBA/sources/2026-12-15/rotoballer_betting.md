@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-15 18:34 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-15 18:49 ET -->
 
 
 ---
@@ -1138,13 +1138,13 @@ RP
   * [NHL](https://www.rotoballer.com/nba-best-bets-for-novig-12-10-26-expert-player-prop-picks/2017431)
 
 
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Quinton Byfield36 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Quinton Byfield51 min ago   
 Available Tuesday Night](https://www.rotoballer.com/player-news/quinton-byfield-available-tuesday-night/2022330)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) John Gibson45 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) John Gibson1 h ago   
 Misses Meeting with Kings Tuesday](https://www.rotoballer.com/player-news/john-gibson-misses-meeting-with-kings-tuesday/2022325)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jonathan Huberdeau52 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jonathan Huberdeau1 h ago   
 Penciled in for Season Debut Tuesday](https://www.rotoballer.com/player-news/jonathan-huberdeau-penciled-in-for-season-debut-tuesday/2022321)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Hampus Lindholm58 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Hampus Lindholm1 h ago   
 to Miss Several Weeks](https://www.rotoballer.com/player-news/hampus-lindholm-to-miss-several-weeks/2022319)
 [![](https://upload.wikimedia.org/wikipedia/en/b/b9/New_England_Patriots_logo.svg) A.J. Brown1 h ago   
 Could Still Return in the Postseason](https://www.rotoballer.com/player-news/a-j-brown-could-still-return-in-the-postseason/2022300)
@@ -1174,7 +1174,7 @@ to be Re-Evaluated 10-14 Days](https://www.rotoballer.com/player-news/cj-mccollu
 Expected to Miss One to Two Weeks](https://www.rotoballer.com/player-news/darryn-peterson-expected-to-miss-one-to-two-weeks-2/2022121)
 [![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Darryn Peterson4 h ago   
 Expected to Miss 1-2 Weeks](https://www.rotoballer.com/player-news/darryn-peterson-expected-to-miss-one-to-two-weeks/2022114)
-[![](https://upload.wikimedia.org/wikipedia/en/a/a2/San_Antonio_Spurs.svg) Luke Kornet4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/a/a2/San_Antonio_Spurs.svg) Luke Kornet5 h ago   
 Ruled Out Against Cavs](https://www.rotoballer.com/player-news/luke-kornet-ruled-out-against-cavs/2022098)
 [![](https://upload.wikimedia.org/wikipedia/commons/4/4b/Cleveland_Cavaliers_logo.svg) Evan Mobley5 h ago   
 Questionable vs. Spurs on Tuesday](https://www.rotoballer.com/player-news/evan-mobley-illness-questionable-vs-spurs-tuesday/2022073)
@@ -1182,9 +1182,9 @@ Questionable vs. Spurs on Tuesday](https://www.rotoballer.com/player-news/evan-m
 Will Remain Eagles' Starting QB](https://www.rotoballer.com/player-news/joe-milton-iii-will-remain-eagles-starting-qb/2022070)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Dylan Larkin8 h ago   
 Leads Canadiens to Victory Over Oilers](https://www.rotoballer.com/player-news/dylan-larkin-leads-canadiens-to-victory-over-oilers/2021880)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Trevor van Riemsdyk8 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Trevor van Riemsdyk9 h ago   
 Penguins Place Trevor van Riemsdyk on Injured Reserve](https://www.rotoballer.com/player-news/penguins-place-trevor-van-riemsdyk-on-injured-reserve/2021874)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Trent Frederic8 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Trent Frederic9 h ago   
 Exits Early Versus Canadiens](https://www.rotoballer.com/player-news/trent-frederic-exits-early-versus-canadiens/2021868)
 [![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Bucky Irving9 h ago   
 Shares Cryptic Social-Media Posts](https://www.rotoballer.com/player-news/bucky-irving-shares-cryptic-social-media-posts-about-future-in-tampa-bay/2021839)
@@ -1212,7 +1212,7 @@ Exits Early with Adductor Injury](https://www.rotoballer.com/player-news/darryn-
 Stays Hot Despite Stiff Test](https://www.rotoballer.com/player-news/jakobi-meyers-stays-hot-despite-stiff-test/2021714)
 [![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten16 h ago   
 Effective in Return to Lineup](https://www.rotoballer.com/player-news/bhayshul-tuten-effective-in-return-to-lineup/2021706)
-[![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Jaylen Warren16 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Jaylen Warren17 h ago   
 Stymied by Jacksonville](https://www.rotoballer.com/player-news/jaylen-warren-stymied-by-jacksonville/2021701)
 [![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Trevor Lawrence17 h ago   
 in Concussion Protocol Following Big Win](https://www.rotoballer.com/player-news/trevor-lawrence-in-concussion-protocol/2021691)
@@ -1224,13 +1224,13 @@ a Non-Participant on Monday's Practice Report](https://www.rotoballer.com/player
 Downgraded to Out Monday](https://www.rotoballer.com/player-news/alperen-sengun-downgraded-to-out-monday/2021603)
 [![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Gary Payton II22 h ago   
 Suits Up Against the Grizzlies](https://www.rotoballer.com/player-news/gary-payton-ii-suits-up-against-the-grizzlies/2021601)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Draymond Green22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Draymond Green23 h ago   
 Cleared to Play Monday](https://www.rotoballer.com/player-news/draymond-green-cleared-to-play-monday/2021599)
-[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Andre Drummond22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Andre Drummond23 h ago   
 Available Against Houston](https://www.rotoballer.com/player-news/andre-drummond-available-against-houston/2021595)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Chris Rodriguez Jr.22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Chris Rodriguez Jr.23 h ago   
 a Healthy Scratch Against Steelers](https://www.rotoballer.com/player-news/chris-rodriguez-jr-a-healthy-scratch-against-steelers/2021593)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Mitchell Robinson23 h ago   
 Sits Out Monday for Rest](https://www.rotoballer.com/player-news/mitchell-robinson-sits-out-monday-for-rest/2021588)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Payton Pritchard23 h ago   
 Ruled Out Again Monday](https://www.rotoballer.com/player-news/payton-pritchard-ruled-out-again-monday/2021586)
@@ -1293,7 +1293,7 @@ MLBPA Rejects Proposal for 154 Games, Expanded Playoffs, Salary Cap](https://www
 
 [ ![](https://www.rotoballer.com/wp-content/uploads/2024/11/twitter-logo-X-black-icon.png) ](https://twitter.com/rotoballer) [ ![](https://www.rotoballer.com/wp-content/uploads/2020/01/reddit-round-icon.png) ](https://www.reddit.com/user/RotoBaller) [ ![](https://www.rotoballer.com/wp-content/uploads/2020/01/facebook-round-icon.png) ](https://www.facebook.com/rotoballin)
 We Are Your Secret Weapon | Copyright © 2011 - 2026 | Win Big with RotoBaller
-![](https://lantern.roeye.com/track.php?fingerprint=330773f7-2a09-44cc-ae38-d47e48159776&referrer=&landingpage=https%3A%2F%2Fwww.rotoballer.com%2Fnba-best-bets-for-novig-12-10-26-expert-player-prop-picks%2F2017431&useragent=Mozilla%2F5.0%20\(X11%3B%20Linux%20x86_64\)%20AppleWebKit%2F537.36%20Chrome%2F116.0.0.0%20Safari%2F537.36&site=128693)
+![](https://lantern.roeye.com/track.php?fingerprint=330773f7-2a09-44cc-ae38-d47e48159776&referrer=&landingpage=https%3A%2F%2Fwww.rotoballer.com%2Fnba-best-bets-for-novig-12-10-26-expert-player-prop-picks%2F2017431&useragent=Mozilla%2F5.0%20\(X11%3B%20Linux%20x86_64\)%20AppleWebKit%2F537.36%20Chrome%2F116.0.0.0%20Safari%2F537.36&site=128693)![](https://pixel.rubiconproject.com/token?pid=49096&us_privacy=1YNY)
 Information from your device can be used to personalize your ad experience.   
   
 [Do not sell or share my personal information.](https://www.rotoballer.com/)

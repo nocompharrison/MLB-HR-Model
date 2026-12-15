@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-15 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-15 18:49 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -18,6 +18,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Tuesday, December 15 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (4) All NBA news Cleveland Cavaliers (SAN @ CLE) Denver Nuggets (DEN @ POR) Portland Trail Blazers (DEN @ POR) San Antonio Spurs (SAN @ CLE)
+San Antonio SpursSAN @ CLE - 8:00 PM ET
+**[Dylan Harper](https://www.rotowire.com/basketball/player/dylan-harper-6549)** _G_ OUT _Top_ 6:38 PM ET
+#### Ruled out Tuesday
+Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.
+Analysis
+Harper will miss his second consecutive game due to right ankle soreness. De'Aaron Fox remains sidelined due to a hamstring injury, so Stephon Castle and Jordan McLaughlin should continue working as the lead ballhandlers versus Cleveland. Ja'Kobi Gillespie, a second-round pick in the 2026 Draft, played 24 minutes off the bench during Sunday's overtime win, and he could see more opportunities Tuesday as a result.
 Portland Trail BlazersDEN @ POR - 11:00 PM ET
 **[Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304)** _G_ OUT _Top_ 3:08 PM ET
 #### Awaiting clearance to play
@@ -39,18 +45,18 @@ DraftKings FanDuel
 Dec 16 - Main Slate - 12 games - 7:00 PM (lineups pending) Main Slate - 2 games - 8:00 PM Dec 16 - Main Slate - 2 games - 8:30 PM (lineups pending) Dec 16 - Main Slate - 4 games - 8:00 PM (lineups pending) Dec 16 - Showdown - DEN @ POR - 12:00 AM (lineups pending) Dec 16 - Showdown - LAL @ MIN - 10:30 PM (lineups pending) Showdown - DEN @ POR - 11:00 PM Dec 16 - Showdown - LAL @ MIN - 9:30 PM (lineups pending) Showdown - SAS @ CLE - 8:00 PM Dec 16 - Showdown - SAS @ TOR - 7:30 PM (lineups pending) Dec 16 - Showdown - WSH @ BOS - 7:00 PM (lineups pending) Dec 16 - Main Slate - 12 games - 7:00 PM (lineups pending) Main Slate - 2 games - 8:00 PM All games (2) SAS @ CLE - 8:00 PM ET DEN @ POR - 11:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **SAS @ CLE**
-O/U 222.58:00 PM ET
+O/U 223.08:00 PM ET
 SpursExpectedAway
-_Implied_**114.0** _Spread_**-5.5**  
+_Implied_**114.0** _Spread_**-5.0**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Victor Wembanyama  | $11,700  | 72.6  |  
-| PF  | Devin Vassell  | $5,500  | 27.7  |  
-| PG  | Dylan HarperQ  | $6,900  | 33.6  |  
-| SF  | Julian Champagnie  | $4,900  | 23.8  |  
-| SG  | Stephon Castle  | $8,400  | 43.6  |  
+| PF  | Harrison Barnes  | $3,600  | 6.1  |  
+| PG  | Stephon Castle  | $8,400  | 43.6  |  
+| SF  | Devin Vassell  | $5,500  | 27.7  |  
+| SG  | Julian Champagnie  | $4,900  | 23.8  |  
 CavaliersExpectedHome
-_Implied_**108.5** _Spread_**+5.5**  
+_Implied_**109.0** _Spread_**+5.0**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jarrett Allen  | $5,800  | 29.7  |  
