@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-15 11:13 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-15 16:11 ET -->
 
 
 ---
@@ -9,7 +9,7 @@
 ![Author image](https://secure.gravatar.com/avatar/a568af3567e19f4387e4e426defa3d0a8769b10ffaa0bf5176e6b1a0ed99bcc4?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [Phil Wood](https://www.bettingpros.com/articles/author/philip-wood/) | [@Phil_Wood_Jr](https://x.com/Phil_Wood_Jr) | Dec 15, 2026
 ![Author image](https://secure.gravatar.com/avatar/a568af3567e19f4387e4e426defa3d0a8769b10ffaa0bf5176e6b1a0ed99bcc4?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [Phil Wood](https://www.bettingpros.com/articles/author/philip-wood/) | [@Phil_Wood_Jr](https://x.com/Phil_Wood_Jr) | Dec 15, 2026
 ![NBA Picks & Predictions: Tuesday \(12/15\)](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1.jpg/1470x650.webp)
-Phil Wood's best NBA bets for Tuesday, December 15, are Spurs -4.5 (-109), Victor Wembanyama 35+ points (+120), and Nuggets moneyline (-121). San Antonio's defense can help it cover in Cleveland even with De'Aaron Fox out, while Wembanyama should carry more of the scoring load. Denver gets a Portland team with several key players on the injury report.
+Phil Wood's best NBA bets for tonight, Tuesday, December 15, are Spurs -4.5 (-109), Victor Wembanyama 35+ points (+120), and Nuggets moneyline (-121). San Antonio's defense can help it cover in Cleveland even with De'Aaron Fox out, while Wembanyama should carry more of the scoring load. Denver gets a Portland team with several key players on the injury report.
 * * *
 There are two NBA games on Tuesday. The Cavaliers host the Spurs, and the Nuggets visit the Trail Blazers. Here are my three best [NBA picks](https://www.bettingpros.com/articles/sports/picks-nba/) for the slate.
   * [More NBA Betting Advice](https://www.bettingpros.com/articles/sports/nba/)
@@ -58,7 +58,7 @@ Denver has scored at least 115 points in three straight games, while Portland en
 ### **How many NBA games are on Tuesday, December 15?**
 Two. The Spurs visit the Cavaliers, and the Nuggets visit the Trail Blazers.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001795108161-4LBAS5XA-X9W4&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -728,12 +728,12 @@ _Phil Wood is a featured writer at BettingPros. For more from Phil, check out hi
 
 ## Related articles
 
+*   [NHL Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 *   [NBA Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 *   [College Football Picks: Kennesaw State vs. Tulsa (2026 Salute to Veterans Bowl)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
 *   [College Football Picks: Buffalo vs. North Texas (2026 Frisco Football Classic)](https://www.bettingpros.com/articles/college-football-picks-buffalo-vs-north-texas-2026-frisco-football-classic-tuesday-december-15/)
 *   [College Football Bowl Game Best Bets: Tuesday (12/15)](https://www.bettingpros.com/articles/college-football-bowl-game-best-bets-tuesday-12-15-2026/)
 *   [Best Spurs vs. Cavaliers NBA Props & Picks (Tuesday)](https://www.bettingpros.com/articles/best-spurs-vs-cavaliers-nba-props-picks-tuesday-december-15-2026/)
-*   [NFL Monday Night Football Player Props: Steelers vs. Jaguars](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-steelers-vs-jaguars-week-14-2026/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)
 
@@ -741,7 +741,7 @@ _Phil Wood is a featured writer at BettingPros. For more from Phil, check out hi
 
 Current Article|2 min read
 
-![Image 18: Player image for next featured article](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-65x65.jpg/65x65.webp)Next Up: NBA Picks & Predictions: Tuesday (12/15)[Next Article](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
+![Image 18: Player image for next featured article](https://www.bettingpros.com/img/Artemi_Panarin_Kings-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Tuesday (12/15)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 
 Start here!
 ## New to BettingPros?
@@ -772,13 +772,13 @@ Top Groups
 
 [Daily Juice](https://www.bettingpros.com/groups/92235354371d6b6ac895dd12164c8aa8)
 
-15407 Members •All Sports
+15408 Members •All Sports
 
 Join
 
 [NBA BettingPros Insiders 🏀](https://www.bettingpros.com/groups/eeb222eada77fa219145e604cca46d30)
 
-11434 Members •NBA
+11435 Members •NBA
 
 Join
 
@@ -798,41 +798,41 @@ Join
 
 ## Recent Articles
 
-[![Image 28: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
+[![Image 28: Article image](https://www.bettingpros.com/img/Artemi_Panarin_Kings-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
+
+[NHL Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
+
+[2 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+
+[![Image 29: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 
 [NBA Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
-[![Image 29: Article image](https://www.bettingpros.com/img/baylor_hayes_tulsa_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
+[![Image 30: Article image](https://www.bettingpros.com/img/baylor_hayes_tulsa_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
 
 [College Football Picks: Kennesaw State vs. Tulsa (2026 Salute to Veterans Bowl)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
+[9 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/jason_Wright_buffalo_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-buffalo-vs-north-texas-2026-frisco-football-classic-tuesday-december-15/)
+[![Image 31: Article image](https://www.bettingpros.com/img/jason_Wright_buffalo_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-buffalo-vs-north-texas-2026-frisco-football-classic-tuesday-december-15/)
 
 [College Football Picks: Buffalo vs. North Texas (2026 Frisco Football Classic)](https://www.bettingpros.com/articles/college-football-picks-buffalo-vs-north-texas-2026-frisco-football-classic-tuesday-december-15/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
+[9 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
 
-[![Image 31: Article image](https://www.bettingpros.com/img/college_football_generic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-bowl-game-best-bets-tuesday-12-15-2026/)
+[![Image 32: Article image](https://www.bettingpros.com/img/college_football_generic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-bowl-game-best-bets-tuesday-12-15-2026/)
 
 [College Football Bowl Game Best Bets: Tuesday (12/15)](https://www.bettingpros.com/articles/college-football-bowl-game-best-bets-tuesday-12-15-2026/)
 
-[7 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
+[12 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
 
-[![Image 32: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_17-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-spurs-vs-cavaliers-nba-props-picks-tuesday-december-15-2026/)
+[![Image 33: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_17-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-spurs-vs-cavaliers-nba-props-picks-tuesday-december-15-2026/)
 
 [Best Spurs vs. Cavaliers NBA Props & Picks (Tuesday)](https://www.bettingpros.com/articles/best-spurs-vs-cavaliers-nba-props-picks-tuesday-december-15-2026/)
 
-[7 hours ago](https://www.bettingpros.com/articles/author/blaine/)
-
-[![Image 33: Article image](https://www.bettingpros.com/img/jakobi_meyers_jaguars-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-steelers-vs-jaguars-week-14-2026/)
-
-[NFL Monday Night Football Player Props: Steelers vs. Jaguars](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-steelers-vs-jaguars-week-14-2026/)
-
-[21 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[12 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 * * *
 
@@ -842,7 +842,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 How to Predict Line Movements](https://www.bettingpros.com/articles/how-to-predict-line-movements-in-sports-betting/)
+*   [Betting 101 Fading the Public](https://www.bettingpros.com/articles/fading-the-public-in-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -963,7 +963,7 @@ Allow All
 
 [![Image 37: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
-![Image 38](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797351161-QSRME8A2-LH8B&halo_id=060ixfkju6a659d9a989b66666666666666uooywi0e0y6k6e646g000000000000)![Image 39](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797351161-QSRME8A2-LH8B)![Image 40](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797351161-QSRME8A2-LH8B&adnxs_id=$UID&gdpr=0)![Image 41](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797351161-QSRME8A2-LH8B%26auid%3DAU1D-0100-001797351161-QSRME8A2-LH8B&gdpr=0)![Image 42](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797351161-QSRME8A2-LH8B&gdpr=0)![Image 43](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797351161-QSRME8A2-LH8B&gdpr=0)![Image 44](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797351161-QSRME8A2-LH8B&gdpr=0)![Image 45](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797351161-QSRME8A2-LH8B&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797351161-QSRME8A2-LH8B%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 46](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzM1MTE2MS1RU1JNRThBMi1MSDhC&id=AU1D-0100-001797351161-QSRME8A2-LH8B&gdpr=0)![Image 47](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797351161-QSRME8A2-LH8B)![Image 48](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797351161-QSRME8A2-LH8B&uid=[UID]&gdpr=0)![Image 49](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797351161-QSRME8A2-LH8B%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 38](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797369039-EYTANBEA-9TQA&halo_id=060ixfkju6a65979d9f9966666666666666uooywi0e0y626k6o66000000000000)![Image 39](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797369039-EYTANBEA-9TQA)![Image 40](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797369039-EYTANBEA-9TQA&adnxs_id=$UID&gdpr=0)![Image 41](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797369039-EYTANBEA-9TQA%26auid%3DAU1D-0100-001797369039-EYTANBEA-9TQA&gdpr=0)![Image 42](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797369039-EYTANBEA-9TQA&gdpr=0)![Image 43](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797369039-EYTANBEA-9TQA&gdpr=0)![Image 44](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797369039-EYTANBEA-9TQA&gdpr=0)![Image 45](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797369039-EYTANBEA-9TQA&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797369039-EYTANBEA-9TQA%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 46](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzM2OTAzOS1FWVRBTkJFQS05VFFB&id=AU1D-0100-001797369039-EYTANBEA-9TQA&gdpr=0)![Image 47](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797369039-EYTANBEA-9TQA)![Image 48](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797369039-EYTANBEA-9TQA&uid=[UID]&gdpr=0)![Image 49](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797369039-EYTANBEA-9TQA%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 
@@ -1645,12 +1645,12 @@ _Phil Wood is a featured writer at BettingPros. For more from Phil, check out hi
 
 ## Related articles
 
+*   [NHL Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 *   [NBA Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 *   [College Football Picks: Kennesaw State vs. Tulsa (2026 Salute to Veterans Bowl)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
 *   [College Football Picks: Buffalo vs. North Texas (2026 Frisco Football Classic)](https://www.bettingpros.com/articles/college-football-picks-buffalo-vs-north-texas-2026-frisco-football-classic-tuesday-december-15/)
 *   [College Football Bowl Game Best Bets: Tuesday (12/15)](https://www.bettingpros.com/articles/college-football-bowl-game-best-bets-tuesday-12-15-2026/)
 *   [Best Nuggets vs. Trail Blazers NBA Picks & Predictions (Tuesday)](https://www.bettingpros.com/articles/best-nuggets-vs-trail-blazers-nba-picks-predictions-tuesday-december-15-2026/)
-*   [NFL Monday Night Football Player Props: Steelers vs. Jaguars](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-steelers-vs-jaguars-week-14-2026/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)
 
@@ -1658,7 +1658,7 @@ _Phil Wood is a featured writer at BettingPros. For more from Phil, check out hi
 
 Current Article|2 min read
 
-![Image 19: Player image for next featured article](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-65x65.jpg/65x65.webp)Next Up: NBA Picks & Predictions: Tuesday (12/15)[Next Article](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
+![Image 19: Player image for next featured article](https://www.bettingpros.com/img/Artemi_Panarin_Kings-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Tuesday (12/15)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 
 Start here!
 ## New to BettingPros?
@@ -1689,13 +1689,13 @@ Top Groups
 
 [Daily Juice](https://www.bettingpros.com/groups/92235354371d6b6ac895dd12164c8aa8)
 
-15407 Members •All Sports
+15408 Members •All Sports
 
 Join
 
 [NBA BettingPros Insiders 🏀](https://www.bettingpros.com/groups/eeb222eada77fa219145e604cca46d30)
 
-11434 Members •NBA
+11435 Members •NBA
 
 Join
 
@@ -1715,41 +1715,41 @@ Join
 
 ## Recent Articles
 
-[![Image 29: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
+[![Image 29: Article image](https://www.bettingpros.com/img/Artemi_Panarin_Kings-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
+
+[NHL Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
+
+[2 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+
+[![Image 30: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 
 [NBA Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/baylor_hayes_tulsa_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
+[![Image 31: Article image](https://www.bettingpros.com/img/baylor_hayes_tulsa_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
 
 [College Football Picks: Kennesaw State vs. Tulsa (2026 Salute to Veterans Bowl)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
+[9 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
 
-[![Image 31: Article image](https://www.bettingpros.com/img/jason_Wright_buffalo_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-buffalo-vs-north-texas-2026-frisco-football-classic-tuesday-december-15/)
+[![Image 32: Article image](https://www.bettingpros.com/img/jason_Wright_buffalo_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-buffalo-vs-north-texas-2026-frisco-football-classic-tuesday-december-15/)
 
 [College Football Picks: Buffalo vs. North Texas (2026 Frisco Football Classic)](https://www.bettingpros.com/articles/college-football-picks-buffalo-vs-north-texas-2026-frisco-football-classic-tuesday-december-15/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
+[9 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
 
-[![Image 32: Article image](https://www.bettingpros.com/img/college_football_generic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-bowl-game-best-bets-tuesday-12-15-2026/)
+[![Image 33: Article image](https://www.bettingpros.com/img/college_football_generic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-bowl-game-best-bets-tuesday-12-15-2026/)
 
 [College Football Bowl Game Best Bets: Tuesday (12/15)](https://www.bettingpros.com/articles/college-football-bowl-game-best-bets-tuesday-12-15-2026/)
 
-[7 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
+[12 hours ago](https://www.bettingpros.com/articles/author/colton-pool/)
 
-[![Image 33: Article image](https://www.bettingpros.com/img/Trevon_Brazile_nuggets_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-nuggets-vs-trail-blazers-nba-picks-predictions-tuesday-december-15-2026/)
+[![Image 34: Article image](https://www.bettingpros.com/img/Trevon_Brazile_nuggets_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-nuggets-vs-trail-blazers-nba-picks-predictions-tuesday-december-15-2026/)
 
 [Best Nuggets vs. Trail Blazers NBA Picks & Predictions (Tuesday)](https://www.bettingpros.com/articles/best-nuggets-vs-trail-blazers-nba-picks-predictions-tuesday-december-15-2026/)
 
-[7 hours ago](https://www.bettingpros.com/articles/author/blaine/)
-
-[![Image 34: Article image](https://www.bettingpros.com/img/jakobi_meyers_jaguars-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-steelers-vs-jaguars-week-14-2026/)
-
-[NFL Monday Night Football Player Props: Steelers vs. Jaguars](https://www.bettingpros.com/articles/nfl-monday-night-football-player-props-steelers-vs-jaguars-week-14-2026/)
-
-[21 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[12 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 * * *
 
@@ -1759,7 +1759,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 Fading the Public](https://www.bettingpros.com/articles/fading-the-public-in-sports-betting/)
+*   [Betting 101 Bankroll Management Tips](https://www.bettingpros.com/articles/the-importance-of-bankroll-management-in-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -1814,6 +1814,69 @@ BettingPros App Betting Systems![Image 35: Line alert example image](https://www
 
 © 2018–2026 BettingPros.com. All rights reserved.BettingPros® and the BettingPros logo are registered trademarks of Marzen Media LLC
 
- Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
+Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
+
+This website uses cookies to provide basic functionality, enhance user experience, and to analyze performance and traffic. We also share information about your use of our site with our social media, advertising, and analytics partners. 
+
+Do Not Sell My Personal Information Accept Cookies
+
+![Image 37: Company Logo](https://cdn.cookielaw.org/logos/42fd97d3-dd28-403b-945b-ebd369451aee/6fbf7f8d-67e5-4e31-b3a8-b196f6bf5169/bb712602-76b4-466f-926d-4b11182865e0/bp-wordmark.png)
+
+## Do Not Sell My Personal Information
+
+## Do Not Sell My Personal Information
+
+*   ### Your Privacy 
+*   ### Strictly Necessary Cookies 
+*   ### Sale of Personal Data 
+
+#### Your Privacy
+
+When you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences or your device, and is mostly used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies, which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed in order to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link.   
+[Privacy Policy](https://www.bettingpros.com/privacy-policy/)
+
+#### Strictly Necessary Cookies
+
+Always Active
+
+These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.
+
+#### Sale of Personal Data
+
+- [x] Sale of Personal Data 
+
+Under the California Consumer Privacy Act, you have the right to opt-out of the sale of your personal information to third parties. These cookies collect information for analytics and to personalize your experience with targeted ads. You may exercise your right to opt out of the sale of personal information by using this toggle switch. If you opt out we will not be able to offer you personalised ads and will not hand over your personal information to any third parties. Additionally, you may contact our legal department for further clarification about your rights as a California consumer by using this Exercise My Rights link. If you have enabled privacy controls on your browser (such as a plugin), we have to take that as a valid request to opt-out. Therefore we would not be able to track your activity through the web. This may affect our ability to personalize ads according to your preferences.
+
+*   ##### Performance Cookies
+
+- [x] Switch Label label  
+These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.
+
+*   ##### Targeting Cookies
+
+- [x] Switch Label label  
+These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.
+
+### Cookie List
+
+Consent Leg.Interest
+
+- [x] checkbox label label
+
+- [x] checkbox label label
+
+- [x] checkbox label label
+
+Clear
+
+*   - [x] checkbox label label 
+
+Apply Cancel
+
+Confirm My Choices
+
+Allow All
+
+[![Image 38: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
