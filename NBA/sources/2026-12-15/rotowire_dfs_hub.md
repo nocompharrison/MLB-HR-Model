@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-15 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-15 16:05 ET -->
 
 # NBA DFS Picks Today
 December 14, 2026
@@ -24,19 +24,30 @@ Stay on top of the most important news impacting today's slate with our live new
 Tuesday, December 15 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (4) All NBA news Cleveland Cavaliers (SAN @ CLE) Denver Nuggets (DEN @ POR) Portland Trail Blazers (DEN @ POR) San Antonio Spurs (SAN @ CLE)
-No news yet for this selection.
+Portland Trail BlazersDEN @ POR - 11:00 PM ET
+**[Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304)** _G_ OUT _Top_ 3:08 PM ET
+#### Awaiting clearance to play
+Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.
+Analysis
+With Lillard having already missed the Trail Blazers' last seven games due to calf injury management, this report adds a significant layer of uncertainty to his return timeline. The key takeaway for fantasy purposes is that Portland still does not have clearance for its veteran point guard, so his absence could remain ongoing until that process is complete. Meanwhile, Scoot Henderson remains worth rostering in most fantasy leagues.
+Cleveland CavaliersSAN @ CLE - 8:00 PM ET
+**[Evan Mobley](https://www.rotowire.com/basketball/player/evan-mobley-5355)** _F_ Q _Top_ 12:49 PM ET
+#### Late addition to injury report
+Mobley (illness) has been downgraded to questionable for Tuesday's game against the Spurs.
+Analysis
+Mobley wasn't included on Cleveland's initial injury report but is now in danger of missing the front end of this back-to-back set. If the star big man is unable to give it a go, Thomas Bryant and Jaylon Tyson would be candidates for increased playing time.
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
 ### NBA DFS Starting Lineups
 Tuesday, December 15: confirmed and expected starters with each site's salary and projected fantasy points.
 DraftKings FanDuel
-Main Slate - 2 games - 8:00 PM Dec 16 - Showdown - DEN @ POR - 12:00 AM (lineups pending) Showdown - DEN @ POR - 11:00 PM Showdown - SAS @ CLE - 8:00 PM Main Slate - 2 games - 8:00 PM All games (2) SAS @ CLE - 8:00 PM ET DEN @ POR - 11:00 PM ET
+Dec 16 - Main Slate - 12 games - 7:00 PM (lineups pending) Main Slate - 2 games - 8:00 PM Dec 16 - Main Slate - 2 games - 8:30 PM (lineups pending) Dec 16 - Main Slate - 4 games - 8:00 PM (lineups pending) Dec 16 - Showdown - DEN @ POR - 12:00 AM (lineups pending) Dec 16 - Showdown - LAL @ MIN - 10:30 PM (lineups pending) Showdown - DEN @ POR - 11:00 PM Dec 16 - Showdown - LAL @ MIN - 9:30 PM (lineups pending) Showdown - SAS @ CLE - 8:00 PM Dec 16 - Showdown - SAS @ TOR - 7:30 PM (lineups pending) Dec 16 - Showdown - WSH @ BOS - 7:00 PM (lineups pending) Dec 16 - Main Slate - 12 games - 7:00 PM (lineups pending) Main Slate - 2 games - 8:00 PM All games (2) SAS @ CLE - 8:00 PM ET DEN @ POR - 11:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **SAS @ CLE**
-O/U 224.58:00 PM ET
+O/U 223.58:00 PM ET
 SpursExpectedAway
-_Implied_**114.5** _Spread_**-4.5**  
+_Implied_**114.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Victor Wembanyama  | $11,700  | 72.6  |  
@@ -45,34 +56,34 @@ _Implied_**114.5** _Spread_**-4.5**
 | SF  | Julian Champagnie  | $4,900  | 23.8  |  
 | SG  | Stephon Castle  | $8,400  | 43.6  |  
 CavaliersExpectedHome
-_Implied_**110.0** _Spread_**+4.5**  
+_Implied_**109.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Jarrett Allen  | $5,800  | 29.8  |  
-| PF  | Evan Mobley  | $6,700  | 34.7  |  
-| PG  | James Harden  | $7,300  | 36.2  |  
-| SF  | Meleek Thomas  | $4,400  | 20.0  |  
-| SG  | Donovan Mitchell  | $8,300  | 41.8  |  
+| C  | Jarrett Allen  | $5,800  | 29.7  |  
+| PF  | Evan MobleyQ  | $6,700  | 34.6  |  
+| PG  | James Harden  | $7,300  | 36.1  |  
+| SF  | Meleek Thomas  | $4,400  | 19.9  |  
+| SG  | Donovan Mitchell  | $8,300  | 41.6  |  
 **DEN @ POR**
-O/U 233.511:00 PM ET
+O/U 234.511:00 PM ET
 NuggetsExpectedAway
-_Implied_**117.5** _Spread_**-1.5**  
+_Implied_**118.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Nikola Jokic  | $11,200  | 56.7  |  
+| C  | Nikola Jokic  | $11,200  | 56.9  |  
 | PF  | Aaron Gordon  | $4,800  | 22.8  |  
-| PG  | Jamal Murray  | $8,200  | 42.1  |  
-| SF  | Cameron Johnson  | $4,700  | 22.2  |  
-| SG  | Christian Braun  | $5,200  | 26.3  |  
+| PG  | Jamal Murray  | $8,200  | 42.3  |  
+| SF  | Cameron Johnson  | $4,700  | 22.3  |  
+| SG  | Christian Braun  | $5,200  | 26.4  |  
 Trail BlazersExpectedHome
-_Implied_**116.0** _Spread_**+1.5**  
+_Implied_**116.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Donovan Clingan  | $7,200  | 39.8  |  
-| PF  | Deni Avdija  | $9,200  | 49.3  |  
-| PG  | Ja Morant  | $6,500  | 36.6  |  
+| C  | Donovan Clingan  | $7,200  | 39.9  |  
+| PF  | Deni Avdija  | $9,200  | 49.5  |  
+| PG  | Ja Morant  | $6,500  | 36.7  |  
 | SF  | Toumani CamaraQ  | $5,300  | 28.1  |  
-| SG  | Sidy Cissoko  | $3,900  | 21.0  |  
+| SG  | Sidy Cissoko  | $3,900  | 21.1  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
 Explore the top value play options by salary tier, plus use the data to build value stacks. Don't forget to take what you learn here to our [DraftKings NBA Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php) and put your top plays to the test. Data is powered by the RotoWire [NBA daily projections](https://www.rotowire.com/basketball/projections.php?type=today). 
@@ -85,15 +96,15 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Victor WembanyamaSAS - C  | @ CLE  | $11,700  | 37  | 72.6  | **6.20**  |  
-| 2  |  Ja MorantPOR - PG  | vs DEN  | $6,500  | 34  | 36.6  | **5.63**  |  
-| 3  |  Donovan ClinganPOR - C  | vs DEN  | $7,200  | 31  | 39.8  | **5.53**  |  
-| 4  |  Sidy CissokoPOR - SG  | vs DEN  | $3,900  | 30  | 21.0  | **5.39**  |  
-| 5  |  Deni AvdijaPOR - SF  | vs DEN  | $9,200  | 34  | 49.3  | **5.36**  |  
-| 6  |  Toumani CamaraQPOR - SF  | vs DEN  | $5,300  | 34  | 28.1  | **5.30**  |  
+| 2  |  Ja MorantPOR - PG  | vs DEN  | $6,500  | 34  | 36.7  | **5.65**  |  
+| 3  |  Donovan ClinganPOR - C  | vs DEN  | $7,200  | 31  | 39.9  | **5.55**  |  
+| 4  |  Sidy CissokoPOR - SG  | vs DEN  | $3,900  | 30  | 21.1  | **5.40**  |  
+| 5  |  Deni AvdijaPOR - SF  | vs DEN  | $9,200  | 34  | 49.5  | **5.38**  |  
+| 6  |  Toumani CamaraQPOR - SF  | vs DEN  | $5,300  | 34  | 28.1  | **5.31**  |  
 | 7  |  Stephon CastleSAS - SG  | @ CLE  | $8,400  | 35  | 43.6  | **5.19**  |  
-| 8  |  Evan MobleyCLE - PF  | vs SAS  | $6,700  | 32  | 34.7  | **5.18**  |  
-| 9  |  Jamal MurrayDEN - PG  | @ POR  | $8,200  | 35  | 42.1  | **5.14**  |  
-| 10  |  Jarrett AllenCLE - C  | vs SAS  | $5,800  | 29  | 29.8  | **5.13**  |  
+| 8  |  Evan MobleyQCLE - PF  | vs SAS  | $6,700  | 32  | 34.6  | **5.16**  |  
+| 9  |  Jamal MurrayDEN - PG  | @ POR  | $8,200  | 35  | 42.3  | **5.16**  |  
+| 10  |  Jarrett AllenCLE - C  | vs SAS  | $5,800  | 29  | 29.7  | **5.11**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -102,7 +113,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-SlateMain · Today · 8:00 PM ET · 2 games — 41 players projected Today · 8:00 PM ET · SAS@CLE single game — 21 players projected Today · 11:00 PM ET · DEN@POR single game — 20 players projected
+Slate Main · Today · 8:00 PM ET · 2 games — 41 players projected Main · Wed 12/16 · 7:00 PM ET · 12 games — 21 players projected Turbo · Wed 12/16 · 8:00 PM ET · 4 games — projections not yet available Night · Wed 12/16 · 8:30 PM ET · 2 games — projections not yet available Today · 8:00 PM ET · SAS@CLE single game — 21 players projected Today · 11:00 PM ET · DEN@POR single game — 20 players projected Wed 12/16 · 7:00 PM ET · WAS@BOS single game — projections not yet available Wed 12/16 · 7:30 PM ET · SAS@TOR single game — 11 players projected Wed 12/16 · 9:30 PM ET · LAL@MIN single game — projections not yet available
 TeamAll CLE DEN POR SAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -111,27 +122,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−15−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)GordonChampagnieStrawtherWilliamsWembanyamaWatsonClingan
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−15−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)GordonCissokoWembanyamaCamaraStrawtherClinganMobleyWatson
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** SAS@CLE, DEN@POR  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Aaron GordonDEN · PF/C · DEN@POR  | $4,800  | 6.1  | 22.8  | **37.9**  |   | +4.6  | +13  | 94  |  
-| 2  |  Julian ChampagnieSAS · SG/SF · SAS@CLE  | $4,900  | 7.1  | 23.8  | **37.4**  |   | +3.3  | +3  | 79  |  
-| 3  |  Julian StrawtherDEN · SG · DEN@POR  | $3,300  | 0.0  | 13.5  | **23.0**  |   | +1.3  | +19  | 79  |  
-| 4  |  Robert WilliamsPOR · C · DEN@POR  | $3,800  | 4.1  | 18.2  | **29.4**  |   | +3.8  | +2  | 79  |  
-| 5  |  Victor WembanyamaSAS · C · SAS@CLE  | $11,700  | 38.3  | 72.6  | **90.3**  |   | +3.7  | +1  | 74  |  
-| 6  |  Peyton WatsonCLE · SF/PF · SAS@CLE  | $5,000  | 3.8  | 23.3  | **35.1**  |   | +0.2  | +9  | 73  |  
-| 7  |  Donovan ClinganPOR · C · DEN@POR  | $7,200  | 19.4  | 39.8  | **58.4**  |   | +6.6  | −1  | 71  |  
-| 8  |  Cameron JohnsonDEN · SG/SF · DEN@POR  | $4,700  | 7.3  | 22.2  | **35.8**  |   | +3.3  | +1  | 68  |  
-| 9  |  Sidy CissokoPOR · SG · DEN@POR  | $3,900  | 4.3  | 21.0  | **31.0**  |   | +4.7  | −3  | 68  |  
-| 10  |  Evan MobleyCLE · PF/C · SAS@CLE  | $6,700  | 9.7  | 34.7  | **48.2**  |   | +0.2  | +5  | 67  |  
-| 11  |  Devin VassellSAS · PF · SAS@CLE  | $5,500  | 7.8  | 27.7  | **40.6**  |   | +1.8  | +2  | 65  |  
-| 12  |  Dylan HarperSAS · PG/SF · SAS@CLE  | $6,900  | 15.3  | 33.6  | **51.8**  |   | +2.3  | +1  | 64  |  
-| 13  |  Toumani CamaraPOR · SF · DEN@POR  | $5,300  | 7.3  | 28.1  | **40.1**  |   | +2.9  | +1  | 64  |  
-| 14  |  Jamal MurrayDEN · PG · DEN@POR  | $8,200  | 16.7  | 42.1  | **59.2**  |   | −0.4  | +4  | 62  |  
-| 15  |  Jarrett AllenCLE · C · SAS@CLE  | $5,800  | 12.8  | 29.8  | **45.3**  |   | +4.3  | −4  | 61  |  
+| 1  |  Aaron GordonDEN · PF/C · DEN@POR  | $4,800  | 6.1  | 22.8  | **37.9**  |   | +4.6  | +12  | 92  |  
+| 2  |  Sidy CissokoPOR · SG · DEN@POR  | $3,900  | 1.8  | 21.1  | **31.1**  |   | +4.7  | +8  | 91  |  
+| 3  |  Victor WembanyamaSAS · C · SAS@CLE  | $11,700  | 38.3  | 72.6  | **90.3**  |   | +3.9  | +5  | 82  |  
+| 4  |  Toumani CamaraPOR · SF · DEN@POR  | $5,300  | 7.3  | 28.1  | **41.3**  |   | +4.2  | +5  | 80  |  
+| 5  |  Julian StrawtherDEN · SG · DEN@POR  | $3,300  | 0.0  | 13.6  | **23.0**  |   | +1.2  | +16  | 79  |  
+| 6  |  Donovan ClinganPOR · C · DEN@POR  | $7,200  | 19.4  | 39.9  | **58.4**  |   | +6.7  | 0  | 77  |  
+| 7  |  Julian ChampagnieSAS · SG/SF · SAS@CLE  | $4,900  | 7.1  | 23.8  | **37.3**  |   | +3.3  | +3  | 73  |  
+| 8  |  Evan MobleyCLE · PF/C · SAS@CLE  | $6,700  | 9.7  | 34.6  | **48.4**  |   | +0.5  | +7  | 70  |  
+| 9  |  Peyton WatsonCLE · SF/PF · SAS@CLE  | $5,000  | 3.8  | 23.2  | **35.1**  |   | +0.2  | +9  | 70  |  
+| 10  |  Ryan NembhardDEN · PG · DEN@POR  | $3,200  | 0.0  | 10.5  | **19.5**  |   | −1.5  | +19  | 68  |  
+| 11  |  Robert WilliamsPOR · C · DEN@POR  | $3,800  | 4.2  | 18.2  | **29.4**  |   | +3.8  | 0  | 67  |  
+| 12  |  Dylan HarperSAS · PG/SF · SAS@CLE  | $6,900  | 15.3  | 33.6  | **51.8**  |   | +2.3  | +2  | 65  |  
+| 13  |  Jarrett AllenCLE · C · SAS@CLE  | $5,800  | 12.8  | 29.7  | **45.3**  |   | +4.3  | −3  | 64  |  
+| 14  |  Cameron JohnsonDEN · SG/SF · DEN@POR  | $4,700  | 7.3  | 22.3  | **35.8**  |   | +3.2  | 0  | 62  |  
+| 15  |  Carter BryantSAS · SF/PF · SAS@CLE  | $4,000  | 0.8  | 12.2  | **23.3**  |   | −3.9  | +25  | 61  |  
 Show all 34 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 8:00 PM ET · 2 games slate · 2026-12-15.
 ## **NBA Injury Report**

@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-15 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-15 16:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,118 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Darryn Peterson](https://images.fantasypros.com/images/players/nba/6503/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darryn-peterson.php)
+G - UTH
+[» Rankings](https://www.fantasypros.com/nba/players/darryn-peterson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/darryn-peterson.php)  
+[» More News](https://www.fantasypros.com/nba/news/darryn-peterson.php)
+[Darryn Peterson (groin) to miss 1-2 weeks](https://www.fantasypros.com/nba/news/626789/darryn-peterson-groin-to-miss-1-2-weeks.php)  
+
+Tue, Dec 15th 2:10pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Darryn Peterson will be sidelined 1-2 weeks with a strained groin. (Source: [Tim MacMahon on Twitter](https://x.com/BannedMacMahon/status/2132889476217315626?a=UlAJ_2n2h9LPsjCnCBk&s=20))
+**_Fantasy Impact:_** Ace Bailey and Svi Mykhailiuk could see more run for Utah in place of Peterson. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Mikal Bridges](https://images.fantasypros.com/images/players/nba/3474/headshot/100x100.png)](https://www.fantasypros.com/nba/players/mikal-bridges.php)
+F - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/mikal-bridges.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/mikal-bridges.php)  
+[» More News](https://www.fantasypros.com/nba/news/mikal-bridges.php)
+[Mikal Bridges pops off for 30 points in win](https://www.fantasypros.com/nba/news/626785/mikal-bridges-pops-off-30-points-win.php)  
+
+Tue, Dec 15th 12:28pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Mikal Bridges scored 30 points (12-20 FG, 6-10 3P) with three rebounds and three assists in the Knicks’ 113-107 win over the Rockets on Monday.
+**_Fantasy Impact:_** Bridges led the Knicks in scoring by a wide margin, with Landry Shamet putting up the second most points on the team with 19 of his own. Bridges got off to a rocky start this season but has really come alive over the past six games.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Karl-Anthony Towns](https://images.fantasypros.com/images/players/nba/3012/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)
+C - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/karl-anthony-towns.php)  
+[» More News](https://www.fantasypros.com/nba/news/karl-anthony-towns.php)
+[Karl-Anthony Towns throws down 17 points in win over Houston](https://www.fantasypros.com/nba/news/626783/karl-anthony-towns-throws-down-17-points-win-over-houston.php)  
+
+Tue, Dec 15th 12:25pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Karl-Anthony Towns scored 17 points (6-8 FG, 0-1 3P, 5-6 FT) with 13 rebounds and two assists in the Knicks 113-107 win over Houston on Monday.
+**_Fantasy Impact:_** Towns notched yet another double-double, which is not a surprise to no one. What might be a surprise to some is the fact that he has a double-double in every single game this year. It’s an impressive run, and Towns will likely keep the good times coming against the Pelicans on Wednesday.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaren Jackson Jr.](https://images.fantasypros.com/images/players/nba/3467/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaren-jackson.php)
+F - UTH
+[» Rankings](https://www.fantasypros.com/nba/players/jaren-jackson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaren-jackson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaren-jackson.php)
+[Jaren Jackson Jr. plays 17 minutes in return Monday](https://www.fantasypros.com/nba/news/626774/jaren-jackson-jr-plays-17-minutes-return-monday.php)  
+
+Tue, Dec 15th 11:07am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaren Jackson Jr. scored 13 points (6-13 FG, 1-2 3PT) to go along with four rebounds, two assists and one steal in the 119-115 loss for the Jazz against the Timberwolves. 
+**_Fantasy Impact:_** Jackson was playing in his first game since October 26. He'll likely continue to be limited a little longer before he returns to the starting lineup. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Keyonte George](https://images.fantasypros.com/images/players/nba/5986/headshot/100x100.png)](https://www.fantasypros.com/nba/players/keyonte-george.php)
+G - UTH
+[» Rankings](https://www.fantasypros.com/nba/players/keyonte-george.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/keyonte-george.php)  
+[» More News](https://www.fantasypros.com/nba/news/keyonte-george.php)
+[Keyonte George drops 25 points Monday ](https://www.fantasypros.com/nba/news/626773/keyonte-george-drops-25-points-monday.php)  
+
+Tue, Dec 15th 11:05am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Keyonte George scored 25 points (10-20 FG, 3-8 3PT, 2-2 FT) to go along with two rebounds and eight assists in the 119-115 loss for the Jazz against the Timberwolves. 
+**_Fantasy Impact:_** George bounced back as a scorer after struggling over the weekend against the Nuggets. He remains one of the primary scorers for Utah. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Lauri Markkanen](https://images.fantasypros.com/images/players/nba/3322/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lauri-markkanen.php)
+F - UTH
+[» Rankings](https://www.fantasypros.com/nba/players/lauri-markkanen.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/lauri-markkanen.php)  
+[» More News](https://www.fantasypros.com/nba/news/lauri-markkanen.php)
+[Lauri Markkanen scores 19 points Monday ](https://www.fantasypros.com/nba/news/626772/lauri-markkanen-scores-19-points-monday.php)  
+
+Tue, Dec 15th 11:03am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Lauri Markkanen scored 19 points (7-14 FG, 4-9 3PT, 1-1 FT) to go along with five rebounds and two steals in the 119-115 loss for the Jazz against the Timberwolves. 
+**_Fantasy Impact:_** Markkanen was playing limited minutes in his first two games back, but he reached 35 minutes Monday night. He appears to be back in full form off any restriction. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaden McDaniels](https://images.fantasypros.com/images/players/nba/5081/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaden-mcdaniels.php)
+F - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/jaden-mcdaniels.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaden-mcdaniels.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaden-mcdaniels.php)
+[Jaden McDaniels records double-double Monday ](https://www.fantasypros.com/nba/news/626771/jaden-mcdaniels-records-double-double-monday.php)  
+
+Tue, Dec 15th 11:00am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaden McDaniels scored 21 points (8-13 FG, 2-5 3PT, 3-4 FT) to go along with 13 rebounds and seven assists in the Timberwolves 119-115 win over the Jazz. 
+**_Fantasy Impact:_** McDaniels recorded his season-high in rebounds as part of his fourth double-double of the year. He has continued a strong overall season across the board for fantasy managers. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![LaMelo Ball](https://images.fantasypros.com/images/players/nba/5078/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lamelo-ball.php)
+G - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/lamelo-ball.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/lamelo-ball.php)  
+[» More News](https://www.fantasypros.com/nba/news/lamelo-ball.php)
+[LaMelo Ball drops 29 points in return Monday ](https://www.fantasypros.com/nba/news/626770/lamelo-ball-drops-29-points-return-monday.php)  
+
+Tue, Dec 15th 10:58am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+LaMelo Ball scored 29 points (10-18 FG, 7-12 3PT, 2-2 FT) to go along with four rebounds and seven assists in the Timberwolves 119-115 win over the Jazz. 
+**_Fantasy Impact:_** Ball picked up where he left off in his return from a seven-game absence. He played 30 minutes while being in foul trouble, so it doesn't seem like he was on a minutes restriction. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Daniel Gafford](https://images.fantasypros.com/images/players/nba/4527/headshot/100x100.png)](https://www.fantasypros.com/nba/players/daniel-gafford.php)
 C - DAL
 [» Rankings](https://www.fantasypros.com/nba/players/daniel-gafford.php)  
@@ -175,118 +287,6 @@ Austin Reaves scored 31 points (11-24 FG, 1-9 3PT, 8-10 FT) to go along with thr
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Jeremiah Fears](https://images.fantasypros.com/images/players/nba/6313/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jeremiah-fears.php)
-G - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/jeremiah-fears.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jeremiah-fears.php)  
-[» More News](https://www.fantasypros.com/nba/news/jeremiah-fears.php)
-[Jeremiah Fears chips in 14 points Monday ](https://www.fantasypros.com/nba/news/626756/jeremiah-fears-chips-14-points-monday.php)  
-
-Tue, Dec 15th 10:19am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jeremiah Fears scored 14 points (5-9 FG, 2-3 3PT, 2-2 FT) to go along with one rebound, five assists and one block in the Pelicans 111-103 loss against the Lakers. 
-**_Fantasy Impact:_** Fears was able to bounce back following his recent shooting struggles. The majority of his production continues to come as a scorer. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dillon Brooks](https://images.fantasypros.com/images/players/nba/3352/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dillon-brooks.php)
-F - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/dillon-brooks.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dillon-brooks.php)  
-[» More News](https://www.fantasypros.com/nba/news/dillon-brooks.php)
-[Dillon Brooks scores 16 points in win Monday](https://www.fantasypros.com/nba/news/626755/dillon-brooks-scores-16-points-win-monday.php)  
-
-Tue, Dec 15th 10:16am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Dillon Brooks scored 16 points (6-16 FG, 1-5 3PT, 3-4 FT) and dished out four assists in Monday night's 124-106 win over the Atlanta Hawks.
-**_Fantasy Impact:_** Brooks did his job on Monday night, scoring 16 points in the team's comfortable win over the Hawks. He left something to be desired with his efficiency, but fantasy managers should still be happy with his output in this game.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Green](https://images.fantasypros.com/images/players/nba/5252/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-green.php)
-G - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-green.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-green.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-green.php)
-[Jalen Green scores 21 points Monday ](https://www.fantasypros.com/nba/news/626754/jalen-green-scores-21-points-monday.php)  
-
-Tue, Dec 15th 10:16am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jalen Green scored 21 points (8-17 FG, 0-4 3PT, 5-5 FT) to go along with six rebounds, four assists and one block in the Pelicans 111-103 loss against the Lakers. 
-**_Fantasy Impact:_** Green recorded his first 20 point game with New Orleans. He'll look to continue the momentum in the change of scenery. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Khaman Maluach](https://images.fantasypros.com/images/players/nba/6328/headshot/100x100.png)](https://www.fantasypros.com/nba/players/khaman-maluach.php)
-C - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/khaman-maluach.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/khaman-maluach.php)  
-[» More News](https://www.fantasypros.com/nba/news/khaman-maluach.php)
-[Khaman Maluach logs double-double in win Monday](https://www.fantasypros.com/nba/news/626753/khaman-maluach-logs-double-double-win-monday.php)  
-
-Tue, Dec 15th 10:15am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Khaman Maluach scored 12 points (4-6 FG, 4-4 FT) and grabbed ten rebounds in Monday night's 124-106 win over the Atlanta Hawks.
-**_Fantasy Impact:_** The Suns were able to pick up a big win over the Hawks on Monday night, and the big man had a lot to do with that. He led the team with ten rebounds and was able to pair that with an efficient 12 points to complete the double-double. He will continue to be a decent fantasy option moving forward.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Miles Bridges](https://images.fantasypros.com/images/players/nba/3480/headshot/100x100.png)](https://www.fantasypros.com/nba/players/miles-bridges.php)
-F - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/miles-bridges.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/miles-bridges.php)  
-[» More News](https://www.fantasypros.com/nba/news/miles-bridges.php)
-[Miles Bridges scores 19 points in win Monday](https://www.fantasypros.com/nba/news/626752/miles-bridges-scores-19-points-win-monday.php)  
-
-Tue, Dec 15th 10:08am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Miles Bridges scored 19 points (7-13 FG, 2-5 3PT, 3-5 FT) and grabbed eight rebounds in Monday night's 124-106 win over the Atlanta Hawks.
-**_Fantasy Impact:_** The veteran looked good on Monday night, scoring 19 points and grabbing eight rebounds over the course of 33 minutes of action. Fantasy managers should be well pleased with his performance in this matchup.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Collin Gillespie](https://images.fantasypros.com/images/players/nba/5466/headshot/100x100.png)](https://www.fantasypros.com/nba/players/collin-gillespie.php)
-G - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/collin-gillespie.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/collin-gillespie.php)  
-[» More News](https://www.fantasypros.com/nba/news/collin-gillespie.php)
-[Collin Gillespie puts up 25 points in win Monday](https://www.fantasypros.com/nba/news/626751/collin-gillespie-puts-up-25-points-win-monday.php)  
-
-Tue, Dec 15th 10:06am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Collin Gillespie put up 25 points (8-13 FG, 7-11 3PT, 2-2 FT) to go with four rebounds and four assists in Monday night's 124-106 win over the Atlanta Hawks.
-**_Fantasy Impact:_** Gillespie looked great on Monday night. He put up 25 points over the course of the game and was able to maintain great shooting splits, especially from beyond the arc. Fantasy managers should expect him to regress back to a more modest output sometime soon, however.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dejounte Murray](https://images.fantasypros.com/images/players/nba/3199/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dejounte-murray.php)
-G - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/dejounte-murray.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dejounte-murray.php)  
-[» More News](https://www.fantasypros.com/nba/news/dejounte-murray.php)
-[Dejounte Murray leads second unit in scoring Monday](https://www.fantasypros.com/nba/news/626750/dejounte-murray-leads-second-unit-scoring-monday.php)  
-
-Tue, Dec 15th 10:03am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Dejounte Murray scored 11 points (5-9 FG, 1-4 3PT, 0-2 FT) and grabbed two rebounds in Monday night's 124-106 win over the Atlanta Hawks.
-**_Fantasy Impact:_** Murray is still seeing limited action off of the bench for the Suns, but he was able to contribute well with 11 points on Monday night. Fantasy managers shouldn't expect him to have a high fantasy output for the foreseeable future, however.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Devin Booker](https://images.fantasypros.com/images/players/nba/3024/headshot/100x100.png)](https://www.fantasypros.com/nba/players/devin-booker.php)
-G - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/devin-booker.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/devin-booker.php)  
-[» More News](https://www.fantasypros.com/nba/news/devin-booker.php)
-[Devin Booker drops 33 points in win Monday](https://www.fantasypros.com/nba/news/626749/devin-booker-drops-33-points-win-monday.php)  
-
-Tue, Dec 15th 10:02am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Devin Booker dropped 33 points (12-21 FG, 4-10 3PT, 5-6 FT) and dished out two assists in Monday night's 124-106 win over the Phoenix Suns.
-**_Fantasy Impact:_** Booker was stellar on Monday night, putting up a team-high 33 points in a nice win over the Hawks. Phoenix is still just 11-14 on the season, however, so they have a lot more work to do before they can be considered a contender in the west.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Articles ](https://www.fantasypros.com/nba/articles/)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ Waiver Wire Articles ](https://www.fantasypros.com/nba/articles/waiver-wire.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 

@@ -1,23 +1,23 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15 | fetched: 2026-12-15 11:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15 | fetched: 2026-12-15 16:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
-# NBA Player Props for Cavaliers vs Spurs, Blazers vs Nuggets (Tuesday, Dec. 15)
+# NBA Player Props: 3 Picks for Tuesday, December 15
 ![Author Profile](https://images.actionnetwork.com/blog/2021/06/joedellera-new-100x100.jpg)
 [Joe Dellera](https://www.actionnetwork.com/article/author/joe-dellera)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 15, 2026, 10:26 AM EST
+Dec 15, 2026, 03:42 PM EST
 1 more Author
 Updated:
-Dec 15, 2026, 10:26 AM EST
+Dec 15, 2026, 03:42 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Meleek Thomas, Sidy Cissoko
 We have an excellent doubleheader on tap in the NBA today, and the prop market is full of value waiting to be exploited.
 Our Action Network staff has combed through the matchups, rotations, and defensive schemes to find the best angles on the board.
-Continue below for our **NBA player props** for **Spurs vs. Cavaliers** and **Nuggets vs. Trail Blazers** on Tuesday, December 15.
+Continue below for our **NBA player prop picks** for **Spurs vs. Cavaliers** and **Nuggets vs. Trail Blazers** on Tuesday, December 15.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com) and download the [Action Network app](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for more NBA picks and analysis!_
-## NBA Player Props for Tuesday, December 15  
+## NBA Player Props for Tuesday, Dec. 15  
 | Time (ET)  | Player Prop  |  
 | --- | --- |  
 | 11 p.m.  | [![Portland Trail Blazers Logo](https://assets.actionnetwork.com/312105_Blazers.png)Donovan Clingan](https://www.actionnetwork.com/nba/nba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15#1)  |  
@@ -25,7 +25,7 @@ _If you want more Action Network content, be sure to[add us as a preferred sourc
 | 11 p.m.  | [![Portland Trail Blazers Logo](https://assets.actionnetwork.com/312105_Blazers.png)Sidy Cissoko](https://www.actionnetwork.com/nba/nba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15#3)  |  
 | _Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our[NBA Odds page](https://www.actionnetwork.com/nba/odds), which automatically surfaces the best lines for every game._ |  
 * * *
-## Nuggets vs. Trail Blazers
+## Nuggets vs Blazers Player Prop Pick
 [![Denver Nuggets Logo](https://assets.actionnetwork.com/725847_nba_den_150x150.png)](https://www.actionnetwork.com/nba/odds/denver-nuggets)
 Tuesday, Dec. 15
 11 p.m. ET
@@ -57,7 +57,7 @@ Today
 /
 11:00 PM on NBC/Peacock
 •
-6.0k bets
+13.5k bets
 S.Cissoko o1.5 3pt M
 -110 (1u)
 ![bet365 NJ](https://assets.actionnetwork.com/240081_Bet365ALT.png)
@@ -76,7 +76,7 @@ More
 +867
 Copy Bet
 See All
-## Spurs vs. Cavaliers
+## Spurs vs Cavaliers Player Prop Prediction
 [![San Antonio Spurs Logo](https://static.sprtactn.co/teamlogos/nba/100/sas.png)](https://www.actionnetwork.com/nba/odds/san-antonio-spurs)
 Tuesday, Dec. 15
 8 p.m. ET
@@ -98,7 +98,7 @@ Under the current regime, though, his floor is rock solid. I project him comfort
 #### **Pick:[Meleek Thomas Over 9.5 Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3334150032&context=playbook-slack-quickslip&sport=basketball) (+104) **
 _**If you want more picks for this game, read our full[Spurs vs Cavaliers betting preview](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-cleveland-cavaliers-prediction-pick-nba-odds-tuesday-december-15)!**_
 * * *
-## Nuggets vs. Trail Blazers
+## Nuggets vs Blazers Player Prop Bet
 [![Denver Nuggets Logo](https://assets.actionnetwork.com/725847_nba_den_150x150.png)](https://www.actionnetwork.com/nba/odds/denver-nuggets)
 Tuesday, Dec. 15
 11 p.m. ET
@@ -119,7 +119,7 @@ Cissoko is the quintessential low-usage glue guy who does not need the ball in h
 Even if Damian Lillard ends up suiting up, I do not expect it to cut meaningfully into Cissoko's floor spacing role, and with Jrue Holiday already out and Toumani Camara listed as questionable, we should have a clear runway for this prop.
 #### **Pick:[Sidy Cissoko Over 1.5 Three-Pointers Made](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3334697681&context=playbook-slack-quickslip&sport=basketball) (+110) **
 * * *
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15)[](https://twitter.com/intent/tweet?text=NBA%20Player%20Props%20for%20Cavaliers%20vs%20Spurs%2C%20Blazers%20vs%20Nuggets%20\(Tuesday%2C%20Dec.%2015\)&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15)[](https://twitter.com/intent/tweet?text=NBA%20Player%20Props%3A%203%20Picks%20for%20Tuesday%2C%20December%2015&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15)
 ![Author Profile](https://images.actionnetwork.com/blog/2021/06/joedellera-new-100x100.jpg)
 About the Author
 Joe Dellera is a Contributor for the Action Network and an attorney in the State of New Jersey. He is an avid sports fan and focuses on the NBA. Joe loves a good dad joke; however, he still can’t find any humor in the Knicks. He’s always cutting carbs, but let’s get this bread.
@@ -131,51 +131,51 @@ Matt Moore has been covering the NBA since 2007, working for AOL FanHouse, NBC S
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-NBA Player Props for Tuesday, December 15
+NBA Player Props for Tuesday, Dec. 15
 Right Arrow
-Nuggets vs. Trail Blazers
+Nuggets vs Blazers Player Prop Pick
 Right Arrow
 Donovan Clingan Over 24.5 Points & Rebounds (-125)
 Right Arrow
-Spurs vs. Cavaliers
+Spurs vs Cavaliers Player Prop Prediction
 Right Arrow
 Meleek Thomas Over 9.5 Points (+104)
 Right Arrow
-Nuggets vs. Trail Blazers
+Nuggets vs Blazers Player Prop Bet
 Right Arrow
 Sidy Cissoko Over 1.5 Three-Pointers Made (+110)
 ### Top Stories
+[![NBA Best Bets for Spurs vs Cavaliers, Nuggets vs Blazers \(Tuesday, Dec. 15\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets1215262.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-december-15)
+NBA
+[NBA Best Bets for Spurs vs Cavaliers, Nuggets vs Blazers (Tuesday, Dec. 15)](https://www.actionnetwork.com/nba/nba-best-bets-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-december-15)
+Joe Dellera
+1 hour ago
 [![Spurs vs Cavaliers Prediction, Pick, NBA Odds for Tuesday, December 15](https://images.actionnetwork.com/blog/2026/12/Spurs-Cavaliers-12152026.jpg)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-cleveland-cavaliers-prediction-pick-nba-odds-tuesday-december-15)
 NBA
 [Spurs vs Cavaliers Prediction, Pick, NBA Odds for Tuesday, December 15](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-cleveland-cavaliers-prediction-pick-nba-odds-tuesday-december-15)
 matt.moore
-1 hour ago
+6 hours ago
 [![Nuggets vs Trail Blazers Prediction, Pick, NBA Odds for Tuesday, December 15](https://images.actionnetwork.com/blog/2026/12/Nuggets-vs-Trail-Blazers-12_15_26.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-portland-trail-blazers-prediction-pick-odds-nba-tuesday-december-15)
 NBA
 [Nuggets vs Trail Blazers Prediction, Pick, NBA Odds for Tuesday, December 15](https://www.actionnetwork.com/nba/denver-nuggets-vs-portland-trail-blazers-prediction-pick-odds-nba-tuesday-december-15)
 matt.moore
-1 hour ago
+6 hours ago
+[![Cross-Sport MVP Parlay: NFL & NBA Most Valuable Player Predictions](https://images.actionnetwork.com/blog/2026/12/CrossSportMVPParlay.jpg)](https://www.actionnetwork.com/nfl/cross-sport-mvp-parlay-nfl-nba-most-valuable-player-predictions)
+NFL
+[Cross-Sport MVP Parlay: NFL & NBA Most Valuable Player Predictions](https://www.actionnetwork.com/nfl/cross-sport-mvp-parlay-nfl-nba-most-valuable-player-predictions)
+Doug Kezirian
+3 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 Evan Abrams
-11 hours ago
+Dec 14, 2026 EST
 [![NBA Power Ratings: Neutral-Court Spread Rankings for All 30 Teams](https://images.actionnetwork.com/blog/2026/12/Wemby129.jpg)](https://www.actionnetwork.com/nba/nba-power-ratings-neutral-court-spread-rankings-for-all-30-teams)
 NBA
 [NBA Power Ratings: Neutral-Court Spread Rankings for All 30 Teams](https://www.actionnetwork.com/nba/nba-power-ratings-neutral-court-spread-rankings-for-all-30-teams)
 matt.moore
 Dec 9, 2026 EST
-[![NBA Finals Predictions, Picks, Best Bets for 2026-27 Season](https://images.actionnetwork.com/blog/2026/10/NBAFinalsFutures1017.jpg)](https://www.actionnetwork.com/nba/nba-finals-predictions-picks-best-bets-for-2026-27-season)
-NBA
-[NBA Finals Predictions, Picks, Best Bets for 2026-27 Season](https://www.actionnetwork.com/nba/nba-finals-predictions-picks-best-bets-for-2026-27-season)
-matt.moore
-Oct 19, 2026 EST
-[![NBA Win Total Over/Under Predictions, Picks, Odds for 2026-27 Season](https://images.actionnetwork.com/blog/2026/10/NBAWinTotals109.jpg)](https://www.actionnetwork.com/nba/nba-win-total-over-under-predictions-picks-odds-for-2026-27-season)
-NBA
-[NBA Win Total Over/Under Predictions, Picks, Odds for 2026-27 Season](https://www.actionnetwork.com/nba/nba-win-total-over-under-predictions-picks-odds-for-2026-27-season)
-matt.moore
-Oct 19, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5d7a85a9-28d5-444d-be68-f64df51b7140&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4a046360-45ac-426d-954a-db08e367ca21&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=212&tw_session_id=1797350580962-511784391&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5d7a85a9-28d5-444d-be68-f64df51b7140&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4a046360-45ac-426d-954a-db08e367ca21&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=212&tw_session_id=1797350580962-511784391&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d62b525e-c922-4949-a5b8-bcd497bb915b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4a046360-45ac-426d-954a-db08e367ca21&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15&tw_engaged_ms=7419&tw_iframe_status=0&tw_pid_src=2&tw_session_count=212&tw_session_id=1797350580962-511784391&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d62b525e-c922-4949-a5b8-bcd497bb915b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4a046360-45ac-426d-954a-db08e367ca21&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15&tw_engaged_ms=7419&tw_iframe_status=0&tw_pid_src=2&tw_session_count=212&tw_session_id=1797350580962-511784391&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b05b1de6-6931-4f28-a91d-225646f5f0b3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2090bc2f-7b85-4eeb-bbff-7814f36dd708&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=213&tw_session_id=1797368577431-649356446&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b05b1de6-6931-4f28-a91d-225646f5f0b3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2090bc2f-7b85-4eeb-bbff-7814f36dd708&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=213&tw_session_id=1797368577431-649356446&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c500e3df-b98c-4d7f-a7ee-0db2b1ff3295&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2090bc2f-7b85-4eeb-bbff-7814f36dd708&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15&tw_engaged_ms=7420&tw_iframe_status=0&tw_pid_src=2&tw_session_count=213&tw_session_id=1797368577431-649356446&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c500e3df-b98c-4d7f-a7ee-0db2b1ff3295&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2090bc2f-7b85-4eeb-bbff-7814f36dd708&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-dec-15&tw_engaged_ms=7420&tw_iframe_status=0&tw_pid_src=2&tw_session_count=213&tw_session_id=1797368577431-649356446&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

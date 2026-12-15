@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-15 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227 | fetched: 2026-12-15 16:05 ET -->
 
 # NBA Best Bets and Predictions Today: Player Props & Picks for Saturday, Dec. 12
 Get the best NBA bets today, with expert player prop picks on points, three-pointers and PRA, plus odds from top sportsbooks and betting apps for Saturday's Dec. 12 NBA slate.
@@ -40,151 +40,151 @@ Join the RotoWire Discord group to hear from our experts and other NBA fans.
 [ Join Our Discord ](https://www.rotowire.com/users/discord.php)
 ### Top News
 All MLB NBA NFL NHL
-  * ![Atlanta Hawks](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Onyeka Okongwu](https://www.rotowire.com/basketball/player/onyeka-okongwu-5118)
-Drains four triples in loss
+  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)
+Absent from injury report
 NBA
-Atlanta Hawks
-  * ![Atlanta Hawks](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Dyson Daniels](https://www.rotowire.com/basketball/player/dyson-daniels-5385)
-Flirts with triple-double in loss
-NBA
-Atlanta Hawks
-  * ![Phoenix Suns](https://assets.rotowire.com/images/teamlogo/basketball/100PHX.png?v=10)
-[Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711)
-Erupts for 33 points in blowout win
-NBA
-Phoenix Suns
-  * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
-[Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
-Still targeting Week 15 return
+Boston Celtics
+  * ![New England Patriots](https://assets.rotowire.com/images/teamlogo/football/NE.svg?v=12)
+[A.J. Brown](https://www.rotowire.com/football/player/aj-brown-13432)
+Out for rest of regular season
 NFL
-Detroit Lions
-  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Karl-Anthony Towns](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741)
-Hits for another double-double
+New England Patriots
+  * ![New England Patriots](https://assets.rotowire.com/images/teamlogo/football/NE.svg?v=12)
+[TreVeyon Henderson](https://www.rotowire.com/football/player/treveyon-henderson-18517)
+Cleared to practice Tuesday
+NFL
+New England Patriots
+  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Desmond Bane](https://www.rotowire.com/basketball/player/desmond-bane-5159)
+Continues torrid three-point shooting
 NBA
-New York Knicks
+Orlando Magic
+  * ![New Orleans Pelicans](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Michael Porter](https://www.rotowire.com/basketball/player/michael-porter-4375)
+Snaps six-game streak of 20-point outings
+NBA
+New Orleans Pelicans
 
 
 [NFL](https://www.rotowire.com/football/news.php)[NBA](https://www.rotowire.com/basketball/news.php)[MLB](https://www.rotowire.com/baseball/news.php)[NHL](https://www.rotowire.com/hockey/news.php)
+  * ![New York Yankees](https://assets.rotowire.com/images/teamlogo/baseball/100NYY.png?v=8)
+[Luis Arraez](https://www.rotowire.com/baseball/player/luis-arraez-14053)
+'Good chance' to hit leadoff
+MLB
+New York Yankees
+  * ![](https://assets.rotowire.com/images/teamlogo/baseball/100fa.png?v=8)
+[Chris Bassitt](https://www.rotowire.com/baseball/player/chris-bassitt-13613)
+Plans to continue career
+MLB
   * ![St. Louis Cardinals](https://assets.rotowire.com/images/teamlogo/baseball/100STL.png?v=8)
 [Pete Fairbanks](https://www.rotowire.com/baseball/player/pete-fairbanks-16252)
 Hopes to be ready for start of spring
 MLB
 St. Louis Cardinals
-  * ![Milwaukee Brewers](https://assets.rotowire.com/images/teamlogo/baseball/100MIL.png?v=8)
-[Cody Laweryson](https://www.rotowire.com/baseball/player/cody-laweryson-18296)
-Goes to Brewers on NRI deal
+  * ![Kansas City Royals](https://assets.rotowire.com/images/teamlogo/baseball/100KC.png?v=8)
+[Joan Adon](https://www.rotowire.com/baseball/player/joan-adon-16030)
+Inks minors pact with Royals
 MLB
-Milwaukee Brewers
-  * ![Colorado Rockies](https://assets.rotowire.com/images/teamlogo/baseball/100COL.png?v=8)
-[Carlos Rodriguez](https://www.rotowire.com/baseball/player/carlos-rodriguez-15075)
-Nets minors deal from Colorado
+Kansas City Royals
+  * ![Baltimore Orioles](https://assets.rotowire.com/images/teamlogo/baseball/100BAL.png?v=8)
+[Ernesto Martinez](https://www.rotowire.com/baseball/player/ernesto-martinez-14762)
+Goes to Orioles as NRI
 MLB
-Colorado Rockies
-  * ![Colorado Rockies](https://assets.rotowire.com/images/teamlogo/baseball/100COL.png?v=8)
-[Jack Little](https://www.rotowire.com/baseball/player/jack-little-16207)
-Latches on with Rockies
-MLB
-Colorado Rockies
-  * ![Colorado Rockies](https://assets.rotowire.com/images/teamlogo/baseball/100COL.png?v=8)
-[Trei Cruz](https://www.rotowire.com/baseball/player/trei-cruz-16812)
-Goes to Colorado as NRI
-MLB
-Colorado Rockies
+Baltimore Orioles
 
 
 [More MLB News](https://www.rotowire.com/baseball/news.php)
-  * ![Atlanta Hawks](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Onyeka Okongwu](https://www.rotowire.com/basketball/player/onyeka-okongwu-5118)
-Drains four triples in loss
+  * ![Boston Celtics](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)
+Absent from injury report
 NBA
-Atlanta Hawks
-  * ![Atlanta Hawks](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Dyson Daniels](https://www.rotowire.com/basketball/player/dyson-daniels-5385)
-Flirts with triple-double in loss
+Boston Celtics
+  * ![Orlando Magic](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Desmond Bane](https://www.rotowire.com/basketball/player/desmond-bane-5159)
+Continues torrid three-point shooting
 NBA
-Atlanta Hawks
-  * ![Phoenix Suns](https://assets.rotowire.com/images/teamlogo/basketball/100PHX.png?v=10)
-[Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711)
-Erupts for 33 points in blowout win
+Orlando Magic
+  * ![New Orleans Pelicans](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Michael Porter](https://www.rotowire.com/basketball/player/michael-porter-4375)
+Snaps six-game streak of 20-point outings
 NBA
-Phoenix Suns
-  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Karl-Anthony Towns](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741)
-Hits for another double-double
+New Orleans Pelicans
+  * ![Los Angeles Lakers](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
+[Walker Kessler](https://www.rotowire.com/basketball/player/walker-kessler-5644)
+Swats six shots in double-double
 NBA
-New York Knicks
-  * ![New York Knicks](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)
-Solid outing in victory
+Los Angeles Lakers
+  * ![Utah Jazz](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
+[Keyonte George](https://www.rotowire.com/basketball/player/keyonte-george-5899)
+Leads Utah with 25 points, eight assists
 NBA
-New York Knicks
+Utah Jazz
 
 
 [More NBA News](https://www.rotowire.com/basketball/news.php)
+  * ![New England Patriots](https://assets.rotowire.com/images/teamlogo/football/NE.svg?v=12)
+[A.J. Brown](https://www.rotowire.com/football/player/aj-brown-13432)
+Out for rest of regular season
+NFL
+New England Patriots
+  * ![New England Patriots](https://assets.rotowire.com/images/teamlogo/football/NE.svg?v=12)
+[TreVeyon Henderson](https://www.rotowire.com/football/player/treveyon-henderson-18517)
+Cleared to practice Tuesday
+NFL
+New England Patriots
   * ![Detroit Lions](https://assets.rotowire.com/images/teamlogo/football/DET.svg?v=12)
 [Jahmyr Gibbs](https://www.rotowire.com/football/player/jahmyr-gibbs-16808)
 Still targeting Week 15 return
 NFL
 Detroit Lions
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Trevor Lawrence](https://www.rotowire.com/football/player/trevor-lawrence-15357)
-Enters concussion protocol
+  * ![Chicago Bears](https://assets.rotowire.com/images/teamlogo/football/CHI.svg?v=12)
+[Colston Loveland](https://www.rotowire.com/football/player/colston-loveland-18460)
+Not in line to practice in Week 15
 NFL
-Jacksonville Jaguars
-  * ![Jacksonville Jaguars](https://assets.rotowire.com/images/teamlogo/football/JAX.svg?v=12)
-[Bhayshul Tuten](https://www.rotowire.com/football/player/bhayshul-tuten-18524)
-Workhorse role in return
+Chicago Bears
+  * ![Philadelphia Eagles](https://assets.rotowire.com/images/teamlogo/football/PHI.svg?v=12)
+[Joe Milton](https://www.rotowire.com/football/player/joe-milton-17830)
+Hanging on to starting gig
 NFL
-Jacksonville Jaguars
-  * ![Pittsburgh Steelers](https://assets.rotowire.com/images/teamlogo/football/PIT.svg?v=12)
-[Rico Dowdle](https://www.rotowire.com/football/player/rico-dowdle-14657)
-Nets 15 scrimmage yards in loss
-NFL
-Pittsburgh Steelers
-  * ![Pittsburgh Steelers](https://assets.rotowire.com/images/teamlogo/football/PIT.svg?v=12)
-[Mason Rudolph](https://www.rotowire.com/football/player/mason-rudolph-12629)
-Serviceable numbers in loss
-NFL
-Pittsburgh Steelers
+Philadelphia Eagles
 
 
 [More NFL News](https://www.rotowire.com/football/news.php)
-  * ![Philadelphia Flyers](https://assets.rotowire.com/images/teamlogo/hockey/100PHI.png?v=5)
-[Joseph Woll](https://www.rotowire.com/hockey/player/joseph-woll-5203)
-Bailed out in shootout win
+  * ![Colorado Avalanche](https://assets.rotowire.com/images/teamlogo/hockey/100COL.png?v=5)
+[Nathan MacKinnon](https://www.rotowire.com/hockey/player/nathan-mackinnon-4075)
+Could return ahead of Winter Classic
 NHL
-Philadelphia Flyers
-  * ![Florida Panthers](https://assets.rotowire.com/images/teamlogo/hockey/100FLA.png?v=5)
-[Akira Schmid](https://www.rotowire.com/hockey/player/akira-schmid-6440)
-Falls to Philly in shootout
+Colorado Avalanche
+  * ![Calgary Flames](https://assets.rotowire.com/images/teamlogo/hockey/100CGY.png?v=5)
+[Jonathan Huberdeau](https://www.rotowire.com/hockey/player/jonathan-huberdeau-3742)
+Making long-awaited return Tuesday
 NHL
-Florida Panthers
-  * ![Ottawa Senators](https://assets.rotowire.com/images/teamlogo/hockey/100OTT.png?v=5)
-[Tim Stutzle](https://www.rotowire.com/hockey/player/tim-stutzle-6189)
-Lights lamp twice in OT loss
+Calgary Flames
+  * ![Tampa Bay Lightning](https://assets.rotowire.com/images/teamlogo/hockey/100TBL.png?v=5)
+[Nikita Kucherov](https://www.rotowire.com/hockey/player/nikita-kucherov-3828)
+Won't travel to Pittsburgh
 NHL
-Ottawa Senators
-  * ![Ottawa Senators](https://assets.rotowire.com/images/teamlogo/hockey/100OTT.png?v=5)
-[Samuel Ersson](https://www.rotowire.com/hockey/player/samuel-ersson-5935)
-Rattled by Sabres in OT
-NHL
-Ottawa Senators
+Tampa Bay Lightning
   * ![Buffalo Sabres](https://assets.rotowire.com/images/teamlogo/hockey/100BUF.png?v=5)
-[Rasmus Dahlin](https://www.rotowire.com/hockey/player/rasmus-dahlin-5689)
-Two points in win over Sens
+[Ukko-Pekka Luukkonen](https://www.rotowire.com/hockey/player/ukko-pekka-luukkonen-5516)
+Slated to battle Flames
 NHL
 Buffalo Sabres
+  * ![St. Louis Blues](https://assets.rotowire.com/images/teamlogo/hockey/100STL.png?v=5)
+[Joel Hofer](https://www.rotowire.com/hockey/player/joel-hofer-5945)
+Battling Jets on Tuesday
+NHL
+St. Louis Blues
 
 
 [More NHL News](https://www.rotowire.com/hockey/news.php)
 ## Related Stories
+  * [ ![Fantasy Basketball Week 9 Start/Sit: Kingston Flemings, Danny Wolf & More](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/vgfrgs8k267veh5k6egv.jpg) NBA Start/Sit Fantasy Basketball Week 9 Start/Sit: Kingston Flemings, Danny Wolf & More ![Author Image](https://assets.rotowire.com/images/photos/Adam-King.png) Adam King  Dec 14, 26 ](https://www.rotowire.com/basketball/article/fantasy-basketball-week-9-start-sit-kingston-flemings-151572)
   * [ ![NBA Cup Winners and Runners-Up: How Every Finalist Fared in the Playoffs](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/nial4hmqz4gejf2phpsk.jpg) General NBA Article NBA Cup Winners and Runners-Up: How Every Finalist Fared in the Playoffs ![Author Image](https://assets.rotowire.com/images/photos/thomas-leary-2.png) Thomas Leary  Dec 14, 26 ](https://www.rotowire.com/basketball/article/nba-cup-winners-and-runners-up-how-every-finalist-fared-in-the-playoffs-151556)
   * [ ![NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/qs4cvkao0aqbd87ggufv.jpg) NBA Picks NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13 ![Author Image](https://assets.rotowire.com/images/photos/jp-aravena.png) Juan Pablo Aravena  Dec 13, 26 ](https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390)
   * [ ![Fantasy Basketball Waiver Wire Week 9: Best Pickups, Sleepers & Streamers](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/ddsswxl4xjoxbnkdpzu7.jpg) NBA Waiver Wire Fantasy Basketball Waiver Wire Week 9: Best Pickups, Sleepers & Streamers ![Author Image](https://assets.rotowire.com/images/photos/Barner-Mike.png) Mike Barner  Dec 11, 26 ](https://www.rotowire.com/basketball/article/fantasy-basketball-waiver-wire-week-9-pickups-151066)
-  * [ ![Fantasy Basketball Waiver Wire: Week 9 Streaming Targets & NBA Sleepers](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/pd8rypudkxkjxsenevhn.jpg) NBA Waiver Wire Fantasy Basketball Waiver Wire: Week 9 Streaming Targets & NBA Sleepers ![Author Image](https://assets.rotowire.com/images/photos/Adam-King.png) Adam King  Dec 11, 26 ](https://www.rotowire.com/basketball/article/fantasy-basketball-waiver-wire-week-9-streaming-targets-151044)
+  * [ ![Fantasy Basketball Trends: Jenkins, Camara, Hunter, Coward, Mitchell](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/btvdmwjpbx4sezqazvcz.jpg) General NBA Article Fantasy Basketball Trends: Jenkins, Camara, Hunter, Coward, Mitchell ![Author Image](https://assets.rotowire.com/images/photos/dan-bruno-2026.png) Dan Bruno  Dec 15, 26 ](https://www.rotowire.com/basketball/article/fantasy-basketball-trending-players-dec-15-151741)
   * [ ![Best NBA Bets Today: Player Props and Picks for Monday, Dec. 14](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/koyfqowrpbhhi7kbexqf.jpg) NBA Picks Best NBA Bets Today: Player Props and Picks for Monday, Dec. 14 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png) Alex Barutha  Dec 14, 26 ](https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-dec-14-151656)
   * [ ![NBA's Most Miserable Fanbases of 2026-27: Ranking All 30 Teams](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/luruw1kt7pjzultejobf.jpg) General NBA Article NBA's Most Miserable Fanbases of 2026-27: Ranking All 30 Teams ![Author Image](https://assets.rotowire.com/images/photos/thomas-leary-2.png) Thomas Leary  Dec 14, 26 ](https://www.rotowire.com/basketball/article/nbas-most-miserable-fanbases-of-2026-27-ranking-all-30-teams-151624)
   * [ ![Yahoo High Score Heroes Week 9: Flagg, Giannis, Morant, Jenkins Top Picks](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/pzsdrsf2fbsld1g5njby.jpg) General NBA Article Yahoo High Score Heroes Week 9: Flagg, Giannis, Morant, Jenkins Top Picks ![Author Image](https://assets.rotowire.com/images/photos/Blanco-Juan.png) Juan Carlos Blanco  Dec 14, 26 ](https://www.rotowire.com/basketball/article/yahoo-high-score-heroes-week-9-fantasy-basketball-picks-151580)
@@ -192,11 +192,10 @@ Buffalo Sabres
   * [ ![NBA Cup Winners and Runners-Up: How Every Finalist Fared in the Playoffs](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/nial4hmqz4gejf2phpsk.jpg) General NBA Article NBA Cup Winners and Runners-Up: How Every Finalist Fared in the Playoffs ![Author Image](https://assets.rotowire.com/images/photos/thomas-leary-2.png) Thomas Leary  Dec 14, 26 ](https://www.rotowire.com/basketball/article/nba-cup-winners-and-runners-up-how-every-finalist-fared-in-the-playoffs-151556)
   * [ ![NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/qs4cvkao0aqbd87ggufv.jpg) NBA Picks NBA Best Bets and Predictions Today: Player Props & Picks for Sunday, Dec. 13 ![Author Image](https://assets.rotowire.com/images/photos/jp-aravena.png) Juan Pablo Aravena  Dec 13, 26 ](https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-sunday-dec-13-151390)
   * [ ![Fantasy Basketball Waiver Wire Week 9: Best Pickups, Sleepers & Streamers](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/ddsswxl4xjoxbnkdpzu7.jpg) NBA Waiver Wire Fantasy Basketball Waiver Wire Week 9: Best Pickups, Sleepers & Streamers ![Author Image](https://assets.rotowire.com/images/photos/Barner-Mike.png) Mike Barner  Dec 11, 26 ](https://www.rotowire.com/basketball/article/fantasy-basketball-waiver-wire-week-9-pickups-151066)
-  * [ ![Fantasy Basketball Waiver Wire: Week 9 Streaming Targets & NBA Sleepers](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/pd8rypudkxkjxsenevhn.jpg) NBA Waiver Wire Fantasy Basketball Waiver Wire: Week 9 Streaming Targets & NBA Sleepers ![Author Image](https://assets.rotowire.com/images/photos/Adam-King.png) Adam King  Dec 11, 26 ](https://www.rotowire.com/basketball/article/fantasy-basketball-waiver-wire-week-9-streaming-targets-151044)
+  * [ ![Fantasy Basketball Trends: Jenkins, Camara, Hunter, Coward, Mitchell](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/btvdmwjpbx4sezqazvcz.jpg) General NBA Article Fantasy Basketball Trends: Jenkins, Camara, Hunter, Coward, Mitchell ![Author Image](https://assets.rotowire.com/images/photos/dan-bruno-2026.png) Dan Bruno  Dec 15, 26 ](https://www.rotowire.com/basketball/article/fantasy-basketball-trending-players-dec-15-151741)
   * [ ![Best NBA Bets Today: Player Props and Picks for Monday, Dec. 14](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/koyfqowrpbhhi7kbexqf.jpg) NBA Picks Best NBA Bets Today: Player Props and Picks for Monday, Dec. 14 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png) Alex Barutha  Dec 14, 26 ](https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-monday-dec-14-151656)
   * [ ![NBA's Most Miserable Fanbases of 2026-27: Ranking All 30 Teams](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/luruw1kt7pjzultejobf.jpg) General NBA Article NBA's Most Miserable Fanbases of 2026-27: Ranking All 30 Teams ![Author Image](https://assets.rotowire.com/images/photos/thomas-leary-2.png) Thomas Leary  Dec 14, 26 ](https://www.rotowire.com/basketball/article/nbas-most-miserable-fanbases-of-2026-27-ranking-all-30-teams-151624)
   * [ ![Yahoo High Score Heroes Week 9: Flagg, Giannis, Morant, Jenkins Top Picks](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/pzsdrsf2fbsld1g5njby.jpg) General NBA Article Yahoo High Score Heroes Week 9: Flagg, Giannis, Morant, Jenkins Top Picks ![Author Image](https://assets.rotowire.com/images/photos/Blanco-Juan.png) Juan Carlos Blanco  Dec 14, 26 ](https://www.rotowire.com/basketball/article/yahoo-high-score-heroes-week-9-fantasy-basketball-picks-151580)
-  * [ ![Fantasy Basketball Week 9 Start/Sit: Kingston Flemings, Danny Wolf & More](https://res.cloudinary.com/rotowire/image/upload/ar_1:1,c_fill,dpr_1.0,f_auto,g_auto:custom_no_override,q_auto,w_1100/vgfrgs8k267veh5k6egv.jpg) NBA Start/Sit Fantasy Basketball Week 9 Start/Sit: Kingston Flemings, Danny Wolf & More ![Author Image](https://assets.rotowire.com/images/photos/Adam-King.png) Adam King  Dec 14, 26 ](https://www.rotowire.com/basketball/article/fantasy-basketball-week-9-start-sit-kingston-flemings-151572)
 
 
 ### Betting Latest
