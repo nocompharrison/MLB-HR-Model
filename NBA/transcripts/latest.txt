@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-15 | updated 2026-12-15 18:06 ET
+# NBA transcripts | 2026-12-15 | updated 2026-12-15 18:35 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 17 files in NBA/transcripts/2026-12-15:
 NBA/transcripts/2026-12-15/2ca92iOLMXc_PickDawgz_NBA_Picks_Tuesday_12_15_26_Jay_s_NBA_Jam_Session.txt
@@ -24,10 +24,8 @@ UPCOMING ActionNetwork gwJPBYMsgOo Top NBA Picks, Player Props & Best Bets for W
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-DEFER   WagerTalk AbZG6iDoD98 NBA Picks Today: Wednesday Best Bets & Betting Odds | Profit  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NEW     NBA/transcripts/2026-12-15/igO0zJXd7Bw_WagerTalk_NBA_Picks_Today_Tuesday_Best_Bets_Betting_Odds_Profit_Picks_12_15.txt  (2,736 words)
-NEW     NBA/transcripts/2026-12-15/wZpJQXo0PSs_WagerTalk_NBA_Picks_Today_Tuesday_Best_Bets_Betting_Odds_Profit_Picks_12_15.txt  (2,700 words)
 UPCOMING WagerTalk 5EtmuKOqtIY NBA Picks Today: Wednesday Best Bets & Betting Odds | Profit  (not aired yet - scheduled for 12/16/26 1:30PM)
+UPCOMING WagerTalk AbZG6iDoD98 NBA Picks Today: Wednesday Best Bets & Betting Odds | Profit  (not aired yet - scheduled for 12/16/26 1:30PM)
 UPCOMING RotoGrinders fYOq9yEzP7c NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/16/2  (not aired yet - scheduled for 12/16/26 5:40PM)
 UPCOMING RotoGrinders v3eeAxo4-pE NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/15/2  (not aired yet - scheduled for 12/15/26 7:15PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
@@ -50,5 +48,3 @@ NOCAPS  FantasyAlarm f0IFkEESepA NBA DFS Picks Today 12/15 | DraftKings Lineup S
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
