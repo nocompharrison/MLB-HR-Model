@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-wednesday-dec-16-151953 | fetched: 2026-12-16 16:11 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-wednesday-dec-16-151953 | fetched: 2026-12-16 18:09 ET -->
 
 # Best NBA Player Props Today: SGA, Booker, Towns, Flagg, Thompson, Dec. 16
 Get the best NBA bets today, with five expert player prop picks on points, PRA and defensive stats, plus odds from top sportsbooks for Wednesday's Dec. 16 NBA slate.
@@ -22,31 +22,31 @@ _DraftKings, 12:11 PM ET_
 **Alex Barutha** : There's a blowout risk here, but there also probably won't be a better chance for a huge SGA than going up against the Kings. He already dropped 37 points against them earlier in the year, and he's averaging 30.6 points across his past eight games. Over the past 10 games, the Kings are allowing the 7th-most points per 48 minutes (114.2).
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | SAC @ OKC
-Shai Gilgeous-Alexander Over 31.5 Points-110
+Shai Gilgeous-Alexander Over 31.5 Points-117
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.55](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.27](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 4:08 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:06 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711) under 24.5 points (-105) at Detroit Pistons
 _theScore, 12:12 PM ET_
 **Alex Barutha** : For as good as Booker is, he still has major fluctuations in his scoring production. And I would rather not bet on someone unsteady going up against the Pistons. Across the past 10 games, Detroit is allowing the second-fewest points per 48 minutes (102.7).
 theScore Bet
 NBA Player Prop | PHX @ DET
-Devin Booker Under 24.5 Points-125
+Devin Booker Under 24.5 Points-120
 **New user offer** Bet Reset up to $1,000
-[Claim Offer](https://bet.rotowire.com/thescore-bet/offer/29923)[Bet $10 to win $8](https://bet.rotowire.com/thescore-bet/offer/29923)
+[Claim Offer](https://bet.rotowire.com/thescore-bet/offer/29923)[Bet $10 to win $8.33](https://bet.rotowire.com/thescore-bet/offer/29923)
 Estimate only. Odds can change and excludes fees.
-Odds as of 4:08 PM EST. $10 deposit minimum. Bonus bets expire after 7 days. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:06 PM EST. $10 deposit minimum. Bonus bets expire after 7 days. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Karl-Anthony Towns**](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741)**over 33.5 points + rebounds (-119) at New Orleans Pelicans**
 _DraftKings Sportsbook, 1pm ET_
 While the Pels are playing more-respectable ball of late, they're still a poor rebounding team and don't have a great matchup for [Karl-Anthony Towns](https://www.rotowire.com/basketball/player/karl-anthony-towns-3741), who l expect to eat against [Yves Missi](https://www.rotowire.com/basketball/player/yves-missi-6268) and [Derik Queen](https://www.rotowire.com/basketball/player/derik-queen-6541). Even with a handful of lower-scoring games of late, KAT is still averaging 34 PTS+REB/G over his last 10. And last time he faced the Pelicans, he went for 21 points and 14 boards in just 25 minutes.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | NYK @ NOP
-Karl-Anthony Towns Over 37.5 Pts+Reb+Ast-119
+Karl-Anthony Towns Over 37.5 Pts+Reb+Ast-118
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.20](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.24](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 4:08 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:06 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [**Cooper Flagg**](https://www.rotowire.com/basketball/player/cooper-flagg-6548)**3+ blocks + steals (-115) at Brooklyn Nets**
 _DraftKings Sportsbook, 1pm ET_
 I'm certainly not going to dissuade anyone from targeting any Flagg props tonight, but keep in mind [Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186) (thumb) will return to action. So that pushes me more toward this defensive prop, which Flagg has hit in five of his last six games. He faces a Nest team that doesn't surrender many blocks but ranks 28th in turnover rate and opponent steals per game. Already this season, Flagg has 10 games in which he's hit this number with steals alone.
@@ -55,11 +55,11 @@ _DraftKings Sportsbook, 1pm ET_
 I like this a lot more if [Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404) misses another game with an illness — a distinct possibility given the matchup — but either way this is still a very attainable number for Thompson, who's coming off of a 26-17-6 game on Monday against the Knicks. Thompson already went for 23-4-3 against Milwaukee earlier in the year (in a 32-point blowout) and the Bucks are a bottom-10 rebounding team, 28th in assists allowed, 28th in points allowed and 29th in defensive rating over the last 10 games.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | MIL @ HOU
-Amen Thompson Over 27.5 Pts+Reb+Ast-120
+Amen Thompson Over 28.5 Pts+Reb+Ast-105
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.17](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.76](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 4:08 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:06 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)
