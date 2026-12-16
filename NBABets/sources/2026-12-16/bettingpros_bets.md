@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-16 11:12 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-16 16:11 ET -->
 
 
 ---
@@ -55,6 +55,7 @@ Miami has scored at least 125 in three of its last four, and Memphis has hit 135
 ### **Does Luka Dončić's status affect the Lakers vs. Timberwolves pick?**
 Yes. Dončić is questionable, and his return would improve the Lakers' chances of clearing their side of the prop. Both teams need at least 113 points for the pick to cash.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001795108161-4LBAS5XA-X9W4&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)
 
 
 
@@ -711,12 +712,12 @@ _Pick and analysis by [Phil Wood](https://www.bettingpros.com/articles/author/ph
 
 ## Related articles
 
+*   [NHL Picks & Predictions: Wednesday (12/16)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-16/)
 *   [NBA Picks & Predictions: Wednesday (12/16)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
 *   [College Football Picks & Predictions: San Juan Bowl (Wednesday)](https://www.bettingpros.com/articles/college-football-picks-predictions-san-juan-bowl-wednesday-december-16-2026/)
 *   [Best Wizards vs. Celtics NBA Props & Picks (Wednesday)](https://www.bettingpros.com/articles/best-wizards-vs-celtics-nba-props-picks-wednesday-december-16-2026/)
 *   [NHL Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 *   [NBA Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
-*   [College Football Picks: Kennesaw State vs. Tulsa (2026 Salute to Veterans Bowl)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)
 
@@ -724,7 +725,7 @@ _Pick and analysis by [Phil Wood](https://www.bettingpros.com/articles/author/ph
 
 Current Article|2 min read
 
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/luka_doncic_lakers-2-65x65.jpg/65x65.webp)Next Up: NBA Picks & Predictions: Wednesday (12/16)[Next Article](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
+![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Ivar_Stenberg_Sharks-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Wednesday (12/16)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-16/)
 
 Start here!
 ## New to BettingPros?
@@ -740,10 +741,10 @@ Create a BettingPros account and sync your sportsbooks for free!
 ## Partner Offers
 
 *   [![Image 20: Logo for Novig](https://www.bettingpros.com/assets/images/books/novig-icon.svg)Novig Deposit $10, Get $50](https://btng.pro/ZL6ZMc)
-*   [![Image 21: Logo for Polymarket US](https://www.bettingpros.com/assets/images/books/polymarket-usa-icon.webp)Polymarket US Deposit $10, Get $25](https://btng.pro/D1wLDQ)
-*   [![Image 22: Logo for Plus500](https://www.bettingpros.com/assets/images/books/plus500-icon.webp)Plus500 Trade $10, Get $20](https://btng.pro/MxFTo3)
-*   [![Image 23: Logo for DraftKings Pick6](https://www.bettingpros.com/assets/images/books/draftkings-pick6-icon.webp)DraftKings Pick6 Spend $5, Get $25](https://btng.pro/yBY6om)
-*   [![Image 24: Logo for Betr](https://www.bettingpros.com/assets/images/books/betr-icon.png)Betr Four No Sweat Tokens up to $200](https://btng.pro/TArbRX)
+*   [![Image 21: Logo for FanDuel](https://www.bettingpros.com/assets/images/books/fanduel-logo-square.png)FanDuel Bet $5, Get $200](https://btng.pro/Op5Moy)
+*   [![Image 22: Logo for Polymarket US](https://www.bettingpros.com/assets/images/books/polymarket-usa-icon.webp)Polymarket US Deposit $10, Get $25](https://btng.pro/D1wLDQ)
+*   [![Image 23: Logo for DraftKings](https://www.bettingpros.com/assets/images/books/draftkings-logo-square.png)DraftKings Spend $5, Get $150 (Paid over 14 days)](https://btng.pro/FMwkO6)
+*   [![Image 24: Logo for bet365](https://www.bettingpros.com/assets/images/books/bet365-icon.webp)bet365 See Promo Details](https://btng.pro/fwEpw5)
 
 Click to view more sportsbook offers
 
@@ -781,41 +782,41 @@ Join
 
 ## Recent Articles
 
-[![Image 27: Article image](https://www.bettingpros.com/img/luka_doncic_lakers-2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
+[![Image 27: Article image](https://www.bettingpros.com/img/Ivar_Stenberg_Sharks-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-16/)
+
+[NHL Picks & Predictions: Wednesday (12/16)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-16/)
+
+[3 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+
+[![Image 28: Article image](https://www.bettingpros.com/img/luka_doncic_lakers-2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
 
 [NBA Picks & Predictions: Wednesday (12/16)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
-[![Image 28: Article image](https://www.bettingpros.com/img/college_football_generic_2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-san-juan-bowl-wednesday-december-16-2026/)
+[![Image 29: Article image](https://www.bettingpros.com/img/college_football_generic_2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-san-juan-bowl-wednesday-december-16-2026/)
 
 [College Football Picks & Predictions: San Juan Bowl (Wednesday)](https://www.bettingpros.com/articles/college-football-picks-predictions-san-juan-bowl-wednesday-december-16-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/joe-williams/)
+[9 hours ago](https://www.bettingpros.com/articles/author/joe-williams/)
 
-[![Image 29: Article image](https://www.bettingpros.com/img/JAYSON_TATUM_CELTICS_14-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-wizards-vs-celtics-nba-props-picks-wednesday-december-16-2026/)
+[![Image 30: Article image](https://www.bettingpros.com/img/JAYSON_TATUM_CELTICS_14-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-wizards-vs-celtics-nba-props-picks-wednesday-december-16-2026/)
 
 [Best Wizards vs. Celtics NBA Props & Picks (Wednesday)](https://www.bettingpros.com/articles/best-wizards-vs-celtics-nba-props-picks-wednesday-december-16-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[9 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/Artemi_Panarin_Kings-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
+[![Image 31: Article image](https://www.bettingpros.com/img/Artemi_Panarin_Kings-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 
 [NHL Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 
-[21 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+[1 day ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
 
-[![Image 31: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
+[![Image 32: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 
 [NBA Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 
 [1 day ago](https://www.bettingpros.com/articles/author/philip-wood/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/baylor_hayes_tulsa_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
-
-[College Football Picks: Kennesaw State vs. Tulsa (2026 Salute to Veterans Bowl)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/colton-pool/)
 
 * * *
 
@@ -825,7 +826,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 Teasers Strategy Guide](https://www.bettingpros.com/articles/teasers-strategy-guide-for-sports-betting/)
+*   [Betting 101 How to Predict Line Movements](https://www.bettingpros.com/articles/how-to-predict-line-movements-in-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -883,7 +884,7 @@ BettingPros App Betting Systems![Image 33: Line alert example image](https://www
  Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
 
-![Image 35](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797437514-P20T6H5X-2Q4Q&halo_id=060ixfkju6a659b9e9e9f66666666666666uooywi0e0y6g6m6m6o000000000000)![Image 36](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797437514-P20T6H5X-2Q4Q)![Image 37](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797437514-P20T6H5X-2Q4Q&adnxs_id=$UID&gdpr=0)![Image 38](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797437514-P20T6H5X-2Q4Q%26auid%3DAU1D-0100-001797437514-P20T6H5X-2Q4Q&gdpr=0)![Image 39](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797437514-P20T6H5X-2Q4Q&gdpr=0)![Image 40](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797437514-P20T6H5X-2Q4Q&gdpr=0)![Image 41](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797437514-P20T6H5X-2Q4Q&gdpr=0)![Image 42](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797437514-P20T6H5X-2Q4Q&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797437514-P20T6H5X-2Q4Q%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 43](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzQzNzUxNC1QMjBUNkg1WC0yUTRR&id=AU1D-0100-001797437514-P20T6H5X-2Q4Q&gdpr=0)![Image 44](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797437514-P20T6H5X-2Q4Q)![Image 45](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797437514-P20T6H5X-2Q4Q&uid=[UID]&gdpr=0)![Image 46](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797437514-P20T6H5X-2Q4Q%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 35](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797455436-2UXLA9B1-WIYO&halo_id=060ixflju6a659796989a66666666666666uoo0wi0e0y6260646e000000000000)![Image 36](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797455436-2UXLA9B1-WIYO)![Image 37](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797455436-2UXLA9B1-WIYO&adnxs_id=$UID&gdpr=0)![Image 38](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797455436-2UXLA9B1-WIYO%26auid%3DAU1D-0100-001797455436-2UXLA9B1-WIYO&gdpr=0)![Image 39](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797455436-2UXLA9B1-WIYO&gdpr=0)![Image 40](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797455436-2UXLA9B1-WIYO&gdpr=0)![Image 41](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797455436-2UXLA9B1-WIYO&gdpr=0)![Image 42](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797455436-2UXLA9B1-WIYO&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797455436-2UXLA9B1-WIYO%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 43](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzQ1NTQzNi0yVVhMQTlCMS1XSVlP&id=AU1D-0100-001797455436-2UXLA9B1-WIYO&gdpr=0)![Image 44](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797455436-2UXLA9B1-WIYO)![Image 45](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797455436-2UXLA9B1-WIYO&uid=[UID]&gdpr=0)![Image 46](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797455436-2UXLA9B1-WIYO%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 
@@ -1538,12 +1539,12 @@ _Pick and analysis by [Phil Wood](https://www.bettingpros.com/articles/author/ph
 
 ## Related articles
 
+*   [NHL Picks & Predictions: Wednesday (12/16)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-16/)
 *   [NBA Picks & Predictions: Wednesday (12/16)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
 *   [College Football Picks & Predictions: San Juan Bowl (Wednesday)](https://www.bettingpros.com/articles/college-football-picks-predictions-san-juan-bowl-wednesday-december-16-2026/)
 *   [Best Lakers vs. Timberwolves NBA Props & Picks (Wednesday)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-wednesday-december-16-2026/)
 *   [NHL Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 *   [NBA Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
-*   [College Football Picks: Kennesaw State vs. Tulsa (2026 Salute to Veterans Bowl)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)
 
@@ -1551,7 +1552,7 @@ _Pick and analysis by [Phil Wood](https://www.bettingpros.com/articles/author/ph
 
 Current Article|2 min read
 
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/luka_doncic_lakers-2-65x65.jpg/65x65.webp)Next Up: NBA Picks & Predictions: Wednesday (12/16)[Next Article](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
+![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Ivar_Stenberg_Sharks-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Wednesday (12/16)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-16/)
 
 Start here!
 ## New to BettingPros?
@@ -1567,10 +1568,10 @@ Create a BettingPros account and sync your sportsbooks for free!
 ## Partner Offers
 
 *   [![Image 20: Logo for Novig](https://www.bettingpros.com/assets/images/books/novig-icon.svg)Novig Deposit $10, Get $50](https://btng.pro/ZL6ZMc)
-*   [![Image 21: Logo for FanDuel](https://www.bettingpros.com/assets/images/books/fanduel-logo-square.png)FanDuel Bet $5, Get $200](https://btng.pro/Op5Moy)
-*   [![Image 22: Logo for Polymarket US](https://www.bettingpros.com/assets/images/books/polymarket-usa-icon.webp)Polymarket US Deposit $10, Get $25](https://btng.pro/D1wLDQ)
-*   [![Image 23: Logo for DraftKings](https://www.bettingpros.com/assets/images/books/draftkings-logo-square.png)DraftKings Spend $5, Get $150 (Paid over 14 days)](https://btng.pro/FMwkO6)
-*   [![Image 24: Logo for bet365](https://www.bettingpros.com/assets/images/books/bet365-icon.webp)bet365 See Promo Details](https://btng.pro/fwEpw5)
+*   [![Image 21: Logo for Polymarket US](https://www.bettingpros.com/assets/images/books/polymarket-usa-icon.webp)Polymarket US Deposit $10, Get $25](https://btng.pro/D1wLDQ)
+*   [![Image 22: Logo for Plus500](https://www.bettingpros.com/assets/images/books/plus500-icon.webp)Plus500 Trade $10, Get $20](https://btng.pro/MxFTo3)
+*   [![Image 23: Logo for DraftKings Pick6](https://www.bettingpros.com/assets/images/books/draftkings-pick6-icon.webp)DraftKings Pick6 Spend $5, Get $25](https://btng.pro/yBY6om)
+*   [![Image 24: Logo for Betr](https://www.bettingpros.com/assets/images/books/betr-icon.png)Betr Four No Sweat Tokens up to $200](https://btng.pro/TArbRX)
 
 Click to view more sportsbook offers
 
@@ -1608,41 +1609,41 @@ Join
 
 ## Recent Articles
 
-[![Image 27: Article image](https://www.bettingpros.com/img/luka_doncic_lakers-2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
+[![Image 27: Article image](https://www.bettingpros.com/img/Ivar_Stenberg_Sharks-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-16/)
+
+[NHL Picks & Predictions: Wednesday (12/16)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-16/)
+
+[3 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+
+[![Image 28: Article image](https://www.bettingpros.com/img/luka_doncic_lakers-2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
 
 [NBA Picks & Predictions: Wednesday (12/16)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
-[![Image 28: Article image](https://www.bettingpros.com/img/college_football_generic_2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-san-juan-bowl-wednesday-december-16-2026/)
+[![Image 29: Article image](https://www.bettingpros.com/img/college_football_generic_2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-san-juan-bowl-wednesday-december-16-2026/)
 
 [College Football Picks & Predictions: San Juan Bowl (Wednesday)](https://www.bettingpros.com/articles/college-football-picks-predictions-san-juan-bowl-wednesday-december-16-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/joe-williams/)
+[9 hours ago](https://www.bettingpros.com/articles/author/joe-williams/)
 
-[![Image 29: Article image](https://www.bettingpros.com/img/lamelo_ball_timberwolves_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-wednesday-december-16-2026/)
+[![Image 30: Article image](https://www.bettingpros.com/img/lamelo_ball_timberwolves_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-wednesday-december-16-2026/)
 
 [Best Lakers vs. Timberwolves NBA Props & Picks (Wednesday)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-wednesday-december-16-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[9 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/Artemi_Panarin_Kings-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
+[![Image 31: Article image](https://www.bettingpros.com/img/Artemi_Panarin_Kings-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 
 [NHL Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-15/)
 
-[21 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+[1 day ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
 
-[![Image 31: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
+[![Image 32: Article image](https://www.bettingpros.com/img/Victor_Wembanyama_spurs_15-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 
 [NBA Picks & Predictions: Tuesday (12/15)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/)
 
 [1 day ago](https://www.bettingpros.com/articles/author/philip-wood/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/baylor_hayes_tulsa_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
-
-[College Football Picks: Kennesaw State vs. Tulsa (2026 Salute to Veterans Bowl)](https://www.bettingpros.com/articles/college-football-picks-kennesaw-state-vs-tulsa-2026-salute-to-veterans-bowl-tuesday-december-15/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/colton-pool/)
 
 * * *
 
@@ -1773,5 +1774,5 @@ Allow All
 
 [![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
-![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797437543-QU1A8456-3P5U&halo_id=060ixflju6a65989b9c9766666666666666uoo0wi0e0y646g6i62000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797437543-QU1A8456-3P5U)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797437543-QU1A8456-3P5U&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797437543-QU1A8456-3P5U%26auid%3DAU1D-0100-001797437543-QU1A8456-3P5U&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797437543-QU1A8456-3P5U&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797437543-QU1A8456-3P5U&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797437543-QU1A8456-3P5U&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797437543-QU1A8456-3P5U&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797437543-QU1A8456-3P5U%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzQzNzU0My1RVTFBODQ1Ni0zUDVV&id=AU1D-0100-001797437543-QU1A8456-3P5U&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797437543-QU1A8456-3P5U)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797437543-QU1A8456-3P5U&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797437543-QU1A8456-3P5U%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797455465-GQJOAKOP-P43X&halo_id=060ixfkju6a659796989a66666666666666uooywi0e0y6260646e000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797455465-GQJOAKOP-P43X)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797455465-GQJOAKOP-P43X&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797455465-GQJOAKOP-P43X%26auid%3DAU1D-0100-001797455465-GQJOAKOP-P43X&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797455465-GQJOAKOP-P43X&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797455465-GQJOAKOP-P43X&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797455465-GQJOAKOP-P43X&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797455465-GQJOAKOP-P43X&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797455465-GQJOAKOP-P43X%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzQ1NTQ2NS1HUUpPQUtPUC1QNDNY&id=AU1D-0100-001797455465-GQJOAKOP-P43X&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797455465-GQJOAKOP-P43X)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797455465-GQJOAKOP-P43X&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797455465-GQJOAKOP-P43X%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
