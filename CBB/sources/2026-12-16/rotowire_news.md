@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-16 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-16 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,136 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Jasper Johnson](https://www.rotowire.com/cbasketball/player/jasper-johnson-26014)
+Out vs. Southern
+**G** Oregon
+Upper Body
+December 16, 2026
+Johnson is out for Wednesday's game against Southern due to an upper-body injury, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2133316288529457662) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Colorado](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado.png?v=16)
+[Ian Inman](https://www.rotowire.com/cbasketball/player/ian-inman-26217)
+Explodes for 32 off bench
+**F** Colorado
+December 16, 2026
+Inman posted 32 points (11-16 FG, 8-13 3Pt, 2-2 FT) over 22 minutes during Tuesday's 99-79 victory over Cal Poly.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BYU](https://assets.rotowire.com/images/teamlogo/cbasketball/BYU.png?v=16)
+[Nate Pickens](https://www.rotowire.com/cbasketball/player/nate-pickens-21779)
+Catches fire off bench
+**G** BYU
+December 16, 2026
+Pickens finished Tuesday's 106-57 win over Weber State with 16 points (6-8 FG, 4-4 3Pt), two assists and five steals over 22 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Wake Forest](https://assets.rotowire.com/images/teamlogo/cbasketball/Wake-Forest.png?v=16)
+[Xander Pintelon](https://www.rotowire.com/cbasketball/player/xander-pintelon-26180)
+Strong showing off bench Tuesday
+**F** Wake Forest
+December 16, 2026
+Pintelon ended with 14 points (5-9 FG, 4-7 3Pt), seven rebounds, two assists and four blocks across 21 minutes during Tuesday's 96-61 win over Gardner-Webb.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Clemson](https://assets.rotowire.com/images/teamlogo/cbasketball/Clemson.png?v=16)
+[Liutauras Lelevicius](https://www.rotowire.com/cbasketball/player/liutauras-lelevicius-23791)
+Goes for 20 points Tuesday
+**G** Clemson
+December 16, 2026
+Lelevicius recorded 20 points (5-7 FG, 1-1 3Pt, 9-10 FT), seven rebounds, three assists, one block and one steal across 31 minutes during Tuesday's 66-57 victory over South Carolina.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BYU](https://assets.rotowire.com/images/teamlogo/cbasketball/BYU.png?v=16)
+[Bruce Branch](https://www.rotowire.com/cbasketball/player/bruce-branch-28179)
+Complete performance
+**F** BYU
+December 16, 2026
+Branch racked up 24 points (9-15 FG, 1-3 3Pt, 5-7 FT), seven rebounds, three assists, one block and four steals over 25 minutes during Tuesday's 106-57 victory over Weber State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Pittsburgh](https://assets.rotowire.com/images/teamlogo/cbasketball/Pittsburgh.png?v=16)
+[Baye Ndongo](https://www.rotowire.com/cbasketball/player/baye-ndongo-22525)
+Records impressive double-double
+**F** Pittsburgh
+December 16, 2026
+Ndongo posted 28 points (12-16 FG, 1-4 3Pt, 3-4 FT), 11 rebounds, four assists, four blocks and one steal across 35 minutes during Tuesday's 93-67 win over Drexel.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![North Carolina](https://assets.rotowire.com/images/teamlogo/cbasketball/North-Carolina.png?v=16)
+[Matt Able](https://www.rotowire.com/cbasketball/player/matt-able-26288)
+Scores 28 points in rivalry win
+**G** North Carolina
+December 16, 2026
+Able amassed 28 points (7-15 FG, 5-7 3Pt, 9-10 FT) and four rebounds in 33 minutes during Tuesday's 86-84 victory over NC State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![North Carolina State](https://assets.rotowire.com/images/teamlogo/cbasketball/North-Carolina-State.png?v=16)
+[Paul McNeil](https://www.rotowire.com/cbasketball/player/paul-mcneil-23556)
+Explodes for 33 points Tuesday
+**G** North Carolina State
+December 16, 2026
+McNeil logged 33 points (8-18 FG, 8-15 3Pt, 9-9 FT), five rebounds, two assists and one steal across 39 minutes during Tuesday's 86-84 loss to North Carolina.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Duke](https://assets.rotowire.com/images/teamlogo/cbasketball/Duke.png?v=16)
+[John Blackwell](https://www.rotowire.com/cbasketball/player/john-blackwell-22380)
+Scores team-high 17 points
+**G** Duke
+December 16, 2026
+Blackwell racked up 17 points (6-11 FG, 2-6 3Pt, 3-5 FT), 10 rebounds, three assists and one block across 32 minutes during Tuesday's 80-69 win over Campbell.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Kentucky](https://assets.rotowire.com/images/teamlogo/cbasketball/Kentucky.png?v=16)
+[Ousmane N'Diaye](https://www.rotowire.com/cbasketball/player/ousmane-ndiaye-27893)
+Considered day-to-day
+**F** Kentucky
+Undisclosed
+December 16, 2026
+N'Diaye is day-to-day with an ankle sprain, [Jack Pilgrim of On3.com](https://www.on3.com/teams/kentucky-wildcats/news/kentucky-mbb-shares-update-on-ousmane-ndiayes-status-ahead-of-cbs-sports-classic/) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Creighton](https://assets.rotowire.com/images/teamlogo/cbasketball/Creighton.png?v=16)
+[Austin Swartz](https://www.rotowire.com/cbasketball/player/austin-swartz-23553)
+Scored 19 in Tuesday's win
+**G** Creighton
+December 16, 2026
+Swartz registered 19 points (6-9 FG, 5-7 3Pt, 2-2 FT), five rebounds, three assists and one steal in 28 minutes during Tuesday's 85-53 win over Mount St. Mary's.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Creighton](https://assets.rotowire.com/images/teamlogo/cbasketball/Creighton.png?v=16)
+[BJ Davis](https://www.rotowire.com/cbasketball/player/bj-davis-22568)
+Scores 18 in Tuesday's win
+**G** Creighton
+December 16, 2026
+Davis ended Tuesday's 85-53 victory over Mount St. Mary's with 18 points (7-15 FG, 3-6 3Pt, 1-1 FT), four rebounds, four assists and two steals across 26 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
+[Roddie Anderson](https://www.rotowire.com/cbasketball/player/roddie-anderson-21390)
+Solid in Tuesday's win
+**G** Seton Hall
+December 16, 2026
+Anderson closed Tuesday's 76-61 win over UNCG with 13 points (3-9 FG, 1-3 3Pt, 6-6 FT), six rebounds, four assists and two steals across 35 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Connecticut](https://assets.rotowire.com/images/teamlogo/cbasketball/Connecticut.png?v=16)
+[Oskar Giltay](https://www.rotowire.com/cbasketball/player/oskar-giltay-26029)
+Dominant in Tuesday's win
+**F** Connecticut
+December 16, 2026
+Giltay recorded 21 points (6-8 FG, 9-10 FT), 13 rebounds, one assist and one block across 25 minutes during Tuesday's 97-54 win over Delaware State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Connecticut](https://assets.rotowire.com/images/teamlogo/cbasketball/Connecticut.png?v=16)
+[Braylon Mullins](https://www.rotowire.com/cbasketball/player/braylon-mullins-26057)
+Drops 23 in win
+**G** Connecticut
+December 16, 2026
+Mullins ended Tuesday's 97-54 victory over Delaware State with 23 points (7-13 FG, 3-7 3Pt, 6-6 FT), five rebounds, two assists and one steal over 28 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Troy](https://assets.rotowire.com/images/teamlogo/cbasketball/Troy.png?v=16)
 [Donovan Oday](https://www.rotowire.com/cbasketball/player/donovan-oday-21159)
 Will sit Wednesday
@@ -82,138 +212,6 @@ Puts up season-high 13 points
 **G** South Carolina
 December 16, 2026
 Hannah contributed a team-high 13 points (5-8 FG, 1-2 3Pt, 2-5 FT), five rebounds and two steals over 20 minutes during Tuesday's 66-57 loss to Clemson.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Auburn](https://assets.rotowire.com/images/teamlogo/cbasketball/Auburn.png?v=16)
-[Tahaad Pettiford](https://www.rotowire.com/cbasketball/player/tahaad-pettiford-23426)
-Scores team-high 15
-**G** Auburn
-December 16, 2026
-Pettiford provided 15 points (6-13 FG, 3-5 3Pt), two rebounds, four assists, one block and one steal across 24 minutes during Tuesday's 87-64 win over Middle Tennessee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Auburn](https://assets.rotowire.com/images/teamlogo/cbasketball/Auburn.png?v=16)
-[Bukky Oboye](https://www.rotowire.com/cbasketball/player/bukky-oboye-22623)
-Scores 12, grabs eight boards
-**C** Auburn
-December 16, 2026
-Oboye closed Tuesday's 87-64 win over Middle Tennessee with 12 points (5-6 FG, 1-1 3Pt, 1-1 FT), a season-high eight rebounds, three blocks and one steal across 18 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Auburn](https://assets.rotowire.com/images/teamlogo/cbasketball/Auburn.png?v=16)
-[Caleb Williams](https://www.rotowire.com/cbasketball/player/caleb-williams-28224)
-Scores season-high 14
-**G** Auburn
-December 16, 2026
-Williams had a season-high 14 points (6-10 FG, 0-4 3Pt, 2-3 FT), three rebounds and one assist in 16 minutes during Tuesday's 87-64 win over Middle Tennessee.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Kimani Hamilton](https://www.rotowire.com/cbasketball/player/kimani-hamilton-20584)
-Scores 10 off bench
-**F** Mississippi State
-December 15, 2026
-Hamilton contributed 10 points (4-4 FG, 2-2 3Pt), five rebounds, one assist and two steals over 17 minutes during Tuesday's 85-47 win over Mississippi Valley State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Thomas Bassong](https://www.rotowire.com/cbasketball/player/thomas-bassong-26272)
-Starts, scores 13
-**F** Mississippi State
-December 15, 2026
-Bassong ended with 13 points (4-8 FG, 0-2 3Pt, 5-6 FT), nine rebounds, four assists, four blocks and one steal across 19 minutes during Tuesday's 85-47 victory over Mississippi Valley State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Tristan Reed](https://www.rotowire.com/cbasketball/player/tristan-reed-28272)
-Snags seven boards in first start
-**F** Mississippi State
-December 15, 2026
-Reed had two points (1-1 FG), seven rebounds and one assist over 17 minutes during Tuesday's 85-47 win over Mississippi Valley State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas Tech](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-Tech.png?v=16)
-[Josiah Moseley](https://www.rotowire.com/cbasketball/player/josiah-moseley-23640)
-Efficient in starting opportunity
-**F** Texas Tech
-December 15, 2026
-Moseley posted eight points (4-5 FG), four rebounds, two assists, one block and one steal across 16 minutes during Tuesday's 79-35 win over UIW.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Josh Hubbard](https://www.rotowire.com/cbasketball/player/josh-hubbard-22429)
-Becomes Bulldogs' all-time leading scorer
-**G** Mississippi State
-December 15, 2026
-Hubbard notched 16 points (6-10 FG, 3-7 3Pt, 1-1 FT), five rebounds, seven assists, one block and two steals over 28 minutes during Tuesday's 85-47 victory over Mississippi Valley State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas Tech](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-Tech.png?v=16)
-[Bassala Bagayoko](https://www.rotowire.com/cbasketball/player/bassala-bagayoko-28108)
-Dealing with ankle injury
-**C** Texas Tech
-Ankle
-December 15, 2026
-Bagayoko is dealing with an ankle injury after exiting early Tuesday against Incarnate Word, per [Nathan Giese of Raider Sports](https://x.com/NathanGiese/status/2133032340029067291).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Duke](https://assets.rotowire.com/images/teamlogo/cbasketball/Duke.png?v=16)
-[Patrick Ngongba](https://www.rotowire.com/cbasketball/player/patrick-ngongba-23549)
-Set for scans Wednesday
-**C** Duke
-Ankle
-December 15, 2026
-Ngongba (ankle) is set to undergo scans Wednesday, [Conor O'Neill of On3](https://x.com/DukeMBB/status/2133007018336112714) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Connecticut](https://assets.rotowire.com/images/teamlogo/cbasketball/Connecticut.png?v=16)
-[Na'jai Hines](https://www.rotowire.com/cbasketball/player/najai-hines-26312)
-Immediate status in question
-**F** Connecticut
-Undisclosed
-December 15, 2026
-Hines (ankle) has his status in question entering Sunday's game against Virginia at Madison Square Garden, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2133021513997799478) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
-[Ilias Kamardine](https://www.rotowire.com/cbasketball/player/ilias-kamardine-25898)
-Deals out 11 dimes
-**G** Mississippi
-December 15, 2026
-Kamardine posted 14 points (6-8 FG, 2-2 3Pt), two rebounds, 11 assists and one steal over 28 minutes during Tuesday's 94-64 win over Youngstown State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
-[Santiago Trouet](https://www.rotowire.com/cbasketball/player/santiago-trouet-22654)
-Scores 11 off bench
-**F** Mississippi
-December 15, 2026
-Trouet had 11 points (5-8 FG, 1-2 3Pt), three rebounds, one assist, one block and three steals over 17 minutes during Tuesday's 94-64 victory over Youngstown State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BYU](https://assets.rotowire.com/images/teamlogo/cbasketball/BYU.png?v=16)
-[Brooks Bahr](https://www.rotowire.com/cbasketball/player/brooks-bahr-23505)
-Won't play vs. Weber State
-**G** BYU
-Illness
-December 15, 2026
-Bahr (illness) is out for Tuesday's game against Weber State, per [Greg Wrubell of BYU Athletics](https://x.com/gregwrubell/status/2133004179979505971).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
-[Ben Henshall](https://www.rotowire.com/cbasketball/player/ben-henshall-28047)
-Starts, scores 22
-**G** Mississippi
-December 15, 2026
-Henshall notched a season-high 22 points (10-16 FG, 1-6 3Pt, 1-2 FT), one rebound, three assists, one block and one steal in 24 minutes during Tuesday's 94-64 victory over Youngstown State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
-[Roman Siulepa](https://www.rotowire.com/cbasketball/player/roman-siulepa-26185)
-Scores 10 in 11 minutes
-**F** Mississippi
-December 15, 2026
-Siulepa (lower leg) finished with a season-high 10 points (4-6 FG, 1-2 3Pt, 1-2 FT), three rebounds, one assist, one block and two steals in 11 minutes during Tuesday's 94-64 win over Youngstown State.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

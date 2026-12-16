@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261216 | fetched: 2026-12-16 11:17 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261216 | fetched: 2026-12-16 17:02 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -62,7 +62,7 @@ at 211 [Elon](https://barttorvik.com/team.php?team=Elon&year=2027) FloSports  | 
 |  09:00 PM  |  280 [LIU](https://barttorvik.com/team.php?team=LIU&year=2027)   
 at 23 [Louisville](https://barttorvik.com/team.php?team=Louisville&year=2027) ACC Network  | [Louisville -29.5,  
 90-60 (99%)](https://barttorvik.com/matchup.php?year=2027&t1l=LIU&t2l=Louisville&)  | 38  | [](https://barttorvik.com/box.php?muid=LIULouisville12-16&year=2027)  |  
-|  06:00 PM  |  304 [Alabama St.](https://barttorvik.com/team.php?team=Alabama+St.&year=2027)   
+|  07:00 PM  |  304 [Alabama St.](https://barttorvik.com/team.php?team=Alabama+St.&year=2027)   
 at 342 [West Florida](https://barttorvik.com/team.php?team=West+Florida&year=2027) ESPN+  | [Alabama St. -0.6,  
 72-71 (53%)](https://barttorvik.com/matchup.php?year=2027&t1l=Alabama+St.&t2l=West+Florida&)  | 38  | [](https://barttorvik.com/box.php?muid=Alabama+St.West+Florida12-16&year=2027)  |  
 |  07:00 PM  |  237 [Jacksonville](https://barttorvik.com/team.php?team=Jacksonville&year=2027)   
@@ -143,13 +143,13 @@ at 120 [Saint Joseph's](https://barttorvik.com/team.php?team=Saint+Joseph%27s&ye
 |  06:30 PM  |  0 [Tennessee Wesleyan](https://barttorvik.com/team.php?team=Tennessee+Wesleyan&year=2027)   
 at 126 [Furman](https://barttorvik.com/team.php?team=Furman&year=2027)  | [Furman (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Tennessee+Wesleyan&t2l=Furman&)  | -1  | [](https://barttorvik.com/box.php?muid=Tennessee+WesleyanFurman12-16&year=2027)  |  
 |  12:00 PM  |  0 [Biblical Stud. (TX)](https://barttorvik.com/team.php?team=Biblical+Stud.+%28TX%29&year=2027)   
-at 156 [Rice](https://barttorvik.com/team.php?team=Rice&year=2027)  | [Rice (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Biblical+Stud.+%28TX%29&t2l=Rice&)  | -4  | [](https://barttorvik.com/box.php?muid=Biblical+Stud.+%28TX%29Rice12-16&year=2027)  |  
+at 156 [Rice](https://barttorvik.com/team.php?team=Rice&year=2027)  | [Rice (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Biblical+Stud.+%28TX%29&t2l=Rice&)  | -4  | [Rice, 74-64](https://barttorvik.com/box.php?muid=Biblical+Stud.+%28TX%29Rice12-16&year=2027)  |  
 |  09:00 PM  |  0 [Non-DI](https://barttorvik.com/team.php?team=Non-DI&year=2027)   
 at 150 [UTEP](https://barttorvik.com/team.php?team=UTEP&year=2027) MW+  | [UTEP (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Non-DI&t2l=UTEP&)  | -5  | [](https://barttorvik.com/box.php?muid=Non-DIUTEP12-16&year=2027)  |  
 |  06:00 PM  |  0 [Fisher](https://barttorvik.com/team.php?team=Fisher&year=2027)   
 at 233 [UMass Lowell](https://barttorvik.com/team.php?team=UMass+Lowell&year=2027) ESPN+  | [UMass Lowell (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Fisher&t2l=UMass+Lowell&)  | -9  | [](https://barttorvik.com/box.php?muid=FisherUMass+Lowell12-16&year=2027)  |  
 |  12:00 PM  |  0 [Reinhardt](https://barttorvik.com/team.php?team=Reinhardt&year=2027)   
-at 220 [Jacksonville St.](https://barttorvik.com/team.php?team=Jacksonville+St.&year=2027) ESPN+  | [Jacksonville St. (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Reinhardt&t2l=Jacksonville+St.&)  | -10  | [](https://barttorvik.com/box.php?muid=ReinhardtJacksonville+St.12-16&year=2027)  |  
+at 220 [Jacksonville St.](https://barttorvik.com/team.php?team=Jacksonville+St.&year=2027) ESPN+  | [Jacksonville St. (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Reinhardt&t2l=Jacksonville+St.&)  | -10  | [Jacksonville St., 93-50](https://barttorvik.com/box.php?muid=ReinhardtJacksonville+St.12-16&year=2027)  |  
 |  09:00 PM  |  0 [Colorado Christian](https://barttorvik.com/team.php?team=Colorado+Christian&year=2027)   
 at 226 [Denver](https://barttorvik.com/team.php?team=Denver&year=2027) ESPN+  | [Denver (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Colorado+Christian&t2l=Denver&)  | -10  | [](https://barttorvik.com/box.php?muid=Colorado+ChristianDenver12-16&year=2027)  |  
 |  07:00 PM  |  0 [Mid-Atlantic Christ.](https://barttorvik.com/team.php?team=Mid-Atlantic+Christ.&year=2027)   
@@ -157,7 +157,7 @@ at 315 [Hampton](https://barttorvik.com/team.php?team=Hampton&year=2027) FloSpor
 |  07:00 PM  |  0 [Toccoa Falls](https://barttorvik.com/team.php?team=Toccoa+Falls&year=2027)   
 at 318 [The Citadel](https://barttorvik.com/team.php?team=The+Citadel&year=2027) ESPN+  | [The Citadel (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Toccoa+Falls&t2l=The+Citadel&)  | -14  | [](https://barttorvik.com/box.php?muid=Toccoa+FallsThe+Citadel12-16&year=2027)  |  
 |  12:00 PM  |  0 [Ecclesia](https://barttorvik.com/team.php?team=Ecclesia&year=2027)   
-at 365 [Arkansas Pine Bluff](https://barttorvik.com/team.php?team=Arkansas+Pine+Bluff&year=2027) SWAC TV  | [Arkansas Pine Bluff (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Ecclesia&t2l=Arkansas+Pine+Bluff&)  | -18  | [](https://barttorvik.com/box.php?muid=EcclesiaArkansas+Pine+Bluff12-16&year=2027)  |  
+at 365 [Arkansas Pine Bluff](https://barttorvik.com/team.php?team=Arkansas+Pine+Bluff&year=2027) SWAC TV  | [Arkansas Pine Bluff (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Ecclesia&t2l=Arkansas+Pine+Bluff&)  | -18  | [Arkansas Pine Bluff, 128-70](https://barttorvik.com/box.php?muid=EcclesiaArkansas+Pine+Bluff12-16&year=2027)  |  
 Compiled by [Bart Torvik](https://twitter.com/totally_t_bomb) from sacred data and [ secret](https://barttorvik.com/schedule.php?sort=line&date=20261216) formulas.   
   
   

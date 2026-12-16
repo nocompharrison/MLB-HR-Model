@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-16 11:17 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-16 17:02 ET -->
 
 
 ---
@@ -117,15 +117,15 @@ Long Island vs. Louisville
 NCAAB
 [College Basketball Picks, Predictions: 3 Market Misreads for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/college-basketball-picks-predictions-3-market-misreads-wednesday-december-16)
 Kyle Hunter
-9 hours ago
-[![Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+TODAY / 1:16 AM EST
+[![Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 NCAAB
-[Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+[Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 Sean Paul
-4 hours ago
-[![Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/Memphis-vs-Texas-12.15.26.jpg)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+2 hours ago
+[![Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Memphis-vs-Texas-12.15.26.jpg)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 NCAAB
-[Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+[Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 Ryan Minion
 2 hours ago
 [![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
@@ -142,10 +142,10 @@ Dec 7, 2026 EST
 NCAAB
 [3 College Basketball Picks, Combo for Wednesday’s Most-Random Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-16)
 Pablo Planovsky
-1 hour ago
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c0991ce4-7bb4-45f8-8c69-e5280acf18b7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f61291cd-f1fe-4d5b-ad06-7bdd7f564f3a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c0991ce4-7bb4-45f8-8c69-e5280acf18b7&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f61291cd-f1fe-4d5b-ad06-7bdd7f564f3a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=51bb744f-9842-4101-aedc-c4bc53acb684&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f61291cd-f1fe-4d5b-ad06-7bdd7f564f3a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-16&tw_engaged_ms=7570&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=51bb744f-9842-4101-aedc-c4bc53acb684&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f61291cd-f1fe-4d5b-ad06-7bdd7f564f3a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-16&tw_engaged_ms=7570&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=38253f96-cd0d-4dd6-afc1-4b316c77dbd9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6892421e-031e-4a05-a0e8-393b86ad2dcb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=38253f96-cd0d-4dd6-afc1-4b316c77dbd9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6892421e-031e-4a05-a0e8-393b86ad2dcb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cc3ddcf4-a824-4af7-a737-285813266f61&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6892421e-031e-4a05-a0e8-393b86ad2dcb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-16&tw_engaged_ms=7565&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cc3ddcf4-a824-4af7-a737-285813266f61&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6892421e-031e-4a05-a0e8-393b86ad2dcb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-16&tw_engaged_ms=7565&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -241,15 +241,15 @@ Portland vs. Utah
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 16](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-16)
 Carter Elliott
-10 hours ago
-[![Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+TODAY / 12:42 AM EST
+[![Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 NCAAB
-[Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+[Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 Sean Paul
-4 hours ago
-[![Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/Memphis-vs-Texas-12.15.26.jpg)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+2 hours ago
+[![Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Memphis-vs-Texas-12.15.26.jpg)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 NCAAB
-[Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+[Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 Ryan Minion
 2 hours ago
 [![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
@@ -266,10 +266,10 @@ Dec 7, 2026 EST
 NCAAB
 [3 College Basketball Picks, Combo for Wednesday’s Most-Random Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-16)
 Pablo Planovsky
-1 hour ago
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8172e281-b4de-487f-a5d0-2d18ce6b5c3c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a471289c-6957-4fa0-8f9d-ae548940da81&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-predictions-3-market-misreads-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8172e281-b4de-487f-a5d0-2d18ce6b5c3c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a471289c-6957-4fa0-8f9d-ae548940da81&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-predictions-3-market-misreads-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=de5b46f5-096f-4966-ac39-5d93728f81ab&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a471289c-6957-4fa0-8f9d-ae548940da81&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-predictions-3-market-misreads-wednesday-december-16&tw_engaged_ms=7621&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=de5b46f5-096f-4966-ac39-5d93728f81ab&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a471289c-6957-4fa0-8f9d-ae548940da81&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-predictions-3-market-misreads-wednesday-december-16&tw_engaged_ms=7621&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b68c9787-e5fd-4733-b2fe-53ef8ba3ab43&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1086a404-53f8-4de2-b74e-8d98458bc594&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-predictions-3-market-misreads-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b68c9787-e5fd-4733-b2fe-53ef8ba3ab43&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1086a404-53f8-4de2-b74e-8d98458bc594&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-predictions-3-market-misreads-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=74d4953f-1bdf-48a9-bbd2-8d1aa9f60973&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1086a404-53f8-4de2-b74e-8d98458bc594&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-predictions-3-market-misreads-wednesday-december-16&tw_engaged_ms=7625&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=74d4953f-1bdf-48a9-bbd2-8d1aa9f60973&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1086a404-53f8-4de2-b74e-8d98458bc594&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-predictions-3-market-misreads-wednesday-december-16&tw_engaged_ms=7625&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -278,45 +278,45 @@ Pablo Planovsky
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16
+# Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 16, 2026, 07:06 AM EST
+Dec 16, 2026, 02:31 PM EST
 Updated:
-Dec 16, 2026, 07:06 AM EST
+Dec 16, 2026, 02:31 PM EST
 Credit:
 David Leong-Imagn Images. Pictured: Crimson Tide Head Coach Nate Oats.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Alabama Crimson Tide take on the USF Bulls in Tampa, FL. Tip-off is set for 7 p.m. ET on ESPN2.
-Alabama is favored by -6.5 points on the spread with a moneyline of -338. The total is set at 176.5 points.
+Alabama is favored by -8.5 points on the spread with a moneyline of -339. The total is set at 177.5 points.
 Here’s my **Alabama vs. USF prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 16, 2026.
 * * *
 ## Alabama vs **USF** Prediction
 **Pick:[Alabama -6.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId\[0\]=ML3337039778&context=action-articles) (Play to -9)**
 My**Alabama vs USF best bet** is on the Crimson Tide to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Alabama vs **USF** Odds
+## Alabama vs **USF** Odds, Spread
 [![Alabama Logo](https://static.sprtactn.co/teamlogos/ncaab/100/bama.png)](https://www.actionnetwork.com/ncaab/odds/alabama-crimson-tide)
 Wednesday, Dec 16
 7 p.m. ET
 ESPN2
-[![USF Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usfn.png)](https://www.actionnetwork.com/ncaab/odds/south-florida-bulls)  
+[![S. Florida Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usfn.png)](https://www.actionnetwork.com/ncaab/odds/south-florida-bulls)  
 | Alabama Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -6.5 -108  |  176.5 -106o / -114u  | -338  |  
-| USF Odds |  
+|  -8.5 -108  |  177.5 -111o / -109u  | -339  |  
+| S. Florida Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +6.5 -112  |  176.5 -106o / -114u  | +270  |  
+|  +8.5 -112  |  177.5 -111o / -109u  | +271  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Alabama vs USF spread:** Alabama -6.5 (-108), USF +6.5 (-112)
-  * **Alabama vs USF over/under:** 176.5 (-106 / -114)
-  * **Alabama vs USF moneyline:** Alabama -338, USF +270
+  * **Alabama vs USF spread:** Alabama -8.5 (-108), USF +8.5 (-112)
+  * **Alabama vs USF over/under:** 177.5 (-110o / -109u)
+  * **Alabama vs USF moneyline:** Alabama -339, USF +271
 
 
 * * *
@@ -360,7 +360,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN2
 Alabama vs S. Florida is scheduled for 7:00 PM EST live from Yuengling Center on Wednesday. The game will be broadcast on ESPN2.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)[](https://twitter.com/intent/tweet?text=Alabama%20vs%20USF%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%2016&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)[](https://twitter.com/intent/tweet?text=Alabama%20vs%20USF%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -370,7 +370,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Alabama vs USF Prediction
 Right Arrow
-Alabama vs USF Odds
+Alabama vs USF Odds, Spread
 Right Arrow
 Alabama vs USF College Basketball Preview
 Right Arrow
@@ -386,15 +386,15 @@ How To Watch Alabama vs S. Florida
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 16](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-16)
 Carter Elliott
-10 hours ago
+TODAY / 12:42 AM EST
 [![College Basketball Picks, Predictions: 3 Market Misreads for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/SL-portland.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-predictions-3-market-misreads-wednesday-december-16)
 NCAAB
 [College Basketball Picks, Predictions: 3 Market Misreads for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/college-basketball-picks-predictions-3-market-misreads-wednesday-december-16)
 Kyle Hunter
-10 hours ago
-[![Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/Memphis-vs-Texas-12.15.26.jpg)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+TODAY / 1:16 AM EST
+[![Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Memphis-vs-Texas-12.15.26.jpg)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 NCAAB
-[Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+[Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 Ryan Minion
 2 hours ago
 [![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
@@ -411,10 +411,10 @@ Dec 7, 2026 EST
 NCAAB
 [3 College Basketball Picks, Combo for Wednesday’s Most-Random Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-16)
 Pablo Planovsky
-1 hour ago
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ed2b0d86-d9e9-4e85-92d2-07887ced2c0f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1a7aad91-06d0-4d9e-9aa5-f956d089862d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ed2b0d86-d9e9-4e85-92d2-07887ced2c0f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1a7aad91-06d0-4d9e-9aa5-f956d089862d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=7722d8dc-e974-4fa8-82ea-7007a5845be1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1a7aad91-06d0-4d9e-9aa5-f956d089862d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=7613&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=7722d8dc-e974-4fa8-82ea-7007a5845be1&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1a7aad91-06d0-4d9e-9aa5-f956d089862d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=7613&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f9f68088-d5da-4446-bd91-839e52e2033f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=35f157bc-f1af-4dbb-9655-8cd7a917cd83&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f9f68088-d5da-4446-bd91-839e52e2033f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=35f157bc-f1af-4dbb-9655-8cd7a917cd83&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=eeea2f2a-fb4b-4534-a345-a9b74fd114ed&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=35f157bc-f1af-4dbb-9655-8cd7a917cd83&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=7608&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=eeea2f2a-fb4b-4534-a345-a9b74fd114ed&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=35f157bc-f1af-4dbb-9655-8cd7a917cd83&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Falabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=7608&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -423,28 +423,28 @@ Pablo Planovsky
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16
+# Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday
 ![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
 [Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
 Contributing Writer 
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 16, 2026, 09:06 AM EST
+Dec 16, 2026, 02:33 PM EST
 Updated:
-Dec 16, 2026, 09:06 AM EST
+Dec 16, 2026, 02:33 PM EST
 Credit:
 Photo Credit: Maria Lysaker-Imagn Images  
 Pictured: Elyjah Freeman controls the ball
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Memphis Tigers take on the Texas Longhorns in Austin, Texas. Tip-off is set for 9 p.m. ET on ESPN2.
-Texas is favored by -15.5 points on the spread with a moneyline of -1260. The total is set at 161.5 points.
+Texas is favored by -15.5 points on the spread with a moneyline of -1400. The total is set at 160.5 points.
 Here’s my **Memphis vs. Texas prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 16, 2026.
 * * *
 ## Memphis vs Texas Prediction
 **Pick: Texas 1H ATS**
 My**Memphis vs Texas best bet** is on the Longhorns to cover the first-half spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Memphis vs Texas Odds
+## Memphis vs Texas Odds, Spread
 [![Memphis Logo](https://assets.actionnetwork.com/26320_memphis.png)](https://www.actionnetwork.com/ncaab/odds/memphis-tigers)
 Wednesday, Dec 16
 9 p.m. ET
@@ -453,16 +453,16 @@ ESPN2
 | Memphis Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +15.5 -107  |  161.5 -108o / -112u  | +840  |  
+|  +15.5 -109  |  160.5 -113o / -107u  | +920  |  
 | Texas Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -15.5 -113  |  161.5 -108o / -112u  | -1260  |  
+|  -15.5 -111  |  160.5 -113o / -107u  | -1400  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Memphis vs Texas spread:** Memphis +15.5 (-107), Texas -15.5 (-113)
-  * **Memphis vs Texas over/under:** 161.5 (-108o / -112u)
-  * **Memphis vs Texas moneyline:** Memphis +840, Texas -1260
+  * **Memphis vs Texas spread:** Memphis +15.5 (-109), Texas -15.5 (-111)
+  * **Memphis vs Texas over/under:** 160.5 (-113o / -107u)
+  * **Memphis vs Texas moneyline:** Memphis +920, Texas -1400
 
 
 * * *
@@ -505,7 +505,7 @@ Dec 19th
 /
 7:30 PM on TNT/truTV/HBO Max
 •
-19.9k bets
+21.1k bets
 MIA -5.5
 -130 (1.3u)
 Copy Bet
@@ -554,7 +554,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN2
 Memphis vs Texas is scheduled for 9:00 PM EST live from Moody Center on Wednesday. The game will be broadcast on ESPN2.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)[](https://twitter.com/intent/tweet?text=Memphis%20vs%20Texas%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%2016&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)[](https://twitter.com/intent/tweet?text=Memphis%20vs%20Texas%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
 About the Author
 Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
@@ -564,7 +564,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Memphis vs Texas Prediction
 Right Arrow
-Memphis vs Texas Odds
+Memphis vs Texas Odds, Spread
 Right Arrow
 Memphis vs Texas College Basketball Preview
 Right Arrow
@@ -580,17 +580,17 @@ How To Watch Memphis vs Texas
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 16](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-16)
 Carter Elliott
-10 hours ago
+TODAY / 12:42 AM EST
 [![College Basketball Picks, Predictions: 3 Market Misreads for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/SL-portland.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-predictions-3-market-misreads-wednesday-december-16)
 NCAAB
 [College Basketball Picks, Predictions: 3 Market Misreads for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/college-basketball-picks-predictions-3-market-misreads-wednesday-december-16)
 Kyle Hunter
-10 hours ago
-[![Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+TODAY / 1:16 AM EST
+[![Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 NCAAB
-[Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+[Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 Sean Paul
-4 hours ago
+2 hours ago
 [![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
 NCAAB
 [College Basketball Betting Power Ratings for Week 7](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
@@ -605,10 +605,10 @@ Dec 7, 2026 EST
 NCAAB
 [3 College Basketball Picks, Combo for Wednesday’s Most-Random Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-16)
 Pablo Planovsky
-1 hour ago
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9fe992e6-d661-47fc-92d4-b242bba52c69&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=060d7db5-9678-4e0d-8ae6-dc4cec96d7b0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9fe992e6-d661-47fc-92d4-b242bba52c69&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=060d7db5-9678-4e0d-8ae6-dc4cec96d7b0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=97496894-1451-48e5-8907-033cb1fbb523&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=060d7db5-9678-4e0d-8ae6-dc4cec96d7b0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=7558&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=97496894-1451-48e5-8907-033cb1fbb523&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=060d7db5-9678-4e0d-8ae6-dc4cec96d7b0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=7558&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=51d47125-27bf-4a86-96f7-e5586e433f35&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5fe60add-7bba-411b-b8d8-c42611b057f7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=51d47125-27bf-4a86-96f7-e5586e433f35&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5fe60add-7bba-411b-b8d8-c42611b057f7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0fe8678b-5916-4742-9923-a75985bf6c80&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5fe60add-7bba-411b-b8d8-c42611b057f7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=7570&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0fe8678b-5916-4742-9923-a75985bf6c80&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5fe60add-7bba-411b-b8d8-c42611b057f7&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmemphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16&tw_engaged_ms=7570&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -668,20 +668,20 @@ South Alabama vs. Arkansas State Completes Wednesday’s Three-Game Combo
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 16](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-16)
 Carter Elliott
-10 hours ago
+TODAY / 12:42 AM EST
 [![College Basketball Picks, Predictions: 3 Market Misreads for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/SL-portland.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-predictions-3-market-misreads-wednesday-december-16)
 NCAAB
 [College Basketball Picks, Predictions: 3 Market Misreads for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/college-basketball-picks-predictions-3-market-misreads-wednesday-december-16)
 Kyle Hunter
-10 hours ago
-[![Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+TODAY / 1:16 AM EST
+[![Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 NCAAB
-[Alabama vs USF Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+[Alabama vs USF Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
 Sean Paul
-4 hours ago
-[![Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://images.actionnetwork.com/blog/2026/12/Memphis-vs-Texas-12.15.26.jpg)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+2 hours ago
+[![Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Memphis-vs-Texas-12.15.26.jpg)](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 NCAAB
-[Memphis vs Texas Prediction, Pick, College Basketball Odds for Wednesday, Dec. 16](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
+[Memphis vs Texas Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/memphis-tigers-vs-texas-longhorns-prediction-pick-odds-college-basketball-wednesday-december-16)
 Ryan Minion
 2 hours ago
 [![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
@@ -696,5 +696,5 @@ Tanner McGrath
 Dec 7, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f75cbc8a-350a-4878-b5e3-1ef05a2f18bd&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2a00d2b1-9aa6-464a-9c70-5ceeeb544f79&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f75cbc8a-350a-4878-b5e3-1ef05a2f18bd&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2a00d2b1-9aa6-464a-9c70-5ceeeb544f79&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ec9a8b7b-8661-4244-8f0d-e0facaa08521&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2a00d2b1-9aa6-464a-9c70-5ceeeb544f79&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-wednesday-december-16&tw_engaged_ms=7597&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ec9a8b7b-8661-4244-8f0d-e0facaa08521&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2a00d2b1-9aa6-464a-9c70-5ceeeb544f79&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-wednesday-december-16&tw_engaged_ms=7597&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=178c089c-1e4b-44a2-bd39-e8150757eaaf&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8c265372-ac77-4171-b499-68305a85a29a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=178c089c-1e4b-44a2-bd39-e8150757eaaf&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8c265372-ac77-4171-b499-68305a85a29a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=7197e885-42cd-4dd0-9db0-c65a7d382a47&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8c265372-ac77-4171-b499-68305a85a29a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-wednesday-december-16&tw_engaged_ms=7598&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=7197e885-42cd-4dd0-9db0-c65a7d382a47&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8c265372-ac77-4171-b499-68305a85a29a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-wednesday-december-16&tw_engaged_ms=7598&tw_iframe_status=0&tw_pid_src=2&tw_session_count=218&tw_session_id=1797458461637-922547059&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
