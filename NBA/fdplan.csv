@@ -1,86 +1,17 @@
-TITLE	FanDuel lineup plan - 12/15/2026  (built 6:47 PM)			
-READY	6 of 6 entries ready.   |   PLAYING Sims Optimal: 2 games (2-3) -> slate rule Sims Optimal (the AI: Tournament switch only applies to 4-6 game slates)			
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 43) ($5, 6/20 entered, LEAGUE)			entry 3785482990
-HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
-WHY	Bro Code -> Sims Optimal (slate rule) | PLAYING Sims Optimal: 2 games (2-3) -> slate rule Sims Optimal (the AI: Tournament switch only applies to 4-6 game slates)			
-ROW	Stephon Castle	PG	7500	37.80
-ROW	Ja Morant	SG	6500	36.36
-ROW	Deni Avdija	SF	9500	47.61
-ROW	Peyton Watson	PF	4800	24.89
-ROW	Victor Wembanyama	C	13000	61.88
-ROW	Christian Braun	G/F	4900	25.27
-ROW	Devin Vassell	F/C	5300	26.63
-ROW	Julian Champagnie	UTIL	4600	23.39
-ROW	Meleek Thomas	UTIL	3900	18.00
-TOTAL	Total		60000	301.83
+TITLE	FanDuel lineup plan - 12/16/2026  (built 10:25 AM)			
+READY	0 of 5 entries ready.   |   PLAYING Sims Optimal: 2 games (2-3) -> slate rule Sims Optimal (the AI: Tournament switch only applies to 4-6 game slates)			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 44) ($5, 2/20 entered, LEAGUE)			entry 3786691624
+SKIP	SKIP: no "Sims Optimal" block for today			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 98/100 entered, LEAGUE)			entry 3785497472
-HEAD	Optimal Lineup - Weighted = AVG = Market = MKT-only shadow	Pos	Salary	Projection
-WHY	Leagues pool #1: Weighted = AVG = Market = MKT-only shadow (support 68%)			
-ROW	Stephon Castle	PG	7500	37.80
-ROW	Ja Morant	SG	6500	36.36
-ROW	Deni Avdija	SF	9500	47.61
-ROW	Julian Champagnie	PF	4600	23.39
-ROW	Victor Wembanyama	C	13000	61.88
-ROW	Christian Braun	G/F	4900	25.27
-ROW	Devin Vassell	F/C	5300	26.63
-ROW	Scoot Henderson	UTIL	4500	24.82
-ROW	Cameron Johnson	UTIL	4200	22.30
-TOTAL	Total		60000	306.06
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 60/100 entered, LEAGUE)			entry 3786691918
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 98/100 entered, LEAGUE)			entry 3785497473
-HEAD	Optimal Lineup - Best 4 Avg = DailyFantasyFuel	Pos	Salary	Projection
-WHY	Leagues pool #2: Best 4 Avg = DailyFantasyFuel (support 67%)			
-ROW	Ja Morant	PG	6500	36.36
-ROW	Christian Braun	SG	4900	25.27
-ROW	Deni Avdija	SF	9500	47.61
-ROW	Peyton Watson	PF	4800	24.89
-ROW	Victor Wembanyama	C	13000	61.88
-ROW	Devin Vassell	G/F	5300	26.63
-ROW	Donovan Clingan	F/C	7300	38.30
-ROW	Scoot Henderson	UTIL	4500	24.82
-ROW	Cameron Johnson	UTIL	4200	22.30
-TOTAL	Total		60000	308.05
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 60/100 entered, LEAGUE)			entry 3786691920
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 98/100 entered, LEAGUE)			entry 3785497475
-HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Leagues pool #3: SportsLine (support 46%)			
-ROW	Stephon Castle	PG	7500	37.80
-ROW	Ja Morant	SG	6500	36.36
-ROW	Julian Champagnie	SF	4600	23.39
-ROW	Aaron Gordon	PF	4300	22.57
-ROW	Victor Wembanyama	C	13000	61.88
-ROW	Cameron Johnson	G/F	4200	22.30
-ROW	Nikola Jokic	F/C	11900	57.04
-ROW	Robert Williams	UTIL	3900	19.48
-ROW	Tobias Harris	UTIL	4100	20.10
-TOTAL	Total		60000	300.93
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 60/100 entered, LEAGUE)			entry 3786691921
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 59/100 entered, LEAGUE)			entry 3785497301
-HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	Leagues pool #4: FantasyLabs (support 57%)			
-ROW	Jamal Murray	PG	8600	41.47
-ROW	Stephon Castle	SG	7500	37.80
-ROW	Christian Braun	SF	4900	25.27
-ROW	Julian Champagnie	PF	4600	23.39
-ROW	Nikola Jokic	C	11900	57.04
-ROW	Ja Morant	G/F	6500	36.36
-ROW	Donovan Clingan	F/C	7300	38.30
-ROW	Scoot Henderson	UTIL	4500	24.82
-ROW	Cameron Johnson	UTIL	4200	22.30
-TOTAL	Total		60000	306.76
-END				
-ENTRY	$1K Tue NBA Block (Single Entry) ($2, 573/595 entered, guaranteed, TOURNAMENT)			entry 3785498159
-HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
-WHY	Sims Optimal (Bro Code lineup) - replaced duplicate DraftEdge, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3785497473)			
-ROW	Stephon Castle	PG	7500	37.80
-ROW	Ja Morant	SG	6500	36.36
-ROW	Deni Avdija	SF	9500	47.61
-ROW	Peyton Watson	PF	4800	24.89
-ROW	Victor Wembanyama	C	13000	61.88
-ROW	Christian Braun	G/F	4900	25.27
-ROW	Devin Vassell	F/C	5300	26.63
-ROW	Julian Champagnie	UTIL	4600	23.39
-ROW	Meleek Thomas	UTIL	3900	18.00
-TOTAL	Total		60000	301.83
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 24/100 entered, LEAGUE)			entry 3786691772
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
