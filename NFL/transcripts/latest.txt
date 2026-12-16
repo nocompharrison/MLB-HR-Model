@@ -1,39 +1,46 @@
-# NFL transcripts | week 15 | updated 2026-12-15 06:46 ET
+# NFL transcripts | week 15 | updated 2026-12-15 20:18 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 2 files in NFL/transcripts/week-15:
+# 11 files in NFL/transcripts/week-15:
+NFL/transcripts/week-15/1aX9LBbgYqQ_PlayerProfiler_Week_15_TOP_Kickers_Defenses_High_Upside_Streamers.txt
+NFL/transcripts/week-15/DYU3l0dI-1w_SGPN_Thursday_Night_Football_Week_15_Prop_Bets_Best_Bets_Predictions.txt
+NFL/transcripts/week-15/EINIi50X50A_ActionNetwork_NFL_Prediction_Markets_Best_Futures_Bets_Trades_to_Make_RIGHT_NOW.txt
 NFL/transcripts/week-15/QJ499z8OIpI_BettingPros_NFL_Week_15_Early_Picks_Line_Movement_Predictions_2026.txt
+NFL/transcripts/week-15/TmBhOmcWSNQ_Footballers_Week_15_Waivers_Difference_Makers_Fantasy_Football_2026_Ep_2035.txt
+NFL/transcripts/week-15/b6-1Nin674I_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_15_Predictions_2026.txt
+NFL/transcripts/week-15/lThgbt42Oi0_ActionNetwork_Top_Week_15_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
+NFL/transcripts/week-15/n7DMEE7Z-ug_FootballersDFS_Week_15_NFL_Preview_Tommy_High_T_Time_Fantasy_Football_DFS_Betting.txt
+NFL/transcripts/week-15/pYbhaEE4m8Y_Stokastic_NFL_DFS_First_Look_Week_15_Picks_NFL_DFS_Strategy.txt
+NFL/transcripts/week-15/vbWCc1EWdrg_TheAudible_Which_reliable_fantasy_running_back_should_you_drop_to_sabotage_your_o.txt
 NFL/transcripts/week-15/yeoHbx6TYVw_SportsLine_NFL_Week_15_Player_Props_and_Bets_to_Make_Now.txt
 
 # this run:
-NONE    channel Footballers: nothing new in the date window (or everything already saved)
-NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-15/TmBhOmcWSNQ_Footballers_Week_15_Waivers_Difference_Makers_Fantasy_Football_2026_Ep_2035.txt  (11,019 words)
+NEW     NFL/transcripts/week-15/n7DMEE7Z-ug_FootballersDFS_Week_15_NFL_Preview_Tommy_High_T_Time_Fantasy_Football_DFS_Betting.txt  (11,248 words)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
-NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
+UPCOMING RotoGrinders hK_0wRWKrg8 PICK SIX! The BEST 3 NFL Games to Target in DFS for Week 15!  (not aired yet - scheduled for 12/16/26 8:00PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  SGPN DYU3l0dI-1w Thursday Night Football Week 15 Prop Bets, Best Bets & Predi  (no captions; Groq: live stream still processing - audio not final yet)
-UPCOMING SGPN cO6lxmLwYaM NFL Week 15 Betting Pregame Show: NFL Picks, Prop Bets, DFS   (not aired yet - scheduled for 12/20/26 12:00PM)
-UPCOMING SGPN cemaueZx0uo Monday Night Football Prop Bets + NFL Week 15 Recap  (not aired yet - scheduled for 12/20/26 11:30PM)
-UPCOMING SGPN rNC-SO5pOVA NFL Week 15 Prop Bets, Best Bets & Predictions  (not aired yet - scheduled for 12/17/26 7:00PM)
-UPCOMING SGPN iK2FpQ-6ugs NFL Week 15 Picks, Best Bets & Predictions  (not aired yet - scheduled for 12/16/26 11:30PM)
-NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-15/DYU3l0dI-1w_SGPN_Thursday_Night_Football_Week_15_Prop_Bets_Best_Bets_Predictions.txt  (12,494 words)
+UPCOMING SGPNPropcast ys9dF8q7_mQ NFL Week 15 Thursday Night Football Player Props - 12/16/26  (not aired yet - scheduled for 12/16/26 11:05AM)
+NEW     NFL/transcripts/week-15/EINIi50X50A_ActionNetwork_NFL_Prediction_Markets_Best_Futures_Bets_Trades_to_Make_RIGHT_NOW.txt  (13,303 words)
+NEW     NFL/transcripts/week-15/lThgbt42Oi0_ActionNetwork_Top_Week_15_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt  (7,239 words)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel TheAudible: nothing new in the date window (or everything already saved)
-DEFER   PlayerProfiler 1aX9LBbgYqQ Week 15 TOP Kickers & Defenses | High Upside Streamers!  (still rate-limited after a new IP - will retry next run)
+NOCAPS  TheAudible J2sPt2YKrw4 Which players need to get DUMPED before the Fantasy Football  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-15/vbWCc1EWdrg_TheAudible_Which_reliable_fantasy_running_back_should_you_drop_to_sabotage_your_o.txt  (5,750 words)
+NOCAPS  PlayerProfiler XvcZOc8KCEw Fantasy Playoffs: Who Will Win You a Championship? | Weeks 1  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-15/1aX9LBbgYqQ_PlayerProfiler_Week_15_TOP_Kickers_Defenses_High_Upside_Streamers.txt  (1,400 words)
+NEW     NFL/transcripts/week-15/pYbhaEE4m8Y_Stokastic_NFL_DFS_First_Look_Week_15_Picks_NFL_DFS_Strategy.txt  (13,966 words)
 UPCOMING Stokastic GhwMZXH4psg 49ers-Chargers Showdown Strategy TNF Week 15 DFS Picks | NFL  (not aired yet - scheduled for 12/17/26 10:00AM)
 UPCOMING Stokastic nJSMjoOb5TM NFL DFS Showdown Live Before Lock | 49ers-Chargers TNF Week   (not aired yet - scheduled for 12/17/26 7:15PM)
-UPCOMING Stokastic pCbd0XDp7cs NFL DFS Sims Tournament Strategy Week 15 | NFL DFS Strategy  (not aired yet - scheduled for 12/18/26 10:00AM)
-NEW     NFL/transcripts/week-15/QJ499z8OIpI_BettingPros_NFL_Week_15_Early_Picks_Line_Movement_Predictions_2026.txt  (14,118 words)
+NEW     NFL/transcripts/week-15/b6-1Nin674I_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_15_Predictions_2026.txt  (4,506 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-15/yeoHbx6TYVw_SportsLine_NFL_Week_15_Player_Props_and_Bets_to_Make_Now.txt  (2,160 words)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
+NOCAPS  FantasyAlarm 1ObwiYySaNs Week 15 Waiver Wire Adds For Fantasy Football Playoffs!  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
