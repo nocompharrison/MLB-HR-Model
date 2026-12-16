@@ -1,0 +1,86 @@
+team,stat,claim,source
+BOS,points,(good defense) Boston defense is quite good; really slow matchup for Wizards,Stokastic
+DET,points,"(good defense) Detroit pretty good defensively, missing some bodies",Stokastic
+PHX,points,Pistons at least get to face the Suns defense (weak defense implied),Stokastic
+IND,points,"Pacers team ""I'm not super worried about"" for Steph",Stokastic
+CLE,points,Cleveland's defense hasn't been spectacular; pace-up spot for Orlando,Stokastic
+BKN,points,Nets defense is really bad (positive matchup for DAL),Stokastic
+SAS,points,(good defense) difficult defensive matchup vs San Antonio for Scottie Barnes,Stokastic
+CHI,points,Bulls defense stinks; track meet with Jazz,Stokastic
+UTA,points,Utah's defense a little bit better than Chicago's,Stokastic
+MEM,points,(good defense) Miami in pace-down spot against a good (Memphis) defense,Stokastic
+NOP,points,Massive pace-up spot for Knicks vs Pels; bad defense,Stokastic
+HOU,points,(good defense) Milwaukee in pace-down spot against a good (Houston) defense,Stokastic
+SAC,points,Kings allowing 7th-most points per 48 minutes over past 10 games (114.2),RotoWire
+DET,points,(good defense) Pistons allowing second-fewest points per 48 minutes over past 10 games (102.7),RotoWire
+NOP,rebounds,Pels still a poor rebounding team; KAT expected to eat vs Missi/Queen,RotoWire
+MIL,rebounds,Bucks a bottom-10 rebounding team over last 10 games,RotoWire
+MIL,assists,Bucks 28th in assists allowed over last 10 games,RotoWire
+MIL,points,Bucks 28th in points allowed and 29th in defensive rating over last 10 games,RotoWire
+SAC,points,"Kings 'don't play a lick of defense', one of the worst defensive teams in basketball; backs OKC team total over",PickDawgz
+NYK,points,"(good defense) Knicks 5th in FG% allowed, 2nd in FG made allowed, hold teams off the foul line; problematic for NOP",PickDawgz
+HOU,points,(good defense) 'defensive minded Houston team'; suggests MIL team total under,PickDawgz
+NOP,points,Pelicans have been really bad against opposing centers (backs KAT points+rebounds),CallingOurShot
+NOP,rebounds,Pelicans have been really bad against opposing centers (backs KAT points+rebounds / double-double),CallingOurShot
+CLE,threes,Cavaliers give up a ton of threes (backs Tristan da Silva 1+ three),CallingOurShot
+MEM,points,Grizzlies don't really have the personnel to guard Giannis; Edey fouls everyone in the paint (backs Giannis 30+ pts+ast),CallingOurShot
+IND,points,(good defense) Pacers paint defense much better than Nuggets' (relative caveat on Lendeborg PRA),CallingOurShot
+NOP,points,Towns enters a 'favorable matchup' against the Pelicans,RotoWire
+CLE,threes,"Cavs have allowed the 4th most / 3rd most threes per game - great spot for three-point shooters (ORL shooters: Suggs, Black, Bane)",FantasyAlarm
+CLE,points,Cleveland's 26th defensively - great three-point volume spot for Desmond Bane,FantasyAlarm
+MEM,points,Memphis used to allow a bunch of points in the paint but have come way down to about league average - not the best spot for Giannis,FantasyAlarm
+CHI,points,Chicago matchup is elite for Lauri Markkanen / Utah,FantasyAlarm
+LAC,points,Clippers are a great matchup for Coby White,FantasyAlarm
+BKN,points,Brooklyn is a team you just get easy baskets against,FantasyAlarm
+MIL,points,Sengun vs Milwaukee would be the spot of spots; Amen Thompson/Eason/Durant all boosted vs Milwaukee,FantasyAlarm
+NOP,points,Pelicans are a much better spot and a big pace spot for Karl-Anthony Towns,FantasyAlarm
+SAC,points,Thunder vs Sacramento a ceiling spot; OKC could blow Sacramento out,FantasyAlarm
+DET,points,Suns-Pistons: road matchup vs Detroit 'not great' for Booker/Phoenix scorers,FantasyAlarm
+NYK,points,Incredibly slow spot for Pelicans/Zion going up against the Knicks (good defense/pace-down),FantasyAlarm
+NYK,points,Knicks allow 25% of opponent shots at the rim (8th-most in NBA); surface defensive numbers inflated by blowouts,ActionNetwork
+NYK,rebounds,"Knicks concede 45 rebounds per 100 possessions (12th-most); bench unit a major weak spot on the glass (Wiseman over Drummond, got demolished on boards by Amen Thompson/Steven Adams)",ActionNetwork
+WAS,points,"(good defense at rim) Wizards allow the fewest shots at the rim in NBA because they sell out to protect the paint, basically conceding everything else on the floor",ActionNetwork
+WAS,threes,"Wizards sell out to protect paint, conceding everything else (perimeter/off-rim shots) to wings like Scheierman",ActionNetwork
+CHA,points,Hornets rank 30th in pick-and-roll defense,ActionNetwork
+CHA,threes,Charlotte allows 40% on above-the-break threes (likely to regress),ActionNetwork
+SAC,rebounds,Kings allow the 10th-most boards per 100 possessions (45.0),ActionNetwork
+SAC,points,Kings allow league-worst 58% on two-point attempts; league's second-worst defensive team,ActionNetwork
+WAS,points,Wizards allowed East-high 36.3 offensive efficiency rating to centers and 43.2 PRA per game to the position,Lineups
+WAS,rebounds,Wizards allow 43.2 points+rebounds+assists per game to centers (East-high efficiency allowed to C),Lineups
+PHX,points,Suns ranked No. 21 in offensive efficiency rating allowed to point guards; allowed 49.1% shooting across all positions over last 3 games,Lineups
+PHX,threes,Suns surrender 39.6% 3PT to PGs on season and third-most made threes per game (4.5) to PGs over last 7; 41.9% from three allowed last 3 games,Lineups
+BKN,points,Nets rank No. 27 in offensive efficiency rating allowed to small forwards (24.8) and surrender fifth-most points per game (23.0) to SFs,Lineups
+BKN,assists,Nets conceded the second-most assists per contest (5.1) to small forwards in last 15 games,Lineups
+BKN,points,Nets give up the fourth-most fantasy points to opposing SFs this season,RotoBaller
+CHI,points,Bulls give up the second-most fantasy points to opposing SFs; Bulls top-3 in pace (CHI-UTA slate-high total),RotoBaller
+CLE,points,Cavaliers give up the fifth-most fantasy points to opposing PGs (Castle torched them last night),RotoBaller
+CHA,points,"Hornets give up 2nd most pull-up points, plenty above the break, unassisted baskets; 22nd limiting midrange points last 10 (11th on season) - Ingram spot",LandYourBets
+CHA,points,(good defense) Hornets #1 team limiting center points+rebounds on season; Brook Lopez PR under,LandYourBets
+CHA,rebounds,(good defense) Hornets a really hard team to rebound against; top limiting center PR,LandYourBets
+CHA,threes,(good defense) Hornets better vs catch-and-shoot because they don't double team,LandYourBets
+CLE,assists,"Cavs just as bad as 76ers at limiting assists, passes made really high - Suggs RA",LandYourBets
+CLE,threes,"Cavs worst catch-and-shoot defense last 10 games, 27th on season",LandYourBets
+PHX,assists,"Suns 22nd limiting assists last 10, giving up 8th most assists - Isaiah Joe assists",LandYourBets
+PHX,points,"Suns 4th worst defense last 10, really bad limiting everything, give up pull-up and a lot down low",LandYourBets
+PHX,threes,(good defense) Suns only good at stopping corner threes,LandYourBets
+LAC,points,"Clippers 24th limiting PR to centers, 27th last 10 - Moussa Diabate PR",LandYourBets
+LAC,rebounds,"Clippers awful limiting rebounds last 10, 3rd worst rebounding team in giving up rebounds - Diabate 10.5 boards",LandYourBets
+GSW,rebounds,"Warriors can't stop Zubac; Zubac averages 14.3 reb vs them over 3 seasons, 11+ every game",LandYourBets
+GSW,points,Zubac averages 15.5 pts head-to-head vs Warriors; nobody to stop him in post,LandYourBets
+CHI,points,"Bulls play 3rd fastest pace, 4th worst defensive rating in league (Keyonte George over case)",SportsLine
+CHI,points,"Chicago 25th in defensive efficiency, 3rd fastest pace; defense that does not play much defense",RotoGrinders
+CHI,points,"Bulls one of the worst defensive teams in the league; fast pace, high-scoring game expected",FantasyAces
+CHI,points,(good defense) Patrick Williams and Noah Essengue playing good defense; long defenders to throw at Markkanen,SportsLine
+UTA,points,Jazz one of the worst defensive teams in the league; fast pace,FantasyAces
+PHX,points,Suns give up the 5th most points to guards,SportsLine
+PHX,threes,Suns not great defending the perimeter (Daniss Jenkins 3PT-driven run),SportsLine
+CLE,points,Cavs 27th in defensive efficiency; one of worst defensive teams; 5th most DK points to point guards,RotoGrinders
+DAL,points,(good defense) much improved Dallas defense - not an easy matchup for Brooklyn guards,RotoGrinders
+DAL,points,"Mavericks very, very weak defense (Randle over case)",FantasyAces
+SAC,points,"Kings give up 4th most points per game to centers, 7th most DK points to C (also 3rd most blocks to C)",RotoGrinders
+WAS,points,Washington 24th defensively; Trae Young one of worst defenders in league (Pritchard plus matchup),RotoGrinders
+CHA,points,(good defense) Hornets top-10 defense in points allowed per game; top-3 defense vs shooting guards,FantasyAces
+CHA,points,Hornets give up a lot vs guards/point guards,FantasyAces
+SAS,points,"(good defense) if Wemby plays and protects the paint, avoid Barnes (drive-to-hoop) overs",SportsLine
+MEM,points,"(good defense) Zach Edey in the middle helps stop Giannis drives - but Edey foul machine ~20 min, gets ugly when he sits",SportsLine
+MEM,points,(good defense) Grizzlies could build a one-man wall with Zach Edey vs Giannis/Bam - depends on Edey minutes,LockedOnNBA
