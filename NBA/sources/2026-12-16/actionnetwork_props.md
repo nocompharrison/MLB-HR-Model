@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-5-predictions-for-wednesday-december-16 | fetched: 2026-12-16 16:04 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-5-predictions-for-wednesday-december-16 | fetched: 2026-12-16 18:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -180,62 +180,62 @@ Kings vs. Thunder
 Right Arrow
 Aday Mara Over 21.5 Points & Rebounds (-110)
 ### Top Stories
-[![NBA Best Bets for Celtics vs Wizards, Pacers vs Warriors, More \(Wednesday, December 16\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets121626.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16)
+[![NBA Best Bets for Wizards vs Celtics, Warriors vs Pacers, More \(Dec. 16\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets121626.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16)
 NBA
-[NBA Best Bets for Celtics vs Wizards, Pacers vs Warriors, More (Wednesday, December 16)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16)
+[NBA Best Bets for Wizards vs Celtics, Warriors vs Pacers, More (Dec. 16)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16)
 Action Network Staff
-4 hours ago
+17 mins ago
 [![NBA Parlay Picks for Mavericks vs Nets, Heat vs Grizzlies \(December 16\)](https://images.actionnetwork.com/blog/2026/12/NBA-SGP-Playbook-12.16.26.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-for-mavericks-vs-nets-heat-vs-grizzlies-december-16)
 NBA
 [NBA Parlay Picks for Mavericks vs Nets, Heat vs Grizzlies (December 16)](https://www.actionnetwork.com/nba/nba-parlay-picks-for-mavericks-vs-nets-heat-vs-grizzlies-december-16)
 Alex Hinton
-25 mins ago
+2 hours ago
 [![NBA Prop Ladders & Escalators for LaMelo Ball \(+327\), Davion Mitchell \(+202\) on December 16](https://images.actionnetwork.com/blog/2026/12/NBA-Ladders-12.16.26.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-lamelo-ball-327-davion-mitchell-202-on-december-16)
 NBA
 [NBA Prop Ladders & Escalators for LaMelo Ball (+327), Davion Mitchell (+202) on December 16](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-lamelo-ball-327-davion-mitchell-202-on-december-16)
 Ameer Tyree
-2 hours ago
-[![Cavaliers vs Magic Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Cavaliers-Magic-12162026.jpg)](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-orlando-magic-prediction-pick-nba-odds-for-wednesday-december-16)
+4 hours ago
+[![Cavaliers vs Magic Predictions, Odds, NBA Parlay Picks: +400 SGP for Tonight](https://images.actionnetwork.com/blog/2026/12/Cavaliers-Magic-12162026.jpg)](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-orlando-magic-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
-[Cavaliers vs Magic Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-orlando-magic-prediction-pick-nba-odds-for-wednesday-december-16)
+[Cavaliers vs Magic Predictions, Odds, NBA Parlay Picks: +400 SGP for Tonight](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-orlando-magic-prediction-pick-nba-odds-for-wednesday-december-16)
 Bryan Fonseca
-6 hours ago
-[![Wizards vs Celtics Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/wizards-Celtics-12162026.jpg)](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)
+30 mins ago
+[![Wizards vs Celtics Predictions, Odds, NBA Picks: +190 Prop Bet for Tonight](https://images.actionnetwork.com/blog/2026/12/wizards-Celtics-12162026.jpg)](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
-[Wizards vs Celtics Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)
+[Wizards vs Celtics Predictions, Odds, NBA Picks: +190 Prop Bet for Tonight](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)
 Andrew O'Connor-Watts
-7 hours ago
+52 mins ago
 [![NBA Predictions for Pistons vs Suns, Hornets vs Clippers, More \(Wednesday, Dec. 16\)](https://images.actionnetwork.com/blog/2026/12/MoorePicks121626.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-pistons-vs-suns-hornets-vs-clippers-more-wednesday-dec-16)
 NBA
 [NBA Predictions for Pistons vs Suns, Hornets vs Clippers, More (Wednesday, Dec. 16)](https://www.actionnetwork.com/nba/nba-predictions-for-pistons-vs-suns-hornets-vs-clippers-more-wednesday-dec-16)
 Matt Moore
-2 hours ago
+4 hours ago
 [![Warriors vs Pacers Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Warrios-Pacers-12162026.jpg)](https://www.actionnetwork.com/nba/golden-state-warriors-vs-indiana-pacers-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
 [Warriors vs Pacers Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/golden-state-warriors-vs-indiana-pacers-prediction-pick-nba-odds-for-wednesday-december-16)
 Bryan Fonseca
-6 hours ago
-[![Suns vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Suns-Pistons-12162026.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-detroit-pistons-prediction-pick-nba-odds-for-wednesday-december-16)
+8 hours ago
+[![Suns vs Pistons Predictions, Odds, NBA Picks: Get-Right Game for Detroit](https://images.actionnetwork.com/blog/2026/12/Suns-Pistons-12162026.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-detroit-pistons-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
-[Suns vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/phoenix-suns-vs-detroit-pistons-prediction-pick-nba-odds-for-wednesday-december-16)
+[Suns vs Pistons Predictions, Odds, NBA Picks: Get-Right Game for Detroit](https://www.actionnetwork.com/nba/phoenix-suns-vs-detroit-pistons-prediction-pick-nba-odds-for-wednesday-december-16)
 Matt Moore
-6 hours ago
+23 mins ago
 [![Clippers vs Hornets Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Clippers-vs-Hornets-12_16_26.jpg)](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-charlotte-hornets-prediction-pick-odds-nba-wednesday-december-16)
 NBA
 [Clippers vs Hornets Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-charlotte-hornets-prediction-pick-odds-nba-wednesday-december-16)
 Matt Moore
-6 hours ago
+8 hours ago
 [![Knicks vs Pelicans Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Knicks-Pelicans-12162026.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
 [Knicks vs Pelicans Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/new-york-knicks-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-wednesday-december-16)
 Bryan Fonseca
-6 hours ago
+8 hours ago
 [![NBA Moneyline Parlay: +341 Prediction for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/NBA-Moneyline-Parlay-12_16.jpg)](https://www.actionnetwork.com/nba/nba-moneyline-parlay-341-prediction-for-wednesday-december-16)
 NBA
 [NBA Moneyline Parlay: +341 Prediction for Wednesday, December 16](https://www.actionnetwork.com/nba/nba-moneyline-parlay-341-prediction-for-wednesday-december-16)
 Ryan Minion
-5 hours ago
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6644d553-5850-42a8-86c6-2f416db56505&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f7b14416-9cdc-4e2c-9877-ffa95abfdfc3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=217&tw_session_id=1797454987493-950078954&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6644d553-5850-42a8-86c6-2f416db56505&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f7b14416-9cdc-4e2c-9877-ffa95abfdfc3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=217&tw_session_id=1797454987493-950078954&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6b4b05d1-bf68-4729-a508-1557c97119f0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f7b14416-9cdc-4e2c-9877-ffa95abfdfc3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=7324&tw_iframe_status=0&tw_pid_src=2&tw_session_count=217&tw_session_id=1797454987493-950078954&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6b4b05d1-bf68-4729-a508-1557c97119f0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f7b14416-9cdc-4e2c-9877-ffa95abfdfc3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=7324&tw_iframe_status=0&tw_pid_src=2&tw_session_count=217&tw_session_id=1797454987493-950078954&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b4329038-3826-44e8-b415-4ac7ec4fda49&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cd803e7f-0f83-49f9-b2f2-8d85a6c8ebfe&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=219&tw_session_id=1797462177869-428013836&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b4329038-3826-44e8-b415-4ac7ec4fda49&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cd803e7f-0f83-49f9-b2f2-8d85a6c8ebfe&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=219&tw_session_id=1797462177869-428013836&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b4a400ec-3837-4ddf-8dee-0342e77e4e38&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cd803e7f-0f83-49f9-b2f2-8d85a6c8ebfe&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=7146&tw_iframe_status=0&tw_pid_src=2&tw_session_count=219&tw_session_id=1797462177869-428013836&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b4a400ec-3837-4ddf-8dee-0342e77e4e38&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cd803e7f-0f83-49f9-b2f2-8d85a6c8ebfe&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=7146&tw_iframe_status=0&tw_pid_src=2&tw_session_count=219&tw_session_id=1797462177869-428013836&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

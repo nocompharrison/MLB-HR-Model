@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-16 16:04 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-16 18:05 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -16,7 +16,7 @@ Skip to main content Skip to navigation
 *   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/wsh.png&w=32&h=32&scale=crop&cquality=40&location=origin)WSH  9-17  
 *   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS  18-8  
 
-7:00 PM
+4:00 PM
 
 ESPN
 
@@ -27,7 +27,7 @@ ESPN
 *   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lac.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAC  5-19  
 *   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cha.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHA  7-17  
 
-7:00 PM
+4:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910119/suns-pistons)
 
@@ -36,7 +36,7 @@ ESPN
 *   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  11-14  
 *   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET  15-10  
 
-7:00 PM
+4:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910120/warriors-pacers)
 
@@ -45,7 +45,7 @@ ESPN
 *   ![Image 8](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/gs.png&w=32&h=32&scale=crop&cquality=40&location=origin)GS  14-11  
 *   ![Image 9](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ind.png&w=32&h=32&scale=crop&cquality=40&location=origin)IND  10-15  
 
-7:00 PM
+4:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910121/cavaliers-magic)
 
@@ -54,7 +54,7 @@ ESPN
 *   ![Image 10](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cle.png&w=32&h=32&scale=crop&cquality=40&location=origin)CLE  10-16  
 *   ![Image 11](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/orl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ORL  13-11  
 
-7:00 PM
+4:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910122/mavericks-nets)
 
@@ -63,7 +63,7 @@ ESPN
 *   ![Image 12](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/dal.png&w=32&h=32&scale=crop&cquality=40&location=origin)DAL  14-10  
 *   ![Image 13](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN  9-16  
 
-7:30 PM
+4:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors)
 
@@ -72,7 +72,7 @@ ESPN
 *   ![Image 14](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sa.png&w=32&h=32&scale=crop&cquality=40&location=origin)SA  22-5  
 *   ![Image 15](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  10-15  
 
-7:30 PM
+4:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910124/jazz-bulls)
 
@@ -81,7 +81,7 @@ ESPN
 *   ![Image 16](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/utah.png&w=32&h=32&scale=crop&cquality=40&location=origin)UTAH  7-20  
 *   ![Image 17](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/chi.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHI  10-15  
 
-8:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910125/heat-grizzlies)
 
@@ -90,7 +90,7 @@ ESPN
 *   ![Image 18](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mia.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIA  17-8  
 *   ![Image 19](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  18-9  
 
-8:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910126/knicks-pelicans)
 
@@ -99,7 +99,7 @@ ESPN
 *   ![Image 20](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ny.png&w=32&h=32&scale=crop&cquality=40&location=origin)NY  14-12  
 *   ![Image 21](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/no.png&w=32&h=32&scale=crop&cquality=40&location=origin)NO  8-19  
 
-8:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910127/kings-thunder)
 
@@ -108,7 +108,7 @@ ESPN
 *   ![Image 22](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sac.png&w=32&h=32&scale=crop&cquality=40&location=origin)SAC  3-21  
 *   ![Image 23](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/okc.png&w=32&h=32&scale=crop&cquality=40&location=origin)OKC  13-12  
 
-8:00 PM
+5:00 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910128/bucks-rockets)
 
@@ -117,7 +117,7 @@ ESPN
 *   ![Image 24](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mil.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIL  5-22  
 *   ![Image 25](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/hou.png&w=32&h=32&scale=crop&cquality=40&location=origin)HOU  19-7  
 
-8:30 PM
+5:30 PM
 
 [](https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves)
 
@@ -126,7 +126,7 @@ ESPN
 *   ![Image 26](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lal.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAL  19-6  
 *   ![Image 27](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/min.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIN  20-7  
 
-9:30 PM
+6:30 PM
 
 ESPN
 
@@ -198,7 +198,7 @@ ESPN
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Caleb Wilson](https://www.espn.com/nba/player/_/id/5095151/caleb-wilson) | F | Dec 21 | Out | Dec 16: Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times. |
+| [Caleb Wilson](https://www.espn.com/nba/player/_/id/5095151/caleb-wilson) | F | Jan 2 | Out | Dec 16: Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports. |
 
 ![Image 36: Cleveland Cavaliers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cle.png&h=40&w=40)Cleveland Cavaliers
 
@@ -210,6 +210,7 @@ ESPN
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Tobi Lawal](https://www.espn.com/nba/player/_/id/5106040/tobi-lawal) | F | Dec 17 | Out | Dec 16: Lawal (ankle) has been ruled out for Wednesday's game against the Nets. |
 | [Jett Howard](https://www.espn.com/nba/player/_/id/5105806/jett-howard) | G | Dec 17 | Out | Dec 16: Howard (calf) is available for Saturday's game against the Spurs. |
 | [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 17 | Out | Dec 16: De Larrea (knee) has been ruled out for Wednesday's game against the Nets. |
 | [P.J. Washington](https://www.espn.com/nba/player/_/id/4278078/pj-washington) | F | Dec 17 | Out | Dec 16: Washington (finger) has been ruled out for Wednesday's game at Brooklyn. |
@@ -226,7 +227,7 @@ ESPN
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Isaiah Joe](https://www.espn.com/nba/player/_/id/4395702/isaiah-joe) | G | Dec 16 | Day-To-Day | Dec 16: Joe (illness) is probable for Wednesday's game against the Suns. |
+| [Isaiah Joe](https://www.espn.com/nba/player/_/id/4395702/isaiah-joe) | G | Dec 16 | Day-To-Day | Dec 16: Joe (illness) is questionable for Wednesday's game versus Phoenix. |
 | [Paul Reed](https://www.espn.com/nba/player/_/id/4278562/paul-reed) | F | Dec 18 | Out | Dec 15: Reed (ankle) won't play in Wednesday's game against the Suns. |
 | [Javonte Green](https://www.espn.com/nba/player/_/id/2596112/javonte-green) | G | Dec 18 | Out | Dec 15: Green (adductor) is out for Wednesday's game versus the Suns. |
 | [Jalen Duren](https://www.espn.com/nba/player/_/id/4433621/jalen-duren) | C | Dec 16 | Out | Dec 15: Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns. |
@@ -237,7 +238,7 @@ ESPN
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Stephen Curry](https://www.espn.com/nba/player/_/id/3975/stephen-curry) | G | Dec 16 | Day-To-Day | Dec 16: Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers. |
+| [Stephen Curry](https://www.espn.com/nba/player/_/id/3975/stephen-curry) | G | Dec 18 | Out | Dec 16: Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports. |
 | [Draymond Green](https://www.espn.com/nba/player/_/id/6589/draymond-green) | F | Dec 16 | Day-To-Day | Dec 15: Green (shoulder) is listed as questionable for Wednesday's game against the Pacers. |
 | [Moses Moody](https://www.espn.com/nba/player/_/id/4432171/moses-moody) | G | Jan 15 | Out | Dec 10: Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks. |
 | [Jimmy Butler III](https://www.espn.com/nba/player/_/id/6430/jimmy-butler-iii) | F | Jan 15 | Out | Dec 10: Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks. |
@@ -277,6 +278,7 @@ ESPN
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Quinten Post](https://www.espn.com/nba/player/_/id/4593016/quinten-post) | C | Dec 16 | Day-To-Day | Dec 16: Post (left ankle sprain) is questionable for Wednesday's game against the Heat. |
 | [Karim Lopez](https://www.espn.com/nba/player/_/id/5231919/karim-lopez) | F | Dec 21 | Out | Dec 15: Lopez (hamstring) has been ruled out for Wednesday's game against the Heat. |
 | [Lawson Lovering](https://www.espn.com/nba/player/_/id/4596528/lawson-lovering) | C | Dec 27 | Day-To-Day | Dec 15: Lovering will come off the bench in Tuesday's tilt with the 76ers. |
 | [Ty Jerome](https://www.espn.com/nba/player/_/id/4065733/ty-jerome) | G | Jan 3 | Out | Dec 10: Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports. |
@@ -345,8 +347,9 @@ ESPN
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Labaron Philon Jr.](https://www.espn.com/nba/player/_/id/4873090/labaron-philon-jr) | G | Dec 17 | Out | Dec 16: Philon (illness) didn't participate in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports. |
-| [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 17 | Out | Dec 16: Brown (hamstring) was a full participant in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports. |
+| [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 17 | Out | Dec 16: Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports. |
+| [Labaron Philon Jr.](https://www.espn.com/nba/player/_/id/4873090/labaron-philon-jr) | G | Dec 17 | Day-To-Day | Dec 16: Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports. |
+| [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 17 | Out | Dec 16: Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
 
 ![Image 53: Phoenix Suns](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phx.png&h=40&w=40)Phoenix Suns
@@ -362,9 +365,9 @@ ESPN
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Yang Hansen](https://www.espn.com/nba/player/_/id/5217746/yang-hansen) | C | Dec 19 | Out | Dec 16: Hansen (ankle) won't play in Thursday's game against the Pacers. |
+| [Jrue Holiday](https://www.espn.com/nba/player/_/id/3995/jrue-holiday) | G | Dec 17 | Out | Dec 16: Holiday (shoulder) is doubtful to play Thursday in Indiana. |
 | [Damian Lillard](https://www.espn.com/nba/player/_/id/6606/damian-lillard) | G | Jan 2 | Out | Dec 15: Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN. |
-| [Yang Hansen](https://www.espn.com/nba/player/_/id/5217746/yang-hansen) | C | Dec 17 | Out | Dec 15: Hansen (ankle) has been ruled out for Tuesday's game against Denver. |
-| [Jrue Holiday](https://www.espn.com/nba/player/_/id/3995/jrue-holiday) | G | Dec 17 | Out | Dec 14: Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets. |
 | [Vit Krejci](https://www.espn.com/nba/player/_/id/4578893/vit-krejci) | G | Jan 12 | Out | Nov 11: Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports. |
 | [Shaedon Sharpe](https://www.espn.com/nba/player/_/id/4914336/shaedon-sharpe) | G | Mar 2 | Out | Aug 24: Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN. |
 
@@ -412,33 +415,67 @@ ESPN
 
 Data Provided by Rotowire
 
-You May Like
+Sponsored Headlines
 
-[](https://try.dowjanes.com/moneymoves)[5 Money Moves Women+ Are Making Before 2027 None of these need a big income or a finance degree. Pick one and do it today.Dow Janes | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://try.dowjanes.com/moneymoves "5 Money Moves Women+ Are Making Before 2027")
+[](https://related.trendingresults.net/topics/4331003/6738895)[New Small SUV for Elderly Leaves Others Behind - Take a Look!TrendingResults.net | Small SUVs | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://related.trendingresults.net/topics/4331003/6738895 "New Small SUV for Elderly Leaves Others Behind - Take a Look!")
 
-[](https://infisdrenintiodic.com/ed05f688-ecfa-43c5-a6fc-3613d3f70943)[A Christmas Gift From Sedona She'll Wear Every Single Day Artisan Weekly | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Read More](https://infisdrenintiodic.com/ed05f688-ecfa-43c5-a6fc-3613d3f70943 "A Christmas Gift From Sedona She'll Wear Every Single Day")
+Undo
 
-[](https://mecondstutiolin.com/2afe14ef-0c81-44e8-8132-67f74dbcb509)[Retirees: Do These Things Before January 1 To Keep More Of Your Money Check Them Out!The Savings Mentor | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://mecondstutiolin.com/2afe14ef-0c81-44e8-8132-67f74dbcb509 "Retirees: Do These Things Before January 1 To Keep More Of Your Money")
+[](https://freshstartinfo.org/january-tax-relief-deadline)[Wednesday: IRS Forgiving Millions Before December 31st Deadline Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "Wednesday: IRS Forgiving Millions Before December 31st Deadline")
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
+Undo
 
-[](https://rhs.search.yahoo.com/rhs)[Search for US money reserve gold Research US money reserve gold on Yahoo. View top results now.Yahoo Search | US money gold | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://rhs.search.yahoo.com/rhs "Search for US money reserve gold")
+[](https://tracking.maggie-jewelry.com/cf/r/6afd86547343366960d66c54)[Why Are These Hats So Surprisingly Cheap? (See Prices)Ashford & Sons | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://tracking.maggie-jewelry.com/cf/r/6afd86547343366960d66c54 "Why Are These Hats So Surprisingly Cheap? (See Prices)")
+
+Undo
+
+[](https://try.mygumrevive.com/0c9f6892-9043-48b3-ad7d-9b077c315386)[Forget Dentures & Implants - Most People Are Never Told of Option 3 Oralux | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://try.mygumrevive.com/0c9f6892-9043-48b3-ad7d-9b077c315386 "Forget Dentures & Implants - Most People Are Never Told of Option 3")
+
+Undo
+
+[](https://track.toppickco.com/cac92ec2-3aec-4991-86f9-c69e6294825c)[A Dachshund DIY Kit for Oregon Dog Lovers Turn 128 wooden puzzle pieces into an adorable dachshund with floppy ears, tiny paws and that unmistakable long body.Gifts & Ideas | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Read More](https://track.toppickco.com/cac92ec2-3aec-4991-86f9-c69e6294825c "A Dachshund DIY Kit for Oregon Dog Lovers")
+
+Undo
+
+[](https://l.ottoinsurance.com/n)[Most Expensive Zip Codes for Insurance in Oregon (Is Yours On The List?)Car insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Click Here](https://l.ottoinsurance.com/n "Most Expensive Zip Codes for Insurance in Oregon (Is Yours On The List?)")
+
+Undo
+
+[](https://ecjhome.com/us/orange-folder-taboola-us-desktop-aol)[30 Years of Marriage. One Death. A Frozen Bank Account?ecjhome.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://ecjhome.com/us/orange-folder-taboola-us-desktop-aol "30 Years of Marriage. One Death. A Frozen Bank Account?")
+
+Undo
+
+[](https://gadgetslaboratory.com/trending/cool-gadgets-2020/tb/index.php)[Best Christmas Gift: Here Are 30+ Of The Coolest Gifts For 2026 Here Are 30+ Of The Coolest Gifts For This Year Gadgets Laboratory | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://gadgetslaboratory.com/trending/cool-gadgets-2020/tb/index.php "Best Christmas Gift: Here Are 30+ Of The Coolest Gifts For 2026")
+
+Undo
+
+[](https://mirevalane.com/products/wooden-sheep-yarn-holder)[These Charming Yarn Holders Are Too Cute To Resist Keep your yarn tangle-free and off the floor! These smooth wooden animal yarn holders dispense yarn effortlessly while keeping hooks and scissors right within reach.Mirevalane | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Shop Now](https://mirevalane.com/products/wooden-sheep-yarn-holder "These Charming Yarn Holders Are Too Cute To Resist")
+
+Undo
 
 ### NBA News
 
-[![Image 60: Fantasy basketball: How Morant, Avdija and others are impacted with Lillard out](https://a.espncdn.com/combiner/i?img=/photo/2026/1216/r1760843_1296x729_16-9.jpg&w=220) ## Fantasy basketball: How Morant, Avdija and others are impacted with Lillard out Eric Moody breaks down which Trail Blazers' numbers are most affected by Damian Lillard's absence. * 23m * Eric Moody](https://www.espn.com/fantasy/basketball/story/_/id/50801204/which-trail-blazers-impacted-damian-lillard-out)
+[![Image 60: Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation](https://a.espncdn.com/combiner/i?img=/photo/2026/1112/r1744674_600x600_1-1.jpg&w=220) ## Warriors rule out Steph Curry vs. Pacers due to right elbow inflammation The Warriors will be without Stephen Curry against the Pacers due to inflammation in his right elbow. * 20m * Anthony Slater](https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers)
 
-[![Image 61: Nick Nurse addresses Joel Embiid trade rumors](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_143749228_3793270/ss_20261216_143749228_3793270.jpg) ## Nick Nurse addresses Joel Embiid trade rumors Nick Nurse addresses Joel Embiid trade rumors * 1h](https://www.espn.com/video/clip/_/id/50801281/nick-nurse-addresses-joel-embiid-trade-rumors)
+[![Image 61: Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_160235804_3793450/ss_20261216_160235804_3793450.jpg) ## Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams Shams Charania gives updates on Las Vegas, Seattle NBA expansion teams * 1h](https://www.espn.com/video/clip/_/id/50801983/shams-charania-gives-updates-las-vegas-seattle-nba-expansion-teams)
 
-[![Image 62: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1211/r1758499_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline. * 1h * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
+[![Image 62: Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner](https://a.espncdn.com/combiner/i?img=/photo/2023/0410/r1157084_600x400_3-2.jpg&w=220) ## Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN. * 31m * Shams Charania](https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[](https://www.espn.com/nba/injuries)[One Resort, Endless Possibilities Uncover a Legendary Destination Atlantis Paradise Island | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Book Now](https://www.espn.com/nba/injuries "One Resort, Endless Possibilities")
+[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[Oregon: Worst ZIP Codes For Car Insurance (Is Yours On The List?)Check rates now—many drivers are paying more than they need to.The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "Oregon: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
 
-[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)[Get Tailgate Ready With Brock Purdy & Josh Hoover Brock Purdy and Josh Hoover team up for the perfect tailgate look.Ariat | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Read More](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready "Get Tailgate Ready With Brock Purdy & Josh Hoover")
+Undo
+
+[](https://skinscience-journal.com/t/i-followed-my-husband-across-town)[Massage This Korean Oil Into Crepey Skin For 1 Minute Tonight No Cream, No Lotion. A Few Drops Of Oil, Then Straight To Bed Cellu | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://skinscience-journal.com/t/i-followed-my-husband-across-town "Massage This Korean Oil Into Crepey Skin For 1 Minute Tonight")
+
+Undo
+
+[](https://freshstartinfo.org/january-tax-relief-deadline)[IRS Interest On Unpaid Tax Rises To 8% On January 1. Americans Who Owe $10,000+ Are Checking Options Americans who owe the IRS $10,000 or more may qualify for the Fresh Start Program. Eligibility is determined during the qualification process.Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "IRS Interest On Unpaid Tax Rises To 8% On January 1. Americans Who Owe $10,000+ Are Checking Options")
+
+Undo
 
 ![Image 63: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
@@ -457,44 +494,4 @@ Sponsored Headlines
 GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL.
 
 Copyright: © 2026 ESPN Enterprises, LLC. All rights reserved.
-
-![Image 64: Company Logo](https://cdn.cookielaw.org/logos/static/ot_company_logo.png)
-
-## Notice of Right to Opt Out of Sale/Sharing
-
-Some US states provide residents (or their [authorized agents](https://privacyportal-de.onetrust.com/webform/64f077b5-2f93-429f-a005-c0206ec0738e/b65ffa0c-9019-4d84-b1a8-1965ba7c989f)) with the right to opt out of “targeted advertising,” “selling,” or “sharing” of personal information, as defined by applicable laws. You can move the toggle to the left and click “Submit” to opt out of such activities occurring through this digital property. If you are logged in, we may be able to associate your choice with your account and apply it to data sharing occurring through this digital property (across your browsers and devices) as well as other digital properties of The Walt Disney Family of Companies. You can confirm the status of your choice or opt out or in by clicking “Do Not Sell or Share My Personal Information” or “Your Privacy Choices” on each property.
-
-### Manage Consent Preferences
-
-#### Selling, Sharing, Targeted Advertising
-
-- [x] Selling, Sharing, Targeted Advertising 
-
-If you are not logged in, your opt-out will be specific to this property and device or browser. For our other digital properties, to opt out, select “Do Not Sell or Share My Personal Information” or “Your Privacy Choices” on each. If you clear your tracking history or use another browser or device, you’ll need to opt out again.  
-  
-You can also submit this [opt-out form](https://usprivacy.disney.com/dnssmpi), which may enable us to apply your opt-out more broadly, for example, to stop data sharing in connection with advertising intended to reach you on platforms not operated by Disney (e.g., social media platforms).   
-  
-You may enable online, where available, a universal tool that automatically communicates your opt-out, such as Global Privacy Control (“GPC”), which we’ll process as if you had opted out through the toggle.  
-  
-Even if you opt out, you may continue to see advertising, including ads that may be based on personal information processed before you opted out. Please visit [Your US State Privacy Rights](https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/your-us-state-privacy-rights/) for more information about your rights and how to exercise them.
-
-### Cookie List
-
-Clear
-
-*   - [x] checkbox label label 
-
-Apply Cancel
-
-Consent Leg.Interest
-
-- [x] checkbox label label
-
-- [x] checkbox label label
-
-- [x] checkbox label label
-
-Submit
-
-[![Image 65: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 

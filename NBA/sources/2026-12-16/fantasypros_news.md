@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-16 16:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-16 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,132 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Yang Hansen](https://images.fantasypros.com/images/players/nba/6361/headshot/100x100.png)](https://www.fantasypros.com/nba/players/yang-hansen.php)
+C - POR
+[» Rankings](https://www.fantasypros.com/nba/players/yang-hansen.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/yang-hansen.php)  
+[» More News](https://www.fantasypros.com/nba/news/yang-hansen.php)
+[Yang Hansen (ankle) ruled out Thursday ](https://www.fantasypros.com/nba/news/627067/yang-hansen-ankle-ruled-out-thursday.php)  
+
+Wed, Dec 16th 5:36pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Yang Hansen has been ruled out for Thursday’s game against the Pacers. 
+**_Fantasy Impact:_** Hansen remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jrue Holiday](https://images.fantasypros.com/images/players/nba/2365/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jrue-holiday.php)
+G - POR
+[» Rankings](https://www.fantasypros.com/nba/players/jrue-holiday.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jrue-holiday.php)  
+[» More News](https://www.fantasypros.com/nba/news/jrue-holiday.php)
+[Jrue Holiday (shoulder) listed doubtful Thursday ](https://www.fantasypros.com/nba/news/627066/jrue-holiday-shoulder-listed-doubtful-thursday.php)  
+
+Wed, Dec 16th 5:35pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jrue Holiday has been listed as doubtful for Thursday’s game against the Pacers. 
+**_Fantasy Impact:_** Holiday is on track to miss a fifth straight game. Ja Morant and Scoot Henderson should continue to see more run. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Damian Lillard](https://images.fantasypros.com/images/players/nba/2761/headshot/100x100.png)](https://www.fantasypros.com/nba/players/damian-lillard.php)
+G - POR
+[» Rankings](https://www.fantasypros.com/nba/players/damian-lillard.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/damian-lillard.php)  
+[» More News](https://www.fantasypros.com/nba/news/damian-lillard.php)
+[Damian Lillard (calf) ruled out Thursday ](https://www.fantasypros.com/nba/news/627065/damian-lillard-calf-ruled-out-thursday.php)  
+
+Wed, Dec 16th 5:34pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Damian Lillard has been ruled out for Thursday’s game against the Pacers.
+**_Fantasy Impact:_** Lillard will remain sidelined and without a clear timetable to return. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Quinten Post](https://images.fantasypros.com/images/players/nba/6178/headshot/100x100.png)](https://www.fantasypros.com/nba/players/quinten-post.php)
+C - MEM
+[» Rankings](https://www.fantasypros.com/nba/players/quinten-post.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/quinten-post.php)  
+[» More News](https://www.fantasypros.com/nba/news/quinten-post.php)
+[Quinten Post (ankle) now questionable Wednesday ](https://www.fantasypros.com/nba/news/627064/quinten-post-ankle-now-questionable-wednesday.php)  
+
+Wed, Dec 16th 5:33pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Quinten Post is now questionable for Wednesday’s game against the Heat. 
+**_Fantasy Impact:_** Post is a late addition to the injury report. He remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Caleb Wilson](https://images.fantasypros.com/images/players/nba/6505/headshot/100x100.png)](https://www.fantasypros.com/nba/players/caleb-wilson.php)
+F - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/caleb-wilson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/caleb-wilson.php)  
+[» More News](https://www.fantasypros.com/nba/news/caleb-wilson.php)
+[Caleb Wilson (hand) cleared for 'controlled contact'](https://www.fantasypros.com/nba/news/627063/caleb-wilson-hand-cleared-controlled-contact.php)  
+
+Wed, Dec 16th 5:32pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+The Bulls say Caleb Wilson has been cleared for “controlled contact." (Source: [Chicago Bulls on Twitter](https://x.com/chicagobulls/status/2133321377625030678))
+**_Fantasy Impact:_** Wilson will be re-evaluated in two weeks. He suffered a fractured right hand back on November 11 that he is working his way back from. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Labaron Philon Jr.](https://images.fantasypros.com/images/players/nba/6612/headshot/100x100.png)](https://www.fantasypros.com/nba/players/labaron-philon-jr.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/labaron-philon-jr.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/labaron-philon-jr.php)  
+[» More News](https://www.fantasypros.com/nba/news/labaron-philon-jr.php)
+[Labaron Philon Jr. (illness) listed questionable Thursday ](https://www.fantasypros.com/nba/news/627062/labaron-philon-jr-illness-listed-questionable-thursday.php)  
+
+Wed, Dec 16th 5:31pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Labaron Philon Jr. is listed as questionable for Thursday’s game against the Mavericks. 
+**_Fantasy Impact:_** Philon remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
+[Jaylen Brown (hamstring) listed questionable Thursday ](https://www.fantasypros.com/nba/news/627061/jaylen-brown-hamstring-listed-questionable-thursday.php)  
+
+Wed, Dec 16th 5:30pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaylen Brown is listed as questionable for Thursday’s game against the Mavericks. 
+**_Fantasy Impact:_** Brown was a full participant in practice on Wednesday. If he is cleared, Dominick Barlow should return to his reserve role. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Dean Wade](https://images.fantasypros.com/images/players/nba/4651/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dean-wade.php)
+F - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/dean-wade.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/dean-wade.php)  
+[» More News](https://www.fantasypros.com/nba/news/dean-wade.php)
+[Dean Wade (hamstring) listed questionable Thursday ](https://www.fantasypros.com/nba/news/627060/dean-wade-hamstring-listed-questionable-thursday.php)  
+
+Wed, Dec 16th 5:29pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Dean Wade is listed as questionable for Thursday’s game against the Mavericks. 
+**_Fantasy Impact:_** Wade was able to practice fully on Wednesday. He remains off the fantasy radar when he is healthy. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Stephen Curry](https://images.fantasypros.com/images/players/nba/2135/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephen-curry.php)
+G - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/stephen-curry.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/stephen-curry.php)  
+[» More News](https://www.fantasypros.com/nba/news/stephen-curry.php)
+[Stephen Curry (elbow) ruled out Wednesday](https://www.fantasypros.com/nba/news/627038/stephen-curry-elbow-ruled-out-wednesday.php)  
+
+Wed, Dec 16th 4:54pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Stephen Curry (elbow) has been ruled out for Wednesday night’s matchup between the Golden State Warriors and Indiana Pacers according to Marc Stein. (Source: [Marc Stein on Twitter](https://x.com/thesteinline/status/2133316474848596113?a=nngcXwG3pgoITx775ZU&s=46))
+**_Fantasy Impact:_** Curry will sit out while dealing with left elbow inflammation, with De’Anthony Melton in line for sizeable minutes in the Golden State backcourt for head coach Steve Kerr against the Pacers Wednesday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Bones Hyland](https://images.fantasypros.com/images/players/nba/5350/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nahshon-hyland.php)
 G - MIN
 [» Rankings](https://www.fantasypros.com/nba/players/nahshon-hyland.php)  
@@ -158,130 +284,6 @@ Wed, Dec 16th 1:39pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 P.J. Washington Jr. (hand) has been ruled out for Wednesday’s contest between the Dallas Mavericks and Brooklyn Nets according to Mike Curtis. (Source: [Mike Curtis on Twitter ](https://x.com/mikeacurtis2/status/2133257658283315476?a=kkyawiL_h4nJ45FdCeM&s=46))
 **_Fantasy Impact:_** Washington Jr. will sit out the first leg of a back-to-back for head coach Dusty May, with Morez Johnson and Naji Marshall to see increased minutes against the Nets Wednesday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kyrie Irving](https://images.fantasypros.com/images/players/nba/2074/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kyrie-irving.php)
-G - DAL
-[» Rankings](https://www.fantasypros.com/nba/players/kyrie-irving.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kyrie-irving.php)  
-[» More News](https://www.fantasypros.com/nba/news/kyrie-irving.php)
-[Kyrie Irving (thumb) available Wednesday](https://www.fantasypros.com/nba/news/626979/kyrie-irving-thumb-available-wednesday.php)  
-
-Wed, Dec 16th 1:36pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Kyrie Irving (thumb) is available for Wednesday’s matchup between the Dallas Mavericks and Brooklyn Nets according to Ron Harrod Jr. (Source: [Ron Harrod Jr. on Twitter](https://x.com/ronknowssports/status/2133256434028577250?a=CsRmzcAvI_cIJmn9E3k&s=46))
-**_Fantasy Impact:_** Irving will play with a splint on his left thumb after sitting out one game due to the injury, boosting a Dallas backcourt alongside Cooper Flagg against the Nets Wednesday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Nikola Jovic](https://images.fantasypros.com/images/players/nba/5518/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nikola-jovic.php)
-F - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/nikola-jovic.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/nikola-jovic.php)  
-[» More News](https://www.fantasypros.com/nba/news/nikola-jovic.php)
-[Nikola Jovic (elbow) available Wednesday ](https://www.fantasypros.com/nba/news/626977/nikola-jovic-elbow-available-wednesday.php)  
-
-Wed, Dec 16th 1:24pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Nikola Jovic is available for Wednesday’s game against the Grizzlies. 
-**_Fantasy Impact:_** Jovic is good to go after being listed as questionable. He remains off the fantasy radar in his current role. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Isaiah Hartenstein](https://images.fantasypros.com/images/players/nba/3333/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-hartenstein.php)
-C - OKC
-[» Rankings](https://www.fantasypros.com/nba/players/isaiah-hartenstein.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/isaiah-hartenstein.php)  
-[» More News](https://www.fantasypros.com/nba/news/isaiah-hartenstein.php)
-[Isaiah Hartenstein (back) participates in shootaround Wednesday ](https://www.fantasypros.com/nba/news/626976/isaiah-hartenstein-back-participates-shootaround-wednesday.php)  
-
-Wed, Dec 16th 1:23pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Isaiah Hartenstein participated in shootaround on Wednesday. 
-**_Fantasy Impact:_** Hartenstein remains listed as questionable for Wednesday’s game against the Kings.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Alex Sarr](https://images.fantasypros.com/images/players/nba/6171/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alex-sarr.php)
-C - WAS
-[» Rankings](https://www.fantasypros.com/nba/players/alex-sarr.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/alex-sarr.php)  
-[» More News](https://www.fantasypros.com/nba/news/alex-sarr.php)
-[Alex Sarr (foot) available Wednesday ](https://www.fantasypros.com/nba/news/626975/alex-sarr-foot-available-wednesday.php)  
-
-Wed, Dec 16th 1:22pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Alex Sarr is available for Wednesday’s game against the Celtics. 
-**_Fantasy Impact:_** Sarr is good to go after being listed as questionable. He will remain in his usual role. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Sergio De Larrea](https://images.fantasypros.com/images/players/nba/6542/headshot/100x100.png)](https://www.fantasypros.com/nba/players/sergio-delarrea.php)
-G - DAL
-[» Rankings](https://www.fantasypros.com/nba/players/sergio-delarrea.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/sergio-delarrea.php)  
-[» More News](https://www.fantasypros.com/nba/news/sergio-delarrea.php)
-[Sergio De Larrea (knee) ruled out Wednesday ](https://www.fantasypros.com/nba/news/626974/sergio-de-larrea-knee-ruled-out-wednesday.php)  
-
-Wed, Dec 16th 1:22pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Sergio De Larrea has been ruled out for Wednesday’s game against the Nets. 
-**_Fantasy Impact:_** De Larrea remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Joan Beringer](https://images.fantasypros.com/images/players/nba/6357/headshot/100x100.png)](https://www.fantasypros.com/nba/players/joan-beringer.php)
-C - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/joan-beringer.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/joan-beringer.php)  
-[» More News](https://www.fantasypros.com/nba/news/joan-beringer.php)
-[Joan Beringer (knee) to miss 7-to-10 dayd](https://www.fantasypros.com/nba/news/626973/joan-beringer-knee-to-miss-7-to-10-dayd.php)  
-
-Wed, Dec 16th 1:20pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Joan Beringer will miss the next 7-to-10 days. 
-**_Fantasy Impact:_** Beringer is continuing to manage a knee injury. He remains off the fantasy radar when he is healthy. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Payton Pritchard](https://images.fantasypros.com/images/players/nba/5097/headshot/100x100.png)](https://www.fantasypros.com/nba/players/payton-pritchard.php)
-G - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/payton-pritchard.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/payton-pritchard.php)  
-[» More News](https://www.fantasypros.com/nba/news/payton-pritchard.php)
-[Payton Pritchard (personal) available Wednesday ](https://www.fantasypros.com/nba/news/626972/payton-pritchard-personal-available-wednesday.php)  
-
-Wed, Dec 16th 1:19pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Payton Pritchard is available for Wednesday’s game against the Wizards. 
-**_Fantasy Impact:_** Pritchard is good to go as expected after being listed as probable. He could see more run with Derrick White (rest) ruled out. 
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Derrick White](https://images.fantasypros.com/images/players/nba/3357/headshot/100x100.png)](https://www.fantasypros.com/nba/players/derrick-white.php)
-G - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/derrick-white.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/derrick-white.php)  
-[» More News](https://www.fantasypros.com/nba/news/derrick-white.php)
-[Derrick White (rest) ruled out Wednesday ](https://www.fantasypros.com/nba/news/626971/derrick-white-rest-ruled-out-wednesday.php)  
-
-Wed, Dec 16th 1:18pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Derrick White has been ruled out for Wednesday’s game against the Wizards. 
-**_Fantasy Impact:_** White will get the night off as expected after being listed as doubtful. Payton Pritchard should see more run in his place. 
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dean Wade](https://images.fantasypros.com/images/players/nba/4651/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dean-wade.php)
-F - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/dean-wade.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dean-wade.php)  
-[» More News](https://www.fantasypros.com/nba/news/dean-wade.php)
-[Dean Wade (hamstring) logs full practice Wednesday ](https://www.fantasypros.com/nba/news/626970/dean-wade-hamstring-logs-full-practice-wednesday.php)  
-
-Wed, Dec 16th 1:17pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Dean Wade was a full participant in practice on Wednesday. 
-**_Fantasy Impact:_** Wade is continuing to work his way back from a hamstring injury. He could return for Thursday’s game against the Mavericks. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
