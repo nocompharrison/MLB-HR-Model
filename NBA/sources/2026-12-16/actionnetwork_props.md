@@ -1,176 +1,241 @@
-<!-- source: https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16 | fetched: 2026-12-16 11:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-5-predictions-for-wednesday-december-16 | fetched: 2026-12-16 16:04 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
-# Wizards vs Celtics Prediction, Pick, NBA Odds for Wednesday, December 16
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Andrew O'Connor-Watts](https://www.actionnetwork.com/article/author/andrew-oconnor-watts)
-NBA Writer
+# NBA Player Prop Picks: 5 Predictions for Wednesday, December 16
+![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
+[Action Network Staff](https://www.actionnetwork.com/article/author/action-network)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 16, 2026, 09:02 AM EST
+Dec 16, 2026, 02:09 PM EST
 Updated:
-Dec 16, 2026, 09:02 AM EST
+Dec 16, 2026, 02:09 PM EST
 Credit:
-Pictured: AJ Dybantsa and Jayson Tatum. (Credit: IMAGN IMAGES via Reuters Connect)
-The Washington Wizards (9-17) and Boston Celtics (18-8) will square off in the NBA tonight. Tipoff is set for 7:00 p.m. ET from TD Garden in Boston, Mass. The game will be broadcast live on ESPN.
-The Celtics are 11.5-point favorites over the Wizards on the spread, with the over/under set at 218.5 total points. The Celtics are -590 moneyline favorites to win outright, while the Wizards are +430 underdogs to pull off the upset.
-Let's get into my **Wizards vs. Celtics****predictions** and [NBA picks](https://www.actionnetwork.com/nba) for Wednesday, December 16.
+IMAGN IMAGES via Reuters Connect. Pictured: Baylor Scheierman, Aday Mara
+We have another excellent slate on tap in the NBA today, and the prop market is full of value waiting to be exploited.
+Our Action Network staff has combed through the matchups, rotations, and defensive schemes to find the best angles on the board.
+Continue below for our **NBA player prop picks** and **predictions** for Wednesday, December 16.
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com) and download the [Action Network app](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for more NBA picks and analysis!_
+## NBA Player Prop Picks for Wednesday, December 16  
+| Time (ET)  | Player Prop  |  
+| --- | --- |  
+| 8 p.m.  | [![New Orleans Pelicans Logo](https://images.actionnetwork.com/blog/2023/07/new-orleans-pelicans-logo-updated-2023.png)Yves Missi](https://www.actionnetwork.com/nba/nba-player-prop-picks-5-predictions-for-wednesday-december-16#1)  |  
+| 7 p.m.  | [![Boston Celtics Logo](https://images.actionnetwork.com/blog/2023/07/boston-celtics-logo-updated-2023.png)Baylor Scheierman](https://www.actionnetwork.com/nba/nba-player-prop-picks-5-predictions-for-wednesday-december-16#2)  |  
+| 7 p.m.  | [![Los Angeles Clippers Logo](https://images.actionnetwork.com/blog/2023/07/los-angeles-clippers-logo-updated-2023.png)Darius Garland](https://www.actionnetwork.com/nba/nba-player-prop-picks-5-predictions-for-wednesday-december-16#3)  |  
+| 8 p.m.  | [![Miami Heat Logo](https://static.sprtactn.co/teamlogos/nba/100/mia.png)Ryan Conwell](https://www.actionnetwork.com/nba/nba-player-prop-picks-5-predictions-for-wednesday-december-16#4)  |  
+| 8 p.m.  | [![Oklahoma City Thunder Logo](https://static.sprtactn.co/teamlogos/nba/100/okc.png)Aday Mara](https://www.actionnetwork.com/nba/nba-player-prop-picks-5-predictions-for-wednesday-december-16#5)  |  
+| _Specific betting recommendations come from the sportsbook offering preferred odds as of writing. Always shop for the best price using our[NBA Odds page](https://www.actionnetwork.com/nba/odds), which automatically surfaces the best lines for every game._ |  
 * * *
-## Wizards vs Celtics Prediction
-  * **Wizards vs Celtics pick:[Baylor Scheierman 10+ Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3338414765&context=playbook-slack-quickslip&sport=basketball) (+196)**
-
-
-My Wizards vs. Celtics best bet is on Baylor Scheierman to record 10+ points, with the best price currently available at FanDuel. Make sure to find the best odds by checking our live [NBA odds](https://www.actionnetwork.com/nba/odds) page.
-_Download the[Action Network app](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) now for more NBA picks and analysis! __If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+## Knicks vs. Pelicans
+[![New York Knicks Logo](https://images.actionnetwork.com/blog/2023/07/new-york-knicks-updated-logo-2023.png)](https://www.actionnetwork.com/nba/odds/new-york-knicks)
+Wednesday, Dec. 16
+8 p.m. ET
+NBA League Pass
+[![New Orleans Pelicans Logo](https://images.actionnetwork.com/blog/2023/07/new-orleans-pelicans-logo-updated-2023.png)](https://www.actionnetwork.com/nba/odds/new-orleans-pelicans)
+![Header First Logo](https://images.actionnetwork.com/blog/2023/07/new-orleans-pelicans-logo-updated-2023.png)
+## Yves Missi Over 10.5 Points & Rebounds (-112)
+[![Header Trailing Logo](https://assets.actionnetwork.com/477013_DraftKings@1x.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+By [Bryan Fonseca](https://www.actionnetwork.com/article/author/bryan-fonseca)
+Backing Yves Missi requires a little bit of patience because of his relatively limited playing time.
+Despite being the [Pelicans](https://www.actionnetwork.com/nba/odds/new-orleans-pelicans)' starting center, Missi rarely logs starter’s minutes—averaging about 20 per game on the season, with recent outings bouncing between 11, 13, 16.5, 17, 19, and just under 20 in an overtime game against Brooklyn.
+Still, Missi has cleared 9.5 [points](https://www.actionnetwork.com/nba/props/points) and [rebounds](https://www.actionnetwork.com/nba/props/rebounds) in three straight games because he’s the type of energetic big who can vacuum up rebounds in a hurry and finish plays around the cup.
+The matchup against New York is much friendlier than the [Knicks](https://www.actionnetwork.com/nba/odds/new-york-knicks)’ surface-level defensive numbers suggest, which I think are slightly inflated by some blowouts this year.
+New York allows 25% of opponent shots at the rim—eighth-most in the NBA—and concedes 45 rebounds per 100 possessions (12th-most).
+While Karl-Anthony Towns is rebounding well, the Knicks’ bench unit is a major weak spot on the glass.
+Last night, Mike Brown didn't even play Andre Drummond, instead giving 17 minutes to James Wiseman. Wiseman looked fine, like an actual NBA player, but he isn't a strong rebounder, and New York got demolished on the boards by Amen Thompson (17 rebounds) and Steven Adams (around 13 rebounds in 17 minutes).
+Plus, there’s a hilarious narrative angle here. Missi is one of the names that Knicks fans have been eyeing as a potential backup center trade target, with New York holding six second-round picks from draft night and pieces like Deuce McBride, Tyler Kolek, and Pacome Dadiet.
+Wouldn’t it be peak-NBA for Missi to drop 10 and 10 in 18 minutes in a prime "show me" spot? I'm in.
+#### **Pick:[Yves Missi Over 10.5 Points & Rebounds](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3338892425&context=playbook-slack-quickslip&sport=basketball) (-112) **
+_**If you want more picks for this game, read our full[Knicks vs Pelicans betting preview](https://www.actionnetwork.com/nba/new-york-knicks-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-wednesday-december-16)!**_
 * * *
-## Wizards vs Celtics Odds
-[![Wizards Logo](https://static.sprtactn.co/teamlogos/nba/100/wsh.png)](https://www.actionnetwork.com/nba/odds/washington-wizards)
-Wednesday, Dec 16
+## Wizards vs. Celtics
+[![Washington Wizards Logo](https://static.sprtactn.co/teamlogos/nba/100/wsh.png)](https://www.actionnetwork.com/nba/odds/washington-wizards)
+Wednesday, Dec. 16
 7 p.m. ET
 ESPN
-[![Celtics Logo](https://static.sprtactn.co/teamlogos/nba/100/bos.png)](https://www.actionnetwork.com/nba/odds/boston-celtics)  
-| Wizards Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +11.5 -108  |  218.5 -106o / -114u  | +430  |  
-| Celtics Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -11.5 -112  |  218.5 -106o / -114u  | -590  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NBA odds here](https://www.actionnetwork.com/nba/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Wizards vs Celtics spread:** Wizards +11.5 (-108), Celtics -11.5 (-112)
-  * **Wizards vs Celtics over/under:** 218.5 (-106o / -114u)
-  * **Wizards vs Celtics moneyline:** Wizards +430, Celtics -590
-
-
+[![Boston Celtics Logo](https://images.actionnetwork.com/blog/2023/07/boston-celtics-logo-updated-2023.png)](https://www.actionnetwork.com/nba/odds/boston-celtics)
+![Header First Logo](https://images.actionnetwork.com/blog/2023/07/boston-celtics-logo-updated-2023.png)
+## Baylor Scheierman 10+ Points (+190)
+[![Header Trailing Logo](https://assets.actionnetwork.com/122955_FanDuelSportsBook@1x.jpg)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+By [Andrew O'Connor-Watts](https://www.actionnetwork.com/article/author/andrew-oconnor-watts)
+Baylor Scheierman’s standard points prop is sitting at 7.5, but I’m opting to have a little fun and climb the ladder to 10+ points at plus-money.
+Scheierman has already cleared double digits in three straight games—counting the NBA Cup Finals, which I absolutely do as a proud NBA Cup truther—and his role in Boston’s rotation is trending sharply upward.
+The [Celtics](https://www.actionnetwork.com/nba/odds/boston-celtics) have been searching for that fifth guy all season. Jordan Walsh has been drawing the starts and likely will again tonight, but Scheierman is the one soaking up the actual floor time.
+After averaging 17 minutes per game across the season, Scheierman's playing time has surged to 28 minutes per night over his last three outings following his coming-out party in the Cup Finals.
+The matchup against Washington sets up well for him too.
+Defensively, the [Wizards](https://www.actionnetwork.com/nba/odds/washington-wizards) allow the fewest shots at the rim in the entire NBA because they sell out to protect the paint, basically conceding everything else on the floor — and where does Scheierman get his shots? Literally everywhere else on the court.
+The injury report adds fuel to the fire: Derrick White is doubtful, freeing up extra usage, and while Payton Pritchard is probable, an unexpected absence there would be a nice bonus.
+Even if Boston blows Washington out—which we’ve seen in this matchup before—Scheierman’s spot in the pecking order means he’s still likely to get run in garbage time if we need a late bucket.
+**Pick:**[Baylor Scheierman 10+ Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3338414765&context=playbook-slack-quickslip&sport=basketball) (+190)****
+_**If you want more picks for this game, read our full[Wizards vs Celtics betting preview](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)!**_
 * * *
-## Wizards vs Celtics NBA Preview
-[![Header First Logo](https://static.sprtactn.co/teamlogos/nba/100/wsh.png)](https://www.actionnetwork.com/nba/odds/washington-wizards)
-### Washington Wizards Betting Preview
-If you are looking for a team to target with perimeter shooters, [Washington](https://www.actionnetwork.com/nba/odds/washington-wizards) is right at the top of the list.
-Defensively, the Wizards allow the fewest shots at the rim in the NBA, but that’s because they basically sell out to protect the paint and give up everything else on the floor.
-Against a [Celtics](https://www.actionnetwork.com/nba/odds/boston-celtics) team that loves to space the floor and move the ball, that defensive scheme is going to leave plenty of clean looks open away from the basket.
+![Bryan Fonseca](https://s3.amazonaws.com/tan-user-assets/profile_images/3507193/1776458296076-8b1d1758d9c34146923e00c99b4ada54.png)
+[Bryan Fonseca](https://www.actionnetwork.com/picks/profile/bryanfonseca)
+Last 30d: 15-11-0 (+3.0u)
+Follow
+![DAL](https://static.sprtactn.co/teamlogos/nba/100/dal.png)
+![SAC](https://assets.actionnetwork.com/348219_kings.png)
+Mavericks @ Kings Picks
+Apr 16th
+/
+10:00 PM on ESPN
+•
+70.0k bets
+Keon Ellis over 2.5 steals + blocks
++120 (1u)
+Copy Bet
+![CHA](https://static.sprtactn.co/teamlogos/nba/100/cha.png)
+![ORL](https://assets.actionnetwork.com/738861_magic3.png)
+Hornets @ Magic Picks
+Apr 17th
+/
+7:30 PM on Amazon Prime Video
+•
+55.9k bets
+Coby White: Most Points
++3000 (0.1u)
+Copy Bet
+Hey, he did it last time!
+See All
+## Clippers vs. Hornets
+[![Los Angeles Clippers Logo](https://images.actionnetwork.com/blog/2023/07/los-angeles-clippers-logo-updated-2023.png)](https://www.actionnetwork.com/nba/odds/los-angeles-clippers)
+Wednesday, Dec. 16
+7 p.m. ET
+NBA League Pass
+[![Charlotte Hornets Logo](https://images.actionnetwork.com/blog/2023/07/charlotte-hornets-logo-updated-2023.png)](https://www.actionnetwork.com/nba/odds/charlotte-hornets)
+![Header First Logo](https://images.actionnetwork.com/blog/2023/07/los-angeles-clippers-logo-updated-2023.png)
+## Darius Garland Over 19.5 Points (-112)
+[![Header Trailing Logo](https://assets.actionnetwork.com/477013_DraftKings@1x.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+By [Matt Moore](https://www.actionnetwork.com/article/author/matt-moore)
+Darius Garland has scored 20+ points in 13 of 24 games this season; and four of eight since Brandon Ingram returned.
+The [Hornets](https://www.actionnetwork.com/nba/odds/charlotte-hornets) rank 30th in pick-and-roll defense. Meanwhile, Garland is in the 98th percentile in the percentage of his total possessions in pick-and-roll and takes.
+Charlotte allows 40% on above-the-break threes, a number that will surely regress at some point this season, but those are the numbers we are dealing with right now.
+Also, Garland takes 6.2 above-the-break threes threes per game, the most of any Clipper.
+**Pick:[Darius Garland Over 19.5 Points](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3337861040&context=action-articles) (-112)**
+_**If you want more picks for this game, read our full[Clippers vs Hornets betting preview](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-charlotte-hornets-prediction-pick-odds-nba-wednesday-december-16)!**_
 * * *
-[![Header First Logo](https://static.sprtactn.co/teamlogos/nba/100/bos.png)](https://www.actionnetwork.com/nba/odds/boston-celtics)
-### Boston Celtics Betting Preview
-Boston has been searching for that fifth guy in the rotation for a while now. Jordan Walsh has been getting the starts—and probably will again tonight—but the actual minutes have been trending toward Baylor Scheierman.
-We saw Scheierman’s coming-out party in the NBA Cup Finals, and he has carried that momentum right into the regular season.
-Scheierman is averaging 19.3 minutes per game this season, but over his last three games, that number has jumped to 28 minutes per night. He has cleared 10+ points in three straight games (counting the NBA Cup Finals, which I do as a proud NBA Cup truther).
-The injury report only helps his case. Derrick White is doubtful, which should open up extra usage and shots. Meanwhile, Payton Pritchard is probable, though if he ends up sitting, that would provide an even bigger boost.
-Plus, given Scheierman’s spot in the rotation, even if this game turns into a blowout—which we’ve seen between these two teams—there’s still a strong chance he stays on the floor for some of those garbage-time minutes.
+## Heat vs. Grizzlies
+[![Miami Heat Logo](https://static.sprtactn.co/teamlogos/nba/100/mia.png)](https://www.actionnetwork.com/nba/odds/miami-heat)
+Wednesday, Dec. 16
+8 p.m. ET
+NBA League Pass
+[![Memphis Grizzlies Logo](https://static.sprtactn.co/teamlogos/nba/100/mem.png)](https://www.actionnetwork.com/nba/odds/memphis-grizzlies)
+![Header First Logo](https://static.sprtactn.co/teamlogos/nba/100/mia.png)
+## Ryan Conwell Over 7.5 Points (-114)
+[![Header Trailing Logo](https://assets.actionnetwork.com/477013_DraftKings@1x.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+By [Bryan Fonseca](https://www.actionnetwork.com/article/author/bryan-fonseca)
+Ryan Conwell was drafted No. 37 overall this past summer, and a lot of people didn't think much of it, but it drew my attention immediately.
+The [Heat](https://www.actionnetwork.com/nba/odds/miami-heat) reportedly paid $1.5 million just to move up four spots — and snagged him before the Celtics could, no less.
+If the Heat pay up for somebody, you know they're going to play. That's been accelerated by Andrew Wiggins and Tim Hardaway Jr., in particular, being inconsistent.
+Conwell is in a Mario Chalmers-ish role, providing complementary shooting around Miami's ball-handlers and competing defensively.
+He's logging 10.8 points per game in 24.4 minutes over his last 17 games; going over 7.5 in five straight and 12 of those 17 games overall.
+**Pick:[Ryan Conwell Over 7.5 Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3337956794&context=playbook-slack-quickslip&sport=basketball) (-114)**
+_**If you want more picks for this game, read our full[Heat vs Grizzlies betting preview](https://www.actionnetwork.com/nba/miami-heat-vs-memphis-grizzlies-prediction-pick-nba-odds-for-wednesday-december-16)!**_
 * * *
-## Wizards vs Celtics Pick, Betting Analysis
-Washington sells out to protect the rim and concedes the rest of the floor—and Baylor Scheierman can score from literally everywhere else on the court.
-His baseline points prop is sitting at 7.5, but with his minutes surging to 28 per game and Derrick White likely out, let’s have some fun and take the alternate line at plus-money.
-I'll back Scheierman to score 10+ points tonight.
-**Pick:**[Baylor Scheierman 10+ Points](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3338414765&context=playbook-slack-quickslip&sport=basketball) (+196)****
+## Kings vs. Thunder
+[![Sacramento Kings Logo](https://assets.actionnetwork.com/348219_kings.png)](https://www.actionnetwork.com/nba/odds/sacramento-kings)
+Wednesday, Dec. 16
+8 p.m. ET
+NBA League Pass
+[![Oklahoma City Thunder Logo](https://static.sprtactn.co/teamlogos/nba/100/okc.png)](https://www.actionnetwork.com/nba/odds/oklahoma-city-thunder)
+![Header First Logo](https://static.sprtactn.co/teamlogos/nba/100/okc.png)
+## Aday Mara Over 21.5 Points & Rebounds (-110)
+[![Header Trailing Logo](https://assets.actionnetwork.com/477013_DraftKings@1x.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+By [Bryan Fonseca](https://www.actionnetwork.com/article/author/bryan-fonseca)
+Aday Mara should be in line for a nice game. He's in great form, very confident, effective around the rim, and competitive on the glass.
+Mara has surpassed 21.5 points & rebounds in five of his last seven games, and tonight he faces the [Kings](https://www.actionnetwork.com/nba/odds/sacramento-kings), who—shockingly—are woeful beyond their record.
+Sacramento allows the 10th-most boards per 100 possessions (45.0), allows a league-worst 58% shooting on two-point shot attempts, and is the league's second-worst defensive team.
+There's a chance that Isaiah Hartenstein misses this game for OKC, who is questionable because he's dealing with lower back spasms. The injury kept Hartenstein out of Sunday's contest against the [Raptors](https://www.actionnetwork.com/nba/odds/toronto-raptors), whom the [Thunder](https://www.actionnetwork.com/nba/odds/oklahoma-city-thunder) defeated 116-110.
+Assuming the starting role, Mara recorded 17 points and 12 rebounds in about 33 minutes of play in that victory.
+**Pick:[Aday Mara Over 21.5 Points & Rebounds](https://playbookbot.com/books/fanatics/passthrough?deeplinkId%5B0%5D=ML3337892633&context=action-articles) (-110)**
+_**If you want more picks for this game, read our full[Kings vs Thunder betting preview](https://www.actionnetwork.com/nba/sacramento-kings-vs-oklahoma-city-thunder-prediction-pick-odds-nba-wednesday-december-16)!**_
 * * *
-### How To Watch Wizards vs Celtics
-Location:
-TD Garden in Boston, MA
-Date:
-Wed, Dec 16
-Tipoff Time:
-7:00 PM EST
-TV/Streaming:
-ESPN
-Wizards vs Celtics is scheduled for 7:00 PM EST live from TD Garden on Wednesday. The game will be broadcast on ESPN.
-* * *
-### **Wizards vs Celtics Betting Trends**
-  * 67% of bets and 68% of the money are on the Celtics to cover the [spread](https://www.actionnetwork.com/education/point-spread)
-  * 94% of bets and 84% of the money on the [moneyline](https://www.actionnetwork.com/education/moneyline) are on the Celtics to win outright
-  * 89% of bets and 89% of the money are on the over
-
-
-Betting trends via our live, updating [NBA public betting & money percentages](https://www.actionnetwork.com/nba/public-betting) page.
-[![Action PRO Upsell Image](https://assets.actionnetwork.com/797284_NBA-1500x844.png)](https://www.actionnetwork.com/upgrade?intcmp=ArticleProCard&intcid=604692455)
-Smart betting starts here
-Tail picks the sharps are betting
-Player prop projections & edges
-Money percentages, profitable systems & more
-[TRY PRO NOW](https://www.actionnetwork.com/upgrade?intcmp=ArticleProCard&intcid=604692455)
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fwashington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)[](https://twitter.com/intent/tweet?text=Wizards%20vs%20Celtics%20Prediction%2C%20Pick%2C%20NBA%20Odds%20for%20Wednesday%2C%20December%2016&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fwashington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fwashington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16)[](https://twitter.com/intent/tweet?text=NBA%20Player%20Prop%20Picks%3A%205%20Predictions%20for%20Wednesday%2C%20December%2016&url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16)
+![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 About the Author
-Andrew O'Connor-Watts is a NBA writer for Action Network. Prior to joining Action in 2022, he worked as a freelance copy writer and interned at KPIX-CBS 5 San Francisco. 
-[Follow @nbaWatts on X](https://x.com/nbaWatts)
+Action Network is a team of seasoned sports betting experts specializing in a broad range of sports, from the NFL and NBA to less mainstream options like cricket and darts. Their staff includes well-known analysts like Sean Koerner and Stuckey, recognized for their accurate predictions and deep sports knowledge. The team is dedicated to delivering expert analysis and daily best bets, ensuring bettors are well-informed across all major sports.
+[Follow @ActionNetworkHQ on X](https://x.com/ActionNetworkHQ)
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Wizards vs Celtics Prediction
+NBA Player Prop Picks for Wednesday, December 16
 Right Arrow
-Wizards vs Celtics Odds
+Knicks vs. Pelicans
 Right Arrow
-Wizards vs Celtics NBA Preview
+Yves Missi Over 10.5 Points & Rebounds (-112)
 Right Arrow
-Washington Wizards Betting Preview
+Wizards vs. Celtics
 Right Arrow
-Boston Celtics Betting Preview
+Baylor Scheierman 10+ Points (+190)
 Right Arrow
-Wizards vs Celtics Pick, Betting Analysis
+Clippers vs. Hornets
 Right Arrow
-How To Watch Wizards vs Celtics
+Darius Garland Over 19.5 Points (-112)
 Right Arrow
-Wizards vs Celtics Betting Trends
+Heat vs. Grizzlies
+Right Arrow
+Ryan Conwell Over 7.5 Points (-114)
+Right Arrow
+Kings vs. Thunder
+Right Arrow
+Aday Mara Over 21.5 Points & Rebounds (-110)
 ### Top Stories
+[![NBA Best Bets for Celtics vs Wizards, Pacers vs Warriors, More \(Wednesday, December 16\)](https://images.actionnetwork.com/blog/2026/12/NBABestBets121626.jpg)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16)
+NBA
+[NBA Best Bets for Celtics vs Wizards, Pacers vs Warriors, More (Wednesday, December 16)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16)
+Action Network Staff
+4 hours ago
+[![NBA Parlay Picks for Mavericks vs Nets, Heat vs Grizzlies \(December 16\)](https://images.actionnetwork.com/blog/2026/12/NBA-SGP-Playbook-12.16.26.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-for-mavericks-vs-nets-heat-vs-grizzlies-december-16)
+NBA
+[NBA Parlay Picks for Mavericks vs Nets, Heat vs Grizzlies (December 16)](https://www.actionnetwork.com/nba/nba-parlay-picks-for-mavericks-vs-nets-heat-vs-grizzlies-december-16)
+Alex Hinton
+25 mins ago
+[![NBA Prop Ladders & Escalators for LaMelo Ball \(+327\), Davion Mitchell \(+202\) on December 16](https://images.actionnetwork.com/blog/2026/12/NBA-Ladders-12.16.26.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-lamelo-ball-327-davion-mitchell-202-on-december-16)
+NBA
+[NBA Prop Ladders & Escalators for LaMelo Ball (+327), Davion Mitchell (+202) on December 16](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-lamelo-ball-327-davion-mitchell-202-on-december-16)
+Ameer Tyree
+2 hours ago
 [![Cavaliers vs Magic Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Cavaliers-Magic-12162026.jpg)](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-orlando-magic-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
 [Cavaliers vs Magic Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-orlando-magic-prediction-pick-nba-odds-for-wednesday-december-16)
 Bryan Fonseca
-1 hour ago
-[![Clippers vs Hornets Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Clippers-vs-Hornets-12_16_26.jpg)](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-charlotte-hornets-prediction-pick-odds-nba-wednesday-december-16)
+6 hours ago
+[![Wizards vs Celtics Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/wizards-Celtics-12162026.jpg)](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
-[Clippers vs Hornets Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-charlotte-hornets-prediction-pick-odds-nba-wednesday-december-16)
+[Wizards vs Celtics Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/washington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16)
+Andrew O'Connor-Watts
+7 hours ago
+[![NBA Predictions for Pistons vs Suns, Hornets vs Clippers, More \(Wednesday, Dec. 16\)](https://images.actionnetwork.com/blog/2026/12/MoorePicks121626.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-pistons-vs-suns-hornets-vs-clippers-more-wednesday-dec-16)
+NBA
+[NBA Predictions for Pistons vs Suns, Hornets vs Clippers, More (Wednesday, Dec. 16)](https://www.actionnetwork.com/nba/nba-predictions-for-pistons-vs-suns-hornets-vs-clippers-more-wednesday-dec-16)
 Matt Moore
-1 hour ago
+2 hours ago
 [![Warriors vs Pacers Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Warrios-Pacers-12162026.jpg)](https://www.actionnetwork.com/nba/golden-state-warriors-vs-indiana-pacers-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
 [Warriors vs Pacers Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/golden-state-warriors-vs-indiana-pacers-prediction-pick-nba-odds-for-wednesday-december-16)
 Bryan Fonseca
-1 hour ago
+6 hours ago
 [![Suns vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Suns-Pistons-12162026.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-detroit-pistons-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
 [Suns vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/phoenix-suns-vs-detroit-pistons-prediction-pick-nba-odds-for-wednesday-december-16)
 Matt Moore
-1 hour ago
+6 hours ago
+[![Clippers vs Hornets Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Clippers-vs-Hornets-12_16_26.jpg)](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-charlotte-hornets-prediction-pick-odds-nba-wednesday-december-16)
+NBA
+[Clippers vs Hornets Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-charlotte-hornets-prediction-pick-odds-nba-wednesday-december-16)
+Matt Moore
+6 hours ago
 [![Knicks vs Pelicans Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Knicks-Pelicans-12162026.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-wednesday-december-16)
 NBA
 [Knicks vs Pelicans Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/new-york-knicks-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-wednesday-december-16)
 Bryan Fonseca
-1 hour ago
+6 hours ago
 [![NBA Moneyline Parlay: +341 Prediction for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/NBA-Moneyline-Parlay-12_16.jpg)](https://www.actionnetwork.com/nba/nba-moneyline-parlay-341-prediction-for-wednesday-december-16)
 NBA
 [NBA Moneyline Parlay: +341 Prediction for Wednesday, December 16](https://www.actionnetwork.com/nba/nba-moneyline-parlay-341-prediction-for-wednesday-december-16)
 Ryan Minion
-6 mins ago
-[![Jazz vs Bulls Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Jazz-Bulls-12162026.jpg)](https://www.actionnetwork.com/nba/utah-jazz-vs-chicago-bulls-prediction-pick-nba-odds-for-wednesday-december-16)
-NBA
-[Jazz vs Bulls Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/utah-jazz-vs-chicago-bulls-prediction-pick-nba-odds-for-wednesday-december-16)
-Brandon Kravitz
-1 hour ago
-[![Heat vs Grizzlies Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Heat-Grizzlies-12162026.jpg)](https://www.actionnetwork.com/nba/miami-heat-vs-memphis-grizzlies-prediction-pick-nba-odds-for-wednesday-december-16)
-NBA
-[Heat vs Grizzlies Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/miami-heat-vs-memphis-grizzlies-prediction-pick-nba-odds-for-wednesday-december-16)
-Bryan Fonseca
-1 hour ago
-[![Bucks vs Rockets Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/vanvleet_fred121626.jpg)](https://www.actionnetwork.com/nba/milwaukee-bucks-vs-houston-rockets-prediction-pick-nba-odds-for-wednesday-december-16)
-NBA
-[Bucks vs Rockets Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/milwaukee-bucks-vs-houston-rockets-prediction-pick-nba-odds-for-wednesday-december-16)
-Matt Moore
-49 mins ago
-[![Lakers vs Timberwolves Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Lakers-vs-Timberwolves-12_16_26.jpg)](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-minnesota-timberwolves-prediction-pick-odds-nba-wednesday-december-16)
-NBA
-[Lakers vs Timberwolves Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-minnesota-timberwolves-prediction-pick-odds-nba-wednesday-december-16)
-Andrew O'Connor-Watts
-42 mins ago
-[![Kings vs Thunder Prediction, Pick, NBA Odds for Wednesday, December 16](https://images.actionnetwork.com/blog/2026/12/Kings-vs-Thunder-12_16_26.jpg)](https://www.actionnetwork.com/nba/sacramento-kings-vs-oklahoma-city-thunder-prediction-pick-odds-nba-wednesday-december-16)
-NBA
-[Kings vs Thunder Prediction, Pick, NBA Odds for Wednesday, December 16](https://www.actionnetwork.com/nba/sacramento-kings-vs-oklahoma-city-thunder-prediction-pick-odds-nba-wednesday-december-16)
-Bryan Fonseca
-1 hour ago
+5 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f94f8adc-5c49-49b9-978b-25614fd8464a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=03013e3b-1e39-492b-ae7a-84613f0c794d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fwashington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f94f8adc-5c49-49b9-978b-25614fd8464a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=03013e3b-1e39-492b-ae7a-84613f0c794d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fwashington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e7cd8744-bef7-47b6-8d17-731da22b5ec6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=03013e3b-1e39-492b-ae7a-84613f0c794d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fwashington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16&tw_engaged_ms=7452&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e7cd8744-bef7-47b6-8d17-731da22b5ec6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=03013e3b-1e39-492b-ae7a-84613f0c794d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fwashington-wizards-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-16&tw_engaged_ms=7452&tw_iframe_status=0&tw_pid_src=2&tw_session_count=216&tw_session_id=1797436983681-111466492&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6644d553-5850-42a8-86c6-2f416db56505&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f7b14416-9cdc-4e2c-9877-ffa95abfdfc3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=217&tw_session_id=1797454987493-950078954&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6644d553-5850-42a8-86c6-2f416db56505&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f7b14416-9cdc-4e2c-9877-ffa95abfdfc3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=217&tw_session_id=1797454987493-950078954&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6b4b05d1-bf68-4729-a508-1557c97119f0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f7b14416-9cdc-4e2c-9877-ffa95abfdfc3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=7324&tw_iframe_status=0&tw_pid_src=2&tw_session_count=217&tw_session_id=1797454987493-950078954&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6b4b05d1-bf68-4729-a508-1557c97119f0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f7b14416-9cdc-4e2c-9877-ffa95abfdfc3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-predictions-for-wednesday-december-16&tw_engaged_ms=7324&tw_iframe_status=0&tw_pid_src=2&tw_session_count=217&tw_session_id=1797454987493-950078954&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
