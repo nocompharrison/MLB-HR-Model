@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-16 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-16 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,44 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)[Late scratch Wednesday](https://www.rotowire.com/basketball/headlines/paul-george-injury-late-scratch-wednesday-543978)
+**F** Boston Celtics
+Knee
+December 16, 2026
+George (knee) has been ruled out for Wednesday's game against the Wizards, [Bobby Manning of CLNS Media Network](https://x.com/RealBobManning/status/2133345226492354915) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Charles Bassey](https://www.rotowire.com/basketball/player/charles-bassey-4833)[Gets starting nod vs. Pacers](https://www.rotowire.com/basketball/headlines/charles-bassey-news-gets-starting-nod-vs-pacers-543976)
+**C** Golden State Warriors
+December 16, 2026
+Bassey will start Wednesday's game against Indiana, [Luca Evans of the San Francisco Chronicle](https://x.com/bylucaevans/status/2133344899152089501) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[De'Anthony Melton](https://www.rotowire.com/basketball/player/deanthony-melton-4368)[Out Wednesday](https://www.rotowire.com/basketball/headlines/deanthony-melton-injury-out-wednesday-543975)
+**G** Golden State Warriors
+Knee
+December 16, 2026
+Melton (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf) for Wednesday's game at Indiana.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)[Good to go Wednesday](https://www.rotowire.com/basketball/headlines/tyrese-haliburton-injury-good-to-go-wednesday-543974)
+**G** Indiana Pacers
+Calf
+December 16, 2026
+Haliburton (calf) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf) for Wednesday's game against the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Available to play](https://www.rotowire.com/basketball/headlines/draymond-green-news-available-to-play-543973)
+**C** Golden State Warriors
+December 16, 2026
+Green (shoulder) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf) for Wednesday's game in Indiana.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
 [De'Anthony Melton](https://www.rotowire.com/basketball/player/deanthony-melton-4368)[Late addition to injury report](https://www.rotowire.com/basketball/headlines/deanthony-melton-injury-late-addition-to-injury-report-543972)
 **G** Golden State Warriors
@@ -168,46 +206,6 @@ Curry (elbow) won't play in Wednesday's game against the Pacers, [Brett Siegel o
 Illness
 December 16, 2026
 Joe (illness) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_15PM.pdf) for Wednesday's game versus Phoenix.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Ruled out Wednesday](https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-ruled-out-wednesday-543943)
-**F** Minnesota Timberwolves
-Wrist
-December 16, 2026
-Shannon (wrist) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_15PM.pdf) for Wednesday's game against the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Bones Hyland](https://www.rotowire.com/basketball/player/bones-hyland-5397)[Added to injury report](https://www.rotowire.com/basketball/headlines/bones-hyland-injury-added-to-injury-report-543942)
-**G** Minnesota Timberwolves
-Lower Leg
-December 16, 2026
-Hyland (shin) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_15PM.pdf) for Wednesday's game against the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Caleb Wilson](https://www.rotowire.com/basketball/player/caleb-wilson-6926)[Ramping up in G League](https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-ramping-up-in-g-league-543940)
-**F** Chicago Bulls
-Hand
-December 16, 2026
-Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per [Joe Cowley of the Chicago Sun-Times](https://x.com/JCowleyHoops/status/2133265926980256113).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Won't play Wednesday](https://www.rotowire.com/basketball/headlines/luke-kornet-injury-wont-play-wednesday-543938)
-**C** San Antonio Spurs
-Personal
-December 16, 2026
-Kornet (personal) won't play Wednesday in Toronto, per [Jared Weiss of The Athletic](https://x.com/JaredWeissNBA/status/2133265753084133553?s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Sitting out Wednesday](https://www.rotowire.com/basketball/headlines/tobias-harris-injury-sitting-out-wednesday-543937)
-**F** San Antonio Spurs
-Calf
-December 16, 2026
-Harris (calf) won't play Wednesday in Toronto, per [Jared Weiss of The Athletic](https://x.com/JaredWeissNBA/status/2133265753084133553?s=20).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

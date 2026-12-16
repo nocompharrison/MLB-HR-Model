@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-16 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-16 18:49 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Wednesday, December 16 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (26) All NBA news Boston Celtics (WSH @ BOS) Brooklyn Nets (DAL @ BKN) Charlotte Hornets (LAC @ CHA) Chicago Bulls (UTA @ CHI) Cleveland Cavaliers (CLE @ ORL) Dallas Mavericks (DAL @ BKN) Detroit Pistons (PHX @ DET) Golden State Warriors (GSW @ IND) Houston Rockets (MIL @ HOU) Indiana Pacers (GSW @ IND) Los Angeles Clippers (LAC @ CHA) Los Angeles Lakers (LAL @ MIN) Memphis Grizzlies (MIA @ MEM) Miami Heat (MIA @ MEM) Milwaukee Bucks (MIL @ HOU) Minnesota Timberwolves (LAL @ MIN) New Orleans Pelicans (NYK @ NOP) New York Knicks (NYK @ NOP) Oklahoma City Thunder (SAC @ OKC) Orlando Magic (CLE @ ORL) Phoenix Suns (PHX @ DET) Sacramento Kings (SAC @ OKC) San Antonio Spurs (SAN @ TOR) Toronto Raptors (SAN @ TOR) Utah Jazz (UTA @ CHI) Washington Wizards (WSH @ BOS)
+Boston CelticsWSH @ BOS - 7:00 PM ET
+**[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)** _F_ OUT _Top_ 6:41 PM ET
+#### Late scratch Wednesday
+George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.
+Analysis
+George is dealing with left knee stiffness and will miss his second game this month. With the veteran forward sidelined, Sam Hauser, Baylor Scheierman and Hugo Gonzalez are all candidates for increased playing time Wednesday. George's next chance to play will come Friday against Utah.
+Indiana PacersGSW @ IND - 7:00 PM ET
+**[Braden Smith](https://www.rotowire.com/basketball/player/braden-smith-6997)** _G_ 6:40 PM ET
+#### Headed to bench
+Smith will come off the bench in Wednesday's meeting with the Warriors, Scott Agness of FieldhouseFiles.com reports.
+Analysis
+Tyrese Haliburton (calf) is back and starting, so Smith will shift back to a reserve role. As a member of the second unit this season, Smith is averaging 2.4 points and 1.7 assists per contest.
 Golden State WarriorsGSW @ IND - 7:00 PM ET
-**[De'Anthony Melton](https://www.rotowire.com/basketball/player/deanthony-melton-4368)** _G_ Q6:18 PM ET
-#### Late addition to injury report
-Melton (knee) has been downgraded to questionable for Wednesday's game against the Pacers.
+**[Charles Bassey](https://www.rotowire.com/basketball/player/charles-bassey-4833)** _C_ 6:40 PM ET
+#### Gets starting nod vs. Pacers
+Bassey will start Wednesday's game against Indiana, Luca Evans of the San Francisco Chronicle reports.
 Analysis
-Melton is dealing with left knee soreness and could join Stephen Curry (elbow) on the inactive list. If Melton is ruled out, Will Richard and LJ Cryer would be candidates for increased playing time.
-Toronto RaptorsSAN @ TOR - 7:30 PM ET
-**[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)** _F_ OUT6:13 PM ET
-#### Sitting out Wednesday
-Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports.
+Bassey will earn his 11th start of the campaign due to Stephen Curry (elbow) being sidelined. Across 10 starts in 2026-27, Bassey is averaging 11.7 points, 8.7 rebounds, 1.5 assists, 1.0 steals and 0.8 blocks in 22.7 minutes.
+Golden State WarriorsGSW @ IND - 7:00 PM ET
+**[De'Anthony Melton](https://www.rotowire.com/basketball/player/deanthony-melton-4368)** _G_ OUT6:38 PM ET
+#### Out Wednesday
+Melton (knee) has been ruled out for Wednesday's game at Indiana.
 Analysis
-Battle will miss his first outing of the season due to tightness in his lower back. Allen Graves and Kyle Anderson could get extra burn versus San Antonio, with the former the top candidate to join the starting lineup.
-Detroit PistonsPHX @ DET - 7:00 PM ET
-**[Isaiah Joe](https://www.rotowire.com/basketball/player/isaiah-joe-5291)** _G_ OUT6:08 PM ET
-#### Not playing Wednesday
-Joe (illness) has been ruled out for Wednesday's game against the Suns.
+Melton was a late addition to the injury report before being ruled out shortly thereafter. With Stephen Curry (elbow) out and Brandon Williams limited to 18 minutes, Will Richard and LJ Cryer will likely see increased playing time.
+Indiana PacersGSW @ IND - 7:00 PM ET
+**[Tyrese Haliburton](https://www.rotowire.com/basketball/player/tyrese-haliburton-5114)** _G_ P _Top_ 6:36 PM ET
+#### Good to go Wednesday
+Haliburton (calf) is available for Wednesday's game against the Warriors.
 Analysis
-Joe popped up on the injury report earlier Wednesday, and he's now officially been ruled out after being downgraded to questionable. He's been an important part of the rotation during his first season in Detroit, and with Joe sidelined, Kevin Huerter will likely pick up the slack off the bench. Jalen Duren (ankle/hamstring) is set to return from a lengthy absence, so there's at least a silver lining for the injury-riddled Pistons.
-Dallas MavericksDAL @ BKN - 7:30 PM ET
-**[P.J. Washington](https://www.rotowire.com/basketball/player/pj-washington-4781)** _F_ OUT6:07 PM ET
-#### To miss at least one week
-Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.
-Analysis
-After being diagnosed with a left finger sprain, Washington could be sidelined for as many as 10 days. With the 28-year-old in line to sit out at least Dallas' next five games, the likes of Caleb Martin, Zaccharie Risacher and Naji Marshall should all compete for streaming attention in fantasy leagues.
-Detroit PistonsPHX @ DET - 7:00 PM ET
-**[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)** _C_ _Top_ 6:03 PM ET
-#### Available to play
-Duren (ankle) is available for Wednesday's game against the Suns.
-Analysis
-This will be Duren's first game back on the court since he injured his hamstring back on Oct. 23, so he'll likely be dealing with some minutes restrictions. However, even with the potential for minutes restrictions, Duren is a must-start option in fantasy leagues. His return will likely result in Isaiah Joe heading back to the second unit and Tolu Smith could drop from the rotation entirely.
-Show 5 more (58 remaining)
+As expected, Haliburton will suit up for the first leg of Indiana's back-to-back set at home. He was upgraded to probable earlier Wednesday due to right calf tightness/soreness, though his playing time could still be limited. Since returning from a 16-game absence, Haliburton has not exceeded 26 minutes in any of his three outings.
+Show 5 more (64 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -61,9 +61,9 @@ DraftKings FanDuel
 Dec 17 - Main Slate - 3 games - 7:00 PM (lineups pending) Main Slate - 12 games - 7:00 PM Main Slate - 2 games - 8:30 PM Main Slate - 4 games - 8:00 PM Dec 17 - Showdown - ATL @ DEN - 10:00 PM (lineups pending) Showdown - DEN @ POR - 12:24 AM (lineups pending) Showdown - LAL @ MIN - 10:30 PM Dec 17 - Showdown - ATL @ DEN - 9:00 PM (lineups pending) Dec 17 - Showdown - DAL @ PHI - 7:00 PM (lineups pending) Showdown - LAL @ MIN - 9:30 PM Showdown - SAS @ TOR - 7:30 PM Showdown - WSH @ BOS - 7:00 PM Dec 17 - Main Slate - 3 games - 7:00 PM (lineups pending) Main Slate - 12 games - 7:00 PM All games (12) WSH @ BOS - 7:00 PM ET LAC @ CHA - 7:00 PM ET PHX @ DET - 7:00 PM ET GSW @ IND - 7:00 PM ET CLE @ ORL - 7:00 PM ET DAL @ BKN - 7:30 PM ET SAS @ TOR - 7:30 PM ET UTA @ CHI - 8:00 PM ET MIA @ MEM - 8:00 PM ET NYK @ NOP - 8:00 PM ET SAC @ OKC - 8:00 PM ET MIL @ HOU - 8:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **WSH @ BOS**
-O/U 218.57:00 PM ET
-WizardsExpectedAway
-_Implied_**103.5** _Spread_**+11.5**  
+O/U 217.57:00 PM ET
+WizardsConfirmedAway
+_Implied_**103.4** _Spread_**+10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 23.4  |  
@@ -71,18 +71,18 @@ _Implied_**103.5** _Spread_**+11.5**
 | PG  | Trae Young  | $6,900  | 32.2  |  
 | SF  | AJ Dybantsa  | $6,700  | 29.5  |  
 | SG  | Kyshawn George  | $6,500  | 30.3  |  
-CelticsExpectedHome
-_Implied_**115.0** _Spread_**-11.5**  
+CelticsConfirmedHome
+_Implied_**114.1** _Spread_**-10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Neemias Queta  | $5,400  | 26.3  |  
-| PF  | Paul George  | $7,800  | 40.5  |  
+| PF  | Sam Hauser  | $4,100  | 12.5  |  
 | PG  | Payton Pritchard  | $5,500  | 28.2  |  
 | SF  | Jayson Tatum  | $10,000  | 50.7  |  
 | SG  | Jordan Walsh  | $3,900  | 11.9  |  
 **LAC @ CHA**
 O/U 210.57:00 PM ET
-ClippersExpectedAway
+ClippersConfirmedAway
 _Implied_**103.0** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -91,7 +91,7 @@ _Implied_**103.0** _Spread_**+4.5**
 | PG  | Darius Garland  | $7,100  | 30.3  |  
 | SF  | Derrick Jones  | $4,400  | 18.7  |  
 | SG  | Brandon Ingram  | $7,300  | 34.4  |  
-HornetsExpectedHome
+HornetsConfirmedHome
 _Implied_**107.5** _Spread_**-4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -102,7 +102,7 @@ _Implied_**107.5** _Spread_**-4.5**
 | SG  | Grayson Allen  | $5,000  | 24.8  |  
 **PHX @ DET**
 O/U 213.57:00 PM ET
-SunsExpectedAway
+SunsConfirmedAway
 _Implied_**104.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -111,28 +111,28 @@ _Implied_**104.0** _Spread_**+5.5**
 | PG  | Dejounte Murray  | $5,400  | 26.9  |  
 | SF  | Dillon Brooks  | $5,700  | 29.1  |  
 | SG  | Devin Booker  | $8,200  | 38.3  |  
-PistonsExpectedHome
+PistonsConfirmedHome
 _Implied_**109.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jalen Duren  | $6,000  | 31.0  |  
-| PF  | Ausar Thompson  | $7,400  | 35.9  |  
+| PF  | John Collins  | $5,500  | 22.1  |  
 | PG  | Daniss Jenkins  | $6,300  | 29.9  |  
-| SF  | Duncan Robinson  | $4,900  | 26.6  |  
-| SG  | Kevin Huerter  | $4,800  | 24.3  |  
+| SF  | Ausar Thompson  | $7,400  | 35.9  |  
+| SG  | Duncan Robinson  | $4,900  | 26.6  |  
 **GSW @ IND**
 O/U 226.57:00 PM ET
-WarriorsExpectedAway
-_Implied_**110.0** _Spread_**+6.5**  
+WarriorsConfirmedAway
+_Implied_**109.5** _Spread_**+7.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Draymond GreenQ  | $4,800  | 20.7  |  
-| PF  | Yaxel Lendeborg  | $8,000  | 39.6  |  
-| PG  | De'Anthony MeltonQ  | $5,200  | 26.3  |  
-| SF  | Gui Santos  | $4,300  | 20.3  |  
-| SG  | Brandin Podziemski  | $6,800  | 34.2  |  
-PacersExpectedHome
-_Implied_**116.5** _Spread_**-6.5**  
+| C  | Charles Bassey  | $5,000  | 28.2  |  
+| PF  | Draymond Green  | $4,800  | 20.7  |  
+| PG  | Brandin Podziemski  | $6,800  | 34.2  |  
+| SF  | Yaxel Lendeborg  | $8,000  | 39.6  |  
+| SG  | Gui Santos  | $4,300  | 20.3  |  
+PacersConfirmedHome
+_Implied_**117.0** _Spread_**-7.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Ivica Zubac  | $6,500  | 31.7  |  
@@ -141,9 +141,9 @@ _Implied_**116.5** _Spread_**-6.5**
 | SF  | Aaron Nesmith  | $5,000  | 25.1  |  
 | SG  | Andrew Nembhard  | $6,200  | 28.0  |  
 **CLE @ ORL**
-O/U 221.57:00 PM ET
+O/U 220.57:00 PM ET
 CavaliersConfirmedAway
-_Implied_**109.5** _Spread_**+2.5**  
+_Implied_**109.0** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jarrett Allen  | $6,400  | 27.4  |  
@@ -151,8 +151,8 @@ _Implied_**109.5** _Spread_**+2.5**
 | PG  | James Harden  | $7,600  | 33.9  |  
 | SF  | Sam Merrill  | $3,800  | 16.5  |  
 | SG  | Donovan Mitchell  | $8,800  | 37.9  |  
-MagicExpectedHome
-_Implied_**112.0** _Spread_**-2.5**  
+MagicConfirmedHome
+_Implied_**111.5** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Goga Bitadze  | $4,700  | 25.7  |  
@@ -183,7 +183,7 @@ _Implied_**109.5** _Spread_**+4.5**
 **SAS @ TOR**
 O/U 218.57:30 PM ET
 SpursExpectedAway
-_Implied_**108.5** _Spread_**+1.5**  
+_Implied_**110.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Victor WembanyamaQ  | $12,000  | 69.5  |  
@@ -192,7 +192,7 @@ _Implied_**108.5** _Spread_**+1.5**
 | SF  | Julian Champagnie  | $5,300  | 24.4  |  
 | SG  | Stephon Castle  | $8,300  | 41.0  |  
 RaptorsExpectedHome
-_Implied_**110.0** _Spread_**-1.5**  
+_Implied_**108.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jakob Poeltl  | $6,100  | 28.3  |  
@@ -241,9 +241,9 @@ _Implied_**113.5** _Spread_**+1.5**
 | SF  | Jaylen Wells  | $4,000  | 19.3  |  
 | SG  | Cedric Coward  | $7,400  | 39.5  |  
 **NYK @ NOP**
-O/U 225.58:00 PM ET
+O/U 224.58:00 PM ET
 KnicksExpectedAway
-_Implied_**116.0** _Spread_**-6.5**  
+_Implied_**115.5** _Spread_**-6.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Karl-Anthony Towns  | $8,700  | 47.9  |  
@@ -252,7 +252,7 @@ _Implied_**116.0** _Spread_**-6.5**
 | SF  | Mikal Bridges  | $5,900  | 28.0  |  
 | SG  | Josh Hart  | $6,300  | 30.3  |  
 PelicansExpectedHome
-_Implied_**109.5** _Spread_**+6.5**  
+_Implied_**109.0** _Spread_**+6.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Yves Missi  | $4,500  | 18.5  |  
