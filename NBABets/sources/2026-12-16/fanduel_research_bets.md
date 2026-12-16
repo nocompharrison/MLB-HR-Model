@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-16 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-16 18:53 ET -->
 
 
 ---
@@ -36,7 +36,7 @@ Cavaliers at Magic — 7:00 PM ET
 Tristan da Silva - Pts + Reb + Ast
 Tristan da Silva Over
 O 20.5
--118
+-128
 Dec 17 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-orlando-magic-36437181)
 Odds/lines subject to change
 With [Franz Wagner](https://sportsbook.fanduel.com/teams/nba/roster/franz-wagner-2970/news) out, [Tristan da Silva](https://sportsbook.fanduel.com/teams/nba/roster/tristan-da-silva-3305/stats) should continue to shoulder a larger workload for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster). 
@@ -47,7 +47,7 @@ With multiple avenues to reach 21 combined points, rebounds and assists, da Silv
 Warriors at Pacers — 7:00 PM ET
 8+ Assists
 [Tyrese Haliburton](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-haliburton-2876)
--102
+-104
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-indiana-pacers-36437189)
 Odds/lines subject to change
@@ -70,7 +70,7 @@ Given Edey’s recent playing time, tough matchup and modest shot volume, I'm le
 Jazz at Bulls — 8:00 PM ET
 20+ Points
 [Keyonte George](https://sportsbook.fanduel.com/teams/nba/roster/keyonte-george-3203)
--106
+-111
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-chicago-bulls-36437191)
 Odds/lines subject to change
@@ -176,7 +176,7 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 Wizards at Celtics — 7:00 PM ET
 Total Points
 Under
-U 218.5
+U 216.5
 -104
 Dec 17 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/washington-wizards-@-boston-celtics-36437185)
 Odds/lines subject to change
@@ -185,8 +185,8 @@ The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odd
 Warriors at Pacers — 7:00 PM ET
 Total Points
 Under
-U 226.5
--112
+U 225.5
+-106
 Dec 17 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-indiana-pacers-36437189)
 Odds/lines subject to change
 The [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/odds) and [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/indiana-pacers/odds) have offensive ratings of 114.2 and 112.8, respectively, and neither plays at a particularly extreme pace (99.0 and 100.6). With [Tyrese Haliburton](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-haliburton-2876) questionable due to calf soreness and likely still on a minutes limit even if he plays, Indiana could have trouble generating the efficient offense needed to push this game past 232 points.
@@ -320,7 +320,7 @@ Get today's best NBA picks and predictions for Wednesday, December 16, including
 [](https://www.fanduel.com/research/nba-picks-predictions-today-wednesday-dec-16)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Wednesday, Dec. 16](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16)
-10h
+11h
 NBA player prop bets to target on Wednesday. What are the best NBA props for today?
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16)
 [NBA](https://www.fanduel.com/research/nba)
@@ -345,7 +345,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 4 Best NBA Player Prop Bets for Wednesday, Dec. 16
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-10h
+11h
 Link
 ![NBA Props Today: 4 Best NBA Player Prop Bets for Wednesday, Dec. 16](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe1e667af6d7d98d07d5464248028c875a0251544-5172x3447.jpg%3Frect%3D0%2C166%2C5172%2C2559%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -366,7 +366,7 @@ Cavaliers at Magic — 7:00 PM ET
 Tristan da Silva - Pts + Reb + Ast
 Tristan da Silva Over
 O 20.5
--118
+-128
 Dec 17 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-orlando-magic-36437181)
 Odds/lines subject to change
 With [Franz Wagner](https://sportsbook.fanduel.com/teams/nba/roster/franz-wagner-2970/news) out, [Tristan da Silva](https://sportsbook.fanduel.com/teams/nba/roster/tristan-da-silva-3305/stats) should continue to shoulder a larger workload for the [Orlando Magic](https://sportsbook.fanduel.com/teams/nba/orlando-magic/roster). 
@@ -377,7 +377,7 @@ With multiple avenues to reach 21 combined points, rebounds and assists, da Silv
 Warriors at Pacers — 7:00 PM ET
 8+ Assists
 [Tyrese Haliburton](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-haliburton-2876)
--102
+-104
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-indiana-pacers-36437189)
 Odds/lines subject to change
@@ -400,7 +400,7 @@ Given Edey’s recent playing time, tough matchup and modest shot volume, I'm le
 Jazz at Bulls — 8:00 PM ET
 20+ Points
 [Keyonte George](https://sportsbook.fanduel.com/teams/nba/roster/keyonte-george-3203)
--106
+-111
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-chicago-bulls-36437191)
 Odds/lines subject to change
@@ -458,7 +458,7 @@ Get today's best NBA picks and predictions for Wednesday, December 16, including
 [](https://www.fanduel.com/research/nba-picks-predictions-today-wednesday-dec-16)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Wednesday, Dec. 16](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16)
-10h
+11h
 NBA player prop bets to target on Wednesday. What are the best NBA props for today?
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1283,7 +1283,7 @@ Link
   * **Coverage:** ESPN, DAZN-MIN, Spectrum SportsNet, and Spectrum SportsNet+
 
 
-The Minnesota Timberwolves (20-7) are favored by 2.5 points against the Los Angeles Lakers (19-6) on Wednesday, December 16, 2026 at 9:30 p.m. ET. The matchup airs on ESPN, DAZN-MIN, Spectrum SportsNet, and Spectrum SportsNet+. The matchup's over/under is 224.5.
+The Los Angeles Lakers (19-6) are 3.5-point underdogs against the Minnesota Timberwolves (20-7) at Target Center on Wednesday, December 16, 2026. The game begins at 9:30 p.m. ET on ESPN, DAZN-MIN, Spectrum SportsNet, and Spectrum SportsNet+. The matchup has a point total of 223.5.
 ## Timberwolves vs. Lakers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1293,29 +1293,29 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Timberwolves win (65.2%)
 ## Timberwolves vs. Lakers Betting Trends
-  * The Timberwolves have covered the spread 18 times over 27 games with a set spread.
-  * The Lakers are 16-9-0 against the spread this year.
+  * The Timberwolves have compiled an 18-9-0 record against the spread this season.
+  * The Lakers have played 25 games, with 16 wins against the spread.
   * Timberwolves games have gone over the total 11 times out of 25 chances this season.
-  * Lakers games this season have gone over the total in 14 of 25 opportunities (56%).
-  * At home, Minnesota owns a worse record against the spread (8-6-0) compared to its ATS record on the road (10-3-0).
-  * The Timberwolves have eclipsed the over/under less often when playing at home, hitting the over in five of 14 home matchups (35.7%). On the road, they have hit the over in six of 13 games (46.2%).
-  * Against the spread, Los Angeles has had better results on the road (10-3-0) than at home (6-6-0).
-  * In terms of the over/under, Lakers games have finished over seven of 12 times at home (58.3%), and seven of 13 on the road (53.8%).
+  * The Lakers have gone over the point total 56% of the time this season (14 of 25 games with a set point total).
+  * Minnesota has done a better job covering the spread when playing on the road (10-3-0) than it has at home (8-6-0).
+  * The Timberwolves have eclipsed the total less often when playing at home, hitting the over in five of 14 home matchups (35.7%). In away games, they have hit the over in six of 13 games (46.2%).
+  * Los Angeles has been better against the spread on the road (10-3-0) than at home (6-6-0) this year.
+  * Lakers games have finished above the over/under 58.3% of the time at home (seven of 12), and 53.8% of the time away (seven of 13).
 
 
 ## Timberwolves Leaders
-  * Jaden McDaniels is averaging 17.3 points, 6.7 boards and 4 assists. At the other end, he averages 1.4 steals and 0.8 blocked shots.
-  * Ayo Dosunmu's numbers on the season are 18.2 points, 4.1 boards and 3.6 assists per game, shooting 50.3% from the field and 43.2% from beyond the arc, with an average of 2.2 made 3-pointers.
-  * Jonathan Kuminga averages 14 points, 5.4 rebounds and 2.7 assists.
-  * Rudy Gobert's numbers on the season are 8.8 points, 10.2 rebounds and 2 assists per contest, shooting 51.6% from the floor.
-  * LaMelo Ball is averaging 17.9 points, 5.8 assists and 4.4 rebounds.
+  * Jaden McDaniels averages 17.3 points, 6.7 boards and 4.0 assists.
+  * Ayo Dosunmu averages 18.2 points, 4.1 rebounds and 3.6 assists.
+  * Jonathan Kuminga is averaging 14.0 points, 2.7 assists and 5.4 rebounds.
+  * Rudy Gobert is averaging 8.8 points, 10.2 rebounds and 2.0 assists. At the other end, he averages 0.6 steals and 1.1 blocked shots.
+  * LaMelo Ball's numbers on the season are 17.9 points, 4.4 rebounds and 5.8 assists per contest, shooting 41.6% from the floor and 37.4% from beyond the arc, with an average of 3.5 made 3-pointers (fourth in NBA).
 
 
 ## Lakers Leaders
-  * Luka Doncic is averaging 35.9 points, 6.8 rebounds and 7.9 assists for the Lakers.
-  * Walker Kessler averages 12.8 points, 11.1 rebounds and 2 assists. He is also sinking 66.5% of his shots from the field (second in league).
-  * The Lakers receive 24.8 points per game from Austin Reaves, plus 3.7 boards and 4.9 assists.
-  * The Lakers get 12.7 points per game from Quentin Grimes, plus 3 boards and 3 assists.
+  * Luka Doncic is averaging 35.9 points, 6.8 boards and 7.9 assists for the Lakers.
+  * The Lakers receive 12.8 points per game from Walker Kessler, plus 11.1 boards and 2.0 assists.
+  * Per game, Austin Reaves gives the Lakers 24.8 points, 3.7 rebounds and 4.9 assists, plus 1.1 steals and 0.2 blocks.
+  * Quentin Grimes averages 12.7 points, 3.0 boards and 3.0 assists. He is sinking 46.0% of his shots from the field and 40.0% from 3-point range, with 1.9 treys per contest.
   * Per game, Sandro Mamukelashvili gives the Lakers 8.7 points, 4.1 rebounds and 1.4 assists, plus 0.7 steals and 0.6 blocks.
 
 
@@ -1336,7 +1336,7 @@ Get today's best NBA picks and predictions for Wednesday, December 16, including
 [](https://www.fanduel.com/research/nba-picks-predictions-today-wednesday-dec-16)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Wednesday, Dec. 16](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16)
-10h
+11h
 NBA player prop bets to target on Wednesday. What are the best NBA props for today?
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1361,7 +1361,7 @@ START YOUR OWN WINNING STREAK
 # Pacers vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 16
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-24h
+1d
 Link
 ![Pacers vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 16](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbb465623ab3538a304ec14cdb87726e0f8e435d4-3053x2035.jpg%3Frect%3D0%2C263%2C3053%2C1511%26w%3D964%26h%3D477&w=1920&q=100)
 ## Pacers vs. Warriors Game Info
@@ -1371,7 +1371,7 @@ Link
   * **Coverage:** DAZN-IND, NBCS-BA, and PCK-GSW
 
 
-The Golden State Warriors (14-11) are 4.5-point underdogs against the Indiana Pacers (10-15) at Gainbridge Fieldhouse on Wednesday, December 16, 2026. The game tips at 7 p.m. ET on DAZN-IND, NBCS-BA, and PCK-GSW. The matchup has an over/under set at 228.5 points.
+The Golden State Warriors (14-11) are 6.5-point underdogs against the Indiana Pacers (10-15) at Gainbridge Fieldhouse on Wednesday, December 16, 2026. The game starts at 7 p.m. ET on DAZN-IND, NBCS-BA, and PCK-GSW. The matchup has an over/under of 226.5 points.
 ## Pacers vs. Warriors Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1382,29 +1382,29 @@ _All NBA win probability predictions and picks are according to numberFire._
 **Prediction:** Warriors win (61.4%)
 ## Pacers vs. Warriors Betting Trends
   * The Pacers have covered the spread 14 times in 25 games with a set spread.
-  * The Warriors are 12-13-0 against the spread this year.
-  * Pacers games have gone over the total 11 times this season.
-  * Warriors games this season have gone over the total in 12 of 25 opportunities (48%).
-  * Indiana has done a better job covering the spread when playing at home (7-5-0) than it has in road games (7-6-0).
-  * In home games, the Pacers exceed the over/under 25% of the time (three of 12 games). They hit the over more consistently in road games, eclipsing the total in 61.5% of games (eight of 13).
-  * Golden State has performed better against the spread at home (8-4-0) than on the road (4-9-0) this season.
-  * Warriors games have finished above the over/under more often at home (six times out of 12) than on the road (six of 13) this season.
+  * The Warriors have played 25 games, with 12 wins against the spread.
+  * Games involving the Pacers have hit the over 11 times this season.
+  * Warriors games this year have eclipsed the over/under 48% of the time (12 out of 25 games with a set point total).
+  * In home games, Indiana owns a better record against the spread (7-5-0) compared to its ATS record in road games (7-6-0).
+  * In home games, the Pacers exceed the total 25% of the time (three of 12 games). They hit the over more consistently on the road, eclipsing the total in 61.5% of games (eight of 13).
+  * In 2026-27 against the spread, Golden State has a better winning percentage at home (.667, 8-4-0 record) than away (.308, 4-9-0).
+  * In terms of the over/under, Warriors games have finished over six of 12 times at home (50%), and six of 13 on the road (46.2%).
 
 
 ## Pacers Leaders
-  * Pascal Siakam averages 22.4 points, 5.6 rebounds and 3.5 assists.
-  * Andrew Nembhard averages 13.5 points, 2.4 boards and 7.4 assists.
-  * Ivica Zubac averages 11.9 points, 10.3 rebounds and 2 assists, shooting 56.8% from the field.
+  * Pascal Siakam averages 22.4 points, 5.6 boards and 3.5 assists, shooting 50.3% from the field and 38.7% from beyond the arc, with 1.9 made 3-pointers per game.
+  * Andrew Nembhard is averaging 13.5 points, 2.4 boards and 7.4 assists. Defensively, he averages 0.8 steals and 0.2 blocked shots.
+  * Ivica Zubac is averaging 11.9 points, 10.3 boards and 2.0 assists. At the other end, he averages 0.1 steals and 0.6 blocked shots.
   * Kelly Oubre Jr. is averaging 12.7 points, 1.1 assists and 3.7 rebounds.
-  * Aaron Nesmith is averaging 12.1 points, 2.4 assists and 3.7 boards.
+  * Aaron Nesmith is averaging 12.1 points, 3.7 boards and 2.4 assists. Defensively, he averages 0.8 steals and 0.4 blocked shots.
 
 
 ## Warriors Leaders
-  * Yaxel Lendeborg's numbers on the season are 19.2 points, 7.6 rebounds and 4 assists per game. He is also sinking 46.8% of his shots from the floor and 35.4% from beyond the arc, with an average of 1.8 triples.
-  * The Warriors are getting 16.3 points, 4.9 rebounds and 3.9 assists per game from Brandin Podziemski.
-  * Stephen Curry averages 29.4 points, 3.4 rebounds and 3.8 assists. He is draining 52.3% of his shots from the field and 48.9% from 3-point range (third in league), with 4.9 triples per contest.
-  * De'Anthony Melton's numbers on the season are 10 points, 3.8 rebounds and 3.2 assists per game. He is making 38.7% of his shots from the field and 40.6% from 3-point range, with an average of 2.3 treys.
-  * The Warriors are receiving 9.6 points, 6.6 rebounds and 1 assists per game from Charles Bassey.
+  * Yaxel Lendeborg is averaging 19.2 points, 7.6 rebounds and 4.0 assists for the Warriors.
+  * Per game, Brandin Podziemski gets the Warriors 16.3 points, 4.9 boards and 3.9 assists. He also averages 1.0 steal and 0.4 blocks.
+  * The Warriors are getting 10.0 points, 3.8 boards and 3.2 assists per game from De'Anthony Melton.
+  * Per game, Charles Bassey gives the Warriors 9.6 points, 6.6 rebounds and 1.0 assists, plus 0.4 steals and 0.8 blocks.
+  * Per game, Draymond Green gets the Warriors 4.4 points, 4.8 boards and 6.0 assists, plus 0.9 steals and 0.7 blocks.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1424,7 +1424,7 @@ Get today's best NBA picks and predictions for Wednesday, December 16, including
 [](https://www.fanduel.com/research/nba-picks-predictions-today-wednesday-dec-16)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 4 Best NBA Player Prop Bets for Wednesday, Dec. 16](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16)
-10h
+11h
 NBA player prop bets to target on Wednesday. What are the best NBA props for today?
 [](https://www.fanduel.com/research/nba-props-today-wednesday-dec-16)
 [NBA](https://www.fanduel.com/research/nba)
