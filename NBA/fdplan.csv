@@ -1,114 +1,114 @@
-TITLE	FanDuel lineup plan - 12/16/2026  (built 6:01 PM)			
+TITLE	FanDuel lineup plan - 12/16/2026  (built 6:25 PM)			
 READY	8 of 8 entries ready.   |   PLAYING AI: Leverage: 11 games (7+) -> slate rule AI: Leverage (the AI: Tournament switch only applies to 4-6 game slates)			
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 44) ($5, 5/20 entered, LEAGUE)			entry 3786691624
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 44) ($5, 6/20 entered, LEAGUE)			entry 3786691624
 HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
 WHY	Bro Code -> AI: Leverage (slate rule) | PLAYING AI: Leverage: 11 games (7+) -> slate rule AI: Leverage (the AI: Tournament switch only applies to 4-6 game slates)			
-ROW	Payton Pritchard	PG	4900	29.73
-ROW	Desmond Bane	SG	6200	35.20
-ROW	Paul George	SF	6500	35.79
-ROW	Jayson Tatum	PF	9900	49.69
-ROW	Ivica Zubac	C	6200	32.58
-ROW	Brandin Podziemski	G/F	5600	31.30
-ROW	Cedric Coward	F/C	7400	40.20
-ROW	Immanuel Quickley	UTIL	6500	35.41
-ROW	Josh Giddey	UTIL	6700	38.45
-TOTAL	Total		59900	328.35
+ROW	Payton Pritchard	PG	4900	30.01
+ROW	Desmond Bane	SG	6200	35.24
+ROW	Tristan da Silva	SF	4200	25.69
+ROW	Jayson Tatum	PF	9900	49.82
+ROW	Karl-Anthony Towns	C	9400	45.55
+ROW	Brandin Podziemski	G/F	5600	31.15
+ROW	Paul George	F/C	6500	35.84
+ROW	Norman Powell	UTIL	5900	32.82
+ROW	Cedric Coward	UTIL	7400	40.15
+TOTAL	Total		60000	326.27
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3786691918
-HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
-WHY	Leagues pool #1: Weighted = AVG (support 51%)			
-ROW	Jalen Brunson	PG	8100	41.50
-ROW	Cedric Coward	SG	7400	40.20
-ROW	Jayson Tatum	SF	9900	49.69
-ROW	Lauri Markkanen	PF	6200	34.69
-ROW	Zach Edey	C	4300	25.06
-ROW	Immanuel Quickley	G/F	6500	35.41
-ROW	Paul George	F/C	6500	35.79
-ROW	Desmond Bane	UTIL	6200	35.20
-ROW	Payton Pritchard	UTIL	4900	29.73
-TOTAL	Total		60000	327.26
+HEAD	Optimal Lineup - Weighted = AVG = Best 4 Avg	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = AVG = Best 4 Avg (support 53%)			
+ROW	Keyonte George	PG	7200	38.79
+ROW	Cedric Coward	SG	7400	40.15
+ROW	Jayson Tatum	SF	9900	49.82
+ROW	Lauri Markkanen	PF	6200	34.62
+ROW	Goga Bitadze	C	4900	27.41
+ROW	Josh Giddey	G/F	6700	37.00
+ROW	Paul George	F/C	6500	35.84
+ROW	Desmond Bane	UTIL	6200	35.24
+ROW	Payton Pritchard	UTIL	4900	30.01
+TOTAL	Total		59900	328.87
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3786691920
-HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	Leagues pool #2: Best 4 Avg (support 49%)			
-ROW	Keyonte George	PG	7200	38.76
-ROW	Cedric Coward	SG	7400	40.20
-ROW	Jayson Tatum	SF	9900	49.69
-ROW	Lauri Markkanen	PF	6200	34.69
-ROW	Goga Bitadze	C	4900	27.02
-ROW	Josh Giddey	G/F	6700	38.45
-ROW	Paul George	F/C	6500	35.79
-ROW	Desmond Bane	UTIL	6200	35.20
-ROW	Payton Pritchard	UTIL	4900	29.73
-TOTAL	Total		59900	329.53
+HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
+WHY	Leagues pool #2: DailyFantasyFuel (support 47%)			
+ROW	Keyonte George	PG	7200	38.79
+ROW	Cedric Coward	SG	7400	40.15
+ROW	Jayson Tatum	SF	9900	49.82
+ROW	Yaxel Lendeborg	PF	7700	39.23
+ROW	Zach Edey	C	4300	25.08
+ROW	Desmond Bane	G/F	6200	35.24
+ROW	Paul George	F/C	6500	35.84
+ROW	Norman Powell	UTIL	5900	32.82
+ROW	Payton Pritchard	UTIL	4900	30.01
+TOTAL	Total		60000	326.97
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3786691921
 HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
 WHY	Leagues pool #3: SportsLine (support 25%)			
-ROW	Stephon Castle	PG	7500	38.36
-ROW	Desmond Bane	SG	6200	35.20
-ROW	Jayson Tatum	SF	9900	49.69
-ROW	Julian Champagnie	PF	4600	23.96
-ROW	Jalen Duren	C	6000	30.27
-ROW	Kyrie Irving	G/F	7200	37.45
-ROW	RJ Barrett	F/C	6000	30.52
-ROW	Josh Giddey	UTIL	6700	38.45
-ROW	Jalen Suggs	UTIL	5900	33.83
-TOTAL	Total		60000	317.73
+ROW	Stephon Castle	PG	7500	38.26
+ROW	Desmond Bane	SG	6200	35.24
+ROW	Jayson Tatum	SF	9900	49.82
+ROW	Julian Champagnie	PF	4600	23.93
+ROW	Jalen Duren	C	6000	30.32
+ROW	Kyrie Irving	G/F	7200	37.20
+ROW	RJ Barrett	F/C	6000	32.36
+ROW	Josh Giddey	UTIL	6700	37.00
+ROW	Jalen Suggs	UTIL	5900	32.78
+TOTAL	Total		60000	316.91
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 77/100 entered, LEAGUE)			entry 3786691772
-HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
-WHY	AI: Leverage (Bro Code lineup) - replaced duplicate AI: League, which plays in the fuller $10K Wed NBA Pick 'N Roll (25 Entries Max) (entry 3786847615)			
-ROW	Payton Pritchard	PG	4900	29.73
-ROW	Desmond Bane	SG	6200	35.20
-ROW	Paul George	SF	6500	35.79
-ROW	Jayson Tatum	PF	9900	49.69
-ROW	Ivica Zubac	C	6200	32.58
-ROW	Brandin Podziemski	G/F	5600	31.30
-ROW	Cedric Coward	F/C	7400	40.20
-ROW	Immanuel Quickley	UTIL	6500	35.41
-ROW	Josh Giddey	UTIL	6700	38.45
-TOTAL	Total		59900	328.35
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE)			entry 3786691772
+HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #4: FantasyLabs (support 46%)			
+ROW	Keyonte George	PG	7200	38.79
+ROW	Cedric Coward	SG	7400	40.15
+ROW	Jayson Tatum	SF	9900	49.82
+ROW	Yaxel Lendeborg	PF	7700	39.23
+ROW	Zach Edey	C	4300	25.08
+ROW	Josh Giddey	G/F	6700	37.00
+ROW	Lauri Markkanen	F/C	6200	34.62
+ROW	Desmond Bane	UTIL	6200	35.24
+ROW	Duncan Robinson	UTIL	4300	24.50
+TOTAL	Total		59900	324.43
 END				
 ENTRY	$10K Wed NBA Pick 'N Roll (25 Entries Max) ($2.22, 5362/5362 entered - full, guaranteed, TOURNAMENT)			entry 3786847615
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Tournaments pool #1: AI: League (support 47%)			
-ROW	Payton Pritchard	PG	4900	29.73
-ROW	Desmond Bane	SG	6200	35.20
-ROW	Cedric Coward	SF	7400	40.20
-ROW	Jayson Tatum	PF	9900	49.69
-ROW	Jalen Smith	C	5400	29.34
-ROW	Keyonte George	G/F	7200	38.76
-ROW	Lauri Markkanen	F/C	6200	34.69
-ROW	Josh Giddey	UTIL	6700	38.45
-ROW	Norman Powell	UTIL	5900	33.49
-TOTAL	Total		59800	329.55
+HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
+WHY	Tournaments pool #1: My Projection (support 38%)			
+ROW	Jalen Brunson	PG	8100	41.62
+ROW	Cedric Coward	SG	7400	40.15
+ROW	Paul George	SF	6500	35.84
+ROW	Lauri Markkanen	PF	6200	34.62
+ROW	Bam Adebayo	C	8300	39.84
+ROW	Keyonte George	G/F	7200	38.79
+ROW	Ace Bailey	F/C	5400	28.22
+ROW	Desmond Bane	UTIL	6200	35.24
+ROW	Aaron Nesmith	UTIL	4700	25.43
+TOTAL	Total		60000	319.74
 END				
 ENTRY	$10K Wed NBA Pick 'N Roll (25 Entries Max) ($2.22, 5362/5362 entered - full, guaranteed, TOURNAMENT)			entry 3786847616
-HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
-WHY	Tournaments pool #2: My Projection (support 40%)			
-ROW	Jalen Brunson	PG	8100	41.50
-ROW	Cedric Coward	SG	7400	40.20
-ROW	Ace Bailey	SF	5400	28.20
-ROW	Lauri Markkanen	PF	6200	34.69
-ROW	Bam Adebayo	C	8300	39.88
-ROW	Keyonte George	G/F	7200	38.76
-ROW	Aaron Nesmith	F/C	4700	26.48
-ROW	Immanuel Quickley	UTIL	6500	35.41
-ROW	Desmond Bane	UTIL	6200	35.20
-TOTAL	Total		60000	320.30
+HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
+WHY	Tournaments pool #2: AI: League (support 38%)			
+ROW	Payton Pritchard	PG	4900	30.01
+ROW	Desmond Bane	SG	6200	35.24
+ROW	Dillon Brooks	SF	5000	27.66
+ROW	Tristan da Silva	PF	4200	25.69
+ROW	Victor Wembanyama	C	13000	59.19
+ROW	Keyonte George	G/F	7200	38.79
+ROW	Cedric Coward	F/C	7400	40.15
+ROW	Norman Powell	UTIL	5900	32.82
+ROW	Lauri Markkanen	UTIL	6200	34.62
+TOTAL	Total		60000	324.17
 END				
 ENTRY	$10K Wed NBA Pick 'N Roll (25 Entries Max) ($2.22, 5362/5362 entered - full, guaranteed, TOURNAMENT)			entry 3786847618
 HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #3: AI: Tournament (support 32%)			
-ROW	Payton Pritchard	PG	4900	29.73
-ROW	Desmond Bane	SG	6200	35.20
-ROW	Paul George	SF	6500	35.79
-ROW	Josh Hart	PF	5400	29.56
-ROW	Victor Wembanyama	C	13000	59.30
-ROW	Brandin Podziemski	G/F	5600	31.30
-ROW	Dillon Brooks	F/C	5000	28.40
-ROW	Keyonte George	UTIL	7200	38.76
-ROW	Lauri Markkanen	UTIL	6200	34.69
-TOTAL	Total		60000	322.73
+WHY	Tournaments pool #3: AI: Tournament (support 33%)			
+ROW	Payton Pritchard	PG	4900	30.01
+ROW	Desmond Bane	SG	6200	35.24
+ROW	Dillon Brooks	SF	5000	27.66
+ROW	Lauri Markkanen	PF	6200	34.62
+ROW	Victor Wembanyama	C	13000	59.19
+ROW	Brandin Podziemski	G/F	5600	31.15
+ROW	Paul George	F/C	6500	35.84
+ROW	Keyonte George	UTIL	7200	38.79
+ROW	Josh Hart	UTIL	5400	29.56
+TOTAL	Total		60000	322.06
 END				
