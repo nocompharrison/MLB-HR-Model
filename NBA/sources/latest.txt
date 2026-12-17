@@ -1,18 +1,18 @@
-# NBA sources | Thu 12/17/2026 | updated 2026-12-17 16:05 ET
+# NBA sources | Thu 12/17/2026 | updated 2026-12-17 18:05 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NBA/sources/2026-12-17/rotowire_news.md              UPDATED (changed since 2026-12-17 11:04) 18,277 chars https://www.rotowire.com/basketball/news.php
-OK      NBA/sources/2026-12-17/fantasypros_news.md           UPDATED (changed since 2026-12-17 11:04) 27,638 chars https://www.fantasypros.com/nba/player-news.php
-OK      NBA/sources/2026-12-17/rotowire_lineups.md           UPDATED (changed since 2026-12-17 11:04) 16,618 chars https://www.rotowire.com/basketball/nba-lineups.php
-OK      NBA/sources/2026-12-17/rotogrinders_lineups.md       UPDATED (changed since 2026-12-17 11:04) 25,537 chars https://rotogrinders.com/lineups/nba
-OK      NBA/sources/2026-12-17/espn_injuries.md              UPDATED (changed since 2026-12-17 11:04) 49,440 chars (via Jina) https://www.espn.com/nba/injuries
-OK      NBA/sources/2026-12-17/cbs_injuries.md               UPDATED (changed since 2026-12-17 11:04) 89,103 chars (via Jina) https://www.cbssports.com/nba/injuries/
-OK      NBA/sources/2026-12-17/dff_fanduel_projections.md    UPDATED (changed since 2026-12-17 11:04) 12,116 chars https://www.dailyfantasyfuel.com/nba/projections/fanduel
-OK      NBA/sources/2026-12-17/rotowire_dfs_hub.md           UPDATED (changed since 2026-12-17 11:04) 20,348 chars https://www.rotowire.com/basketball/nba-dfs-picks-today.php
-FAILED  NBA/sources/2026-12-17/rotowire_dfs.md               no article dated today yet (browser saw 346 links, Jina 498) https://www.rotowire.com/basketball/articles/
-FAILED  NBA/sources/2026-12-17/fantasypros_dfs.md            no article dated today yet (browser saw 137 links, Jina 123) https://www.fantasypros.com/content/nba/nba-dfs/
-OK      NBA/sources/2026-12-17/rotoballer_dfs.md             UPDATED (changed since 2026-12-17 11:04) 125,064 chars [today's article] https://www.rotoballer.com/player-news/nuggets-trade-aaron-gordon-zeke-nnaji-future-draft-picks-to-the-clippers-in-exchange-for/2023574
-OK      NBA/sources/2026-12-17/fanduel_research_props.md     UPDATED (changed since 2026-12-17 11:04) 13,356 chars [today's article] https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-17
-OK      NBA/sources/2026-12-17/actionnetwork_props.md        13,098 chars [today's article]     https://www.actionnetwork.com/nba/nba-prop-bet-robert-williams-thursday-december-17
-OK      NBA/sources/2026-12-17/rotoballer_betting.md         UPDATED (changed since 2026-12-17 11:04) 125,072 chars [today's 1 article(s)] https://www.rotoballer.com/player-news/nuggets-trade-aaron-gordon-zeke-nnaji-future-draft-picks-to-the-clippers-in-exchange-for/2023574
-OK      NBA/sources/2026-12-17/lineups_nba.md                UPDATED (changed since 2026-12-17 11:04) 262,918 chars [6 of 6 articles combined] https://www.lineups.com/nba-articles/
+OK      NBA/sources/2026-12-17/rotowire_news.md              UPDATED (changed since 2026-12-17 16:05) 18,056 chars https://www.rotowire.com/basketball/news.php
+OK      NBA/sources/2026-12-17/fantasypros_news.md           UPDATED (changed since 2026-12-17 16:05) 26,388 chars https://www.fantasypros.com/nba/player-news.php
+OK      NBA/sources/2026-12-17/rotowire_lineups.md           UPDATED (changed since 2026-12-17 16:05) 16,391 chars https://www.rotowire.com/basketball/nba-lineups.php
+OK      NBA/sources/2026-12-17/rotogrinders_lineups.md       UPDATED (changed since 2026-12-17 16:05) 25,374 chars https://rotogrinders.com/lineups/nba
+OK      NBA/sources/2026-12-17/espn_injuries.md              UPDATED (changed since 2026-12-17 16:05) 49,870 chars (via Jina) https://www.espn.com/nba/injuries
+OK      NBA/sources/2026-12-17/cbs_injuries.md               UPDATED (changed since 2026-12-17 16:05) 91,656 chars (via Jina) https://www.cbssports.com/nba/injuries/
+OK      NBA/sources/2026-12-17/dff_fanduel_projections.md    UPDATED (changed since 2026-12-17 16:05) 12,116 chars https://www.dailyfantasyfuel.com/nba/projections/fanduel
+OK      NBA/sources/2026-12-17/rotowire_dfs_hub.md           UPDATED (changed since 2026-12-17 16:05) 20,051 chars https://www.rotowire.com/basketball/nba-dfs-picks-today.php
+OK      NBA/sources/2026-12-17/rotowire_dfs.md               10,200 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-thursday-dec-17-152136
+FAILED  NBA/sources/2026-12-17/fantasypros_dfs.md            no article dated today yet (browser saw 137 links, Jina 124) https://www.fantasypros.com/content/nba/nba-dfs/
+OK      NBA/sources/2026-12-17/rotoballer_dfs.md             UPDATED (changed since 2026-12-17 16:05) 125,255 chars [today's article] https://www.rotoballer.com/player-news/nuggets-trade-aaron-gordon-zeke-nnaji-future-draft-picks-to-the-clippers-in-exchange-for/2023574
+OK      NBA/sources/2026-12-17/fanduel_research_props.md     UPDATED (changed since 2026-12-17 16:05) 13,325 chars [today's article] https://www.fanduel.com/research/nba-props-today-prop-bets-thursday-dec-17
+OK      NBA/sources/2026-12-17/actionnetwork_props.md        UPDATED (changed since 2026-12-17 16:05) 13,098 chars [today's article] https://www.actionnetwork.com/nba/nba-prop-bet-robert-williams-thursday-december-17
+OK      NBA/sources/2026-12-17/rotoballer_betting.md         UPDATED (changed since 2026-12-17 16:05) 125,247 chars [today's 1 article(s)] https://www.rotoballer.com/player-news/nuggets-trade-aaron-gordon-zeke-nnaji-future-draft-picks-to-the-clippers-in-exchange-for/2023574
+OK      NBA/sources/2026-12-17/lineups_nba.md                UPDATED (changed since 2026-12-17 16:05) 263,228 chars [6 of 6 articles combined] https://www.lineups.com/nba-articles/

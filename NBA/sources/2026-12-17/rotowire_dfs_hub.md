@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-17 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-17 18:05 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -22,36 +22,36 @@ Thursday, December 17 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (6) All NBA news Atlanta Hawks (ATL @ DEN) Dallas Mavericks (DAL @ PHI) Denver Nuggets (ATL @ DEN) Indiana Pacers (POR @ IND) Philadelphia 76ers (DAL @ PHI) Portland Trail Blazers (POR @ IND)
 Indiana PacersPOR @ IND - 7:00 PM ET
-**[Obi Toppin](https://www.rotowire.com/basketball/player/obi-toppin-5109)** _F_ 2:54 PM ET
-#### Nearly flawless shooting in rout
-Toppin contributed 15 points (6-7 FG, 3-4 3Pt), four rebounds, two assists, one block and one steal over 24 minutes during Wednesday's 129-106 win over Golden State.
+**[T.J. McConnell](https://www.rotowire.com/basketball/player/tj-mcconnell-3760)** _G_ 5:49 PM ET
+#### Will play Thursday
+McConnell (left hamstring injury management) will play Thursday against the Trail Blazers, per Tony East of Forbes.com.
 Analysis
-Toppin has recorded at least one steal in four consecutive appearances while continuing to provide efficient scoring off the bench. The veteran forward is averaging 10.3 points, 4.0 rebounds and 1.2 steals in 19.9 minutes across six December outings.
-Denver NuggetsATL @ DEN - 9:00 PM ET
-**[Rui Hachimura](https://www.rotowire.com/basketball/player/rui-hachimura-4778)** _F_ OUT2:18 PM ET
-#### Won't make team debut Thursday
-Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.
-Analysis
-Hachimura was acquired by Denver along with Derrick Jones and Kris Dunn on Wednesday, but their Nuggets debuts will have to wait at least one game. Hachimura's next opportunity to suit up will come Saturday against the Lakers, and Trevon Brazile is a worthy streaming option Thursday.
-Denver NuggetsATL @ DEN - 9:00 PM ET
-**[Derrick Jones](https://www.rotowire.com/basketball/player/derrick-jones-4083)** _F_ OUT2:16 PM ET
-#### Won't play Thursday
-Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.
-Analysis
-Jones is sitting out one day after being traded to Denver, so his team debut will be pushed back at least one game. His absence leaves the Nuggets without much depth Thursday, putting Julian Strawther firmly on the streaming radar in fantasy leagues.
-Denver NuggetsATL @ DEN - 9:00 PM ET
-**[Kris Dunn](https://www.rotowire.com/basketball/player/kris-dunn-3854)** _G_ OUT2:13 PM ET
-#### Won't play Thursday
-Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.
-Analysis
-Dunn is unavailable for his first chance to suit up for Denver after Wednesday's trade, so his team debut will have to wait. The veteran guard is expected to work behind Jamal Murray once available, but this absence keeps him off the fantasy radar for Thursday's slate.
+McConnell is cleared to play after entering the day as questionable. The veteran guard should help stabilize the second unit amid Tyrese Haliburton's (leg) absence.
 Dallas MavericksDAL @ PHI - 7:00 PM ET
-**[Sergio de Larrea](https://www.rotowire.com/basketball/player/sergio-de-larrea-6593)** _G_ D2:03 PM ET
-#### Unlikely to play Thursday
-De Larrea (knee) is doubtful for Thursday's game against the 76ers.
+**[Tobi Lawal](https://www.rotowire.com/basketball/player/tobi-lawal-6981)** _F_ OUT5:37 PM ET
+#### Won't play Thursday
+Lawal (ankle) has been ruled out for Thursday's game against the 76ers.
 Analysis
-That's now back-to-back doubtful markers for de Larrea, who's inching toward returning from nearly a two-month layoff with a back strain. Once healthy, the rookie guard will compete for backcourt minutes off the bench.
-Show 5 more (16 remaining)
+Lawal remains sidelined due to a left ankle sprain, though he's not expected to see much playing time even when he becomes available. His next chance to suit up will come Saturday against the Bulls.
+Dallas MavericksDAL @ PHI - 7:00 PM ET
+**[Sergio de Larrea](https://www.rotowire.com/basketball/player/sergio-de-larrea-6593)** _G_ OUT5:33 PM ET
+#### Downgraded to out Thursday
+De Larrea (knee) has been ruled out for Thursday's game against the 76ers.
+Analysis
+De Larrea was listed as doubtful earlier Thursday, so it's not a surprise that he'll be sidelined again due to a right knee sprain. The rookie first-round pick hasn't played since Oct. 26, and his next chance to suit up will come against the Bulls on Saturday.
+Portland Trail BlazersPOR @ IND - 7:00 PM ET
+**[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)** _G_ OUT5:30 PM ET
+#### Officially out Thursday
+Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.
+Analysis
+Holiday will miss a fifth consecutive contest because of a shoulder injury. With Damian Lillard (calf) also sidelined, Jayson Kent may remain in the starting lineup. Sidy Cissoko and Scoot Henderson should continue to be candidates for additional minutes.
+Philadelphia 76ersDAL @ PHI - 7:00 PM ET
+**[Labaron Philon](https://www.rotowire.com/basketball/player/labaron-philon-6558)** _G_ 5:25 PM ET
+#### Available for Thursday
+Philon (illness) is available for Thursday's game against the Mavericks, per Adam Aaronson of PhillyVoice.com.
+Analysis
+Philadelphia is making Philon available after he had been dealing with an illness. His availability carries limited fantasy impact given his modest workload off the bench.
+Show 5 more (22 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -63,36 +63,36 @@ Implied total vs. the slate _Lowest_ _Highest_
 **POR @ IND**
 O/U 227.57:00 PM ET
 Trail BlazersExpectedAway
-_Implied_**115.0** _Spread_**-2.5**  
+_Implied_**114.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Donovan Clingan  | $7,200  | 37.5  |  
+| C  | Donovan Clingan  | $7,200  | 37.4  |  
 | PF  | Deni Avdija  | $9,400  | 48.1  |  
-| PG  | Ja Morant  | $6,800  | 35.7  |  
-| SF  | Toumani Camara  | $5,300  | 27.6  |  
+| PG  | Ja Morant  | $6,800  | 35.6  |  
+| SF  | Toumani Camara  | $5,300  | 27.5  |  
 | SG  | Jayson Kent  | $3,900  | 12.3  |  
 PacersExpectedHome
-_Implied_**112.5** _Spread_**+2.5**  
+_Implied_**113.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Ivica Zubac  | $6,600  | 32.0  |  
+| C  | Ivica Zubac  | $6,600  | 32.1  |  
 | PF  | Pascal Siakam  | $7,700  | 33.7  |  
 | PG  | Braden Smith  | $3,700  | 13.8  |  
 | SF  | Aaron Nesmith  | $5,000  | 24.1  |  
-| SG  | Andrew Nembhard  | $6,300  | 27.5  |  
+| SG  | Andrew Nembhard  | $6,300  | 27.4  |  
 **DAL @ PHI**
-O/U 224.57:00 PM ET
+O/U 223.57:00 PM ET
 MavericksExpectedAway
-_Implied_**108.0** _Spread_**+8.5**  
+_Implied_**108.0** _Spread_**+7.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Daniel Gafford  | $5,900  | 27.9  |  
 | PF  | Morez Johnson  | $3,700  | 22.5  |  
-| PG  | Cooper Flagg  | $10,400  | 56.3  |  
+| PG  | Cooper Flagg  | $10,400  | 56.4  |  
 | SF  | Zaccharie Risacher  | $4,000  | 21.1  |  
 | SG  | Caleb Martin  | $4,200  | 20.2  |  
 76ersExpectedHome
-_Implied_**116.5** _Spread_**-8.5**  
+_Implied_**115.5** _Spread_**-7.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,500  | 37.1  |  
@@ -106,10 +106,10 @@ HawksExpectedAway
 _Implied_**115.0** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Onyeka Okongwu  | $6,600  | 34.3  |  
+| C  | Onyeka Okongwu  | $6,600  | 34.4  |  
 | PF  | Luguentz Dort  | $4,100  | 22.0  |  
 | PG  | Kingston Flemings  | $5,200  | 30.9  |  
-| SF  | Dyson Daniels  | $7,800  | 36.5  |  
+| SF  | Dyson Daniels  | $7,800  | 36.6  |  
 | SG  | Nickeil Alexander-Walker  | $7,200  | 36.8  |  
 NuggetsExpectedHome
 _Implied_**119.5** _Spread_**-4.5**  
@@ -138,9 +138,9 @@ AllGuardsForwardsCenters
 | 5  |  DeMar DeRozanDEN - SG  | vs ATL  | $3,800  | 24  | 20.9  | **5.49**  |  
 | 6  |  Nikola JokicDEN - C  | vs ATL  | $11,000  | 35  | 59.9  | **5.45**  |  
 | 7  |  Jamal MurrayDEN - PG  | vs ATL  | $8,200  | 35  | 44.6  | **5.44**  |  
-| 8  |  Cooper FlaggDAL - PG  | @ PHI  | $10,400  | 38  | 56.3  | **5.42**  |  
+| 8  |  Cooper FlaggDAL - PG  | @ PHI  | $10,400  | 39  | 56.4  | **5.42**  |  
 | 9  |  Luguentz DortATL - SF  | @ DEN  | $4,100  | 28  | 22.0  | **5.37**  |  
-| 10  |  Naji MarshallDAL - SF  | @ PHI  | $4,300  | 25  | 22.9  | **5.32**  |  
+| 10  |  Naji MarshallDAL - SF  | @ PHI  | $4,300  | 25  | 22.9  | **5.33**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -158,27 +158,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)OkongwuCamaraAldamaMurrayJohnsonCissoko
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)BrazileCamaraAldamaJohnsonOkongwuOubreMurray
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** ATL@DEN, DAL@PHI, POR@IND  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Onyeka OkongwuATL · C · ATL@DEN  | $6,600  | 15.8  | 34.3  | **53.3**  |   | +8.7  | +7  | 89  |  
-| 2  |  Toumani CamaraPOR · SF · POR@IND  | $5,300  | 7.1  | 27.6  | **41.3**  |   | +4.9  | +11  | 88  |  
-| 3  |  Santi AldamaDAL · PF/C · DAL@PHI  | $4,100  | 2.3  | 19.2  | **32.3**  |   | +3.4  | +26  | 86  |  
-| 4  |  Cameron JohnsonDEN · SG/SF · ATL@DEN  | $4,800  | 7.3  | 23.9  | **37.8**  |   | +4.5  | +8  | 84  |  
-| 5  |  Zaccharie RisacherDAL · SG/SF · DAL@PHI  | $4,000  | 2.3  | 21.1  | **32.6**  |   | +4.2  | +18  | 84  |  
-| 6  |  Jamal MurrayDEN · PG · ATL@DEN  | $8,200  | 18.3  | 44.6  | **60.3**  |   | +5.7  | +4  | 82  |  
-| 7  |  Kelly OubreIND · SG/SF · POR@IND  | $5,100  | 10.1  | 26.7  | **41.1**  |   | +5.9  | +2  | 78  |  
-| 8  |  Morez JohnsonDAL · PF/C · DAL@PHI  | $3,700  | 8.0  | 22.5  | **35.7**  |   | +9.2  | +1  | 76  |  
-| 9  |  Sidy CissokoPOR · SG · POR@IND  | $4,100  | 0.8  | 17.6  | **29.0**  |   | +0.1  | +26  | 75  |  
-| 10  |  Nikola JokicDEN · C · ATL@DEN  | $11,000  | 27.9  | 59.9  | **75.4**  |   | +3.4  | +4  | 72  |  
-| 11  |  Luguentz DortATL · SF/PF · ATL@DEN  | $4,100  | 5.8  | 22.0  | **33.4**  |   | +4.4  | +2  | 71  |  
-| 12  |  Max ChristieDAL · SG/SF · DAL@PHI  | $3,400  | 0.8  | 13.6  | **24.0**  |   | −0.6  | +24  | 71  |  
-| 13  |  Obi ToppinIND · PF/C · POR@IND  | $3,800  | 2.8  | 20.0  | **29.6**  |   | +2.5  | +5  | 70  |  
-| 14  |  Donovan ClinganPOR · C · POR@IND  | $7,200  | 17.4  | 37.5  | **53.6**  |   | +5.3  | −2  | 69  |  
-| 15  |  Caleb MartinDAL · SG · DAL@PHI  | $4,200  | 2.3  | 20.2  | **29.5**  |   | −0.1  | +7  | 66  |  
+| 1  |  Trevon BrazileDEN · PF/C · ATL@DEN  | $3,300  | 4.1  | 18.8  | **30.6**  |   | +6.5  | +7  | 89  |  
+| 2  |  Toumani CamaraPOR · SF · POR@IND  | $5,300  | 7.1  | 27.5  | **41.3**  |   | +4.6  | +10  | 87  |  
+| 3  |  Santi AldamaDAL · PF/C · DAL@PHI  | $4,100  | 2.3  | 19.2  | **32.3**  |   | +3.1  | +24  | 86  |  
+| 4  |  Morez JohnsonDAL · PF/C · DAL@PHI  | $3,700  | 6.5  | 22.5  | **35.7**  |   | +9.1  | +5  | 86  |  
+| 5  |  Zaccharie RisacherDAL · SG/SF · DAL@PHI  | $4,000  | 2.3  | 21.1  | **32.6**  |   | +4.0  | +16  | 86  |  
+| 6  |  Onyeka OkongwuATL · C · ATL@DEN  | $6,600  | 15.8  | 34.3  | **53.3**  |   | +8.3  | +5  | 84  |  
+| 7  |  Cameron JohnsonDEN · SG/SF · ATL@DEN  | $4,800  | 7.3  | 23.9  | **37.8**  |   | +4.2  | +6  | 78  |  
+| 8  |  Kelly OubreIND · SG/SF · POR@IND  | $5,100  | 10.6  | 26.7  | **42.3**  |   | +6.8  | +3  | 77  |  
+| 9  |  Jamal MurrayDEN · PG · ATL@DEN  | $8,200  | 18.3  | 44.6  | **60.3**  |   | +5.2  | +3  | 77  |  
+| 10  |  Sidy CissokoPOR · SG · POR@IND  | $4,100  | 0.8  | 17.6  | **29.0**  |   | −0.1  | +24  | 74  |  
+| 11  |  Naji MarshallDAL · SF/PF · DAL@PHI  | $4,300  | 6.3  | 22.9  | **35.0**  |   | +4.6  | +2  | 71  |  
+| 12  |  Deni AvdijaPOR · SF/PF · POR@IND  | $9,400  | 20.0  | 48.1  | **64.7**  |   | +2.1  | +6  | 71  |  
+| 13  |  Donovan ClinganPOR · C · POR@IND  | $7,200  | 17.3  | 37.4  | **53.6**  |   | +4.8  | −3  | 69  |  
+| 14  |  Zuby EjioforATL · PF/C · ATL@DEN  | $4,000  | 3.6  | 17.3  | **28.6**  |   | +0.1  | +7  | 68  |  
+| 15  |  Obi ToppinIND · PF/C · POR@IND  | $3,800  | 2.8  | 19.9  | **29.6**  |   | +2.3  | +4  | 68  |  
 Show all 52 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 3 games slate · 2026-12-17.
 ## **NBA Injury Report**

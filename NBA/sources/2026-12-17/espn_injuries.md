@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-17 16:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-17 18:05 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -87,21 +87,21 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Derrick White](https://www.espn.com/nba/player/_/id/3078576/derrick-white) | G | Dec 18 | Day-To-Day | Dec 17: White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports. |
-| [Paul George](https://www.espn.com/nba/player/_/id/4251/paul-george) | F | Dec 18 | Day-To-Day | Dec 17: George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports. |
-| [Payton Pritchard](https://www.espn.com/nba/player/_/id/4066354/payton-pritchard) | G | Dec 18 | Out | Dec 16: Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports. |
+| [Baylor Scheierman](https://www.espn.com/nba/player/_/id/4593841/baylor-scheierman) | G | Dec 18 | Day-To-Day | Dec 17: Scheierman (rest) is listed as questionable for Friday's game against the Jazz. |
+| [Payton Pritchard](https://www.espn.com/nba/player/_/id/4066354/payton-pritchard) | G | Dec 18 | Out | Dec 17: Pritchard (personal) is listed as questionable ahead of Friday's game against Utah. |
 
 ![Image 13: Brooklyn Nets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/bkn.png&h=40&w=40)Brooklyn Nets
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Moritz Wagner](https://www.espn.com/nba/player/_/id/3150844/moritz-wagner) | C | Dec 23 | Out | Dec 16: Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports. |
+| [Moritz Wagner](https://www.espn.com/nba/player/_/id/3150844/moritz-wagner) | C | Dec 18 | Out | Dec 17: Wagner (left knee injury management) is probable for Friday's game against the Magic. |
 | [Nolan Traore](https://www.espn.com/nba/player/_/id/5279130/nolan-traore) | G | Jan 27 | Out | Nov 23: Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports. |
 
 ![Image 14: Charlotte Hornets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cha.png&h=40&w=40)Charlotte Hornets
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Coby White](https://www.espn.com/nba/player/_/id/4395651/coby-white) | G | Dec 18 | Out | Dec 17: White (left calf) is out for Friday's game against the Thunder. |
 | [Kon Knueppel](https://www.espn.com/nba/player/_/id/5061575/kon-knueppel) | G | Dec 21 | Out | Dec 10: Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports. |
 
 ![Image 15: Chicago Bulls](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/chi.png&h=40&w=40)Chicago Bulls
@@ -121,8 +121,8 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 17 | Out | Dec 17: De Larrea (knee) is doubtful for Thursday's game against the 76ers. |
-| [Tobi Lawal](https://www.espn.com/nba/player/_/id/5106040/tobi-lawal) | F | Dec 17 | Day-To-Day | Dec 17: Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com. |
+| [Tobi Lawal](https://www.espn.com/nba/player/_/id/5106040/tobi-lawal) | F | Dec 19 | Out | Dec 17: Lawal (ankle) has been ruled out for Thursday's game against the 76ers. |
+| [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 19 | Out | Dec 17: De Larrea (knee) has been ruled out for Thursday's game against the 76ers. |
 | [Jett Howard](https://www.espn.com/nba/player/_/id/5105806/jett-howard) | G | Dec 19 | Out | Dec 17: Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com. |
 | [Kyrie Irving](https://www.espn.com/nba/player/_/id/6442/kyrie-irving) | G | Dec 19 | Out | Dec 17: Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management. |
 | [P.J. Washington](https://www.espn.com/nba/player/_/id/4278078/pj-washington) | F | Dec 26 | Out | Dec 16: Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports. |
@@ -142,9 +142,9 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Isaiah Joe](https://www.espn.com/nba/player/_/id/4395702/isaiah-joe) | G | Dec 18 | Day-To-Day | Dec 17: Joe (illness) has been ruled out for Wednesday's game against the Suns. |
-| [Paul Reed](https://www.espn.com/nba/player/_/id/4278562/paul-reed) | F | Dec 18 | Out | Dec 15: Reed (ankle) won't play in Wednesday's game against the Suns. |
-| [Javonte Green](https://www.espn.com/nba/player/_/id/2596112/javonte-green) | G | Dec 18 | Out | Dec 15: Green (adductor) is out for Wednesday's game versus the Suns. |
+| [Paul Reed](https://www.espn.com/nba/player/_/id/4278562/paul-reed) | F | Dec 18 | Out | Dec 17: Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic. |
+| [Isaiah Joe](https://www.espn.com/nba/player/_/id/4395702/isaiah-joe) | G | Dec 18 | Day-To-Day | Dec 17: Joe (illness) is listed as questionable for Friday's game against the Cavaliers. |
+| [Javonte Green](https://www.espn.com/nba/player/_/id/2596112/javonte-green) | G | Dec 18 | Out | Dec 17: Green (adductor) is listed as doubtful for Friday's game against Cleveland. |
 | [Cade Cunningham](https://www.espn.com/nba/player/_/id/4432166/cade-cunningham) | G | Dec 27 | Out | Dec 10: Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN. |
 | [Taurean Prince](https://www.espn.com/nba/player/_/id/2990962/taurean-prince) | F | Dec 27 | Out | Nov 24: Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports. |
 
@@ -152,8 +152,9 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [De'Anthony Melton](https://www.espn.com/nba/player/_/id/4066436/deanthony-melton) | G | Dec 18 | Day-To-Day | Dec 17: Melton (knee) has been ruled out for Wednesday's game at Indiana. |
-| [Stephen Curry](https://www.espn.com/nba/player/_/id/3975/stephen-curry) | G | Dec 18 | Day-To-Day | Dec 17: Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports. |
+| [Draymond Green](https://www.espn.com/nba/player/_/id/6589/draymond-green) | F | Dec 18 | Day-To-Day | Dec 17: Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports. |
+| [De'Anthony Melton](https://www.espn.com/nba/player/_/id/4066436/deanthony-melton) | G | Dec 18 | Day-To-Day | Dec 17: Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports. |
+| [Stephen Curry](https://www.espn.com/nba/player/_/id/3975/stephen-curry) | G | Dec 18 | Day-To-Day | Dec 17: Curry (right elbow soreness) is questionable for Friday's game against the Raptors. |
 | [Moses Moody](https://www.espn.com/nba/player/_/id/4432171/moses-moody) | G | Jan 15 | Out | Dec 10: Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks. |
 | [Jimmy Butler III](https://www.espn.com/nba/player/_/id/6430/jimmy-butler-iii) | F | Jan 15 | Out | Dec 10: Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks. |
 | [Kristaps Porzingis](https://www.espn.com/nba/player/_/id/3102531/kristaps-porzingis) | C | Jan 2 | Out | Nov 6: Porzingis announced on his social media that he's stepping away from basketball. |
@@ -178,9 +179,8 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Zeke Nnaji](https://www.espn.com/nba/player/_/id/4431690/zeke-nnaji) | F | Dec 18 | Day-To-Day | Dec 17: The Nuggets are trading Nnaji to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports. |
-| [Aaron Gordon](https://www.espn.com/nba/player/_/id/3064290/aaron-gordon) | F | Dec 18 | Day-To-Day | Dec 17: The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports. |
-| [Yanic Konan Niederhauser](https://www.espn.com/nba/player/_/id/5108024/yanic-konan-niederhauser) | C | Dec 18 | Out | Dec 16: The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday. |
+| [Zeke Nnaji](https://www.espn.com/nba/player/_/id/4431690/zeke-nnaji) | F | Dec 20 | Out | Dec 17: Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com. |
+| [Aaron Gordon](https://www.espn.com/nba/player/_/id/3064290/aaron-gordon) | F | Dec 20 | Out | Dec 17: Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com. |
 | [Bradley Beal](https://www.espn.com/nba/player/_/id/6580/bradley-beal) | G | Dec 31 | Out | Oct 14: Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports. |
 | [Jordan Miller](https://www.espn.com/nba/player/_/id/4396818/jordan-miller) | G | Mar 2 | Out | Aug 26: Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic. |
 
@@ -208,7 +208,7 @@ NBA TV
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Nate Ament](https://www.espn.com/nba/player/_/id/5164559/nate-ament) | F | Dec 18 | Day-To-Day | Dec 17: Ament (back) is listed as out for Wednesday's game against the Rockets. |
-| [Jaime Jaquez Jr.](https://www.espn.com/nba/player/_/id/4432848/jaime-jaquez-jr) | F | Dec 18 | Day-To-Day | Dec 17: Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets. |
+| [Jaime Jaquez Jr.](https://www.espn.com/nba/player/_/id/4432848/jaime-jaquez-jr) | F | Dec 20 | Day-To-Day | Dec 17: Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets. |
 | [Kyle Kuzma](https://www.espn.com/nba/player/_/id/3134907/kyle-kuzma) | F | Dec 18 | Out | Dec 16: Kuzma (groin) has been ruled out for Wednesday's game against the Rockets. |
 | [Myles Turner](https://www.espn.com/nba/player/_/id/3133628/myles-turner) | C | Jan 12 | Out | Nov 30: The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks. |
 
@@ -243,8 +243,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Isaiah Hartenstein](https://www.espn.com/nba/player/_/id/4222252/isaiah-hartenstein) | C | Dec 18 | Day-To-Day | Dec 17: Hartenstein (back) has been ruled out for Wednesday's game against Sacramento. |
-| [Alex Caruso](https://www.espn.com/nba/player/_/id/2991350/alex-caruso) | G | Dec 18 | Day-To-Day | Dec 17: Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports. |
+| [Alex Caruso](https://www.espn.com/nba/player/_/id/2991350/alex-caruso) | G | Dec 20 | Out | Dec 17: Caruso (ankle) won't play in Friday's game against the Hornets. |
 | [Jalen Williams](https://www.espn.com/nba/player/_/id/4593803/jalen-williams) | G | Mar 2 | Out | Nov 23: Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report. |
 | [Thomas Sorber](https://www.espn.com/nba/player/_/id/5061603/thomas-sorber) | C | Jan 31 | Out | Nov 17: Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports. |
 | [Cason Wallace](https://www.espn.com/nba/player/_/id/4683692/cason-wallace) | G | Mar 2 | Out | Oct 30: Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports. |
@@ -264,8 +263,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Labaron Philon Jr.](https://www.espn.com/nba/player/_/id/4873090/labaron-philon-jr) | G | Dec 17 | Day-To-Day | Dec 17: Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks. |
-| [Jabari Walker](https://www.espn.com/nba/player/_/id/4432446/jabari-walker) | F | Dec 17 | Day-To-Day | Dec 17: Walker (illness) has been downgraded to questionable for Thursday's game against Dallas. |
+| [Jabari Walker](https://www.espn.com/nba/player/_/id/4432446/jabari-walker) | F | Dec 21 | Out | Dec 17: Walker (illness) is out Thursday against Dallas. |
 | [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 17 | Out | Dec 16: Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports. |
 | [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 17 | Out | Dec 16: Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
@@ -283,8 +281,8 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Jrue Holiday](https://www.espn.com/nba/player/_/id/3995/jrue-holiday) | G | Dec 19 | Out | Dec 17: Holiday (shoulder) is listed as out for Thursday's game versus the Pacers. |
 | [Yang Hansen](https://www.espn.com/nba/player/_/id/5217746/yang-hansen) | C | Dec 19 | Out | Dec 16: Hansen (ankle) won't play in Thursday's game against the Pacers. |
-| [Jrue Holiday](https://www.espn.com/nba/player/_/id/3995/jrue-holiday) | G | Dec 17 | Out | Dec 16: Holiday (shoulder) is doubtful to play Thursday in Indiana. |
 | [Damian Lillard](https://www.espn.com/nba/player/_/id/6606/damian-lillard) | G | Jan 2 | Out | Dec 15: Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN. |
 | [Vit Krejci](https://www.espn.com/nba/player/_/id/4578893/vit-krejci) | G | Jan 12 | Out | Nov 11: Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports. |
 | [Shaedon Sharpe](https://www.espn.com/nba/player/_/id/4914336/shaedon-sharpe) | G | Mar 2 | Out | Aug 24: Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN. |
@@ -309,11 +307,11 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Scottie Barnes](https://www.espn.com/nba/player/_/id/4433134/scottie-barnes) | F | Dec 18 | Day-To-Day | Dec 17: Barnes (knee) is feeling better Thursday, Josh Lewenberg of TSN.ca reports. |
+| [Collin Murray-Boyles](https://www.espn.com/nba/player/_/id/5093267/collin-murray-boyles) | F | Dec 18 | Out | Dec 17: Murray-Boyles (shin) is questionable for Friday's game against the Warriors. |
+| [Jamison Battle](https://www.espn.com/nba/player/_/id/4431893/jamison-battle) | F | Dec 18 | Day-To-Day | Dec 17: Battle (back) is questionable for Friday's game against the Warriors. |
+| [Scottie Barnes](https://www.espn.com/nba/player/_/id/4433134/scottie-barnes) | F | Dec 20 | Out | Dec 17: Barnes (knee) is out for Friday's game against the Warriors. |
 | [Kawhi Leonard](https://www.espn.com/nba/player/_/id/6450/kawhi-leonard) | F | Feb 26 | Out | Dec 17: Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports. |
 | [Kevin McCullar Jr.](https://www.espn.com/nba/player/_/id/4411057/kevin-mccullar-jr) | G | Dec 20 | Day-To-Day | Dec 17: McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards. |
-| [Jamison Battle](https://www.espn.com/nba/player/_/id/4431893/jamison-battle) | F | Dec 18 | Day-To-Day | Dec 17: Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports. |
-| [Collin Murray-Boyles](https://www.espn.com/nba/player/_/id/5093267/collin-murray-boyles) | F | Dec 18 | Out | Dec 16: Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports. |
 | [Trayce Jackson-Davis](https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis) | F | Dec 22 | Out | Dec 7: Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports. |
 
 ![Image 38: Utah Jazz](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/utah.png&h=40&w=40)Utah Jazz
@@ -333,43 +331,59 @@ NBA TV
 
 Data Provided by Rotowire
 
-Sponsored Headlines
+You May Like
 
-[](https://skinscience-journal.com/t/i-followed-my-husband-across-town)[Her Friend Came Back From Seoul With One Habit American Women Skip Cellu | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://skinscience-journal.com/t/i-followed-my-husband-across-town "Her Friend Came Back From Seoul With One Habit American Women Skip")
+[](https://mecondstutiolin.com/2afe14ef-0c81-44e8-8132-67f74dbcb509)[Retirees: Do These Things Before January 1 To Keep More Of Your Money See The List The Savings Mentor | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://mecondstutiolin.com/2afe14ef-0c81-44e8-8132-67f74dbcb509 "Retirees: Do These Things Before January 1 To Keep More Of Your Money")
 
-[](https://freshstartinfo.org/january-tax-relief-deadline)[Thursday: IRS Forgiving Millions Before December 31st Deadline Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "Thursday: IRS Forgiving Millions Before December 31st Deadline")
+Undo
 
-[](https://freshstartinfo.org/january-tax-relief-deadline)[Thursday: IRS Forgives Millions In Tax Debt Before Deadline Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "Thursday: IRS Forgives Millions In Tax Debt Before Deadline")
+[](https://www.noorh.co/hhf-linda-blog-pt-tb)[Thin Hair No More: This One Daily Vitamin Is Blowing Up Online Linda's Hair | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://www.noorh.co/hhf-linda-blog-pt-tb "Thin Hair No More: This One Daily Vitamin Is Blowing Up Online")
 
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
+Undo
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
 
-[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)Check rates now—many drivers are paying more than they need to.The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
+Undo
 
-[](https://articles.usautoinsurancenow.com/)[North Charleston, South Carolina: Notice for cars used less than 30 miles/day Auto insurance rates can differ widely depending on your zip code. A quick check can show you which companies are offering attractive rates in your area right now. Spend a minute comparing options and see what’s available near you.US Auto Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://articles.usautoinsurancenow.com/ "North Charleston, South Carolina: Notice for cars used less than 30 miles/day")
+[](https://mecondstutiolin.com/2afe14ef-0c81-44e8-8132-67f74dbcb509)[What expenses could retirees reduce this year?See The List The Savings Mentor | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://mecondstutiolin.com/2afe14ef-0c81-44e8-8132-67f74dbcb509 "What expenses could retirees reduce this year?")
 
-[](https://truevitalhub.com/ttadvtab)[His ear exam was normal. So why won't the ringing stop?Vital Hub - Ear | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://truevitalhub.com/ttadvtab "His ear exam was normal. So why won't the ringing stop?")
+Undo
 
-[](https://dailynewsnational.com/tr-tb-adv2)[Why This Emergency Gadget Is Top Seller This Season TheGreatProject | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://dailynewsnational.com/tr-tb-adv2 "Why This Emergency Gadget Is Top Seller This Season")
+[](https://l.ottoinsurance.com/n)[Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)Car insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Click Here](https://l.ottoinsurance.com/n "Most Expensive Zip Codes for Insurance in South Carolina (Is Yours On The List?)")
+
+Undo
+
+[](https://track.joinative.com/78e722fa-f903-4b4e-8d58-9c0d1a1b3e1f)[Wanted: North Charleston Testers for Virtually Invisible AI Hearing Aids – Apply Today HearingLife | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://track.joinative.com/78e722fa-f903-4b4e-8d58-9c0d1a1b3e1f "Wanted: North Charleston Testers for Virtually Invisible AI Hearing Aids – Apply Today")
+
+[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)Check rates now—many drivers are paying more than they need to.The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
+
+[](https://www.protect-my-family.com/veteran-burial-guide-will-kit)[Veterans: Don't Miss This No Cost Will Kit Take the next step in planning for your family's future. Request a No Cost Will Kit & Burial Guide for Veterans and learn about life insurance options that may be available to you.Protect My Family | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.protect-my-family.com/veteran-burial-guide-will-kit "Veterans: Don't Miss This No Cost Will Kit")
+
+[](https://lp.nuviasmiles.com/national-cost-guide-taboola)[The Shocking Truth About Full Mouth Dental Implant Costs – What They Don't Want You to Know!Get the inside scoop on what you'll really pay, and learn the important factors you need to consider before committing to this revolutionary new procedure!Nuvia Dental Implant Center | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)](https://lp.nuviasmiles.com/national-cost-guide-taboola "The Shocking Truth About Full Mouth Dental Implant Costs – What They Don't Want You to Know!")
+
+[](https://l.ottoinsurance.com/n)[South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)Insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Click Here](https://l.ottoinsurance.com/n "South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)")
 
 ### NBA News
 
-[![Image 40: Raptors' Leonard out two months after undergoing knee procedure](https://a.espncdn.com/combiner/i?img=/photo/2026/1025/r1736163_600x400_3-2.jpg&w=220) ## Raptors' Leonard out two months after undergoing knee procedure Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday. * 15m * Jamal Collier](https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure)
+[![Image 40: How NBA expansion teams Las Vegas and Seattle will build their rosters](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg) ## How NBA expansion teams Las Vegas and Seattle will build their rosters How NBA expansion teams Las Vegas and Seattle will build their rosters * 21m](https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters)
 
-[![Image 41: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1217/r1761052_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline. * 24m * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
+[![Image 41: Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173000738_37952431055/ss_20261217_173000738_37952431055.jpg) ## Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers * 23m](https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers)
 
-[![Image 42: Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5](https://a.espncdn.com/combiner/i?img=/photo/2026/1217/r1761276_1296x729_16-9.jpg&w=220) ## Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5 Updated fantasy basketball rankings for H2H category and roto leagues reflect Donovan Mitchell's across-the-board contributions. * 2h * Andre Snellings](https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season)
+[![Image 42: Sources: NBA proposes part of expansion draft structure](https://a.espncdn.com/combiner/i?img=/photo/2025/0625/r1510913_2_1296x729_16-9.jpg&w=220) ## Sources: NBA proposes part of expansion draft structure Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN. * 31m * Ben Golliver](https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure)
 
 [All NBA News](https://www.espn.com/nba/)
 
 Sponsored Headlines
 
-[](https://skinscience-journal.com/t/i-followed-my-husband-across-town)[Massage This Korean Oil Into Crepey Skin For 1 Minute Tonight No Cream, No Lotion. A Few Drops Of Oil, Then Straight To Bed Cellu | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://skinscience-journal.com/t/i-followed-my-husband-across-town "Massage This Korean Oil Into Crepey Skin For 1 Minute Tonight")
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
 
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Cook Thanksgiving 2026 Without The Toxins South Carolina Officials Are Targeting A doctor threw out her non-stick pans, then spent six months failing to replace them. The answer came from a lab that can't risk contamination.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Cook Thanksgiving 2026 Without The Toxins South Carolina Officials Are Targeting")
+Undo
 
-[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)")
+[](https://articles.usautoinsurancenow.com/)[North Charleston, South Carolina: Notice for cars used less than 30 miles/day Auto insurance rates can differ widely depending on your zip code. A quick check can show you which companies are offering attractive rates in your area right now. Spend a minute comparing options and see what’s available near you.US Auto Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://articles.usautoinsurancenow.com/ "North Charleston, South Carolina: Notice for cars used less than 30 miles/day")
+
+Undo
+
+[](https://insisdomwitered.com/50b12248-4861-4939-b923-5af4d0584dd0)[Hearing Experts: This Chip Will Replace Hearing Aids in 2027?This New Chip Is Currently Changing The Way Americans Are Buying Hearing Aids. Without a Prescription or Costly Audiologist Visits.Hearing Loss Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://insisdomwitered.com/50b12248-4861-4939-b923-5af4d0584dd0 "Hearing Experts: This Chip Will Replace Hearing Aids in 2027?")
 
 ![Image 43: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

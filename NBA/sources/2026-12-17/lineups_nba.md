@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-17 16:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-17 18:05 ET -->
 
 
 ---
@@ -334,7 +334,7 @@ Your command centre for offers
 
 The NBA’s rollercoaster week continues with a three-game night Thursday that includes Mavericks-76ers and Hawks-Nuggets clashes.
 
-[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
+[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-OR)
 
 4.5/5 Rating
 
@@ -360,7 +360,7 @@ T&CS Apply. View Here.
 
 *   Trade on Sports to Culture, Financials, Crypto and More
 
-[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-OR)
 
 Without further ado, let’s dive into a trio of player props for Thursday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -370,17 +370,17 @@ Without further ado, let’s dive into a trio of player props for Thursday’s a
 *   Nikola Jokic Over 44.5 Points + Rebounds + Assists
 *   Kingston Flemings Over 22.5 Points + Rebounds + Assists
 
-### **Ivica Zubac (Pacers vs. Trail Blazers) Over Points + Rebounds**[![Image 41: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)25.5 (53¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds/662791/underdog_sc)
+### **Ivica Zubac (Pacers vs. Trail Blazers) Over Points + Rebounds**[![Image 41: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)24.5 (60¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds/662791/underdog_or)
 
 [](https://www.lineups.com/)
 
 ![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10201.png)Ivica Zubac
 
-[![Image 43: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_sc)[O/U Points Scored (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_sc)
+[![Image 43: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_or)[O/U Points Scored (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_or)[13.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_or)
 
-[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_sc)[O/U Total Rebounds (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_sc)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_sc)
+[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_or)[O/U Total Rebounds (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_or)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_or)
 
-[![Image 45: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_sc)[O/U Total Assists (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_sc)
+[![Image 45: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_or)[O/U Total Assists (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_or)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_or)
 
 [![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/ivica_zubac/player_56480 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -390,17 +390,17 @@ The Trail Blazers are ranked No. 23 in offensive efficiency rating allowed to ce
 
 **Original Line Publish:** 24.5
 
-### **Nikola Jokic (Nuggets vs. Hawks) Over Points + Rebounds + Assists**[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)44.5 (58¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/662793/kalshi_sc)
+### **Nikola Jokic (Nuggets vs. Hawks) Over Points + Rebounds + Assists**[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)44.5 (58¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/662793/kalshi_or)
 
 [](https://www.lineups.com/)
 
 ![Image 48](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10195.png)Nikola Jokic
 
-[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_sc)[O/U Points Scored (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_sc)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_sc)
+[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_or)[O/U Points Scored (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_or)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_or)
 
-[![Image 50: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[O/U Total Rebounds (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)
+[![Image 50: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)[O/U Total Rebounds (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)
 
-[![Image 51: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[O/U Total Assists (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)
+[![Image 51: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_or)[O/U Total Assists (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_or)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_or)
 
 [![Image 52](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/nikola_jokic/player_13007 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -410,17 +410,17 @@ Jokic has a team-high 31.6% usage rate with Gordon off the floor as well, along 
 
 **Original Line Publish:** 44.5
 
-### **Kingston Flemings (Hawks vs. Nuggets) Over Points + Rebounds + Assists**[![Image 53: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)23.5 (56¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/662793/underdog_sc)
+### **Kingston Flemings (Hawks vs. Nuggets) Over Points + Rebounds + Assists**[![Image 53: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)23.5 (56¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/662793/underdog_or)
 
 [](https://www.lineups.com/)
 
 ![Image 54](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10187.png)Kingston Flemings
 
-[![Image 55: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/underdog_sc)[O/U Points Scored (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/underdog_sc)[12.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/underdog_sc)
+[![Image 55: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_or)[O/U Points Scored (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_or)[12.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_or)
 
-[![Image 56: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[O/U Total Rebounds (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)
+[![Image 56: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)[O/U Total Rebounds (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)
 
-[![Image 57: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[O/U Total Assists (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)
+[![Image 57: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/polymarket_or)[O/U Total Assists (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/polymarket_or)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/polymarket_or)
 
 [![Image 58](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/kingston_flemings/player_276466 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -987,7 +987,7 @@ Your command centre for offers
 
 Following a quiet two-game night Tuesday, the pendulum swings the other way in the form of a 13-game slate Wednesday that’s replete with betting opportunities.
 
-[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-OR)
+[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -1013,7 +1013,7 @@ T&CS Apply. View Here.
 
 *   Trade on Sports to Culture, Financials, Crypto and More
 
-[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-OR)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Wednesday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -1037,9 +1037,9 @@ Queta has a 19.1% usage rate without White on the floor this season, as well as 
 
 ![Image 41](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10196.png)Daniss Jenkins
 
-[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/207719/kalshi_or)[To Win 6th Man of the Year](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/207719/kalshi_or)[2¢](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/207719/kalshi_or)
+[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/207719/kalshi_sc)[To Win 6th Man of the Year](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/207719/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/207719/kalshi_sc)
 
-[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207719/kalshi_or)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207719/kalshi_or)[1¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207719/kalshi_or)
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207719/kalshi_sc)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207719/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207719/kalshi_sc)
 
 [![Image 44](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/daniss_jenkins/player_207719 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -1055,11 +1055,11 @@ The Suns are ranked No. 21 in offensive efficiency rating allowed to point guard
 
 ![Image 45](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10194.png)Cooper Flagg
 
-[![Image 46: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662792/polymarket_or)[O/U Points Scored (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_points/662792/polymarket_or)[27.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662792/polymarket_or)
+[![Image 46: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662792/polymarket_sc)[O/U Points Scored (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_points/662792/polymarket_sc)[27.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662792/polymarket_sc)
 
-[![Image 47: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662792/polymarket_or)[O/U Total Rebounds (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662792/polymarket_or)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662792/polymarket_or)
+[![Image 47: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662792/polymarket_sc)[O/U Total Rebounds (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662792/polymarket_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662792/polymarket_sc)
 
-[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662792/polymarket_or)[O/U Total Assists (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662792/polymarket_or)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662792/polymarket_or)
+[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662792/polymarket_sc)[O/U Total Assists (@ PHI)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662792/polymarket_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662792/polymarket_sc)
 
 [![Image 49](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/cooper_flagg/player_258778 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -1097,30 +1097,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 50: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 50: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-150x150.jpg)](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+#### [](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)[Miami vs. Texas Tech Promo Code: Get Up to $100 in FanDuel Predicts Bonus](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[![Image 51: Arch Manning](https://www.lineups.com/wp-content/uploads/2026/12/manning-150x150.jpg)](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+#### [](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)[Boise State vs. Texas Promo Code: Trade $25, Get a $25 Kalshi Bonus](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[![Image 52: desean bishop](https://www.lineups.com/wp-content/uploads/2026/12/deseanbishop-150x150.jpg)](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+#### [](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)[Iowa vs. Tennessee Promo Code: Get Up to $50 in Bonus Entries From Underdog](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[![Image 53: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 51: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-150x150.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
+[![Image 54: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-150x150.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 
 [](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 #### [](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)[Best College Football Playoff Round 1 Prediction Market Promo Codes](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
-
-[![Image 52: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-150x150.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-
-[](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-#### [](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)[Indiana vs. BYU Promo Code: Get a $25 Polymarket Bonus for CFP Round 1](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-
-[![Image 53: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-
-[](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)[NBA Player Props Today: Ivica Zubac, Nikola Jokic and Kingston Flemings Best Bets](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-
-[![Image 54: Andrei Vasilevskiy](https://www.lineups.com/wp-content/uploads/2026/12/Andrei-Vasilevskiy-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
-[](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-#### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)[NHL DFS Picks: Best Value Plays for Thursday, December 17, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
 
 About the Author
 
@@ -1143,7 +1143,37 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 57: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-390x230.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
+[![Image 57: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-390x230.jpg)](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami vs. Texas Tech Promo Code: Get Up to $100 in FanDuel Predicts Bonus](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+ Texas Tech visits Miami in the CFP First Round — here's how to claim FanDuel Predicts' $100 welcome bonus before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 58: Arch Manning](https://www.lineups.com/wp-content/uploads/2026/12/manning-390x230.jpg)](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Boise State vs. Texas Promo Code: Trade $25, Get a $25 Kalshi Bonus](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+ Boise State heads to Austin to face Texas in the CFP First Round. Here's how to grab Kalshi's welcome offer with code VAULTLU before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 59: desean bishop](https://www.lineups.com/wp-content/uploads/2026/12/deseanbishop-390x230.jpg)](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Iowa vs. Tennessee Promo Code: Get Up to $50 in Bonus Entries From Underdog](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+ Iowa visits Tennessee in the CFP First Round — here's how to grab Underdog Predict's welcome offer with code LINEUPSPM before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 60: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-390x230.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1153,7 +1183,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
 
-[![Image 58: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-390x230.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
+[![Image 61: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-390x230.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1163,7 +1193,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
 
-[![Image 59: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
+[![Image 62: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1172,36 +1202,6 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Our best NBA player prop picks for today's games with plays on Ivica Zubac, Nikola Jokic and Kingston Flemings from Lineups.com. 
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 17, 2026
-
-[![Image 60: Andrei Vasilevskiy](https://www.lineups.com/wp-content/uploads/2026/12/Andrei-Vasilevskiy-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL DFS Picks: Best Value Plays for Thursday, December 17, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
- Our top NHL DraftKings value plays with Andrei Vasilevskiy, Seth Jarvis, and Brayden Point leading the best DFS picks. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 17, 2026
-
-[![Image 61: Sebastian Aho](https://www.lineups.com/wp-content/uploads/2026/12/Sebastian-Aho-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-sebastian-aho-connor-mcdavid-connor-brown-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Goal Picks Today: Sebastian Aho, Connor McDavid & Connor Brown Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-sebastian-aho-connor-mcdavid-connor-brown-best-bets/)
-
- Check out the best NHL goal picks today for games on Thursday, December 17 with Aho, McDavid & Brown as best bets. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
-
-[![Image 62: Connor McDavid](https://www.lineups.com/wp-content/uploads/2026/12/Connor-McDavid-2-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-jake-guentzel-connor-mcdavid-and-jack-hughes-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Player Props Today: Jake Guentzel, Connor McDavid and Jack Hughes Best Bets](https://www.lineups.com/articles/nhl-player-props-today-jake-guentzel-connor-mcdavid-and-jack-hughes-best-bets/)
-
- Our NHL player prop picks for today's games with best bets and plays on Guentzel, McDavid and Hughes provided by Lineups.com. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 17, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -2310,7 +2310,7 @@ The Heat have been gashed by point guards all season, conceding an Eastern Confe
 
 [![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/81666/kalshi_sc)[To Win 6th Man of the Year](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/81666/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/81666/kalshi_sc)
 
-[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/81666/kalshi_sc)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/81666/kalshi_sc)[37¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/81666/kalshi_sc)
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/81666/kalshi_sc)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/81666/kalshi_sc)[40¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/81666/kalshi_sc)
 
 [![Image 44](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/davion_mitchell/player_81666 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -2328,7 +2328,7 @@ The Bulls have been almost as vulnerable to point guard production as the Heat, 
 
 [![Image 46: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_sc)[O/U Points Scored (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_sc)
 
-[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/kalshi_sc)[O/U Total Rebounds (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/kalshi_sc)
+[![Image 47: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[O/U Total Rebounds (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)
 
 [![Image 48: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[O/U Total Assists (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)
 
@@ -2897,7 +2897,7 @@ Your command centre for offers
 
 We have a six-game slate Sunday that begins with a Celtics-Nets mid-afternoon tilt and caps off with a Pelicans-Kings showdown out west.
 
-[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-OR)
+[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -2923,7 +2923,7 @@ T&CS Apply. View Here.
 
 *   Trade on Sports to Culture, Financials, Crypto and More
 
-[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-OR)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Sunday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -2939,11 +2939,11 @@ Without further ado, let’s dive into a trio of player props for Sunday’s act
 
 ![Image 41](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10189.png)Jayson Tatum
 
-[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/69847/kalshi_or)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/69847/kalshi_or)[2¢](https://lineups.go.metabet.io/bet/nba_mvp/69847/kalshi_or)
+[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/69847/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/69847/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_mvp/69847/kalshi_sc)
 
-[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_east/69847/kalshi_or)[To Win Eastern Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_east/69847/kalshi_or)[18¢](https://lineups.go.metabet.io/bet/nba_mvp_east/69847/kalshi_or)
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_east/69847/kalshi_sc)[To Win Eastern Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_east/69847/kalshi_sc)[18¢](https://lineups.go.metabet.io/bet/nba_mvp_east/69847/kalshi_sc)
 
-[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/69847/kalshi_or)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/69847/kalshi_or)[7¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/69847/kalshi_or)
+[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/69847/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/69847/kalshi_sc)[7¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/69847/kalshi_sc)
 
 [![Image 45](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/jayson_tatum/player_69847 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -2959,11 +2959,11 @@ Paul George will get the afternoon off for rest Sunday, and Tatum boasts a team-
 
 ![Image 46](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10200.png)Alperen Sengun
 
-[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/147578/kalshi_or)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/147578/kalshi_or)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/147578/kalshi_or)
+[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/147578/kalshi_sc)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/147578/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/147578/kalshi_sc)
 
-[![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_west/147578/kalshi_or)[To Win Western Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_west/147578/kalshi_or)[5¢](https://lineups.go.metabet.io/bet/nba_mvp_west/147578/kalshi_or)
+[![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_west/147578/kalshi_sc)[To Win Western Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_west/147578/kalshi_sc)[5¢](https://lineups.go.metabet.io/bet/nba_mvp_west/147578/kalshi_sc)
 
-[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/147578/kalshi_or)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/147578/kalshi_or)[3¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/147578/kalshi_or)
+[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/147578/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/147578/kalshi_sc)[3¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/147578/kalshi_sc)
 
 [![Image 50](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/alperen_sengun/player_147578 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -2979,7 +2979,7 @@ Sengun now gets a crack at a team that’s been a boon for the production of vir
 
 ![Image 51](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10218.png)Devin Vassell
 
-[![Image 52: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/107852/kalshi_or)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/107852/kalshi_or)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/107852/kalshi_or)
+[![Image 52: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/107852/kalshi_sc)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/107852/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/107852/kalshi_sc)
 
 [![Image 53](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/devin_vassell/player_107852 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -3017,30 +3017,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 54: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 54: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-150x150.jpg)](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+#### [](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)[Miami vs. Texas Tech Promo Code: Get Up to $100 in FanDuel Predicts Bonus](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[![Image 55: Arch Manning](https://www.lineups.com/wp-content/uploads/2026/12/manning-150x150.jpg)](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+#### [](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)[Boise State vs. Texas Promo Code: Trade $25, Get a $25 Kalshi Bonus](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[![Image 56: desean bishop](https://www.lineups.com/wp-content/uploads/2026/12/deseanbishop-150x150.jpg)](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+#### [](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)[Iowa vs. Tennessee Promo Code: Get Up to $50 in Bonus Entries From Underdog](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[![Image 57: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 55: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-150x150.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
+[![Image 58: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-150x150.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 
 [](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 #### [](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)[Best College Football Playoff Round 1 Prediction Market Promo Codes](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
-
-[![Image 56: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-150x150.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-
-[](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-#### [](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)[Indiana vs. BYU Promo Code: Get a $25 Polymarket Bonus for CFP Round 1](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-
-[![Image 57: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-
-[](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)[NBA Player Props Today: Ivica Zubac, Nikola Jokic and Kingston Flemings Best Bets](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-
-[![Image 58: Andrei Vasilevskiy](https://www.lineups.com/wp-content/uploads/2026/12/Andrei-Vasilevskiy-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
-[](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-#### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)[NHL DFS Picks: Best Value Plays for Thursday, December 17, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
 
 About the Author
 
@@ -3063,7 +3063,37 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 61: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-390x230.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
+[![Image 61: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-390x230.jpg)](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami vs. Texas Tech Promo Code: Get Up to $100 in FanDuel Predicts Bonus](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+ Texas Tech visits Miami in the CFP First Round — here's how to claim FanDuel Predicts' $100 welcome bonus before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 62: Arch Manning](https://www.lineups.com/wp-content/uploads/2026/12/manning-390x230.jpg)](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Boise State vs. Texas Promo Code: Trade $25, Get a $25 Kalshi Bonus](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+ Boise State heads to Austin to face Texas in the CFP First Round. Here's how to grab Kalshi's welcome offer with code VAULTLU before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 63: desean bishop](https://www.lineups.com/wp-content/uploads/2026/12/deseanbishop-390x230.jpg)](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Iowa vs. Tennessee Promo Code: Get Up to $50 in Bonus Entries From Underdog](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+ Iowa visits Tennessee in the CFP First Round — here's how to grab Underdog Predict's welcome offer with code LINEUPSPM before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 64: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-390x230.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3073,7 +3103,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
 
-[![Image 62: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-390x230.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
+[![Image 65: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-390x230.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3083,7 +3113,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
 
-[![Image 63: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
+[![Image 66: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3092,36 +3122,6 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Our best NBA player prop picks for today's games with plays on Ivica Zubac, Nikola Jokic and Kingston Flemings from Lineups.com. 
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 17, 2026
-
-[![Image 64: Andrei Vasilevskiy](https://www.lineups.com/wp-content/uploads/2026/12/Andrei-Vasilevskiy-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL DFS Picks: Best Value Plays for Thursday, December 17, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
- Our top NHL DraftKings value plays with Andrei Vasilevskiy, Seth Jarvis, and Brayden Point leading the best DFS picks. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 17, 2026
-
-[![Image 65: Sebastian Aho](https://www.lineups.com/wp-content/uploads/2026/12/Sebastian-Aho-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-sebastian-aho-connor-mcdavid-connor-brown-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Goal Picks Today: Sebastian Aho, Connor McDavid & Connor Brown Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-sebastian-aho-connor-mcdavid-connor-brown-best-bets/)
-
- Check out the best NHL goal picks today for games on Thursday, December 17 with Aho, McDavid & Brown as best bets. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
-
-[![Image 66: Connor McDavid](https://www.lineups.com/wp-content/uploads/2026/12/Connor-McDavid-2-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-jake-guentzel-connor-mcdavid-and-jack-hughes-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Player Props Today: Jake Guentzel, Connor McDavid and Jack Hughes Best Bets](https://www.lineups.com/articles/nhl-player-props-today-jake-guentzel-connor-mcdavid-and-jack-hughes-best-bets/)
-
- Our NHL player prop picks for today's games with best bets and plays on Guentzel, McDavid and Hughes provided by Lineups.com. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 17, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -3546,7 +3546,7 @@ Your command centre for offers
 
 After the Celtics capped off this year’s NBA Cup with a victory Friday, we’re ready to go back to business as usual in the Association beginning with Saturday’s eight-game slate. We have players across multiple positions in favorable matchups, teeing up plenty of interesting betting opportunities.
 
-[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-OR)
+[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -3572,7 +3572,7 @@ T&CS Apply. View Here.
 
 *   Trade on Sports to Culture, Financials, Crypto and More
 
-[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-OR)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 With that in mind, let’s dive into a trio of player props for Saturday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -3588,9 +3588,9 @@ With that in mind, let’s dive into a trio of player props for Saturday’s act
 
 ![Image 41](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10206.png)Zach Edey
 
-[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/207765/kalshi_or)[To Win Defensive Player of the Year](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/207765/kalshi_or)[2¢](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/207765/kalshi_or)
+[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/207765/kalshi_sc)[To Win Defensive Player of the Year](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/207765/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_defensive_player_of_the_year/207765/kalshi_sc)
 
-[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207765/kalshi_or)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207765/kalshi_or)[2¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207765/kalshi_or)
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207765/kalshi_sc)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207765/kalshi_sc)[2¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/207765/kalshi_sc)
 
 [![Image 44](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/zach_edey/player_207765 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -3606,9 +3606,9 @@ Milwaukee is also conceding 38.9 points + rebounds per game to fives, along with
 
 ![Image 45](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10190.png)Naz Reid
 
-[![Image 46: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/132825/kalshi_or)[To Win 6th Man of the Year](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/132825/kalshi_or)[1¢](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/132825/kalshi_or)
+[![Image 46: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/132825/kalshi_sc)[To Win 6th Man of the Year](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/132825/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_6th_man_of_the_year/132825/kalshi_sc)
 
-[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132825/kalshi_or)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132825/kalshi_or)[1¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132825/kalshi_or)
+[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132825/kalshi_sc)[To Win Most Improved Player](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132825/kalshi_sc)[1¢](https://lineups.go.metabet.io/bet/nba_most_improved_player_of_the_year/132825/kalshi_sc)
 
 [![Image 48](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/naz_reid/player_132825 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -3624,11 +3624,11 @@ The Wizards have struggled defending frontcourt players all season, and Washingt
 
 ![Image 49](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10212.png)Jalen Brunson
 
-[![Image 50: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp/104953/kalshi_or)[To Win MVP](https://lineups.go.metabet.io/bet/nba_mvp/104953/kalshi_or)[1¢](https://lineups.go.metabet.io/bet/nba_mvp/104953/kalshi_or)
+[![Image 50: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662796/underdog_sc)[O/U Points Scored (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_points/662796/underdog_sc)[26.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662796/underdog_sc)
 
-[![Image 51: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_east/104953/kalshi_or)[To Win Eastern Conference Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_east/104953/kalshi_or)[10¢](https://lineups.go.metabet.io/bet/nba_mvp_east/104953/kalshi_or)
+[![Image 51: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662796/underdog_sc)[O/U Total Rebounds (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662796/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662796/underdog_sc)
 
-[![Image 52: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_mvp_finals/104953/kalshi_or)[To Win Finals MVP](https://lineups.go.metabet.io/bet/nba_mvp_finals/104953/kalshi_or)[4¢](https://lineups.go.metabet.io/bet/nba_mvp_finals/104953/kalshi_or)
+[![Image 52: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_steals/662796/underdog_sc)[O/U Total Steals (@ WAS)](https://lineups.go.metabet.io/bet/nba_game_player_steals/662796/underdog_sc)[0.5](https://lineups.go.metabet.io/bet/nba_game_player_steals/662796/underdog_sc)
 
 [![Image 53](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/jalen_brunson/player_104953 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -3666,30 +3666,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 54: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 54: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-150x150.jpg)](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+#### [](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)[Miami vs. Texas Tech Promo Code: Get Up to $100 in FanDuel Predicts Bonus](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[![Image 55: Arch Manning](https://www.lineups.com/wp-content/uploads/2026/12/manning-150x150.jpg)](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+#### [](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)[Boise State vs. Texas Promo Code: Trade $25, Get a $25 Kalshi Bonus](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[![Image 56: desean bishop](https://www.lineups.com/wp-content/uploads/2026/12/deseanbishop-150x150.jpg)](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+#### [](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)[Iowa vs. Tennessee Promo Code: Get Up to $50 in Bonus Entries From Underdog](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[![Image 57: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 55: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-150x150.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
+[![Image 58: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-150x150.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 
 [](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 #### [](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)[Best College Football Playoff Round 1 Prediction Market Promo Codes](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
-
-[![Image 56: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-150x150.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-
-[](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-#### [](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)[Indiana vs. BYU Promo Code: Get a $25 Polymarket Bonus for CFP Round 1](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
-
-[![Image 57: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-
-[](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)[NBA Player Props Today: Ivica Zubac, Nikola Jokic and Kingston Flemings Best Bets](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-
-[![Image 58: Andrei Vasilevskiy](https://www.lineups.com/wp-content/uploads/2026/12/Andrei-Vasilevskiy-150x150.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
-[](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-#### [](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)[NHL DFS Picks: Best Value Plays for Thursday, December 17, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
 
 About the Author
 
@@ -3712,7 +3712,37 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 61: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-390x230.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
+[![Image 61: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-390x230.jpg)](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami vs. Texas Tech Promo Code: Get Up to $100 in FanDuel Predicts Bonus](https://www.lineups.com/articles/miami-vs-texas-tech-promo-code-get-up-to-100-in-fanduel-predicts-bonus/)
+
+ Texas Tech visits Miami in the CFP First Round — here's how to claim FanDuel Predicts' $100 welcome bonus before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 62: Arch Manning](https://www.lineups.com/wp-content/uploads/2026/12/manning-390x230.jpg)](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Boise State vs. Texas Promo Code: Trade $25, Get a $25 Kalshi Bonus](https://www.lineups.com/articles/boise-state-vs-texas-promo-code-trade-25-get-a-25-kalshi-bonus/)
+
+ Boise State heads to Austin to face Texas in the CFP First Round. Here's how to grab Kalshi's welcome offer with code VAULTLU before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 63: desean bishop](https://www.lineups.com/wp-content/uploads/2026/12/deseanbishop-390x230.jpg)](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Iowa vs. Tennessee Promo Code: Get Up to $50 in Bonus Entries From Underdog](https://www.lineups.com/articles/iowa-vs-tennessee-promo-code-get-up-to-50-in-bonus-entries-from-underdog/)
+
+ Iowa visits Tennessee in the CFP First Round — here's how to grab Underdog Predict's welcome offer with code LINEUPSPM before kickoff. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
+
+[![Image 64: Charlie Becker](https://www.lineups.com/wp-content/uploads/2026/12/Becker-390x230.jpg)](https://www.lineups.com/articles/best-college-football-playoff-round-1-prediction-market-promo-codes/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3722,7 +3752,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
 
-[![Image 62: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-390x230.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
+[![Image 65: bear bachmeier](https://www.lineups.com/wp-content/uploads/2026/12/bearbachmeier-390x230.jpg)](https://www.lineups.com/articles/indiana-vs-byu-promo-code-get-a-25-polymarket-bonus-for-cfp-round-1/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3732,7 +3762,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
 
-[![Image 63: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
+[![Image 66: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3741,36 +3771,6 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Our best NBA player prop picks for today's games with plays on Ivica Zubac, Nikola Jokic and Kingston Flemings from Lineups.com. 
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 17, 2026
-
-[![Image 64: Andrei Vasilevskiy](https://www.lineups.com/wp-content/uploads/2026/12/Andrei-Vasilevskiy-390x230.jpg)](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL DFS Picks: Best Value Plays for Thursday, December 17, 2026](https://www.lineups.com/articles/nhl-dfs-picks-best-value-plays-for-thursday-december-17-2026/)
-
- Our top NHL DraftKings value plays with Andrei Vasilevskiy, Seth Jarvis, and Brayden Point leading the best DFS picks. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 17, 2026
-
-[![Image 65: Sebastian Aho](https://www.lineups.com/wp-content/uploads/2026/12/Sebastian-Aho-390x230.jpg)](https://www.lineups.com/articles/nhl-goal-picks-today-sebastian-aho-connor-mcdavid-connor-brown-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Goal Picks Today: Sebastian Aho, Connor McDavid & Connor Brown Best Bets](https://www.lineups.com/articles/nhl-goal-picks-today-sebastian-aho-connor-mcdavid-connor-brown-best-bets/)
-
- Check out the best NHL goal picks today for games on Thursday, December 17 with Aho, McDavid & Brown as best bets. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 17, 2026
-
-[![Image 66: Connor McDavid](https://www.lineups.com/wp-content/uploads/2026/12/Connor-McDavid-2-390x230.jpg)](https://www.lineups.com/articles/nhl-player-props-today-jake-guentzel-connor-mcdavid-and-jack-hughes-best-bets/)
-
-[NHL Articles](https://www.lineups.com/nhl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NHL Player Props Today: Jake Guentzel, Connor McDavid and Jack Hughes Best Bets](https://www.lineups.com/articles/nhl-player-props-today-jake-guentzel-connor-mcdavid-and-jack-hughes-best-bets/)
-
- Our NHL player prop picks for today's games with best bets and plays on Guentzel, McDavid and Hughes provided by Lineups.com. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 17, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
