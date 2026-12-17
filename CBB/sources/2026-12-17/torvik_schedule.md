@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261217 | fetched: 2026-12-17 11:17 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261217 | fetched: 2026-12-17 17:02 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -50,14 +50,14 @@ at 240 [Houston Christian](https://barttorvik.com/team.php?team=Houston+Christia
 |  07:00 PM  |  355 [Coppin St.](https://barttorvik.com/team.php?team=Coppin+St.&year=2027)   
 at 132 [Liberty](https://barttorvik.com/team.php?team=Liberty&year=2027) ESPN+  | [Liberty -17.4,  
 75-58 (95%)](https://barttorvik.com/matchup.php?year=2027&t1l=Coppin+St.&t2l=Liberty&)  | 16  | [](https://barttorvik.com/box.php?muid=Coppin+St.Liberty12-17&year=2027)  |  
-|  08:30 PM  |  0 [Champion Chris.](https://barttorvik.com/team.php?team=Champion+Chris.&year=2027)   
+|  07:30 PM  |  0 [Champion Chris.](https://barttorvik.com/team.php?team=Champion+Chris.&year=2027)   
 at 139 [Central Arkansas](https://barttorvik.com/team.php?team=Central+Arkansas&year=2027) ESPN+  | [Central Arkansas (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Champion+Chris.&t2l=Central+Arkansas&)  | -2  | [](https://barttorvik.com/box.php?muid=Champion+Chris.Central+Arkansas12-17&year=2027)  |  
 |  09:00 PM  |  0 [Seattle Pacific](https://barttorvik.com/team.php?team=Seattle+Pacific&year=2027)   
 at 229 [Eastern Washington](https://barttorvik.com/team.php?team=Eastern+Washington&year=2027) ESPN+  | [Eastern Washington (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Seattle+Pacific&t2l=Eastern+Washington&)  | -6  | [](https://barttorvik.com/box.php?muid=Seattle+PacificEastern+Washington12-17&year=2027)  |  
 |  08:30 PM  |  0 [Southwest (NM)](https://barttorvik.com/team.php?team=Southwest+%28NM%29&year=2027)   
 at 180 [New Mexico St.](https://barttorvik.com/team.php?team=New+Mexico+St.&year=2027)  | [New Mexico St. (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Southwest+%28NM%29&t2l=New+Mexico+St.&)  | -6  | [](https://barttorvik.com/box.php?muid=Southwest+%28NM%29New+Mexico+St.12-17&year=2027)  |  
 |  02:00 PM  |  0 [Judson (IL)](https://barttorvik.com/team.php?team=Judson+%28IL%29&year=2027)   
-at 266 [IU Indy](https://barttorvik.com/team.php?team=IU+Indy&year=2027) ESPN+  | [IU Indy (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Judson+%28IL%29&t2l=IU+Indy&)  | -9  | [](https://barttorvik.com/box.php?muid=Judson+%28IL%29IU+Indy12-17&year=2027)  |  
+at 266 [IU Indy](https://barttorvik.com/team.php?team=IU+Indy&year=2027) ESPN+  | [IU Indy (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Judson+%28IL%29&t2l=IU+Indy&)  | -9  | [IU Indy, 122-61](https://barttorvik.com/box.php?muid=Judson+%28IL%29IU+Indy12-17&year=2027)  |  
 Compiled by [Bart Torvik](https://twitter.com/totally_t_bomb) from sacred data and [ secret](https://barttorvik.com/schedule.php?sort=line&date=20261217) formulas.   
   
   

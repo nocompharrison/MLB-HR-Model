@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-17 11:17 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-17 17:02 ET -->
 
 
 ---
@@ -127,16 +127,16 @@ Mount St. Mary's vs. Nebraska
 Right Arrow
 Jackson State vs. Oklahoma
 ### Top Stories
-[![Illinois State vs Murray State Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://images.actionnetwork.com/blog/2026/12/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+[![Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
 NCAAB
-[Illinois State vs Murray State Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+[Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
 Colby Marchio
-5 hours ago
-[![Grambling vs Duke Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://images.actionnetwork.com/blog/2026/12/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+26 mins ago
+[![Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
 NCAAB
-[Grambling vs Duke Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+[Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
 Sean Paul
-3 hours ago
+16 mins ago
 [![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
 NCAAB
 [College Basketball Betting Power Ratings for Week 7](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
@@ -147,19 +147,19 @@ NCAAB
 [McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
 Tanner McGrath
 Dec 7, 2026 EST
+[![3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-17T123903.705.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17)
+NCAAB
+[3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More](https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17)
+Ian Undery
+5 hours ago
 [ PRO ![College Basketball Odds: 7 Sharp Picks and Betting Data for Thursday’s Slate \(Dec. 17\)](https://images.actionnetwork.com/blog/2026/12/PRO-CBB-Thursday-7-Sharp-Picks-Betting-Data-12_17_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17)
 NCAAB
 [College Basketball Odds: 7 Sharp Picks and Betting Data for Thursday’s Slate (Dec. 17)](https://www.actionnetwork.com/ncaab/college-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17)
 Carlos Avilan
-1 hour ago
-[![Alabama vs USF Predictions, Picks, Odds — 12/16](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
-NCAAB
-[Alabama vs USF Predictions, Picks, Odds — 12/16](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
-Sean Paul
-Dec 16, 2026 EST
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=87536921-615e-4801-9ee9-07ca5ac68991&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=41141cee-0fe6-43a9-a776-f6b2b5514fa5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=87536921-615e-4801-9ee9-07ca5ac68991&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=41141cee-0fe6-43a9-a776-f6b2b5514fa5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4e8d862f-51fc-416d-b185-f1d5a02c2beb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=41141cee-0fe6-43a9-a776-f6b2b5514fa5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-17&tw_engaged_ms=7557&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4e8d862f-51fc-416d-b185-f1d5a02c2beb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=41141cee-0fe6-43a9-a776-f6b2b5514fa5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-17&tw_engaged_ms=7557&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a1282de4-32a5-45f8-a2c2-d1618b842b67&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2eb3dc94-955e-420f-bcdb-8923e0133e82&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a1282de4-32a5-45f8-a2c2-d1618b842b67&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2eb3dc94-955e-420f-bcdb-8923e0133e82&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d3a32945-f46a-460b-832e-6761518e18f4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2eb3dc94-955e-420f-bcdb-8923e0133e82&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-17&tw_engaged_ms=7584&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d3a32945-f46a-460b-832e-6761518e18f4&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2eb3dc94-955e-420f-bcdb-8923e0133e82&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-thursday-december-17&tw_engaged_ms=7584&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -168,45 +168,45 @@ Dec 16, 2026 EST
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Illinois State vs Murray State Prediction, Pick, College Basketball Odds for Thursday, Dec. 17
+# Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 17, 2026, 06:01 AM EST
+Dec 17, 2026, 04:47 PM EST
 Updated:
-Dec 17, 2026, 06:01 AM EST
+Dec 17, 2026, 04:47 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Illinois State Redbirds head coach Ryan Pedon
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [Illinois State](https://www.actionnetwork.com/ncaab/odds/illinois-state-redbirds) Redbirds take on the [Murray State](https://www.actionnetwork.com/ncaab/odds/murray-state-racers) Racers in Jacksonville, AL. Tip-off is set for 6 p.m. ET on ESPN2.
-Murray State is favored by 8.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -410. The total is set at 149.5 points.
+Murray State is favored by 8.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -426. The total is set at 153.5 points.
 Here’s my **Illinois State vs. Murray State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 17, 2026.
 * * *
 ## Illinois State vs Murray State Prediction
 **Pick:[Illinois State +8.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3341032988&context=action-articles) (Play to +6.5)**
 My**Illinois State vs Murray State best bet** is on the Redbirds to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Illinois State vs Murray State Odds
-[![Illinois State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ils.png)](https://www.actionnetwork.com/ncaab/odds/illinois-state-redbirds)
+## Illinois State vs Murray State Odds, Spread
+[![Illinois St Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ils.png)](https://www.actionnetwork.com/ncaab/odds/illinois-state-redbirds)
 Thursday, Dec 17
 6 p.m. ET
 ESPN2
 [![Murray State Logo](https://assets.actionnetwork.com/784087_murray.png)](https://www.actionnetwork.com/ncaab/odds/murray-state-racers)  
-| Illinois State Odds |  
+| Illinois St Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +8.5 -102  |  149.5 -115o / -105u  | +320  |  
+|  +8.5 -106  |  153.5 -107o / -113u  | +334  |  
 | Murray State Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -8.5 -120  |  149.5 -115o / -105u  | -410  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Illinois State vs Murray State spread:** Illinois State +8.5 (-102), Murray State -8.5 (-120)
-  * **Illinois State vs Murray State over/under:** 149.5 (-115o / -105u)
-  * **Illinois State vs Murray State moneyline:** Illinois State +320, Murray State -410
+|  -8.5 -114  |  153.5 -107o / -113u  | -426  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Illinois State vs Murray State spread:** Illinois State +8.5 (-106), Murray State -8.5 (-114)
+  * **Illinois State vs Murray State over/under:** 153.5 (-107o / -113u)
+  * **Illinois State vs Murray State moneyline:** Illinois State +334, Murray State -426
 
 
 * * *
@@ -250,7 +250,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN2
 Illinois St vs Murray State is scheduled for 6:00 PM EST live from CFSB Center on Thursday. The game will be broadcast on ESPN2.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)[](https://twitter.com/intent/tweet?text=Illinois%20State%20vs%20Murray%20State%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Thursday%2C%20Dec.%2017&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)[](https://twitter.com/intent/tweet?text=Illinois%20State%20vs%20Murray%20State%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Thursday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Colby Marchio • Betting Analyst
@@ -259,7 +259,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Illinois State vs Murray State Prediction
 Right Arrow
-Illinois State vs Murray State Odds
+Illinois State vs Murray State Odds, Spread
 Right Arrow
 Illinois State vs Murray State College Basketball Preview
 Right Arrow
@@ -275,12 +275,12 @@ How To Watch Illinois St vs Murray State
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Thursday, December 17](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-thursday-december-17)
 Action Network Staff
-10 hours ago
-[![Grambling vs Duke Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://images.actionnetwork.com/blog/2026/12/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+TODAY / 12:30 AM EST
+[![Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
 NCAAB
-[Grambling vs Duke Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+[Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
 Sean Paul
-3 hours ago
+16 mins ago
 [![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
 NCAAB
 [College Basketball Betting Power Ratings for Week 7](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
@@ -291,19 +291,19 @@ NCAAB
 [McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
 Tanner McGrath
 Dec 7, 2026 EST
+[![3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-17T123903.705.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17)
+NCAAB
+[3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More](https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17)
+Ian Undery
+5 hours ago
 [ PRO ![College Basketball Odds: 7 Sharp Picks and Betting Data for Thursday’s Slate \(Dec. 17\)](https://images.actionnetwork.com/blog/2026/12/PRO-CBB-Thursday-7-Sharp-Picks-Betting-Data-12_17_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17)
 NCAAB
 [College Basketball Odds: 7 Sharp Picks and Betting Data for Thursday’s Slate (Dec. 17)](https://www.actionnetwork.com/ncaab/college-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17)
 Carlos Avilan
-1 hour ago
-[![Alabama vs USF Predictions, Picks, Odds — 12/16](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
-NCAAB
-[Alabama vs USF Predictions, Picks, Odds — 12/16](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
-Sean Paul
-Dec 16, 2026 EST
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a4e63a73-cdaf-4402-ad52-d052d5c9a1c3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5c047f7-1894-4dba-8a2f-6256e929c813&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a4e63a73-cdaf-4402-ad52-d052d5c9a1c3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5c047f7-1894-4dba-8a2f-6256e929c813&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bbf1abef-7fa7-48be-b7e9-bd1dff6ff814&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5c047f7-1894-4dba-8a2f-6256e929c813&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=7572&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bbf1abef-7fa7-48be-b7e9-bd1dff6ff814&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e5c047f7-1894-4dba-8a2f-6256e929c813&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=7572&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1c865963-c906-4e9e-b031-e011263fd95b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b4a7b421-3a36-41d2-a8b6-00fb9df2829c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1c865963-c906-4e9e-b031-e011263fd95b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b4a7b421-3a36-41d2-a8b6-00fb9df2829c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8b66a463-b0f8-448e-9899-86efb8c6905f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b4a7b421-3a36-41d2-a8b6-00fb9df2829c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=7591&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8b66a463-b0f8-448e-9899-86efb8c6905f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b4a7b421-3a36-41d2-a8b6-00fb9df2829c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fillinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=7591&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -312,44 +312,44 @@ Dec 16, 2026 EST
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Grambling vs Duke Prediction, Pick, College Basketball Odds for Thursday, Dec. 17
+# Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 17, 2026, 08:06 AM EST
+Dec 17, 2026, 04:49 PM EST
 Updated:
-Dec 17, 2026, 08:06 AM EST
+Dec 17, 2026, 04:49 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Duke Blue Devils forward Cameron Williams
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Grambling State Tigers take on the Duke Blue Devils in Durham, NC. Tip-off is set for 8 p.m. ET on ACC Network.
-Duke is favored by 34.5 points on the spread, and the total is set at 147.5 points.
+Duke is favored by 35.5 points on the spread, and the total is set at 147.5 points.
 Here’s my **Grambling vs. Duke prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 17, 2026.
 * * *
 ## Grambling vs Duke Prediction
 **Pick:[Grambling State +34.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3341033053&context=action-articles) (Play to +32)**
 My**Grambling vs Duke best bet** is on the Tigers to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Grambling vs Duke Odds
-[![Grambling State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gra.png)](https://www.actionnetwork.com/ncaab/odds/grambling-state-tigers)
+## Grambling vs Duke Odds, Spread
+[![Grambling St Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gra.png)](https://www.actionnetwork.com/ncaab/odds/grambling-state-tigers)
 Thursday, Dec 17
 8 p.m. ET
 ACC Network
 [![Duke Logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png)](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils)  
-| Grambling State Odds |  
+| Grambling St Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +34.5 -110  |  147.5 -110o / -110u  | OFF  |  
+|  +35.5 -112  |  147.5 -109o / -111u  |   |  
 | Duke Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -34.5 -110  |  147.5 -110o / -110u  | OFF  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Grambling vs Duke spread:** Grambling +34.5 (-110), Duke -34.5 (-110)
-  * **Grambling vs Duke over/under:** 147.5 (-110o / -110u)
+|  -35.5 -108  |  147.5 -109o / -111u  |   |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Grambling vs Duke spread:** Grambling +35.5 (-112), Duke -35.5 (-108)
+  * **Grambling vs Duke over/under:** 147.5 (-109o / -111u)
 
 
 * * *
@@ -396,7 +396,7 @@ Tipoff Time:
 TV/Streaming:
 ACC Network
 Grambling St vs Duke is scheduled for 8:00 PM EST live from Cameron Indoor Stadium on Thursday. The game will be broadcast on ACC Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)[](https://twitter.com/intent/tweet?text=Grambling%20vs%20Duke%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Thursday%2C%20Dec.%2017&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)[](https://twitter.com/intent/tweet?text=Grambling%20vs%20Duke%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Thursday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -406,7 +406,7 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Grambling vs Duke Prediction
 Right Arrow
-Grambling vs Duke Odds
+Grambling vs Duke Odds, Spread
 Right Arrow
 Grambling vs Duke College Basketball Preview
 Right Arrow
@@ -422,12 +422,97 @@ How To Watch Grambling St vs Duke
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Thursday, December 17](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-thursday-december-17)
 Action Network Staff
-10 hours ago
-[![Illinois State vs Murray State Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://images.actionnetwork.com/blog/2026/12/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+TODAY / 12:30 AM EST
+[![Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
 NCAAB
-[Illinois State vs Murray State Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+[Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
 Colby Marchio
+26 mins ago
+[![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
+NCAAB
+[College Basketball Betting Power Ratings for Week 7](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
+Tanner McGrath
+Dec 15, 2026 EST
+[![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+NCAAB
+[McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
+Tanner McGrath
+Dec 7, 2026 EST
+[![3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-17T123903.705.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17)
+NCAAB
+[3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More](https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17)
+Ian Undery
 5 hours ago
+[ PRO ![College Basketball Odds: 7 Sharp Picks and Betting Data for Thursday’s Slate \(Dec. 17\)](https://images.actionnetwork.com/blog/2026/12/PRO-CBB-Thursday-7-Sharp-Picks-Betting-Data-12_17_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17)
+NCAAB
+[College Basketball Odds: 7 Sharp Picks and Betting Data for Thursday’s Slate (Dec. 17)](https://www.actionnetwork.com/ncaab/college-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17)
+Carlos Avilan
+6 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4c22c172-6a42-4265-b32f-b25a9caac7dc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96d23678-e8e4-453d-b710-c0ad4fc1214d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4c22c172-6a42-4265-b32f-b25a9caac7dc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96d23678-e8e4-453d-b710-c0ad4fc1214d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b5c83d6f-3169-4de7-90a0-42a0d9d6d7a3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96d23678-e8e4-453d-b710-c0ad4fc1214d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=7611&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b5c83d6f-3169-4de7-90a0-42a0d9d6d7a3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96d23678-e8e4-453d-b710-c0ad4fc1214d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=7611&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# 3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Ian Undery](https://www.actionnetwork.com/article/author/ianundery)
+Prediction Markets Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 17, 2026, 11:26 AM EST
+Updated:
+Dec 17, 2026, 11:26 AM EST
+College basketball is right in the middle of the regular season, wrapping up the final stretch of nonconference play before the end of the year. Tonight, three games stand out for different reasons: **Oklahoma** and **Oregon State** enter their matchups as overwhelming favorites, while **Green Bay** and **North Dakota** square off in one of the most unpredictable games of the week.
+_Before we break down the odds and top picks for tonight, be sure to grab our[Polymarket promo code](https://www.actionnetwork.com/prediction-markets/promo-codes/polymarket) and download the [Action Network app](https://www.actionnetwork.com/app?af_xp=custom&af_esp=true&af_dp=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads&shortlink=z6p41qid&source_caller=ui&pid=website) to get the best trading insights._
+## Oklahoma vs. Jackson State: A Lopsided Matchup
+Oklahoma returns to the Lloyd Noble Center on Thursday night looking to build on back-to-back wins as it hosts a struggling Jackson State squad. The Sooners (7-4) enter with momentum after defeating Oklahoma State 79-75 behind Derrion Reid’s 19 points and seven rebounds.
+On the other hand, the 2-8 Tigers are wrapping up a grueling nonconference road stretch after taking an 86-66 loss at Tulsa on Tuesday. In that game, they looked inconsistent and suffered lapses in focus that proved costly.
+Health is worth monitoring on both rosters. Jackson State guard Daeshun Ruffin is questionable with a leg injury and Chip Brunt is out, while Oklahoma has been without Tae Davis and Duke Brennan.
+This is an absolute mismatch, and the odds on prediction markets reflect it. Oklahoma enters as a massive 25.5-point favorite with 98% implied probability on the moneyline. With those numbers, trading the outright winner makes little sense, but there are interesting angles to explore when looking at the spread and total.
+The spread moved from -27.5 to -25.5, and I believe it is still slightly inflated. While the Sooners’ superiority is clear, their average of 73.5 points per game points to a solid yet somewhat underwhelming offense. My pick is taking the Tigers to cover that massive +25.5 spread and backing the under on the totals market.
+## Cleveland State vs. Oregon State: Unbeaten Oregon State Tests Its Offensive Machinery
+Oregon State couldn’t ask for a better setup heading into Thursday night. The Beavers are unbeaten, putting their 12-0 record on the line as they welcome Cleveland State in a nonconference matchup. Naturally, Oregon State is the overwhelming favorite here, with 98% implied probability on the moneyline, a -22.5 spread and the over/under set at 157.5 total points.
+The Beavers have been one of the nation’s most explosive teams, rolling past Lamar 117-90 earlier this month and grinding out an 83-81 home win over Arizona State in their last game. Their identity is built around relentless offensive efficiency, pouring in 92.8 points per game while shooting 49% from the field, 42% from beyond the arc and 79% at the free-throw line.
+Cleveland State is a solid squad with a 6-5 record and an average of 74.0 points per game, led by forward Rayvon Griffith and rebounder Dre Jones. However, the Vikings will face one of their biggest tests yet when they go up against the Beavers’ offensive juggernaut.
+Once again, the moneyline odds are so lopsided that I don’t see the point in getting involved. I’d much rather back Oregon State to cover that huge -22.5 spread. It’s massive, but they have the offensive firepower to deliver the goods tonight. At the same time, I like taking the over on the total.
+## Green Bay vs. North Dakota: Thursday’s Unpredictable Game
+Unlike tonight’s other lopsided matchups, Green Bay’s trip to Grand Forks to face North Dakota is shaping up to be a toss-up. The Fighting Hawks (7-6) are slight 1.5-point home favorites with 53% implied probability on the moneyline and the total sitting at 148.5. Expect a tight, physical battle that will come down to the closing minutes.
+In terms of momentum, both teams are playing solid basketball, though their recent results contrast. North Dakota is looking to bounce back from an 82-72 road loss to Cal State Northridge. Green Bay, meanwhile, enters with confidence after knocking off Bradley 70-60 on the road, though the Phoenix are just 3-4 away from home.
+Looking at both teams’ combined scoring averages this season, the projected total for this game feels overly conservative. The best pick here is taking the over on the total, as the other markets are simply too tight to trade right now. A 1.5-point spread leaves little room to trade without essentially taking the moneyline, and with the odds this close, it is simply too risky.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-combos-thursday-december-17)[](https://twitter.com/intent/tweet?text=3%20College%20Basketball%20Picks%20to%20Trade%20Tonight%3A%20Oklahoma%2C%20Oregon%20State%2C%20Green%20Bay%20%26%20More&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-combos-thursday-december-17)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-combos-thursday-december-17)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Ian Undery • Prediction Markets Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Oklahoma vs. Jackson State: A Lopsided Matchup
+Right Arrow
+Cleveland State vs. Oregon State: Unbeaten Oregon State Tests Its Offensive Machinery
+Right Arrow
+Green Bay vs. North Dakota: Thursday’s Unpredictable Game
+### Top Stories
+[![College Basketball Best Bets: 3 NCAAB Picks for Thursday, December 17](https://images.actionnetwork.com/blog/2026/12/Porter-Moser.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-thursday-december-17)
+NCAAB
+[College Basketball Best Bets: 3 NCAAB Picks for Thursday, December 17](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-thursday-december-17)
+Action Network Staff
+TODAY / 12:30 AM EST
+[![Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+NCAAB
+[Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+Colby Marchio
+26 mins ago
+[![Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+NCAAB
+[Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+Sean Paul
+16 mins ago
 [![College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
 NCAAB
 [College Basketball Betting Power Ratings for Week 7](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
@@ -442,15 +527,10 @@ Dec 7, 2026 EST
 NCAAB
 [College Basketball Odds: 7 Sharp Picks and Betting Data for Thursday’s Slate (Dec. 17)](https://www.actionnetwork.com/ncaab/college-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17)
 Carlos Avilan
-1 hour ago
-[![Alabama vs USF Predictions, Picks, Odds — 12/16](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
-NCAAB
-[Alabama vs USF Predictions, Picks, Odds — 12/16](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
-Sean Paul
-Dec 16, 2026 EST
+6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0c307632-819c-4b38-bf28-3cbd20cc905c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8839fc22-ce60-4c77-b753-9a7aa44710ff&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0c307632-819c-4b38-bf28-3cbd20cc905c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8839fc22-ce60-4c77-b753-9a7aa44710ff&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8eae0f35-d147-44d6-98c9-f6ef02c120d9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8839fc22-ce60-4c77-b753-9a7aa44710ff&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=7591&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8eae0f35-d147-44d6-98c9-f6ef02c120d9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8839fc22-ce60-4c77-b753-9a7aa44710ff&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17&tw_engaged_ms=7591&tw_iframe_status=0&tw_pid_src=2&tw_session_count=220&tw_session_id=1797523373274-96682602&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a07f3912-54e1-430e-9a94-6b1faffa24da&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3ab3de33-ca25-4f62-bff9-b17d145580d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-combos-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a07f3912-54e1-430e-9a94-6b1faffa24da&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3ab3de33-ca25-4f62-bff9-b17d145580d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-combos-thursday-december-17&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8a682818-9863-426d-a933-42a7da15f303&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3ab3de33-ca25-4f62-bff9-b17d145580d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-combos-thursday-december-17&tw_engaged_ms=7582&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8a682818-9863-426d-a933-42a7da15f303&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3ab3de33-ca25-4f62-bff9-b17d145580d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-combos-thursday-december-17&tw_engaged_ms=7582&tw_iframe_status=0&tw_pid_src=2&tw_session_count=222&tw_session_id=1797544865350-769796249&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -914,6 +994,7 @@ Card Rips
 
 *       *   [Card Rips Apps & Sites](https://www.actionnetwork.com/cards)
         [ClutchPacks Coupon Code](https://www.actionnetwork.com/cards/clutchpacks)
+        [Pack Buys Promo Code](https://www.actionnetwork.com/cards/pack-buys)
         [WOW Rips Promo Code](https://www.actionnetwork.com/cards/wow-rips)
         [Riply Promo Code](https://www.actionnetwork.com/cards/riply)
         [Slabz Promo Code](https://www.actionnetwork.com/cards/slabz)
@@ -922,7 +1003,6 @@ Card Rips
         [HeroRips Promo Code](https://www.actionnetwork.com/cards/herorips)
         [Cardinal Referral Code](https://www.actionnetwork.com/cards/cardinal)
         [Card Crush Promo Code](https://www.actionnetwork.com/cards/card-crush)
-        [Pack Buys Promo Code](https://www.actionnetwork.com/cards/pack-buys)
         [Crown Rips Promo Code](https://www.actionnetwork.com/cards/crown-rips)
         [Packed Promo Code](https://www.actionnetwork.com/cards/packed)
         [Stadium Vault Promo Code](https://www.actionnetwork.com/cards/stadium-vault)
@@ -1039,27 +1119,27 @@ NCAAB
 
 Action Network Staff
 
-10 hours ago
+TODAY / 12:30 AM EST
 
-[![Image 6: Illinois State vs Murray State Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://images.actionnetwork.com/blog/2026/12/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+[![Image 6: Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
 
 NCAAB
 
-[Illinois State vs Murray State Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
+[Illinois State vs Murray State Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/illinois-state-redbirds-vs-murray-state-racers-prediction-pick-odds-college-basketball-thursday-december-17)
 
 Colby Marchio
 
-5 hours ago
+26 mins ago
 
-[![Image 7: Grambling vs Duke Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://images.actionnetwork.com/blog/2026/12/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+[![Image 7: Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://images.actionnetwork.com/blog/2026/12/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17.jpg)](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
 
 NCAAB
 
-[Grambling vs Duke Prediction, Pick, College Basketball Odds for Thursday, Dec. 17](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
+[Grambling vs Duke Predictions, Start Time, Odds: NCAAB Picks for Thursday](https://www.actionnetwork.com/ncaab/grambling-state-tigers-vs-duke-blue-devils-prediction-pick-odds-college-basketball-thursday-december-17)
 
 Sean Paul
 
-3 hours ago
+16 mins ago
 
 [![Image 8: College Basketball Betting Power Ratings for Week 7](https://images.actionnetwork.com/blog/2026/11/illinois1125.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-betting-power-ratings)
 
@@ -1081,15 +1161,15 @@ Tanner McGrath
 
 Dec 7, 2026 EST
 
-[![Image 10: Alabama vs USF Predictions, Picks, Odds — 12/16](https://images.actionnetwork.com/blog/2026/12/Alabama-USF-NCAAB-12_16.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+[![Image 10: 3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-17T123903.705.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17)
 
 NCAAB
 
-[Alabama vs USF Predictions, Picks, Odds — 12/16](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-usf-bulls-prediction-pick-odds-college-basketball-wednesday-december-16)
+[3 College Basketball Picks to Trade Tonight: Oklahoma, Oregon State, Green Bay & More](https://www.actionnetwork.com/ncaab/college-basketball-picks-combos-thursday-december-17)
 
-Sean Paul
+Ian Undery
 
-Dec 16, 2026 EST
+5 hours ago
 
 ### Free Guide: 10 Tips to Hit Bigger Same Game Parlays More Often
 
@@ -1286,5 +1366,5 @@ Reject All Confirm My Choices
 
 [![Image 16: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/solutions/consent-and-preferences/)
 
-![Image 17](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![Image 18](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=baf3ea80-9f0f-406d-a137-c2fa6cc80c23&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=102f2c4d-cea1-4214-93f4-2ca3598b326e&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17&tw_engaged_ms=9&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797524221551-611505215&tw_session_start=1&twpid=tw.1797524221551.12459506434458777&txn_id=o403j&type=javascript&version=2.4.14)![Image 19](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=baf3ea80-9f0f-406d-a137-c2fa6cc80c23&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=102f2c4d-cea1-4214-93f4-2ca3598b326e&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17&tw_engaged_ms=9&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797524221551-611505215&tw_session_start=1&twpid=tw.1797524221551.12459506434458777&txn_id=o403j&type=javascript&version=2.4.14)
+![Image 17](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=afb5456f-67dc-4837-8ba9-09af3106008d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d3c10184-ac86-44ef-bc47-33d91ed777fd&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17&tw_engaged_ms=7&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797544934756-647291262&tw_session_start=1&twpid=tw.1797544934755.468000815547805551&txn_id=o403j&type=javascript&version=2.4.14)![Image 18](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=afb5456f-67dc-4837-8ba9-09af3106008d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d3c10184-ac86-44ef-bc47-33d91ed777fd&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-7-sharp-picks-and-betting-data-for-thursdays-slate-dec-17&tw_engaged_ms=7&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797544934756-647291262&tw_session_start=1&twpid=tw.1797544934755.468000815547805551&txn_id=o403j&type=javascript&version=2.4.14)![Image 19](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)
 

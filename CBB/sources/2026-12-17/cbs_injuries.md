@@ -1,4 +1,4 @@
-<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-17 11:17 ET -->
+<!-- source: https://www.cbssports.com/college-basketball/injuries/ | fetched: 2026-12-17 17:02 ET -->
 
 Title: COLLEGEBASKETBALL Injury Report and Status 2026-27
 
@@ -618,10 +618,6 @@ Shows & Podcasts
 
 [See All](https://www.cbssports.com/podcasts/)
 
-    *   [![Image 199: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
-    *   [![Image 200: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
-    *   [![Image 201: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
-
 *   [Betting](https://www.cbssports.com/betting/)
 
  
@@ -661,28 +657,28 @@ Shows & Podcasts
 
 [See All](https://www.cbssports.com/podcasts/)
 
-    *   [![Image 202: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
-    *   [![Image 203: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
-    *   [![Image 204: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
+    *   [![Image 199: Fantasy Baseball Today Podcast](https://sportshub.cbsistatic.com/i/2020/09/22/3bd5b9e1-a45d-41ca-ba79-16c04ba68cfa/new-fft-baseball-logo.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-baseball-today/)
+    *   [![Image 200: Fantasy Football Today Podcast](https://sportshub.cbsistatic.com/i/2024/02/05/c0130208-51e2-4f98-aae4-5014f04ccb33/fft-pod-logo-2021.png?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/fantasy-football-today-podcast/)
+    *   [![Image 201: The Early Edge](https://sportshub.cbsistatic.com/i/2020/12/03/d6a0aec4-d5ba-471c-a744-2a0f3ff295ba/uploads-2f1606961258019-8pucfqoezxl-e3c4d5a58f6cdf262f4112cefdf40963-2f201120-early-edge-logo-square.jpg?crop=1:1&width=96&format=webp)](https://www.cbssports.com/podcasts/the-early-edge-a-daily-sportsline-betting-podcast/)
 
-[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=913273)
+[Settings](https://www.cbssports.com/settings/)[Log Out](https://www.cbssports.com/user/logout/?redirectUrl=%5BREDIRECT%5D?tid=340924)
 
-[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=913273&login=confirmed)
+[Log In](https://www.cbssports.com/user/login/?redirectUrl=%5BREDIRECT%5D)[Sign Up](https://www.cbssports.com/registration/?end=%5BREDIRECT%5D?tid=340924&login=confirmed)
 
 Fantasy & Games
 
 [See All](https://www.cbssports.com/fantasy/games/my-teams/)
 
-*   [![Image 205: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) # #](https://www.cbssports.com/college-basketball/injuries/#)
+*   [![Image 202: #](https://www.cbssports.com/_next/static/media/1x1.fc90103f.png) # #](https://www.cbssports.com/college-basketball/injuries/#)
 
-[![Image 206: Play Fantasy Games](https://sportshub.cbsistatic.com/i/2024/08/29/3a2964f3-2965-450f-b569-526782d318a8/dynamic-1.png?crop=1:1&width=100&format=webp) Build a franchise, control your destiny, play like the pros Play Now](https://www.cbssports.com/fantasy/games/)
+[![Image 203: Play Fantasy Games](https://sportshub.cbsistatic.com/i/2024/08/29/3a2964f3-2965-450f-b569-526782d318a8/dynamic-1.png?crop=1:1&width=100&format=webp) Build a franchise, control your destiny, play like the pros Play Now](https://www.cbssports.com/fantasy/games/)
 
 Video Settings
 
 *      More live games and exclusives  [Log Out](https://www.cbssports.com/watch/paramount/logout)[Connect](https://www.cbssports.com/watch/paramount/login) 
 *      TV Provider More live games & exclusives  Log Out  Connect   
 
-[![Image 207: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg)](https://www.cbssports.com/college-basketball/)
+[![Image 204: college-basketball Subnav Logo](https://sports.cbsimg.net/fly/images/league-logos/55.svg)](https://www.cbssports.com/college-basketball/)
 
 *   [News](https://www.cbssports.com/college-basketball/)
 *   [Scores](https://www.cbssports.com/college-basketball/scoreboard/)
@@ -715,5 +711,5 @@ The content on this site is for entertainment purposes only and CBS Sports makes
 
 Images by Getty Images and Imagn
 
-Your Privacy Choices![Image 208](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)![Image 209](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=2&event_id=2e3c1ae3-797a-454d-946e-93967409c054&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=de43f5be-8576-496e-b6cd-f63ea9ac52f0&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=5&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797524156956-906760675&tw_session_start=1&twpid=tw.1797524156956.586758207977723524&txn_id=o0cq4&type=javascript&version=2.4.14)![Image 210](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%265%2624%261280%261280%260%26na%261&eci=2&event_id=2e3c1ae3-797a-454d-946e-93967409c054&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=de43f5be-8576-496e-b6cd-f63ea9ac52f0&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=5&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797524156956-906760675&tw_session_start=1&twpid=tw.1797524156956.586758207977723524&txn_id=o0cq4&type=javascript&version=2.4.14)
+Your Privacy Choices![Image 205](https://user-sync.fwmrm.net/ad/u?mode=auto-user-sync&_fw_gdpr=0&_fw_gdpr_consent=)![Image 206](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=17ff1e23-4c78-470b-8fb0-2674461e2bc0&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4c10b9a1-3926-4e49-b075-2114184db038&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=4&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797544860258-987502049&tw_session_start=1&twpid=tw.1797544860257.729584556683787390&txn_id=o0cq4&type=javascript&version=2.4.14)![Image 207](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=2&event_id=17ff1e23-4c78-470b-8fb0-2674461e2bc0&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4c10b9a1-3926-4e49-b075-2114184db038&tw_ch_fvl=Chromium%2F158.0.8127.88%2CNot.A%2FBrand%2F24.0.0.0%2CGoogle%20Chrome%2F158.0.8127.88&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fcollege-basketball%2Finjuries%2F&tw_engaged_ms=4&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=1&tw_sale_amount=0&tw_session_count=1&tw_session_id=1797544860258-987502049&tw_session_start=1&twpid=tw.1797544860257.729584556683787390&txn_id=o0cq4&type=javascript&version=2.4.14)![Image 208: iiq_pixel](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=270675768&iiqidtype=2&iiqpcid=59626bfb-b1bd-ff00-c03f-3b5bd50abc35&iiqpciddate=1797544862947&tsrnd=691_1797544862958&fbp=572711263&jsver=6.142&cz=0%3A1280%2C1%3A1280%2C2%3A1%2C3%3A1280%2C4%3A1280%2C5%3Aen-US&dw=1280&dh=1280&dpr=1&lan=en-US&testPercentage=-1&testGroup=U&uh=%7B%220%22%3A%22%5C%22Chromium%5C%22%3Bv%3D%5C%22158%5C%22%2C%20%5C%22Not.A%2FBrand%5C%22%3Bv%3D%5C%2224%5C%22%2C%20%5C%22Google%20Chrome%5C%22%3Bv%3D%5C%22158%5C%22%22%2C%221%22%3A%22%3F0%22%2C%222%22%3A%22%5C%22Linux%5C%22%22%2C%223%22%3A%22%5C%22x86%5C%22%22%2C%224%22%3A%22%5C%2264%5C%22%22%2C%227%22%3A%22%3F0%22%2C%228%22%3A%22%5C%22Chromium%5C%22%3Bv%3D%5C%22158.0.8127.88%5C%22%2C%20%5C%22Not.A%2FBrand%5C%22%3Bv%3D%5C%2224.0.0.0%5C%22%2C%20%5C%22Google%20Chrome%5C%22%3Bv%3D%5C%22158.0.8127.88%5C%22%22%7D&vrref=https%3A%2F%2Fwww.cbssports.com&gdpr_consent=undefined&us_privacy=1YNN&gpp=DBABLA~CVQqAAAAAABY.QA&gpc=undefined&gdpr=0)
 

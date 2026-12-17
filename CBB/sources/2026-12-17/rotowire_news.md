@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-17 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-17 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,24 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Tyran Stokes](https://www.rotowire.com/cbasketball/player/tyran-stokes-28068)
+Managing bone bruise
+**G** Kansas
+Lower Body
+December 17, 2026
+Stokes is continuing to have his bone bruise managed with rest on and off, [Matt Tait of R1S1Sports.com](https://x.com/mctait/status/2133608393105453402) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Melvin Council](https://www.rotowire.com/cbasketball/player/melvin-council-22939)
+Out of walking boot
+**G** Kansas
+Foot
+December 17, 2026
+Council is out of the boot and jogging, though he has not yet been cleared for basketball activities, according to [Michael Swain](https://x.com/MSwain247/status/2133609752378970598) of [247Sports.com](https://247Sports.com).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Louisville](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisville.png?v=16)
 [Adrian Wooley](https://www.rotowire.com/cbasketball/player/adrian-wooley-25146)
 Explodes for 27 points in win
@@ -189,22 +207,6 @@ Perfect from long range
 **G** West Virginia
 December 16, 2026
 Somerville ended with 16 points (3-3 FG, 3-3 3Pt, 7-9 FT), three rebounds, three assists and two steals across 28 minutes during Wednesday's 82-65 win over Northern Arizona.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![West Virginia](https://assets.rotowire.com/images/teamlogo/cbasketball/West-Virginia.png?v=16)
-[Miles Sadler](https://www.rotowire.com/cbasketball/player/miles-sadler-28200)
-Dishes out 10 in first double double
-**G** West Virginia
-December 16, 2026
-Sadler provided 21 points (7-16 FG, 3-7 3Pt, 4-4 FT), three rebounds, 10 assists and two steals over 35 minutes during Wednesday's 82-65 victory over Northern Arizona.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Central Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Central-Florida.png?v=16)
-[Carmelo Pacheco](https://www.rotowire.com/cbasketball/player/carmelo-pacheco-24872)
-Drains five from long range
-**G** Central Florida
-December 16, 2026
-Pacheco ended Wednesday's 85-76 loss to FIU with 15 points (5-8 FG, 5-8 3Pt) and four rebounds over 23 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
