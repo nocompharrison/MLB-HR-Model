@@ -1,44 +1,54 @@
-# CBB transcripts | 2026-12-16 | updated 2026-12-16 17:05 ET
+# CBB transcripts | 2026-12-17 | updated 2026-12-17 11:23 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 20 files in CBB/transcripts/2026-12-16:
-CBB/transcripts/2026-12-16/1aiR2dWaQ9k_FieldOf68_Louisville_is_COOKED_if_Seth_Trimble_can_t_play_Are_the_Cardinals_a_B.txt
-CBB/transcripts/2026-12-16/6kxDhuhxhNU_TCE_College_Basketball_Picks_For_December_16th_NCAA_Basketball_Banter_Best.txt
-CBB/transcripts/2026-12-16/8v3ylGJg88g_PickDawgz_College_Basketball_Picks_Predictions_Today_12_16_26_Ron_s_Bank_Shot_Br.txt
-CBB/transcripts/2026-12-16/9_QyyBd0_fs_WagerTalk_FOUR_College_Basketball_Bets_YOU_NEED_To_Know_TODAY_Wednesday_CBB_Pick.txt
-CBB/transcripts/2026-12-16/IKrnzP--7LY_WagerTalk_College_Basketball_Picks_WEDNESDAY_Alabama_vs_South_Florida_Memphis_vs.txt
-CBB/transcripts/2026-12-16/KPzsiE7vBCE_WagerTalk_BEST_NCAAB_Picks_TODAY_Alabama_vs_South_Florida_Memphis_vs_Texas_Sean.txt
-CBB/transcripts/2026-12-16/KVtCfhDcy30_TCE_College_Basketball_Best_Bets_For_December_16th_Spread_Moneyline_Bettin.txt
-CBB/transcripts/2026-12-16/Qiq8w52Z_7k_PickDawgz_College_Basketball_Picks_for_Today_12_16_26_Wednesday_Best_College_Bas.txt
-CBB/transcripts/2026-12-16/RD60b_l5PAc_TCE_College_Basketball_PICKS_ONLY_Wednesday_December_16th_TCE_Trims.txt
-CBB/transcripts/2026-12-16/XOn2OIJBZak_FieldOf68_LSU_is_a_DIFFERENT_team_if_Skyy_Clark_can_t_play_NCAA_gets_a_BIG_cour.txt
-CBB/transcripts/2026-12-16/eaOQ8XE_EC8_LockedOnCBB_NCAA_wins_HUGE_appeal_Seth_Trimble_Mark_Mitchell_ruled_INELIGIBLE_coll.txt
-CBB/transcripts/2026-12-16/evj1OmrUGsI_PickDawgz_TOLEDO_VS_OAKLAND_12_16_26_NCAAB_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PRED.txt
-CBB/transcripts/2026-12-16/hRsKuGZNN3g_CBSCollegeBB_Eligibility_CHAOS_continues_LSU_Louisville_rosters_take_a_hit_PCSA_lat.txt
-CBB/transcripts/2026-12-16/hUMBaN9qO_k_FieldOf68_Why_Mizzou_is_BETTER_without_Mark_Mitchell_Eligibility_chaos_affectin.txt
-CBB/transcripts/2026-12-16/iJdtIJtVEY4_CBSCollegeBB_EVERYTHING_you_need_to_know_about_college_basketball_s_latest_eligibil.txt
-CBB/transcripts/2026-12-16/ijsa7LLUOhY_PickDawgz_NCAAB_Alternate_Line_Prediction_12_16_26_The_Extendo_Clip.txt
-CBB/transcripts/2026-12-16/m-HEA6hRc5M_CBSCollegeBB_STILL_ALIVE_How_the_PCSA_got_through_the_House_and_what_it_would_chang.txt
-CBB/transcripts/2026-12-16/ngiaVbCRd2M_FieldOf68_North_Carolina_is_TURNING_A_CORNER_Tar_Heels_beat_the_rival_Wolfpack.txt
-CBB/transcripts/2026-12-16/sdfuAJeaa0k_CBSCollegeBB_The_time_LSU_played_a_former_Boston_Celtic_and_IMPROVED_its_resume.txt
-CBB/transcripts/2026-12-16/t9FRlkogm38_FieldOf68_Pat_Ngongba_and_Najai_Hines_BOTH_get_hurt_LATEST_updates_on_BOTH_injur.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-15
+# 17 files in CBB/transcripts/2026-12-17:
+CBB/transcripts/2026-12-17/-4LQ1wWMvKw_PickDawgz_College_Basketball_Picks_Predictions_Today_12_17_26_Ron_s_Bank_Shot_Br.txt
+CBB/transcripts/2026-12-17/APDf9ANdAxk_LockedOnCBB_FIGHTING_BACK_Mark_Mitchell_Seth_Trimble_More_Battle_NCAA_for_Eligibil.txt
+CBB/transcripts/2026-12-17/FYnlkeJhu70_TCE_College_Basketball_Picks_For_December_17th_NCAA_Basketball_Banter_Best.txt
+CBB/transcripts/2026-12-17/OLum-mPjlqw_WagerTalk_College_Basketball_Picks_Today_Thursday_BEST_BETS_Full_Court_Press_12.txt
+CBB/transcripts/2026-12-17/SXvDPm9B9UI_FieldOf68_Alabama_is_starting_to_figure_it_out_What_Nate_Oats_CHANGED_that_s_wo.txt
+CBB/transcripts/2026-12-17/ScIl-CWjUDw_TCE_College_Basketball_PICKS_ONLY_Thursday_December_17th_TCE_Trims.txt
+CBB/transcripts/2026-12-17/UNnCS9VkUu4_PickDawgz_NCAAB_Picks_and_Predictions_12_17_26_Kyle_s_College_Hoops_Report.txt
+CBB/transcripts/2026-12-17/YKddy_vxKvQ_FieldOf68_PREVIEW_Can_Mizzou_UPSET_Indiana_What_is_going_on_with_the_Tigers_AFTE.txt
+CBB/transcripts/2026-12-17/YxVNaGJQBc8_PickDawgz_College_Basketball_Picks_for_Today_12_17_26_Thursday_Best_College_Bask.txt
+CBB/transcripts/2026-12-17/a4odL1MKyss_FieldOf68_SOUTHLAND_MEN_S_BASKETBALL_MARCH_STARTS_HERE_FIELD_OF_68.txt
+CBB/transcripts/2026-12-17/bXs301QojPs_FieldOf68_Texas_JUST_KEEPS_WINNING_Longhorns_beat_Memphis_to_move_to_12_0_AFTER.txt
+CBB/transcripts/2026-12-17/m4Wuse2_xvo_WagerTalk_College_Basketball_Picks_TODAY_Grambling_vs_Duke_Coppin_State_vs_Liber.txt
+CBB/transcripts/2026-12-17/rZK2gP-Trqc_WagerTalk_THURSDAY_CBB_Picks_TODAY_Illinois_State_vs_Murray_State_North_Carolina.txt
+CBB/transcripts/2026-12-17/sERIS1aXhKs_FieldOf68_PREVIEW_Here_s_how_High_Point_can_SHOCK_LSU_without_Skyy_Clark_AFTER_D.txt
+CBB/transcripts/2026-12-17/smV04z1L4P4_FieldOf68_What_has_happened_to_Memphis_This_thing_is_BACK_off_the_rails_AFTER_DA.txt
+CBB/transcripts/2026-12-17/tvBoeQFFIRI_TCE_College_Basketball_Best_Bets_For_December_17th_Spread_Moneyline_Bettin.txt
+CBB/transcripts/2026-12-17/uXcZ3i0f9QE_FieldOf68_Here_s_who_s_REALLY_to_blame_for_all_the_NCAA_eligibility_chaos_AFTER.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-16
 
 # this run:
-NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-16/sdfuAJeaa0k_CBSCollegeBB_The_time_LSU_played_a_former_Boston_Celtic_and_IMPROVED_its_resume.txt  (1,827 words)
-NEW     CBB/transcripts/2026-12-16/m-HEA6hRc5M_CBSCollegeBB_STILL_ALIVE_How_the_PCSA_got_through_the_House_and_what_it_would_chang.txt  (2,337 words)
-NEW     CBB/transcripts/2026-12-16/iJdtIJtVEY4_CBSCollegeBB_EVERYTHING_you_need_to_know_about_college_basketball_s_latest_eligibil.txt  (3,419 words)
-UPCOMING FieldOf68 B7iqPD2XnGw REACTION TO ALL OF WEDNESDAY'S ACTION! Memphis-Texas, Alabam  (not aired yet - scheduled for 12/16/26 11:00PM)
+NEW     CBB/transcripts/2026-12-17/APDf9ANdAxk_LockedOnCBB_FIGHTING_BACK_Mark_Mitchell_Seth_Trimble_More_Battle_NCAA_for_Eligibil.txt  (4,759 words)
+NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
+NOCAPS  FieldOf68 iGNrMs-cE9w EXCLUSIVE: Missouri Valley commissioner Jeff Jackson on addi  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-17/sERIS1aXhKs_FieldOf68_PREVIEW_Here_s_how_High_Point_can_SHOCK_LSU_without_Skyy_Clark_AFTER_D.txt  (1,254 words)
+NEW     CBB/transcripts/2026-12-17/YKddy_vxKvQ_FieldOf68_PREVIEW_Can_Mizzou_UPSET_Indiana_What_is_going_on_with_the_Tigers_AFTE.txt  (1,986 words)
+NEW     CBB/transcripts/2026-12-17/a4odL1MKyss_FieldOf68_SOUTHLAND_MEN_S_BASKETBALL_MARCH_STARTS_HERE_FIELD_OF_68.txt  (41,473 words)
+NEW     CBB/transcripts/2026-12-16/B7iqPD2XnGw_FieldOf68_REACTION_TO_ALL_OF_WEDNESDAY_S_ACTION_Memphis_Texas_Alabama_South_Flor.txt  (18,355 words)
+NEW     CBB/transcripts/2026-12-17/smV04z1L4P4_FieldOf68_What_has_happened_to_Memphis_This_thing_is_BACK_off_the_rails_AFTER_DA.txt  (1,153 words)
+NEW     CBB/transcripts/2026-12-17/bXs301QojPs_FieldOf68_Texas_JUST_KEEPS_WINNING_Longhorns_beat_Memphis_to_move_to_12_0_AFTER.txt  (1,225 words)
+NEW     CBB/transcripts/2026-12-17/SXvDPm9B9UI_FieldOf68_Alabama_is_starting_to_figure_it_out_What_Nate_Oats_CHANGED_that_s_wo.txt  (1,804 words)
+NEW     CBB/transcripts/2026-12-17/uXcZ3i0f9QE_FieldOf68_Here_s_who_s_REALLY_to_blame_for_all_the_NCAA_eligibility_chaos_AFTER.txt  (3,528 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel TCE: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-17/tvBoeQFFIRI_TCE_College_Basketball_Best_Bets_For_December_17th_Spread_Moneyline_Bettin.txt  (822 words)
+NEW     CBB/transcripts/2026-12-17/ScIl-CWjUDw_TCE_College_Basketball_PICKS_ONLY_Thursday_December_17th_TCE_Trims.txt  (4,077 words)
+NEW     CBB/transcripts/2026-12-17/FYnlkeJhu70_TCE_College_Basketball_Picks_For_December_17th_NCAA_Basketball_Banter_Best.txt  (10,806 words)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-15/kzamLiethlk_SGPN_Oakland_vs_Toledo_Prediction_Picks_Best_Bets_College_Basketball_12_15.txt  (721 words)
+NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NOCAPS  WagerTalk X9-y8Cj_8DM College Basketball Picks Today: Wednesday Best Bets & Odds |  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
-NEW     CBB/transcripts/2026-12-16/9_QyyBd0_fs_WagerTalk_FOUR_College_Basketball_Bets_YOU_NEED_To_Know_TODAY_Wednesday_CBB_Pick.txt  (1,989 words)
-NEW     CBB/transcripts/2026-12-16/IKrnzP--7LY_WagerTalk_College_Basketball_Picks_WEDNESDAY_Alabama_vs_South_Florida_Memphis_vs.txt  (1,325 words)
-NOCAPS  SportsLine j1GP5iu_G7s NBA Bets + College Basketball Picks + NHL | Early Edge  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+DEFER   WagerTalk AWI052bCUH0 College Basketball Picks Today: Wednesday Best Bets & Odds |  (per-channel cap of 6 reached - raise it in the channel list or it comes next run)
+DEFER   WagerTalk 1I166YjD9xI Can Memphis SHOCK Texas? Memphis vs Texas Picks Today | Wedn  (per-channel cap of 6 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2026-12-17/m4Wuse2_xvo_WagerTalk_College_Basketball_Picks_TODAY_Grambling_vs_Duke_Coppin_State_vs_Liber.txt  (1,273 words)
+NEW     CBB/transcripts/2026-12-17/rZK2gP-Trqc_WagerTalk_THURSDAY_CBB_Picks_TODAY_Illinois_State_vs_Murray_State_North_Carolina.txt  (1,897 words)
+NOCAPS  WagerTalk XQhavpMpk54 College Basketball Picks Today: Thursday BEST BETS | Full Co  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-16/hO-hkHXEzo0_WagerTalk_College_Basketball_Picks_TODAY_Alcorn_State_vs_Miami_Long_Island_vs_Lo.txt  (1,622 words)
+NEW     CBB/transcripts/2026-12-16/X9-y8Cj_8DM_WagerTalk_College_Basketball_Picks_Today_Wednesday_Best_Bets_Odds_Full_Court_Pre.txt  (11,548 words)
+NEW     CBB/transcripts/2026-12-17/UNnCS9VkUu4_PickDawgz_NCAAB_Picks_and_Predictions_12_17_26_Kyle_s_College_Hoops_Report.txt  (932 words)
+NEW     CBB/transcripts/2026-12-17/YxVNaGJQBc8_PickDawgz_College_Basketball_Picks_for_Today_12_17_26_Thursday_Best_College_Bask.txt  (2,288 words)
+NEW     CBB/transcripts/2026-12-17/-4LQ1wWMvKw_PickDawgz_College_Basketball_Picks_Predictions_Today_12_17_26_Ron_s_Bank_Shot_Br.txt  (1,690 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -46,4 +56,7 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
+NEW     CBB/transcripts/2026-12-17/OLum-mPjlqw_WagerTalk_College_Basketball_Picks_Today_Thursday_BEST_BETS_Full_Court_Press_12.txt  (10,579 words, via Groq)
+NEW     CBB/transcripts/2026-12-16/j1GP5iu_G7s_SportsLine_NBA_Bets_College_Basketball_Picks_NHL_Early_Edge.txt  (6,267 words, via Groq)
+NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
+NOTE    deferred videos are picked up automatically on the next scheduled run
