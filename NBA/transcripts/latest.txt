@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-17 | updated 2026-12-17 18:36 ET
+# NBA transcripts | 2026-12-17 | updated 2026-12-17 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 18 files in NBA/transcripts/2026-12-17:
 NBA/transcripts/2026-12-17/0j9kbLhVXPI_FantasyAces_Best_NBA_Picks_Bets_for_Thursday_12_17.txt
@@ -31,13 +31,13 @@ UPCOMING RotoGrinders wzr-S4jWuQE NBA DFS Picks & Strategy for #DraftKings & #Fa
 UPCOMING RotoGrinders 3TPUkWY8rnY NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/18/2  (not aired yet - scheduled for 12/18/26 5:40PM)
 NOCAPS  RotoGrinders EjjA0LaWMJg NBA DFS Picks & Strategy for DraftKings & FanDuel! (12/17/26  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  DFSArmy AlbT6Cd175Y NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  DFSArmy AlbT6Cd175Y NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
 NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod EW5rxmboKmA NBA Friday Picks - 12/18/26 | NBA Bets, Player Props and Pre  (not aired yet - scheduled for 12/17/26 9:05PM)
+UPCOMING NBAGamblingPod EW5rxmboKmA NBA Friday Picks - 12/18/26 | NBA Bets, Player Props and Pre  (not aired yet - scheduled for 12/17/26 7:00PM)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
@@ -46,7 +46,7 @@ UPCOMING SportsLine le_cx0gTLMM College Football Playoff Bets + NFL Picks + NBA 
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-17/6hfqixNYMA4_FantasyAlarm_NBA_DFS_Picks_Today_12_17_DraftKings_Lineup_Strategy_Top_Values.txt  (8,876 words, via Groq)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
