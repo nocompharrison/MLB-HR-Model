@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-17 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-17 18:49 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 17 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (6) All NBA news Atlanta Hawks (ATL @ DEN) Dallas Mavericks (DAL @ PHI) Denver Nuggets (ATL @ DEN) Indiana Pacers (POR @ IND) Philadelphia 76ers (DAL @ PHI) Portland Trail Blazers (POR @ IND)
+Indiana PacersPOR @ IND - 7:00 PM ET
+**[Braden Smith](https://www.rotowire.com/basketball/player/braden-smith-6997)** _G_ 6:41 PM ET
+#### Starting sans Haliburton
+Smith is in the starting lineup for Thursday's game against Portland.
+Analysis
+Smith is filling in for the injured Tyrese Haliburton (leg), who's status remains in a holding pattern while awaiting MRI results for his latest injury. Smith has been a hit-or-miss fantasy option when given the opportunity to start, having been held scoreless on two occasions in the first unit while also submitting a double-double in his first career start back during the Nov. 2 loss to the Hawks.
+Dallas MavericksDAL @ PHI - 7:00 PM ET
+**[Zaccharie Risacher](https://www.rotowire.com/basketball/player/zaccharie-risacher-6249)** _F_ 6:40 PM ET
+#### Starting versus Philadelphia
+Risacher will start Thursday's game versus the 76ers.
+Analysis
+With Kyrie Irving (knee) ruled out, Risacher will return to the starting lineup. In nine starts during the 2026-27 campaign, the 21-year-old has averaged 8.4 points, 4.4 rebounds and 1.3 assists over 25.3 minutes per contest.
+Philadelphia 76ersDAL @ PHI - 7:00 PM ET
+**[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)** _G_ 6:35 PM ET
+#### Retreating to bench vs. Mavericks
+Caldwell-Pope will come off the bench during Thursday's game against Dallas.
+Analysis
+Caldwell-Pope will head back to a reserve role due to the return of Jaylen Brown (hamstring) from an eight-game absence.
+Philadelphia 76ersDAL @ PHI - 7:00 PM ET
+**[Dean Wade](https://www.rotowire.com/basketball/player/dean-wade-4893)** _F_ 6:31 PM ET
+#### Available vs. Mavericks
+Wade (hamstring) is available for Thursday's game against the Mavericks, Austin Krell of Vertical 76 reports.
+Analysis
+Wade will return from an eight-game absence due to a hamstring injury, and he'll be joined by Jaylen Brown, who also missed Philadelphia's last eight outings because of a hamstring injury. Wade could be under a minute restriction, but he'll provide much-needed depth in the frontcourt for a Sixers team that's lost four in a row.
 Philadelphia 76ersDAL @ PHI - 7:00 PM ET
 **[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)** _F_ _Top_ 6:28 PM ET
 #### Cleared to return Thursday
 Brown (hamstring) is cleared to play in Thursday's game versus Dallas, Austin Krell of Vertical 76 reports.
 Analysis
 Brown has missed the last eight contests because of a hamstring issue. He could see limited action in his first game back from the extended layoff. However, Brown's availability should still result in fewer minutes for Kentavious Caldwell-Pope and Dominick Barlow.
-Indiana PacersPOR @ IND - 7:00 PM ET
-**[T.J. McConnell](https://www.rotowire.com/basketball/player/tj-mcconnell-3760)** _G_ 5:49 PM ET
-#### Will play Thursday
-McConnell (left hamstring injury management) will play Thursday against the Trail Blazers, per Tony East of Forbes.com.
-Analysis
-McConnell is cleared to play after entering the day as questionable. The veteran guard should help stabilize the second unit amid Tyrese Haliburton's (leg) absence.
-Dallas MavericksDAL @ PHI - 7:00 PM ET
-**[Tobi Lawal](https://www.rotowire.com/basketball/player/tobi-lawal-6981)** _F_ OUT5:37 PM ET
-#### Won't play Thursday
-Lawal (ankle) has been ruled out for Thursday's game against the 76ers.
-Analysis
-Lawal remains sidelined due to a left ankle sprain, though he's not expected to see much playing time even when he becomes available. His next chance to suit up will come Saturday against the Bulls.
-Dallas MavericksDAL @ PHI - 7:00 PM ET
-**[Sergio de Larrea](https://www.rotowire.com/basketball/player/sergio-de-larrea-6593)** _G_ OUT5:33 PM ET
-#### Downgraded to out Thursday
-De Larrea (knee) has been ruled out for Thursday's game against the 76ers.
-Analysis
-De Larrea was listed as doubtful earlier Thursday, so it's not a surprise that he'll be sidelined again due to a right knee sprain. The rookie first-round pick hasn't played since Oct. 26, and his next chance to suit up will come against the Bulls on Saturday.
-Portland Trail BlazersPOR @ IND - 7:00 PM ET
-**[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)** _G_ OUT5:30 PM ET
-#### Officially out Thursday
-Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.
-Analysis
-Holiday will miss a fifth consecutive contest because of a shoulder injury. With Damian Lillard (calf) also sidelined, Jayson Kent may remain in the starting lineup. Sidy Cissoko and Scoot Henderson should continue to be candidates for additional minutes.
-Show 5 more (23 remaining)
+Show 5 more (27 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -62,7 +62,7 @@ Main Slate - 3 games - 7:00 PM Dec 18 - Main Slate - 12 games - 7:00 PM (lineups
 Implied total vs. the slate _Lowest_ _Highest_
 **POR @ IND**
 O/U 227.57:00 PM ET
-Trail BlazersExpectedAway
+Trail BlazersConfirmedAway
 _Implied_**114.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -71,19 +71,19 @@ _Implied_**114.5** _Spread_**-1.5**
 | PG  | Ja Morant  | $6,800  | 35.5  |  
 | SF  | Toumani Camara  | $5,300  | 27.4  |  
 | SG  | Jayson Kent  | $3,900  | 12.3  |  
-PacersExpectedHome
+PacersConfirmedHome
 _Implied_**113.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Ivica Zubac  | $6,600  | 31.9  |  
 | PF  | Pascal Siakam  | $7,700  | 33.5  |  
-| PG  | Andrew Nembhard  | $6,300  | 27.3  |  
-| SF  | Kelly Oubre  | $5,100  | 26.9  |  
-| SG  | Aaron Nesmith  | $5,000  | 23.9  |  
+| PG  | Braden Smith  | $3,700  | 13.7  |  
+| SF  | Aaron Nesmith  | $5,000  | 23.9  |  
+| SG  | Andrew Nembhard  | $6,300  | 27.3  |  
 **DAL @ PHI**
-O/U 223.57:00 PM ET
-MavericksExpectedAway
-_Implied_**108.0** _Spread_**+7.5**  
+O/U 224.57:00 PM ET
+MavericksConfirmedAway
+_Implied_**108.0** _Spread_**+8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Daniel Gafford  | $5,900  | 28.2  |  
@@ -91,8 +91,8 @@ _Implied_**108.0** _Spread_**+7.5**
 | PG  | Cooper Flagg  | $10,400  | 56.9  |  
 | SF  | Zaccharie Risacher  | $4,000  | 21.3  |  
 | SG  | Caleb Martin  | $4,200  | 20.4  |  
-76ersExpectedHome
-_Implied_**115.5** _Spread_**-7.5**  
+76ersConfirmedHome
+_Implied_**116.5** _Spread_**-8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Joel Embiid  | $8,500  | 37.0  |  

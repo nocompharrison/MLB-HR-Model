@@ -1,5 +1,6 @@
-<!-- source: https://www.rotoballer.com/player-news/nuggets-trade-aaron-gordon-zeke-nnaji-future-draft-picks-to-the-clippers-in-exchange-for/2023574 | fetched: 2026-12-17 18:34 ET -->
+<!-- source: https://www.rotoballer.com/player-news/nuggets-trade-aaron-gordon-zeke-nnaji-future-draft-picks-to-the-clippers-in-exchange-for/2023574 | fetched: 2026-12-17 18:49 ET -->
 
+![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=6%2C7&gpp_string=DBABzw~1YNY~BVQqAAAAAgA&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=1YNY)
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
 [](https://www.rotoballer.com/player-news/nuggets-trade-aaron-gordon-zeke-nnaji-future-draft-picks-to-the-clippers-in-exchange-for/2023574)
@@ -525,7 +526,7 @@ Dec 17, 2026, 1:21 PM ET
 --_[Keith Hernandez](https://www.rotoballer.com/author/keithghernandezgmail-com)_
 ####  [Brad Stevens Signs Multi-Year Extension with the Celtics](https://www.rotoballer.com/player-news/brad-stevens-signs-contract-extension-with-celtics/2023705 "Permanent Link to Brad Stevens Signs Multi-Year Extension with the Celtics")
 Brian Dailisan
-7h
+8h
 Link copied!
 Share:[![](https://www.rotoballer.com/wp-content/uploads/2024/11/twitter-logo-X-black-icon.png)](https://twitter.com/intent/tweet?url=https://www.rotoballer.com/player-news/brad-stevens-signs-contract-extension-with-celtics/2023705&text=Brad+Stevens+Signs+Multi-Year+Extension+with+the+Celtics)[![](https://www.rotoballer.com/wp-content/uploads/2020/01/reddit-round-icon.png)](http://www.reddit.com/submit?url=https://www.rotoballer.com/player-news/brad-stevens-signs-contract-extension-with-celtics/2023705&title=Brad+Stevens+Signs+Multi-Year+Extension+with+the+Celtics)[![](https://www.rotoballer.com/wp-content/uploads/2020/01/facebook-round-icon.png)](https://www.facebook.com/sharer.php?u=https://www.rotoballer.com/player-news/brad-stevens-signs-contract-extension-with-celtics/2023705&title=Brad+Stevens+Signs+Multi-Year+Extension+with+the+Celtics)
 Link copied to clipboard!
@@ -535,7 +536,7 @@ The Boston Celtics signed president of basketball operations Brad Stevens to a m
 Source: [Noa Dalzell](https://x.com/NoaDalzell/status/2133571305102270838)
 ####  [Kris Dunn Traded to the Nuggets](https://www.rotoballer.com/player-news/kris-dunn-traded-to-the-nuggets/2023795 "Permanent Link to Kris Dunn Traded to the Nuggets")
 Brian Dailisan
-7h
+8h
 Link copied!
 Share:[![](https://www.rotoballer.com/wp-content/uploads/2024/11/twitter-logo-X-black-icon.png)](https://twitter.com/intent/tweet?url=https://www.rotoballer.com/player-news/kris-dunn-traded-to-the-nuggets/2023795&text=Kris+Dunn+Traded+to+the+Nuggets)[![](https://www.rotoballer.com/wp-content/uploads/2020/01/reddit-round-icon.png)](http://www.reddit.com/submit?url=https://www.rotoballer.com/player-news/kris-dunn-traded-to-the-nuggets/2023795&title=Kris+Dunn+Traded+to+the+Nuggets)[![](https://www.rotoballer.com/wp-content/uploads/2020/01/facebook-round-icon.png)](https://www.facebook.com/sharer.php?u=https://www.rotoballer.com/player-news/kris-dunn-traded-to-the-nuggets/2023795&title=Kris+Dunn+Traded+to+the+Nuggets)
 Link copied to clipboard!
@@ -545,7 +546,7 @@ The Denver Nuggets acquired guard [Kris Dunn](https://www.rotoballer.com/nba/pla
 Source: [Denver Nuggets](https://x.com/nuggets/status/2133437887928746002)
 ####  [Derrick Jones Jr. Heads to Denver](https://www.rotoballer.com/player-news/derrick-jones-jr-heads-to-denver/2023788 "Permanent Link to Derrick Jones Jr. Heads to Denver")
 Brian Dailisan
-7h
+8h
 Link copied!
 Share:[![](https://www.rotoballer.com/wp-content/uploads/2024/11/twitter-logo-X-black-icon.png)](https://twitter.com/intent/tweet?url=https://www.rotoballer.com/player-news/derrick-jones-jr-heads-to-denver/2023788&text=Derrick+Jones+Jr.+Heads+to+Denver)[![](https://www.rotoballer.com/wp-content/uploads/2020/01/reddit-round-icon.png)](http://www.reddit.com/submit?url=https://www.rotoballer.com/player-news/derrick-jones-jr-heads-to-denver/2023788&title=Derrick+Jones+Jr.+Heads+to+Denver)[![](https://www.rotoballer.com/wp-content/uploads/2020/01/facebook-round-icon.png)](https://www.facebook.com/sharer.php?u=https://www.rotoballer.com/player-news/derrick-jones-jr-heads-to-denver/2023788&title=Derrick+Jones+Jr.+Heads+to+Denver)
 Link copied to clipboard!
@@ -721,23 +722,25 @@ Link copied!
   * [NHL](https://www.rotoballer.com/player-news/nuggets-trade-aaron-gordon-zeke-nnaji-future-draft-picks-to-the-clippers-in-exchange-for/2023574)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Jaylen Brown1 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Dean Wade10 min ago   
+Available Against Dallas](https://www.rotoballer.com/player-news/dean-wade-available-against-dallas/2024380)
+[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Jaylen Brown16 min ago   
 Cleared to Face Mavericks](https://www.rotoballer.com/player-news/jaylen-brown-cleared-to-face-mavericks/2024377)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Kawhi Leonard7 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Kawhi Leonard22 min ago   
 Out at Least Two More Months](https://www.rotoballer.com/player-news/kawhi-leonard-left-knee-out-two-months/2024071)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Jrue Holiday15 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Jrue Holiday30 min ago   
 Remains Out Thursday](https://www.rotoballer.com/player-news/jrue-holiday-remains-out-thursday-2/2024374)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow19 min ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow34 min ago   
 Limited in Practice on Thursday](https://www.rotoballer.com/player-news/joe-burrow-samaje-perine-limited-in-practice-thursday/2024220)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving21 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Kyrie Irving36 min ago   
 Ruled Out Against 76ers](https://www.rotoballer.com/player-news/kyrie-irving-left-knee-out-vs-76ers-thursday/2023994)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jonathan Huberdeau32 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jonathan Huberdeau47 min ago   
 Ready to Play Thursday](https://www.rotoballer.com/player-news/jonathan-huberdeau-ready-to-play-thursday/2024363)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Boone Jenner42 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Boone Jenner57 min ago   
 Considered Week-to-Week](https://www.rotoballer.com/player-news/boone-jenner-considered-week-to-week/2024356)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) Dallas Goedert48 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) Dallas Goedert1 h ago   
 Ruled Out vs. Seahawks](https://www.rotoballer.com/player-news/dallas-goedert-ruled-out-vs-seahawks/2024194)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jordan Kyrou56 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jordan Kyrou1 h ago   
 Cleared to Return Thursday](https://www.rotoballer.com/player-news/jordan-kyrou-cleared-to-return-thursday/2024346)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mikhail Sergachev1 h ago   
 a Game-Time Decision Thursday](https://www.rotoballer.com/player-news/mikhail-sergachev-a-game-time-decision-thursday/2024337)
@@ -749,9 +752,9 @@ Won't Dress Thursday](https://www.rotoballer.com/player-news/andrei-vasilevskiy-
 Expected to Return Thursday Versus Flames](https://www.rotoballer.com/player-news/nikita-kucherov-expected-to-return-thursday-versus-flames/2024319)
 [![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Bucky Irving1 h ago   
 Officially Misses Another Practice on Thursday](https://www.rotoballer.com/player-news/bucky-irving-ankle-personal-officially-does-not-practice-thursday/2024239)
-[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Jahmyr Gibbs1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Jahmyr Gibbs2 h ago   
 Remains Limited, Feels 90-95 Percent](https://www.rotoballer.com/player-news/jahmyr-gibbs-ankle-remains-limited-thursday-isiah-pacheco-downgrades-to-limited/2024250)
-[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/37/Miami_Dolphins_logo.svg) Ollie Gordon II3 h ago   
 Returns to Practice Thursday, Plans to Play on Sunday](https://www.rotoballer.com/player-news/ollie-gordon-returned-to-practice-thursday-plans-to-play-sunday/2024118)
 [![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Tony Pollard3 h ago   
 Returns to Practice Thursday](https://www.rotoballer.com/player-news/tony-pollard-back-at-practice-thursday/2024107)
@@ -767,7 +770,7 @@ Doesn't Expect Limitations on Monday vs. Patriots](https://www.rotoballer.com/pl
 Expects to Heal Quickly](https://www.rotoballer.com/player-news/scottie-barnes-knee-says-injury-hurts-and-is-stiff-but-expects-to-heal-quickly/2024075)
 [![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Bucky Irving4 h ago   
 Latest from Bucky Irving: "See You Guys Tomorrow"](https://www.rotoballer.com/player-news/see-you-guys-tomorrow-lets-change-the-world-bucky-irving-on-latest-post/2024009)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston5 h ago   
 Absent from Practice Again on Thursday](https://www.rotoballer.com/player-news/denzel-boston-absent-from-practice-again-on-thursday/2024010)
 [![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Quinshon Judkins5 h ago   
 Still Not Practicing Thursday](https://www.rotoballer.com/player-news/quinshon-judkins-denzel-boston-out-for-2nd-straight-day-with-concussions-thursday/2023978)
@@ -777,11 +780,11 @@ Likely to Suit Up Against Chargers](https://www.rotoballer.com/player-news/deebo
 Expected to Play Thursday Night](https://www.rotoballer.com/player-news/mike-evans-deebo-samuel-questionable-but-expected-to-play-thursday-rapsheet/2023948)
 [![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Tucker Kraft6 h ago   
 Expected to be Ready for Training Camp](https://www.rotoballer.com/player-news/tucker-kraft-expected-to-be-a-full-go-ahead-of-training-camp/2023908)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Boston Celtics7 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8f/Boston_Celtics.svg) Boston Celtics8 h ago   
 Brad Stevens Signs Multi-Year Extension with the Celtics](https://www.rotoballer.com/player-news/brad-stevens-signs-contract-extension-with-celtics/2023705)
-[![](https://upload.wikimedia.org/wikipedia/en/7/76/Denver_Nuggets.svg) Kris Dunn7 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/76/Denver_Nuggets.svg) Kris Dunn8 h ago   
 Traded to the Nuggets](https://www.rotoballer.com/player-news/kris-dunn-traded-to-the-nuggets/2023795)
-[![](https://upload.wikimedia.org/wikipedia/en/7/76/Denver_Nuggets.svg) Derrick Jones Jr.7 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/76/Denver_Nuggets.svg) Derrick Jones Jr.8 h ago   
 Heads to Denver](https://www.rotoballer.com/player-news/derrick-jones-jr-heads-to-denver/2023788)
 [![](https://upload.wikimedia.org/wikipedia/en/7/76/Denver_Nuggets.svg) Rui Hachimura8 h ago   
 Acquired by the Nuggets](https://www.rotoballer.com/player-news/rui-hachimura-acquired-by-the-nuggets/2023777)
@@ -791,9 +794,9 @@ Heads to the Clippers](https://www.rotoballer.com/player-news/nuggets-trade-aaro
 Records First Career Hat Trick Wednesday Night](https://www.rotoballer.com/player-news/nicolas-roy-records-first-career-hat-trick-wednesday-night/2023741)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Macklin Celebrini8 h ago   
 Extends Point Streak to 11 Games](https://www.rotoballer.com/player-news/macklin-celebrini-extends-point-streak-to-11-games/2023737)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jeff Malott8 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jeff Malott9 h ago   
 Injured in Fight Wednesday](https://www.rotoballer.com/player-news/jeff-malott-injured-in-fight-wednesday/2023711)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington8 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington9 h ago   
 Expected to Play Vs. Texans](https://www.rotoballer.com/player-news/parker-washington-expected-to-play-this-weekend/2023667)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Tom Willander9 h ago   
 Day-to-Day with Lower-Body Injury](https://www.rotoballer.com/player-news/tom-willander-day-to-day-with-lower-body-injury/2023696)
@@ -841,8 +844,6 @@ Slated to Miss Wednesday's Matchup With Washington](https://www.rotoballer.com/p
 Sidelined at Least Seven Days](https://www.rotoballer.com/player-news/joan-beringer-knee-out-7-10-days/2022942)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Bones Hyland1 d ago   
 Added to Injury Report](https://www.rotoballer.com/player-news/bones-hyland-shin-questionable-vs-lakers-wednesday/2023131)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Terrence Shannon Jr.1 d ago   
-Out Again on Wednesday](https://www.rotoballer.com/player-news/terrence-shannon-jr-out-again-on-wednesday/2023208)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jackson Blake1 d ago   
 Racks Up Four Points in Tuesday's Win](https://www.rotoballer.com/player-news/jackson-blake-racks-up-four-points-in-tuesdays-win/2022697)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Michal Postava1 d ago   
@@ -974,4 +975,5 @@ Information from your device can be used to personalize your ad experience.
   
 [Do not sell or share my personal information.](https://www.rotoballer.com/)
 A Raptive Partner Site
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001792616917-O3VPLPPH-T5SZ&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001792616917-O3VPLPPH-T5SZ&gdpr=0)
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-17 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-17 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,27 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Zaccharie Risacher](https://www.rotowire.com/basketball/player/zaccharie-risacher-6249)[Starting versus Philadelphia](https://www.rotowire.com/basketball/headlines/zaccharie-risacher-news-starting-versus-philadelphia-544233)
+**F** Dallas Mavericks
+December 17, 2026
+Risacher will [start](https://x.com/dallasmavs/status/2133707394031263967?a=PouGqPDBWjT_8OA0wZM&s=20) Thursday's game versus the 76ers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)[Retreating to bench vs. Mavericks](https://www.rotowire.com/basketball/headlines/kentavious-caldwell-pope-news-retreating-to-bench-vs-mavericks-544232)
+**G** Philadelphia 76ers
+December 17, 2026
+Caldwell-Pope [will come off the bench](https://x.com/sixers/status/2133706673646907445?s=20) during Thursday's game against Dallas.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Dean Wade](https://www.rotowire.com/basketball/player/dean-wade-4893)[Available vs. Mavericks](https://www.rotowire.com/basketball/headlines/dean-wade-news-available-vs-mavericks-544231)
+**F** Philadelphia 76ers
+December 17, 2026
+Wade (hamstring) is available for Thursday's game against the Mavericks, [Austin Krell of Vertical 76](https://x.com/NBAKrell/status/2133704602226724945?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
 [Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)[Cleared to return Thursday](https://www.rotowire.com/basketball/headlines/jaylen-brown-news-cleared-to-return-thursday-544230)
 **F** Philadelphia 76ers
@@ -180,28 +201,6 @@ Hartenstein (back) is [not listed](https://ak-static.cms.nba.com/referee/injury/
 Ankle
 December 17, 2026
 Caruso (ankle) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_15PM.pdf) in Friday's game against the Hornets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Labaron Philon](https://www.rotowire.com/basketball/player/labaron-philon-6558)[Available for Thursday](https://www.rotowire.com/basketball/headlines/labaron-philon-news-available-for-thursday-544205)
-**G** Philadelphia 76ers
-December 17, 2026
-Philon (illness) is available for Thursday's game against the Mavericks, per [Adam Aaronson of PhillyVoice.com](https://x.com/SixersAdam/status/2133688537136627874).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Jabari Walker](https://www.rotowire.com/basketball/player/jabari-walker-5675)[Out sick Thursday](https://www.rotowire.com/basketball/headlines/jabari-walker-injury-out-sick-thursday-544204)
-**F** Philadelphia 76ers
-Illness
-December 17, 2026
-Walker (illness) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_15PM.pdf) Thursday against Dallas.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Derrick White](https://www.rotowire.com/basketball/player/derrick-white-4195)[Off injury report for Friday](https://www.rotowire.com/basketball/headlines/derrick-white-news-off-injury-report-for-friday-544203)
-**G** Boston Celtics
-December 17, 2026
-White (rest) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf) on the injury report for Friday's game against the Jazz.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

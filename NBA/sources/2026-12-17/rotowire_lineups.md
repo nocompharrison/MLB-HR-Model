@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-17 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-lineups.php | fetched: 2026-12-17 18:49 ET -->
 
 [ ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg) ![RotoWire](https://assets.rotowire.com/images/assets/logo_icon_red.svg)Win your week. Every start/sit, every waiver, every trade, plus NBA and NHL all winter. We make the call. Every start/sit, every waiver, every trade. We make the call. Win my league ](https://www.rotowire.com/subscribe/payment/?plan=fantasy&billing=12)
 Date
@@ -21,7 +21,7 @@ Show Display Settings Add Lineup Alerts
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
 [ ![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10) POR ](https://www.rotowire.com/basketball/nba-depth-charts/trail-blazers-depth-chart-por) [ ![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10) IND ](https://www.rotowire.com/basketball/nba-depth-charts/pacers-depth-chart-ind)
 [ Trail Blazers (15-11) ](https://basketball/nba-depth-charts/trail-blazers-depth-chart-por) [ Pacers (11-15) ](https://basketball/nba-depth-charts/pacers-depth-chart-ind)
-  * Expected Lineup 
+  * Confirmed Lineup 
   * PG
 [Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761 "Ja Morant")
   * SG
@@ -47,13 +47,13 @@ Show Display Settings Add Lineup Alerts
 [S. Sharpe](https://www.rotowire.com/basketball/player/shaedon-sharpe-5693 "Shaedon Sharpe") Out
 
 
-  * Expected Lineup 
+  * Confirmed Lineup 
   * PG
-[A. Nembhard](https://www.rotowire.com/basketball/player/andrew-nembhard-5679 "Andrew Nembhard")
+[Braden Smith](https://www.rotowire.com/basketball/player/braden-smith-6997 "Braden Smith")
   * SG
-[Aaron Nesmith](https://www.rotowire.com/basketball/player/aaron-nesmith-5120 "Aaron Nesmith")
+[A. Nembhard](https://www.rotowire.com/basketball/player/andrew-nembhard-5679 "Andrew Nembhard")
   * SF
-[Kelly Oubre](https://www.rotowire.com/basketball/player/kelly-oubre-3721 "Kelly Oubre")
+[Aaron Nesmith](https://www.rotowire.com/basketball/player/aaron-nesmith-5120 "Aaron Nesmith")
   * PF
 [Pascal Siakam](https://www.rotowire.com/basketball/player/pascal-siakam-3922 "Pascal Siakam")
   * C
@@ -72,8 +72,8 @@ Show Display Settings Add Lineup Alerts
 
 
 **Referees:** [Brian Forte](https://www.rotowire.com/basketball/ref.php?id=305382), [Andy Nagy](https://www.rotowire.com/basketball/ref.php?id=903099), [Brett Nansel](https://www.rotowire.com/basketball/ref.php?id=525624)
-**LINE** POR -130 POR -132 POR -124 POR -125
-**SPREAD** POR -2.0 POR -2.5 POR -1.5 POR -1.5
+**LINE** POR -129 POR -132 POR -124 POR -125
+**SPREAD** POR -1.5 POR -2.5 POR -1.5 POR -1.5
 **O/U** 227.0 Pts 227.5 Pts 227.5 Pts 226.5 Pts
 [![](https://assets.rotowire.com/images/props/prizepicks.svg)](https://www.rotowire.com/picks/prizepicks/) [Make The Right Picks](https://www.rotowire.com/picks/prizepicks/) [![](https://assets.rotowire.com/images/picks-promo-screen.png)](https://www.rotowire.com/picks/prizepicks/)
 If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our best picks for today's NBA games.
@@ -83,7 +83,7 @@ If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our
 ![alert](https://assets.rotowire.com/images/email.svg) [Alerts](https://www.rotowire.com/basketball/nba-lineups.php)
 [ ![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10) DAL ](https://www.rotowire.com/basketball/nba-depth-charts/mavericks-depth-chart-dal) [ ![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10) PHI ](https://www.rotowire.com/basketball/nba-depth-charts/76ers-depth-chart-phi)
 [ Mavericks (15-10) ](https://basketball/nba-depth-charts/mavericks-depth-chart-dal) [ 76ers (18-9) ](https://basketball/nba-depth-charts/76ers-depth-chart-phi)
-  * Expected Lineup 
+  * Confirmed Lineup 
   * PG
 [Cooper Flagg](https://www.rotowire.com/basketball/player/cooper-flagg-6548 "Cooper Flagg")
   * SG
@@ -113,7 +113,7 @@ If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our
 [P. Washington](https://www.rotowire.com/basketball/player/pj-washington-4781 "P.J. Washington") Out
 
 
-  * Expected Lineup 
+  * Confirmed Lineup 
   * PG
 [Tyrese Maxey](https://www.rotowire.com/basketball/player/tyrese-maxey-5158 "Tyrese Maxey")
   * SG
@@ -134,10 +134,10 @@ If you play on PrizePicks, you should check out the RotoWire Picks tool. Get our
 
 
 **Referees:** [Sean Wright](https://www.rotowire.com/basketball/ref.php?id=304736), [Eric Lewis](https://www.rotowire.com/basketball/ref.php?id=239638), [Tyler Ricks](https://www.rotowire.com/basketball/ref.php?id=1348262)
-**LINE** PHI -317 PHI -295 PHI -303 PHI -300
-**SPREAD** PHI -7.5 PHI -7.5 PHI -7.5 PHI -7.5
-**O/U** 224.0 Pts 224.5 Pts 223.5 Pts 223.5 Pts
-[ ![Fanatics Sport](https://objects.kaxmedia.com/auto/o/259291/3a1a0aa74c.png) ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&cta_id=77370176-7857-4735-a1fe-b89c141fc23f&operator_item_id=541de41c-2154-42ea-b9b2-75925ea1ed83&pageview_id=44ed5074-1d65-4f3b-a9d2-8a91327c4b90)
+**LINE** PHI -313 PHI -295 PHI -308 PHI -300
+**SPREAD** PHI -8.0 PHI -7.5 PHI -8.5 PHI -7.5
+**O/U** 224.5 Pts 224.5 Pts 224.5 Pts 224.5 Pts
+[ ![Fanatics Sport](https://objects.kaxmedia.com/auto/o/259291/3a1a0aa74c.png) ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&cta_id=bd3171a5-b75c-440e-af32-da59703e2bda&operator_item_id=b8443490-c747-4fc2-8e4d-ff05b077824b&pageview_id=2446e630-8787-4ad4-b623-39c054c03458)
 Sign Up Bonus
 New Customers Get Up To $1,000 Matched In FanCash
 ![Checkmark Icon](https://objects2.kaxmedia.com/partnershipsites/rotowire/assets-4d06a6548ed74e5995fd1df2ac102f94/img/green-tick.svg)
@@ -150,7 +150,7 @@ Accepted Payments:
 [ ![Rollcard](https://objects.kaxmedia.com/auto/o/286427/0735c4f332.png) Best Payment Method ](https://get.rollcard.com/4RQSJ/M2GJW/?sub1=Rotoctaicon&sub2={{tracker}}) ![Visa](https://objects.kaxmedia.com/auto/o/140269/b389c22a72.svg) ![MasterCard](https://objects.kaxmedia.com/auto/o/140245/f42a085bd0.svg) ![PayPal](https://objects.kaxmedia.com/auto/o/140254/b9fb4d8d18.svg)
 ROTOWIRE
 Click to Copy Code
-[ Bet Now ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&cta_id=d6c91af6-9d4f-4ff7-a1e0-0341156a0b15&operator_item_id=541de41c-2154-42ea-b9b2-75925ea1ed83&pageview_id=44ed5074-1d65-4f3b-a9d2-8a91327c4b90)
+[ Bet Now ](https://bet.rotowire.com/fanatics/offer/81487#listid=23506&listtype=ranking-type-md&listlocation=_&listversion=20250918211136&list_position=1&ct=oplistclk&ctalocation=_&k_referrer=https%3A%2F%2Fwww.rotowire.com%2Fbasketball%2Fnba-lineups.php&cta_id=8b4bc9eb-84eb-4d69-88d3-d36a3ff22e2d&operator_item_id=b8443490-c747-4fc2-8e4d-ff05b077824b&pageview_id=2446e630-8787-4ad4-b623-39c054c03458)
 * * *
 21+. New customers in AZ, CO, CT, DC, IA, IL, IN, KS, KY, LA, MA, MD, MI, MO, NC, NJ, NY, OH, PA, TN, VA, VT, WV, or WY (excludes NY). Apply promotion in bet slip and place a $1+ cash wager (min odds -200) daily for 10 consecutive days starting day of account creation. FanCash rewards will equal the qualifying wager amount (max $100 FanCash/day). FanCash issued under this promotion expires at 11:59 p.m. ET 7 days from issuance. Terms, incl. FanCash terms, apply—see Fanatics Sportsbook app. Gambling Problem? Call or Text 1-800-GAMBLER, 1-800-NEXT-STEP (AZ), 1-800-9-WITH-IT (IN), 1-888-532-3500 (VA), Call (877-8-HOPENY) or text HOPENY (467369).
 9:00 PM ET
