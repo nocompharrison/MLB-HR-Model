@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-17 18:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-17 18:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,132 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Isaiah Hartenstein](https://images.fantasypros.com/images/players/nba/3333/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-hartenstein.php)
+C - OKC
+[» Rankings](https://www.fantasypros.com/nba/players/isaiah-hartenstein.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/isaiah-hartenstein.php)  
+[» More News](https://www.fantasypros.com/nba/news/isaiah-hartenstein.php)
+[Isaiah Hartenstein (back) off injury report Friday ](https://www.fantasypros.com/nba/news/627369/isaiah-hartenstein-back-off-injury-report-friday.php)  
+
+Thu, Dec 17th 6:14pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Isaiah Hartenstein is off the injury report for Friday's game against the Hornets. 
+**_Fantasy Impact:_** Hartenstein should return to his starting role from a two-game absence. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Alex Caruso](https://images.fantasypros.com/images/players/nba/3389/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alex-caruso.php)
+G - OKC
+[» Rankings](https://www.fantasypros.com/nba/players/alex-caruso.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/alex-caruso.php)  
+[» More News](https://www.fantasypros.com/nba/news/alex-caruso.php)
+[Alex Caruso (ankle) ruled out Friday ](https://www.fantasypros.com/nba/news/627368/alex-caruso-ankle-ruled-out-friday.php)  
+
+Thu, Dec 17th 6:13pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Alex Caruso has been ruled out for Friday's game against the Hornets. 
+**_Fantasy Impact:_** Caruso will miss at least one game after getting banged up on Wednesday. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Keegan Murray](https://images.fantasypros.com/images/players/nba/5502/headshot/100x100.png)](https://www.fantasypros.com/nba/players/keegan-murray.php)
+F - SAC
+[» Rankings](https://www.fantasypros.com/nba/players/keegan-murray.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/keegan-murray.php)  
+[» More News](https://www.fantasypros.com/nba/news/keegan-murray.php)
+[Keegan Murray (ankle) ruled out Friday ](https://www.fantasypros.com/nba/news/627366/keegan-murray-ankle-ruled-out-friday.php)  
+
+Thu, Dec 17th 6:12pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Keegan Murray has been ruled out for Friday's game against the Pelicans. 
+**_Fantasy Impact:_** Murray will miss another game with his ankle injury. Leaky Black should see more run in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Steven Adams](https://images.fantasypros.com/images/players/nba/2812/headshot/100x100.png)](https://www.fantasypros.com/nba/players/steven-adams.php)
+C - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/steven-adams.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/steven-adams.php)  
+[» More News](https://www.fantasypros.com/nba/news/steven-adams.php)
+[Steven Adams (back) listed questionable Friday ](https://www.fantasypros.com/nba/news/627365/steven-adams-back-listed-questionable-friday.php)  
+
+Thu, Dec 17th 6:11pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Steven Adams is listed as questionable for Friday's game against the Grizzlies. 
+**_Fantasy Impact:_** Adams will remain in his reserve role if he is cleared. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaime Jaquez Jr.](https://images.fantasypros.com/images/players/nba/5485/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaime-jaquez-jr.php)
+F - MIL
+[» Rankings](https://www.fantasypros.com/nba/players/jaime-jaquez-jr.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaime-jaquez-jr.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaime-jaquez-jr.php)
+[Jaime Jaquez Jr. (ankle) ruled out Friday ](https://www.fantasypros.com/nba/news/627363/jaime-jaquez-jr-ankle-ruled-out-friday.php)  
+
+Thu, Dec 17th 6:09pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaime Jaquez Jr. has been ruled out for Friday's game against the Suns. 
+**_Fantasy Impact:_** Jaquez will miss a third straight game. Kyle Kuzma is on track to return after being listed as probable. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kyle Kuzma](https://images.fantasypros.com/images/players/nba/3358/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kyle-kuzma.php)
+F - MIL
+[» Rankings](https://www.fantasypros.com/nba/players/kyle-kuzma.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kyle-kuzma.php)  
+[» More News](https://www.fantasypros.com/nba/news/kyle-kuzma.php)
+[Kyle Kuzma (adductor) listed probable Friday ](https://www.fantasypros.com/nba/news/627362/kyle-kuzma-adductor-listed-probable-friday.php)  
+
+Thu, Dec 17th 6:08pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Kyle Kuzma is listed as probable for Friday's game against the Suns. 
+**_Fantasy Impact:_** Kuzma is on track to be good to go after missing the past three games for the Bucks. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tobi Lawal](https://images.fantasypros.com/images/players/nba/6569/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tobi-lawal.php)
+F - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/tobi-lawal.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/tobi-lawal.php)  
+[» More News](https://www.fantasypros.com/nba/news/tobi-lawal.php)
+[Tobi Lawal (groin) ruled out Thursday ](https://www.fantasypros.com/nba/news/627360/tobi-lawal-groin-ruled-out-thursday.php)  
+
+Thu, Dec 17th 6:07pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Tobi Lawal has been ruled out for Thursday’s game against the 76ers. 
+**_Fantasy Impact:_** Lawal remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Sergio De Larrea](https://images.fantasypros.com/images/players/nba/6542/headshot/100x100.png)](https://www.fantasypros.com/nba/players/sergio-delarrea.php)
+G - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/sergio-delarrea.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/sergio-delarrea.php)  
+[» More News](https://www.fantasypros.com/nba/news/sergio-delarrea.php)
+[Sergio De Larrea (knee) ruled out Thursday ](https://www.fantasypros.com/nba/news/627359/sergio-de-larrea-knee-ruled-out-thursday.php)  
+
+Thu, Dec 17th 6:06pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Sergio De Larrea has been ruled out for Thursday’s game against the 76ers. 
+**_Fantasy Impact:_** De Larrea will remain sidelined as expected after being listed as doubtful. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jordan Clarkson](https://images.fantasypros.com/images/players/nba/2837/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-clarkson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jordan-clarkson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jordan-clarkson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jordan-clarkson.php)
+[Jordan Clarkson (foot) ruled out Friday ](https://www.fantasypros.com/nba/news/627357/jordan-clarkson-foot-ruled-out-friday.php)  
+
+Thu, Dec 17th 6:05pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jordan Clarkson has been ruled out for Friday's game against the Wizards. 
+**_Fantasy Impact:_** Clarkson remains off the fantasy radar in his current role when he is healthy. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Isaiah Joe](https://images.fantasypros.com/images/players/nba/5210/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-joe.php)
 G - DET
 [» Rankings](https://www.fantasypros.com/nba/players/isaiah-joe.php)  
@@ -154,132 +280,6 @@ By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Coby White has been ruled out for Friday's game against the Thunder. 
 **_Fantasy Impact:_** White will sit the first game of the back-to-back for the Hornets. Christian Anderson Jr. will see more run in his place. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Miles McBride](https://images.fantasypros.com/images/players/nba/5351/headshot/100x100.png)](https://www.fantasypros.com/nba/players/miles-mcbride.php)
-G - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/miles-mcbride.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/miles-mcbride.php)  
-[» More News](https://www.fantasypros.com/nba/news/miles-mcbride.php)
-[Miles McBride (groin) ruled out Friday ](https://www.fantasypros.com/nba/news/627337/miles-mcbride-groin-ruled-out-friday.php)  
-
-Thu, Dec 17th 5:38pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Miles McBride has been ruled out for Friday's game against the Wizards. 
-**_Fantasy Impact:_** McBride will miss a third straight game. His absence doesn't have a big absence for the Knicks rotation for fantasy managers. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Mohamed Diawara](https://images.fantasypros.com/images/players/nba/6365/headshot/100x100.png)](https://www.fantasypros.com/nba/players/mohamed-diawara.php)
-F - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/mohamed-diawara.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/mohamed-diawara.php)  
-[» More News](https://www.fantasypros.com/nba/news/mohamed-diawara.php)
-[Mohamed Diawara (calf) ruled out Friday ](https://www.fantasypros.com/nba/news/627336/mohamed-diawara-calf-ruled-out-friday.php)  
-
-Thu, Dec 17th 5:37pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Mohamed Diawara has been ruled out for Friday's game against the Wizards. 
-**_Fantasy Impact:_** Diawara remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![LaMelo Ball](https://images.fantasypros.com/images/players/nba/5078/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lamelo-ball.php)
-G - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/lamelo-ball.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/lamelo-ball.php)  
-[» More News](https://www.fantasypros.com/nba/news/lamelo-ball.php)
-[LaMelo Ball flirts with triple-double in Wednesday’s loss to Lakers](https://www.fantasypros.com/nba/news/627334/lamelo-ball-flirts-with-triple-double-wednesdays-loss-to-lakers.php)  
-
-Thu, Dec 17th 5:36pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-LaMelo Ball flirted with a triple-double for the Timberwolves Wednesday, dishing out 17 assists, grabbing five rebounds, and scoring 22 points (8-27 FG, 5-15 3PT, 1-1 FT) while also recording one steal in a 121-118 loss to the Lakers.
-**_Fantasy Impact:_** Ball continues a steady stretch on both ends of the floor, grabbing two or more rebounds, dishing out three or more assists, and scoring 12 or more points in each of his last five games. The guard remains another versatile option in the Minnesota starting five for head coach Chris Finch, averaging 18.1 points, 1.5 steals, 4.4 rebounds, and 6.3 assists per game to go along with a 27.9% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jrue Holiday](https://images.fantasypros.com/images/players/nba/2365/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jrue-holiday.php)
-G - POR
-[» Rankings](https://www.fantasypros.com/nba/players/jrue-holiday.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jrue-holiday.php)  
-[» More News](https://www.fantasypros.com/nba/news/jrue-holiday.php)
-[Jrue Holiday (shoulder) ruled out Thursday ](https://www.fantasypros.com/nba/news/627333/jrue-holiday-shoulder-ruled-out-thursday.php)  
-
-Thu, Dec 17th 5:36pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jrue Holiday has been ruled out for Thursday’s game against the Pacers. 
-**_Fantasy Impact:_** Holiday will remain sidelined as expected after being listed as doubtful. Ja Morant and Scoot Henderson will continue to see more run. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jabari Walker](https://images.fantasypros.com/images/players/nba/5483/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jabari-walker.php)
-F - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/jabari-walker.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jabari-walker.php)  
-[» More News](https://www.fantasypros.com/nba/news/jabari-walker.php)
-[Jabari Walker (illness) ruled out Thursday ](https://www.fantasypros.com/nba/news/627332/jabari-walker-illness-ruled-out-thursday.php)  
-
-Thu, Dec 17th 5:35pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jabari Walker has been ruled out for Thursday’s game against the Mavericks. 
-**_Fantasy Impact:_** Walker will be sidelined after being listed as questionable. Dean Wade and Kentavious Caldwell-Pope should see more run. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Labaron Philon Jr.](https://images.fantasypros.com/images/players/nba/6612/headshot/100x100.png)](https://www.fantasypros.com/nba/players/labaron-philon-jr.php)
-G - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/labaron-philon-jr.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/labaron-philon-jr.php)  
-[» More News](https://www.fantasypros.com/nba/news/labaron-philon-jr.php)
-[Labaron Philon Jr. (illness) available Thursday ](https://www.fantasypros.com/nba/news/627331/labaron-philon-jr-illness-available-thursday.php)  
-
-Thu, Dec 17th 5:34pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Labaron Philon Jr. is available for Thursday’s game against the Mavericks. 
-**_Fantasy Impact:_** Philon is good to go as expected after being listed as probable. He remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Ayo Dosunmu](https://images.fantasypros.com/images/players/nba/5189/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ayo-dosunmu.php)
-G - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/ayo-dosunmu.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/ayo-dosunmu.php)  
-[» More News](https://www.fantasypros.com/nba/news/ayo-dosunmu.php)
-[Ayo Dosunmu fills stat sheet Wednesday against Lakers](https://www.fantasypros.com/nba/news/627329/ayo-dosunmu-fills-stat-sheet-wednesday-against-lakers.php)  
-
-Thu, Dec 17th 5:30pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Ayo Dosunmu filled the stat sheet for the Timberwolves Wednesday night, dishing out three assists, recording two steals, grabbing 10 rebounds, blocking one shot, and scoring 28 points (12-19 FG, 1-4 3PT, 3-4 FT) in a 121-118 loss to the Lakers.
-**_Fantasy Impact:_** Dosunmu continues a solid stretch on both ends of the floor, finishing with two or more assists, two or more rebounds, and 10 or more points in each of his last five contests. The guard continues to take advantage of increased minutes in place of superstar Anthony Edwards in the starting five for head coach Chris Finch, averaging 18.6 points, 1.3 steals, 3.6 assists, and 4.3 rebounds per game to go along with a 21.0% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Austin Reaves](https://images.fantasypros.com/images/players/nba/5342/headshot/100x100.png)](https://www.fantasypros.com/nba/players/austin-reaves.php)
-G - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/austin-reaves.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/austin-reaves.php)  
-[» More News](https://www.fantasypros.com/nba/news/austin-reaves.php)
-[Austin Reaves flirts with triple-double Wednesday against Timberwolves](https://www.fantasypros.com/nba/news/627325/austin-reaves-flirts-with-triple-double-wednesday-against-timberwolves.php)  
-
-Thu, Dec 17th 5:21pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Austin Reaves flirted with a triple-double for the Lakers Wednesday night, grabbing 10 rebounds, dishing out four assists, and scoring 35 points (11-22 FG, 5-10 3PT, 8-8 FT) in a 121-118 win over the Timberwolves.
-**_Fantasy Impact:_** Reaves continues a solid stretch in both ends of the floor, finishing with three or more rebounds, four or more assists, and 19 or more points in each of his last five contests. The guard continues to reward fantasy managers as part of an impactful backcourt alongside Luka Doncic, averaging 25.4 points, 4.1 rebounds, and 4.9 assists per game while posting a usage rate of 26.6% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
-G - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/luka-doncic.php)  
-[» More News](https://www.fantasypros.com/nba/news/luka-doncic.php)
-[Luka Doncic leads offense in Wednesday’s win over Timberwolves](https://www.fantasypros.com/nba/news/627322/luka-doncic-leads-offense-wednesdays-win-over-timberwolves.php)  
-
-Thu, Dec 17th 5:17pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Luka Doncic led the Lakers offense Wednesday night, scoring 42 points (13-28 FG, 8-16 3PT, 8-10 FT) while also dishing out four assists and grabbing four rebounds in a 121-118 win over the Timberwolves.
-**_Fantasy Impact:_** Doncic continues an impactful stretch on the offensive end of the floor, dishing out four or more assists and scoring 26 or more points in each of his last five games. The superstar remains one of the few dynamic options while leading the Lakers starting five on a nightly basis, averaging 36.1 points, 1.8 steals, 6.6 rebounds, and 7.7 assists per game while carrying a usage rate of 39.0% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)

@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-17 18:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-17 18:34 ET -->
 
 
 ---
@@ -334,7 +334,7 @@ Your command centre for offers
 
 The NBA’s rollercoaster week continues with a three-game night Thursday that includes Mavericks-76ers and Hawks-Nuggets clashes.
 
-[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-OR)
+[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -360,7 +360,7 @@ T&CS Apply. View Here.
 
 *   Trade on Sports to Culture, Financials, Crypto and More
 
-[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-OR)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Thursday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -370,17 +370,17 @@ Without further ado, let’s dive into a trio of player props for Thursday’s a
 *   Nikola Jokic Over 44.5 Points + Rebounds + Assists
 *   Kingston Flemings Over 22.5 Points + Rebounds + Assists
 
-### **Ivica Zubac (Pacers vs. Trail Blazers) Over Points + Rebounds**[![Image 41: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)24.5 (60¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds/662791/underdog_or)
+### **Ivica Zubac (Pacers vs. Trail Blazers) Over Points + Rebounds**[![Image 41: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)24.5 (60¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds/662791/underdog_sc)
 
 [](https://www.lineups.com/)
 
 ![Image 42](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10201.png)Ivica Zubac
 
-[![Image 43: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_or)[O/U Points Scored (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_or)[13.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_or)
+[![Image 43: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_sc)[O/U Points Scored (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662791/polymarket_sc)
 
-[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_or)[O/U Total Rebounds (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_or)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_or)
+[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_sc)[O/U Total Rebounds (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_sc)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662791/kalshi_sc)
 
-[![Image 45: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_or)[O/U Total Assists (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_or)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_or)
+[![Image 45: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_sc)[O/U Total Assists (vs. POR)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662791/kalshi_sc)
 
 [![Image 46](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/ivica_zubac/player_56480 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -390,17 +390,17 @@ The Trail Blazers are ranked No. 23 in offensive efficiency rating allowed to ce
 
 **Original Line Publish:** 24.5
 
-### **Nikola Jokic (Nuggets vs. Hawks) Over Points + Rebounds + Assists**[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)44.5 (58¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/662793/kalshi_or)
+### **Nikola Jokic (Nuggets vs. Hawks) Over Points + Rebounds + Assists**[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)44.5 (58¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/662793/kalshi_sc)
 
 [](https://www.lineups.com/)
 
 ![Image 48](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10195.png)Nikola Jokic
 
-[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_or)[O/U Points Scored (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_or)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_or)
+[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_sc)[O/U Points Scored (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_sc)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/kalshi_sc)
 
-[![Image 50: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)[O/U Total Rebounds (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)
+[![Image 50: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[O/U Total Rebounds (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)
 
-[![Image 51: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_or)[O/U Total Assists (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_or)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_or)
+[![Image 51: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[O/U Total Assists (vs. ATL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)
 
 [![Image 52](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/nikola_jokic/player_13007 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -410,17 +410,17 @@ Jokic has a team-high 31.6% usage rate with Gordon off the floor as well, along 
 
 **Original Line Publish:** 44.5
 
-### **Kingston Flemings (Hawks vs. Nuggets) Over Points + Rebounds + Assists**[![Image 53: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)23.5 (56¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/662793/underdog_or)
+### **Kingston Flemings (Hawks vs. Nuggets) Over Points + Rebounds + Assists**[![Image 53: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)23.5 (56¢)](https://lineups.go.metabet.io/bet/nba_game_player_points_rebounds_assists/662793/underdog_sc)
 
 [](https://www.lineups.com/)
 
 ![Image 54](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10187.png)Kingston Flemings
 
-[![Image 55: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_or)[O/U Points Scored (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_or)[12.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_or)
+[![Image 55: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_sc)[O/U Points Scored (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_sc)[12.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662793/polymarket_sc)
 
-[![Image 56: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)[O/U Total Rebounds (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_or)
+[![Image 56: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[O/U Total Rebounds (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662793/polymarket_sc)
 
-[![Image 57: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/polymarket_or)[O/U Total Assists (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/polymarket_or)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/polymarket_or)
+[![Image 57: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[O/U Total Assists (@ DEN)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662793/underdog_sc)
 
 [![Image 58](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/kingston_flemings/player_276466 "Powered by MetaBet")[](https://www.metabet.io/odds)
 

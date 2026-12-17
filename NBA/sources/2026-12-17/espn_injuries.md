@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-17 18:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-17 18:34 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -355,13 +355,23 @@ Undo
 
 [](https://track.joinative.com/78e722fa-f903-4b4e-8d58-9c0d1a1b3e1f)[Wanted: North Charleston Testers for Virtually Invisible AI Hearing Aids – Apply Today HearingLife | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://track.joinative.com/78e722fa-f903-4b4e-8d58-9c0d1a1b3e1f "Wanted: North Charleston Testers for Virtually Invisible AI Hearing Aids – Apply Today")
 
+Undo
+
 [](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)Check rates now—many drivers are paying more than they need to.The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
+
+Undo
 
 [](https://www.protect-my-family.com/veteran-burial-guide-will-kit)[Veterans: Don't Miss This No Cost Will Kit Take the next step in planning for your family's future. Request a No Cost Will Kit & Burial Guide for Veterans and learn about life insurance options that may be available to you.Protect My Family | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://www.protect-my-family.com/veteran-burial-guide-will-kit "Veterans: Don't Miss This No Cost Will Kit")
 
+Undo
+
 [](https://lp.nuviasmiles.com/national-cost-guide-taboola)[The Shocking Truth About Full Mouth Dental Implant Costs – What They Don't Want You to Know!Get the inside scoop on what you'll really pay, and learn the important factors you need to consider before committing to this revolutionary new procedure!Nuvia Dental Implant Center | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)](https://lp.nuviasmiles.com/national-cost-guide-taboola "The Shocking Truth About Full Mouth Dental Implant Costs – What They Don't Want You to Know!")
 
+Undo
+
 [](https://l.ottoinsurance.com/n)[South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)Insurance prices vary by ZIP more than most drivers realize OTTO Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-a-delta:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%204:) Click Here](https://l.ottoinsurance.com/n "South Carolina: Worst Zip Codes for Overcharging Car Insurance (Is Yours On The List?)")
+
+Undo
 
 ### NBA News
 
@@ -384,6 +394,8 @@ Undo
 Undo
 
 [](https://insisdomwitered.com/50b12248-4861-4939-b923-5af4d0584dd0)[Hearing Experts: This Chip Will Replace Hearing Aids in 2027?This New Chip Is Currently Changing The Way Americans Are Buying Hearing Aids. Without a Prescription or Costly Audiologist Visits.Hearing Loss Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://insisdomwitered.com/50b12248-4861-4939-b923-5af4d0584dd0 "Hearing Experts: This Chip Will Replace Hearing Aids in 2027?")
+
+Undo
 
 ![Image 43: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

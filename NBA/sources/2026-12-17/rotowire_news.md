@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-17 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-17 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,107 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)[Cleared to return Thursday](https://www.rotowire.com/basketball/headlines/jaylen-brown-news-cleared-to-return-thursday-544230)
+**F** Philadelphia 76ers
+December 17, 2026
+Brown (hamstring) is cleared to play in Thursday's game versus Dallas, [Austin Krell of Vertical 76](https://x.com/NBAKrell/status/2133704602226724945?a=hX7EJTWX1YvKtldbVVs&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
+[Koa Peat](https://www.rotowire.com/basketball/player/koa-peat-6988)[Sidelined again Friday](https://www.rotowire.com/basketball/headlines/koa-peat-injury-sidelined-again-friday-544229)
+**F** Phoenix Suns
+Ankle
+December 17, 2026
+Peat (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) for Friday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
+[Luke Kennard](https://www.rotowire.com/basketball/player/luke-kennard-4123)[Remains sidelined for Friday](https://www.rotowire.com/basketball/headlines/luke-kennard-injury-remains-sidelined-for-friday-544228)
+**G** Phoenix Suns
+Back
+December 17, 2026
+Kennard (back) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) in Friday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Off injury report for Friday](https://www.rotowire.com/basketball/headlines/luke-kornet-news-off-injury-report-for-friday-544227)
+**C** San Antonio Spurs
+December 17, 2026
+Kornet (personal) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) on the injury report ahead of Friday's game versus Chicago.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Quinten Post](https://www.rotowire.com/basketball/player/quinten-post-6299)[Doubtful for Friday](https://www.rotowire.com/basketball/headlines/quinten-post-injury-doubtful-for-friday-544226)
+**C** Memphis Grizzlies
+Ankle
+December 17, 2026
+Post (ankle) is [doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_15PM.pdf) for Friday's game against Houston.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
+[Collin Gillespie](https://www.rotowire.com/basketball/player/collin-gillespie-5732)[Out for Friday](https://www.rotowire.com/basketball/headlines/collin-gillespie-injury-out-for-friday-544225)
+**G** Phoenix Suns
+Ankle
+December 17, 2026
+Gillespie (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) for Friday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Steven Adams](https://www.rotowire.com/basketball/player/steven-adams-3445)[Iffy for Friday](https://www.rotowire.com/basketball/headlines/steven-adams-injury-iffy-for-friday-544224)
+**C** Houston Rockets
+Back
+December 17, 2026
+Adams (back) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) for Friday's game against Memphis.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Tobias Harris](https://www.rotowire.com/basketball/player/tobias-harris-3211)[Cleared to play Friday](https://www.rotowire.com/basketball/headlines/tobias-harris-news-cleared-to-play-friday-544223)
+**F** San Antonio Spurs
+December 17, 2026
+Harris (calf) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) on the injury report ahead of Friday's game versus the Bulls.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-questionable-for-friday-544222)
+**F** Minnesota Timberwolves
+Wrist
+December 17, 2026
+Shannon (wrist) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) for Friday's game against the Lakers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)[Questionable to play Friday](https://www.rotowire.com/basketball/headlines/jonathan-kuminga-injury-questionable-to-play-friday-544221)
+**F** Minnesota Timberwolves
+Ankle
+December 17, 2026
+Kuminga (foot) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) for Friday's game against the Lakers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
+[Luka Doncic](https://www.rotowire.com/basketball/player/luka-doncic-4396)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/luka-doncic-injury-questionable-for-friday-544220)
+**G** Los Angeles Lakers
+Calf
+December 17, 2026
+Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per [Thuc Nhi Nguyen of the Los Angeles Times](https://x.com/thucnhi21/status/2133699507556655294).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Bones Hyland](https://www.rotowire.com/basketball/player/bones-hyland-5397)[Iffy for Friday](https://www.rotowire.com/basketball/headlines/bones-hyland-injury-iffy-for-friday-544219)
+**G** Minnesota Timberwolves
+Lower Leg
+December 17, 2026
+Hyland (ankle) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) for Friday's game against the Lakers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
+[Bronny James](https://www.rotowire.com/basketball/player/bronny-james-6251)[Ruled out Friday](https://www.rotowire.com/basketball/headlines/bronny-james-injury-ruled-out-friday-544217)
+**G** Los Angeles Lakers
+Illness
+December 17, 2026
+James (illness) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf) for Friday's game in Minnesota.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
 [Kyle Kuzma](https://www.rotowire.com/basketball/player/kyle-kuzma-4167)[Upgraded to probable for Friday](https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-upgraded-to-probable-for-friday-544216)
 **F** Milwaukee Bucks
@@ -101,109 +202,6 @@ Walker (illness) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Re
 **G** Boston Celtics
 December 17, 2026
 White (rest) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf) on the injury report for Friday's game against the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Coby White](https://www.rotowire.com/basketball/player/coby-white-4801)[Won't play Friday](https://www.rotowire.com/basketball/headlines/coby-white-injury-wont-play-friday-544202)
-**G** Charlotte Hornets
-Calf
-December 17, 2026
-White (left calf) is [out](https://x.com/HornetsPR/status/2133685248617509073) for Friday's game against the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Baylor Scheierman](https://www.rotowire.com/basketball/player/baylor-scheierman-6280)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/baylor-scheierman-injury-questionable-for-friday-544201)
-**F** Boston Celtics
-Rest
-December 17, 2026
-Scheierman (rest) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf) for Friday's game against the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Zeke Nnaji](https://www.rotowire.com/basketball/player/zeke-nnaji-5123)[Not with team yet](https://www.rotowire.com/basketball/headlines/zeke-nnaji-injury-not-with-team-yet-544200)
-**C** Los Angeles Clippers
-Not Injury Related
-December 17, 2026
-Nnaji is out for Friday's game against the Heat, per [Tomer Azarly of ClutchPoints.com](https://x.com/TomerAzarly/status/2133683181522149864).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Aaron Gordon](https://www.rotowire.com/basketball/player/aaron-gordon-3577)[Not with team](https://www.rotowire.com/basketball/headlines/aaron-gordon-injury-not-with-team-544199)
-**F** Los Angeles Clippers
-Not Injury Related
-December 17, 2026
-Gordon is out for Friday's game against Miami, per [Tomer Azarly of ClutchPoints.com](https://x.com/TomerAzarly/status/2133683181522149864).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Payton Pritchard](https://www.rotowire.com/basketball/player/payton-pritchard-5131)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/payton-pritchard-injury-questionable-for-friday-544198)
-**G** Boston Celtics
-Personal
-December 17, 2026
-Pritchard (personal) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf) ahead of Friday's game against Utah.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124)[Doubtful for Friday](https://www.rotowire.com/basketball/headlines/paul-reed-injury-doubtful-for-friday-544197)
-**C** Detroit Pistons
-Ankle
-December 17, 2026
-Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per [Hunter Patterson of The Athletic](https://x.com/HunterPatterson/status/2133685546224628214).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Isaiah Joe](https://www.rotowire.com/basketball/player/isaiah-joe-5291)[Iffy for Friday](https://www.rotowire.com/basketball/headlines/isaiah-joe-injury-iffy-for-friday-544196)
-**G** Detroit Pistons
-Illness
-December 17, 2026
-Joe (illness) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf) for Friday's game against the Cavaliers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Paul George](https://www.rotowire.com/basketball/player/paul-george-3114)[Available versus Utah](https://www.rotowire.com/basketball/headlines/paul-george-news-available-versus-utah-544195)
-**F** Boston Celtics
-December 17, 2026
-George (knee) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf) on the injury report ahead of Friday's game versus the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Javonte Green](https://www.rotowire.com/basketball/player/javonte-green-4588)[Doubtful for Friday](https://www.rotowire.com/basketball/headlines/javonte-green-injury-doubtful-for-friday-544194)
-**F** Detroit Pistons
-Groin
-December 17, 2026
-Green (adductor) is [listed as doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf) for Friday's game against Cleveland.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Iffy for Friday](https://www.rotowire.com/basketball/headlines/draymond-green-injury-iffy-for-friday-544193)
-**C** Golden State Warriors
-Shoulder
-December 17, 2026
-Green (left abdominal injury management) is questionable for Friday's game in Toronto, [Luca Evans of the San Francisco Chronicle](https://x.com/bylucaevans/status/2133679633199686059) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[De'Anthony Melton](https://www.rotowire.com/basketball/player/deanthony-melton-4368)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/deanthony-melton-injury-questionable-for-friday-544192)
-**G** Golden State Warriors
-Knee
-December 17, 2026
-Melton (left knee soreness) is questionable for Friday's game against Toronto, [Luca Evans of the San Francisco Chronicle](https://x.com/bylucaevans/status/2133679633199686059) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/stephen-curry-injury-questionable-for-friday-544191)
-**G** Golden State Warriors
-Elbow
-December 17, 2026
-Curry (right elbow soreness) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_30PM.pdf) for Friday's game against the Raptors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Collin Murray-Boyles](https://www.rotowire.com/basketball/player/collin-murray-boyles-6585)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/collin-murray-boyles-injury-questionable-for-friday-544190)
-**F** Toronto Raptors
-Lower Leg
-December 17, 2026
-Murray-Boyles (shin) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_15PM.pdf) for Friday's game against the Warriors.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
