@@ -1,93 +1,42 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-17 11:04 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-17 16:05 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
 URL Source: https://www.espn.com/nba/injuries
-
-Published Time: Thu, 17 Dec 2026 15:49:51 GMT
 
 Markdown Content:
 ![Image 1](blob:http://localhost/2ae4cf0a8557682a62e562fa2b78188e)
 
 Skip to main content Skip to navigation
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910117)
+[](https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers)
 
-[* ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/wsh.png&w=32&h=32&scale=crop&cquality=40&location=origin)WSH 114 * ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bos.png&w=32&h=32&scale=crop&cquality=40&location=origin)BOS 119](https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers)[Tickets](https://www.vividseats.com/indiana-pacers-tickets-gainbridge-fieldhouse-12-17-2026/production/7432659?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
 
-Final
+*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/por.png&w=32&h=32&scale=crop&cquality=40&location=origin)POR  15-11  
+*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ind.png&w=32&h=32&scale=crop&cquality=40&location=origin)IND  11-15  
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910118/clippers-hornets)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910118)
+7:00 PM
 
-[* ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lac.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAC 86 * ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cha.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHA 109](https://www.espn.com/nba/game/_/gameId/401910118/clippers-hornets)
+[](https://www.espn.com/nba/game/_/gameId/401910131/mavericks-76ers)
 
-Final
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910131/mavericks-76ers)[Tickets](https://www.vividseats.com/philadelphia-76ers-tickets-xfinity-mobile-arena-12-17-2026/production/7431365?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910119/suns-pistons)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910119)
+*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/dal.png&w=32&h=32&scale=crop&cquality=40&location=origin)DAL  15-10  
+*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phi.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHI  18-9  
 
-[* ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX 120 * ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/det.png&w=32&h=32&scale=crop&cquality=40&location=origin)DET 108](https://www.espn.com/nba/game/_/gameId/401910119/suns-pistons)
+7:00 PM
 
-Final
+NBA TV
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910120/warriors-pacers)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910120)
+[](https://www.espn.com/nba/game/_/gameId/401910132/hawks-nuggets)
 
-[* ![Image 8](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/gs.png&w=32&h=32&scale=crop&cquality=40&location=origin)GS 106 * ![Image 9](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ind.png&w=32&h=32&scale=crop&cquality=40&location=origin)IND 129](https://www.espn.com/nba/game/_/gameId/401910120/warriors-pacers)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910132/hawks-nuggets)[Tickets](https://www.vividseats.com/denver-nuggets-tickets-ball-arena-12-17-2026/production/7432066?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
 
-Final
+*   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/atl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ATL  15-10  
+*   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/den.png&w=32&h=32&scale=crop&cquality=40&location=origin)DEN  14-10  
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910121/cavaliers-magic)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910121)
-
-[* ![Image 10](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/cle.png&w=32&h=32&scale=crop&cquality=40&location=origin)CLE 130 * ![Image 11](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/orl.png&w=32&h=32&scale=crop&cquality=40&location=origin)ORL 112](https://www.espn.com/nba/game/_/gameId/401910121/cavaliers-magic)
-
-Final
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910122/mavericks-nets)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910122)
-
-[* ![Image 12](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/dal.png&w=32&h=32&scale=crop&cquality=40&location=origin)DAL 124 * ![Image 13](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN 118](https://www.espn.com/nba/game/_/gameId/401910122/mavericks-nets)
-
-Final
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910123)
-
-[* ![Image 14](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sa.png&w=32&h=32&scale=crop&cquality=40&location=origin)SA 106 * ![Image 15](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR 93](https://www.espn.com/nba/game/_/gameId/401910123/spurs-raptors)
-
-Final
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910124/jazz-bulls)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910124)
-
-[* ![Image 16](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/utah.png&w=32&h=32&scale=crop&cquality=40&location=origin)UTAH 96 * ![Image 17](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/chi.png&w=32&h=32&scale=crop&cquality=40&location=origin)CHI 131](https://www.espn.com/nba/game/_/gameId/401910124/jazz-bulls)
-
-Final
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910125/heat-grizzlies)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910125)
-
-[* ![Image 18](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mia.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIA 106 * ![Image 19](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM 113](https://www.espn.com/nba/game/_/gameId/401910125/heat-grizzlies)
-
-Final
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910126/knicks-pelicans)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910126)
-
-[* ![Image 20](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/ny.png&w=32&h=32&scale=crop&cquality=40&location=origin)NY 114 * ![Image 21](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/no.png&w=32&h=32&scale=crop&cquality=40&location=origin)NO 113](https://www.espn.com/nba/game/_/gameId/401910126/knicks-pelicans)
-
-Final
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910127/kings-thunder)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910127)
-
-[* ![Image 22](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/sac.png&w=32&h=32&scale=crop&cquality=40&location=origin)SAC 102 * ![Image 23](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/okc.png&w=32&h=32&scale=crop&cquality=40&location=origin)OKC 113](https://www.espn.com/nba/game/_/gameId/401910127/kings-thunder)
-
-Final
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910128/bucks-rockets)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910128)
-
-[* ![Image 24](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mil.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIL 111 * ![Image 25](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/hou.png&w=32&h=32&scale=crop&cquality=40&location=origin)HOU 122](https://www.espn.com/nba/game/_/gameId/401910128/bucks-rockets)
-
-Final
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910129)
-
-[* ![Image 26](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/lal.png&w=32&h=32&scale=crop&cquality=40&location=origin)LAL 121 * ![Image 27](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/min.png&w=32&h=32&scale=crop&cquality=40&location=origin)MIN 118](https://www.espn.com/nba/game/_/gameId/401910129/lakers-timberwolves)
-
-Final
+9:00 PM
 
 [Full Scoreboard »](https://www.espn.com/nba/scoreboard)
 
@@ -102,13 +51,13 @@ Final
 *   [Soccer](https://www.espn.com/soccer/)
 *   [More Sports](https://www.espn.com/nba/injuries#)
 
-*   [![Image 28: Watch ESPN](https://a.espncdn.com/assets/icons/appTile.svg) Watch](http://www.espn.com/watch/)
-*   [![Image 29: ESPN Fantasy](https://a.espncdn.com/assets/icons/fantasy-white.svg) Fantasy](https://www.espn.com/fantasy/)
+*   [![Image 8: Watch ESPN](https://a.espncdn.com/assets/icons/appTile.svg) Watch](http://www.espn.com/watch/)
+*   [![Image 9: ESPN Fantasy](https://a.espncdn.com/assets/icons/fantasy-white.svg) Fantasy](https://www.espn.com/fantasy/)
 
 *   [Where to Watch](https://www.espn.com/where-to-watch)
 *    
 
-*   [![Image 30](https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png&w=64&h=64&scale=crop&cquality=40&location=origin)NBA](https://www.espn.com/nba/)
+*   [![Image 10](https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png&w=64&h=64&scale=crop&cquality=40&location=origin)NBA](https://www.espn.com/nba/)
 *   [Home](https://www.espn.com/nba/)
 *   [Scores](https://www.espn.com/nba/scoreboard)
 *   [Schedule](https://www.espn.com/nba/schedule)
@@ -124,7 +73,7 @@ Final
 
 # NBA Injuries
 
-![Image 31: Atlanta Hawks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/atl.png&h=40&w=40)Atlanta Hawks
+![Image 11: Atlanta Hawks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/atl.png&h=40&w=40)Atlanta Hawks
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -134,7 +83,7 @@ Final
 | [Asa Newell](https://www.espn.com/nba/player/_/id/4873201/asa-newell) | F | Mar 17 | Out | Nov 17: Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports. |
 | [Henri Veesaar](https://www.espn.com/nba/player/_/id/5105571/henri-veesaar) | C | Jul 1 | Out | Sep 21: Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday. |
 
-![Image 32: Boston Celtics](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/bos.png&h=40&w=40)Boston Celtics
+![Image 12: Boston Celtics](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/bos.png&h=40&w=40)Boston Celtics
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -142,54 +91,54 @@ Final
 | [Paul George](https://www.espn.com/nba/player/_/id/4251/paul-george) | F | Dec 18 | Day-To-Day | Dec 17: George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports. |
 | [Payton Pritchard](https://www.espn.com/nba/player/_/id/4066354/payton-pritchard) | G | Dec 18 | Out | Dec 16: Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports. |
 
-![Image 33: Brooklyn Nets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/bkn.png&h=40&w=40)Brooklyn Nets
+![Image 13: Brooklyn Nets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/bkn.png&h=40&w=40)Brooklyn Nets
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Moritz Wagner](https://www.espn.com/nba/player/_/id/3150844/moritz-wagner) | C | Dec 18 | Out | Dec 16: Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports. |
+| [Moritz Wagner](https://www.espn.com/nba/player/_/id/3150844/moritz-wagner) | C | Dec 23 | Out | Dec 16: Wagner (knee) took contact in Wednesday's practice, Erik Slater of ClutchPoints.com reports. |
 | [Nolan Traore](https://www.espn.com/nba/player/_/id/5279130/nolan-traore) | G | Jan 27 | Out | Nov 23: Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports. |
 
-![Image 34: Charlotte Hornets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cha.png&h=40&w=40)Charlotte Hornets
+![Image 14: Charlotte Hornets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cha.png&h=40&w=40)Charlotte Hornets
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Kon Knueppel](https://www.espn.com/nba/player/_/id/5061575/kon-knueppel) | G | Dec 21 | Out | Dec 10: Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports. |
 
-![Image 35: Chicago Bulls](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/chi.png&h=40&w=40)Chicago Bulls
+![Image 15: Chicago Bulls](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/chi.png&h=40&w=40)Chicago Bulls
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Noa Essengue](https://www.espn.com/nba/player/_/id/5242496/noa-essengue) | F | Dec 18 | Day-To-Day | Dec 17: Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes. |
+| [Noa Essengue](https://www.espn.com/nba/player/_/id/5242496/noa-essengue) | F | Dec 18 | Day-To-Day | Dec 17: Essengue (neck) is probable to play Friday against the Spurs. |
 | [Caleb Wilson](https://www.espn.com/nba/player/_/id/5095151/caleb-wilson) | F | Jan 2 | Out | Dec 16: Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports. |
 
-![Image 36: Cleveland Cavaliers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cle.png&h=40&w=40)Cleveland Cavaliers
+![Image 16: Cleveland Cavaliers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cle.png&h=40&w=40)Cleveland Cavaliers
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Nae'Qwan Tomlin](https://www.espn.com/nba/player/_/id/5106268/naeqwan-tomlin) | F | Jan 6 | Out | Dec 14: Tomlin (back) has been ruled out for Tuesday's game against the Spurs. |
 
-![Image 37: Dallas Mavericks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/dal.png&h=40&w=40)Dallas Mavericks
+![Image 17: Dallas Mavericks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/dal.png&h=40&w=40)Dallas Mavericks
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Jett Howard](https://www.espn.com/nba/player/_/id/5105806/jett-howard) | G | Dec 17 | Day-To-Day | Dec 17: Howard (calf) is available for Saturday's game against the Spurs. |
-| [Tobi Lawal](https://www.espn.com/nba/player/_/id/5106040/tobi-lawal) | F | Dec 17 | Day-To-Day | Dec 17: Lawal (ankle) has been ruled out for Wednesday's game against the Nets. |
-| [Kyrie Irving](https://www.espn.com/nba/player/_/id/6442/kyrie-irving) | G | Dec 17 | Day-To-Day | Dec 17: Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return. |
+| [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 17 | Out | Dec 17: De Larrea (knee) is doubtful for Thursday's game against the 76ers. |
+| [Tobi Lawal](https://www.espn.com/nba/player/_/id/5106040/tobi-lawal) | F | Dec 17 | Day-To-Day | Dec 17: Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com. |
+| [Jett Howard](https://www.espn.com/nba/player/_/id/5105806/jett-howard) | G | Dec 19 | Out | Dec 17: Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com. |
+| [Kyrie Irving](https://www.espn.com/nba/player/_/id/6442/kyrie-irving) | G | Dec 19 | Out | Dec 17: Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management. |
 | [P.J. Washington](https://www.espn.com/nba/player/_/id/4278078/pj-washington) | F | Dec 26 | Out | Dec 16: Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports. |
-| [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 17 | Out | Dec 16: De Larrea (knee) has been ruled out for Wednesday's game against the Nets. |
 | [Dereck Lively II](https://www.espn.com/nba/player/_/id/4683688/dereck-lively-ii) | C | Dec 22 | Out | Dec 7: Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks. |
 | [Tarik Biberovic](https://www.espn.com/nba/player/_/id/5148538/tarik-biberovic) | F | Dec 22 | Out | Dec 1: Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic. |
 
-![Image 38: Denver Nuggets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/den.png&h=40&w=40)Denver Nuggets
+![Image 18: Denver Nuggets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/den.png&h=40&w=40)Denver Nuggets
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Rui Hachimura](https://www.espn.com/nba/player/_/id/4066648/rui-hachimura) | F | Dec 17 | Day-To-Day | Dec 17: The Clippers are trading Hachimura to the Nuggets for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick, Shams Charania of ESPN reports. |
-| [Derrick Jones Jr.](https://www.espn.com/nba/player/_/id/3936099/derrick-jones-jr) | F | Dec 17 | Day-To-Day | Dec 17: Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports. |
-| [Kris Dunn](https://www.espn.com/nba/player/_/id/2991139/kris-dunn) | G | Dec 17 | Day-To-Day | Dec 17: Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports. |
+| [Rui Hachimura](https://www.espn.com/nba/player/_/id/4066648/rui-hachimura) | F | Dec 19 | Out | Dec 17: Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post. |
+| [Derrick Jones Jr.](https://www.espn.com/nba/player/_/id/3936099/derrick-jones-jr) | F | Dec 19 | Out | Dec 17: Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post. |
+| [Kris Dunn](https://www.espn.com/nba/player/_/id/2991139/kris-dunn) | G | Dec 19 | Out | Dec 17: Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post. |
 | [Spencer Jones](https://www.espn.com/nba/player/_/id/4592427/spencer-jones) | F | Dec 23 | Out | Dec 16: Jones (thumb) has been ruled out for Thursday's game against the Hawks. |
 
-![Image 39: Detroit Pistons](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/det.png&h=40&w=40)Detroit Pistons
+![Image 19: Detroit Pistons](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/det.png&h=40&w=40)Detroit Pistons
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -199,7 +148,7 @@ Final
 | [Cade Cunningham](https://www.espn.com/nba/player/_/id/4432166/cade-cunningham) | G | Dec 27 | Out | Dec 10: Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN. |
 | [Taurean Prince](https://www.espn.com/nba/player/_/id/2990962/taurean-prince) | F | Dec 27 | Out | Nov 24: Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports. |
 
-![Image 40: Golden State Warriors](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/gs.png&h=40&w=40)Golden State Warriors
+![Image 20: Golden State Warriors](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/gs.png&h=40&w=40)Golden State Warriors
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -209,22 +158,23 @@ Final
 | [Jimmy Butler III](https://www.espn.com/nba/player/_/id/6430/jimmy-butler-iii) | F | Jan 15 | Out | Dec 10: Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks. |
 | [Kristaps Porzingis](https://www.espn.com/nba/player/_/id/3102531/kristaps-porzingis) | C | Jan 2 | Out | Nov 6: Porzingis announced on his social media that he's stepping away from basketball. |
 
-![Image 41: Houston Rockets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/hou.png&h=40&w=40)Houston Rockets
+![Image 21: Houston Rockets](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/hou.png&h=40&w=40)Houston Rockets
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Steven Adams](https://www.espn.com/nba/player/_/id/2991235/steven-adams) | C | Dec 18 | Day-To-Day | Dec 17: Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes. |
 
-![Image 42: Indiana Pacers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ind.png&h=40&w=40)Indiana Pacers
+![Image 22: Indiana Pacers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ind.png&h=40&w=40)Indiana Pacers
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Tyrese Haliburton](https://www.espn.com/nba/player/_/id/4396993/tyrese-haliburton) | G | Dec 17 | Day-To-Day | Dec 16: Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports. |
-| [Johnny Furphy](https://www.espn.com/nba/player/_/id/5157066/johnny-furphy) | G | Dec 17 | Out | Dec 16: Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday. |
+| [Johnny Furphy](https://www.espn.com/nba/player/_/id/5157066/johnny-furphy) | G | Dec 20 | Out | Dec 17: Furphy (reconditioning) has been ruled out for Thursday's game against Portland. |
+| [Tyrese Haliburton](https://www.espn.com/nba/player/_/id/4396993/tyrese-haliburton) | G | Dec 20 | Out | Dec 17: Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star. |
+| [T.J. McConnell](https://www.espn.com/nba/player/_/id/2530530/tj-mcconnell) | G | Dec 17 | Day-To-Day | Dec 17: McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers. |
 | [Quenton Jackson](https://www.espn.com/nba/player/_/id/4592829/quenton-jackson) | G | Mar 2 | Out | Dec 4: Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star. |
 | [Ben Sheppard](https://www.espn.com/nba/player/_/id/4433076/ben-sheppard) | G | Jan 2 | Out | Oct 28: Head coach Rick Carlise confirmed Sheppard will miss "months" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports. |
 
-![Image 43: LA Clippers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/lac.png&h=40&w=40)LA Clippers
+![Image 23: LA Clippers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/lac.png&h=40&w=40)LA Clippers
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -234,14 +184,14 @@ Final
 | [Bradley Beal](https://www.espn.com/nba/player/_/id/6580/bradley-beal) | G | Dec 31 | Out | Oct 14: Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports. |
 | [Jordan Miller](https://www.espn.com/nba/player/_/id/4396818/jordan-miller) | G | Mar 2 | Out | Aug 26: Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic. |
 
-![Image 44: Los Angeles Lakers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/lal.png&h=40&w=40)Los Angeles Lakers
+![Image 24: Los Angeles Lakers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/lal.png&h=40&w=40)Los Angeles Lakers
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Bronny James](https://www.espn.com/nba/player/_/id/4683774/bronny-james) | G | Dec 18 | Day-To-Day | Dec 17: James (illness) is out for Wednesday's game in Minnesota. |
 | [Cameron Carr](https://www.espn.com/nba/player/_/id/5113969/cameron-carr) | G | Dec 18 | Day-To-Day | Dec 17: Carr (illness) won't play in Wednesday's game against the Timberwolves. |
 
-![Image 45: Memphis Grizzlies](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mem.png&h=40&w=40)Memphis Grizzlies
+![Image 25: Memphis Grizzlies](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mem.png&h=40&w=40)Memphis Grizzlies
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -253,17 +203,16 @@ Final
 | [GG Jackson](https://www.espn.com/nba/player/_/id/5105550/gg-jackson) | F | Jan 18 | Out | Nov 17: Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months. |
 | [Richie Saunders](https://www.espn.com/nba/player/_/id/5105462/richie-saunders) | G | Jan 18 | Out | Nov 7: Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports. |
 
-![Image 46: Milwaukee Bucks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mil.png&h=40&w=40)Milwaukee Bucks
+![Image 26: Milwaukee Bucks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mil.png&h=40&w=40)Milwaukee Bucks
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Kasparas Jakucionis](https://www.espn.com/nba/player/_/id/5214640/kasparas-jakucionis) | G | Dec 18 | Day-To-Day | Dec 17: Jakucionis was assigned to the G League's Wisconsin Herd on Friday. |
 | [Nate Ament](https://www.espn.com/nba/player/_/id/5164559/nate-ament) | F | Dec 18 | Day-To-Day | Dec 17: Ament (back) is listed as out for Wednesday's game against the Rockets. |
 | [Jaime Jaquez Jr.](https://www.espn.com/nba/player/_/id/4432848/jaime-jaquez-jr) | F | Dec 18 | Day-To-Day | Dec 17: Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets. |
 | [Kyle Kuzma](https://www.espn.com/nba/player/_/id/3134907/kyle-kuzma) | F | Dec 18 | Out | Dec 16: Kuzma (groin) has been ruled out for Wednesday's game against the Rockets. |
 | [Myles Turner](https://www.espn.com/nba/player/_/id/3133628/myles-turner) | C | Jan 12 | Out | Nov 30: The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks. |
 
-![Image 47: Minnesota Timberwolves](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/min.png&h=40&w=40)Minnesota Timberwolves
+![Image 27: Minnesota Timberwolves](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/min.png&h=40&w=40)Minnesota Timberwolves
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -273,15 +222,16 @@ Final
 | [Donte DiVincenzo](https://www.espn.com/nba/player/_/id/3934673/donte-divincenzo) | G | Jan 3 | Out | Dec 7: DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday. |
 | [Anthony Edwards](https://www.espn.com/nba/player/_/id/4594268/anthony-edwards) | G | Dec 21 | Out | Oct 29: Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced. |
 
-![Image 48: New Orleans Pelicans](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/no.png&h=40&w=40)New Orleans Pelicans
+![Image 28: New Orleans Pelicans](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/no.png&h=40&w=40)New Orleans Pelicans
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Dec 26 | Out | Dec 17: Mathurin (foot) has been ruled out for Friday's game against the Kings. |
+| [Karlo Matkovic](https://www.espn.com/nba/player/_/id/4997538/karlo-matkovic) | F | Dec 26 | Out | Dec 17: Matkovic (Achilles) has been ruled out for Friday's game against the Kings. |
+| [Bryce McGowens](https://www.espn.com/nba/player/_/id/4576086/bryce-mcgowens) | G | Dec 18 | Day-To-Day | Dec 17: McGowens (illness) is questionable for Friday's game against the Kings. |
 | [AJ Johnson](https://www.espn.com/nba/player/_/id/5170947/aj-johnson) | G | Dec 27 | Day-To-Day | Dec 16: New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday. |
-| [Karlo Matkovic](https://www.espn.com/nba/player/_/id/4997538/karlo-matkovic) | F | Dec 18 | Out | Dec 15: Matkovic (Achilles) won't play in Wednesday's game against the Knicks. |
-| [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Dec 18 | Out | Dec 15: Mathurin (foot) has been ruled out for Wednesday's game against the Knicks. |
 
-![Image 49: New York Knicks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ny.png&h=40&w=40)New York Knicks
+![Image 29: New York Knicks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ny.png&h=40&w=40)New York Knicks
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -289,7 +239,7 @@ Final
 | [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 23 | Out | Dec 16: Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports. |
 | [Miles McBride](https://www.espn.com/nba/player/_/id/4431823/miles-mcbride) | G | Dec 18 | Out | Dec 15: McBride (groin) won't play Wednesday in New Orleans. |
 
-![Image 50: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
+![Image 30: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -300,7 +250,7 @@ Final
 | [Cason Wallace](https://www.espn.com/nba/player/_/id/4683692/cason-wallace) | G | Mar 2 | Out | Oct 30: Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports. |
 | [Chet Holmgren](https://www.espn.com/nba/player/_/id/4433255/chet-holmgren) | C | Jan 2 | Out | Oct 30: Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports. |
 
-![Image 51: Orlando Magic](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/orl.png&h=40&w=40)Orlando Magic
+![Image 31: Orlando Magic](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/orl.png&h=40&w=40)Orlando Magic
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -310,16 +260,17 @@ Final
 | [Franz Wagner](https://www.espn.com/nba/player/_/id/4566434/franz-wagner) | F | Dec 23 | Out | Dec 13: Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports. |
 | [Izaiyah Nelson](https://www.espn.com/nba/player/_/id/5107251/izaiyah-nelson) | F | Jan 1 | Out | Dec 10: Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports. |
 
-![Image 52: Philadelphia 76ers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phi.png&h=40&w=40)Philadelphia 76ers
+![Image 32: Philadelphia 76ers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phi.png&h=40&w=40)Philadelphia 76ers
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Labaron Philon Jr.](https://www.espn.com/nba/player/_/id/4873090/labaron-philon-jr) | G | Dec 17 | Day-To-Day | Dec 17: Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks. |
+| [Jabari Walker](https://www.espn.com/nba/player/_/id/4432446/jabari-walker) | F | Dec 17 | Day-To-Day | Dec 17: Walker (illness) has been downgraded to questionable for Thursday's game against Dallas. |
 | [Jaylen Brown](https://www.espn.com/nba/player/_/id/3917376/jaylen-brown) | G | Dec 17 | Out | Dec 16: Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports. |
-| [Labaron Philon Jr.](https://www.espn.com/nba/player/_/id/4873090/labaron-philon-jr) | G | Dec 17 | Day-To-Day | Dec 16: Philon (illness) is questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports. |
 | [Dean Wade](https://www.espn.com/nba/player/_/id/3912848/dean-wade) | F | Dec 17 | Out | Dec 16: Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
 
-![Image 53: Phoenix Suns](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phx.png&h=40&w=40)Phoenix Suns
+![Image 33: Phoenix Suns](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phx.png&h=40&w=40)Phoenix Suns
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -328,7 +279,7 @@ Final
 | [Collin Gillespie](https://www.espn.com/nba/player/_/id/4278585/collin-gillespie) | G | Dec 18 | Day-To-Day | Dec 17: Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com. |
 | [Mark Williams](https://www.espn.com/nba/player/_/id/4701232/mark-williams) | C | Feb 3 | Out | Sep 11: Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports. |
 
-![Image 54: Portland Trail Blazers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/por.png&h=40&w=40)Portland Trail Blazers
+![Image 34: Portland Trail Blazers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/por.png&h=40&w=40)Portland Trail Blazers
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -338,13 +289,13 @@ Final
 | [Vit Krejci](https://www.espn.com/nba/player/_/id/4578893/vit-krejci) | G | Jan 12 | Out | Nov 11: Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports. |
 | [Shaedon Sharpe](https://www.espn.com/nba/player/_/id/4914336/shaedon-sharpe) | G | Mar 2 | Out | Aug 24: Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN. |
 
-![Image 55: Sacramento Kings](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sac.png&h=40&w=40)Sacramento Kings
+![Image 35: Sacramento Kings](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sac.png&h=40&w=40)Sacramento Kings
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Ben Simmons](https://www.espn.com/nba/player/_/id/3907387/ben-simmons) | G | Oct 1 | Out | Oct 21: Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports. |
 
-![Image 56: San Antonio Spurs](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sa.png&h=40&w=40)San Antonio Spurs
+![Image 36: San Antonio Spurs](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sa.png&h=40&w=40)San Antonio Spurs
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -354,24 +305,25 @@ Final
 | [De'Aaron Fox](https://www.espn.com/nba/player/_/id/4066259/deaaron-fox) | G | Jan 6 | Out | Dec 14: Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports. |
 | [Keldon Johnson](https://www.espn.com/nba/player/_/id/4395723/keldon-johnson) | F | Jan 1 | Out | Dec 10: Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports. |
 
-![Image 57: Toronto Raptors](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/tor.png&h=40&w=40)Toronto Raptors
+![Image 37: Toronto Raptors](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/tor.png&h=40&w=40)Toronto Raptors
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Scottie Barnes](https://www.espn.com/nba/player/_/id/4433134/scottie-barnes) | F | Dec 18 | Day-To-Day | Dec 17: Barnes (knee) is feeling better Thursday, Josh Lewenberg of TSN.ca reports. |
+| [Kawhi Leonard](https://www.espn.com/nba/player/_/id/6450/kawhi-leonard) | F | Feb 26 | Out | Dec 17: Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports. |
+| [Kevin McCullar Jr.](https://www.espn.com/nba/player/_/id/4411057/kevin-mccullar-jr) | G | Dec 20 | Day-To-Day | Dec 17: McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards. |
 | [Jamison Battle](https://www.espn.com/nba/player/_/id/4431893/jamison-battle) | F | Dec 18 | Day-To-Day | Dec 17: Battle (back) has been ruled out for Wednesday's game against the Spurs, Zulfi Sheikh reports. |
-| [Scottie Barnes](https://www.espn.com/nba/player/_/id/4433134/scottie-barnes) | F | Dec 18 | Day-To-Day | Dec 17: Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion. |
 | [Collin Murray-Boyles](https://www.espn.com/nba/player/_/id/5093267/collin-murray-boyles) | F | Dec 18 | Out | Dec 16: Murray-Boyles (leg) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports. |
-| [Kawhi Leonard](https://www.espn.com/nba/player/_/id/6450/kawhi-leonard) | F | Dec 22 | Out | Dec 15: Leonard (knee) was recalled from the G League's Raptors 905 on Monday. |
 | [Trayce Jackson-Davis](https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis) | F | Dec 22 | Out | Dec 7: Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports. |
 
-![Image 58: Utah Jazz](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/utah.png&h=40&w=40)Utah Jazz
+![Image 38: Utah Jazz](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/utah.png&h=40&w=40)Utah Jazz
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Darryn Peterson](https://www.espn.com/nba/player/_/id/5041955/darryn-peterson) | G | Dec 23 | Out | Dec 15: Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports. |
 | [Josh Green](https://www.espn.com/nba/player/_/id/4432811/josh-green) | G | Dec 23 | Out | Dec 5: Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports. |
 
-![Image 59: Washington Wizards](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/wsh.png&h=40&w=40)Washington Wizards
+![Image 39: Washington Wizards](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/wsh.png&h=40&w=40)Washington Wizards
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -381,17 +333,45 @@ Final
 
 Data Provided by Rotowire
 
+Sponsored Headlines
+
+[](https://skinscience-journal.com/t/i-followed-my-husband-across-town)[Her Friend Came Back From Seoul With One Habit American Women Skip Cellu | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://skinscience-journal.com/t/i-followed-my-husband-across-town "Her Friend Came Back From Seoul With One Habit American Women Skip")
+
+[](https://freshstartinfo.org/january-tax-relief-deadline)[Thursday: IRS Forgiving Millions Before December 31st Deadline Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "Thursday: IRS Forgiving Millions Before December 31st Deadline")
+
+[](https://freshstartinfo.org/january-tax-relief-deadline)[Thursday: IRS Forgives Millions In Tax Debt Before Deadline Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "Thursday: IRS Forgives Millions In Tax Debt Before Deadline")
+
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
+
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
+
+[](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18)[South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)Check rates now—many drivers are paying more than they need to.The Penguin Insurnce | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Click Here](https://ucyfx.com/a2bf24a0-5ac6-4918-9283-4579ae7bcb18 "South Carolina: Worst ZIP Codes For Car Insurance (Is Yours On The List?)")
+
+[](https://articles.usautoinsurancenow.com/)[North Charleston, South Carolina: Notice for cars used less than 30 miles/day Auto insurance rates can differ widely depending on your zip code. A quick check can show you which companies are offering attractive rates in your area right now. Spend a minute comparing options and see what’s available near you.US Auto Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://articles.usautoinsurancenow.com/ "North Charleston, South Carolina: Notice for cars used less than 30 miles/day")
+
+[](https://truevitalhub.com/ttadvtab)[His ear exam was normal. So why won't the ringing stop?Vital Hub - Ear | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://truevitalhub.com/ttadvtab "His ear exam was normal. So why won't the ringing stop?")
+
+[](https://dailynewsnational.com/tr-tb-adv2)[Why This Emergency Gadget Is Top Seller This Season TheGreatProject | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://dailynewsnational.com/tr-tb-adv2 "Why This Emergency Gadget Is Top Seller This Season")
+
 ### NBA News
 
-[![Image 60: 'Foundational part of the team's success': Celtics re-sign Brad Stevens](https://a.espncdn.com/combiner/i?img=/photo/2026/0428/r1650510_1296x729_16-9.jpg&w=220) ## 'Foundational part of the team's success': Celtics re-sign Brad Stevens The Celtics have re-signed president of basketball operations Brad Stevens to a multiyear extension, continuing his ties to the franchise for a 15th season and beyond. * 16m](https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension)
+[![Image 40: Raptors' Leonard out two months after undergoing knee procedure](https://a.espncdn.com/combiner/i?img=/photo/2026/1025/r1736163_600x400_3-2.jpg&w=220) ## Raptors' Leonard out two months after undergoing knee procedure Raptors star Kawhi Leonard underwent an arthroscopic procedure to address his swelling left knee and will miss at least two months, the team announced Thursday. * 15m * Jamal Collier](https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure)
 
-[![Image 61: Fantasy basketball: How to find streamers worthy of a permanent roster spots](https://a.espncdn.com/combiner/i?img=/photo/2026/1216/r1760944_1296x729_16-9.jpg&w=220) ## Fantasy basketball: How to find streamers worthy of a permanent roster spots Jim McCormick looks at players who are worthy of shedding the "streamer" label in fantasy basketball. * 2h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50802613/fantasy-basketball-streamers-worth-keeping)
+[![Image 41: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1217/r1761052_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline. * 24m * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
 
-[![Image 62: The Jeff Teague experience: From NBA All-Star to podcast star to coach](https://a.espncdn.com/combiner/i?img=/photo/2026/1208/nba_teague_experience_16x9.jpg&w=220) ## The Jeff Teague experience: From NBA All-Star to podcast star to coach The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court? * 1h * Jason Jordan](https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast)
+[![Image 42: Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5](https://a.espncdn.com/combiner/i?img=/photo/2026/1217/r1761276_1296x729_16-9.jpg&w=220) ## Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5 Updated fantasy basketball rankings for H2H category and roto leagues reflect Donovan Mitchell's across-the-board contributions. * 2h * Andre Snellings](https://www.espn.com/fantasy/basketball/story/_/id/49959975/fantasy-basketball-roto-category-league-rankings-2026-27-nba-season)
 
 [All NBA News](https://www.espn.com/nba/)
 
-![Image 63: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
+Sponsored Headlines
+
+[](https://skinscience-journal.com/t/i-followed-my-husband-across-town)[Massage This Korean Oil Into Crepey Skin For 1 Minute Tonight No Cream, No Lotion. A Few Drops Of Oil, Then Straight To Bed Cellu | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://skinscience-journal.com/t/i-followed-my-husband-across-town "Massage This Korean Oil Into Crepey Skin For 1 Minute Tonight")
+
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Cook Thanksgiving 2026 Without The Toxins South Carolina Officials Are Targeting A doctor threw out her non-stick pans, then spent six months failing to replace them. The answer came from a lab that can't risk contamination.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Cook Thanksgiving 2026 Without The Toxins South Carolina Officials Are Targeting")
+
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)")
+
+![Image 43: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
 *   [Terms of Use](https://disneytermsofuse.com/english/)
 *   [Privacy Policy](https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/)
@@ -409,7 +389,7 @@ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit 
 
 Copyright: © 2026 ESPN Enterprises, LLC. All rights reserved.
 
-![Image 64: Company Logo](https://cdn.cookielaw.org/logos/static/ot_company_logo.png)
+![Image 44: Company Logo](https://cdn.cookielaw.org/logos/static/ot_company_logo.png)
 
 ## Notice of Right to Opt Out of Sale/Sharing
 
@@ -447,5 +427,5 @@ Consent Leg.Interest
 
 Submit
 
-[![Image 65: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
+[![Image 45: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 

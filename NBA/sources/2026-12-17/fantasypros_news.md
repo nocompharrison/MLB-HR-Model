@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-17 11:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-17 16:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,174 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![T.J. McConnell](https://images.fantasypros.com/images/players/nba/3083/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tj-mcconnell.php)
+G - IND
+[» Rankings](https://www.fantasypros.com/nba/players/tj-mcconnell.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/tj-mcconnell.php)  
+[» More News](https://www.fantasypros.com/nba/news/tj-mcconnell.php)
+[T.J. McConnell listed questionable Thursday ](https://www.fantasypros.com/nba/news/627268/tj-mcconnell-listed-questionable-thursday.php)  
+
+Thu, Dec 17th 2:19pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+T.J. McConnell is listed as questionable for Thursday’s game against the Trail Blazers. 
+**_Fantasy Impact:_** McConnell played 16 minutes in Wednesday’s win over the Warriors. His status is uncertain for the second game of the back-to-back. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Sergio De Larrea](https://images.fantasypros.com/images/players/nba/6542/headshot/100x100.png)](https://www.fantasypros.com/nba/players/sergio-delarrea.php)
+G - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/sergio-delarrea.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/sergio-delarrea.php)  
+[» More News](https://www.fantasypros.com/nba/news/sergio-delarrea.php)
+[Sergio De Larrea (knee) listed doubtful Thursday ](https://www.fantasypros.com/nba/news/627267/sergio-de-larrea-knee-listed-doubtful-thursday.php)  
+
+Thu, Dec 17th 2:18pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Sergio De Larrea is listed as doubtful for Thursday’s game against the 76ers. 
+**_Fantasy Impact:_** De Larrea remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kyrie Irving](https://images.fantasypros.com/images/players/nba/2074/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kyrie-irving.php)
+G - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/kyrie-irving.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kyrie-irving.php)  
+[» More News](https://www.fantasypros.com/nba/news/kyrie-irving.php)
+[Kyrie Irving (knee) ruled out Thursday ](https://www.fantasypros.com/nba/news/627266/kyrie-irving-knee-ruled-out-thursday.php)  
+
+Thu, Dec 17th 2:18pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Kyrie Irving has been ruled out for Thursday’s game against the 76ers. 
+**_Fantasy Impact:_** Irving will sit the second game of the back-to-back after leaving Wednesday's game early. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Scottie Barnes](https://images.fantasypros.com/images/players/nba/5318/headshot/100x100.png)](https://www.fantasypros.com/nba/players/scottie-barnes.php)
+F - TOR
+[» Rankings](https://www.fantasypros.com/nba/players/scottie-barnes.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/scottie-barnes.php)  
+[» More News](https://www.fantasypros.com/nba/news/scottie-barnes.php)
+[Scottie Barnes (knee) undergoing MRI Thursday ](https://www.fantasypros.com/nba/news/627250/scottie-barnes-knee-undergoing-mri-thursday.php)  
+
+Thu, Dec 17th 1:26pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Scottie Barnes is scheduled to undergo an MRI on his knee on Thursday. (Source: [Josh Lewenberg on Twitter](https://x.com/JLew1050/status/2133621985758323164))
+**_Fantasy Impact:_** Barnes had to be helped off the court on Wednesday following a knee injury. There should be an update on his status later in the week. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Labaron Philon Jr.](https://images.fantasypros.com/images/players/nba/6612/headshot/100x100.png)](https://www.fantasypros.com/nba/players/labaron-philon-jr.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/labaron-philon-jr.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/labaron-philon-jr.php)  
+[» More News](https://www.fantasypros.com/nba/news/labaron-philon-jr.php)
+[Labaron Philon Jr. (illness) now probable Thursday ](https://www.fantasypros.com/nba/news/627246/labaron-philon-jr-illness-now-probable-thursday.php)  
+
+Thu, Dec 17th 1:17pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Labaron Philon Jr. is now probable for Thursday’s game against the Mavericks.
+**_Fantasy Impact:_** Philon is on track to be good to go. He remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jabari Walker](https://images.fantasypros.com/images/players/nba/5483/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jabari-walker.php)
+F - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jabari-walker.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jabari-walker.php)  
+[» More News](https://www.fantasypros.com/nba/news/jabari-walker.php)
+[Jabari Walker (illness) now questionable Thursday ](https://www.fantasypros.com/nba/news/627245/jabari-walker-illness-now-questionable-thursday.php)  
+
+Thu, Dec 17th 1:16pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jabari Walker is now questionable for Thursday’s game against the Mavericks.
+**_Fantasy Impact:_** Walker is a late addition to the injury report due to an illness. His status will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Julius Randle](https://images.fantasypros.com/images/players/nba/2852/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julius-randle.php)
+F - BKN
+[» Rankings](https://www.fantasypros.com/nba/players/julius-randle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/julius-randle.php)  
+[» More News](https://www.fantasypros.com/nba/news/julius-randle.php)
+[Julius Randle drops 28 points Wednesday ](https://www.fantasypros.com/nba/news/627244/julius-randle-drops-28-points-wednesday.php)  
+
+Thu, Dec 17th 1:15pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Julius Randle scored 28 points (9-14 FG, 2-4 3PT, 8-8 FT) to go along with five rebounds, three assists and two steals in the Nets 124-118 loss against the Mavericks. 
+**_Fantasy Impact:_** Randle posted one of his more efficient shooting performances of the season. He has remained inefficient overall on the year. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Naji Marshall](https://images.fantasypros.com/images/players/nba/5187/headshot/100x100.png)](https://www.fantasypros.com/nba/players/naji-marshall.php)
+F - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/naji-marshall.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/naji-marshall.php)  
+[» More News](https://www.fantasypros.com/nba/news/naji-marshall.php)
+[Naji Marshall drops 24 points Wednesday ](https://www.fantasypros.com/nba/news/627243/naji-marshall-drops-24-points-wednesday.php)  
+
+Thu, Dec 17th 1:13pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Naji Marshall scored 24 points (7-11 FG, 3-6 3PT, 7-8 FT) to go along with one assist and three steals in the Mavericks 124-118 win over the Nets. 
+**_Fantasy Impact:_** Marshall saw more opportunity with Kyrie Irving leaving the game early. He hadn't been a big part of the rotation until Wednesday. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Desmond Bane](https://images.fantasypros.com/images/players/nba/5269/headshot/100x100.png)](https://www.fantasypros.com/nba/players/desmond-bane.php)
+G - ORL
+[» Rankings](https://www.fantasypros.com/nba/players/desmond-bane.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/desmond-bane.php)  
+[» More News](https://www.fantasypros.com/nba/news/desmond-bane.php)
+[Desmond Bane knocks down seven shots from deep Wednesday ](https://www.fantasypros.com/nba/news/627242/desmond-bane-knocks-down-seven-shots-from-deep-wednesday.php)  
+
+Thu, Dec 17th 1:10pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Desmond Bane scored 22 points (7-12 FG, 7-11 3PT, 1-2 FT) to go along with three rebounds and three assists in the 130-112 loss for the Magic against the Cavaliers. 
+**_Fantasy Impact:_** Bane was on fire from deep. He tied his season-high in shots made from deep, hitting at least four three-point shots in four straight games. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Evan Mobley](https://images.fantasypros.com/images/players/nba/5316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/evan-mobley.php)
+F - CLE
+[» Rankings](https://www.fantasypros.com/nba/players/evan-mobley.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/evan-mobley.php)  
+[» More News](https://www.fantasypros.com/nba/news/evan-mobley.php)
+[Evan Mobley records double-double Wednesday ](https://www.fantasypros.com/nba/news/627241/evan-mobley-records-double-double-wednesday.php)  
+
+Thu, Dec 17th 1:08pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Evan Mobley scored 24 points (10-17 FG, 3-4 3PT, 1-2 FT) to go along with 12 rebounds, two assists and one block in the Cavaliers 130-112 win over the Magic. 
+**_Fantasy Impact:_** Mobley played in both games of the back-to-back to Cleveland. He remains a steady source of points and rebounds for fantasy managers. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jalen Duren](https://images.fantasypros.com/images/players/nba/5487/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-duren.php)
+C - DET
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-duren.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-duren.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-duren.php)
+[Jalen Duren plays 17 minutes in return Wednesday ](https://www.fantasypros.com/nba/news/627240/jalen-duren-plays-17-minutes-return-wednesday.php)  
+
+Thu, Dec 17th 1:05pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jalen Duren scored 11 points (3-8 FG, 2-2 3PT, 3-4 FT) to go along with six rebounds, three assists and one block in the Pistons 120-108 loss against the Suns. 
+**_Fantasy Impact:_** Duren was limited to 17 minutes in his first game back. He'll likely continue to be limited for at least a couple more games. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Devin Booker](https://images.fantasypros.com/images/players/nba/3024/headshot/100x100.png)](https://www.fantasypros.com/nba/players/devin-booker.php)
+G - PHO
+[» Rankings](https://www.fantasypros.com/nba/players/devin-booker.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/devin-booker.php)  
+[» More News](https://www.fantasypros.com/nba/news/devin-booker.php)
+[Devin Booker explodes for 40 points Wednesday ](https://www.fantasypros.com/nba/news/627239/devin-booker-explodes-40-points-wednesday.php)  
+
+Thu, Dec 17th 1:03pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Devin Booker scored 40 points (13-29 FG, 2-7 3PT, 12-13 FT) to go along with four rebounds, four assists and two steals in the Suns 120-108 win over the Pistons. 
+**_Fantasy Impact:_** Booker recorded his second 40-point performance of the season. He continues to lead the way as a scorer for the Suns on a nightly basis. 
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Brayden Burries](https://images.fantasypros.com/images/players/nba/6511/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brayden-burries.php)
 G - MIL
 [» Rankings](https://www.fantasypros.com/nba/players/brayden-burries.php)  
@@ -116,174 +284,6 @@ Thu, Dec 17th 9:15am EST
 By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
 OG Anunoby scored 20 points (7-16 FG, 2-7 3P, 4-4 FT) with 10 rebounds and two assists in the Knicks’ 114-113 win over the Pelicans.
 **_Fantasy Impact:_** Anunoby was the only other player in this game to achieve a double-double other than the master of double-doubles himself; Karl-Anthony Towns. OG has averaged 19 PPG in December, nearly four points better than November’s average.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jabari Smith Jr.](https://images.fantasypros.com/images/players/nba/5482/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jabari-smith.php)
-F - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/jabari-smith.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jabari-smith.php)  
-[» More News](https://www.fantasypros.com/nba/news/jabari-smith.php)
-[Jabari Smith Jr. logs double-double in win Wednesday](https://www.fantasypros.com/nba/news/627220/jabari-smith-jr-logs-double-double-win-wednesday.php)  
-
-Thu, Dec 17th 9:13am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Jabari Smith Jr. scored 14 points (6-11 FG, 0-1 3PT, 2-2 FT) and grabbed ten rebounds in Wednesday's 122-111 win over the Milwaukee Bucks.
-**_Fantasy Impact:_** The Rockets were able to pick up a comfortable win over Milwaukee on Wednesday night. Smith played a big part in that, finishing with a 14-point double-double through just 24 minutes of action. He will continue to be a quality fantasy asset moving forward.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kevin Durant](https://images.fantasypros.com/images/players/nba/2331/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-durant.php)
-F - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/kevin-durant.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kevin-durant.php)  
-[» More News](https://www.fantasypros.com/nba/news/kevin-durant.php)
-[Kevin Durant leads team in scoring Wednesday](https://www.fantasypros.com/nba/news/627219/kevin-durant-leads-team-scoring-monday.php)  
-
-Thu, Dec 17th 9:10am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Kevin Durant scored 21 points (7-14 FG, 0-1 3PT, 7-8 FT) and dished out three assists in Wednesday night's 122-111 win over the Milwaukee Bucks.
-**_Fantasy Impact:_** Durant played well on Wednesday night, leading the team with 21 points scored through just 30 minutes of action. He is having a good season and will continue to be a great fantasy option moving forward, assuming he can stay healthy and on the court long-term.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Alperen Sengun](https://images.fantasypros.com/images/players/nba/5384/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)
-C - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/alperen-sengun-c.php)  
-[» More News](https://www.fantasypros.com/nba/news/alperen-sengun-c.php)
-[Alperen Sengun scored 15 points in win Wednesday](https://www.fantasypros.com/nba/news/627218/alperen-sengun-scored-15-points-win-wednesday.php)  
-
-Thu, Dec 17th 9:08am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Alperen Sengun scored 15 points (6-9 FG, 0-2 3PT, 3-6 FT) to go with six rebounds, five assists, and three steals in Wednesday's 122-111 win over the Milwaukee Bucks.
-**_Fantasy Impact:_** The big man saw 26 minutes of action on Wednesday. He was able to contribute pretty well in that time, finishing with 15 points, six rebounds, and five assists over the course of the game. Fantasy managers should be happy with his fantasy output in this game
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Ryan Conwell](https://images.fantasypros.com/images/players/nba/6544/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ryan-conwell.php)
-G - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/ryan-conwell.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/ryan-conwell.php)  
-[» More News](https://www.fantasypros.com/nba/news/ryan-conwell.php)
-[Ryan Conwell leads second unit in scoring Wednesday](https://www.fantasypros.com/nba/news/627217/ryan-conwell-leads-second-unit-scoring-wednesday.php)  
-
-Thu, Dec 17th 9:06am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Ryan Conwell scored 14 points (5-12 FG, 4-9 3PT) and logged two steals in Wednesday's 113-106 loss to the Memphis Grizzlies.
-**_Fantasy Impact:_** The rookie had another good game on Wednesday, leading the second unit with 14 points in a loss to the Grizzlies. He has been very involved recently and will likely continue to be a quality fantasy asset for the foreseeable future.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Davion Mitchell](https://images.fantasypros.com/images/players/nba/5332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/davion-mitchell.php)
-G - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/davion-mitchell.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/davion-mitchell.php)  
-[» More News](https://www.fantasypros.com/nba/news/davion-mitchell.php)
-[Davion Mitchell logs double-double in loss Wednesday](https://www.fantasypros.com/nba/news/627216/davion-mitchell-logs-double-double-loss-wednesday.php)  
-
-Thu, Dec 17th 9:04am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Davion Mitchell scored 16 points (7-14 FG, 1-5 3PT, 1-1 FT) to go with ten assists and six rebounds in Wednesday night's 113-106 loss to the Memphis Grizzlies.
-**_Fantasy Impact:_** Mitchell was a great all-around contributor on Wednesday night. He logged 16 points and six rebounds while also leading the team with ten assists on the night. He should continue to be a good fantasy option moving forward, assuming he remains healthy.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Bam Adebayo](https://images.fantasypros.com/images/players/nba/3332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/bam-adebayo.php)
-C - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/bam-adebayo.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/bam-adebayo.php)  
-[» More News](https://www.fantasypros.com/nba/news/bam-adebayo.php)
-[Bam Adebayo leads team in scoring Wednesday](https://www.fantasypros.com/nba/news/627215/bam-adebayo-leads-team-scoring-wednesday.php)  
-
-Thu, Dec 17th 8:58am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Bam Adebayo dropped 30 points (10-19 FG, 2-5 3PT, 8-8 FT) and grabbed five rebounds in Wednesday night's 113-106 loss to the Memphis Grizzlies.
-**_Fantasy Impact:_** Adebayo was Miami's leading scorer on Wednesday night, putting up 30 points in a tough loss at the hands of the Grizzlies. He wasn't able to do much outside of that, which left his fantasy total limited in the end.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
-F - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
-[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
-[Giannis Antetokounmpo grabs 20 rebounds in loss Monday](https://www.fantasypros.com/nba/news/627214/giannis-antetokounmpo-grabs-20-rebounds-loss-monday.php)  
-
-Thu, Dec 17th 8:56am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Giannis Antetokounmpo scored 12 points (6-11 FG, 0-4 FT) to go with 20 rebounds and two blocks in Monday night's 113-106 loss to the Memphis Grizzlies.
-**_Fantasy Impact:_** Antetokounmpo wasn't able to get much going as a scorer on Monday night, but he finished with 20 rebounds over the course of the night, which was the most on the team by a large margin. Fantasy managers should be satisfied with his fantasy total in this matchup, even if he got there in a slightly unorthodox way.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Cedric Coward](https://images.fantasypros.com/images/players/nba/6346/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cedric-coward.php)
-G - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/cedric-coward.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/cedric-coward.php)  
-[» More News](https://www.fantasypros.com/nba/news/cedric-coward.php)
-[Cedric Coward puts up 27 points in win Wednesday](https://www.fantasypros.com/nba/news/627213/cedric-coward-puts-up-27-points-win-wednesday.php)  
-
-Thu, Dec 17th 8:53am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Cedric Coward put up 27 points (12-22 FG, 2-9 3PT, 1-2 FT) to go with ten rebounds and four assists in Wednesday's 113-106 win over the Miami Heat.
-**_Fantasy Impact:_** Coward had a great game on Wednesday, logging a 27-point double-double and leading the Grizzlies to a big win over Miami. Fantasy managers should be well pleased with his performance in this matchup.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Isaiah Stewart](https://images.fantasypros.com/images/players/nba/5144/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-stewart.php)
-C - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/isaiah-stewart.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/isaiah-stewart.php)  
-[» More News](https://www.fantasypros.com/nba/news/isaiah-stewart.php)
-[Isaiah Stewart scores 11 points off bench Wednesday](https://www.fantasypros.com/nba/news/627212/isaiah-stewart-scores-11-points-off-bench-wednesday.php)  
-
-Thu, Dec 17th 8:51am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Isaiah Stewart scored 11 points (4-8 FG, 2-3 3PT, 1-1 FT) to go with five rebounds and two blocks in Wednesday night's 113-106 win over the Miami Heat.
-**_Fantasy Impact:_** Stewart saw 20 minutes of action off of the bench on Wednesday. He made use of that limited time, scoring 11 points to go with five rebounds and two blocks on the night. His modest role with the second unit will limit his fantasy upside moving forward, however.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jaylen Wells](https://images.fantasypros.com/images/players/nba/6207/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-wells.php)
-F - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/jaylen-wells.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jaylen-wells.php)  
-[» More News](https://www.fantasypros.com/nba/news/jaylen-wells.php)
-[Jaylen Wells inefficient in win Wednesday](https://www.fantasypros.com/nba/news/627211/jaylen-wells-inefficient-win-wednesday.php)  
-
-Thu, Dec 17th 8:49am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Jaylen Wells scored 11 points (4-15 FG, 2-9 3PT, 1-1 FT) and grabbed five rebounds in Wednesday's 113-106 win over the Miami Heat.
-**_Fantasy Impact:_** Wells was a starter for Memphis on Wednesday, but he was only able to contribute 11 points on very poor shooting splits. He didn't have a good fantasy total, and managers shouldn't have high expectations for him moving forward.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Cam Spencer](https://images.fantasypros.com/images/players/nba/6196/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cam-spencer.php)
-G - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/cam-spencer.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/cam-spencer.php)  
-[» More News](https://www.fantasypros.com/nba/news/cam-spencer.php)
-[Cam Spencer logs double-double Wednesday](https://www.fantasypros.com/nba/news/627210/cam-spencer-logs-double-double-wednesday.php)  
-
-Thu, Dec 17th 8:47am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Cam Spencer scored 20 points (5-15 FG, 3-10 3PT, 7-8 FT) to go with 11 assists and three steals in Wednesday night's 113-106 win over the Miami Heat.
-**_Fantasy Impact:_** The Grizzlies were able to pick up a nice win over Miami on Wednesday night. Spencer had a lot to do with that, scoring 20 points and leading the team with 11 assists en route to the victory. Fantasy managers should continue to view him as a quality asset for the foreseeable future.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Ja'Kobe Walter](https://images.fantasypros.com/images/players/nba/6151/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jakobe-walter.php)
-G - TOR
-[» Rankings](https://www.fantasypros.com/nba/players/jakobe-walter.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jakobe-walter.php)  
-[» More News](https://www.fantasypros.com/nba/news/jakobe-walter.php)
-[Ja'Kobe Walter leads bench in scoring Wednesday](https://www.fantasypros.com/nba/news/627209/jakobe-walter-leads-bench-scoring-wednesday.php)  
-
-Thu, Dec 17th 8:42am EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Ja'Kobe Walter scored 12 points (3-10 FG, 3-8 3PT, 3-3 FT) and dished out four assists in Wednesday's 106-93 loss to the San Antonio Spurs.
-**_Fantasy Impact:_** Walter came off of the bench on Wednesday. He was still able to make his mark on the game, leading the second unit with 12 points through 32 minutes of action. Moving forward, he should continue to be an involved rotational player for them.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
