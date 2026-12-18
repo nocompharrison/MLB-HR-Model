@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-18 | updated 2026-12-18 18:34 ET
+# NBA transcripts | 2026-12-18 | updated 2026-12-18 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 18 files in NBA/transcripts/2026-12-18:
 NBA/transcripts/2026-12-18/10Y9XkAHTno_PickDawgz_NEW_YORK_KNICKS_VS_WASHINGTON_WIZARDS_FREE_NBA_PICK_PREDICTION_The_Yan.txt
