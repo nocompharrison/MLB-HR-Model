@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-18 18:37 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-18 18:53 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-1h
+2h
 Link
 ![NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd00946f06ecf1dbad0273f45c0c0cf84ae346f57-7104x4736.jpg%3Frect%3D29%2C0%2C7047%2C3487%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
@@ -40,7 +40,7 @@ Thunder at Hornets — 7:00 p.m. ET
 Total Points
 Under
 U 211.5
--108
+-110
 Dec 19 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/oklahoma-city-thunder-@-charlotte-hornets-36443915)
 Odds/lines subject to change
 The [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster) are averaging just 94.8 possessions per 48 minutes, and their 108.2 offensive rating ranks near the bottom of the league. The [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/roster) have played at a 98.6 pace and are allowing 111.9 points per 100 possessions, so Charlotte may struggle to generate enough efficient scoring opportunities to push this total over. Even with the scoring upside of [Shai Gilgeous-Alexander](https://sportsbook.fanduel.com/teams/nba/roster/shai-gilgeousalexander-2656/player-props), a slow game in which the Hornets struggle offensively offers a plausible path to the under. Charlotte has gone under in 14 of its 25 games.
@@ -67,7 +67,7 @@ Suns at Bucks — 8:00 p.m. ET
 Spread
 Phoenix Suns
 -6.5
--110
+-115
 Dec 19 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-milwaukee-bucks-36443913)
 Odds/lines subject to change
 The [Milwaukee Bucks](https://sportsbook.fanduel.com/teams/nba/milwaukee-bucks/roster) enter Friday on a five-game skid and own the NBA’s worst defensive rating, surrendering 120.5 points per 100 possessions. That sets up well for [Devin Booker](https://sportsbook.fanduel.com/teams/nba/roster/devin-booker-2338/news) and the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster), who rank 10th in offensive efficiency (114.6) and have won consecutive games. Milwaukee is also just 4-10 at home and ranks 26th in offensive rating (109.9), despite [Tyler Herro](https://sportsbook.fanduel.com/teams/nba/roster/tyler-herro-2762/player-props) averaging 20.9 points per game. Phoenix has its own defensive shortcomings, but Milwaukee’s -10.6 net rating and struggles on both ends make the Suns an appealing favorite.
@@ -102,7 +102,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
-1h
+2h
 NBA best bets and picks for Friday. What are the top NBA predictions for today?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
 [NBA](https://www.fanduel.com/research/nba)
@@ -157,8 +157,8 @@ _Please note: lines and projections are subject to change throughout the day aft
 Knicks at Wizards — 7:00 PM ET
 Jalen Brunson - Points
 Jalen Brunson Under
-U 26.5
--102
+U 27.5
+-128
 Dec 19 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-washington-wizards-36443918)
 Odds/lines subject to change
 Despite a favorable matchup for the [New York Knicks](https://sportsbook.fanduel.com/teams/nba/new-york-knicks/roster) against the [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/roster), I like the under on [Jalen Brunson](https://sportsbook.fanduel.com/teams/nba/roster/jalen-brunson-2670)’s points prop. 
@@ -169,7 +169,7 @@ Cavaliers at Pistons — 7:30 PM ET
 Evan Mobley - Rebounds
 Evan Mobley Over
 O 8.5
--113
+-111
 Dec 19 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-detroit-pistons-36443920)
 Odds/lines subject to change
 [Evan Mobley](https://sportsbook.fanduel.com/teams/nba/roster/evan-mobley-2965) has averaged 10.0 rebounds in 35.4 minutes across his three appearances since returning from a toe injury for the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/roster). 
@@ -180,7 +180,7 @@ Bulls at Spurs — 8:00 PM ET
 Devin Vassell - Points
 Devin Vassell Over
 O 12.5
-+104
++100
 Dec 19 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-san-antonio-spurs-36443914)
 Odds/lines subject to change
 [Devin Vassell](https://sportsbook.fanduel.com/teams/nba/roster/devin-vassell-2875) is averaging 14.0 points in 33.6 minutes over his last five games with the [San Antonio Spurs](https://sportsbook.fanduel.com/teams/nba/san-antonio-spurs/roster), shooting 49% from the field in that stretch. 
@@ -237,7 +237,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
-1h
+2h
 NBA best bets and picks for Friday. What are the top NBA predictions for today?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
 [NBA](https://www.fanduel.com/research/nba)
@@ -297,7 +297,7 @@ Thunder at Hornets — 7:00 p.m. ET
 Total Points
 Under
 U 211.5
--108
+-110
 Dec 19 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/oklahoma-city-thunder-@-charlotte-hornets-36443915)
 Odds/lines subject to change
 The [Charlotte Hornets](https://sportsbook.fanduel.com/teams/nba/charlotte-hornets/roster) are averaging just 94.8 possessions per 48 minutes, and their 108.2 offensive rating ranks near the bottom of the league. The [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/roster) have played at a 98.6 pace and are allowing 111.9 points per 100 possessions, so Charlotte may struggle to generate enough efficient scoring opportunities to push this total over. Even with the scoring upside of [Shai Gilgeous-Alexander](https://sportsbook.fanduel.com/teams/nba/roster/shai-gilgeousalexander-2656/player-props), a slow game in which the Hornets struggle offensively offers a plausible path to the under. Charlotte has gone under in 14 of its 25 games.
@@ -324,7 +324,7 @@ Suns at Bucks — 8:00 p.m. ET
 Spread
 Phoenix Suns
 -6.5
--110
+-115
 Dec 19 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-milwaukee-bucks-36443913)
 Odds/lines subject to change
 The [Milwaukee Bucks](https://sportsbook.fanduel.com/teams/nba/milwaukee-bucks/roster) enter Friday on a five-game skid and own the NBA’s worst defensive rating, surrendering 120.5 points per 100 possessions. That sets up well for [Devin Booker](https://sportsbook.fanduel.com/teams/nba/roster/devin-booker-2338/news) and the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster), who rank 10th in offensive efficiency (114.6) and have won consecutive games. Milwaukee is also just 4-10 at home and ranks 26th in offensive rating (109.9), despite [Tyler Herro](https://sportsbook.fanduel.com/teams/nba/roster/tyler-herro-2762/player-props) averaging 20.9 points per game. Phoenix has its own defensive shortcomings, but Milwaukee’s -10.6 net rating and struggles on both ends make the Suns an appealing favorite.
@@ -359,7 +359,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
-1h
+2h
 NBA best bets and picks for Friday. What are the top NBA predictions for today?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
 [NBA](https://www.fanduel.com/research/nba)
@@ -412,7 +412,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### [Raptors Moneyline (-112)](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-toronto-raptors-36443924)
 Moneyline
 Toronto Raptors
-+136
++132
 Dec 19 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-toronto-raptors-36443924)
 Odds/lines subject to change
 Despite the difference in their win-loss records, the [Toronto Raptors](https://sportsbook.fanduel.com/teams/nba/toronto-raptors/odds) and [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/roster) have posted comparable efficiency numbers this season. Toronto has scored 111.0 points per 100 possessions while allowing 110.8, compared to 110.6 and 111.1, respectively, for Golden State.
@@ -422,7 +422,7 @@ The Warriors are just 4-10 against the spread on the road this season, and their
 ### [Yaxel Lendeborg 8+ Rebounds (+108)](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-toronto-raptors-36443924)
 8+ Rebounds
 [Yaxel Lendeborg](https://sportsbook.fanduel.com/teams/nba/roster/yaxel-lendeborg-3504)
-+104
++106
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-toronto-raptors-36443924)
 Odds/lines subject to change
@@ -452,7 +452,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
-1h
+2h
 NBA best bets and picks for Friday. What are the top NBA predictions for today?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1228,7 +1228,7 @@ START YOUR OWN WINNING STREAK
 # Heat vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 18
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-24h
+1d
 Link
 ![Heat vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 18](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F69a8a2a30983add1d9bf076d49c141b4f6f1afaa-4621x3081.jpg%3Frect%3D0%2C398%2C4621%2C2287%26w%3D964%26h%3D477&w=1920&q=100)
 ## Heat vs. Clippers Game Info
@@ -1238,7 +1238,7 @@ Link
   * **Coverage:** ClipperVision, WPLG, and Local10+
 
 
-The Miami Heat (17-9) are heavily favored (by 10.5 points) to continue a 10-game home win streak when they host the Los Angeles Clippers (5-20) on Friday, December 18, 2026 at 8 p.m. ET. The matchup has an over/under of 229.5 points.
+The Los Angeles Clippers (5-20) are heavy underdogs (+10.5) as they attempt to break a five-game losing streak when they visit the Miami Heat (17-9) at 8 p.m. ET on Friday, December 18, 2026 at Kaseya Center. The matchup airs on ClipperVision, WPLG, and Local10+. The matchup has an over/under of 230.5 points.
 ## Heat vs. Clippers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1248,30 +1248,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Heat win (74.5%)
 ## Heat vs. Clippers Betting Trends
-  * The Heat have compiled an 11-15-0 record against the spread this season.
-  * The Clippers have 14 wins against the spread in 25 games this season.
-  * Heat games have finished with a final combined score above the over/under 13 times out of 25 chances this season.
-  * Clippers games this year have gone over the point total 12 times in 25 opportunities (48%).
-  * Miami owns a better record against the spread at home (8-5-0) than it does in road games (3-10-0).
-  * At home, the Heat eclipse the over/under 61.5% of the time (eight of 13 games). They've hit the over in 38.5% of road games (five of 13 contests).
-  * Against the spread, Los Angeles has had better results away (8-6-0) than at home (6-5-0).
-  * Looking at the over/under, Clippers games have gone over seven of 11 times at home (63.6%), and five of 14 away (35.7%).
+  * The Heat have covered the spread 11 times over 26 games with a set spread.
+  * The Clippers have played 25 games, with 14 wins against the spread.
+  * Games involving the Heat have hit the over 13 times out of 25 chances this season.
+  * The Clippers have hit the over 48% of the time this year (12 of 25 games with a set point total).
+  * Against the spread, Miami has fared better at home, covering eight times in 13 home games, and three times in 13 road games.
+  * The Heat have eclipsed the total in a higher percentage of home games (61.5%) than games on the road (38.5%).
+  * Against the spread, Los Angeles has had better results on the road (8-6-0) than at home (6-5-0).
+  * Clippers games have finished above the over/under more frequently at home (seven times out of 11) than on the road (five of 14) this year.
 
 
 ## Heat Leaders
-  * Giannis Antetokounmpo is averaging 27.2 points, 5.3 assists and 13 rebounds.
-  * Bam Adebayo is averaging 19.6 points, 3.5 assists and 8.4 boards.
-  * Davion Mitchell averages 15.7 points, 2.5 rebounds and 8.9 assists, shooting 49.7% from the field and 41% from beyond the arc, with 2.1 made 3-pointers per contest.
-  * Klay Thompson is averaging 14.2 points, 2.3 assists and 1.9 rebounds.
-  * Bobby Portis Jr. is averaging 7.5 points, 5.5 boards and 1.1 assists.
+  * Giannis Antetokounmpo's numbers on the season are 27.2 points, 13.0 rebounds and 5.3 assists per game, shooting 60.3% from the floor (sixth in league).
+  * Bam Adebayo averages 19.6 points, 8.4 rebounds and 3.5 assists, shooting 52.6% from the field and 30.6% from beyond the arc, with 1.0 made treys per game.
+  * Davion Mitchell is averaging 15.7 points, 8.9 assists and 2.5 boards.
+  * Klay Thompson's numbers on the season are 14.2 points, 1.9 rebounds and 2.3 assists per contest, shooting 41.3% from the floor and 39.6% from beyond the arc, with an average of 3.6 made 3-pointers (third in NBA).
+  * Bobby Portis Jr. is averaging 7.5 points, 1.1 assists and 5.5 boards.
 
 
 ## Clippers Leaders
-  * Darius Garland is averaging 19.7 points, 2.1 boards and 6.7 assists for the Clippers.
-  * Brook Lopez's numbers on the season are 12.9 points, 5.1 boards and 1.7 assists per contest. He is sinking 49.6% of his shots from the field and 38.2% from beyond the arc, with an average of 1.6 triples.
-  * Per game, Aaron Gordon gives the Clippers 10 points, 4.9 boards and 2.4 assists, plus 0.8 steals and 0.5 blocks.
-  * Per game, Keaton Wagler gives the Clippers 11.1 points, 3.3 rebounds and 2.5 assists, plus 0.6 steals and 0.1 blocks.
-  * The Clippers get 7.6 points per game from Isaiah Jackson, plus 4.8 rebounds and 1.6 assists.
+  * Per game, Darius Garland gets the Clippers 19.7 points, 2.1 rebounds and 6.7 assists. He also averages 0.7 steals and 0.2 blocks.
+  * Brook Lopez averages 12.9 points, 5.1 rebounds and 1.7 assists. He is also draining 49.6% of his shots from the floor and 38.2% from beyond the arc, with 1.6 triples per contest.
+  * Keaton Wagler's numbers on the season are 11.1 points, 3.3 rebounds and 2.5 assists per game. He is draining 33.7% of his shots from the field and 31.7% from beyond the arc, with an average of 1.3 treys.
+  * The Clippers are receiving 7.6 points, 4.8 boards and 1.6 assists per game from Isaiah Jackson.
+  * Max Strus averages 7.3 points, 4.2 boards and 2.8 assists. He is making 32.8% of his shots from the floor and 34.7% from 3-point range, with 1.8 triples per game.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1281,7 +1281,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
-1h
+2h
 NBA best bets and picks for Friday. What are the top NBA predictions for today?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1316,7 +1316,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 4 Best NBA Player Prop Bets for Friday, Dec. 18
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-9h
+10h
 Link
 ![NBA Props Today: 4 Best NBA Player Prop Bets for Friday, Dec. 18](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fccc1a6e6f509b558e7d4c06c0aab40ca0a173359-4247x2831.jpg%3Frect%3D0%2C545%2C3235%2C1601%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -1337,7 +1337,7 @@ Knicks at Wizards — 7:00 PM ET
 Jalen Brunson - Points
 Jalen Brunson Under
 U 27.5
--125
+-128
 Dec 19 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-washington-wizards-36443918)
 Odds/lines subject to change
 Despite a favorable matchup for the [New York Knicks](https://sportsbook.fanduel.com/teams/nba/new-york-knicks/roster) against the [Washington Wizards](https://sportsbook.fanduel.com/teams/nba/washington-wizards/roster), I like the under on [Jalen Brunson](https://sportsbook.fanduel.com/teams/nba/roster/jalen-brunson-2670)’s points prop. 
@@ -1348,7 +1348,7 @@ Cavaliers at Pistons — 7:30 PM ET
 Evan Mobley - Rebounds
 Evan Mobley Over
 O 8.5
--113
+-111
 Dec 19 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-detroit-pistons-36443920)
 Odds/lines subject to change
 [Evan Mobley](https://sportsbook.fanduel.com/teams/nba/roster/evan-mobley-2965) has averaged 10.0 rebounds in 35.4 minutes across his three appearances since returning from a toe injury for the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/roster). 
@@ -1359,7 +1359,7 @@ Bulls at Spurs — 8:00 PM ET
 Devin Vassell - Points
 Devin Vassell Over
 O 12.5
-+104
++100
 Dec 19 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-san-antonio-spurs-36443914)
 Odds/lines subject to change
 [Devin Vassell](https://sportsbook.fanduel.com/teams/nba/roster/devin-vassell-2875) is averaging 14.0 points in 33.6 minutes over his last five games with the [San Antonio Spurs](https://sportsbook.fanduel.com/teams/nba/san-antonio-spurs/roster), shooting 49% from the field in that stretch. 
@@ -1416,7 +1416,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
-1h
+2h
 NBA best bets and picks for Friday. What are the top NBA predictions for today?
 [](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
 [NBA](https://www.fanduel.com/research/nba)
