@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/warriors-raptors-prediction-picks-prop-bets-dec-18 | fetched: 2026-12-18 16:05 ET -->
+<!-- source: https://www.fanduel.com/research/warriors-raptors-prediction-picks-prop-bets-dec-18 | fetched: 2026-12-18 18:05 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # Warriors vs. Raptors Prediction, Picks and Prop Bets (Dec. 18)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-6h
+8h
 Link
 ![Warriors vs. Raptors Prediction, Picks and Prop Bets \(Dec. 18\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff9244bd6e50fe30e26f6d60954ec38b22b777386-5152x2898.jpg%3Frect%3D0%2C35%2C5152%2C2549%26w%3D964%26h%3D477&w=1920&q=100)
 **Warriors vs. Raptors Top Bets at a Glance**
@@ -29,7 +29,7 @@ _Please note lines are subject to change throughout the day after this article i
 ### [Raptors Moneyline (-112)](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-toronto-raptors-36443924)
 Moneyline
 Toronto Raptors
-+124
++126
 Dec 19 12:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-toronto-raptors-36443924)
 Odds/lines subject to change
 Despite the difference in their win-loss records, the [Toronto Raptors](https://sportsbook.fanduel.com/teams/nba/toronto-raptors/odds) and [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/roster) have posted comparable efficiency numbers this season. Toronto has scored 111.0 points per 100 possessions while allowing 110.8, compared to 110.6 and 111.1, respectively, for Golden State.
@@ -39,7 +39,7 @@ The Warriors are just 4-10 against the spread on the road this season, and their
 ### [Yaxel Lendeborg 8+ Rebounds (+108)](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-toronto-raptors-36443924)
 8+ Rebounds
 [Yaxel Lendeborg](https://sportsbook.fanduel.com/teams/nba/roster/yaxel-lendeborg-3504)
-+104
++102
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-toronto-raptors-36443924)
 Odds/lines subject to change
@@ -68,23 +68,23 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
-## [Best NBA Props Today: 4 NBA Player Prop Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-props-today-friday-dec-18)
+## [NBA Expert Picks and Predictions for Today: 5 Best Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
 1h
+NBA best bets and picks for Friday. What are the top NBA predictions for today?
+[](https://www.fanduel.com/research/nba-picks-predictions-today-friday-dec-18)
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 4 NBA Player Prop Bets for Friday, Dec. 18](https://www.fanduel.com/research/nba-props-today-friday-dec-18)
+3h
 NBA prop bets for today. What are the best NBA player props to target on Friday?
 [](https://www.fanduel.com/research/nba-props-today-friday-dec-18)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA DFS Picks Today: Best FanDuel Plays for Friday, December 18](https://www.fanduel.com/research/nba-dfs-picks-today-friday-december-18)
-5h
+7h
 FanDuel NBA DFS picks for today (Friday, Dece
 [](https://www.fanduel.com/research/nba-dfs-picks-today-friday-december-18)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Warriors vs. Raptors Prediction, Picks and Prop Bets (Dec. 18)](https://www.fanduel.com/research/warriors-raptors-prediction-picks-prop-bets-dec-18)
-6h
+8h
 Warriors vs. Raptors NBA picks and predictions for tonight's NBA on Prime matchup.
 [](https://www.fanduel.com/research/warriors-raptors-prediction-picks-prop-bets-dec-18)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Picks and Predictions for Today: 5 Best Bets for Friday, December 18](https://www.fanduel.com/research/nba-picks-predictions-today-friday-december-18)
-6h
-NBA best bets and picks for Friday. What are the top NBA predictions for today?
-[](https://www.fanduel.com/research/nba-picks-predictions-today-friday-december-18)
 
