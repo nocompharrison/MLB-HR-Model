@@ -1,4 +1,56 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-18 11:14 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-18 16:11 ET -->
+
+
+---
+## SOURCE: https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/
+
+[![freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_728x90)
+# NBA Picks & Predictions: Friday (12/18)
+![Author image](https://secure.gravatar.com/avatar/13db04aa5dbda8edc4cd2023a024fda171f8519d0a58a091fba8100baf186a3d?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [Frank Ammirante](https://www.bettingpros.com/articles/author/frank-ammirante/) | Dec 18, 2026
+![Author image](https://secure.gravatar.com/avatar/13db04aa5dbda8edc4cd2023a024fda171f8519d0a58a091fba8100baf186a3d?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [Frank Ammirante](https://www.bettingpros.com/articles/author/frank-ammirante/) | Dec 18, 2026
+![NBA Picks & Predictions: Friday \(12/18\)](https://www.bettingpros.com/img/jalen_brunson_knicks-4.jpg/1470x650.webp)
+The best NBA bets for tonight, Friday, December 18, are Knicks -6.5 (-115) against the Wizards and Jalen Brunson Over 26.5 points (-112). The Knicks (15-12) have won two in a row and seven of their last 10, while the Wizards (9-18) have dropped three straight. Brunson is averaging 25.3 points per game and has put up 37 points when these teams met on Dec. 6.
+* * *
+With 12 NBA games scheduled today, there are several betting options. Below, I explain why the Knicks should roll against the 76ers, with Jalen Brunson lighting up the scoresheet again. Here are my two best [NBA picks](https://www.bettingpros.com/articles/sports/picks-nba/) for Friday, December 18.
+  * [More NBA Betting Advice](https://www.bettingpros.com/articles/sports/nba/)
+  * [Player Prop Bet Cheat Sheet](https://www.bettingpros.com/nba/picks/prop-bets/)
+  * [First Basket Cheat Sheet](https://www.bettingpros.com/nba/picks/first-basket/)
+  * [Best +EV NBA Props](https://www.bettingpros.com/market-ev/nba/)
+  * [Prop Bet Analyzer](https://www.bettingpros.com/nba/props/)
+
+
+**[Get instant alerts when a line reaches your target via the BettingPros App>>](https://www.bettingpros.com/sports-betting-apps/#download?tag=bp-articles)**
+[![NBA +EV](https://www.bettingpros.com/img/NBA-EV-1-1.png/0x0.webp)](https://www.bettingpros.com/market-ev/nba/)
+## **What Are the Best NBA Picks & Predictions for Friday?**
+_(Odds courtesy of[FanDuel Sportsbook](https://btng.pro/Op5Moy))_
+### **Will the Knicks Cover -6.5 Against the Wizards?**
+**New York Knicks at Washington Wizards**
+The defending champion Knicks (15-12) have slowly started to get back on track, winning two games in a row. This is highlighted by an impressive road victory, where they beat the Rockets 113-107. Houston is one of the best teams in the Western Conference, so that was a statement win.
+The Wizards (9-18) have lost three in a row. They’re one of the worst teams in the NBA. Washington beat New York when these teams met on Dec. 6, so this is a spot where the Knicks can avenge that loss.
+All we need is for the Knicks to win this one by 7+ points, which feels like a low bar when you consider the talent on this team.
+**Pick: Knicks -6.5 (-115)**
+* * *
+[![BettingPros App 3.0](https://www.bettingpros.com/img/bettingpros_app_launch_1470650.png/0x0.webp)](https://www.bettingpros.com/appDownload/?tag=bp-articles)
+* * *
+### **Will Jalen Brunson Go Over 26.5 Points Against the Wizards?**
+**New York Knicks at Washington Wizards**
+Jalen Brunson is averaging 25.3 points per game this season. While he’s gone Under 26.5 points in four consecutive games, I’m riding with the Over in this spot.
+That’s because it’s an exploitable matchup against a Wizards team that is 25th in Defensive Rating. When these teams met on Dec. 6, Brunson dropped 37 points while shooting 15-of-26 (57.7 FG%).
+Facing a vulnerable defense that he has recently torched, I like Brunson to rack up 27+ points in this favorable spot.
+**Pick: Jalen Brunson Over 26.5 Points (-112)**
+* * *
+[![Sharp money is the action professional bettors put down on a game. Here's what it means, how to spot it, and how to follow the sharps to better prices.](https://www.bettingpros.com/img/smart_money_billboard_2.jpg/0x0.webp)](https://www.bettingpros.com/smart-money/)
+* * *
+## **Friday’s NBA Best Bets FAQ**
+### **What are the best NBA bets for Friday, December 18?**
+The two best NBA bets for Friday, December 18, are Knicks -6.5 (-115) against the Mavericks and Jalen Brunson Over 26.5 points (-112), with odds from [FanDuel Sportsbook](https://btng.pro/Op5Moy).
+### **Why bet the Knicks -6.5 against the Wizards?**
+The defending champions are much better than their current 15-12 record. After winning two in a row, including an impressive road victory over the Rockets, the Knicks feel like they’re getting back on track. Facing a weak Wizards team, this could turn into a blowout.
+### **Why bet Jalen Brunson Over 26.5 points?**
+Jalen Brunson is averaging 25.3 points per game and has put up 37 points when he faced the Wizards on Dec. 6. Washington is one of the worst defensive teams in the NBA, so this is a terrific matchup for Brunson.
+### **How many NBA games are on Friday, December 18?**
+There are 12 NBA games scheduled for Friday, December 18, including the Knicks at the Wizards.
+
 
 
 ---
@@ -603,17 +655,15 @@ Click to Find a bet ...[](https://www.bettingpros.com/sharp/)
 
 Click to expand picks panel
 
-[![Image 2: freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_728x90)
-
 # Best Lakers vs. Timberwolves NBA Props, Picks & Predictions (Friday)
+
+![Image 2: Author image](https://secure.gravatar.com/avatar/06390b15d360fc30fb8963f26f9a2ba94caf4dd04ce200d8768934309608cb09?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g)by [BettingPros Staff](https://www.bettingpros.com/articles/author/blaine/)| [@BettingPros](https://x.com/BettingPros)|Dec 18, 2026
 
 ![Image 3: Author image](https://secure.gravatar.com/avatar/06390b15d360fc30fb8963f26f9a2ba94caf4dd04ce200d8768934309608cb09?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g)by [BettingPros Staff](https://www.bettingpros.com/articles/author/blaine/)| [@BettingPros](https://x.com/BettingPros)|Dec 18, 2026
 
-![Image 4: Author image](https://secure.gravatar.com/avatar/06390b15d360fc30fb8963f26f9a2ba94caf4dd04ce200d8768934309608cb09?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g)by [BettingPros Staff](https://www.bettingpros.com/articles/author/blaine/)| [@BettingPros](https://x.com/BettingPros)|Dec 18, 2026
+[![Image 4: Twitter](https://www.bettingpros.com/assets/images/logos/social/twitter-x.svg)](https://twitter.com/BettingPros)[![Image 5: Instagram](https://www.bettingpros.com/assets/images/logos/social/instagram.svg)](https://www.instagram.com/bettingprosnfl)[![Image 6: TikTok](https://www.bettingpros.com/assets/images/logos/social/tiktok.svg)](https://www.tiktok.com/@bettingpros)[![Image 7: YouTube](https://www.bettingpros.com/assets/images/logos/social/youtube.svg)](https://www.youtube.com/bettingpros)[![Image 8: Discord](https://www.bettingpros.com/assets/images/logos/social/discord.svg)](https://discord.gg/YaVeB7J9hK)
 
-[![Image 5: Twitter](https://www.bettingpros.com/assets/images/logos/social/twitter-x.svg)](https://twitter.com/BettingPros)[![Image 6: Instagram](https://www.bettingpros.com/assets/images/logos/social/instagram.svg)](https://www.instagram.com/bettingprosnfl)[![Image 7: TikTok](https://www.bettingpros.com/assets/images/logos/social/tiktok.svg)](https://www.tiktok.com/@bettingpros)[![Image 8: YouTube](https://www.bettingpros.com/assets/images/logos/social/youtube.svg)](https://www.youtube.com/bettingpros)[![Image 9: Discord](https://www.bettingpros.com/assets/images/logos/social/discord.svg)](https://discord.gg/YaVeB7J9hK)
-
-![Image 10: NBA Player Props & Bets: Thursday (4/30)](https://www.bettingpros.com/img/Ayo_Dosunmu_timberwolves_3-1.jpg/1470x650.webp)[![Image 11: Twitter](https://www.bettingpros.com/assets/images/logos/social/twitter-x.svg)](https://twitter.com/BettingPros)[![Image 12: Instagram](https://www.bettingpros.com/assets/images/logos/social/instagram.svg)](https://www.instagram.com/bettingprosnfl)[![Image 13: TikTok](https://www.bettingpros.com/assets/images/logos/social/tiktok.svg)](https://www.tiktok.com/@bettingpros)[![Image 14: YouTube](https://www.bettingpros.com/assets/images/logos/social/youtube.svg)](https://www.youtube.com/bettingpros)[![Image 15: Discord](https://www.bettingpros.com/assets/images/logos/social/discord.svg)](https://discord.gg/YaVeB7J9hK)
+![Image 9: NBA Player Props & Bets: Thursday (4/30)](https://www.bettingpros.com/img/Ayo_Dosunmu_timberwolves_3-1.jpg/1470x650.webp)[![Image 10: Twitter](https://www.bettingpros.com/assets/images/logos/social/twitter-x.svg)](https://twitter.com/BettingPros)[![Image 11: Instagram](https://www.bettingpros.com/assets/images/logos/social/instagram.svg)](https://www.instagram.com/bettingprosnfl)[![Image 12: TikTok](https://www.bettingpros.com/assets/images/logos/social/tiktok.svg)](https://www.tiktok.com/@bettingpros)[![Image 13: YouTube](https://www.bettingpros.com/assets/images/logos/social/youtube.svg)](https://www.youtube.com/bettingpros)[![Image 14: Discord](https://www.bettingpros.com/assets/images/logos/social/discord.svg)](https://discord.gg/YaVeB7J9hK)
 
 The Los Angeles Lakers visit the Minnesota Timberwolves on Friday, December 18, at 8:00 p.m. ET. Minnesota is a 2.5-point home favorite at DraftKings, and the game total is 225.5 points. The BettingPros NBA Prop Bet Cheat Sheet’s 5-star bets were up 34.6 units from November 24 through December 15. Below, you’ll find the Lakers vs. Timberwolves odds and our player prop cheat sheet for Friday night’s matchup.
 
@@ -622,7 +672,7 @@ The Los Angeles Lakers visit the Minnesota Timberwolves on Friday, December 18, 
 *   [First Basket Cheat Sheet](https://www.bettingpros.com/nba/picks/first-basket/)
 *   [NBA Consensus Odds](https://www.bettingpros.com/nba/odds/spread/)
 
-[![Image 16: NBA +EV](https://www.bettingpros.com/img/NBA-EV-1-1.png/0x0.webp)](https://www.bettingpros.com/market-ev/nba/)
+[![Image 15: NBA +EV](https://www.bettingpros.com/img/NBA-EV-1-1.png/0x0.webp)](https://www.bettingpros.com/market-ev/nba/)
 
 ## **Lakers vs. Timberwolves NBA Odds & Player Props**
 
@@ -644,12 +694,12 @@ Our cheat sheet compares consensus player projections with sportsbook lines to h
 
 ## Related articles
 
+*   [NHL Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+*   [NBA Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
 *   [College Football Picks & Player Props Predictions: Friday (12/18)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 *   [BYU vs. Indiana: College Football Playoff Picks & Predictions (Friday)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 *   [UConn vs. Florida Atlantic College Football Picks & Predictions: Boca Raton Bowl (Friday)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 *   [Cincinnati vs. Alabama College Football Picks & Predictions: Gasparilla Bowl (Friday)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
-*   [Best Cavaliers vs. Pistons NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-cavaliers-vs-pistons-nba-props-picks-predictions-friday-december-18-2026/)
-*   [Best Warriors vs. Raptors NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-warriors-vs-raptors-nba-props-picks-predictions-friday-december-18-2026/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)
 
@@ -657,14 +707,14 @@ Our cheat sheet compares consensus player projections with sportsbook lines to h
 
 Current Article|1 min read
 
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-65x65.jpg/65x65.webp)Next Up: College Football Picks & Player Props Predictions: Friday (12/18)[Next Article](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
+![Image 16: Player image for next featured article](https://www.bettingpros.com/img/cale_makar_avalanche_6-1-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Friday (12/18)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
 
 Start here!
 ## New to BettingPros?
 
 Create a BettingPros account and sync your sportsbooks for free!
 
-[![Image 18: Google Logo](https://www.bettingpros.com/assets/images/logos/google-g.webp) Continue with Google](https://secure.bettingpros.com/accounts/google/login/?next=https%3A%2F%2Fwww.bettingpros.com%2Faccounts%2Fredirect%2F%3Fthen%3Dhttps%253A%252F%252Fwww.bettingpros.com%252Farticles%252Fbest-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026%252F&action=signed_in)[![Image 19: Apple Logo](https://www.bettingpros.com/assets/images/logos/apple-black.svg) Continue with Apple](https://secure.bettingpros.com/accounts/apple/login/?next=https%3A%2F%2Fwww.bettingpros.com%2Faccounts%2Fredirect%2F%3Fthen%3Dhttps%253A%252F%252Fwww.bettingpros.com%252Farticles%252Fbest-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026%252F&action=signed_in)
+[![Image 17: Google Logo](https://www.bettingpros.com/assets/images/logos/google-g.webp) Continue with Google](https://secure.bettingpros.com/accounts/google/login/?next=https%3A%2F%2Fwww.bettingpros.com%2Faccounts%2Fredirect%2F%3Fthen%3Dhttps%253A%252F%252Fwww.bettingpros.com%252Farticles%252Fbest-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026%252F&action=signed_in)[![Image 18: Apple Logo](https://www.bettingpros.com/assets/images/logos/apple-black.svg) Continue with Apple](https://secure.bettingpros.com/accounts/apple/login/?next=https%3A%2F%2Fwww.bettingpros.com%2Faccounts%2Fredirect%2F%3Fthen%3Dhttps%253A%252F%252Fwww.bettingpros.com%252Farticles%252Fbest-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026%252F&action=signed_in)
 
 [Create an Account](https://www.bettingpros.com/accounts/signup/?next=https%3A%2F%2Fwww.bettingpros.com%2Farticles%2Fbest-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026%2F) By registering or logging in, you agree to our [Terms of Use](https://www.bettingpros.com/terms/) and [Privacy Policy](https://www.bettingpros.com/privacy-policy/). 
 
@@ -672,17 +722,17 @@ Create a BettingPros account and sync your sportsbooks for free!
 
 ## Partner Offers
 
-*   [![Image 20: Logo for Novig](https://www.bettingpros.com/assets/images/books/novig-icon.svg)Novig Deposit $10, Get $50](https://btng.pro/ZL6ZMc)
-*   [![Image 21: Logo for Polymarket US](https://www.bettingpros.com/assets/images/books/polymarket-usa-icon.webp)Polymarket US Deposit $10, Get $25](https://btng.pro/D1wLDQ)
-*   [![Image 22: Logo for Plus500](https://www.bettingpros.com/assets/images/books/plus500-icon.webp)Plus500 Trade $10, Get $20](https://btng.pro/MxFTo3)
-*   [![Image 23: Logo for DraftKings Pick6](https://www.bettingpros.com/assets/images/books/draftkings-pick6-icon.webp)DraftKings Pick6 Spend $5, Get $25](https://btng.pro/yBY6om)
-*   [![Image 24: Logo for Betr](https://www.bettingpros.com/assets/images/books/betr-icon.png)Betr$100 Bonus Match + Free Mystery Entry](https://btng.pro/TArbRX)
+*   [![Image 19: Logo for Novig](https://www.bettingpros.com/assets/images/books/novig-icon.svg)Novig Deposit $10, Get $50](https://btng.pro/ZL6ZMc)
+*   [![Image 20: Logo for Polymarket US](https://www.bettingpros.com/assets/images/books/polymarket-usa-icon.webp)Polymarket US Deposit $10, Get $25](https://btng.pro/D1wLDQ)
+*   [![Image 21: Logo for Plus500](https://www.bettingpros.com/assets/images/books/plus500-icon.webp)Plus500 Trade $10, Get $20](https://btng.pro/MxFTo3)
+*   [![Image 22: Logo for DraftKings Pick6](https://www.bettingpros.com/assets/images/books/draftkings-pick6-icon.webp)DraftKings Pick6 Spend $5, Get $25](https://btng.pro/yBY6om)
+*   [![Image 23: Logo for Betr](https://www.bettingpros.com/assets/images/books/betr-icon.png)Betr$100 Bonus Match + Free Mystery Entry](https://btng.pro/TArbRX)
 
 Click to view more sportsbook offers
 
 * * *
 
-![Image 25: User groups icon](https://www.bettingpros.com/assets/icons/user-groups-icon.svg)
+![Image 24: User groups icon](https://www.bettingpros.com/assets/icons/user-groups-icon.svg)
 
 Top Groups
 
@@ -708,47 +758,45 @@ Join
 
 * * *
 
-[![Image 26: freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_300x250_1)
-
 * * *
 
 ## Recent Articles
+
+[![Image 25: Article image](https://www.bettingpros.com/img/cale_makar_avalanche_6-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+
+[NHL Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+
+[5 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+
+[![Image 26: Article image](https://www.bettingpros.com/img/jalen_brunson_knicks-4-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
+
+[NBA Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
+
+[5 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
 
 [![Image 27: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 
 [College Football Picks & Player Props Predictions: Friday (12/18)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[9 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 [![Image 28: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 
 [BYU vs. Indiana: College Football Playoff Picks & Predictions (Friday)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
+[9 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
 
 [![Image 29: Article image](https://www.bettingpros.com/img/caden_veltkamp_florida_atlantic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 
 [UConn vs. Florida Atlantic College Football Picks & Predictions: Boca Raton Bowl (Friday)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[9 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
 [![Image 30: Article image](https://www.bettingpros.com/img/KeelonRussell_Alabama_BP-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
 
 [Cincinnati vs. Alabama College Football Picks & Predictions: Gasparilla Bowl (Friday)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
-
-[![Image 31: Article image](https://www.bettingpros.com/img/jarrett_allen_cavaliers_6-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-cavaliers-vs-pistons-nba-props-picks-predictions-friday-december-18-2026/)
-
-[Best Cavaliers vs. Pistons NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-cavaliers-vs-pistons-nba-props-picks-predictions-friday-december-18-2026/)
-
-[6 hours ago](https://www.bettingpros.com/articles/author/blaine/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/jakob_poeltl_raptors_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-warriors-vs-raptors-nba-props-picks-predictions-friday-december-18-2026/)
-
-[Best Warriors vs. Raptors NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-warriors-vs-raptors-nba-props-picks-predictions-friday-december-18-2026/)
-
-[6 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[9 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
 * * *
 
@@ -764,9 +812,9 @@ Join
 
 * * *
 
-BettingPros App Betting Systems![Image 33: Line alert example image](https://www.bettingpros.com/assets/images/betting-systems-promo.webp)Download the App and access 20,000+ systems across various sports at your fingertips![Get the App](https://www.bettingpros.com/sports-betting-apps/)
+BettingPros App Betting Systems![Image 31: Line alert example image](https://www.bettingpros.com/assets/images/betting-systems-promo.webp)Download the App and access 20,000+ systems across various sports at your fingertips![Get the App](https://www.bettingpros.com/sports-betting-apps/)
 
-[![Image 34: BettingPros Logo](https://www.bettingpros.com/assets/images/logos/bettingpros/full/secondary.svg)Click to go to homepage](https://www.bettingpros.com/)
+[![Image 32: BettingPros Logo](https://www.bettingpros.com/assets/images/logos/bettingpros/full/secondary.svg)Click to go to homepage](https://www.bettingpros.com/)
 *   [NFL Home](https://www.bettingpros.com/nfl/)
 *   [Odds](https://www.bettingpros.com/nfl/odds/spread/)
 *   [Picks](https://www.bettingpros.com/nfl/picks/prop-bets/)
@@ -820,7 +868,7 @@ This website uses cookies to provide basic functionality, enhance user experienc
 
 Do Not Sell My Personal Information Accept Cookies
 
-![Image 35: Company Logo](https://cdn.cookielaw.org/logos/42fd97d3-dd28-403b-945b-ebd369451aee/6fbf7f8d-67e5-4e31-b3a8-b196f6bf5169/bb712602-76b4-466f-926d-4b11182865e0/bp-wordmark.png)
+![Image 33: Company Logo](https://cdn.cookielaw.org/logos/42fd97d3-dd28-403b-945b-ebd369451aee/6fbf7f8d-67e5-4e31-b3a8-b196f6bf5169/bb712602-76b4-466f-926d-4b11182865e0/bp-wordmark.png)
 
 ## Do Not Sell My Personal Information
 
@@ -877,9 +925,7 @@ Confirm My Choices
 
 Allow All
 
-[![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
-
-![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797610411-HTBAKK5U-AEUP&halo_id=060ixfkju6a65999b9e9b66666666666666uooywi0e0y666g6m6g000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797610411-HTBAKK5U-AEUP)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797610411-HTBAKK5U-AEUP&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797610411-HTBAKK5U-AEUP%26auid%3DAU1D-0100-001797610411-HTBAKK5U-AEUP&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797610411-HTBAKK5U-AEUP&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797610411-HTBAKK5U-AEUP&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797610411-HTBAKK5U-AEUP&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797610411-HTBAKK5U-AEUP&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797610411-HTBAKK5U-AEUP%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzYxMDQxMS1IVEJBS0s1VS1BRVVQ&id=AU1D-0100-001797610411-HTBAKK5U-AEUP&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797610411-HTBAKK5U-AEUP)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797610411-HTBAKK5U-AEUP&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797610411-HTBAKK5U-AEUP%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+[![Image 34: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
 
 
@@ -1526,12 +1572,12 @@ Our cheat sheet compares consensus player projections with sportsbook lines to h
 
 ## Related articles
 
+*   [NHL Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+*   [NBA Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
 *   [College Football Picks & Player Props Predictions: Friday (12/18)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 *   [BYU vs. Indiana: College Football Playoff Picks & Predictions (Friday)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 *   [UConn vs. Florida Atlantic College Football Picks & Predictions: Boca Raton Bowl (Friday)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 *   [Cincinnati vs. Alabama College Football Picks & Predictions: Gasparilla Bowl (Friday)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
-*   [Best Lakers vs. Timberwolves NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026/)
-*   [Best Warriors vs. Raptors NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-warriors-vs-raptors-nba-props-picks-predictions-friday-december-18-2026/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)
 
@@ -1539,7 +1585,7 @@ Our cheat sheet compares consensus player projections with sportsbook lines to h
 
 Current Article|1 min read
 
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-65x65.jpg/65x65.webp)Next Up: College Football Picks & Player Props Predictions: Friday (12/18)[Next Article](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
+![Image 17: Player image for next featured article](https://www.bettingpros.com/img/cale_makar_avalanche_6-1-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Friday (12/18)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
 
 Start here!
 ## New to BettingPros?
@@ -1596,41 +1642,41 @@ Join
 
 ## Recent Articles
 
-[![Image 27: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
+[![Image 27: Article image](https://www.bettingpros.com/img/cale_makar_avalanche_6-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+
+[NHL Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+
+[5 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+
+[![Image 28: Article image](https://www.bettingpros.com/img/jalen_brunson_knicks-4-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
+
+[NBA Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
+
+[5 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
+
+[![Image 29: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 
 [College Football Picks & Player Props Predictions: Friday (12/18)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[9 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
-[![Image 28: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
+[![Image 30: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 
 [BYU vs. Indiana: College Football Playoff Picks & Predictions (Friday)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
+[9 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
 
-[![Image 29: Article image](https://www.bettingpros.com/img/caden_veltkamp_florida_atlantic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
+[![Image 31: Article image](https://www.bettingpros.com/img/caden_veltkamp_florida_atlantic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 
 [UConn vs. Florida Atlantic College Football Picks & Predictions: Boca Raton Bowl (Friday)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[9 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/KeelonRussell_Alabama_BP-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
+[![Image 32: Article image](https://www.bettingpros.com/img/KeelonRussell_Alabama_BP-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
 
 [Cincinnati vs. Alabama College Football Picks & Predictions: Gasparilla Bowl (Friday)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
-
-[![Image 31: Article image](https://www.bettingpros.com/img/Ayo_Dosunmu_timberwolves_3-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026/)
-
-[Best Lakers vs. Timberwolves NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026/)
-
-[6 hours ago](https://www.bettingpros.com/articles/author/blaine/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/jakob_poeltl_raptors_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-warriors-vs-raptors-nba-props-picks-predictions-friday-december-18-2026/)
-
-[Best Warriors vs. Raptors NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-warriors-vs-raptors-nba-props-picks-predictions-friday-december-18-2026/)
-
-[6 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[9 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
 * * *
 
@@ -1761,7 +1807,7 @@ Allow All
 
 [![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
-![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797610428-N92WEP3Z-KMYS&halo_id=060ixfkju6a6598969a9e66666666666666uooywi0e0y64606e6m000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797610428-N92WEP3Z-KMYS)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797610428-N92WEP3Z-KMYS&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797610428-N92WEP3Z-KMYS%26auid%3DAU1D-0100-001797610428-N92WEP3Z-KMYS&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797610428-N92WEP3Z-KMYS&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797610428-N92WEP3Z-KMYS&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797610428-N92WEP3Z-KMYS&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797610428-N92WEP3Z-KMYS&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797610428-N92WEP3Z-KMYS%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzYxMDQyOC1OOTJXRVAzWi1LTVlT&id=AU1D-0100-001797610428-N92WEP3Z-KMYS&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797610428-N92WEP3Z-KMYS)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797610428-N92WEP3Z-KMYS&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797610428-N92WEP3Z-KMYS%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797628263-P1LJRNB4-K0JE&halo_id=060ixfkju6a659b9c999866666666666666uooywi0e0y6g6i6664000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797628263-P1LJRNB4-K0JE)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797628263-P1LJRNB4-K0JE&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797628263-P1LJRNB4-K0JE%26auid%3DAU1D-0100-001797628263-P1LJRNB4-K0JE&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797628263-P1LJRNB4-K0JE&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797628263-P1LJRNB4-K0JE&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797628263-P1LJRNB4-K0JE&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797628263-P1LJRNB4-K0JE&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797628263-P1LJRNB4-K0JE%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzYyODI2My1QMUxKUk5CNC1LMEpF&id=AU1D-0100-001797628263-P1LJRNB4-K0JE&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797628263-P1LJRNB4-K0JE)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797628263-P1LJRNB4-K0JE&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797628263-P1LJRNB4-K0JE%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 
@@ -2408,12 +2454,12 @@ Our cheat sheet compares consensus player projections with sportsbook lines to h
 
 ## Related articles
 
+*   [NHL Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+*   [NBA Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
 *   [College Football Picks & Player Props Predictions: Friday (12/18)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 *   [BYU vs. Indiana: College Football Playoff Picks & Predictions (Friday)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 *   [UConn vs. Florida Atlantic College Football Picks & Predictions: Boca Raton Bowl (Friday)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 *   [Cincinnati vs. Alabama College Football Picks & Predictions: Gasparilla Bowl (Friday)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
-*   [Best Lakers vs. Timberwolves NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026/)
-*   [Best Cavaliers vs. Pistons NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-cavaliers-vs-pistons-nba-props-picks-predictions-friday-december-18-2026/)
 
 [Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)
 
@@ -2421,7 +2467,7 @@ Our cheat sheet compares consensus player projections with sportsbook lines to h
 
 Current Article|1 min read
 
-![Image 17: Player image for next featured article](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-65x65.jpg/65x65.webp)Next Up: College Football Picks & Player Props Predictions: Friday (12/18)[Next Article](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
+![Image 17: Player image for next featured article](https://www.bettingpros.com/img/cale_makar_avalanche_6-1-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Friday (12/18)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
 
 Start here!
 ## New to BettingPros?
@@ -2478,41 +2524,41 @@ Join
 
 ## Recent Articles
 
-[![Image 27: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
+[![Image 27: Article image](https://www.bettingpros.com/img/cale_makar_avalanche_6-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+
+[NHL Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+
+[5 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+
+[![Image 28: Article image](https://www.bettingpros.com/img/jalen_brunson_knicks-4-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
+
+[NBA Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
+
+[5 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
+
+[![Image 29: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 
 [College Football Picks & Player Props Predictions: Friday (12/18)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[9 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
-[![Image 28: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
+[![Image 30: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 
 [BYU vs. Indiana: College Football Playoff Picks & Predictions (Friday)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
+[9 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
 
-[![Image 29: Article image](https://www.bettingpros.com/img/caden_veltkamp_florida_atlantic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
+[![Image 31: Article image](https://www.bettingpros.com/img/caden_veltkamp_florida_atlantic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 
 [UConn vs. Florida Atlantic College Football Picks & Predictions: Boca Raton Bowl (Friday)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[9 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/KeelonRussell_Alabama_BP-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
+[![Image 32: Article image](https://www.bettingpros.com/img/KeelonRussell_Alabama_BP-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
 
 [Cincinnati vs. Alabama College Football Picks & Predictions: Gasparilla Bowl (Friday)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
 
-[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
-
-[![Image 31: Article image](https://www.bettingpros.com/img/Ayo_Dosunmu_timberwolves_3-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026/)
-
-[Best Lakers vs. Timberwolves NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-lakers-vs-timberwolves-nba-props-picks-predictions-friday-december-18-2026/)
-
-[6 hours ago](https://www.bettingpros.com/articles/author/blaine/)
-
-[![Image 32: Article image](https://www.bettingpros.com/img/jarrett_allen_cavaliers_6-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-cavaliers-vs-pistons-nba-props-picks-predictions-friday-december-18-2026/)
-
-[Best Cavaliers vs. Pistons NBA Props, Picks & Predictions (Friday)](https://www.bettingpros.com/articles/best-cavaliers-vs-pistons-nba-props-picks-predictions-friday-december-18-2026/)
-
-[6 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[9 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
 * * *
 
@@ -2522,7 +2568,7 @@ Join
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 Bankroll Management Tips](https://www.bettingpros.com/articles/the-importance-of-bankroll-management-in-sports-betting/)
+*   [Betting 101 10 Mistakes to Avoid](https://www.bettingpros.com/articles/top-10-mistakes-that-sports-bettors-should-avoid/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -2643,5 +2689,42 @@ Allow All
 
 [![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
-![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797610455-D2EHPW9S-CQ6J&halo_id=060ixfkju6a659b9c999866666666666666uooywi0e0y6g6i6664000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797610455-D2EHPW9S-CQ6J)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797610455-D2EHPW9S-CQ6J&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797610455-D2EHPW9S-CQ6J%26auid%3DAU1D-0100-001797610455-D2EHPW9S-CQ6J&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797610455-D2EHPW9S-CQ6J&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797610455-D2EHPW9S-CQ6J&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797610455-D2EHPW9S-CQ6J&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797610455-D2EHPW9S-CQ6J&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797610455-D2EHPW9S-CQ6J%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzYxMDQ1NS1EMkVIUFc5Uy1DUTZK&id=AU1D-0100-001797610455-D2EHPW9S-CQ6J&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797610455-D2EHPW9S-CQ6J)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797610455-D2EHPW9S-CQ6J&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797610455-D2EHPW9S-CQ6J%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797628291-G3Z4KFM1-QG2P&halo_id=060ixfkju6a659796989b66666666666666uooywi0e0y6260646g000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797628291-G3Z4KFM1-QG2P)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797628291-G3Z4KFM1-QG2P&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797628291-G3Z4KFM1-QG2P%26auid%3DAU1D-0100-001797628291-G3Z4KFM1-QG2P&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797628291-G3Z4KFM1-QG2P&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797628291-G3Z4KFM1-QG2P&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797628291-G3Z4KFM1-QG2P&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797628291-G3Z4KFM1-QG2P&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797628291-G3Z4KFM1-QG2P%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzYyODI5MS1HM1o0S0ZNMS1RRzJQ&id=AU1D-0100-001797628291-G3Z4KFM1-QG2P&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797628291-G3Z4KFM1-QG2P)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797628291-G3Z4KFM1-QG2P&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797628291-G3Z4KFM1-QG2P%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+
+
+
+---
+## SOURCE: https://www.bettingpros.com/articles/best-knicks-vs-wizards-nba-props-picks-predictions-friday-december-18-2026/
+
+[![freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_728x90)
+# Best Knicks vs. Wizards NBA Props, Picks & Predictions (Friday)
+![Author image](https://secure.gravatar.com/avatar/06390b15d360fc30fb8963f26f9a2ba94caf4dd04ce200d8768934309608cb09?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [BettingPros Staff](https://www.bettingpros.com/articles/author/blaine/) | [@BettingPros](https://x.com/BettingPros) | Dec 18, 2026
+![Author image](https://secure.gravatar.com/avatar/06390b15d360fc30fb8963f26f9a2ba94caf4dd04ce200d8768934309608cb09?s=24&d=https%3A%2F%2Fwww.bettingpros.com%2Fwp%2Fwp-content%2Fuploads%2Fbp-avatar.jpg&r=g) by [BettingPros Staff](https://www.bettingpros.com/articles/author/blaine/) | [@BettingPros](https://x.com/BettingPros) | Dec 18, 2026
+![Best Knicks vs. Wizards NBA Props, Picks & Predictions \(Friday\)](https://www.bettingpros.com/img/karl_anthony_towns_knicks_15-1.jpg/1470x650.webp)
+The New York Knicks visit the Washington Wizards at Capital One Arena on Friday, December 18, at 7:00 p.m. ET. New York is a 6.5-point road favorite at DraftKings, with the game total set at 219.5. The Knicks have won seven of their last 10 games, and Jalen Brunson scored 37 points the last time these teams met. Our picks are Knicks -6.5 (-115) and Brunson Over 26.5 points (-112) at FanDuel.
+The BettingPros NBA Prop Bet Cheat Sheet’s 5-star bets were up 34.6 units from November 24 through December 15. Explore the Knicks vs. Wizards player props in the cheat sheet below.
+  * [More NBA Betting Advice](https://www.bettingpros.com/articles/sports/nba/)
+  * [Player Prop Bet Cheat Sheet](https://www.bettingpros.com/nba/picks/prop-bets/)
+  * [First Basket Cheat Sheet](https://www.bettingpros.com/nba/picks/first-basket/)
+  * [NBA Consensus Odds](https://www.bettingpros.com/nba/odds/spread/)
+
+
+[![NBA +EV](https://www.bettingpros.com/img/NBA-EV-1-1.png/0x0.webp)](https://www.bettingpros.com/market-ev/nba/)
+## **Best NBA Picks & Predictions: Knicks vs. Wizards**
+### **Will the Knicks Cover -6.5 Against the Wizards?**
+The defending champion Knicks (15-12) have slowly started to get back on track, winning two games in a row. That stretch includes an impressive 113-107 road victory over the Rockets. Houston is one of the best teams in the Western Conference, so that was a statement win.
+The Wizards (9-18) have lost three in a row. They’re one of the worst teams in the NBA. Washington beat New York when these teams met on December 6, so this is a spot where the Knicks can avenge that loss.
+All we need is for the Knicks to win by at least seven points, which feels like a low bar when you consider the talent on this team.
+**Pick: Knicks -6.5 ([-115 at FanDuel](https://btng.pro/Op5Moy))**
+### **Will Jalen Brunson Go Over 26.5 Points Against the Wizards?**
+Jalen Brunson is averaging 25.3 points per game this season. While he’s gone under 26.5 points in four consecutive games, I’m riding with the over in this spot.
+That’s because it’s an exploitable matchup against a Wizards team that ranks 25th in defensive rating. When these teams met on December 6, Brunson dropped 37 points on 15-of-26 shooting (57.7%).
+Facing a vulnerable defense that he recently torched, I like Brunson to rack up at least 27 points.
+**Pick: Jalen Brunson Over 26.5 Points ([-112 at FanDuel](https://btng.pro/Op5Moy))**
+### **NBA Player Prop Bet Cheat Sheet: Knicks vs. Wizards**
+Our cheat sheet compares consensus player projections with sportsbook lines to help identify potential value. Explore the latest [NBA prop bet picks](https://www.bettingpros.com/nba/picks/) for New York vs. Washington, including points, rebounds and assists.
+**What are Player Props?**
+[Player props](https://www.bettingpros.com/nba/props/) are wagers based on an individual player’s performance in a specific game. Most player props let you bet on whether a player will finish above or below a statistical line, such as points, assists, rebounds, three-pointers made, blocks or steals.
+**[View 5-star bets and historical prop performance by players with our Prop Bet Analyzer>>](https://www.bettingpros.com/nba/props/)**
+**Subscribe:[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-daily-juice/id1521876707) | [Spotify](https://open.spotify.com/show/2xSYF3YfpL6fBztEUonM5g) | [Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy8yN2ZmNzM5Yy9wb2RjYXN0L3Jzcw==) | [RadioPublic](https://radiopublic.com/the-daily-juice-G4o4kO) | [Breaker](https://www.breaker.audio/the-daily-juice-3) | [Castbox](https://castbox.fm/channel/id3078456) | [Pocket Casts](https://pca.st/8zoemdjz)**
 
