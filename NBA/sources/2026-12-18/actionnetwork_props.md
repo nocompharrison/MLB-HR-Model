@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-props-3-picks-for-friday-december-18 | fetched: 2026-12-18 18:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-props-3-picks-for-friday-december-18 | fetched: 2026-12-18 18:33 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -50,6 +50,19 @@ _**If you want more picks for this game, read our full[Magic vs Nets betting pre
 [Joe Dellera](https://www.actionnetwork.com/picks/profile/JoeDellera)
 Last 30d: 38-47-0 (-8.6u)
 Follow
+![NYK](https://assets.actionnetwork.com/740173_58419cc8a6515b1e0ad75a67.png)
+![WAS](https://static.sprtactn.co/teamlogos/nba/100/wsh.png)
+Knicks @ Wizards Picks
+Today
+/
+7:00 PM on MNMT
+•
+10.0k bets
+K.George o1.5 3pt M
+-157 (1u)
+![DK NJ](https://assets.actionnetwork.com/603379_Primary.png)
+Bet Now
+Copy Bet
 ![CHI](https://static.sprtactn.co/teamlogos/nba/100/chi.png)
 ![SAS](https://static.sprtactn.co/teamlogos/nba/100/sas.png)
 Bulls @ Spurs Picks
@@ -57,27 +70,11 @@ Today
 /
 8:00 PM on DAZN-SAS
 •
-8.2k bets
+9.0k bets
 D.Harper o24.5 Pts+Rebs
 -105 (0.5u)
 ![Fanatics NJ](https://assets.actionnetwork.com/426794_Fanatics.png)
 Bet Now
-Copy Bet
-![LAC](https://assets.actionnetwork.com/719322_clippers.png)
-![MIA](https://static.sprtactn.co/teamlogos/nba/100/mia.png)
-Clippers @ Heat Picks
-Today
-/
-8:00 PM on ClipperVision
-•
-7.8k bets
-D.Mitchell o21.5 Pts+Ast
--115 (1u)
-![bet365 NJ](https://assets.actionnetwork.com/240081_Bet365ALT.png)
-Bet Now
-Copy Bet
-R.Conwell o8.5 Pts
-+101 (0.5u)
 Copy Bet
 See All
 ## Clippers vs. Heat
@@ -152,12 +149,12 @@ Aday Mara Over 18.5 Points & Rebounds (-120)
 NBA
 [NBA Best Bets for Raptors vs Warriors, Spurs vs Bulls, More (Friday, December 18)](https://www.actionnetwork.com/nba/nba-best-bets-for-raptors-vs-warriors-spurs-vs-bulls-more-friday-december-18)
 Action Network Staff
-6 hours ago
+7 hours ago
 [![NBA Predictions for Celtics vs Jazz, Grizzlies vs Rockets, More \(Friday, Dec. 18\)](https://images.actionnetwork.com/blog/2026/12/NBASidesTotals1218.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-celtics-vs-jazz-grizzlies-vs-rockets-more-friday-dec-18)
 NBA
 [NBA Predictions for Celtics vs Jazz, Grizzlies vs Rockets, More (Friday, Dec. 18)](https://www.actionnetwork.com/nba/nba-predictions-for-celtics-vs-jazz-grizzlies-vs-rockets-more-friday-dec-18)
 Matt Moore
-4 hours ago
+5 hours ago
 [![NBA Prop Ladders & Escalators for LaMelo Ball \(+492\), Immanuel Quickley \(+310\) on December 18](https://images.actionnetwork.com/blog/2026/12/NBA-Ladder-12.18.26.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-lamelo-ball-492-immanuel-quickley-310-on-december-18)
 NBA
 [NBA Prop Ladders & Escalators for LaMelo Ball (+492), Immanuel Quickley (+310) on December 18](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-lamelo-ball-492-immanuel-quickley-310-on-december-18)
@@ -167,12 +164,12 @@ Ameer Tyree
 NBA
 [Warriors vs Raptors Prediction, Pick, NBA Odds for Friday, December 18](https://www.actionnetwork.com/nba/golden-state-warriors-vs-toronto-raptors-prediction-pick-nba-odds-for-friday-december-18)
 Brandon Kravitz
-8 hours ago
+9 hours ago
 [![Magic vs Nets Prediction, Pick, NBA Odds for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Magic-Nets-12182026.jpg)](https://www.actionnetwork.com/nba/orlando-magic-vs-brooklyn-nets-prediction-pick-odds-nba-friday-december-18)
 NBA
 [Magic vs Nets Prediction, Pick, NBA Odds for Friday, December 18](https://www.actionnetwork.com/nba/orlando-magic-vs-brooklyn-nets-prediction-pick-odds-nba-friday-december-18)
 Brandon Kravitz
-8 hours ago
+9 hours ago
 [![Knicks vs Wizards Predictions, Odds NBA Picks: The Thrill of Betting on Washington](https://images.actionnetwork.com/blog/2026/12/Knicks-Wizards-12182026.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-washington-wizards-prediction-pick-nba-odds-for-friday-december-18)
 NBA
 [Knicks vs Wizards Predictions, Odds NBA Picks: The Thrill of Betting on Washington](https://www.actionnetwork.com/nba/new-york-knicks-vs-washington-wizards-prediction-pick-nba-odds-for-friday-december-18)
@@ -187,17 +184,17 @@ Matt Moore
 NBA
 [Lakers vs Timberwolves Prediction, Pick, NBA Odds for Friday, December 18](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-minnesota-timberwolves-prediction-pick-odds-nba-friday-december-18)
 Brandon Kravitz
-7 hours ago
+8 hours ago
 [![Clippers vs Heat Predictions, Odds, NBA Picks: Miami Doesn’t Put Teams Away Early](https://images.actionnetwork.com/blog/2026/12/Clippers-vs-Heat-12_18_26.jpg)](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-miami-heat-prediction-pick-odds-nba-friday-december-18)
 NBA
 [Clippers vs Heat Predictions, Odds, NBA Picks: Miami Doesn’t Put Teams Away Early](https://www.actionnetwork.com/nba/los-angeles-clippers-vs-miami-heat-prediction-pick-odds-nba-friday-december-18)
 Joe Dellera
-58 mins ago
+1 hour ago
 [![Bulls vs Spurs Prediction, Pick, NBA Odds for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Bulls-vs-Spurs-12.18.26.jpg)](https://www.actionnetwork.com/nba/chicago-bulls-vs-san-antonio-spurs-prediction-pick-odds-nba-friday-december-18)
 NBA
 [Bulls vs Spurs Prediction, Pick, NBA Odds for Friday, December 18](https://www.actionnetwork.com/nba/chicago-bulls-vs-san-antonio-spurs-prediction-pick-odds-nba-friday-december-18)
 Joe Dellera
-7 hours ago
+8 hours ago
 [![Rockets vs Grizzlies Prediction, Pick, NBA Odds for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Rockets-vs-Grizzlies-12_18_26.jpg)](https://www.actionnetwork.com/nba/houston-rockets-vs-memphis-grizzlies-prediction-pick-odds-nba-friday-december-18)
 NBA
 [Rockets vs Grizzlies Prediction, Pick, NBA Odds for Friday, December 18](https://www.actionnetwork.com/nba/houston-rockets-vs-memphis-grizzlies-prediction-pick-odds-nba-friday-december-18)
@@ -205,5 +202,5 @@ Matt Moore
 8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=82dc1ce9-ab24-4fe8-8f14-de364ad0e21b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=211987aa-7fa6-4470-aabc-4903c3683e2e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-3-picks-for-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=227&tw_session_id=1797634974879-681259732&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=82dc1ce9-ab24-4fe8-8f14-de364ad0e21b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=211987aa-7fa6-4470-aabc-4903c3683e2e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-3-picks-for-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=227&tw_session_id=1797634974879-681259732&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cdd87552-9db2-4adc-b2e9-1b2c9d5edfaf&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=211987aa-7fa6-4470-aabc-4903c3683e2e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-3-picks-for-friday-december-18&tw_engaged_ms=7431&tw_iframe_status=0&tw_pid_src=2&tw_session_count=227&tw_session_id=1797634974879-681259732&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cdd87552-9db2-4adc-b2e9-1b2c9d5edfaf&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=211987aa-7fa6-4470-aabc-4903c3683e2e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-3-picks-for-friday-december-18&tw_engaged_ms=7431&tw_iframe_status=0&tw_pid_src=2&tw_session_count=227&tw_session_id=1797634974879-681259732&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=cadab480-fe27-4034-ab62-2d2ead8e18e1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5faf98ef-f0af-4ea1-a613-2bb31e8d3407&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-3-picks-for-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=227&tw_session_id=1797634974879-681259732&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=cadab480-fe27-4034-ab62-2d2ead8e18e1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5faf98ef-f0af-4ea1-a613-2bb31e8d3407&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-3-picks-for-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=227&tw_session_id=1797634974879-681259732&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0033d3b9-8af3-4d76-acbc-84545c2f21ee&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5faf98ef-f0af-4ea1-a613-2bb31e8d3407&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-3-picks-for-friday-december-18&tw_engaged_ms=7387&tw_iframe_status=0&tw_pid_src=2&tw_session_count=227&tw_session_id=1797634974879-681259732&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0033d3b9-8af3-4d76-acbc-84545c2f21ee&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5faf98ef-f0af-4ea1-a613-2bb31e8d3407&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-3-picks-for-friday-december-18&tw_engaged_ms=7387&tw_iframe_status=0&tw_pid_src=2&tw_session_count=227&tw_session_id=1797634974879-681259732&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

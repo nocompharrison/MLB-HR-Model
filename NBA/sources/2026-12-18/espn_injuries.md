@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-18 18:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-18 18:33 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -417,6 +417,44 @@ Prime Video
 
 Data Provided by Rotowire
 
+Sponsored Headlines
+
+[](https://rhs.search.yahoo.com/rhs)[Search for soc 2 Type II auditing service Yahoo Search | SOC 2 Type II audit | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://rhs.search.yahoo.com/rhs "Search for soc 2 Type II auditing service")
+
+Undo
+
+[](https://freshstartinfo.org/january-tax-relief-deadline)[Friday: IRS Forgives Millions In Tax Debt Before Deadline Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Apply Now](https://freshstartinfo.org/january-tax-relief-deadline "Friday: IRS Forgives Millions In Tax Debt Before Deadline")
+
+Undo
+
+[](https://try.dowjanes.com/moneymoves)[The Money Move Most People Skip (It's Not a Budget)Dow Janes | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://try.dowjanes.com/moneymoves "The Money Move Most People Skip (It's Not a Budget)")
+
+Undo
+
+[](https://freshstartinfo.org/april-15th-tax-relief-deadline)[December 31st IRS Fresh Start Deadline - [Check Eligibility]Fresh Start Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Apply Now](https://freshstartinfo.org/april-15th-tax-relief-deadline "December 31st IRS Fresh Start Deadline - [Check Eligibility]")
+
+Undo
+
+[](https://www.espn.com/nba/injuries)[Invest with all the control and none of the busywork Betterment | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://www.espn.com/nba/injuries "Invest with all the control and none of the busywork")
+
+Undo
+
+[](https://track.toppickco.com/8948f602-b2d4-4a50-aa92-0851044c443c)[Your Yarn Ball Has Rolled Under the Sofa Enough Times Graddi | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Read More](https://track.toppickco.com/8948f602-b2d4-4a50-aa92-0851044c443c "Your Yarn Ball Has Rolled Under the Sofa Enough Times")
+
+Undo
+
+[](https://www.espn.com/nba/injuries)[Custom portfolios just launched. Here's what makes it different Betterment | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.espn.com/nba/injuries "Custom portfolios just launched. Here's what makes it different")
+
+Undo
+
+[](https://rhs.search.yahoo.com/rhs)[Search for unlimited cellular plan packages USA Yahoo Search | Unlimited cellular | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://rhs.search.yahoo.com/rhs "Search for unlimited cellular plan packages USA")
+
+Undo
+
+[](https://articles.usautoinsurancenow.com/)[North Charleston, South Carolina: Notice for cars used less than 30 miles/day US Auto Insurance | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://articles.usautoinsurancenow.com/ "North Charleston, South Carolina: Notice for cars used less than 30 miles/day")
+
+Undo
+
 ### NBA News
 
 [![Image 59: What do the Pacers do with Tyrese Haliburton missing extended time?](https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/ss_20261218_151144009_3796330/ss_20261218_151144009_3796330.jpg) ## What do the Pacers do with Tyrese Haliburton missing extended time? What do the Pacers do with Tyrese Haliburton missing extended time? * 3h](https://www.espn.com/video/clip/_/id/50820370/what-do-pacers-do-tyrese-haliburton-missing-extended)
@@ -426,6 +464,42 @@ Data Provided by Rotowire
 [![Image 61: Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain](https://a.espncdn.com/combiner/i?img=/photo/2026/1217/r1760994_600x400_3-2.jpg&w=220) ## Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania. * 3h * Jamal Collier](https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended)
 
 [All NBA News](https://www.espn.com/nba/)
+
+Sponsored Headlines
+
+[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)
+
+Get Tailgate Ready With Brock Purdy & Josh Hoover[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+Brock Purdy’s Game Day Guide Starts at the Tailgate[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+How Two QBs Are Redefining Tailgate Season[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+The Ultimate Game Day Look, According to Two QBs[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)
+
+Read More
+
+Undo
+
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[South Carolina Is Cracking Down On Toxic Cookware - Here's The Safe Alternative Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "South Carolina Is Cracking Down On Toxic Cookware - Here's The Safe Alternative")
+
+Undo
+
+[](https://infisdrenintiodic.com/ed05f688-ecfa-43c5-a6fc-3613d3f70943)[The Gift My 72-Year-Old Mom Hasn't Taken Off in a Year Artisan Weekly | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Read More](https://infisdrenintiodic.com/ed05f688-ecfa-43c5-a6fc-3613d3f70943 "The Gift My 72-Year-Old Mom Hasn't Taken Off in a Year")
+
+Undo
 
 ![Image 62: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
