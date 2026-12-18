@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-18-26/2024620 | fetched: 2026-12-18 18:33 ET -->
+<!-- source: https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-18-26/2024620 | fetched: 2026-12-18 18:49 ET -->
 
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
@@ -530,21 +530,21 @@ Think your access is wrong? Contact us here
   * [NHL](https://www.rotoballer.com/todays-nba-dfs-picks-draftkings-fanduel-dfs-lineups-values-stacks-12-18-26/2024620)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Egor Demin20 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Egor Demin36 min ago   
 Sidelined on Friday](https://www.rotoballer.com/player-news/egor-demin-sidelined-on-friday/2025472)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Charlie McAvoy33 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Charlie McAvoy48 min ago   
 Iffy for Saturday](https://www.rotoballer.com/player-news/charlie-mcavoy-iffy-for-saturday/2025468)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Blake Lizotte46 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Blake Lizotte1 h ago   
 Listed as Week-to-Week](https://www.rotoballer.com/player-news/blake-lizotte-listed-as-week-to-week/2025465)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten47 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Bhayshul Tuten1 h ago   
 Off the Injury Report](https://www.rotoballer.com/player-news/bhayshul-tuten-off-the-injury-report/2025463)
-[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Moritz Wagner48 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Moritz Wagner1 h ago   
 Cleared to Return Friday](https://www.rotoballer.com/player-news/moritz-wagner-available-vs-orlando-friday/2024846)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington49 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Parker Washington1 h ago   
 Off the Injury Report](https://www.rotoballer.com/player-news/parker-washington-bhayshul-tuten-off-the-injury-report/2025244)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell51 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell1 h ago   
 Lands on Injured Reserve, Out Week-to-Week](https://www.rotoballer.com/player-news/rickard-rakell-lands-on-injured-reserve-out-week-to-week/2025459)
-[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Moritz Wagner54 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Moritz Wagner1 h ago   
 Cleared to Return Friday](https://www.rotoballer.com/player-news/moritz-wagner-cleared-to-return-friday/2025456)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Mackenzie Blackwood1 h ago   
 to Remain Out for at Least Two More Weeks](https://www.rotoballer.com/player-news/mackenzie-blackwood-to-remain-out-for-at-least-two-more-weeks/2025448)
@@ -566,7 +566,7 @@ Will Not Play in Week 15](https://www.rotoballer.com/player-news/isiah-pacheco-w
 Questionable On Friday Vs. Cavaliers](https://www.rotoballer.com/player-news/isaiah-joe-questionable-on-friday-vs-cavaliers/2025398)
 [![](https://upload.wikimedia.org/wikipedia/en/4/4a/Milwaukee_Bucks_logo.svg) Kyle Kuzma1 h ago   
 Set to Suit Up Friday](https://www.rotoballer.com/player-news/kyle-kuzma-adductor-available-vs-phoenix-friday/2025054)
-[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Jahmyr Gibbs1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Jahmyr Gibbs2 h ago   
 Will Return in Week 15 Against Vikings](https://www.rotoballer.com/player-news/jahmyr-gibbs-good-to-go-isiah-pacheco-sione-vaki-ruled-out-vs-minnesota/2025236)
 [![](https://upload.wikimedia.org/wikipedia/en/1/16/Baltimore_Ravens_logo.svg) Zay Flowers2 h ago   
 Off the Injury Report, Will Play in Week 15](https://www.rotoballer.com/player-news/zay-flowers-rashod-bateman-good-to-go-vs-steelers/2025210)
@@ -576,13 +576,13 @@ in Line for More Snaps Against Broncos](https://www.rotoballer.com/player-news/b
 Could Return Before the Playoffs](https://www.rotoballer.com/player-news/mike-evans-achilles-tendinitis-optimistic-to-return-in-the-regular-season/2025185)
 [![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Chris Godwin Jr.3 h ago   
 has No Injury Designation for Sunday](https://www.rotoballer.com/player-news/chris-godwin-jr-has-no-injury-designation-for-sunday/2025131)
-[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Myles Garrett3 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Myles Garrett4 h ago   
 Questionable vs. Cowboys](https://www.rotoballer.com/player-news/myles-garrett-knee-questionable-vs-cowboys/2025101)
-[![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) T.J. Hockenson3 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/48/Minnesota_Vikings_logo.svg) T.J. Hockenson4 h ago   
 Questionable for Sunday](https://www.rotoballer.com/player-news/t-j-hockenson-questionable-for-sunday/2025078)
 [![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Quinshon Judkins4 h ago   
 Ruled Out for Week 15](https://www.rotoballer.com/player-news/quinshon-judkins-ruled-out-for-week-15/2025045)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Denzel Boston5 h ago   
 Questionable for Sunday After Returning to Practice](https://www.rotoballer.com/player-news/denzel-boston-questionable-vs-giants-quinshon-judkins-ruled-out/2025016)
 [![](https://upload.wikimedia.org/wikipedia/en/f/fb/Miami_Heat_logo.svg) Andrew Wiggins5 h ago   
 Out, Davion Mitchell Doubtful vs. Clippers Friday](https://www.rotoballer.com/player-news/andrew-wiggins-personal-out-davion-mitchell-hamstring-doubtful-vs-clippers-friday/2025013)
@@ -598,13 +598,13 @@ Expected to Return Sunday Night](https://www.rotoballer.com/player-news/jahmyr-g
 Out vs. Cleveland Friday](https://www.rotoballer.com/player-news/paul-reed-ankle-out-vs-cleveland-friday/2024981)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Bones Hyland5 h ago   
 Active vs. Lakers Friday](https://www.rotoballer.com/player-news/bones-hyland-ankle-active-vs-lakers-friday/2024977)
-[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow5 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Joe Burrow6 h ago   
 Good to Go Against Panthers](https://www.rotoballer.com/player-news/joe-burrow-good-to-go-vs-panthers-samaje-perine-questionable/2024924)
 [![](https://upload.wikimedia.org/wikipedia/en/a/a2/Tampa_Bay_Buccaneers_logo.svg) Bucky Irving6 h ago   
 Will Not Play in Week 15](https://www.rotoballer.com/player-news/bucky-irving-will-not-play-in-week-15/2024885)
-[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Trevor Lawrence7 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/74/Jacksonville_Jaguars_logo.svg) Trevor Lawrence8 h ago   
 Ruled Out for Week 15](https://www.rotoballer.com/player-news/trevor-lawrence-out-for-sunday-at-houston/2024788)
-[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Egor Demin7 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/40/Brooklyn_Nets_primary_icon_logo_2024.svg) Egor Demin8 h ago   
 Questionable vs. Orlando Friday](https://www.rotoballer.com/player-news/egor-demin-illness-questionable-vs-orlando-friday/2024798)
 [![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Raheim Sanders8 h ago   
 Could See Expanded Role Again in Week 15](https://www.rotoballer.com/player-news/raheim-sanders-could-see-expanded-role-again-in-week-15/2024752)
@@ -614,9 +614,9 @@ Could Make History in Week 15](https://www.rotoballer.com/player-news/james-cook
 Makes Early Exit Against Stars](https://www.rotoballer.com/player-news/shakir-mukhamadullin-makes-early-exit-against-stars/2024732)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Rickard Rakell8 h ago   
 Hurt in Loss to Kings](https://www.rotoballer.com/player-news/rickard-rakell-hurt-in-loss-to-kings/2024728)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Buchnevich8 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Buchnevich9 h ago   
 Labeled Day-to-Day After Being Hurt Thursday](https://www.rotoballer.com/player-news/pavel-buchnevich-labeled-day-to-day-after-being-hurt-thursday/2024725)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Darcy Kuemper8 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Darcy Kuemper9 h ago   
 Exits Early Thursday](https://www.rotoballer.com/player-news/darcy-kuemper-exits-early-thursday/2024718)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Jeff Malott9 h ago   
 to Miss at Least Three Games After Landing on Injured Reserve](https://www.rotoballer.com/player-news/jeff-malott-to-miss-at-least-three-games-after-landing-on-injured-reserve/2024700)
@@ -630,9 +630,9 @@ Back on the Shelf Friday](https://www.rotoballer.com/player-news/keegan-murray-b
 Out Friday Against Phoenix](https://www.rotoballer.com/player-news/jaime-jaquez-jr-out-friday-against-phoenix/2024676)
 [![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Draymond Green9 h ago   
 Questionable for Friday](https://www.rotoballer.com/player-news/draymond-green-questionable-for-friday/2024672)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry10 h ago   
 Questionable to Face Toronto](https://www.rotoballer.com/player-news/stephen-curry-questionable-to-face-toronto/2024668)
-[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Scottie Barnes9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Scottie Barnes10 h ago   
 Optimistic About Knee, Won't Play Friday](https://www.rotoballer.com/player-news/scottie-barnes-knee-says-injury-hurts-and-is-stiff-but-expects-to-heal-quickly/2024075)
 [![](https://upload.wikimedia.org/wikipedia/en/4/4a/Milwaukee_Bucks_logo.svg) Tyler Herro22 h ago   
 Considered Questionable For Friday](https://www.rotoballer.com/player-news/tyler-herro-considered-questionable-for-friday-2/2024449)
@@ -662,7 +662,7 @@ Says he "Wants to Go to Free Agency at This Point"](https://www.rotoballer.com/p
 Hopes to be Ready for Spring Training](https://www.rotoballer.com/player-news/pete-fairbanks-hopes-to-be-ready-for-spring-training/2021673)
 [Power your platform with our news](https://www.rotoballer.com/free-fantasy-sports-news-widgets-and-apis/335167)
 [View all NFL News](https://www.rotoballer.com/player-news?sport=nfl)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-RotoBaller-small.png)](https://www.rotoballer.com/x)
 ####  [RANKINGS](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860) HALF-PPR STD PPR
 QB
 RB

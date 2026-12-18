@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-18 18:33 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-18 18:49 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Payton Pritchard](https://images.fantasypros.com/images/players/nba/5097/headshot/100x100.png)](https://www.fantasypros.com/nba/players/payton-pritchard.php)
+G - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/payton-pritchard.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/payton-pritchard.php)  
+[» More News](https://www.fantasypros.com/nba/news/payton-pritchard.php)
+[Payton Pritchard (personal) available Friday ](https://www.fantasypros.com/nba/news/627733/payton-pritchard-personal-available-friday.php)  
+
+Fri, Dec 18th 6:31pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Payton Pritchard is available for Friday’s game against the Jazz.
+**_Fantasy Impact:_** Pritchard is good to go after missing one game. He should return to his sixth-man role. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kyrie Irving](https://images.fantasypros.com/images/players/nba/2074/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kyrie-irving.php)
+G - DAL
+[» Rankings](https://www.fantasypros.com/nba/players/kyrie-irving.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kyrie-irving.php)  
+[» More News](https://www.fantasypros.com/nba/news/kyrie-irving.php)
+[Kyrie Irving (knee) ruled out Saturday ](https://www.fantasypros.com/nba/news/627732/kyrie-irving-knee-ruled-out-saturday.php)  
+
+Fri, Dec 18th 6:31pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Kyrie Irving has been ruled out for Saturday's game against the Bulls. 
+**_Fantasy Impact:_** Irving will miss a second straight game. Zaccharie Risacher should see another spot start in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Davion Mitchell](https://images.fantasypros.com/images/players/nba/5332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/davion-mitchell.php)
 G - MIA
 [» Rankings](https://www.fantasypros.com/nba/players/davion-mitchell.php)  
@@ -256,34 +284,6 @@ Fri, Dec 18th 5:00pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Nate Ament has been ruled out for Friday’s matchup with the Suns.
 **_Fantasy Impact:_** Ament will remain sidelined as expected after being listed as doubtful. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tyrese Haliburton](https://images.fantasypros.com/images/players/nba/5082/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyrese-haliburton.php)
-G - IND
-[» Rankings](https://www.fantasypros.com/nba/players/tyrese-haliburton.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tyrese-haliburton.php)  
-[» More News](https://www.fantasypros.com/nba/news/tyrese-haliburton.php)
-[Tyrese Haliburton (hamstring) to miss extended time with hamstring injury](https://www.fantasypros.com/nba/news/627585/tyrese-haliburton-hamstring-to-miss-extended-time-with-hamstring-injury.php)  
-
-Fri, Dec 18th 3:08pm EST  
-By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
-Tyrese Haliburton (hamstring) is set to miss extended time due to a re-aggravation to his hamstring injury. (Source: [Shams Charania on X](https://x.com/shamscharania/status/2134014723410829659?a=LA51yB7_mtDqBcIGEng&s=46))
-**_Fantasy Impact:_** Haliburton doesn’t have a set timetable yet, but he already missed more than a month with his hamstring injury earlier this season. The Pacers will now have to make do without their star point guard yet again, so expect Andrew Nembhard to take on that role.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kyle Kuzma](https://images.fantasypros.com/images/players/nba/3358/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kyle-kuzma.php)
-F - MIL
-[» Rankings](https://www.fantasypros.com/nba/players/kyle-kuzma.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kyle-kuzma.php)  
-[» More News](https://www.fantasypros.com/nba/news/kyle-kuzma.php)
-[Kyle Kuzma (adductor) available Friday ](https://www.fantasypros.com/nba/news/627584/kyle-kuzma-adductor-available-friday.php)  
-
-Fri, Dec 18th 3:05pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Kyle Kuzma is available for Friday's game against the Suns. 
-**_Fantasy Impact:_** Kuzma is good to go as expected after being listed as probable. He should return to his starting role. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

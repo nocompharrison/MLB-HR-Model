@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-18 18:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-18 18:49 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Friday, December 18 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (24) All NBA news Boston Celtics (UTA @ BOS) Brooklyn Nets (ORL @ BKN) Charlotte Hornets (OKC @ CHA) Chicago Bulls (CHI @ SAN) Cleveland Cavaliers (CLE @ DET) Detroit Pistons (CLE @ DET) Golden State Warriors (GSW @ TOR) Houston Rockets (HOU @ MEM) Los Angeles Clippers (LAC @ MIA) Los Angeles Lakers (LAL @ MIN) Memphis Grizzlies (HOU @ MEM) Miami Heat (LAC @ MIA) Milwaukee Bucks (PHX @ MIL) Minnesota Timberwolves (LAL @ MIN) New Orleans Pelicans (SAC @ NOP) New York Knicks (NYK @ WSH) Oklahoma City Thunder (OKC @ CHA) Orlando Magic (ORL @ BKN) Phoenix Suns (PHX @ MIL) Sacramento Kings (SAC @ NOP) San Antonio Spurs (CHI @ SAN) Toronto Raptors (GSW @ TOR) Utah Jazz (UTA @ BOS) Washington Wizards (NYK @ WSH)
-Miami HeatLAC @ MIA - 8:00 PM ET
-**[Davion Mitchell](https://www.rotowire.com/basketball/player/davion-mitchell-5354)** _G_ OUT _Top_ 6:20 PM ET
-#### Ruled out Friday
-Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports.
+Oklahoma City ThunderOKC @ CHA - 7:00 PM ET
+**[Kenrich Williams](https://www.rotowire.com/basketball/player/kenrich-williams-4462)** _F_ 6:42 PM ET
+#### Starting Friday
+Williams is in the starting lineup for Friday's game against the Hornets, Brandon Rahbar of DailyThunder.com reports.
 Analysis
-The breakout point guard is missing his first outing of the campaign Friday. Rookie first-rounder Ryan Conwell stands out as a prime choice to replace Mitchell in the starting lineup.
-Washington WizardsNYK @ WSH - 7:00 PM ET
-**[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)** _C_ OUT _Top_ 6:07 PM ET
-#### Out Friday
-Davis (back) has been ruled out for Friday's game against the Knicks.
+Oklahoma City is shaking up its first unit, opting instead to deploy Williams as a starter in favor of Aday Mara on Friday. Williams is starting for the 13th time this year but still figures to split minutes fairly evenly with Mara at the power forward position.
+Oklahoma City ThunderOKC @ CHA - 7:00 PM ET
+**[Aday Mara](https://www.rotowire.com/basketball/player/aday-mara-6932)** _C_ _Top_ 6:42 PM ET
+#### Headed to bench
+Mara will come off the bench in Friday's game against the Hornets, Justin Martinez of The Oklahoman reports.
 Analysis
-Davis was a late addition to the injury report due to back spasms and will miss his first game since Nov. 28. With the veteran big man sidelined, Alex Sarr, Deandre Ayton and Will Riley are all candidates for increased burn. Davis' next chance to play will come Sunday at Brooklyn.
-Orlando MagicORL @ BKN - 7:30 PM ET
-**[Wendell Carter](https://www.rotowire.com/basketball/player/wendell-carter-4407)** _C_ OUT _Top_ 6:07 PM ET
-#### Won't play Friday
-Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.
+Kenrich Williams will replace Mara in the first unit for Friday's game. As a reserve this season, Mara is averaging 8.9 points, 7.9 rebounds and 1.2 blocks per game.
+Phoenix SunsPHX @ MIL - 8:00 PM ET
+**[Luke Kennard](https://www.rotowire.com/basketball/player/luke-kennard-4123)** _G_ OUT6:41 PM ET
+#### Not playing Friday
+Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports.
 Analysis
-Carter will miss his first game of the season Friday, and for now, he should be considered questionable for Saturday's meeting in Atlanta. Carter's absence will open up minutes for Goga Bitadze, Nikola Vucevic and Tristan da Silva.
-Chicago BullsCHI @ SAN - 8:00 PM ET
-**[Noa Essengue](https://www.rotowire.com/basketball/player/noa-essengue-6586)** _F_ Q6:04 PM ET
-#### Now questionable
-Essengue (neck) is questionable to play Friday against the Spurs.
+Kennard will miss a fifth consecutive contest due to a cervical thoracic sprain, and his next chance to play will come Sunday at Memphis. In the meantime, Jordan Goodwin and Jamaree Bouyea are candidates for increased burn.
+Charlotte HornetsOKC @ CHA - 7:00 PM ET
+**[Dennis Schroder](https://www.rotowire.com/basketball/player/dennis-schroder-3444)** _G_ _Top_ 6:38 PM ET
+#### Starting Friday
+Schroder will start Friday against the Thunder.
 Analysis
-Essengue was previously deemed probable to suit up. The Bulls will make a final decision on his status likely following pregame warmups Friday.
-New York KnicksNYK @ WSH - 7:00 PM ET
-**[Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)** _F_ OUT5:56 PM ET
-#### To miss at least one week
-Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.
+Coby White (rest) is out, so Schroder will get the start, and he'll be joined in the first unit by Grayson Allen, Brandon Miller, Naz Reid and Moussa Diabate. Across seven starts this season, Schroder is averaging 11.7 points, 5.6 assists, 0.9 three-pointers and 3.1 turnovers per game on 37/19/90 shooting splits.
+Toronto RaptorsGSW @ TOR - 7:00 PM ET
+**[Jamal Shead](https://www.rotowire.com/basketball/player/jamal-shead-6296)** _G_ 6:36 PM ET
+#### Starting sans Barnes
+Shead will start Friday's game against the Warriors, Vivek Jacob of the Raptors' official site reports.
 Analysis
-Diawara is dealing with a strained left calf and needs to miss some time. Pacome Dadiet and Dalton Knecht will battle for a rotation spot in the interim.
-Show 5 more (26 remaining)
+With Scottie Barnes (knee) joining Kawhi Leonard (knee) on the inactive list, Shead will draw the start Friday. As a starter this season (three games), he has averaged 17.7 points, 12.0 assists, 2.3 rebounds and 2.0 steals in 35.7 minutes per showing.
+Show 5 more (35 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -61,18 +61,18 @@ DraftKings FanDuel
 Dec 19 - Main Slate - 4 games - 6:00 PM (lineups pending) Main Slate - 12 games - 7:00 PM Dec 19 - Main Slate - 2 games - 8:00 PM (lineups pending) Main Slate - 6 games - 8:00 PM Main Slate - 3 games - 7:30 PM Showdown - HOU @ MEM - 9:00 PM Dec 19 - Showdown - LAL @ DEN - 10:00 PM (lineups pending) Showdown - CLE @ DET - 7:30 PM Showdown - GSW @ TOR - 7:00 PM Showdown - HOU @ MEM - 8:00 PM Dec 19 - Showdown - LAL @ DEN - 9:00 PM (lineups pending) Dec 19 - Showdown - ORL @ ATL - 7:00 PM (lineups pending) Dec 19 - Showdown - POR @ CHA - 6:00 PM (lineups pending) Dec 19 - Main Slate - 4 games - 6:00 PM (lineups pending) Main Slate - 12 games - 7:00 PM All games (12) OKC @ CHA - 7:00 PM ET NYK @ WSH - 7:00 PM ET GSW @ TOR - 7:00 PM ET UTA @ BOS - 7:30 PM ET ORL @ BKN - 7:30 PM ET CLE @ DET - 7:30 PM ET LAC @ MIA - 8:00 PM ET HOU @ MEM - 8:00 PM ET PHX @ MIL - 8:00 PM ET LAL @ MIN - 8:00 PM ET SAC @ NOP - 8:00 PM ET CHI @ SAS - 8:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **OKC @ CHA**
-O/U 211.57:00 PM ET
-ThunderExpectedAway
-_Implied_**107.5** _Spread_**-3.5**  
+O/U 210.57:00 PM ET
+ThunderConfirmedAway
+_Implied_**107.0** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Isaiah Hartenstein  | $6,100  | 28.7  |  
-| PF  | Aday Mara  | $6,200  | 29.7  |  
+| PF  | Kenrich Williams  | $4,600  | 20.8  |  
 | PG  | Shai Gilgeous-Alexander  | $10,300  | 43.7  |  
 | SF  | Ajay Mitchell  | $6,300  | 28.9  |  
 | SG  | Jared McCain  | $5,200  | 23.1  |  
-HornetsExpectedHome
-_Implied_**104.0** _Spread_**+3.5**  
+HornetsConfirmedHome
+_Implied_**103.5** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $5,700  | 27.8  |  
@@ -81,9 +81,9 @@ _Implied_**104.0** _Spread_**+3.5**
 | SF  | Brandon Miller  | $7,000  | 35.8  |  
 | SG  | Grayson Allen  | $4,900  | 25.8  |  
 **NYK @ WSH**
-O/U 219.57:00 PM ET
-KnicksExpectedAway
-_Implied_**114.5** _Spread_**-9.5**  
+O/U 220.57:00 PM ET
+KnicksConfirmedAway
+_Implied_**115.0** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Karl-Anthony Towns  | $9,000  | 48.5  |  
@@ -91,8 +91,8 @@ _Implied_**114.5** _Spread_**-9.5**
 | PG  | Jalen Brunson  | $8,700  | 44.1  |  
 | SF  | Mikal Bridges  | $5,600  | 26.8  |  
 | SG  | Josh Hart  | $6,000  | 28.9  |  
-WizardsExpectedHome
-_Implied_**105.0** _Spread_**+9.5**  
+WizardsConfirmedHome
+_Implied_**105.5** _Spread_**+9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Alex Sarr  | -  | 27.2  |  
@@ -101,9 +101,9 @@ _Implied_**105.0** _Spread_**+9.5**
 | SF  | AJ Dybantsa  | $6,600  | 33.4  |  
 | SG  | Kyshawn George  | $6,400  | 33.2  |  
 **GSW @ TOR**
-O/U 225.57:00 PM ET
-WarriorsExpectedAway
-_Implied_**114.5** _Spread_**-3.5**  
+O/U 227.57:00 PM ET
+WarriorsConfirmedAway
+_Implied_**115.5** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Charles Bassey  | $5,000  | 21.5  |  
@@ -111,19 +111,19 @@ _Implied_**114.5** _Spread_**-3.5**
 | PG  | Stephen Curry  | $8,400  | 43.0  |  
 | SF  | Gui Santos  | $4,300  | 21.2  |  
 | SG  | Brandin Podziemski  | $6,600  | 31.0  |  
-RaptorsExpectedHome
-_Implied_**111.0** _Spread_**+3.5**  
+RaptorsConfirmedHome
+_Implied_**112.0** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jakob Poeltl  | $6,000  | 30.3  |  
 | PF  | Allen Graves  | $4,000  | 23.4  |  
 | PG  | Immanuel Quickley  | $7,200  | 37.6  |  
 | SF  | RJ Barrett  | $7,400  | 37.5  |  
-| SG  | Ja'Kobe Walter  | $4,600  | 25.6  |  
+| SG  | Jamal Shead  | $4,300  | 21.5  |  
 **UTA @ BOS**
-O/U 224.57:30 PM ET
+O/U 225.57:30 PM ET
 JazzExpectedAway
-_Implied_**106.5** _Spread_**+11.5**  
+_Implied_**106.5** _Spread_**+12.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jusuf Nurkic  | $5,600  | 25.2  |  
@@ -132,7 +132,7 @@ _Implied_**106.5** _Spread_**+11.5**
 | SF  | Ace Bailey  | $5,900  | 26.4  |  
 | SG  | Svi Mykhailiuk  | $3,800  | 12.7  |  
 CelticsExpectedHome
-_Implied_**118.0** _Spread_**-11.5**  
+_Implied_**119.0** _Spread_**-12.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Neemias Queta  | $5,700  | 24.8  |  
