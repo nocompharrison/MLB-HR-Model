@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-18 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-18 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,50 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
+[Mark Mitchell](https://www.rotowire.com/cbasketball/player/mark-mitchell-20347)
+Ruled out due to ankle injury
+**G** Missouri
+Ankle
+December 18, 2026
+Mitchell is out for Friday's game against Indiana due to ankle inflammation, [Jeff Borzello of ESPN.com](https://x.com/jeffborzello/status/2134042240582349120?a=iXnxss_Go5c1G9TswWc&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
+[Mark Mitchell](https://www.rotowire.com/cbasketball/player/mark-mitchell-20347)
+Available to play Friday
+**G** Missouri
+December 18, 2026
+Mitchell (not injury related) is available for Friday's game at Indiana, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2133998636266934531?a=kls4gijU2AmBSoSj4dE&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
+[Justin Pippen](https://www.rotowire.com/cbasketball/player/justin-pippen-23522)
+Back at practice, expected to play
+**G** Ohio State
+Illness
+December 18, 2026
+Pippen (illness) is back at practice for Ohio State and is expected to play against Kansas on Saturday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2133986373866553398).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
+[Mark Mitchell](https://www.rotowire.com/cbasketball/player/mark-mitchell-20347)
+Could suit up Friday
+**G** Missouri
+Not Injury Related
+December 18, 2026
+Mitchell (not injury related) could suit up Friday at Indiana despite being ruled ineligible midway through the season, [Jeff Borzello of ESPN.com](https://x.com/jeffborzello/status/2133969042184769902) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Colgate](https://assets.rotowire.com/images/teamlogo/cbasketball/Colgate.png?v=16)
+[Andrew Alekseyenko](https://www.rotowire.com/cbasketball/player/andrew-alekseyenko-26600)
+Will miss rest of season
+**F** Colgate
+Undisclosed
+December 18, 2026
+Alekseyenko (knee) will miss the rest of the 2026-27 season, [Mark Singelais of the Albany Times Union](https://x.com/MarkSingelais/status/2133911637954285812) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
 [Trey Kaufman-Renn](https://www.rotowire.com/cbasketball/player/trey-kaufman-renn-19580)
 Dealing with minor injury
@@ -174,50 +218,6 @@ Undergoes season-ending surgery
 Hip
 December 17, 2026
 Meyer underwent successful hip surgery Thursday and will miss the rest of the season, [Joe Tipton of On3.com](https://x.com/JoeTipton/status/2133707710919008573) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UAB](https://assets.rotowire.com/images/teamlogo/cbasketball/UAB.png?v=16)
-[Justyn Fernandez](https://www.rotowire.com/cbasketball/player/justyn-fernandez-20692)
-Shut down for 2026-27
-**G** UAB
-Knee
-December 17, 2026
-Fernandez is done for the season with a torn ACL, per [Steve Irvine of Bham Banner](https://x.com/SteveIrvine04/status/2133706947174260786?a=uC4H1S67Y8a1YGpVMBk&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
-[Boogie Fland](https://www.rotowire.com/cbasketball/player/boogie-fland-23411)
-Out again, targeting SEC play
-**G** Florida
-Shoulder
-December 17, 2026
-Fland (shoulder) is out for Friday's game versus Grand Canyon and targeting his return for before SEC play, [Chris Harry of FloridaGators.com](https://floridagators.com/news/2026/12/17/mens-basketball-florida-vs-grand-canyon-dec-18-2026) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Duke](https://assets.rotowire.com/images/teamlogo/cbasketball/Duke.png?v=16)
-[Patrick Ngongba](https://www.rotowire.com/cbasketball/player/patrick-ngongba-23549)
-Sidelined vs. Grambling
-**C** Duke
-Ankle
-December 17, 2026
-Ngongba (ankle) won't play against Grambling on Tuesday, [the program announced](https://x.com/DukeMBB/status/2133700711871566333?a=K08U6vFfAstgR-g6hfY&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas.png?v=16)
-[Mikey Lewis](https://www.rotowire.com/cbasketball/player/mikey-lewis-23709)
-Expected to debut Monday vs. Prairie View
-**G** Texas
-December 17, 2026
-Lewis (foot) is expected to make his debut Monday versus Prairie View, per [Eric C. Henry of 247Sports](https://x.com/EricCHenry_/status/2133432382388645893).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![New Mexico](https://assets.rotowire.com/images/teamlogo/cbasketball/New-Mexico.png?v=16)
-[Hudson Mayes](https://www.rotowire.com/cbasketball/player/hudson-mayes-27581)
-Game-time call for Friday
-**G** New Mexico
-Knee
-December 17, 2026
-Mayes (knee) will be a game-time decisions for New Mexico's clash with UC Irvine on Friday night, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2133688893165699297?a=4q4LVBnb-rnryWopHFQ&s=20).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

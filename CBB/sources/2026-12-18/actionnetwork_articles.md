@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-18 11:17 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-18 17:02 ET -->
 
 
 ---
@@ -112,318 +112,39 @@ High Point vs. LSU
 Right Arrow
 New Mexico vs. UC Irvine
 ### Top Stories
-[![Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Charlotte-UIC-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
+[![Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
-[Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-Jonathan Jorcin
+[Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+Sean Paul
 11 hours ago
-[![Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/FAUUU.png)](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
+[![Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
-[Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-Jordan Mann
-6 hours ago
-[![Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-Sean Paul
-6 hours ago
-[![Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+[Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
 Greg Waddell
-5 hours ago
-[![Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
-Carter Elliott
-5 hours ago
-[![High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/High-Point-vs-LSU-12_18_26.jpg)](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
-Ryan Minion
-3 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=99ae2731-00cf-43e1-b141-1e257eceb579&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=36acf3ea-7e6d-4806-b414-5ae14cda4423&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=99ae2731-00cf-43e1-b141-1e257eceb579&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=36acf3ea-7e6d-4806-b414-5ae14cda4423&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=457b80be-27a5-44f8-87a5-1b8ef0da32ab&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=36acf3ea-7e6d-4806-b414-5ae14cda4423&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-friday-december-18&tw_engaged_ms=7580&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=457b80be-27a5-44f8-87a5-1b8ef0da32ab&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=36acf3ea-7e6d-4806-b414-5ae14cda4423&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-friday-december-18&tw_engaged_ms=7580&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Jonathan Jorcin](https://www.actionnetwork.com/article/author/jjorcin)
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 18, 2026, 10:10 AM EST
-Updated:
-Dec 18, 2026, 10:10 AM EST
-Credit:
-Ron Johnson-Imagn Images. Pictured: Rob Ehsan.
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [Charlotte](https://www.actionnetwork.com/ncaab/odds/charlotte-49ers) 49ers take on the [UIC](https://www.actionnetwork.com/ncaab/odds/illinois-chicago-flames) Flames in Chicago, IL. Tip-off is set for 12 p.m. ET on ESPN+.
-UIC is favored by -1.5 points on the spread with a moneyline of -131. The total is set at 140.5 points.
-Here’s my **Charlotte vs. UIC prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 18, 2026.
-* * *
-## Charlotte vs UIC Prediction
-**Pick:[ UIC ML -132](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3343730184&context=playbook-slack-quickslip&sport=basketball)**
-My**Charlotte vs UIC best bet** is on the Flames to win outright. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Charlotte vs UIC Odds, Spread, Total
-[![Charlotte Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cha.png)](https://www.actionnetwork.com/ncaab/odds/charlotte-49ers)
-Friday, Dec 18
-12 p.m. ET
-ESPN+
-[![UIC Logo](https://assets.actionnetwork.com/325551_uic.png)](https://www.actionnetwork.com/ncaab/odds/illinois-chicago-flames)  
-| Charlotte Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +1.5 -109  |  140.5 -111o / -109u  | +108  |  
-| UIC Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -1.5 -111  |  140.5 -111o / -109u  | -131  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Charlotte vs UIC spread:** Charlotte +1.5 (-109), UIC -1.5 (-111)
-  * **Charlotte vs UIC over/under:** 140.5 (-111o / -109u)
-  * **Charlotte vs UIC moneyline:** Charlotte +108, UIC -131
-
-
-* * *
-## Charlotte vs UIC Betting Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cha.png)
-### Charlotte Basketball
-The 49ers are an impressive 10-2, and their overall numbers suggest they can make a real run in the American.
-They come into a meeting with the Flames riding an eight-game winning streak, capturing each of those games by at least seven points. They rank 120th or better in both defensive and offensive adjusted efficiencies.
-Their best player, and more than likely the best player in this game, is Keyshuan Tillery (21.3 PPG), but outside of him, not one other player is averaging more than 8.4 points per game for Charlotte.
-The 49ers are relatively deep, using a rotation consisting of eight or nine players, but they have yet to be challenged. They rank 273rd in strength of schedule, and this will be their toughest game since November 13, when they lost to [Appalachian State](https://www.actionnetwork.com/ncaab/odds/appalachian-state-mountaineers).
-![Header First Logo](https://assets.actionnetwork.com/325551_uic.png)
-### UIC Basketball
-There’s not much to like about the Flames in terms of metrics. While they rank 156th and 126th in adjusted offensive and defensive efficiency, respectively, and seventh in creating turnovers, they lack size, coming in near the bottom in all of Division I — a far cry from where the 49ers are.
-Charlotte ranks 24th in overall size. Meanwhile, UIC's lack of size shows up on the glass, as the Flames rank 358th in allowing their opponents to grab offensive rebounds.
-Tillery is the main scoring threat for Charlotte, but UIC has more options. Benny Gealer and Rashund Washington Jr. both provide double-digit scoring ability. In all, the Flames have four players that average more than nine points per game.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cha.png)
-![Header Second Logo](https://assets.actionnetwork.com/325551_uic.png)
-## Charlotte vs. UIC Expert College Basketball Picks, Best Bet
-On paper, Charlotte is the better team. The 49ers will most likely grab some second-chance shots, but I'm not exactly confident they’ll come out on top.
-For starters, the 49ers have been at home since November 29, and now hit the road against the Flames, who are playing their fifth game in their own gym in their last six.
-I like the Flames' ability to create chances via turnovers, and I think if they can focus on Tillery, the 49ers won’t have many other options.
-**Pick:[UIC ML -132](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3343730184&context=playbook-slack-quickslip&sport=basketball)**
-* * *
-### How To Watch Charlotte vs UIC
-Location:
-Credit Union 1 Arena in Chicago, IL
-Date:
-Fri, Dec 18
-Tipoff Time:
-12:00 PM EST
-TV/Streaming:
-ESPN+
-Charlotte vs UIC is scheduled for 12:00 PM EST live from Credit Union 1 Arena on Friday. The game will be broadcast on ESPN+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Charlotte%20vs%20UIC%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20College%20Basketball%20Picks%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Jonathan Jorcin • Verified Action Expert
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Charlotte vs UIC Prediction
-Right Arrow
-Charlotte vs UIC Odds, Spread, Total
-Right Arrow
-Charlotte vs UIC Betting Preview
-Right Arrow
-Charlotte Basketball
-Right Arrow
-UIC Basketball
-Right Arrow
-Charlotte vs. UIC Expert College Basketball Picks, Best Bet
-Right Arrow
-How To Watch Charlotte vs UIC
-### Top Stories
-[![Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/FAUUU.png)](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-Jordan Mann
-6 hours ago
-[![Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-Sean Paul
-6 hours ago
-[![College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Rjussell-turner.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
-NCAAB
-[College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
-Greg Waddell
-Dec 17, 2026 EST
-[![Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
-Greg Waddell
-5 hours ago
-[![Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
-Carter Elliott
-5 hours ago
-[![High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/High-Point-vs-LSU-12_18_26.jpg)](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
-Ryan Minion
-3 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=07022de8-f026-4b6f-9ead-1b0e46409ec8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=038ed8b8-dbef-4409-ab7e-bd1deb9412bb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=07022de8-f026-4b6f-9ead-1b0e46409ec8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=038ed8b8-dbef-4409-ab7e-bd1deb9412bb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=41227b33-5086-404a-89c6-8a79f77a603c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=038ed8b8-dbef-4409-ab7e-bd1deb9412bb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7572&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=41227b33-5086-404a-89c6-8a79f77a603c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=038ed8b8-dbef-4409-ab7e-bd1deb9412bb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7572&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Jordan Mann](https://www.actionnetwork.com/article/author/jmann)
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 18, 2026, 05:06 AM EST
-Updated:
-Dec 18, 2026, 05:06 AM EST
-Credit:
-IMAGN IMAGES via Reuters Connect. Pictured: Kanaan Carlyle (FAU)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [Loyola Chicago](https://www.actionnetwork.com/ncaab/odds/loyola-il-ramblers) Ramblers take on the FAU Owls in Frisco, Texas. Tip-off is set for 2 p.m. ET on CBS Sports Network.
-Loyola Chicago is favored by 2.5 points on the spread with a moneyline of -134. The total is set at 149.5 points.
-Here’s my **Loyola Chicago vs. FAU prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 18, 2026.
-* * *
-## Loyola Chicago vs FAU Prediction
-**Pick:[Under 149.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3343508446&context=playbook-slack-quickslip&sport=basketball) (Play to 147.5)**
-My**Loyola Chicago vs FAU best bet** is on the under. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Loyola Chicago vs FAU Odds
-[![Loyola Chicago Logo](https://static.sprtactn.co/teamlogos/ncaab/100/l-il.png)](https://www.actionnetwork.com/ncaab/odds/loyola-il-ramblers)
-Friday, Dec 18
-2 p.m. ET
-CBS Sports Network
-[![FAU Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fau.png)](https://www.actionnetwork.com/ncaab/odds/florida-atlantic-owls)  
-| Loyola Chicago Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -2.5 -106  |  149.5 -105o / -115u  | -134  |  
-| FAU Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +2.5 -114  |  149.5 -105o / -115u  | +114  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Loyola Chicago vs FAU spread:** Loyola Chicago -2.5 (-106), FAU +2.5 (-114)
-  * **Loyola Chicago vs FAU over/under:** 149.5 (-105o / -115u)
-  * **Loyola Chicago vs FAU moneyline:** Loyola Chicago -134, FAU +114
-
-
-* * *
-## Loyola **Chicago** vs FAU College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/l-il.png)
-### Loyola Chicago Basketball
-Loyola Chicago comes into this matchup on a three-game winning streak and a 7-4 overall record.
-The key to the Ramblers' success all season has been their defense. The Ramblers are only allowing 66 points per game, and that's even with factoring in a 107-point performance by [Air Force](https://www.actionnetwork.com/ncaab/odds/air-force-falcons).
-They are top-30 in defensive effective field goal percentage (45.5%), top-25 in 2-point defense (44%), top-20 in defensive turnover percentage (23%) and are in the top 10 in defensive non-steal turnover percentage (11%), according to KenPom.
-The Ramblers' guards wreck havoc against other backcourts with their disruption, led by Stanf0rd transfer Ryan Agarwal. He's a 6-foot-6 guard who causes fits due to his length, as he forces tough shots, jumps passing lanes and is an excellent defensive rebounder.
-So far this season, he has the best individual defensive rating in the Ramblers' starting lineup at 93.9.
-But let's not overlook the "point" of attack, junior guard Guillaume Grotzinger. He's a quick 6-foot-1 guard who leads the team with 22 steals and has a steal rate of 4.5%.
-Though the offense has been a weakness to start the season, Grotzinger has been playing his best ball recently, averaging 15 points in the last four games with 18 assists to four turnovers.
-![JMann](https://s3.amazonaws.com/tan-user-assets/profile_images/2016060/1756343694958-791ca71e44bf4dcbaeb462a2c2603954.jpg)
-[JMann](https://www.actionnetwork.com/picks/profile/JMannsTakes)
-Last 30d: 2-0-0 (+1.9u)
-Follow
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fau.png)
-### FAU Basketball
-After starting the season 5-1, FAU is 2-3 in its last five games, including a recent 82-71 loss to [VCU](https://www.actionnetwork.com/ncaab/odds/virginia-commonwealth-rams).
-So far, the Owls have played three Atlantic 10 teams, losing all three games (lost by six to [Davidson](https://www.actionnetwork.com/ncaab/odds/davidson-wildcats), five to St Bonaventure and 11 to VCU).
-Similar to Loyola Chicago, the key to FAU's success is its guard play. But this guard play succeeds on the offensive side of the ball.
-The Owls are led by senior guard Kanaan Carlyle. Carlyle — like Agarwal of Loyola Chicago — is also a former [Stanford](https://www.actionnetwork.com/ncaab/odds/stanford-cardinal) Cardinal (and [Indiana](https://www.actionnetwork.com/ncaab/odds/indiana-hoosiers) Hoosier). He has been a walking bucket this season for FAU.
-He's one of the best scorers in college basketball, averaging over 21 points per game, including scoring 39 of the team's 72 points in the loss to Davidson.
-With Carlyle being the focal point of the defense, FAU will need Jelani Hamilton to step up.
-On the season, Hamilton is averaging 16 points per game and looks to be a reliable second option. But when diving into the numbers, he's arguably the biggest swing piece in deciding if FAU wins or loses games.
-In the nine games, he has played FAU is 6-3. In the six wins, Hamilton averages 18 points per game on 41% from the field and 42% from 3. In the three losses, Hamilton averages 12.7 points per game on 31% from the field and 26% from downtown.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/l-il.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fau.png)
-## Loyola Chicago vs. FAU Pick, Betting Analysis
-This game is going to be won by someone's guard play. Is it Loyola Chicago's defense or FAU's offense? KenPom has this game as a toss up, with Loyola Chicago winning the duel, 75-74.
-In FAU's wins, the Owls average 87.6 points per game, while putting up 71.5 points per game in losses.
-On the Loyola Chicago side, when you take away the outlier game against Air Force, the Ramblers average 66 points per game, and that's where they'll want this game to be played at.
-The Ramblers rank 223rd in offensive tempo, and their best chance of winning this game is controlling the flow of the game while making FAU work for every basket.
-**Pick:[Under 149.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3343508446&context=playbook-slack-quickslip&sport=basketball) (Play to 147.5)**
-* * *
-### How To Watch Loyola (IL) vs FAU
-Location:
-Comerica Center in Frisco, TX
-Date:
-Fri, Dec 18
-Tipoff Time:
-2:00 PM EST
-TV/Streaming:
-CBS Sports Network
-Loyola (IL) vs FAU is scheduled for 2:00 PM EST live from Comerica Center on Friday. The game will be broadcast on CBS Sports Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Floyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Loyola%20Chicago%20vs%20FAU%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Floyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Floyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Jordan Mann • Verified Action Expert
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Loyola Chicago vs FAU Prediction
-Right Arrow
-Loyola Chicago vs FAU Odds
-Right Arrow
-Loyola Chicago vs FAU College Basketball Preview
-Right Arrow
-Loyola Chicago Basketball
-Right Arrow
-FAU Basketball
-Right Arrow
-Loyola Chicago vs. FAU Pick, Betting Analysis
-Right Arrow
-How To Watch Loyola (IL) vs FAU
-### Top Stories
-[![Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Charlotte-UIC-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-Jonathan Jorcin
 11 hours ago
-[![Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+[![Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
-[Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-Sean Paul
-6 hours ago
-[![College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Rjussell-turner.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
-NCAAB
-[College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
-Greg Waddell
-Dec 17, 2026 EST
-[![Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
-Greg Waddell
-5 hours ago
-[![Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+[Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
 Carter Elliott
-5 hours ago
+11 hours ago
 [![High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/High-Point-vs-LSU-12_18_26.jpg)](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
 [High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
 Ryan Minion
-3 hours ago
+9 hours ago
+[![Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+Colby Marchio
+7 hours ago
+[![New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/NewMexico-UCIrvine-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+Joshua Nunn
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b19a718b-d3be-4db1-9d03-a6773ea48349&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96a47ce0-d2ec-469c-a881-7bf9d588c1d9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Floyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b19a718b-d3be-4db1-9d03-a6773ea48349&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96a47ce0-d2ec-469c-a881-7bf9d588c1d9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Floyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=280a25e8-5a24-4279-82a9-f7b061ee4dca&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96a47ce0-d2ec-469c-a881-7bf9d588c1d9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Floyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7619&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=280a25e8-5a24-4279-82a9-f7b061ee4dca&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=96a47ce0-d2ec-469c-a881-7bf9d588c1d9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Floyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7619&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a21cab6f-fc32-4716-88b1-020ffd8f5a45&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d36d17e-d7db-4b68-bb58-a1469770ff4e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a21cab6f-fc32-4716-88b1-020ffd8f5a45&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d36d17e-d7db-4b68-bb58-a1469770ff4e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ea96f470-109f-4839-97cb-5ff7bc9cfa58&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d36d17e-d7db-4b68-bb58-a1469770ff4e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-friday-december-18&tw_engaged_ms=7584&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ea96f470-109f-4839-97cb-5ff7bc9cfa58&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d36d17e-d7db-4b68-bb58-a1469770ff4e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-4-ncaab-best-bets-friday-december-18&tw_engaged_ms=7584&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -432,49 +153,49 @@ Ryan Minion
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18
+# Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 18, 2026, 05:51 AM EST
+Dec 18, 2026, 01:18 PM EST
 Updated:
-Dec 18, 2026, 05:51 AM EST
+Dec 18, 2026, 01:18 PM EST
 Credit:
 Rick Osentoski-USA TODAY Sports. Pictured: Nevada Wolf Pack mascot Wolfie Jr. 
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Colorado State Rams take on the Nevada Wolf Pack in Frisco, Texas. Tip-off is set for 4:30 p.m. ET on CBS Sports Network.
-Nevada is favored by 4.5 points on the spread with a moneyline of -202. The total is set at 149.5 points.
+Nevada is favored by 4.5 points on the spread with a moneyline of -219. The total is set at 150.5 points.
 Here’s my **Colorado State vs. Nevada prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 18, 2026.
 * * *
 ## Colorado State vs Nevada Prediction
 **Pick:[Nevada -4.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId\[0\]=ML3343618653&context=action-articles) (Play to -6)**
 My**Colorado State vs Nevada best bet** is on the Wolf Pack to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Colorado State vs Nevada Odds
-[![Colorado State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/csu.png)](https://www.actionnetwork.com/ncaab/odds/colorado-state-rams)
+## Colorado State vs Nevada Odds, Spread, Total
+[![Colorado St Logo](https://static.sprtactn.co/teamlogos/ncaab/100/csu.png)](https://www.actionnetwork.com/ncaab/odds/colorado-state-rams)
 Friday, Dec 18
 4:30 p.m. ET
 CBS Sports Network
 [![Nevada Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nevw.png)](https://www.actionnetwork.com/ncaab/odds/nevada-wolf-pack)  
-| Colorado State Odds |  
+| Colorado St Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +4.5 -111  |  149.5 -112o / -108u  | +166  |  
+|  +4.5 -106  |  150.5 -110o / -110u  | +179  |  
 | Nevada Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -4.5 -109  |  149.5 -112o / -108u  | -202  |  
+|  -4.5 -114  |  150.5 -110o / -110u  | -219  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Colorado State vs Nevada spread:** Colorado State +4.5 (-111), Nevada -4.5 (-109)
-  * **Colorado State vs Nevada over/under:** 149.5 (-112 / -108)
-  * **Colorado State vs Nevada moneyline:** Colorado State +166, Nevada -202
+  * **Colorado State vs Nevada spread:** Colorado State +4.5 (-106), Nevada -4.5 (-114)
+  * **Colorado State vs Nevada over/under:** 150.5 (-110o / -110u)
+  * **Colorado State vs Nevada moneyline:** Colorado State +179, Nevada -219
 
 
 * * *
-## Colorado State vs Nevada College Basketball Preview
+## Colorado State vs Nevada Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/csu.png)
 ### Colorado State Basketball
 [Colorado State](https://www.actionnetwork.com/ncaab/odds/colorado-state-rams) is looking to break out of the middle of the pack in the new-look Mountain West, and beating [Nevada](https://www.actionnetwork.com/ncaab/odds/nevada-wolf-pack) would help. The Rams are 8-4 with top-100 wins over [Clemson](https://www.actionnetwork.com/ncaab/odds/clemson-tigers) and [Wyoming](https://www.actionnetwork.com/ncaab/odds/wyoming-cowboys), but beating the Wolf Pack would be their best win.
@@ -487,19 +208,8 @@ McIver has played well of late, scoring 13+ points in three straight games. Howe
 Freshman [Pops Dunson](https://www.actionnetwork.com/ncaab/players/pops-dunson-349833-g) is the better scorer, but McIver plays double the minutes that Dunson does.
 ![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
 [Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
-Last 30d: 27-27-1 (-2.1u)
+Last 30d: 28-27-1 (-1.2u)
 Follow
-![CHAR](https://static.sprtactn.co/teamlogos/ncaab/100/cha.png)
-![UIC](https://assets.actionnetwork.com/325551_uic.png)
-Charlotte @ UIC Picks
-Today
-/
-12:00 PM on ESPN+
-•
-3.0k bets
-CHAR +1.5
--110 (1u)
-Copy Bet
 ![CSU](https://static.sprtactn.co/teamlogos/ncaab/100/csu.png)
 ![NEV](https://static.sprtactn.co/teamlogos/ncaab/100/nevw.png)
 Colorado St @ Nevada Picks
@@ -507,11 +217,22 @@ Today
 /
 4:30 PM on CBS Sports Network
 •
-1.7k bets
+5.3k bets
 NEV -4.5
 -114 (1u)
 Copy Bet
 Article u
+![CHAR](https://static.sprtactn.co/teamlogos/ncaab/100/cha.png)
+![UIC](https://assets.actionnetwork.com/325551_uic.png)
+Charlotte @ UIC Picks
+Today
+/
+12:00 PM on ESPN+
+•
+4.4k bets
+CHAR +1.5
+-110 (1u)
+Copy Bet
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nevw.png)
 ### Nevada Basketball
 The Steve Alford retirement tour culminating in an NCAA Tournament bid would be a picture-perfect ending. Nevada is 9-2 with two top-100 wins over [Saint Mary's](https://www.actionnetwork.com/ncaab/odds/saint-marys-gaels) and [Santa Clara](https://www.actionnetwork.com/ncaab/odds/santa-clara-broncos).
@@ -524,7 +245,7 @@ Leading scorer [Vaughn Weems](https://www.actionnetwork.com/ncaab/players/vaughn
 Nevada will have to use its size to win this one. Between offensive rebounding and getting to the foul line, the Wolf Pack can make up for some of their shooting woes.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/csu.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nevw.png)
-## Colorado State vs. Nevada Pick, Betting Analysis
+## Colorado State vs. Nevada Expert College Basketball Picks, Best Bet
 In a game like this, I lean towards the more physical and tougher team. Nevada will bring the juice from the jump, aiming to push Colorado State off the 3-point line and force the Rams into tougher shots.
 The Rams will have a difficult time scoring on the bigger, more athletic Wolf Pack.
 Colorado State has to shoot it well from 3-point range to have a chance. Due to their floor spacing and shooting, the Rams ignore the offensive glass. They'll mostly have one-and-done possessions, so the one shot has to be a good one.
@@ -541,7 +262,7 @@ Tipoff Time:
 TV/Streaming:
 CBS Sports Network
 Colorado St vs Nevada is scheduled for 4:30 PM EST live from Comerica Center on Friday. The game will be broadcast on CBS Sports Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Colorado%20State%20vs%20Nevada%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Colorado%20State%20vs%20Nevada%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -551,51 +272,51 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Colorado State vs Nevada Prediction
 Right Arrow
-Colorado State vs Nevada Odds
+Colorado State vs Nevada Odds, Spread, Total
 Right Arrow
-Colorado State vs Nevada College Basketball Preview
+Colorado State vs Nevada Betting Preview
 Right Arrow
 Colorado State Basketball
 Right Arrow
 Nevada Basketball
 Right Arrow
-Colorado State vs. Nevada Pick, Betting Analysis
+Colorado State vs. Nevada Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch Colorado St vs Nevada
 ### Top Stories
-[![Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Charlotte-UIC-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-Jonathan Jorcin
-11 hours ago
-[![Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/FAUUU.png)](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-Jordan Mann
-6 hours ago
 [![College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Rjussell-turner.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
 NCAAB
 [College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
 Greg Waddell
 Dec 17, 2026 EST
-[![Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+[![Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
-[Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+[Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
 Greg Waddell
-5 hours ago
-[![Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+11 hours ago
+[![Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
-[Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+[Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
 Carter Elliott
-5 hours ago
+11 hours ago
 [![High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/High-Point-vs-LSU-12_18_26.jpg)](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
 [High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
 Ryan Minion
-3 hours ago
+9 hours ago
+[![Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+Colby Marchio
+7 hours ago
+[![New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/NewMexico-UCIrvine-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+Joshua Nunn
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=778ac224-3675-4d56-aed8-a816fa13f621&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=84efe4b1-709d-44fc-8481-f4e76cf29f47&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=778ac224-3675-4d56-aed8-a816fa13f621&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=84efe4b1-709d-44fc-8481-f4e76cf29f47&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=80e7a16e-bf8e-4d81-9ba2-9e418db4c810&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=84efe4b1-709d-44fc-8481-f4e76cf29f47&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7647&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=80e7a16e-bf8e-4d81-9ba2-9e418db4c810&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=84efe4b1-709d-44fc-8481-f4e76cf29f47&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7647&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=20caeb32-2685-45cc-bf81-f361b16fd859&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4855e057-6303-490a-883f-e7dfb3d5398d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=20caeb32-2685-45cc-bf81-f361b16fd859&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4855e057-6303-490a-883f-e7dfb3d5398d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=78146766-99c8-4b43-9b95-e3b7897416c5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4855e057-6303-490a-883f-e7dfb3d5398d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7613&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=78146766-99c8-4b43-9b95-e3b7897416c5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4855e057-6303-490a-883f-e7dfb3d5398d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcolorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7613&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -604,26 +325,26 @@ Ryan Minion
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18
+# Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/gwaddell-150x150.jpg)
 [Greg Waddell](https://www.actionnetwork.com/article/author/greg-waddell)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 18, 2026, 05:36 AM EST
+Dec 18, 2026, 03:18 PM EST
 Updated:
-Dec 18, 2026, 05:36 AM EST
+Dec 18, 2026, 03:18 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Jason Crowe Jr. (Missouri)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The [Missouri](https://www.actionnetwork.com/ncaab/odds/missouri-tigers) Tigers take on the [Indiana](https://www.actionnetwork.com/ncaab/odds/indiana-hoosiers) Hoosiers in Bloomington, IN. Tip-off is set for 5:30 p.m. ET on Fox Sports 1.
-Indiana is favored by 8.5 points on the spread with a moneyline of -410. The total is set at 150.5 points.
+Indiana is favored by 8.5 points on the spread with a moneyline of -410. The total is set at 149.5 points.
 Here’s my **Missouri vs. Indiana prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 18, 2026.
 * * *
 ## Missouri vs Indiana Prediction
-**Pick: Missouri 1H ATS**
+**Pick:[ Missouri 1H +5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3344685086&context=playbook-slack-quickslip&sport=basketball)**
 My**Missouri vs Indiana best bet** is on the Tigers to cover the first-half spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Missouri vs Indiana Odds
+## Missouri vs Indiana Odds, Spread, Total
 [![Missouri Logo](https://static.sprtactn.co/teamlogos/ncaab/100/miz.png)](https://www.actionnetwork.com/ncaab/odds/missouri-tigers)
 Friday, Dec 18
 5:30 p.m. ET
@@ -632,20 +353,20 @@ Fox Sports 1
 | Missouri Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +8.5 -102  |  150.5 -110o / -110u  | +320  |  
+|  +8.5 -102  |  149.5 -115o / -105u  | +320  |  
 | Indiana Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -8.5 -120  |  150.5 -110o / -110u  | -410  |  
+|  -8.5 -120  |  149.5 -115o / -105u  | -410  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
   * **Missouri vs Indiana spread:** Missouri +8.5 (-102), Indiana -8.5 (-120)
-  * **Missouri vs Indiana over/under:** 150.5 (-110o / -110u)
+  * **Missouri vs Indiana over/under:** 149.5 (-115o / -105u)
   * **Missouri vs Indiana moneyline:** Missouri +320, Indiana -410
 
 
 * * *
-## Missouri vs Indiana College Basketball Preview
+## Missouri vs Indiana Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/miz.png)
 ### Missouri Basketball
 It's undeniably a strange time to be a Missouri basketball fan right now. Not many programs have had a more odd week than the Tigers.
@@ -828,12 +549,12 @@ Crowe, under much scrutiny from the Nebraska loss, will have an opportunity to r
 Samet Yigitoglu and Aiden Sherrell have been downright dominant, but the Missouri frontcourt poses the most serious test it has faced yet this season.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/miz.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/iu.png)
-## Missouri vs. Indiana Pick, Betting Analysis
+## Missouri vs. Indiana Expert College Basketball Picks, Best Bet
 This game is a strange holiday week 5:30 p.m. ET tip on a Friday afternoon, and if not for the chaos circling Missouri's program right now, this would be a situation where I'd back the Tigers against the spread.
 But I'd be lying if I didn't acknowledge that there's a wide range of outcomes for Dennis Gates and this group, motivationally, at the moment.
-With that said, I'll go against the grain a bit here and back Missouri to make things interesting for 20 minutes and cover the first-half line. The team that has become a punchline this week was also the team that built a 17-point first half lead against Nebraska, a team ranked similarly to Indiana.
+With that said, I'll go against the grain a bit here and back Missouri to make things interesting for 20 minutes and cover the first-half line. The team that has become a punchline this week was also the team that built a 17-point first-half lead against Nebraska, a team ranked similarly to Indiana.
 The Tigers have the size, athleticism and star guard needed as prerequisites to frustrate the Hoosiers the same way many other opponents have in first halves all season.
-**Pick: Missouri 1H ATS**
+**Pick:[ Missouri 1H +5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3344685086&context=playbook-slack-quickslip&sport=basketball)**
 * * *
 ### How To Watch Missouri vs Indiana
 Location:
@@ -845,7 +566,7 @@ Tipoff Time:
 TV/Streaming:
 Fox Sports 1
 Missouri vs Indiana is scheduled for 5:30 PM EST live from Simon Skjodt Assembly Hall on Friday. The game will be broadcast on Fox Sports 1.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Missouri%20vs%20Indiana%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Missouri%20vs%20Indiana%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/gwaddell-150x150.jpg)
 About the Author
 Greg Waddell writes college basketball previews for The Action Network and is a featured guest on the BBOC podcast. He has been betting on sports for 10 years and has worked in sports betting since 2022.
@@ -855,51 +576,51 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Missouri vs Indiana Prediction
 Right Arrow
-Missouri vs Indiana Odds
+Missouri vs Indiana Odds, Spread, Total
 Right Arrow
-Missouri vs Indiana College Basketball Preview
+Missouri vs Indiana Betting Preview
 Right Arrow
 Missouri Basketball
 Right Arrow
 Indiana Basketball
 Right Arrow
-Missouri vs. Indiana Pick, Betting Analysis
+Missouri vs. Indiana Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch Missouri vs Indiana
 ### Top Stories
-[![Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Charlotte-UIC-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-Jonathan Jorcin
-11 hours ago
-[![Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/FAUUU.png)](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-Jordan Mann
-6 hours ago
-[![Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-Sean Paul
-6 hours ago
 [![College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Rjussell-turner.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
 NCAAB
 [College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
 Greg Waddell
 Dec 17, 2026 EST
-[![Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+[![Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
-[Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+[Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+Sean Paul
+11 hours ago
+[![Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
 Carter Elliott
-5 hours ago
+11 hours ago
 [![High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/High-Point-vs-LSU-12_18_26.jpg)](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
 [High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
 Ryan Minion
-3 hours ago
+9 hours ago
+[![Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+Colby Marchio
+7 hours ago
+[![New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/NewMexico-UCIrvine-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+Joshua Nunn
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2ee99e0c-0b1f-4dc0-b5dc-6aa377118d19&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8a2847f0-a4a0-4ea0-be20-f658bfcc6a3a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2ee99e0c-0b1f-4dc0-b5dc-6aa377118d19&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8a2847f0-a4a0-4ea0-be20-f658bfcc6a3a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f3af47e2-7c38-4abb-aedb-a2010f89d9a7&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8a2847f0-a4a0-4ea0-be20-f658bfcc6a3a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7626&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f3af47e2-7c38-4abb-aedb-a2010f89d9a7&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8a2847f0-a4a0-4ea0-be20-f658bfcc6a3a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7626&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=17e033ec-e88f-49c7-9fc7-0770a9dd2ec2&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6370fcb4-7386-4152-9319-c9f8737b91a3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=17e033ec-e88f-49c7-9fc7-0770a9dd2ec2&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6370fcb4-7386-4152-9319-c9f8737b91a3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b3fd9bf0-fe4e-4d5c-a66f-ea8ff1061a8e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6370fcb4-7386-4152-9319-c9f8737b91a3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7586&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b3fd9bf0-fe4e-4d5c-a66f-ea8ff1061a8e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6370fcb4-7386-4152-9319-c9f8737b91a3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmissouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7586&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -908,27 +629,27 @@ Ryan Minion
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Grand Canyon vs Florida Prediction, Pick, College Basketball Odds for Friday, Dec. 18
+# Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 18, 2026, 06:06 AM EST
+Dec 18, 2026, 04:29 PM EST
 Updated:
-Dec 18, 2026, 06:06 AM EST
+Dec 18, 2026, 04:29 PM EST
 Credit:
 IMAGN IMAGES via Reuters Connect. Pictured: Florida Gators forward Thomas Haugh
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Grand Canyon Antelopes take on the Florida Gators in Jacksonville, FL. Tip-off is set for 6 p.m. ET on ESPNU.
-Florida is favored by 10.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -670. The total is set at 150.5 points.
+Florida is favored by 11.5 points on the [spread](https://www.actionnetwork.com/education/point-spread) with a [moneyline](https://www.actionnetwork.com/education/moneyline) of -800. The total is set at 148.5 points.
 Here’s my **Grand Canyon vs. Florida prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 18, 2026.
 * * *
 ## Grand Canyon vs Florida Prediction
 **Pick:[Florida -10.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3343479107&context=action-articles)**
 My**Grand Canyon vs Florida best bet** is on the Gators to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Grand Canyon vs Florida Odds
+## Grand Canyon vs Florida Odds, Spread, Total
 [![Grand Canyon Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)](https://www.actionnetwork.com/ncaab/odds/grand-canyon-antelopes)
 Friday, Dec 18
 6 p.m. ET
@@ -937,20 +658,20 @@ ESPNU
 | Grand Canyon Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +10.5 -102  |  150.5 -110o / -110u  | +480  |  
+|  +11.5 -102  |  148.5 -110o / -110u  | +570  |  
 | Florida Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -10.5 -120  |  150.5 -110o / -110u  | -670  |  
+|  -11.5 -120  |  148.5 -110o / -110u  | -800  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Grand Canyon vs Florida spread:** Grand Canyon +10.5 (-102), Florida -10.5 (-120)
-  * **Grand Canyon vs Florida over/under:** 150.5 (-110o / -110u)
-  * **Grand Canyon vs Florida moneyline:** Grand Canyon +480, Florida -670
+  * **Grand Canyon vs Florida spread:** Grand Canyon +11.5 (-102), Florida -11.5 (-120)
+  * **Grand Canyon vs Florida over/under:** 148.5 (-110o / -110u)
+  * **Grand Canyon vs Florida moneyline:** Grand Canyon +570, Florida -800
 
 
 * * *
-## Grand Canyon vs Florida College Basketball Preview
+## Grand Canyon vs Florida Betting Preview
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)
 ### Grand Canyon Basketball
 [Grand Canyon](https://www.actionnetwork.com/ncaab/odds/grand-canyon-antelopes) is off to a great start this season, sitting at 10-1 overall, and is coming off an overtime road victory at [Memphis](https://www.actionnetwork.com/ncaab/odds/memphis-tigers), which is currently ranked 65th on KenPom.
@@ -971,7 +692,7 @@ Today
 /
 6:00 PM on ESPNU
 •
-2.2k bets
+5.5k bets
 FLA -10.5
 -110 (1u)
 Copy Bet
@@ -987,7 +708,7 @@ The defensive end is where the issue has arisen compared to the past two years. 
 They are capable of much more and must improve in that area, but it comes down to putting it all together and getting back to that dominant level.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gc.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/fla.png)
-## Grand Canyon vs. Florida Pick, Betting Analysis
+## Grand Canyon vs. Florida Expert College Basketball Picks, Best Bet
 This game will be played in Jacksonville, so there should be a pretty pro-Gators crowd.
 The physical difference will surely play a role, especially given how Florida likes to get to the free-throw line. The Gators are in the top 70 in getting to the stripe, while the Antelopes sit outside the top 300 in avoiding fouls. Florida should get to the line plenty in this matchup and also dominate the glass.
 Defensively, the Gators excel at forcing opponents to take shots farther from the basket, allowing an average 2-point field-goal attempt distance of 7.5 feet, which is ninth-best nationally.
@@ -1004,7 +725,7 @@ Tipoff Time:
 TV/Streaming:
 ESPNU
 Grand Canyon vs Florida is scheduled for 6:00 PM EST live from Jacksonville Veterans Memorial Arena on Friday. The game will be broadcast on ESPNU.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Grand%20Canyon%20vs%20Florida%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Grand%20Canyon%20vs%20Florida%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Carter Elliott • Betting Analyst
@@ -1013,49 +734,365 @@ This site [contains commercial content](https://www.actionnetwork.com/legal-onli
 Right Arrow
 Grand Canyon vs Florida Prediction
 Right Arrow
-Grand Canyon vs Florida Odds
+Grand Canyon vs Florida Odds, Spread, Total
 Right Arrow
-Grand Canyon vs Florida College Basketball Preview
+Grand Canyon vs Florida Betting Preview
 Right Arrow
 Grand Canyon Basketball
 Right Arrow
 Florida Basketball
 Right Arrow
-Grand Canyon vs. Florida Pick, Betting Analysis
+Grand Canyon vs. Florida Expert College Basketball Picks, Best Bet
 Right Arrow
 How To Watch Grand Canyon vs Florida
 ### Top Stories
-[![Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Charlotte-UIC-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Charlotte vs UIC Prediction, Odds, Start Time: College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/charlotte-49ers-vs-uic-flames-prediction-pick-odds-college-basketball-friday-december-18)
-Jonathan Jorcin
-11 hours ago
-[![Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/FAUUU.png)](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Loyola Chicago vs FAU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18)
-Jordan Mann
-6 hours ago
-[![Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-NCAAB
-[Colorado State vs Nevada Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
-Sean Paul
-6 hours ago
 [![College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Rjussell-turner.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
 NCAAB
 [College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
 Greg Waddell
 Dec 17, 2026 EST
-[![Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+[![Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
-[Missouri vs Indiana Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+[Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+Sean Paul
+11 hours ago
+[![Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
 Greg Waddell
-5 hours ago
+11 hours ago
 [![High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/High-Point-vs-LSU-12_18_26.jpg)](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
 NCAAB
 [High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
 Ryan Minion
-3 hours ago
+9 hours ago
+[![Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+Colby Marchio
+7 hours ago
+[![New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/NewMexico-UCIrvine-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+Joshua Nunn
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6872dccb-9c01-4e3e-ba10-3b1218b1e3d1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e7250765-ae48-4aaf-adb8-47b363d125ec&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6872dccb-9c01-4e3e-ba10-3b1218b1e3d1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e7250765-ae48-4aaf-adb8-47b363d125ec&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=747f238f-33ce-4f48-943f-a9ca920f238d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e7250765-ae48-4aaf-adb8-47b363d125ec&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7616&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=747f238f-33ce-4f48-943f-a9ca920f238d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e7250765-ae48-4aaf-adb8-47b363d125ec&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7616&tw_iframe_status=0&tw_pid_src=2&tw_session_count=224&tw_session_id=1797609784711-275456316&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=879a0a15-fa40-4ab1-af65-f93f064f79bc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1b72ac57-62eb-4599-b496-14b7354a72ed&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=879a0a15-fa40-4ab1-af65-f93f064f79bc&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1b72ac57-62eb-4599-b496-14b7354a72ed&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=fbef4ec3-b21e-4214-ace9-23d850e7f7c5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1b72ac57-62eb-4599-b496-14b7354a72ed&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7624&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=fbef4ec3-b21e-4214-ace9-23d850e7f7c5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1b72ac57-62eb-4599-b496-14b7354a72ed&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fgrand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7624&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18
+![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
+[Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
+Contributing Writer 
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 18, 2026, 08:01 AM EST
+Updated:
+Dec 18, 2026, 08:01 AM EST
+Credit:
+Maria Lysaker-Imagn Images. Pictured: LSU Tigers guard Donovan Dent
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The High Point Panthers take on the LSU Tigers in Baton Rouge, LA. Tip-off is set for 8 p.m. ET on SEC Network+.
+LSU is favored by 8.5 points on the spread with a moneyline of -430. The total is set at 154.5 points.
+Here are my **High Point vs. LSU prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 18, 2026.
+* * *
+## High Point vs LSU Prediction
+**Picks:[LSU -8.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3343541792&context=playbook-slack-quickslip&sport=basketball) | Donovan Dent Over Points + Assists**
+My**High Point vs LSU best bets** are the Tigers against the spread and the over on Dent's PA prop. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## High Point vs LSU Odds
+[![High Point Logo](https://assets.actionnetwork.com/613006_hp4.png)](https://www.actionnetwork.com/ncaab/odds/high-point-panthers)
+Friday, Dec 18
+8 p.m. ET
+SEC Network+
+[![LSU Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lsu.png)](https://www.actionnetwork.com/ncaab/odds/lsu-tigers)  
+| High Point Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +8.5 -102  |  154.5 -110o / -110u  | +330  |  
+| LSU Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -8.5 -120  |  154.5 -110o / -110u  | -430  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **High Point vs LSU spread:** High Point +8.5 (-102), LSU -8.5 (-120)
+  * **High Point vs LSU over/under:** 154.5 (-110o / -110u)
+  * **High Point vs LSU moneyline:** High Point +330, LSU -430
+
+
+* * *
+## High Point vs LSU College Basketball Preview
+![Header First Logo](https://assets.actionnetwork.com/613006_hp4.png)
+### High Point Basketball
+Following an extraordinary debut under head coach Flynn Clayman that saw [High Point](https://www.actionnetwork.com/ncaab/odds/high-point-panthers) win its first-ever NCAA Tournament game, the team is right back at it, ripping through its first 13 opponents.
+Despite sizable roster turnover after that historic run, Clayman overhauled nearly the entire rotation around his sole returning starter, forward [Cam’Ron Fletcher](https://www.actionnetwork.com/ncaab/players/cam'ron-fletcher-149303-g). He assembled the nation’s 79th-ranked transfer class, adding three former all-conference honorees.
+Junior guard [CJ Brown](https://www.actionnetwork.com/ncaab/players/cj-brown-282445-g) quickly emerged as the leading scorer and primary facilitator, racking up over 14 points per game. Senior guard [Jason Rivera-Torres](https://www.actionnetwork.com/ncaab/players/jason-rivera-torres-256439-g/f) has also made an immediate two-way impact, adding 11.5 points per game.
+The former [Monmouth](https://www.actionnetwork.com/ncaab/odds/monmouth-hawks) guard’s lengthy 6-foot-7 frame has been vital to a perimeter defense that thrives on relentless ball pressure and athleticism. Jumping passing lanes to force 20 turnovers and record 11 steals per game, High Point turns that chaos into 23 transition points on average.
+Down low, Fletcher and forward [Isaac Garrett](https://www.actionnetwork.com/ncaab/players/isaac-garrett-321941-f) lead an athletic frontcourt capable of crashing the glass and stepping out to defend shooters.
+Garrett and company have helped limit opponents to just 62.3 points per game (16th nationally), which ranks inside the top 35 in adjusted defensive efficiency and seventh in raw defensive rating, per Bart Torvik.
+While High Point owns solid wins over [Saint Louis](https://www.actionnetwork.com/ncaab/odds/saint-louis-billikens) and [George Mason](https://www.actionnetwork.com/ncaab/odds/george-mason-patriots), this upcoming matchup is undoubtedly its toughest test yet.
+![Ryan Minion](https://s3.amazonaws.com/tan-user-assets/profile_images/284665/1771025276588-9c63cf533c824c8b9df3401b5b4eb21b.jpg)
+[Ryan Minion](https://www.actionnetwork.com/picks/profile/VegasMinion)
+Last 30d: 257-219-7 (+47.9u)
+Follow
+![IU](https://static.sprtactn.co/teamlogos/ncaaf/100/iu.png)
+![BYU](https://assets.actionnetwork.com/403115_byu.png)
+Indiana @ BYU Picks
+Today
+/
+8:00 PM on ESPN
+•
+58.1k bets
+BYU +112
++112 (1u)
+Copy Bet
+#ACTION ✍️✍️ https://discord.gg/fXxrxzuQk
+![BOS](https://static.sprtactn.co/teamlogos/nba/100/bos.png)
+![ATL](https://static.sprtactn.co/teamlogos/nba/100/atl.png)
+Celtics @ Hawks Picks
+Dec 8th
+/
+7:00 PM on Amazon Prime Video
+•
+38.1k bets
+K.Flemings Pts+Rebs+Ast
+-110 (1.1u)
+![bet365 IL](https://assets.actionnetwork.com/240081_Bet365ALT.png)
+Bet Now
+Copy Bet
+https://discord.gg/wA7wc4GA3
+See All
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lsu.png)
+### LSU Basketball
+It has been quite the start in Will Wade’s first season back in Baton Rouge, with [LSU](https://www.actionnetwork.com/ncaab/odds/lsu-tigers) prevailing in its first 10 games in extraordinary fashion.
+Many were unsure what to make of the team at the start of the season, especially after widespread coverage of the RJ Luis Jr. saga led to a one-game suspension for Wade.
+Just as his recruiting mishaps seemed behind him, the courts cracked down Tuesday afternoon, ruling several fifth-year players around the country ineligible, with potential repercussions for every game they played.
+While the eligibility drama remains ongoing, the Tigers are fresh off a gritty 76-73 win over top-ranked [Houston](https://www.actionnetwork.com/ncaab/odds/houston-cougars). They thrive on offense, averaging 89.4 points per game (12th nationally) behind point guard Donovan Dent.
+The senior is on an absolute tear in his first season in Baton Rouge, leading the team with 15.9 points per game while ranking third nationally with 8.5 assists.
+Formerly of [UCLA](https://www.actionnetwork.com/ncaab/odds/ucla-bruins), Dent is one of several key transfer additions Wade made to add experience, alongside forward [Mo Dioubate](https://www.actionnetwork.com/ncaab/players/mouhamed-dioubate-256248-f) ([Kentucky](https://www.actionnetwork.com/ncaab/odds/kentucky-wildcats)) and guard [Abdi Bashir Jr](https://www.actionnetwork.com/ncaab/players/abdi-bashir-257377-g). ([Kansas State](https://www.actionnetwork.com/ncaab/odds/kansas-state-wildcats)).
+Freshman center [Michael Ruzic](https://www.actionnetwork.com/ncaab/players/michael-ruzic-351838-c) has also excelled at both ends, averaging 12.5 points and seven rebounds per game. The 7-foot Croatian has been vital to LSU’s rim protection over his first 10 collegiate games.
+Overall, the defense has surrendered just 69.5 points per game and ranks 32nd nationally in adjusted defensive efficiency, per Bart Torvik.
+![Header First Logo](https://assets.actionnetwork.com/613006_hp4.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lsu.png)
+## High Point vs. LSU Pick, Betting Analysis
+Though both teams have been dominant, LSU is undoubtedly the far more battle-tested unit. The Tigers have already knocked off Houston and [Gonzaga](https://www.actionnetwork.com/ncaab/odds/gonzaga-bulldogs) on the road.
+Conversely, amid a 13-game heater, High Point has played just one true road game against largely mediocre mid-major competition.
+While the Panthers have thrived defensively with mobile, switchable bigs, LSU is the first opponent with a massive size advantage inside. Two 7-footers anchor the interior in Ruzic and center [Brice Dessert](https://www.actionnetwork.com/ncaab/players/brice-dessert-336182-c), alongside the 6-foot-8 Dioubate.
+I expect High Point to be overwhelmed by that size and physicality in the paint, and I also worry it has yet to face a playmaker of Dent’s caliber.
+Clayman’s offseason overhaul after a historic debut campaign is remarkable, but all great stories end.
+Expect LSU to make a statement on Friday night in a challenging road atmosphere High Point hasn't experienced yet.
+I’m confident backing the home side to cover the spread in a convincing win, and as a secondary angle, I favor Dent to clear his Points + Assists (PA) mark.
+**Pick:[LSU -8.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3343541792&context=playbook-slack-quickslip&sport=basketball) | Donovan Dent Over Points + Assists**
+* * *
+### How To Watch High Point vs LSU
+Location:
+Pete Maravich Assembly Center in Baton Rouge, LA
+Date:
+Fri, Dec 18
+Tipoff Time:
+8:00 PM EST
+TV/Streaming:
+SEC Network+
+High Point vs LSU is scheduled for 8:00 PM EST live from Pete Maravich Assembly Center on Friday. The game will be broadcast on SEC Network+.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fhigh-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=High%20Point%20vs%20LSU%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fhigh-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fhigh-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
+![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
+About the Author
+Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
+[Follow @vegasminion on X](https://x.com/vegasminion)
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+High Point vs LSU Prediction
+Right Arrow
+High Point vs LSU Odds
+Right Arrow
+High Point vs LSU College Basketball Preview
+Right Arrow
+High Point Basketball
+Right Arrow
+LSU Basketball
+Right Arrow
+High Point vs. LSU Pick, Betting Analysis
+Right Arrow
+How To Watch High Point vs LSU
+### Top Stories
+[![College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Rjussell-turner.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
+NCAAB
+[College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
+Greg Waddell
+Dec 17, 2026 EST
+[![Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+Sean Paul
+11 hours ago
+[![Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+Greg Waddell
+11 hours ago
+[![Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+Carter Elliott
+11 hours ago
+[![Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+Colby Marchio
+7 hours ago
+[![New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/NewMexico-UCIrvine-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+Joshua Nunn
+7 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4cf1ddc7-dc28-4e4a-a3a7-a4615de863dd&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bdc8f91f-f960-414f-8e90-d842207599a8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fhigh-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=4cf1ddc7-dc28-4e4a-a3a7-a4615de863dd&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bdc8f91f-f960-414f-8e90-d842207599a8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fhigh-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=614ad7d1-0bd2-453c-ba82-fdd0aacdb7ef&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bdc8f91f-f960-414f-8e90-d842207599a8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fhigh-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7620&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=614ad7d1-0bd2-453c-ba82-fdd0aacdb7ef&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bdc8f91f-f960-414f-8e90-d842207599a8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fhigh-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7620&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/iowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Iowa State vs Missouri State Prediction, Pick, College Basketball Odds for Friday, Dec. 18
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 18, 2026, 09:31 AM EST
+Updated:
+Dec 18, 2026, 09:31 AM EST
+Credit:
+IMAGN IMAGES via Reuters Connect. Pictured: Iowa State Cyclones forward Tre Singleton (0) and guard Jaquan Johnson (11) celebrate
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The Iowa State Cyclones take on the Missouri State Bears in Kansas City, MO. Tip-off is set for 9:30 p.m. ET on CBS Sports Network.
+Iowa State is favored by 31.5 points on the spread, and the total is set at 133.5 points.
+Here’s my **Iowa State vs. Missouri State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 18, 2026.
+* * *
+## Iowa State vs Missouri State Prediction
+**Pick: Missouri State Team Total Under**
+My**Iowa State vs Missouri State best bet** is on the Bears team total under. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Iowa State vs Missouri State Odds
+[![Iowa State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/isu.png)](https://www.actionnetwork.com/ncaab/odds/iowa-state-cyclones)
+Friday, Dec 18
+9:30 p.m. ET
+CBS Sports Network
+[![Missouri State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/missst.png)](https://www.actionnetwork.com/ncaab/odds/missouri-state-bears)  
+| Iowa State Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -31.5 -111  |  133.5 -108o / -112u  | OFF  |  
+| Missouri State Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +31.5 -109  |  133.5 -108o / -112u  | OFF  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Iowa State vs Missouri State spread:** Iowa State -31.5 (-111), Missouri State +31.5 (-109)
+  * **Iowa State vs Missouri State over/under:** 133.5 (-108o / -112u)
+
+
+* * *
+## Iowa State vs Missouri State College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/isu.png)
+### Iowa State Basketball
+It's been a rather solid start to the 2026-27 season for Iowa State, as it's gone 3-3 against top-100 opponents. In those six games, T.J. Otzelberger and his boys picked up wins over [San Diego State](https://www.actionnetwork.com/ncaab/odds/san-diego-state-aztecs), [Purdue](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers) and Iowa.
+If this were 2024, we would be fairly impressed, but it's 2026. Those three teams have not looked as strong as they did in years past.
+The three losses came against [Memphis](https://www.actionnetwork.com/ncaab/odds/memphis-tigers), [Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers) and [St. John's](https://www.actionnetwork.com/ncaab/odds/st-john's-red-storm), three very solid teams that have shown plenty of dominance.
+With three games remaining before hosting [Arizona](https://www.actionnetwork.com/ncaab/odds/arizona-wildcats) on January 2, the Cyclones have a very favorable schedule ahead.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/missst.png)
+### Missouri State Basketball
+What an insane start to the season for the [Missouri State Bears](https://www.actionnetwork.com/ncaab/odds/missouri-state-bears), kicking off the campaign 5-0 with three wins over non-Division I programs before taking down [Abilene Christian](https://www.actionnetwork.com/ncaab/odds/abilene-christian-wildcats) and [Drake](https://www.actionnetwork.com/ncaab/odds/drake-bulldogs).
+Since then, however, the Bears have dropped five straight and are looking to make it six on Friday night against Iowa State, as they find themselves as 30-point underdogs in Kansas City.
+Looking ahead to the rest of the season, Missouri State is projected to lose every remaining game, per Bart Torvik.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/isu.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/missst.png)
+## Iowa State vs. Missouri State Pick, Betting Analysis
+With the holiday break right around the corner, the Cyclones should be playing conservatively, as they have Missouri State, [Northern Arizona](https://www.actionnetwork.com/ncaab/odds/northern-arizona-lumberjacks) and [New Hampshire](https://www.actionnetwork.com/ncaab/odds/new-hampshire-wildcats) to close out the first half of the season. A couple of bottom feeders, if you will.
+This also marks the first top-100 opponent the Bears have faced all season. ([Tulsa](https://www.actionnetwork.com/ncaab/odds/tulsa-golden-hurricane) is now ranked 96th, but was 101st when these teams played.)
+That's a tough draw, as the Cyclones are ranked 10th on Bart Torvik. They boast the second-best defense in the country, excelling at forcing turnovers (fourth), locking down both the inside and outside, and blocking shots at a high rate.
+Missouri State ranks 43rd-worst in offense on Bart Torvik's ranking. Overall, this offensive unit has struggled all over the court, beyond the arc, inside the paint and at the line. The Bears are getting their shots blocked at the 17th-highest rate in the country.
+With this being a neutral-site game, I can see this one being played at a much slower pace, especially considering how slowly Missouri State likes to play.
+Plus, Iowa State has been on the slower side this season, ranking 225th in tempo, while Missouri State sits 288th.
+The quality of defense the Cyclones play should simply suffocate the life out of this Bears offense.
+Scoring 50+ points will feel like a Super Bowl victory for Cuonzo Martin and his squad.
+**Pick: Missouri State Team Total Under**
+* * *
+### How To Watch Iowa State vs Missouri St
+Location:
+T-Mobile Center in Kansas City, MO
+Date:
+Fri, Dec 18
+Tipoff Time:
+9:30 PM EST
+TV/Streaming:
+CBS Sports Network
+Iowa State vs Missouri St is scheduled for 9:30 PM EST live from T-Mobile Center on Friday. The game will be broadcast on CBS Sports Network.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)[](https://twitter.com/intent/tweet?text=Iowa%20State%20vs%20Missouri%20State%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Friday%2C%20Dec.%2018&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Colby Marchio • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Iowa State vs Missouri State Prediction
+Right Arrow
+Iowa State vs Missouri State Odds
+Right Arrow
+Iowa State vs Missouri State College Basketball Preview
+Right Arrow
+Iowa State Basketball
+Right Arrow
+Missouri State Basketball
+Right Arrow
+Iowa State vs. Missouri State Pick, Betting Analysis
+Right Arrow
+How To Watch Iowa State vs Missouri St
+### Top Stories
+[![College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://images.actionnetwork.com/blog/2026/12/Rjussell-turner.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
+NCAAB
+[College Basketball Picks: 4 NCAAB Best Bets for Friday, December 18](https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-friday-december-18)
+Greg Waddell
+Dec 17, 2026 EST
+[![Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/ColoradoState-Nevada-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Colorado State vs Nevada Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/colorado-state-rams-vs-nevada-wolf-pack-prediction-pick-odds-college-basketball-friday-december-18)
+Sean Paul
+11 hours ago
+[![Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/Jason-Crowe-mizzou.png)](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Missouri vs Indiana Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/missouri-tigers-vs-indiana-hoosiers-prediction-pick-odds-college-basketball-friday-december-18)
+Greg Waddell
+11 hours ago
+[![Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18.jpg)](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[Grand Canyon vs Florida Prediction, Odds, Start Time: Expert College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/grand-canyon-antelopes-vs-florida-gators-prediction-pick-odds-college-basketball-friday-december-18)
+Carter Elliott
+11 hours ago
+[![High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/High-Point-vs-LSU-12_18_26.jpg)](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[High Point vs LSU Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/high-point-panthers-vs-lsu-tigers-prediction-pick-odds-college-basketball-friday-december-18)
+Ryan Minion
+9 hours ago
+[![New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://images.actionnetwork.com/blog/2026/12/NewMexico-UCIrvine-NCAAB-12_18.jpg)](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+NCAAB
+[New Mexico vs UC Irvine Prediction, Pick, College Basketball Odds for Friday, Dec. 18](https://www.actionnetwork.com/ncaab/new-mexico-lobos-vs-uc-irvine-anteaters-prediction-pick-odds-college-basketball-friday-december-18)
+Joshua Nunn
+7 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=dd09b7c4-8d45-420f-b349-907c91eea9c6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bb6fb535-236d-4b6f-97bd-39a5caa02d10&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=dd09b7c4-8d45-420f-b349-907c91eea9c6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bb6fb535-236d-4b6f-97bd-39a5caa02d10&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f7f5c413-9dbc-44d1-ba04-f5ac764434d5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bb6fb535-236d-4b6f-97bd-39a5caa02d10&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7634&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f7f5c413-9dbc-44d1-ba04-f5ac764434d5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bb6fb535-236d-4b6f-97bd-39a5caa02d10&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fiowa-state-cyclones-vs-missouri-state-bears-prediction-pick-odds-college-basketball-friday-december-18&tw_engaged_ms=7634&tw_iframe_status=0&tw_pid_src=2&tw_session_count=226&tw_session_id=1797631255098-425453835&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
