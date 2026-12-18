@@ -1,114 +1,114 @@
-TITLE	FanDuel lineup plan - 12/17/2026  (built 6:37 PM)			
+TITLE	FanDuel lineup plan - 12/17/2026  (built 6:55 PM)			
 READY	8 of 8 entries ready.   |   PLAYING Sims p80: 3 games (2-3) -> slate rule Sims p80 (the AI: Tournament switch only applies to 4-6 game slates)			
 ENTRY	Bro 🏀 Code 26-27 (NBA Contest 45) ($5, 8/20 entered, LEAGUE)			entry 3787043105
 HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
 WHY	Bro Code -> Sims p80 (slate rule) | PLAYING Sims p80: 3 games (2-3) -> slate rule Sims p80 (the AI: Tournament switch only applies to 4-6 game slates)			
-ROW	Andrew Nembhard	PG	5700	31.37
-ROW	VJ Edgecombe	SG	6000	29.76
-ROW	Deni Avdija	SF	9400	47.34
-ROW	Pascal Siakam	PF	7500	35.83
-ROW	Daniel Gafford	C	6200	29.85
-ROW	TJ McConnell	G/F	4000	22.15
-ROW	Donovan Clingan	F/C	7100	36.38
-ROW	Ivica Zubac	UTIL	6300	32.37
-ROW	Dyson Daniels	UTIL	7800	40.22
-TOTAL	Total		60000	305.25
+ROW	TJ McConnell	PG	4000	22.15
+ROW	Andrew Nembhard	SG	5700	31.11
+ROW	Cooper Flagg	SF	11000	52.33
+ROW	Morez Johnson	PF	3800	25.13
+ROW	Donovan Clingan	C	7100	36.38
+ROW	Caleb Martin	G/F	3900	21.44
+ROW	Deni Avdija	F/C	9400	47.29
+ROW	Jamal Murray	UTIL	8400	42.34
+ROW	Ja Morant	UTIL	6700	37.18
+TOTAL	Total		60000	315.34
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787044096
-HEAD	Optimal Lineup - Weighted = AVG = FantasyLabs = DailyFantasyFuel	Pos	Salary	Projection
-WHY	Leagues pool #1: Weighted = AVG = FantasyLabs = DailyFantasyFuel (support 64%)			
-ROW	Jamal Murray	PG	8400	42.35
+HEAD	Optimal Lineup - FantasyLabs = DailyFantasyFuel	Pos	Salary	Projection
+WHY	Leagues pool #1: FantasyLabs = DailyFantasyFuel (support 62%)			
+ROW	Jamal Murray	PG	8400	42.34
 ROW	Ja Morant	SG	6700	37.18
-ROW	Deni Avdija	SF	9400	47.34
-ROW	Toumani Camara	PF	4600	26.72
-ROW	Nikola Jokic	C	11600	59.05
-ROW	Andrew Nembhard	G/F	5700	31.37
-ROW	Aaron Wiggins	F/C	4900	27.66
-ROW	Kingston Flemings	UTIL	4800	29.41
-ROW	Morez Johnson	UTIL	3800	25.25
-TOTAL	Total		59900	326.32
+ROW	Deni Avdija	SF	9400	47.29
+ROW	Toumani Camara	PF	4600	26.73
+ROW	Nikola Jokic	C	11600	58.95
+ROW	Andrew Nembhard	G/F	5700	31.11
+ROW	Aaron Wiggins	F/C	4900	27.79
+ROW	Kingston Flemings	UTIL	4800	29.30
+ROW	Morez Johnson	UTIL	3800	25.13
+TOTAL	Total		59900	325.81
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787044097
-HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	Leagues pool #2: Best 4 Avg (support 58%)			
-ROW	Ja Morant	PG	6700	37.18
-ROW	Dyson Daniels	SG	7800	40.22
-ROW	Deni Avdija	SF	9400	47.34
-ROW	Toumani Camara	PF	4600	26.72
-ROW	Nikola Jokic	C	11600	59.05
-ROW	Kingston Flemings	G/F	4800	29.41
-ROW	Donovan Clingan	F/C	7100	36.38
-ROW	Cameron Johnson	UTIL	4200	24.81
-ROW	Morez Johnson	UTIL	3800	25.25
-TOTAL	Total		60000	326.35
+HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
+WHY	Leagues pool #2: Weighted = AVG (support 62%)			
+ROW	Jamal Murray	PG	8400	42.34
+ROW	Ja Morant	SG	6700	37.18
+ROW	Deni Avdija	SF	9400	47.29
+ROW	Toumani Camara	PF	4600	26.73
+ROW	Nikola Jokic	C	11600	58.95
+ROW	Andrew Nembhard	G/F	5700	31.11
+ROW	Christian Braun	F/C	4900	27.29
+ROW	Kingston Flemings	UTIL	4800	29.30
+ROW	Morez Johnson	UTIL	3800	25.13
+TOTAL	Total		59900	325.32
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787044098
 HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Leagues pool #3: SportsLine (support 36%)			
-ROW	Jamal Murray	PG	8400	42.35
+WHY	Leagues pool #3: SportsLine (support 38%)			
+ROW	Jamal Murray	PG	8400	42.34
 ROW	Ja Morant	SG	6700	37.18
 ROW	Christian Braun	SF	4900	27.29
-ROW	Toumani Camara	PF	4600	26.72
-ROW	Nikola Jokic	C	11600	59.05
-ROW	Tyrese Maxey	G/F	8100	38.82
-ROW	Onyeka Okongwu	F/C	6800	34.18
-ROW	Scoot Henderson	UTIL	4400	24.11
-ROW	Cameron Johnson	UTIL	4200	24.81
-TOTAL	Total		59700	314.51
+ROW	Toumani Camara	PF	4600	26.73
+ROW	Nikola Jokic	C	11600	58.95
+ROW	Tyrese Maxey	G/F	8100	38.84
+ROW	Onyeka Okongwu	F/C	6800	34.15
+ROW	Scoot Henderson	UTIL	4400	24.07
+ROW	Cameron Johnson	UTIL	4200	24.79
+TOTAL	Total		59700	314.34
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 56/100 entered, LEAGUE)			entry 3787044009
-HEAD	Optimal Lineup - Market = MKT-only shadow	Pos	Salary	Projection
-WHY	Leagues pool #4: Market = MKT-only shadow (support 53%)			
-ROW	Jamal Murray	PG	8400	42.35
-ROW	Ja Morant	SG	6700	37.18
-ROW	Deni Avdija	SF	9400	47.34
-ROW	Morez Johnson	PF	3800	25.25
-ROW	Nikola Jokic	C	11600	59.05
-ROW	Aaron Wiggins	G/F	4900	27.66
-ROW	Ivica Zubac	F/C	6300	32.37
-ROW	Kingston Flemings	UTIL	4800	29.41
-ROW	Naji Marshall	UTIL	4100	23.66
-TOTAL	Total		60000	324.25
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 57/100 entered, LEAGUE)			entry 3787044009
+HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
+WHY	Sims p80 (Bro Code lineup) - replaced duplicate Best 4 Avg = AI: League, which plays in the fuller $800 Thu NBA Swat (3 Entries Max) (entry 3787044439)			
+ROW	TJ McConnell	PG	4000	22.15
+ROW	Andrew Nembhard	SG	5700	31.11
+ROW	Cooper Flagg	SF	11000	52.33
+ROW	Morez Johnson	PF	3800	25.13
+ROW	Donovan Clingan	C	7100	36.38
+ROW	Caleb Martin	G/F	3900	21.44
+ROW	Deni Avdija	F/C	9400	47.29
+ROW	Jamal Murray	UTIL	8400	42.34
+ROW	Ja Morant	UTIL	6700	37.18
+TOTAL	Total		60000	315.34
 END				
 ENTRY	$800 Thu NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, TOURNAMENT)			entry 3787044439
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #1: AI: Tournament (support 54%)			
+HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
+WHY	Tournaments pool #1: AI: League (support 58%)			
 ROW	Ja Morant	PG	6700	37.18
-ROW	Aaron Wiggins	SG	4900	27.66
-ROW	Deni Avdija	SF	9400	47.34
-ROW	Morez Johnson	PF	3800	25.25
-ROW	Daniel Gafford	C	6200	29.85
-ROW	Jamal Murray	G/F	8400	42.35
-ROW	Cameron Johnson	F/C	4200	24.81
-ROW	Nikola Jokic	UTIL	11600	59.05
-ROW	Kingston Flemings	UTIL	4800	29.41
-TOTAL	Total		60000	322.89
+ROW	Dyson Daniels	SG	7800	40.20
+ROW	Deni Avdija	SF	9400	47.29
+ROW	Toumani Camara	PF	4600	26.73
+ROW	Donovan Clingan	C	7100	36.38
+ROW	Cameron Johnson	G/F	4200	24.79
+ROW	Morez Johnson	F/C	3800	25.13
+ROW	Kingston Flemings	UTIL	4800	29.30
+ROW	Nikola Jokic	UTIL	11600	58.95
+TOTAL	Total		60000	325.94
 END				
 ENTRY	$800 Thu NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, TOURNAMENT)			entry 3787044440
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Tournaments pool #2: AI: League (support 52%)			
-ROW	Kingston Flemings	PG	4800	29.41
+HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
+WHY	Tournaments pool #2: AI: Tournament (support 53%)			
+ROW	Jamal Murray	PG	8400	42.34
 ROW	Ja Morant	SG	6700	37.18
-ROW	Cooper Flagg	SF	11000	52.45
-ROW	Morez Johnson	PF	3800	25.25
-ROW	Nikola Jokic	C	11600	59.05
-ROW	Toumani Camara	G/F	4600	26.72
-ROW	Christian Braun	F/C	4900	27.29
-ROW	Jamal Murray	UTIL	8400	42.35
-ROW	Cameron Johnson	UTIL	4200	24.81
-TOTAL	Total		60000	324.51
+ROW	Deni Avdija	SF	9400	47.29
+ROW	Morez Johnson	PF	3800	25.13
+ROW	Daniel Gafford	C	6200	29.59
+ROW	Aaron Wiggins	G/F	4900	27.79
+ROW	Nikola Jokic	F/C	11600	58.95
+ROW	Kingston Flemings	UTIL	4800	29.30
+ROW	Cameron Johnson	UTIL	4200	24.79
+TOTAL	Total		60000	322.35
 END				
 ENTRY	$800 Thu NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, TOURNAMENT)			entry 3787044441
 HEAD	Optimal Lineup - Sims	Pos	Salary	Projection
-WHY	Tournaments pool #3: Sims (support 52%)			
+WHY	Tournaments pool #3: Sims (support 44%)			
 ROW	Ja Morant	PG	6700	37.18
-ROW	Andrew Nembhard	SG	5700	31.37
-ROW	Cooper Flagg	SF	11000	52.45
-ROW	Deni Avdija	PF	9400	47.34
+ROW	Dyson Daniels	SG	7800	40.20
+ROW	Cooper Flagg	SF	11000	52.33
+ROW	Deni Avdija	PF	9400	47.29
 ROW	Donovan Clingan	C	7100	36.38
-ROW	Kingston Flemings	G/F	4800	29.41
-ROW	Pascal Siakam	F/C	7500	35.83
+ROW	VJ Edgecombe	G/F	6000	29.84
+ROW	Zaccharie Risacher	F/C	4000	21.37
 ROW	TJ McConnell	UTIL	4000	22.15
-ROW	Morez Johnson	UTIL	3800	25.25
-TOTAL	Total		60000	317.35
+ROW	Morez Johnson	UTIL	3800	25.13
+TOTAL	Total		59800	311.87
 END				
