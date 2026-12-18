@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-friday-dec-18-152380 | fetched: 2026-12-18 18:10 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-friday-dec-18-152380 | fetched: 2026-12-18 18:37 ET -->
 
 # Best NBA Bets Today: Player Props and Picks for Friday, Dec. 18
 Get the best NBA bets today, with expert player prop picks on points + assists and points, plus odds from top sportsbooks and betting apps for Friday's Dec. 18 NBA slate.
@@ -22,11 +22,11 @@ _DraftKings, 5:15 PM ET_
 **Alex Barutha** : Booker is coming off a 40-point, 4-assist outburst against the tough defense of the Pistons. I'm hoping he can carry that into a game against a much easier opponent. Over the past 10 games, the Bucks are allowing the most points (119.9) and most assists (30.3) per 48 minutes. In December, Booker is averaging 27.0 points and 4.4 assists.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | PHX @ MIL
-Devin Booker Over 35.5 Pts+Reb+Ast-115
+Devin Booker Over 35.5 Pts+Reb+Ast-113
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.35](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.42](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:07 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:35 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [Derrick White](https://www.rotowire.com/basketball/player/derrick-white-4195) over 14.5 points (-111) vs. Utah Jazz
 _BetMGM, 5:20 PM ET_
 **Alex Barutha** : Utah's defense has struggled, allowing the third-most points per 48 minutes across the past 10 games (117.7). White has picked up his play lately, reaching double figures in eight straight games (16.3 PPG). With [Payton Pritchard](https://www.rotowire.com/basketball/player/payton-pritchard-5131) banged up and questionable for this game, White could have even more responsibility against a soft defense.
@@ -36,7 +36,7 @@ Derrick White Over 14.5 Points-115
 **New user offer** Get up to $1,000 Back in Bonus Bets Over your first 10 Days
 **ROTOBG1K** _Click to copy code_[Claim Offer](https://bet.rotowire.com/betmgm/offer/12198)[Bet $10 to win $8.70](https://bet.rotowire.com/betmgm/offer/12198)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:07 PM EST. $10 deposit minimum. One no sweat token per day for ten days, each returning up to $100 in bonus bets. Offers vary by state. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:35 PM EST. $10 deposit minimum. One no sweat token per day for ten days, each returning up to $100 in bonus bets. Offers vary by state. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHOR
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)

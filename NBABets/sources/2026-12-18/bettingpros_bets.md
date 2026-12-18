@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-18 18:10 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-18 18:37 ET -->
 
 
 ---
@@ -2523,41 +2523,43 @@ Join
 
 * * *
 
+[![Image 26: freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_300x250_1)
+
 * * *
 
 ## Recent Articles
 
-[![Image 26: Article image](https://www.bettingpros.com/img/cale_makar_avalanche_6-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
+[![Image 27: Article image](https://www.bettingpros.com/img/cale_makar_avalanche_6-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
 
 [NHL Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nhl-picks-predictions-friday-12-18/)
 
 [7 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
 
-[![Image 27: Article image](https://www.bettingpros.com/img/jalen_brunson_knicks-4-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
+[![Image 28: Article image](https://www.bettingpros.com/img/jalen_brunson_knicks-4-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
 
 [NBA Picks & Predictions: Friday (12/18)](https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-18-2026/)
 
 [7 hours ago](https://www.bettingpros.com/articles/author/frank-ammirante/)
 
-[![Image 28: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
+[![Image 29: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 
 [College Football Picks & Player Props Predictions: Friday (12/18)](https://www.bettingpros.com/articles/college-football-picks-player-props-predictions-friday-12-18-2026/)
 
 [11 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
-[![Image 29: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
+[![Image 30: Article image](https://www.bettingpros.com/img/Bear_Bachmeier_byu-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 
 [BYU vs. Indiana: College Football Playoff Picks & Predictions (Friday)](https://www.bettingpros.com/articles/byu-vs-indiana-college-football-playoff-picks-predictions-friday-december-18-2026/)
 
 [11 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
 
-[![Image 30: Article image](https://www.bettingpros.com/img/caden_veltkamp_florida_atlantic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
+[![Image 31: Article image](https://www.bettingpros.com/img/caden_veltkamp_florida_atlantic_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 
 [UConn vs. Florida Atlantic College Football Picks & Predictions: Boca Raton Bowl (Friday)](https://www.bettingpros.com/articles/uconn-vs-florida-atlantic-college-football-picks-predictions-boca-raton-bowl-friday-december-18-2026/)
 
 [11 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
-[![Image 31: Article image](https://www.bettingpros.com/img/KeelonRussell_Alabama_BP-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
+[![Image 32: Article image](https://www.bettingpros.com/img/KeelonRussell_Alabama_BP-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
 
 [Cincinnati vs. Alabama College Football Picks & Predictions: Gasparilla Bowl (Friday)](https://www.bettingpros.com/articles/college-football-picks-predictions-gasparilla-bowl-cincinnati-vs-alabama-december-18-2026/)
 
@@ -2577,9 +2579,9 @@ Join
 
 * * *
 
-BettingPros App Betting Systems![Image 32: Line alert example image](https://www.bettingpros.com/assets/images/betting-systems-promo.webp)Download the App and access 20,000+ systems across various sports at your fingertips![Get the App](https://www.bettingpros.com/sports-betting-apps/)
+BettingPros App Betting Systems![Image 33: Line alert example image](https://www.bettingpros.com/assets/images/betting-systems-promo.webp)Download the App and access 20,000+ systems across various sports at your fingertips![Get the App](https://www.bettingpros.com/sports-betting-apps/)
 
-[![Image 33: BettingPros Logo](https://www.bettingpros.com/assets/images/logos/bettingpros/full/secondary.svg)Click to go to homepage](https://www.bettingpros.com/)
+[![Image 34: BettingPros Logo](https://www.bettingpros.com/assets/images/logos/bettingpros/full/secondary.svg)Click to go to homepage](https://www.bettingpros.com/)
 *   [NFL Home](https://www.bettingpros.com/nfl/)
 *   [Odds](https://www.bettingpros.com/nfl/odds/spread/)
 *   [Picks](https://www.bettingpros.com/nfl/picks/prop-bets/)
@@ -2633,7 +2635,7 @@ This website uses cookies to provide basic functionality, enhance user experienc
 
 Do Not Sell My Personal Information Accept Cookies
 
-![Image 34: Company Logo](https://cdn.cookielaw.org/logos/42fd97d3-dd28-403b-945b-ebd369451aee/6fbf7f8d-67e5-4e31-b3a8-b196f6bf5169/bb712602-76b4-466f-926d-4b11182865e0/bp-wordmark.png)
+![Image 35: Company Logo](https://cdn.cookielaw.org/logos/42fd97d3-dd28-403b-945b-ebd369451aee/6fbf7f8d-67e5-4e31-b3a8-b196f6bf5169/bb712602-76b4-466f-926d-4b11182865e0/bp-wordmark.png)
 
 ## Do Not Sell My Personal Information
 
@@ -2690,9 +2692,9 @@ Confirm My Choices
 
 Allow All
 
-[![Image 35: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
+[![Image 36: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
-![Image 36](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797635428-HWONMBMH-YY6U&halo_id=060ixfkju6a659b9c999866666666666666uooywi0e0y6g6i6664000000000000)![Image 37](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797635428-HWONMBMH-YY6U)![Image 38](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797635428-HWONMBMH-YY6U&adnxs_id=$UID&gdpr=0)![Image 39](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797635428-HWONMBMH-YY6U%26auid%3DAU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 40](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 41](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 42](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 43](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797635428-HWONMBMH-YY6U&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797635428-HWONMBMH-YY6U%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 44](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzYzNTQyOC1IV09OTUJNSC1ZWTZV&id=AU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 45](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797635428-HWONMBMH-YY6U)![Image 46](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797635428-HWONMBMH-YY6U&uid=[UID]&gdpr=0)![Image 47](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797635428-HWONMBMH-YY6U%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 37](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001797635428-HWONMBMH-YY6U&halo_id=060ixfkju6a659b9c999866666666666666uooywi0e0y6g6i6664000000000000)![Image 38](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001797635428-HWONMBMH-YY6U)![Image 39](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001797635428-HWONMBMH-YY6U&adnxs_id=$UID&gdpr=0)![Image 40](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001797635428-HWONMBMH-YY6U%26auid%3DAU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 41](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 42](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 43](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 44](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001797635428-HWONMBMH-YY6U&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001797635428-HWONMBMH-YY6U%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 45](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5NzYzNTQyOC1IV09OTUJNSC1ZWTZV&id=AU1D-0100-001797635428-HWONMBMH-YY6U&gdpr=0)![Image 46](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001797635428-HWONMBMH-YY6U)![Image 47](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001797635428-HWONMBMH-YY6U&uid=[UID]&gdpr=0)![Image 48](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001797635428-HWONMBMH-YY6U%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 

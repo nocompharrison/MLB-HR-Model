@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-dec-18-2026 | fetched: 2026-12-18 18:10 ET -->
+<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-dec-18-2026 | fetched: 2026-12-18 18:37 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -121,7 +121,7 @@ After his career ended, Quinn received his broadcast journalism degree from BCIT
 Quinn's favorite team is Chelsea FC and he'd like to watch a match at Stamford Bridge one day. He loves to bet on NBA player props and encourages others to bet responsibly and not chase losses.
 Read More
 ### Upcoming Picks
-![Lakers vs. Timberwolves Prediction](https://img.covers.com/cms/covers/fd6fc9c9-95c4-468e-b729-d479e87cc723.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Lakers vs Timberwolves Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/lakers-vs-timberwolves-prediction-picks-dec-18-2026)
+![Clippers vs. Heat predictions NBA](https://img.covers.com/cms/covers/d1341389-f4bd-4925-9a6e-e62661ba7278.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Clippers vs Heat Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/clippers-vs-heat-prediction-picks-dec-18-2026)
 ![Patriots vs Chiefs Prediction, Picks & Early Odds. Patriots QB Tommy DeVito. Chiefs QB Patrick Mahomes NFL](https://img.covers.com/cms/covers/42a73d18-733b-4a3c-8727-6380a2b37a58.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Patriots vs Chiefs Prediction, Picks & Early Odds: Monday Night Football ](https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-early-leans-week-15-2026)
 ![Lions vs Vikings Early Leans. Custom photo of Jared Goff and Kirk Cousins. ](https://img.covers.com/cms/covers/688a0aed-4c78-4a72-a72c-1cdd18334971.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Lions vs Vikings Prediction, Picks & Early Odds: Sunday Night Football ](https://www.covers.com/nfl/lions-vs-vikings-prediction-picks-odds-early-leans-week-15-2026)
 ![Bears vs Bills Prediction, Picks & Odds. Bears DL Jeffery Simmons. Bills QB Josh Allen NFL](https://img.covers.com/cms/covers/3bc0baba-c9b6-45d9-b9c9-221961530e18.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Bears vs Bills Prediction, Picks & Odds: NFL Week 15 ](https://www.covers.com/nfl/bears-vs-bills-prediction-picks-odds-dec-19-2026)
