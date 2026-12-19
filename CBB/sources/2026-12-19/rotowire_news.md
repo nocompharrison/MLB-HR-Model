@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-19 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-19 17:10 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,210 +6,218 @@ Conference
 News Display Mode
 Compact 
 Expanded 
-![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
-[Francis Folefac](https://www.rotowire.com/cbasketball/player/francis-folefac-27377)
-Not expected to play Saturday
-**F** Syracuse
+![Penn State](https://assets.rotowire.com/images/teamlogo/cbasketball/Penn-State.png?v=16)
+[Ivan Juric](https://www.rotowire.com/cbasketball/player/ivan-juric-26036)
+Suffers back injury
+**F** Penn State
+Back
+December 19, 2026
+Juric (back) will miss additional time with a back injury, [Daniel Gallen of 247Sports.com](https://x.com/danieljtgallen/status/2134404151257780433) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Villanova](https://assets.rotowire.com/images/teamlogo/cbasketball/Villanova.png?v=16)
+[Adam Oumiddoch](https://www.rotowire.com/cbasketball/player/adam-oumiddoch-28233)
+Good to go Saturday
+**G** Villanova
+December 19, 2026
+Oumiddoch (personal) is available for Saturday's matchup against Creighton, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134402841116549362?a=cnrCdNQVFRKrGKX-k6Q&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Marquette](https://assets.rotowire.com/images/teamlogo/cbasketball/Marquette.png?v=16)
+[Colin Porter](https://www.rotowire.com/cbasketball/player/colin-porter-21121)
+Questionable to play Saturday
+**G** Marquette
+Not Injury Related
+December 19, 2026
+Porter is [listed](https://www.bigeast.com/sports/2026/11/20/MBB_2627playeravail.aspx) as questionable for Saturday's game against Xavier.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Xavier](https://assets.rotowire.com/images/teamlogo/cbasketball/Xavier.png?v=16)
+[Harrison Aligbe](https://www.rotowire.com/cbasketball/player/harrison-aligbe-28236)
+Out Saturday
+**F** Xavier
+Undisclosed
+December 19, 2026
+Aligbe (undisclosed) [will not appear](https://www.bigeast.com/sports/2026/11/20/MBB_2627playeravail.aspx) in Saturday's game against Marquette.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Gonzaga](https://assets.rotowire.com/images/teamlogo/cbasketball/Gonzaga.png?v=16)
+[Javon Bennett](https://www.rotowire.com/cbasketball/player/javon-bennett-21732)
+Out vs. Michigan State
+**G** Gonzaga
 Knee
 December 19, 2026
-Folefac is slated to sit out during Saturday's game against Providence due to both a knee and a left hand injury, [Mike Waters of The Syracuse Post-Standard](https://x.com/MikeWatersSYR/status/2134315217383203108) reports.
+Bennett (knee) will miss Saturday's game against the Spartans due to a lingering knee sprain, per [Theo Lawson of The Spokane Spokesman-Review](https://x.com/TheoLawson_SR/status/2134398082741887149?a=-l5mRF2g56ZlPh0Ec2g&s=20).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Stanford](https://assets.rotowire.com/images/teamlogo/cbasketball/Stanford.png?v=16)
-[Aziz Olajuwon](https://www.rotowire.com/cbasketball/player/aziz-olajuwon-28270)
-Scores 12 points Friday
-**G** Stanford
+![USC](https://assets.rotowire.com/images/teamlogo/cbasketball/USC.png?v=16)
+[Rodney Rice](https://www.rotowire.com/cbasketball/player/rodney-rice-20507)
+Not playing vs. Jacksonville
+**G** USC
+Bruise
 December 19, 2026
-Olajuwon contributed 12 points (4-7 FG, 2-5 3Pt, 2-2 FT) across 20 minutes during Friday's 61-55 victory over San Jose State.
+Rice will not play in Saturday's game against Jacksonville due to a bone bruise, [Holdenn Graff of The Sporting Tribune](https://x.com/holdenngraff/status/2134399090817696133) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Pittsburgh](https://assets.rotowire.com/images/teamlogo/cbasketball/Pittsburgh.png?v=16)
-[Jalil Bethea](https://www.rotowire.com/cbasketball/player/jalil-bethea-23431)
-Comes close to double-double
-**G** Pittsburgh
+![Penn State](https://assets.rotowire.com/images/teamlogo/cbasketball/Penn-State.png?v=16)
+[Ivan Juric](https://www.rotowire.com/cbasketball/player/ivan-juric-26036)
+Will not play Saturday
+**F** Penn State
+Undisclosed
 December 19, 2026
-Bethea provided 20 points (7-9 FG, 3-5 3Pt, 3-4 FT), nine rebounds, three assists and three steals in 35 minutes during Friday's 77-70 win over Georgia State.
+Juric will not play in Saturday's game against Lafayette, [Daniel Gallen](https://x.com/danieljtgallen/status/2134360557579112547) of 247Sports reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Pittsburgh](https://assets.rotowire.com/images/teamlogo/cbasketball/Pittsburgh.png?v=16)
-[Naithan George](https://www.rotowire.com/cbasketball/player/naithan-george-23006)
-Dominant performance Friday
-**G** Pittsburgh
+![Wisconsin](https://assets.rotowire.com/images/teamlogo/cbasketball/Wisconsin.png?v=16)
+[Braeden Carrington](https://www.rotowire.com/cbasketball/player/braeden-carrington-20430)
+Starting against Tigers
+**G** Wisconsin
 December 19, 2026
-George racked up 21 points (9-18 FG, 1-5 3Pt, 2-2 FT), two rebounds, nine assists, one block and five steals in 36 minutes during Friday's 77-70 victory over Georgia State.
+Carrington (lower leg) is listed amongst [Wisconsin's starters](https://x.com/BadgerMBB/status/2134389463182655828) ahead of Saturday's game against Auburn.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Wake Forest](https://assets.rotowire.com/images/teamlogo/cbasketball/Wake-Forest.png?v=16)
+[Antonio Dorn](https://www.rotowire.com/cbasketball/player/antonio-dorn-25881)
+Warming up Saturday
+**C** Wake Forest
+Undisclosed
+December 19, 2026
+Dorn (undisclosed) is dressed and warming up ahead of Saturday's game against West Virginia, [Conor O'Neill of Rivals.com](https://x.com/ConorONeill_DI/status/2134387888221552660) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![UCLA](https://assets.rotowire.com/images/teamlogo/cbasketball/UCLA.png?v=16)
+[Trent Perry](https://www.rotowire.com/cbasketball/player/trent-perry-23510)
+Not playing Saturday
+**G** UCLA
+Undisclosed
+December 19, 2026
+Perry will not play in Saturday's game against Quinnipac, [247Sports.com](https://x.com/BruinReport/status/2134387588912058649) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Wisconsin](https://assets.rotowire.com/images/teamlogo/cbasketball/Wisconsin.png?v=16)
+[Braeden Carrington](https://www.rotowire.com/cbasketball/player/braeden-carrington-20430)
+Warming up Saturday
+**G** Wisconsin
+Lower Leg
+December 19, 2026
+Carrington (lower leg) is dressed and warming up ahead of Saturday's game against Auburn, [Benjamin Worgull of Sports Illustrator](https://x.com/TheBadgerNation/status/2134372845832819068) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![George Mason](https://assets.rotowire.com/images/teamlogo/cbasketball/George-Mason.png?v=16)
+[Emmanuel Kanga](https://www.rotowire.com/cbasketball/player/emmanuel-kanga-26748)
+Out for season
+**F** George Mason
+Knee
+December 19, 2026
+Kanga (knee) has been ruled out for the remainder of the 2026-27 season with a knee injury, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134381640143233112) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Butler](https://assets.rotowire.com/images/teamlogo/cbasketball/Butler.png?v=16)
+[Jalen Jackson](https://www.rotowire.com/cbasketball/player/jalen-jackson-21396)
+Will sit out Saturday
+**G** Butler
+Head
+December 19, 2026
+Jackson (head) will not play in Saturday's game against Georgia Tech, [the team](https://x.com/ButlerMBB/status/2134359358569873903) announced.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Ohio State](https://assets.rotowire.com/images/teamlogo/cbasketball/Ohio-State.png?v=16)
+[LJ Smith](https://www.rotowire.com/cbasketball/player/lj-smith-28155)
+Logs another solid game off bench
+**G** Ohio State
+December 19, 2026
+Smith finished Saturday's 90-82 loss to Kansas with seven points (2-4 FG, 1-3 3Pt, 2-2 FT), two rebounds and one assist in 14 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
-[Trey Kaufman-Renn](https://www.rotowire.com/cbasketball/player/trey-kaufman-renn-19580)
-Will play Saturday
-**F** Kansas
+[Christian Reeves](https://www.rotowire.com/cbasketball/player/christian-reeves-20477)
+DNP Saturday
+**C** Kansas
+Illness
 December 19, 2026
-Kaufman-Renn (undisclosed) will be available for Saturday's game against Ohio State at Madison Square Garden, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134294320991604789) reports.
+Reeves (Illness) did not appear in Saturday's 90-82 win over Ohio State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Georgetown](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgetown.png?v=16)
+[Chol Machot](https://www.rotowire.com/cbasketball/player/chol-machot-27890)
+Logs two points off bench
+**C** Georgetown
+December 19, 2026
+Machot (ankle) posted two points (2-2 FT), three rebounds and three blocks in 11 minutes during Saturday's 69-66 loss to Seton Hall.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
-[Tyran Stokes](https://www.rotowire.com/cbasketball/player/tyran-stokes-28068)
-Will play Saturday
+[Taylen Kinney](https://www.rotowire.com/cbasketball/player/taylen-kinney-28069)
+Drops double-double over Buckeyes
 **G** Kansas
 December 19, 2026
-Stokes (knee) will be available for Saturday's game against Ohio State at Madison Square Garden, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134294320991604789) reports.
+Kinney notched 14 points (4-6 FG, 2-3 3Pt, 4-6 FT), one rebound, 11 assists and three blocks in 37 minutes during Saturday's 90-82 victory over Ohio State.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![West Virginia](https://assets.rotowire.com/images/teamlogo/cbasketball/West-Virginia.png?v=16)
-[Finley Bizjack](https://www.rotowire.com/cbasketball/player/finley-bizjack-22537)
-Ruled out Saturday
-**G** West Virginia
-Knee
+![Georgetown](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgetown.png?v=16)
+[Jaland Lowe](https://www.rotowire.com/cbasketball/player/jaland-lowe-22348)
+Near double-double in loss
+**G** Georgetown
 December 19, 2026
-Bizjack (knee) is out for Saturday's game against Wake Forest, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134289858705097033) reports.
+Lowe notched 15 points (5-16 FG, 1-7 3Pt, 4-5 FT), nine rebounds, five assists and two steals across 38 minutes during Saturday's 69-66 loss to Seton Hall.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
-[Mihailo Petrovic](https://www.rotowire.com/cbasketball/player/mihailo-petrovic-25866)
-Will be available Saturday
-**G** Seton Hall
+[Devin Williams](https://www.rotowire.com/cbasketball/player/devin-williams-22368)
+Struggles in close win
+**F** Seton Hall
 December 19, 2026
-Petrovic (ankle) will be available for Saturday's Big East opener against Georgetown, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134287183791976733) reports.
+Williams chipped in zero points (0-2 FG, 0-2 FT), two rebounds and one block across 17 minutes during Saturday's 69-66 victory over Georgetown.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DePaul](https://assets.rotowire.com/images/teamlogo/cbasketball/DePaul.png?v=16)
-[Kruz McClure](https://www.rotowire.com/cbasketball/player/kruz-mcclure-26310)
-Will play Saturday
-**G** DePaul
+![Providence](https://assets.rotowire.com/images/teamlogo/cbasketball/Providence.png?v=16)
+[Devin Vanterpool](https://www.rotowire.com/cbasketball/player/devin-vanterpool-22428)
+Stuffs stat sheet in blowout loss
+**G** Providence
 December 19, 2026
-McClure (foot) will be available for Saturday's game against St. John's, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134283715958182260) reports.
+Vanterpool accumulated 12 points (4-13 FG, 2-8 3Pt, 2-5 FT), eight rebounds, one assist, four blocks and three steals over 36 minutes during Saturday's 80-60 loss to Syracuse.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
-[Mouhamed Dioubate](https://www.rotowire.com/cbasketball/player/mouhamed-dioubate-22409)
-Gets second double-double
-**F** Louisiana State
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Mark Morano](https://www.rotowire.com/cbasketball/player/mark-morano-27814)
+Tallies 13 points in blowout
+**F** Syracuse
 December 19, 2026
-Dioubate closed Friday's 113-74 victory over High Point with 23 points (9-10 FG, 5-6 FT), 10 rebounds, one assist, two blocks and two steals over 24 minutes.
+Morano closed Saturday's 80-60 win over Providence with 13 points (4-6 FG, 3-5 3Pt, 2-2 FT), two rebounds and one steal across 31 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
-[Saliou Niang](https://www.rotowire.com/cbasketball/player/saliou-niang-27968)
-Scores 13, grabs six boards
-**F** Louisiana State
+![Kentucky](https://assets.rotowire.com/images/teamlogo/cbasketball/Kentucky.png?v=16)
+[Ousmane N'Diaye](https://www.rotowire.com/cbasketball/player/ousmane-ndiaye-27893)
+Not Starting Saturday
+**F** Kentucky
+Ankle
 December 19, 2026
-Niang racked up 13 points (5-6 FG, 3-3 FT), six rebounds, two assists, one block and four steals in 26 minutes during Friday's 113-74 win over High Point.
+N'Diaye (ankle) is not listed amongst Kentucky's starting five ahead of Saturday's game against NC State, [On3.com](https://x.com/KSRonX/status/2134372527875281155) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
-[Abdi Bashir](https://www.rotowire.com/cbasketball/player/abdi-bashir-23078)
-Hit six 3-pointers
-**G** Louisiana State
+![South Dakota](https://assets.rotowire.com/images/teamlogo/cbasketball/South-Dakota.png?v=16)
+[Iliam Fevry](https://www.rotowire.com/cbasketball/player/iliam-fevry-28018)
+Logs 14 points in win
+**G** South Dakota
 December 19, 2026
-Bashir racked up a season-high 18 points (6-10 FG, 6-9 3Pt), one rebound, two assists and one block across 23 minutes during Friday's 113-74 victory over High Point.
+Fevry recorded 14 points (3-7 FG, 0-2 3Pt, 8-11 FT), one rebound and eight assists in 26 minutes during Saturday's 71-53 victory over Chicago State.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
-[Skyy Clark](https://www.rotowire.com/cbasketball/player/skyy-clark-20391)
-Puts up 22 points
-**G** Louisiana State
+![Chicago State](https://assets.rotowire.com/images/teamlogo/cbasketball/Chicago-State.png?v=16)
+[Mike Price](https://www.rotowire.com/cbasketball/player/mike-price-24703)
+Leads scoring in loss
+**G** Chicago State
 December 19, 2026
-Clark chipped in a season-high 22 points (7-12 FG, 4-7 3Pt, 4-4 FT), three rebounds, four assists and five steals across 32 minutes during Friday's 113-74 victory over High Point.
+Price ended with 18 points (4-11 FG, 2-5 3Pt, 8-9 FT), three rebounds and one assist in 18 minutes during Saturday's 71-53 loss to South Dakota.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Kansas State](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas-State.png?v=16)
-[Dez Lindsay](https://www.rotowire.com/cbasketball/player/dez-lindsay-23792)
-Returns against Little Rock
-**F** Kansas State
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Sadiq White](https://www.rotowire.com/cbasketball/player/sadiq-white-26088)
+Limited action after return
+**F** Syracuse
+Undisclosed
 December 19, 2026
-Lindsay (undisclosed) amassed five points (2-3 FG, 1-2 3Pt), one rebound and one steal across six minutes during Friday's 88-76 victory over Little Rock.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
-[Austin Nunez](https://www.rotowire.com/cbasketball/player/austin-nunez-20456)
-Plays minute in Friday's win
-**G** Louisiana State
-December 19, 2026
-Nunez (foot) logged two points (1-1 FG) across one minute in Friday's 113-74 win over High Point.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa State](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa-State.png?v=16)
-[Dominykas Pleta](https://www.rotowire.com/cbasketball/player/dominykas-pleta-25195)
-Out Friday, day-to-day
-**F** Iowa State
-Lower Leg
-December 18, 2026
-Pleta (lower leg) is out for Friday's game against Missouri State and day-to-day moving forward, [Eugene Rapay of the Des Moines Register](https://x.com/erapay5/status/2134107227896390071) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
-[Rueben Chinyelu](https://www.rotowire.com/cbasketball/player/rueben-chinyelu-22388)
-Powers up another dub-dub
-**F** Florida
-December 18, 2026
-Chinyelu closed Friday's 92-88 win over Grand Canyon with 17 points (5-7 FG, 7-11 FT), 14 rebounds, two assists and two blocks over 34 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
-[Alex Condon](https://www.rotowire.com/cbasketball/player/alex-condon-22218)
-Scores season-high 22
-**F** Florida
-December 18, 2026
-Condon amassed 22 points (5-9 FG, 3-4 3Pt, 9-13 FT), 10 rebounds, four assists and one steal across 29 minutes before fouling out of Friday's 92-88 win over Grand Canyon.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![New Mexico](https://assets.rotowire.com/images/teamlogo/cbasketball/New-Mexico.png?v=16)
-[Hudson Mayes](https://www.rotowire.com/cbasketball/player/hudson-mayes-27581)
-Ruled out Friday
-**G** New Mexico
-Knee
-December 18, 2026
-Mayes (knee) is out for Friday's game at UC Irvine, [Geoff Grammer of the Albuquerque Journal](https://x.com/GeoffGrammer/status/2134112305046778225) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa State](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa-State.png?v=16)
-[Killyan Toure](https://www.rotowire.com/cbasketball/player/killyan-toure-25768)
-Ruled out Friday
-**G** Iowa State
-Shoulder
-December 18, 2026
-Toure (shoulder) is out for Friday's game against Missouri State, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134106925285380183) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado State](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado-State.png?v=16)
-[Josh Pascarelli](https://www.rotowire.com/cbasketball/player/josh-pascarelli-22860)
-Gets hot in the second half
-**G** Colorado State
-December 18, 2026
-Pascarelli chipped in 25 points (8-14 FG, 8-11 3Pt, 1-2 FT), two rebounds, three assists, one block and one steal over 31 minutes during Friday's 96-83 loss to Nevada.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado State](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado-State.png?v=16)
-[Carey Booth](https://www.rotowire.com/cbasketball/player/carey-booth-22277)
-Scores 13, grabs eight boards
-**F** Colorado State
-December 18, 2026
-Booth ended with 13 points (5-8 FG, 0-2 3Pt, 3-4 FT), eight rebounds, two assists and three blocks in 25 minutes during Friday's 96-83 loss to Nevada.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
-[Toni Bryant](https://www.rotowire.com/cbasketball/player/toni-bryant-28095)
-Scores 12, swats four
-**F** Missouri
-December 18, 2026
-Bryant recorded 12 points (3-5 FG, 0-1 3Pt, 6-6 FT), two rebounds and four blocks over 21 minutes during Friday's 92-57 loss to Indiana.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
-[Kennard Davis](https://www.rotowire.com/cbasketball/player/kennard-davis-25880)
-Quiet in another start
-**G** Missouri
-December 18, 2026
-Davis produced three points (1-3 FG, 1-2 3Pt) and one assist across 21 minutes during Friday's 92-57 loss to Indiana.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Wichita State](https://assets.rotowire.com/images/teamlogo/cbasketball/Wichita-State.png?v=16)
-[Emmanuel Okorafor](https://www.rotowire.com/cbasketball/player/emmanuel-okorafor-22185)
-Will not play Friday
-**F** Wichita State
-Not Injury Related
-December 18, 2026
-Okorafor will not play Friday against South Carolina State due to eligibility issues, according to [Taylor Eldridge of The Wichita Eagle](https://x.com/tayloreldridge/status/2134077405430157454).
+White was limited in the second half after dealing with an injury during Saturday's 80-60 victory over Providence, [Nicholas Alumkal of Daily Orange Sports](https://x.com/nalumkal/status/2134369668580163712) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

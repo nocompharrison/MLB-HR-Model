@@ -1,4 +1,4 @@
-<!-- source: https://fanduel.com/research/college-basketball-picks-predictions-today-saturday-dec-19 | fetched: 2026-12-19 11:17 ET -->
+<!-- source: https://fanduel.com/research/college-basketball-picks-predictions-today-saturday-dec-19 | fetched: 2026-12-19 17:10 ET -->
 
 ![NCAAB icon](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8877645a457f4b548a131eb1f11f968fe53e066c-16x16.svg&w=100&q=100)NCAAB NewsChevronDown
 [Home](https://fanduel.com/research/ncaab)[March Madness](https://fanduel.com/research/ncaab/march-madness-odds-picks-predictions)[CBB Betting Content](https://fanduel.com/research/ncaab/news)[College Basketball Odds](https://sportsbook.fanduel.com/navigation/ncaab)[College Basketball DFS](https://www.fanduel.com/contests/ncaab)[NCAAB Predictions](https://fanduel.com/research/ncaab/predictions) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # College Basketball Picks and Predictions Today: 3 Best Bets for Saturday, Dec. 19
 ![Austan Kas](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://fanduel.com/research/author/austan-kas)
-1h
+7h
 Link
 ![College Basketball Picks and Predictions Today: 3 Best Bets for Saturday, Dec. 19](https://fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5d990647eb6bf3309f3bea4db74144e75a5bd9ef-5273x3515.jpg%3Frect%3D69%2C0%2C5137%2C2542%26w%3D964%26h%3D477&w=1920&q=100)
 **Saturday’s Best College Basketball Picks in Summary**
@@ -28,11 +28,13 @@ _[College basketball odds](https://sportsbook.fanduel.com/navigation/ncaab) via 
 ## Best College Basketball Expert Picks Today
 ### North Carolina vs. Kentucky Prediction: [North Carolina Moneyline (-104)](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/north-carolina-@-kentucky-36451025)
 North Carolina vs. Kentucky — 2:30 p.m. ET
-Moneyline
-North Carolina
--106
-Dec 19 7:30pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/north-carolina-@-kentucky-36451025)
+SPREADMONEYLINETOTAL
+@
+* * *
+[More odds in Sportsbook](https://sportsbook.fanduel.com)
 Odds/lines subject to change
+Odds not available at this time.
+Please check back later.
 The [North Carolina Tar Heels](https://sportsbook.fanduel.com/teams/college-basketball/north-carolina-tar-heels/odds) have the defensive edge in this matchup at Madison Square Garden, ranking 41st in KenPom’s adjusted defensive efficiency, compared to 81st for the [Kentucky Wildcats](https://sportsbook.fanduel.com/teams/college-basketball/kentucky-wildcats/odds). Carolina has limited opponents to 41.8% shooting on two-pointers (fourth nationally) and a 45.6% effective field goal percentage. 
 Kentucky owns the superior adjusted offense (34th versus 74th), but UNC’s ability to protect the interior and its low offensive turnover rate (14.6%) give it a path to winning a close game. 
 With both teams entering at 8-3 and neither playing on its home floor, I prefer taking Carolina to win outright.
@@ -40,9 +42,9 @@ With both teams entering at 8-3 and neither playing on its home floor, I prefer 
 Gonzaga vs. Michigan State — 5 p.m. ET
 Spread
 Michigan State
--1.5
--102
-Dec 19 10:00pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/gonzaga-@-michigan-state-36451320)
++1.5
+-120
+Dec 19 10:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/gonzaga-@-michigan-state-36451320)
 Odds/lines subject to change
 The [Michigan State Spartans](https://sportsbook.fanduel.com/teams/college-basketball/michigan-state-spartans/odds) enter this neutral-site clash on a six-game winning streak, and their ability to generate extra scoring opportunities is particularly appealing against the [Gonzaga Bulldogs](https://sportsbook.fanduel.com/teams/college-basketball/teams). 
 Michigan State has posted a 38.8% offensive rebounding rate and a 52.1% free throw rate (free throw attempts per field goal attempt), while shooting 38.6% from beyond the arc. The Spartans also rank 12th in adjusted defensive efficiency, slightly ahead of Gonzaga (18th), and their 19.3% block rate gives them another way to disrupt the Bulldogs inside. 
@@ -51,8 +53,8 @@ Gonzaga’s ball security makes this a challenging matchup, but Michigan State�
 Arkansas vs. Arizona — 6:30 p.m. ET
 Spread
 Arizona
--7.5
--105
+-6.5
+-115
 Dec 19 11:30pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/ncaa-basketball-mens-games/arkansas-@-arizona-36451323)
 Odds/lines subject to change
 The [Arizona Wildcats](https://sportsbook.fanduel.com/teams/college-basketball/arizona-wildcats/odds) have been among the most balanced teams in the country, ranking sixth in adjusted offensive efficiency (124.4) and 14th in adjusted defensive efficiency (93.8). 
@@ -79,12 +81,12 @@ Link
 ## More Articles You May Like
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Saturday, Dec. 19](https://fanduel.com/research/college-basketball-picks-predictions-today-saturday-dec-19)
-1h
+7h
 College basketball picks and predictions for Saturday. What are the best CBB bets for today?
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-saturday-dec-19)
 [NCAAB](https://fanduel.com/research/ncaab)
 ## [College Basketball Picks and Predictions Today: 3 Best Bets for Friday, Dec. 18](https://fanduel.com/research/college-basketball-picks-predictions-today-friday-dec-18)
-23h
+1d
 College basketball picks and predictions for tonight. What are the best CBB bets for Friday?
 [](https://fanduel.com/research/college-basketball-picks-predictions-today-friday-dec-18)
 [NCAAB](https://fanduel.com/research/ncaab)
