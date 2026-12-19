@@ -1,41 +1,39 @@
-# CBB transcripts | 2026-12-19 | updated 2026-12-19 11:21 ET
+# CBB transcripts | 2026-12-19 | updated 2026-12-19 17:12 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 7 files in CBB/transcripts/2026-12-19:
+# 13 files in CBB/transcripts/2026-12-19:
 CBB/transcripts/2026-12-19/-K0O5T_Tp34_TCE_College_Basketball_PICKS_ONLY_Saturday_December_19th_TCE_Trims.txt
 CBB/transcripts/2026-12-19/4SruTi70dwU_FieldOf68_TOP_DOGS_Breaking_down_UConn_s_date_with_Virginia_Na_jai_Hines_UPDATE.txt
 CBB/transcripts/2026-12-19/5fkBA64VOTM_FieldOf68_Who_has_MORE_to_lose_Kentucky_or_North_Carolina_A_HUGE_game_on_Saturda.txt
+CBB/transcripts/2026-12-19/81vHpfc5bbE_WagerTalk_SATURDAY_CBB_Picks_TODAY_Clemson_vs_Cincinnati_Baylor_vs_Washington_Se.txt
+CBB/transcripts/2026-12-19/926mTjTrMuQ_TCE_College_Basketball_Picks_For_December_19th_NCAA_Basketball_Banter_Best.txt
+CBB/transcripts/2026-12-19/9W9JOWwpsKs_FieldOf68_EXCLUSIVE_Bill_Self_on_Kansas_win_over_Ohio_State_This_team_is_FUN_AFT.txt
 CBB/transcripts/2026-12-19/DJn06U47ANY_PickDawgz_College_Basketball_Picks_Predictions_Today_12_19_26_Ron_s_Bank_Shot_Br.txt
 CBB/transcripts/2026-12-19/ETmeL06LCoY_FieldOf68_PREVIEW_Arkansas_has_to_this_ONE_THING_to_beat_Arizona_on_Saturday.txt
+CBB/transcripts/2026-12-19/mEMMTUWB66E_FieldOf68_Indiana_and_LSU_remain_PERFECT_Florida_survives_a_SCARE_Plus_Saturday.txt
+CBB/transcripts/2026-12-19/nymqu1ez8XM_WagerTalk_Saturday_CBB_Picks_TODAY_Gonzaga_vs_Michigan_State_Villanova_vs_Creigh.txt
 CBB/transcripts/2026-12-19/rFQtsNsFpMc_PickDawgz_College_Basketball_Picks_for_Today_12_19_26_Saturday_Best_College_Bask.txt
+CBB/transcripts/2026-12-19/ufKf3zYNBlQ_WagerTalk_Saturday_College_Basketball_Picks_Best_Bets_Arkansas_Arizona_Villanova.txt
 CBB/transcripts/2026-12-19/yygD287riyY_CBSCollegeBB_Missouri_State_vs_Iowa_State_College_Basketball_Highlights_Condensed_G.txt
 # also filed this run under the slate their titles name: CBB/transcripts/2026-12-18
 
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
-DEFER   CBSCollegeBB JVNJVL1UagA Loyola Chicago vs. Florida Atlantic College Basketball Highl  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   CBSCollegeBB tKjMHcfvWsY Ben Jacobson reveals the reason behind Utah State's 10-1 sta  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   CBSCollegeBB lYRkcqq0r00 North Carolina-Kentucky, Kansas-Ohio St. headlines a BIG wee  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NEW     CBB/transcripts/2026-12-19/yygD287riyY_CBSCollegeBB_Missouri_State_vs_Iowa_State_College_Basketball_Highlights_Condensed_G.txt  (1,718 words)
-NEW     CBB/transcripts/2026-12-18/IYX_ifj4Avo_CBSCollegeBB_Drake_vs_Davidson_College_Basketball_Highlights_Condensed_Game.txt  (1,111 words)
-NEW     CBB/transcripts/2026-12-18/UFJBLGUTEYI_CBSCollegeBB_Nevada_vs_Colorado_State_College_Basketball_Highlights_Condensed_Game.txt  (2,257 words)
-NEW     CBB/transcripts/2026-12-19/4SruTi70dwU_FieldOf68_TOP_DOGS_Breaking_down_UConn_s_date_with_Virginia_Na_jai_Hines_UPDATE.txt  (7,190 words)
-NEW     CBB/transcripts/2026-12-19/5fkBA64VOTM_FieldOf68_Who_has_MORE_to_lose_Kentucky_or_North_Carolina_A_HUGE_game_on_Saturda.txt  (2,406 words)
-NEW     CBB/transcripts/2026-12-18/euoiikBuiws_FieldOf68_Florida_survives_a_SCARE_from_Grand_Canyon_Is_this_team_STILL_a_title.txt  (1,602 words)
-NEW     CBB/transcripts/2026-12-18/75Y0FmWwXsM_FieldOf68_We_need_to_start_talking_about_LSU_as_a_LEGITIMATE_national_title_con.txt  (1,988 words)
-NEW     CBB/transcripts/2026-12-18/eu66sT5GWRI_FieldOf68_What_has_gone_SO_wrong_for_Mizzou_This_team_looks_SOFT_and_LOST_AFTER.txt  (1,985 words)
-NEW     CBB/transcripts/2026-12-18/DQH9FbcUTC0_FieldOf68_STILL_PERFECT_This_is_what_Indiana_basketball_SHOULD_look_like_AFTER_D.txt  (2,057 words)
-NOCAPS  FieldOf68 mEMMTUWB66E Indiana and LSU remain PERFECT! Florida survives a SCARE! Pl  (no captions; Groq: live stream still processing - audio not final yet)
+NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
+NOCAPS  FieldOf68 Cw_27rNK0lI INSTANT REACTION: Kentucky DOWNS North Carolina at MSG! What  (no captions; Groq: still live - audio not final yet)
+UPCOMING FieldOf68 YEAKuq8FmUw Another LOADED Saturday! Kentucky-UNC reaction, Kansas wins,  (not aired yet - scheduled for 12/19/26 10:00PM)
+NEW     CBB/transcripts/2026-12-19/9W9JOWwpsKs_FieldOf68_EXCLUSIVE_Bill_Self_on_Kansas_win_over_Ohio_State_This_team_is_FUN_AFT.txt  (1,060 words)
+NEW     CBB/transcripts/2026-12-19/mEMMTUWB66E_FieldOf68_Indiana_and_LSU_remain_PERFECT_Florida_survives_a_SCARE_Plus_Saturday.txt  (15,443 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-19/-K0O5T_Tp34_TCE_College_Basketball_PICKS_ONLY_Saturday_December_19th_TCE_Trims.txt  (24,062 words)
-NOCAPS  TCE 926mTjTrMuQ College Basketball Picks For December 19th - NCAA Basketball  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
+NEW     CBB/transcripts/2026-12-19/926mTjTrMuQ_TCE_College_Basketball_Picks_For_December_19th_NCAA_Basketball_Banter_Best.txt  (31,023 words)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-18/7Kgt3t3XsBg_SGPN_College_Basketball_12_18_12_19_Locks_Dogs_Teasers_Best_Bets.txt  (510 words)
+NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-18/udtceUmqFys_WagerTalk_College_Basketball_Picks_Today_Friday_BEST_BETS_Full_Court_Press_12_18.txt  (11,435 words)
-NEW     CBB/transcripts/2026-12-18/mVOGhruM-Ts_WagerTalk_Alan_Boston_UNFILTERED_What_College_Basketball_Bettors_Get_Wrong_Krack.txt  (12,440 words)
+NEW     CBB/transcripts/2026-12-19/81vHpfc5bbE_WagerTalk_SATURDAY_CBB_Picks_TODAY_Clemson_vs_Cincinnati_Baylor_vs_Washington_Se.txt  (2,061 words)
+NEW     CBB/transcripts/2026-12-19/nymqu1ez8XM_WagerTalk_Saturday_CBB_Picks_TODAY_Gonzaga_vs_Michigan_State_Villanova_vs_Creigh.txt  (1,615 words)
+NEW     CBB/transcripts/2026-12-18/Vf9-b4mqCII_WagerTalk_FOUR_College_Basketball_Bets_YOU_NEED_To_Know_TODAY_FRIDAY_NCAAB_Picks.txt  (1,922 words)
+NEW     CBB/transcripts/2026-12-19/ufKf3zYNBlQ_WagerTalk_Saturday_College_Basketball_Picks_Best_Bets_Arkansas_Arizona_Villanova.txt  (10,307 words)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-19/rFQtsNsFpMc_PickDawgz_College_Basketball_Picks_for_Today_12_19_26_Saturday_Best_College_Bask.txt  (7,854 words)
-NEW     CBB/transcripts/2026-12-19/DJn06U47ANY_PickDawgz_College_Basketball_Picks_Predictions_Today_12_19_26_Ron_s_Bank_Shot_Br.txt  (1,791 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -43,5 +41,4 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
