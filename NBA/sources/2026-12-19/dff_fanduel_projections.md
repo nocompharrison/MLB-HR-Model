@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-19 18:04 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-19 18:34 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sat, Dec 19, 2026, 5:16 PM ET
+_Updated At:_ Sat, Dec 19, 2026, 6:25 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 2 GAME SLATE:
 SAT 8:00PM ET · After Hours
@@ -21,7 +21,7 @@ After Hours · 2 Game Slate · 8:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) N. Jokic  C · $11600 FPTS 59.3 VALUE 5.1x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Nikola Jokic   |  $11.6k  | EXP.  | DEN  | LAL  | 1  |  59.3  | 5.11  |   | 48.1  | 48.5  | 53.2  | 231.5  | 119  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DAL.svg) C. Flagg  PG/PF · $11200 FPTS 55.3 VALUE 4.9x  | PG/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DAL.svg) Cooper Flagg   |  $11.2k  | EXP.  | DAL  | CHI  | 14  |  55.3  | 4.94  |   | 60.8  | 58.5  | 51.4  | 226.5  | 116.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) A. Reaves  PG · $9000 FPTS 45.4 VALUE 5.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Austin Reaves   |  $9.0k  | EXP.  | LAL  | DEN  | 19  |  45.4  | 5.04  |   | 51.6  | 41.8  | 39.1  | 231.5  | 112.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) J. Murray  PG · $8600 FPTS 41.6 VALUE 4.8x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Jamal Murray   |  $8.6k  | EXP.  | DEN  | LAL  | 28  |  41.6  | 4.84  |   | 42.6  | 45.1  | 43.9  | 231.5  | 119  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) J. Murray  PG · $8600 FPTS 43.2 VALUE 5.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Jamal Murray   |  $8.6k  | EXP.  | DEN  | LAL  | 28  |  43.2  | 5.02  |   | 42.6  | 45.1  | 43.9  | 231.5  | 119  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) W. Kessler  C · $7900 FPTS 37.1 VALUE 4.7x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Walker Kessler   |  $7.9k  | EXP.  | LAL  | DEN  | 10  |  37.1  | 4.70  |   | 38.0  | 35.8  | 37.1  | 231.5  | 112.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Josh Giddey  PG · $6700 FPTS 35.6 VALUE 5.3x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Josh Giddey   |  $6.7k  | EXP.  | CHI  | DAL  | 10  |  35.6  | 5.32  |   | 33.8  | 36.3  | 32.0  | 226.5  | 110  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DAL.svg) D. Gafford  C · $6100 FPTS 31.8 VALUE 5.2x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DAL.svg) Daniel Gafford   |  $6.1k  | EXP.  | DAL  | CHI  | 14  |  31.8  | 5.21  |   | 43.0  | 32.5  | 27.2  | 226.5  | 116.5  |  

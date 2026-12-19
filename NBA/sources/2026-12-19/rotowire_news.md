@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-19 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-19 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,62 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Quinten Post](https://www.rotowire.com/basketball/player/quinten-post-6299)[Remains sidelined for Sunday](https://www.rotowire.com/basketball/headlines/quinten-post-injury-remains-sidelined-for-sunday-544548)
+**C** Memphis Grizzlies
+Ankle
+December 19, 2026
+Post (ankle) has been [ruled out](https://x.com/GrizzliesPR/status/2134424739569606797) for Sunday's game against the Suns.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Tre Jones](https://www.rotowire.com/basketball/player/tre-jones-5111)[Upgraded to probable](https://www.rotowire.com/basketball/headlines/tre-jones-injury-upgraded-to-probable-544547)
+**G** Chicago Bulls
+Illness
+December 19, 2026
+Jones (illness) has been [upgraded to probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_15PM.pdf) ahead of Saturday's matchup with the Mavericks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Cameron Boozer](https://www.rotowire.com/basketball/player/cameron-boozer-6923)[Doubtful for Sunday](https://www.rotowire.com/basketball/headlines/cameron-boozer-injury-doubtful-for-sunday-544546)
+**F** Memphis Grizzlies
+Ankle
+December 19, 2026
+Boozer (ankle) is [listed as doubtful](https://x.com/GrizzliesPR/status/2134424739569606797) for Sunday's game against the Suns.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Sergio de Larrea](https://www.rotowire.com/basketball/player/sergio-de-larrea-6593)[Ruled out for Saturday](https://www.rotowire.com/basketball/headlines/sergio-de-larrea-injury-ruled-out-for-saturday-544545)
+**G** Dallas Mavericks
+Knee
+December 19, 2026
+De Larrea (knee) [won't play](https://x.com/MavsPR/status/2134425668783833181) Saturday versus the Bulls.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Gui Santos](https://www.rotowire.com/basketball/player/gui-santos-5738)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/gui-santos-injury-questionable-for-sunday-544544)
+**F** Golden State Warriors
+Pelvis
+December 19, 2026
+Santos (pelvic contusion) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_45PM.pdf) for Sunday's game versus Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[De'Anthony Melton](https://www.rotowire.com/basketball/player/deanthony-melton-4368)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/deanthony-melton-injury-iffy-for-sunday-544543)
+**G** Golden State Warriors
+Knee
+December 19, 2026
+Melton (knee) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_45PM.pdf) for Sunday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/draymond-green-injury-questionable-for-sunday-544542)
+**C** Golden State Warriors
+Abdomen
+December 19, 2026
+Green (abdomen) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_45PM.pdf) to face the Bucks on Sunday.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
 [Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/stephen-curry-injury-questionable-for-sunday-544541)
 **G** Golden State Warriors
@@ -151,60 +207,6 @@ Murray (ankle) has been ruled [out ](https://ak-static.cms.nba.com/referee/injur
 Ankle
 December 19, 2026
 Watford is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_15PM.pdf) for Sunday's game against the Spurs due to a right ankle sprain.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Tre Johnson](https://www.rotowire.com/basketball/player/tre-johnson-6543)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/tre-johnson-injury-iffy-for-sunday-544523)
-**G** Washington Wizards
-Knee
-December 19, 2026
-Johnson is [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_30PM.pdf)for Sunday's game against the Nets with a right knee contusion.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Baylor Scheierman](https://www.rotowire.com/basketball/player/baylor-scheierman-6280)[Off injury report](https://www.rotowire.com/basketball/headlines/baylor-scheierman-news-off-injury-report-544522)
-**F** Boston Celtics
-December 19, 2026
-Scheierman isn't listed on the injury [report ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf)ahead of Boston's game against the Pistons on Sunday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/anthony-davis-injury-questionable-for-sunday-544521)
-**C** Washington Wizards
-Back
-December 19, 2026
-Davis (back) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_30PM.pdf) for Sunday's game in Brooklyn.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Andrew Wiggins](https://www.rotowire.com/basketball/player/andrew-wiggins-3571)[Questionable for Sunday](https://www.rotowire.com/basketball/headlines/andrew-wiggins-injury-questionable-for-sunday-544520)
-**F** Miami Heat
-Personal
-December 19, 2026
-Wiggins (personal) is listed as [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf)for Sunday's game versus Sacramento.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Aaron Wiggins](https://www.rotowire.com/basketball/player/aaron-wiggins-5412)[Will be re-evaluated in 10-14 days](https://www.rotowire.com/basketball/headlines/aaron-wiggins-injury-will-be-re-evaluated-in-10-14-days-544519)
-**F** Atlanta Hawks
-Achilles
-December 19, 2026
-Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, [Brad Rowland of the Locked On Podcast Network](https://x.com/BTRowland/status/2134401174262472727) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Davion Mitchell](https://www.rotowire.com/basketball/player/davion-mitchell-5354)[Expected back Sunday](https://www.rotowire.com/basketball/headlines/davion-mitchell-injury-expected-back-sunday-544518)
-**G** Miami Heat
-Hamstring
-December 19, 2026
-Mitchell (hamstring) is [probable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf)for Sunday's game against the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Brandon Miller](https://www.rotowire.com/basketball/player/brandon-miller-5896)[Available to play](https://www.rotowire.com/basketball/headlines/brandon-miller-news-available-to-play-544517)
-**F** Charlotte Hornets
-December 19, 2026
-Miller (head) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf) for Saturday's game against the Trail Blazers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
