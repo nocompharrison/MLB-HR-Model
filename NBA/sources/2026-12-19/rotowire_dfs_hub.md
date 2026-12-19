@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-19 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-19 18:49 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -22,36 +22,36 @@ Saturday, December 19 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (8) All NBA news Atlanta Hawks (ORL @ ATL) Charlotte Hornets (POR @ CHA) Chicago Bulls (CHI @ DAL) Dallas Mavericks (CHI @ DAL) Denver Nuggets (LAL @ DEN) Los Angeles Lakers (LAL @ DEN) Orlando Magic (ORL @ ATL) Portland Trail Blazers (POR @ CHA)
 Chicago BullsCHI @ DAL - 8:00 PM ET
-**[Tre Jones](https://www.rotowire.com/basketball/player/tre-jones-5111)** _G_ P6:26 PM ET
+**[Jalen Smith](https://www.rotowire.com/basketball/player/jalen-smith-5169)** _C_ OUT _Top_ 6:44 PM ET
+#### Not playing Saturday
+Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.
+Analysis
+Smith was doubtful to play due to soreness in his left calf, and he'll now officially be sidelined for the second night of Chicago's back-to-back set. Nic Claxton should earn the starting nod in Smith's absence, while Patrick Williams (hamstring), who's listed as probable, and Zach Collins will provide depth in the frontcourt off the bench.
+Chicago BullsCHI @ DAL - 8:00 PM ET
+**[Tre Jones](https://www.rotowire.com/basketball/player/tre-jones-5111)** _G_ 6:39 PM ET
+#### Good to go vs. Dallas
+Jones (illness) is available for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.
+Analysis
+Jones was upgraded to probable from a questionable tag earlier Saturday, and he will indeed suit up after fighting off the illness that had previously left his status up in the air.
+Orlando MagicORL @ ATL - 7:00 PM ET
+**[Nikola Vucevic](https://www.rotowire.com/basketball/player/nikola-vucevic-3212)** _C_ 6:38 PM ET
+#### Headed to bench
+Vucevic will return to the second unit for Saturday's game against the Hawks.
+Analysis
+Wendell Carter (ankle) is back and starting following a one-game layoff, so Vucevic will return to a reserve role. In 22 games off the bench this season, Vucevic is averaging 4.2 points and 3.6 rebounds per game.
+Chicago BullsCHI @ DAL - 8:00 PM ET
+**[Norman Powell](https://www.rotowire.com/basketball/player/norman-powell-3726)** _G_ _Top_ 6:34 PM ET
+#### Available Saturday
+Powell (illness) is available for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.
+Analysis
+Powell was initially listed as questionable for Saturday's road tilt in Dallas due to an illness, but he's good to go after scoring 24 points in 31 minutes during Friday's win over the Spurs.
+Chicago BullsCHI @ DAL - 8:00 PM ET
+**[Tre Jones](https://www.rotowire.com/basketball/player/tre-jones-5111)** _G_ 6:26 PM ET
 #### Upgraded to probable
 Jones (illness) has been upgraded to probable ahead of Saturday's matchup with the Mavericks.
 Analysis
 Jones is trending toward suiting up for Saturday's game. He's averaging 12.1 points, 4.6 assists and 1.0 steals per game this season.
-Dallas MavericksCHI @ DAL - 8:00 PM ET
-**[Sergio de Larrea](https://www.rotowire.com/basketball/player/sergio-de-larrea-6593)** _G_ OUT6:24 PM ET
-#### Ruled out for Saturday
-De Larrea (knee) won't play Saturday versus the Bulls.
-Analysis
-De Larrea hasn't played since Oct. 26. His next chance to suit up will come Tuesday in Golden State.
-Orlando MagicORL @ ATL - 7:00 PM ET
-**[Wendell Carter](https://www.rotowire.com/basketball/player/wendell-carter-4407)** _C_ _Top_ 5:56 PM ET
-#### Available to play
-Carter (ankle) is available to play Saturday versus the Hawks.
-Analysis
-Carter is back after a one-game absence, which should result in Nikola Vucevic heading back to the second unit. Carter is averaging 12.1 points, 8.8 rebounds, 1.4 assists and 1.7 stocks per game this season.
-Charlotte HornetsPOR @ CHA - 6:00 PM ET
-**[Dennis Schroder](https://www.rotowire.com/basketball/player/dennis-schroder-3444)** _G_ _Top_ 5:38 PM ET
-#### Headed to bench
-Schroder will come off the bench in Saturday's game against the Trail Blazers.
-Analysis
-Coby White (calf management) is back and starting following a rest day, so Schroder will shift back to a reserve role. As a member of the second unit this season, Schroder is averaging 5.4 points and 2.3 assists per game.
-Atlanta HawksORL @ ATL - 7:00 PM ET
-**[Aaron Wiggins](https://www.rotowire.com/basketball/player/aaron-wiggins-5412)** _F_ OUT _Top_ 4:43 PM ET
-#### Will be re-evaluated in 10-14 days
-Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.
-Analysis
-While Wiggins will be re-evaluated in 10-14 days, his absence could extend beyond that window, depending on how his Achilles responds to treatment. While he's out, there will be more minutes available for guys like Luguentz Dort and Corey Kispert.
-Show 5 more (33 remaining)
+Show 5 more (37 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -79,9 +79,9 @@ HornetsConfirmedHome
 | SF  | Brandon Miller  | $6,800  | 30.1  |  
 | SG  | Grayson Allen  | $4,900  | 24.2  |  
 **ORL @ ATL**
-O/U 217.57:00 PM ET
-MagicExpectedAway
-_Implied_**107.0** _Spread_**+3.5**  
+O/U 218.57:00 PM ET
+MagicConfirmedAway
+_Implied_**107.5** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Goga Bitadze  | $4,900  | 30.9  |  
@@ -89,8 +89,8 @@ _Implied_**107.0** _Spread_**+3.5**
 | PG  | Jalen Suggs  | $6,200  | 33.3  |  
 | SF  | Tristan da Silva  | -  | 25.6  |  
 | SG  | Desmond Bane  | $6,900  | 33.6  |  
-HawksExpectedHome
-_Implied_**110.5** _Spread_**-3.5**  
+HawksConfirmedHome
+_Implied_**111.0** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,700  | 32.5  |  
@@ -99,18 +99,18 @@ _Implied_**110.5** _Spread_**-3.5**
 | SF  | Dyson Daniels  | $7,900  | 35.8  |  
 | SG  | Nickeil Alexander-Walker  | $7,200  | 38.2  |  
 **CHI @ DAL**
-O/U 227.58:00 PM ET
+O/U 228.58:00 PM ET
 BullsExpectedAway
-_Implied_**111.0** _Spread_**+5.5**  
+_Implied_**111.5** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Nic Claxton  | -  | 20.1  |  
 | PF  | Matas Buzelis  | $6,400  | 28.9  |  
 | PG  | Josh GiddeyP  | $7,600  | 36.0  |  
 | SF  | Isaac Okoro  | $4,500  | 20.9  |  
-| SG  | Norman PowellQ  | $6,500  | 28.1  |  
+| SG  | Norman Powell  | $6,500  | 28.1  |  
 MavericksExpectedHome
-_Implied_**116.5** _Spread_**-5.5**  
+_Implied_**117.0** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Daniel Gafford  | $6,100  | 32.4  |  
