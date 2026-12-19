@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-19 | updated 2026-12-19 18:34 ET
+# NBA transcripts | 2026-12-19 | updated 2026-12-19 18:49 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 9 files in NBA/transcripts/2026-12-19:
 NBA/transcripts/2026-12-19/4moiWruytrk_ShipItNation_NBA_DFS_Picks_Today_Saturday_12_19_NBA_DFS_Process_DraftKings_FanDuel.txt
