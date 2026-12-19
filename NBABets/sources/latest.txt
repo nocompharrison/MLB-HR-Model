@@ -1,7 +1,7 @@
-# NBA betting sources | Sat 12/19/2026 | updated 2026-12-19 16:36 ET
+# NBA betting sources | Sat 12/19/2026 | updated 2026-12-19 17:06 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NBABets/sources/2026-12-19/covers_top_picks.md       UPDATED (changed since 2026-12-19 16:09) 24,376 chars https://www.covers.com/nba/top-picks-dec-19-2026
+OK      NBABets/sources/2026-12-19/covers_top_picks.md       no changes since 2026-12-19 16:36  https://www.covers.com/nba/top-picks-dec-19-2026
 OK      NBABets/sources/2026-12-19/covers_ats_picks.md       no changes since 2026-12-19 16:09  https://www.covers.com/nba/against-the-spread-predictions-picks-dec-19-2026
 OK      NBABets/sources/2026-12-19/rotowire_bets.md          no changes since 2026-12-19 16:09  https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-19-152448
 FAILED  NBABets/sources/2026-12-19/fanduel_research_bets.md  no article dated today yet (browser saw 232 links, Jina 471) https://www.fanduel.com/research/nba
