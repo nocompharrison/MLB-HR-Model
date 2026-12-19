@@ -1,128 +1,38 @@
-TITLE	FanDuel lineup plan - 12/18/2026  (built 6:46 PM)			
-READY	9 of 9 entries ready.   |   PLAYING Best 4 Avg: 12 games (7+) -> overlap switch not fired (Best 4 Avg shares 4.1 of 9, switch under 4.0) -> plays Best 4 Avg			
-ENTRY	26-27🏀 Spicy🌶️Friday (NBA Contest 9) ($25, 5/20 entered, LEAGUE)			entry 3787547212
-HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	Bro Code -> Best 4 Avg (slate rule) | PLAYING Best 4 Avg: 12 games (7+) -> overlap switch not fired (Best 4 Avg shares 4.1 of 9, switch under 4.0) -> plays Best 4 Avg			
-ROW	Devin Booker	PG	7900	41.59
-ROW	Grayson Allen	SG	4200	26.63
-ROW	RJ Barrett	SF	6400	37.71
-ROW	Giannis Antetokounmpo	PF	11700	58.84
-ROW	Karl-Anthony Towns	C	9300	45.55
-ROW	Immanuel Quickley	G/F	6900	38.24
-ROW	Goga Bitadze	F/C	4900	29.96
-ROW	Kevin Porter	UTIL	4000	26.91
-ROW	Alex Sarr	UTIL	4700	27.39
-TOTAL	Total		60000	332.81
+TITLE	FanDuel lineup plan - 12/19/2026  (built 3:57 PM)			
+READY	0 of 12 entries ready.   |   PLAYING Sims Optimal: no ">>> PLAY" line in AI_Lineups.csv - slate-size fallback (4 games); the 4-6 game AI: Tournament switch was NOT checked - run AI_Lineups first			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 46) ($5, 5/20 entered, LEAGUE)			entry 3788157441
+SKIP	SKIP: Sims Optimal: Cam Spencer: not in this contest			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787546802
-HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
-WHY	Leagues pool #1: AVG (support 50%)			
-ROW	Devin Booker	PG	7900	41.59
-ROW	Grayson Allen	SG	4200	26.63
-ROW	RJ Barrett	SF	6400	37.71
-ROW	Giannis Antetokounmpo	PF	11700	58.84
-ROW	Jakob Poeltl	C	5600	30.84
-ROW	Immanuel Quickley	G/F	6900	38.24
-ROW	Zion Williamson	F/C	8300	40.99
-ROW	Kevin Porter	UTIL	4000	26.91
-ROW	Goga Bitadze	UTIL	4900	29.96
-TOTAL	Total		59900	331.69
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3788158035
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787546804
-HEAD	Optimal Lineup - Weighted	Pos	Salary	Projection
-WHY	Leagues pool #2: Weighted (support 47%)			
-ROW	Devin Booker	PG	7900	41.59
-ROW	RJ Barrett	SG	6400	37.71
-ROW	Paul George	SF	6400	34.39
-ROW	Giannis Antetokounmpo	PF	11700	58.84
-ROW	Jakob Poeltl	C	5600	30.84
-ROW	Immanuel Quickley	G/F	6900	38.24
-ROW	Goga Bitadze	F/C	4900	29.96
-ROW	Darius Garland	UTIL	6200	32.99
-ROW	Kevin Porter	UTIL	4000	26.91
-TOTAL	Total		60000	331.46
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3788158037
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787546806
-HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Leagues pool #3: SportsLine (support 27%)			
-ROW	Darius Acuff	PG	8400	41.71
-ROW	Tyler Herro	SG	6600	34.45
-ROW	RJ Barrett	SF	6400	37.71
-ROW	Yaxel Lendeborg	PF	7600	37.87
-ROW	Jakob Poeltl	C	5600	30.84
-ROW	Immanuel Quickley	G/F	6900	38.24
-ROW	Trey Murphy	F/C	6100	30.32
-ROW	Desmond Bane	UTIL	6300	32.69
-ROW	Jeremiah Fears	UTIL	5900	31.55
-TOTAL	Total		59800	315.38
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3788158038
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787547015
-HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	Leagues pool #4: FantasyLabs (support 41%)			
-ROW	Devin Booker	PG	7900	41.59
-ROW	RJ Barrett	SG	6400	37.71
-ROW	Brandon Ingram	SF	7100	36.88
-ROW	Giannis Antetokounmpo	PF	11700	58.84
-ROW	Goga Bitadze	C	4900	29.96
-ROW	Immanuel Quickley	G/F	6900	38.24
-ROW	Alex Sarr	F/C	4700	27.39
-ROW	Jalen Suggs	UTIL	6100	33.77
-ROW	Kevin Porter	UTIL	4000	26.91
-TOTAL	Total		59700	331.28
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 28/100 entered, LEAGUE)			entry 3788158220
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787547017
-HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
-WHY	Leagues pool #5: DailyFantasyFuel (support 40%)			
-ROW	Devin Booker	PG	7900	41.59
-ROW	RJ Barrett	SG	6400	37.71
-ROW	AJ Dybantsa	SF	6800	35.61
-ROW	Giannis Antetokounmpo	PF	11700	58.84
-ROW	Karl-Anthony Towns	C	9300	45.55
-ROW	Alex Sarr	G/F	4700	27.39
-ROW	Goga Bitadze	F/C	4900	29.96
-ROW	Grayson Allen	UTIL	4200	26.63
-ROW	Kevin Porter	UTIL	4000	26.91
-TOTAL	Total		59900	330.19
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 28/100 entered, LEAGUE)			entry 3788158222
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3787547020
-HEAD	Optimal Lineup - Market = MKT-only shadow	Pos	Salary	Projection
-WHY	Leagues pool #6: Market = MKT-only shadow (support 40%)			
-ROW	Jalen Brunson	PG	8100	41.75
-ROW	RJ Barrett	SG	6400	37.71
-ROW	Paul George	SF	6400	34.39
-ROW	Giannis Antetokounmpo	PF	11700	58.84
-ROW	Goga Bitadze	C	4900	29.96
-ROW	Immanuel Quickley	G/F	6900	38.24
-ROW	Dillon Brooks	F/C	5300	29.84
-ROW	Desmond Bane	UTIL	6300	32.69
-ROW	Kevin Porter	UTIL	4000	26.91
-TOTAL	Total		60000	330.32
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 28/100 entered, LEAGUE)			entry 3788158225
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 66/100 entered, LEAGUE)			entry 3787546630
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #7: AI: League (support 31%)			
-ROW	Jamal Shead	PG	4300	22.41
-ROW	Grayson Allen	SG	4200	26.63
-ROW	RJ Barrett	SF	6400	37.71
-ROW	Alex Sarr	PF	4700	27.39
-ROW	Naz Reid	C	6200	34.37
-ROW	Kevin Porter	G/F	4000	26.91
-ROW	Goga Bitadze	F/C	4900	29.96
-ROW	Luka Doncic	UTIL	12200	54.95
-ROW	Victor Wembanyama	UTIL	13100	60.67
-TOTAL	Total		60000	321.00
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 25/100 entered, LEAGUE)			entry 3788157930
+SKIP	SKIP: no usable lineup in the Leagues pool			
 END				
-ENTRY	$150K Fri NBA Shot ($30K to 1st) ($6, 27180/29761 entered, guaranteed, TOURNAMENT)			entry 3787547142
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #1: AI: Tournament (support 39%)			
-ROW	Immanuel Quickley	PG	6900	38.24
-ROW	Grayson Allen	SG	4200	26.63
-ROW	RJ Barrett	SF	6400	37.71
-ROW	Giannis Antetokounmpo	PF	11700	58.84
-ROW	Naz Reid	C	6200	34.37
-ROW	Kevin Porter	G/F	4000	26.91
-ROW	Goga Bitadze	F/C	4900	29.96
-ROW	Dillon Brooks	UTIL	5300	29.84
-ROW	Jayson Tatum	UTIL	10400	50.23
-TOTAL	Total		60000	332.71
+ENTRY	$30K Sat NBA Floater ($5K to 1st) ($3, 11512/11904 entered, guaranteed, TOURNAMENT)			entry 3788158944
+SKIP	SKIP: no usable lineup in the Tournaments pool			
+END				
+ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 670/952 entered, guaranteed, TOURNAMENT)			entry 3788158412
+SKIP	SKIP: no usable lineup in the Tournaments pool			
+END				
+ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 670/952 entered, guaranteed, TOURNAMENT)			entry 3788158415
+SKIP	SKIP: no usable lineup in the Tournaments pool			
+END				
+ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 670/952 entered, guaranteed, TOURNAMENT)			entry 3788158420
+SKIP	SKIP: no usable lineup in the Tournaments pool			
 END				
