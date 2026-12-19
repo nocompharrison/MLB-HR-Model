@@ -1,73 +1,68 @@
-# CFB transcripts | week 16 | updated 2026-12-17 20:06 ET
+# CFB transcripts | week 16 | updated 2026-12-19 08:33 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 26 files in CFB/transcripts/week-16:
+# 38 files in CFB/transcripts/week-16:
 CFB/transcripts/week-16/1DddgitRPpE_WagerTalk_College_Football_Playoff_Picks_BEST_BETS_Every_First_Round_Game.txt
 CFB/transcripts/week-16/2WDXPRThsuk_BBOC_Iowa_vs_Tennessee_2026_College_Football_Playoffs_BETTING_PICKS.txt
 CFB/transcripts/week-16/3Euh4BeVHhg_WagerTalk_College_Football_Playoff_Predictions_Bowl_Betting_Tips_Best_Bets_Bet_O.txt
 CFB/transcripts/week-16/3s8hj03GPiE_BBOC_Western_Michigan_vs_Texas_State_Famous_Idaho_Potato_Bowl_BETTING_PICKS.txt
 CFB/transcripts/week-16/4JfsbVRIAvY_WagerTalk_College_Football_Playoff_BEST_Bets_Texas_Tech_vs_Miami_Prediction_and.txt
+CFB/transcripts/week-16/4UrdNxTOsq0_HitTheBooks_College_Football_Playoff_Bowl_Game_Preview_Presented_By_FanDuel.txt
 CFB/transcripts/week-16/84TqJO8_E80_WagerTalk_SATURDAY_College_Football_Playoff_BEST_Bets_Iowa_vs_Tennessee_Predicti.txt
 CFB/transcripts/week-16/DrjAZzcqjDA_TCE_CFP_Playoff_Rd_1_Bowl_Game_Preview_Picks.txt
+CFB/transcripts/week-16/Gj8U-OHmkZk_CallingOurShot_College_Football_Playoff_Picks_and_Predictions_Friday_Saturday.txt
+CFB/transcripts/week-16/JLbhkWGa_xU_Cover3_INSTANT_REACTION_BYU_Knocks_Off_Indiana_CFP_First_Round_Recap_Saturday.txt
 CFB/transcripts/week-16/Jy1rbnNp0n0_SportsLine_College_Football_Picks_and_Bets_for_Tuesday_Bowl_Games.txt
 CFB/transcripts/week-16/OTxv_Zaa4Ww_TCE_2027_South_Carolina_Baseball_Preview_Kevin_Schnall_Era_Begins_What_Is.txt
 CFB/transcripts/week-16/QikoWfr8bQ8_BBOC_UConn_vs_Florida_Atlantic_Boca_Raton_Bowl_BETTING_PICKS.txt
+CFB/transcripts/week-16/SRfvtuXiabw_SportsLine_CFB_Picks_Today_BEST_BETS_for_Saturday.txt
+CFB/transcripts/week-16/TCfIKyYgVa8_BBOC_South_Alabama_vs_Fresno_State_San_Juan_Bowl_BETTING_PICKS.txt
 CFB/transcripts/week-16/TrDC9d82AXI_WagerTalk_College_Football_Picks_Indiana_vs_BYU_CFP_Friday_Bowl_Best_Bets_Steve.txt
 CFB/transcripts/week-16/UvigJZ96o2w_BBOC_Indiana_vs_BYU_2026_College_Football_Playoffs_BETTING_PICKS.txt
 CFB/transcripts/week-16/V7-OShou0ao_SportsLine_College_Football_Picks_and_BEST_BETS_for_Wednesday.txt
 CFB/transcripts/week-16/VyjCccBik14_TCE_2027_Ole_Miss_Baseball_Preview_Can_The_Rebels_Get_Back_To_The_College.txt
 CFB/transcripts/week-16/XU7H1l_SXcc_Cover3_CFP_Preview_Predictions_Iowa_vs_Tennessee.txt
+CFB/transcripts/week-16/XnxrxFX2IUE_PickDawgz_College_Football_Picks_Predictions_For_Today_Saturday_12_19_26_FREE_Co.txt
+CFB/transcripts/week-16/a22jvimYkh4_Cover3_EARLY_CFP_Preview_BYU_vs_Georgia.txt
 CFB/transcripts/week-16/bcfelO9R0_E_Cover3_CFP_Preview_Predictions_Boise_State_vs_Texas.txt
 CFB/transcripts/week-16/dgAM5IQ3jCk_HitTheBooks_Army_Navy_Game_Recap_CFP_Bowl_Games_Playoff_Preview_Presented_By_FanDu.txt
 CFB/transcripts/week-16/gMKQcw9bkGo_BBOC_Texas_Tech_vs_Miami_2026_College_Football_Playoffs_BETTING_PICKS.txt
 CFB/transcripts/week-16/kAxqtM3soEg_TCE_2027_Clemson_Baseball_Preview_Can_Erik_Bakich_Get_The_Tigers_Back_In_T.txt
 CFB/transcripts/week-16/kktcMgZj7NA_SportsLine_College_Football_Playoff_Picks_and_Bets.txt
+CFB/transcripts/week-16/le_cx0gTLMM_SportsLine_College_Football_Playoff_Bets_NFL_Picks_NBA_Bets_Early_Edge.txt
+CFB/transcripts/week-16/nwklJb0CKE0_PickDawgz_CFB_Picks_for_Today_12_19_26_Saturday_Best_CFB_Bets_are_ON_DECK.txt
 CFB/transcripts/week-16/o08kxu7JGKs_BBOC_Cincinnati_vs_Alabama_Gasparilla_Bowl_BETTING_PICKS.txt
 CFB/transcripts/week-16/qapPrN-GHXg_BBOC_2026_College_Football_Bowl_Preview_Playoff_BEST_BETS_Part_2.txt
 CFB/transcripts/week-16/rxsIXyE2n-8_Cover3_CFP_FIRST_ROUND_LOCKS_Best_Bets_For_Every_Game_Thomas_Castellanos_Late.txt
+CFB/transcripts/week-16/sUxUIva4Zzc_TCE_2027_Arkansas_Baseball_Preview_Can_Dave_Van_Horn_Bring_Postseason_Base.txt
+CFB/transcripts/week-16/t8A8BeYvvOA_Cover3_Thomas_Castellanos_ELIGIBLE_After_TRO_Texas_Tech_vs_Miami_Preview_Pred.txt
 CFB/transcripts/week-16/ueekh5g9nFg_BBOC_App_State_vs_Middle_Tennessee_Myrtle_Beach_Bowl_BETTING_PICKS.txt
 CFB/transcripts/week-16/w-M7XU-P9aw_BBOC_Boise_State_vs_Texas_2026_College_Football_Playoffs_BETTING_PICKS.txt
 CFB/transcripts/week-16/z9moiY046Kk_WagerTalk_Cincinnati_vs_Alabama_UConn_vs_FAU_CFB_Bowl_Game_Predictions_Best_Bet.txt
+CFB/transcripts/week-16/zMdAadW4ITs_SportsLine_CFB_Picks_Today_BEST_BETS_for_Friday.txt
 
 # this run:
-NEW     CFB/transcripts/week-16/rxsIXyE2n-8_Cover3_CFP_FIRST_ROUND_LOCKS_Best_Bets_For_Every_Game_Thomas_Castellanos_Late.txt  (13,497 words)
-NEW     CFB/transcripts/week-16/bcfelO9R0_E_Cover3_CFP_Preview_Predictions_Boise_State_vs_Texas.txt  (2,037 words)
-NEW     CFB/transcripts/week-16/XU7H1l_SXcc_Cover3_CFP_Preview_Predictions_Iowa_vs_Tennessee.txt  (2,211 words)
-DEFER   BBOC TCfIKyYgVa8 South Alabama vs. Fresno State: San Juan Bowl BETTING PICKS!  (per-channel cap of 9 reached - raise it in the channel list or it comes next run)
-NEW     CFB/transcripts/week-16/3s8hj03GPiE_BBOC_Western_Michigan_vs_Texas_State_Famous_Idaho_Potato_Bowl_BETTING_PICKS.txt  (2,036 words)
-NEW     CFB/transcripts/week-16/ueekh5g9nFg_BBOC_App_State_vs_Middle_Tennessee_Myrtle_Beach_Bowl_BETTING_PICKS.txt  (1,160 words)
-NEW     CFB/transcripts/week-16/gMKQcw9bkGo_BBOC_Texas_Tech_vs_Miami_2026_College_Football_Playoffs_BETTING_PICKS.txt  (3,194 words)
-NEW     CFB/transcripts/week-16/w-M7XU-P9aw_BBOC_Boise_State_vs_Texas_2026_College_Football_Playoffs_BETTING_PICKS.txt  (1,876 words)
-NEW     CFB/transcripts/week-16/2WDXPRThsuk_BBOC_Iowa_vs_Tennessee_2026_College_Football_Playoffs_BETTING_PICKS.txt  (2,255 words)
-NEW     CFB/transcripts/week-16/UvigJZ96o2w_BBOC_Indiana_vs_BYU_2026_College_Football_Playoffs_BETTING_PICKS.txt  (2,703 words)
-NEW     CFB/transcripts/week-16/qapPrN-GHXg_BBOC_2026_College_Football_Bowl_Preview_Playoff_BEST_BETS_Part_2.txt  (15,269 words)
-NEW     CFB/transcripts/week-16/o08kxu7JGKs_BBOC_Cincinnati_vs_Alabama_Gasparilla_Bowl_BETTING_PICKS.txt  (2,328 words)
-NEW     CFB/transcripts/week-16/QikoWfr8bQ8_BBOC_UConn_vs_Florida_Atlantic_Boca_Raton_Bowl_BETTING_PICKS.txt  (2,901 words)
-NEW     CFB/transcripts/week-16/dgAM5IQ3jCk_HitTheBooks_Army_Navy_Game_Recap_CFP_Bowl_Games_Playoff_Preview_Presented_By_FanDu.txt  (7,868 words)
+NEW     CFB/transcripts/week-16/a22jvimYkh4_Cover3_EARLY_CFP_Preview_BYU_vs_Georgia.txt  (2,171 words)
+NEW     CFB/transcripts/week-16/JLbhkWGa_xU_Cover3_INSTANT_REACTION_BYU_Knocks_Off_Indiana_CFP_First_Round_Recap_Saturday.txt  (14,412 words)
+NEW     CFB/transcripts/week-16/t8A8BeYvvOA_Cover3_Thomas_Castellanos_ELIGIBLE_After_TRO_Texas_Tech_vs_Miami_Preview_Pred.txt  (1,640 words)
+NEW     CFB/transcripts/week-16/TCfIKyYgVa8_BBOC_South_Alabama_vs_Fresno_State_San_Juan_Bowl_BETTING_PICKS.txt  (1,671 words)
+NEW     CFB/transcripts/week-16/4UrdNxTOsq0_HitTheBooks_College_Football_Playoff_Bowl_Game_Preview_Presented_By_FanDuel.txt  (8,081 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-16/DrjAZzcqjDA_TCE_CFP_Playoff_Rd_1_Bowl_Game_Preview_Picks.txt  (19,397 words)
-NEW     CFB/transcripts/week-16/OTxv_Zaa4Ww_TCE_2027_South_Carolina_Baseball_Preview_Kevin_Schnall_Era_Begins_What_Is.txt  (5,446 words)
-NEW     CFB/transcripts/week-16/kAxqtM3soEg_TCE_2027_Clemson_Baseball_Preview_Can_Erik_Bakich_Get_The_Tigers_Back_In_T.txt  (4,385 words)
-NEW     CFB/transcripts/week-16/VyjCccBik14_TCE_2027_Ole_Miss_Baseball_Preview_Can_The_Rebels_Get_Back_To_The_College.txt  (4,205 words)
-NEW     CFB/transcripts/week-16/z9moiY046Kk_WagerTalk_Cincinnati_vs_Alabama_UConn_vs_FAU_CFB_Bowl_Game_Predictions_Best_Bet.txt  (1,931 words)
-NEW     CFB/transcripts/week-16/84TqJO8_E80_WagerTalk_SATURDAY_College_Football_Playoff_BEST_Bets_Iowa_vs_Tennessee_Predicti.txt  (2,053 words)
-NEW     CFB/transcripts/week-16/1DddgitRPpE_WagerTalk_College_Football_Playoff_Picks_BEST_BETS_Every_First_Round_Game.txt  (13,152 words)
-NEW     CFB/transcripts/week-16/TrDC9d82AXI_WagerTalk_College_Football_Picks_Indiana_vs_BYU_CFP_Friday_Bowl_Best_Bets_Steve.txt  (3,709 words)
-NEW     CFB/transcripts/week-16/3Euh4BeVHhg_WagerTalk_College_Football_Playoff_Predictions_Bowl_Betting_Tips_Best_Bets_Bet_O.txt  (5,969 words)
-NEW     CFB/transcripts/week-16/4JfsbVRIAvY_WagerTalk_College_Football_Playoff_BEST_Bets_Texas_Tech_vs_Miami_Prediction_and.txt  (1,806 words)
+NEW     CFB/transcripts/week-16/sUxUIva4Zzc_TCE_2027_Arkansas_Baseball_Preview_Can_Dave_Van_Horn_Bring_Postseason_Base.txt  (3,884 words)
+UPCOMING WagerTalk pBNmK30Er5o College Football Playoff Picks & Saturday BEST BETS | THE BL  (not aired yet - scheduled for 12/19/26 10:00AM)
+UPCOMING WagerTalk 7TZGt-2ku74 College Football Playoff Picks & Saturday BEST BETS | THE BL  (not aired yet - scheduled for 12/19/26 10:00AM)
 NONE    channel SplitZoneDuo: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine le_cx0gTLMM College Football Playoff Bets + NFL Picks + NBA Bets | Early  (not aired yet - scheduled for 12/18/26 10:00AM)
-NEW     CFB/transcripts/week-16/kktcMgZj7NA_SportsLine_College_Football_Playoff_Picks_and_Bets.txt  (6,906 words)
-NEW     CFB/transcripts/week-16/V7-OShou0ao_SportsLine_College_Football_Picks_and_BEST_BETS_for_Wednesday.txt  (483 words)
-NEW     CFB/transcripts/week-16/Jy1rbnNp0n0_SportsLine_College_Football_Picks_and_Bets_for_Tuesday_Bowl_Games.txt  (693 words)
+NEW     CFB/transcripts/week-16/SRfvtuXiabw_SportsLine_CFB_Picks_Today_BEST_BETS_for_Saturday.txt  (2,899 words)
+NEW     CFB/transcripts/week-16/le_cx0gTLMM_SportsLine_College_Football_Playoff_Bets_NFL_Picks_NBA_Bets_Early_Edge.txt  (9,666 words)
+NEW     CFB/transcripts/week-16/zMdAadW4ITs_SportsLine_CFB_Picks_Today_BEST_BETS_for_Friday.txt  (2,499 words)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     CFB/transcripts/week-16/nwklJb0CKE0_PickDawgz_CFB_Picks_for_Today_12_19_26_Saturday_Best_CFB_Bets_are_ON_DECK.txt  (2,248 words)
+NEW     CFB/transcripts/week-16/XnxrxFX2IUE_PickDawgz_College_Football_Picks_Predictions_For_Today_Saturday_12_19_26_FREE_Co.txt  (2,406 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NEW     CFB/transcripts/week-16/Gj8U-OHmkZk_CallingOurShot_College_Football_Playoff_Picks_and_Predictions_Friday_Saturday.txt  (4,882 words)
 NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
