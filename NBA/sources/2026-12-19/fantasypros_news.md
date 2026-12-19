@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-19 17:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-19 18:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Victor Wembanyama](https://images.fantasypros.com/images/players/nba/5971/headshot/100x100.png)](https://www.fantasypros.com/nba/players/victor-wembanyama.php)
+C - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/victor-wembanyama.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/victor-wembanyama.php)  
+[» More News](https://www.fantasypros.com/nba/news/victor-wembanyama.php)
+[Victor Wembanyama posts double-double in Friday's loss to Bulls](https://www.fantasypros.com/nba/news/627845/victor-wembanyama-posts-double-double-fridays-loss-to-bulls.php)  
+
+Sat, Dec 19th 4:59pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Victor Wembanyama posted a double-double for the Spurs Friday night, grabbing 13 rebounds and scoring 28 points (9-18 FG, 3-5 3PT, 7-11 FT) while also blocking five shots, recording one steal, and dishing out three assists in a 111-107 loss to the Bulls. 
+**_Fantasy Impact:_** Wembanyama continues a dynamic stretch on both ends of the floor, grabbing 12 or more rebounds and scoring 26 or more points in each of his last five games. The superstar center rewards fantasy managers with elite minutes while leading a talented San Antonio starting five on a nightly basis, averaging 32.0 points, 3.7 blocks, and 12.6 rebounds per game while carrying a usage rate of 36.8% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Dylan Harper](https://images.fantasypros.com/images/players/nba/6307/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dylan-harper.php)
+G - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/dylan-harper.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/dylan-harper.php)  
+[» More News](https://www.fantasypros.com/nba/news/dylan-harper.php)
+[Dylan Harper fills stat sheet Friday against Bulls](https://www.fantasypros.com/nba/news/627844/dylan-harper-fills-stat-sheet-friday-against-bulls.php)  
+
+Sat, Dec 19th 4:56pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Dylan Harper filled the stat sheet for the Spurs Friday night, dishing out four assists, recording two steals, grabbing three rebounds, and scoring 25 points (10-23 FG, 1-7 3PT, 4-4 FT) in a 111-107 loss to the Bulls.
+**_Fantasy Impact:_** Harper continues a steady stretch on both ends of the floor, finishing with three or more rebounds, four or more assists, and 11 or more points in four of his last five contests. The guard has provided head coach Mitch Johnson with another versatile option in the San Antonio lineup, averaging 19.1 points, 4.4 assists, and 4.8 rebounds per game to go along with a usage rate of 24.3% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
 G - SAS
 [» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
@@ -256,34 +284,6 @@ Sat, Dec 19th 12:39pm EST
 By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
 Day'Ron Sharpe scored nine points (2-3 FG, 0-1 3PT, 5-9 FT) to go with 13 rebounds, four assists, and two blocks in Friday night's 101-97 loss to the Orlando Magic.
 **_Fantasy Impact:_** The big man predictably led Brooklyn in rebounds on Friday night, finishing with 13 in a loss to the Magic. He wasn't able to contribute very much as a scorer, however, which left him with a limited fantasy total.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Mikel Brown Jr.](https://images.fantasypros.com/images/players/nba/6613/headshot/100x100.png)](https://www.fantasypros.com/nba/players/mikel-brown.php)
-G - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/mikel-brown.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/mikel-brown.php)  
-[» More News](https://www.fantasypros.com/nba/news/mikel-brown.php)
-[Mikel Brown Jr. scores 20 points in loss Friday](https://www.fantasypros.com/nba/news/627821/mikel-brown-jr-scores-20-points-loss-friday.php)  
-
-Sat, Dec 19th 12:35pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Mikel Brown Jr. scored 20 points (8-19 FG, 4-10 3PT) and dished out four assists in Friday's 101-97 loss to the Orlando Magic.
-**_Fantasy Impact:_** The rookie had another solid showing on Friday night. He finished with 20 points over the course of 32 minutes of action, though he left something to be desired with his efficiency. Fantasy managers should be excited with what his future holds in store after some nice performances recently.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Julius Randle](https://images.fantasypros.com/images/players/nba/2852/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julius-randle.php)
-F - BKN
-[» Rankings](https://www.fantasypros.com/nba/players/julius-randle.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/julius-randle.php)  
-[» More News](https://www.fantasypros.com/nba/news/julius-randle.php)
-[Julius Randle leads team in scoring Friday](https://www.fantasypros.com/nba/news/627820/julius-randle-leads-team-scoring-friday.php)  
-
-Sat, Dec 19th 12:33pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Julius Randle scored 24 points (9-19 FG, 3-7 3PT, 3-4 FT) to go with nine rebounds in Friday's 101-97 loss to the Orlando Magic.
-**_Fantasy Impact:_** Randle was Brooklyn's leading scorer on Friday night, finishing with 24 points in their narrow loss to the Magic. He will continue to be a good fantasy option moving forward, even if his upside is limited on this poor Nets roster.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

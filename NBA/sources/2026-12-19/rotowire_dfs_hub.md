@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-19 17:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-19 18:04 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, December 19 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (8) All NBA news Atlanta Hawks (ORL @ ATL) Charlotte Hornets (POR @ CHA) Chicago Bulls (CHI @ DAL) Dallas Mavericks (CHI @ DAL) Denver Nuggets (LAL @ DEN) Los Angeles Lakers (LAL @ DEN) Orlando Magic (ORL @ ATL) Portland Trail Blazers (POR @ CHA)
+Orlando MagicORL @ ATL - 7:00 PM ET
+**[Wendell Carter](https://www.rotowire.com/basketball/player/wendell-carter-4407)** _C_ _Top_ 5:56 PM ET
+#### Available to play
+Carter (ankle) is available to play Saturday versus the Hawks.
+Analysis
+Carter is back after a one-game absence, which should result in Nikola Vucevic heading back to the second unit. Carter is averaging 12.1 points, 8.8 rebounds, 1.4 assists and 1.7 stocks per game this season.
+Charlotte HornetsPOR @ CHA - 6:00 PM ET
+**[Dennis Schroder](https://www.rotowire.com/basketball/player/dennis-schroder-3444)** _G_ _Top_ 5:38 PM ET
+#### Headed to bench
+Schroder will come off the bench in Saturday's game against the Trail Blazers.
+Analysis
+Coby White (calf management) is back and starting following a rest day, so Schroder will shift back to a reserve role. As a member of the second unit this season, Schroder is averaging 5.4 points and 2.3 assists per game.
 Atlanta HawksORL @ ATL - 7:00 PM ET
 **[Aaron Wiggins](https://www.rotowire.com/basketball/player/aaron-wiggins-5412)** _F_ OUT _Top_ 4:43 PM ET
 #### Will be re-evaluated in 10-14 days
@@ -39,19 +51,7 @@ Portland Trail BlazersPOR @ CHA - 6:00 PM ET
 Holiday (shoulder) will be available for Saturday's game against Charlotte.
 Analysis
 After missing five straight games due to a shoulder injury, Holiday will officially return to action Saturday. The veteran guard has averaged 15.1 points, 5.2 assists, 4.3 rebounds and 1.5 steals in 30.3 minutes across his last 10 appearances, and the absence of Damian Lillard (calf) may open up more scoring opportunities for Holiday.
-Portland Trail BlazersPOR @ CHA - 6:00 PM ET
-**[Yang Hansen](https://www.rotowire.com/basketball/player/yang-hansen-6617)** _C_ 4:25 PM ET
-#### Available to play
-Hansen (ankle) is available for Saturday's game in Charlotte.
-Analysis
-Hansen has missed the past two games due to an ankle injury, but he's been cleared to play Saturday. That said, there's still a chance he won't leave the bench as he's been an inconsistent part of the rotation this season.
-Los Angeles LakersLAL @ DEN - 9:00 PM ET
-**[Adou Thiero](https://www.rotowire.com/basketball/player/adou-thiero-6578)** _F_ Q3:17 PM ET
-#### Questionable for Saturday
-Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.
-Analysis
-With this game being the second in a back-to-back set, the Lakers won't host a shootaround, so Thiero will essentially be a game-time call. If he's ruled out, Ziare Williams could see a marginal bump in minutes.
-Show 5 more (29 remaining)
+Show 5 more (31 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -61,45 +61,43 @@ DraftKings FanDuel
 Main Slate - 4 games - 6:00 PM Dec 20 - Main Slate - 6 games - 6:00 PM (lineups pending) Dec 20 - Main Slate - 3 games - 3:00 PM (lineups pending) Dec 20 - Main Slate - 3 games - 8:00 PM (lineups pending) Main Slate - 2 games - 8:00 PM Dec 20 - Main Slate - 2 games - 7:00 PM (lineups pending) Dec 20 - Showdown - IND @ LAC - 11:00 PM (lineups pending) Showdown - LAL @ DEN - 10:00 PM Dec 20 - Showdown - IND @ LAC - 10:00 PM (lineups pending) Showdown - LAL @ DEN - 9:00 PM Showdown - ORL @ ATL - 7:00 PM Dec 20 - Showdown - PHX @ MEM - 4:00 PM (lineups pending) Showdown - POR @ CHA - 6:00 PM Dec 20 - Showdown - UTA @ CLE - 6:00 PM (lineups pending) Dec 20 - Showdown - WSH @ BKN - 3:00 PM (lineups pending) Main Slate - 4 games - 6:00 PM Dec 20 - Main Slate - 6 games - 6:00 PM (lineups pending) All games (4) POR @ CHA - 6:00 PM ET ORL @ ATL - 7:00 PM ET CHI @ DAL - 8:00 PM ET LAL @ DEN - 9:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **POR @ CHA**
-O/U 213.56:00 PM ET
-Trail BlazersExpectedAway
-_Implied_**109.0** _Spread_**-4.5**  
+6:00 PM ET
+Trail BlazersConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Donovan Clingan  | $7,200  | 32.8  |  
-| PF  | Deni Avdija  | $9,600  | 42.3  |  
-| PG  | Ja Morant  | $7,500  | 32.9  |  
+| C  | Donovan Clingan  | $7,200  | 32.9  |  
+| PF  | Deni Avdija  | $9,600  | 42.4  |  
+| PG  | Ja Morant  | $7,500  | 33.0  |  
 | SF  | Toumani Camara  | $5,600  | 24.5  |  
 | SG  | Jayson Kent  | $3,800  | 9.1  |  
-HornetsExpectedHome
-_Implied_**104.5** _Spread_**+4.5**  
+HornetsConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $5,700  | 25.1  |  
 | PF  | Naz Reid  | $6,900  | 31.5  |  
-| PG  | Coby White  | $6,600  | 31.4  |  
-| SF  | Brandon Miller  | $6,800  | 30.0  |  
-| SG  | Grayson Allen  | $4,900  | 24.1  |  
+| PG  | Coby White  | $6,600  | 31.5  |  
+| SF  | Brandon Miller  | $6,800  | 30.1  |  
+| SG  | Grayson Allen  | $4,900  | 24.2  |  
 **ORL @ ATL**
-O/U 216.57:00 PM ET
+O/U 217.57:00 PM ET
 MagicExpectedAway
-_Implied_**106.0** _Spread_**+4.5**  
+_Implied_**107.0** _Spread_**+3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Goga Bitadze  | $4,900  | 31.0  |  
-| PF  | Wendell CarterQ  | $5,600  | 0.0  |  
+| C  | Goga Bitadze  | $4,900  | 31.1  |  
+| PF  | Wendell Carter  | $5,600  | 0.0  |  
 | PG  | Jalen Suggs  | $6,200  | 33.7  |  
-| SF  | Tristan da Silva  | -  | 25.7  |  
-| SG  | Desmond Bane  | $6,900  | 34.0  |  
+| SF  | Tristan da Silva  | -  | 25.8  |  
+| SG  | Desmond Bane  | $6,900  | 34.1  |  
 HawksExpectedHome
-_Implied_**110.5** _Spread_**-4.5**  
+_Implied_**110.5** _Spread_**-3.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,700  | 32.5  |  
-| PF  | Luguentz Dort  | $4,400  | 23.6  |  
+| PF  | Luguentz Dort  | $4,400  | 23.7  |  
 | PG  | Kingston Flemings  | $5,400  | 30.4  |  
 | SF  | Dyson Daniels  | $7,900  | 35.8  |  
-| SG  | Nickeil Alexander-Walker  | $7,200  | 38.1  |  
+| SG  | Nickeil Alexander-Walker  | $7,200  | 38.2  |  
 **CHI @ DAL**
 O/U 226.58:00 PM ET
 BullsExpectedAway
@@ -117,7 +115,7 @@ _Implied_**116.5** _Spread_**-6.5**
 | --- | --- | --- | --- |  
 | C  | Daniel Gafford  | $6,100  | 32.3  |  
 | PF  | Santi Aldama  | $4,000  | 26.7  |  
-| PG  | Cooper Flagg  | $10,900  | 59.2  |  
+| PG  | Cooper Flagg  | $10,900  | 59.3  |  
 | SF  | Zaccharie Risacher  | $4,300  | 22.5  |  
 | SG  | Caleb Martin  | $4,200  | 22.5  |  
 **LAL @ DEN**
@@ -129,7 +127,7 @@ _Implied_**112.0** _Spread_**+7.5**
 | C  | Walker Kessler  | $7,900  | 39.9  |  
 | PF  | Jake LaRavia  | $4,300  | 22.9  |  
 | PG  | Collin Sexton  | $4,200  | 26.4  |  
-| SF  | Matisse ThybulleQ  | $4,100  | 20.1  |  
+| SF  | Matisse ThybulleQ  | $4,100  | 20.0  |  
 | SG  | Austin Reaves  | $8,400  | 47.4  |  
 NuggetsExpectedHome
 _Implied_**119.5** _Spread_**-7.5**  
@@ -137,8 +135,8 @@ _Implied_**119.5** _Spread_**-7.5**
 | --- | --- | --- | --- |  
 | C  | Nikola Jokic  | $11,300  | 55.2  |  
 | PF  | Derrick Jones  | $4,600  | 12.9  |  
-| PG  | Jamal Murray  | $8,300  | 43.2  |  
-| SF  | Cameron Johnson  | $4,900  | 18.4  |  
+| PG  | Jamal Murray  | $8,300  | 43.3  |  
+| SF  | Cameron Johnson  | $4,900  | 18.5  |  
 | SG  | Christian Braun  | $5,300  | 25.5  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
@@ -152,15 +150,15 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Santi AldamaDAL - PF  | vs CHI  | $4,000  | 26  | 26.7  | **6.68**  |  
-| 2  |  Goga BitadzeORL - C  | @ ATL  | $4,900  | 32  | 31.0  | **6.33**  |  
+| 2  |  Goga BitadzeORL - C  | @ ATL  | $4,900  | 32  | 31.1  | **6.34**  |  
 | 3  |  Collin SextonLAL - PG  | @ DEN  | $4,200  | 24  | 26.4  | **6.28**  |  
-| 4  |  Sandro MamukelashviliLAL - C  | @ DEN  | $3,800  | 24  | 23.3  | **6.14**  |  
-| 5  |  Corey KispertATL - SG  | vs ORL  | $4,200  | 26  | 25.0  | **5.96**  |  
+| 4  |  Sandro MamukelashviliLAL - C  | @ DEN  | $3,800  | 24  | 23.3  | **6.13**  |  
+| 5  |  Corey KispertATL - SG  | vs ORL  | $4,200  | 26  | 25.1  | **5.97**  |  
 | 6  |  Naji MarshallDAL - SF  | vs CHI  | $4,500  | 27  | 26.3  | **5.85**  |  
-| 7  |  Kevin PorterORL - PG  | @ ATL  | $4,600  | 23  | 26.0  | **5.66**  |  
+| 7  |  Kevin PorterORL - PG  | @ ATL  | $4,600  | 23  | 26.1  | **5.68**  |  
 | 8  |  Austin ReavesLAL - PG  | @ DEN  | $8,400  | 37  | 47.4  | **5.64**  |  
-| 9  |  Kingston FlemingsATL - PG  | vs ORL  | $5,400  | 34  | 30.3  | **5.62**  |  
-| 10  |  Anthony BlackORL - PG  | @ ATL  | $6,000  | 33  | 33.6  | **5.60**  |  
+| 9  |  Kingston FlemingsATL - PG  | vs ORL  | $5,400  | 34  | 30.4  | **5.63**  |  
+| 10  |  Anthony BlackORL - PG  | @ ATL  | $6,000  | 33  | 33.7  | **5.61**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -178,27 +176,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)SuggsRisacherMamukelashviliKispert
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)SuggsLaRaviaMamukelashviliMarshallReavesOkongwuOkoroRisacher
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** ORL@ATL, POR@CHA, CHI@DAL, LAL@DEN  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Jalen SuggsORL · PG · ORL@ATL  | $6,200  | 14.2  | 33.7  | **53.9**  |   | +13.0  | +15  | 93  |  
-| 2  |  Zaccharie RisacherDAL · SG/SF · CHI@DAL  | $4,300  | 4.3  | 22.5  | **36.8**  |   | +8.3  | +20  | 90  |  
-| 3  |  Jake LaRaviaLAL · SF/PF · LAL@DEN  | $4,300  | 5.1  | 22.9  | **37.1**  |   | +8.6  | +16  | 90  |  
-| 4  |  Sandro MamukelashviliLAL · C · LAL@DEN  | $3,800  | 8.6  | 23.3  | **39.1**  |   | +13.9  | +8  | 89  |  
-| 5  |  Corey KispertATL · SG/SF · ORL@ATL  | $4,200  | 6.8  | 25.0  | **39.1**  |   | +11.2  | +10  | 88  |  
-| 6  |  Naji MarshallDAL · SF/PF · CHI@DAL  | $4,500  | 7.8  | 26.3  | **40.8**  |   | +11.0  | +9  | 87  |  
-| 7  |  Luguentz DortATL · SF/PF · ORL@ATL  | $4,400  | 6.8  | 23.6  | **37.5**  |   | +8.4  | +8  | 84  |  
-| 8  |  Collin SextonLAL · PG/SG · LAL@DEN  | $4,200  | 6.6  | 26.4  | **39.1**  |   | +11.2  | +7  | 83  |  
-| 9  |  Santi AldamaDAL · PF/C · CHI@DAL  | $4,000  | 7.2  | 26.7  | **39.2**  |   | +12.6  | +4  | 80  |  
-| 10  |  Matisse ThybulleLAL · SF · LAL@DEN  | $4,100  | 5.8  | 20.1  | **33.5**  |   | +6.3  | +7  | 78  |  
-| 11  |  Isaac OkoroCHI · SG/SF · CHI@DAL  | $4,500  | 3.8  | 20.8  | **33.3**  |   | +3.5  | +13  | 77  |  
-| 12  |  Anthony BlackORL · PG/SG · ORL@ATL  | $6,000  | 8.7  | 33.6  | **46.0**  |   | +6.4  | +7  | 76  |  
-| 13  |  Zuby EjioforATL · PF/C · ORL@ATL  | $3,900  | 4.9  | 19.6  | **32.1**  |   | +6.2  | +7  | 74  |  
-| 14  |  Austin ReavesLAL · PG/SG · LAL@DEN  | $8,400  | 20.3  | 47.4  | **62.3**  |   | +7.1  | +3  | 72  |  
-| 15  |  Desmond BaneORL · SG/SF · ORL@ATL  | $6,900  | 11.3  | 34.0  | **48.8**  |   | +3.4  | +7  | 71  |  
+| 1  |  Jalen SuggsORL · PG · ORL@ATL  | $6,200  | 14.9  | 33.7  | **53.9**  |   | +13.3  | +13  | 93  |  
+| 2  |  Jake LaRaviaLAL · SF/PF · LAL@DEN  | $4,300  | 5.1  | 22.9  | **37.1**  |   | +8.9  | +16  | 90  |  
+| 3  |  Sandro MamukelashviliLAL · C · LAL@DEN  | $3,800  | 8.6  | 23.3  | **39.1**  |   | +14.2  | +8  | 87  |  
+| 4  |  Naji MarshallDAL · SF/PF · CHI@DAL  | $4,500  | 7.8  | 26.3  | **40.8**  |   | +11.3  | +9  | 85  |  
+| 5  |  Austin ReavesLAL · PG/SG · LAL@DEN  | $8,400  | 20.8  | 47.4  | **64.3**  |   | +9.2  | +8  | 83  |  
+| 6  |  Onyeka OkongwuATL · C · ORL@ATL  | $6,700  | 14.4  | 32.6  | **51.7**  |   | +7.7  | +10  | 82  |  
+| 7  |  Isaac OkoroCHI · SG/SF · CHI@DAL  | $4,500  | 3.8  | 20.8  | **34.3**  |   | +4.7  | +17  | 82  |  
+| 8  |  Collin SextonLAL · PG/SG · LAL@DEN  | $4,200  | 6.6  | 26.4  | **39.1**  |   | +11.5  | +7  | 82  |  
+| 9  |  Zaccharie RisacherDAL · SG/SF · CHI@DAL  | $4,300  | 4.3  | 22.5  | **34.8**  |   | +6.6  | +11  | 81  |  
+| 10  |  Luguentz DortATL · SF/PF · ORL@ATL  | $4,400  | 6.8  | 23.7  | **37.5**  |   | +8.7  | +8  | 80  |  
+| 11  |  Santi AldamaDAL · PF/C · CHI@DAL  | $4,000  | 7.2  | 26.7  | **39.2**  |   | +12.9  | +4  | 80  |  
+| 12  |  Corey KispertATL · SG/SF · ORL@ATL  | $4,200  | 8.3  | 25.1  | **39.1**  |   | +11.5  | +4  | 77  |  
+| 13  |  Jamal MurrayDEN · PG · LAL@DEN  | $8,300  | 16.0  | 43.3  | **58.7**  |   | +4.3  | +10  | 76  |  
+| 14  |  Anthony BlackORL · PG/SG · ORL@ATL  | $6,000  | 9.9  | 33.7  | **46.0**  |   | +6.6  | +5  | 72  |  
+| 15  |  Sidy CissokoPOR · PF · POR@CHA  | $4,000  | 0.8  | 15.6  | **26.3**  |   | 0.0  | +18  | 72  |  
 Show all 73 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 6:00 PM ET · 4 games slate · 2026-12-19.
 ## **NBA Injury Report**

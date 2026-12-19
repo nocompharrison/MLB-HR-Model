@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-props-4-picks-for-saturday-december-19 | fetched: 2026-12-19 17:04 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-props-4-picks-for-saturday-december-19 | fetched: 2026-12-19 18:04 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -160,32 +160,32 @@ Trevon Brazile Over 6.5 Rebounds (-115)
 NBA
 [NBA Best Bets for Mavericks vs Bulls, Nuggets vs Lakers, More (Saturday, December 19)](https://www.actionnetwork.com/nba/nba-best-bets-for-mavericks-vs-bulls-nuggets-vs-lakers-more-saturday-december-19)
 Action Network Staff
-6 hours ago
+7 hours ago
 [![NBA Predictions for Hornets vs Blazers, Bulls vs Mavericks, More \(Saturday, Dec. 19\)](https://images.actionnetwork.com/blog/2026/12/MooreCard121926.jpg)](https://www.actionnetwork.com/nba/nba-predictions-for-hornets-vs-blazers-bulls-vs-mavericks-more-saturday-dec-19)
 NBA
 [NBA Predictions for Hornets vs Blazers, Bulls vs Mavericks, More (Saturday, Dec. 19)](https://www.actionnetwork.com/nba/nba-predictions-for-hornets-vs-blazers-bulls-vs-mavericks-more-saturday-dec-19)
 Matt Moore
-5 hours ago
+6 hours ago
 [![Trail Blazers vs Hornets Prediction, Pick, NBA Odds for Saturday, December 19](https://images.actionnetwork.com/blog/2026/12/portland-trail-blazers-vs-charlotte-hornets-prediction-pick-odds-nba-saturday-december-19.jpg)](https://www.actionnetwork.com/nba/portland-trail-blazers-vs-charlotte-hornets-prediction-pick-odds-nba-saturday-december-19)
 NBA
 [Trail Blazers vs Hornets Prediction, Pick, NBA Odds for Saturday, December 19](https://www.actionnetwork.com/nba/portland-trail-blazers-vs-charlotte-hornets-prediction-pick-odds-nba-saturday-december-19)
 Bryan Fonseca
-6 hours ago
+7 hours ago
 [![Magic vs Hawks Prediction, Pick, NBA Odds for Saturday, December 19](https://images.actionnetwork.com/blog/2026/12/Magic-Hawks-12192026.jpg)](https://www.actionnetwork.com/nba/orlando-magic-vs-atlanta-hawks-prediction-pick-odds-nba-saturday-december-19)
 NBA
 [Magic vs Hawks Prediction, Pick, NBA Odds for Saturday, December 19](https://www.actionnetwork.com/nba/orlando-magic-vs-atlanta-hawks-prediction-pick-odds-nba-saturday-december-19)
 Andrew O'Connor-Watts
-7 hours ago
+8 hours ago
 [![Bulls vs Mavericks Prediction, Pick, NBA Odds for Saturday, December 19](https://images.actionnetwork.com/blog/2026/12/Bulls-Mavericks-12192026.jpg)](https://www.actionnetwork.com/nba/chicago-bulls-vs-dallas-mavericks-prediction-pick-odds-nba-saturday-december-19)
 NBA
 [Bulls vs Mavericks Prediction, Pick, NBA Odds for Saturday, December 19](https://www.actionnetwork.com/nba/chicago-bulls-vs-dallas-mavericks-prediction-pick-odds-nba-saturday-december-19)
 Matt Moore
-7 hours ago
+8 hours ago
 [![Lakers vs Nuggets Prediction, Pick, NBA Odds for Saturday, December 19](https://images.actionnetwork.com/blog/2026/12/Lakers-Nuggets-12192026.jpg)](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-denver-nuggets-prediction-pick-odds-nba-saturday-december-19)
 NBA
 [Lakers vs Nuggets Prediction, Pick, NBA Odds for Saturday, December 19](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-denver-nuggets-prediction-pick-odds-nba-saturday-december-19)
 Bryan Fonseca
-7 hours ago
+8 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -203,5 +203,5 @@ Matt Moore
 Dec 9, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8a9259b1-3067-4c77-83de-5ff56df28d75&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5640f699-8546-44e4-ae69-d584e6be0642&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-4-picks-for-saturday-december-19&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=229&tw_session_id=1797714184440-98248558&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8a9259b1-3067-4c77-83de-5ff56df28d75&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5640f699-8546-44e4-ae69-d584e6be0642&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-4-picks-for-saturday-december-19&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=229&tw_session_id=1797714184440-98248558&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=293ea84b-b6a2-4722-b119-01c4a91fe7cb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5640f699-8546-44e4-ae69-d584e6be0642&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-4-picks-for-saturday-december-19&tw_engaged_ms=7329&tw_iframe_status=0&tw_pid_src=2&tw_session_count=229&tw_session_id=1797714184440-98248558&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=293ea84b-b6a2-4722-b119-01c4a91fe7cb&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5640f699-8546-44e4-ae69-d584e6be0642&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-4-picks-for-saturday-december-19&tw_engaged_ms=7329&tw_iframe_status=0&tw_pid_src=2&tw_session_count=229&tw_session_id=1797714184440-98248558&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=92656439-37d7-47ae-af16-b9baf46f3649&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=29b3f012-5d8e-439f-9fff-9538c87b6968&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-4-picks-for-saturday-december-19&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=230&tw_session_id=1797721359922-596923965&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=92656439-37d7-47ae-af16-b9baf46f3649&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=29b3f012-5d8e-439f-9fff-9538c87b6968&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-4-picks-for-saturday-december-19&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=230&tw_session_id=1797721359922-596923965&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=319b375d-dab8-48a4-a46d-efd9420589fc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=29b3f012-5d8e-439f-9fff-9538c87b6968&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-4-picks-for-saturday-december-19&tw_engaged_ms=7413&tw_iframe_status=0&tw_pid_src=2&tw_session_count=230&tw_session_id=1797721359922-596923965&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=319b375d-dab8-48a4-a46d-efd9420589fc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=29b3f012-5d8e-439f-9fff-9538c87b6968&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-props-4-picks-for-saturday-december-19&tw_engaged_ms=7413&tw_iframe_status=0&tw_pid_src=2&tw_session_count=230&tw_session_id=1797721359922-596923965&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
