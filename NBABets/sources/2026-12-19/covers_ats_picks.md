@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-dec-19-2026 | fetched: 2026-12-19 18:08 ET -->
+<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-dec-19-2026 | fetched: 2026-12-19 18:36 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -81,7 +81,7 @@ Read More
 ![Jets vs. Cardinals Prediction](https://img.covers.com/cms/covers/d9e192f3-a957-446a-8998-a9b871faf491.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Jets vs Cardinals Prediction, Picks & Odds: NFL Week 15 ](https://www.covers.com/nfl/jets-vs-cardinals-prediction-picks-odds-dec-20-2026)
 ![Falcons vs Commanders Prediction. Custom image of Andy Dalton and Jayden Daniels. ](https://img.covers.com/cms/covers/ae1cb614-bcc3-42f2-9c34-9e41baf8c28c.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Falcons vs Commanders Prediction, Picks & Odds: NFL Week 15 ](https://www.covers.com/nfl/falcons-vs-commanders-prediction-picks-odds-dec-20-2026)
 ![Jaguars vs Texans Prediction, Quinn Ewers, Nico Collins, NFL](https://img.covers.com/cms/covers/3de482af-f615-4a25-be7b-26a97356a77f.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Jaguars vs Texans Prediction, Picks & Odds: NFL Week 15 ](https://www.covers.com/nfl/jaguars-vs-texans-prediction-picks-odds-dec-20-2026)
-![Dolphins vs. Packers Prediction](https://img.covers.com/cms/covers/1fef5b62-3dd5-4f42-a682-697ad411db12.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Dolphins vs Packers Prediction, Picks & Odds: NFL Week 15 ](https://www.covers.com/nfl/dolphins-vs-packers-prediction-picks-odds-dec-20-2026)
+![Colts vs. Titans Prediction](https://img.covers.com/cms/covers/e8c7ab0c-fbe5-44f2-be8f-e7502587c486.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Colts vs Titans Prediction, Picks & Odds: NFL Week 15 ](https://www.covers.com/nfl/colts-vs-titans-prediction-picks-odds-dec-20-2026)
 ![Ravens vs. Steelers Prediction](https://img.covers.com/cms/covers/c0e59ef1-97b7-49b9-89c6-70cf49108f7e.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Ravens vs Steelers Prediction, Picks & Odds: NFL Week 15 ](https://www.covers.com/nfl/ravens-vs-steelers-prediction-picks-odds-dec-20-2026)
 ###  Popular Content
 ![NBA Predictions and Moneyline Picks](https://img.covers.com/cms/covers/2bf04112-be3c-48a5-ab5a-946a60e54e8e.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ NBA Predictions and Moneyline Picks: Sunday, Dec. 20 ](https://www.covers.com/nba/moneyline-predictions-picks-dec-20-2026)
