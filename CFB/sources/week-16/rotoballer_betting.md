@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/rotoballer-challenge-homepage | fetched: 2026-12-17 20:07 ET -->
+<!-- source: https://www.rotoballer.com/rotoballer-challenge-homepage | fetched: 2026-12-19 08:34 ET -->
 
 Title: RotoBaller Challenge Homepage
 
@@ -16,6 +16,8 @@ Markdown Content:
 [Logout](https://www.rotoballer.com/wp-login.php?action=logout)[My Account](https://www.rotoballer.com/my-account)[Upgrade](https://www.rotoballer.com/upgrade-premium-account?pa=upgrade)
 
 [👉 TAP TO SAVE 50% WITH CODE **HOLIDAY**](https://www.rotoballer.com/all-premium-access-nfl-mlb-nba-nhl?pa=big4#table)
+
+×
 
 *   [PREMIUM](https://www.rotoballer.com/premium-fantasy-sports-subscriber-services "PREMIUM SUBSCRIPTIONS")
 *   [FANTASY SPORTS](https://www.rotoballer.com/rotoballer-challenge-homepage#)
@@ -964,6 +966,8 @@ Markdown Content:
 
 [👋 **WELCOME VIP!** CLICK HERE TO ACCESS PREMIUM TOOLS OR CHANGE SUBSCRIPTION](https://www.rotoballer.com/premium-fantasy-sports-subscriber-services?pa=top)[👉 CLICK TO SAVE 50 % OFF ANY PREMIUM PACKAGE WITH CODE **HOLIDAY**](https://www.rotoballer.com/all-premium-access-nfl-mlb-nba-nhl?pa=big4#table)
 
+×
+
 ![Image 5](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)[X](https://www.rotoballer.com/rotoballer-challenge-homepage)
 
 Continue with Apple Continue with Google
@@ -1613,11 +1617,13 @@ Commissioner will use best discretion for managing the overall rules, settings, 
 
 [![Image 35](https://www.rotoballer.com/wp-content/uploads/2024/11/twitter-logo-X-black-icon.png)](https://twitter.com/rotoballer)[![Image 36](https://www.rotoballer.com/wp-content/uploads/2020/01/reddit-round-icon.png)](https://www.reddit.com/user/RotoBaller)[![Image 37](https://www.rotoballer.com/wp-content/uploads/2020/01/facebook-round-icon.png)](https://www.facebook.com/rotoballin)
 
+[![Image 38: Google Search Profile](https://www.rotoballer.com/wp-content/themes/SWIFT-v5.74/images/google-search-profile-badge.png)](https://profile.google.com/@rotoballer)
+
 We Are Your Secret Weapon|Copyright © 2011 - 2026|Win Big with RotoBaller
 
 ✕
 
-![Image 38](https://www.rotoballer.com/wp-content/uploads/2017/09/nfl-logo-new-top-left-228-90-transparent.png)
+![Image 39](https://www.rotoballer.com/wp-content/uploads/2017/09/nfl-logo-new-top-left-228-90-transparent.png)
 ### Please Disabled Your AdBlocker
 
 Our goal is to put out the highest-quality content and tools. Ads help us pay RotobBaller's award-winning writers as much as possible they are vital to the site's operations and team.
@@ -1651,30 +1657,7 @@ Need help?
 
 [Contact support](https://www.rotoballer.com/rotoballer-challenge-homepage#)
 
-[![Image 39](https://www.rotoballer.com/wp-content/uploads/2026/03/lightning-01.svg)News](https://www.rotoballer.com/player-news?sport=nfl&pa=sitefooter&utm_source=sitefooter)[![Image 40](https://www.rotoballer.com/wp-content/uploads/2026/03/trophy-01.svg)Rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)[![Image 41](https://www.rotoballer.com/wp-content/uploads/2026/03/target-01.svg)Who to Start](https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?pa=sitefooter&utm_source=sitefooter)[![Image 42](https://www.rotoballer.com/wp-content/uploads/2026/08/10-injury-list.svg)Injuries](https://www.rotoballer.com/nfl-injuries-report-fantasy-football-injury-updates?pa=sitefooter&utm_source=sitefooter)[![Image 43](https://www.rotoballer.com/wp-content/uploads/2026/03/target-01.svg)Waivers](https://www.rotoballer.com/mid-week-waiver-wire-rankings-fantasy-football-week-15-2026/2022552?pa=sitefooter&utm_source=sitefooter&v=2)
+[![Image 40](https://www.rotoballer.com/wp-content/uploads/2026/03/lightning-01.svg)News](https://www.rotoballer.com/player-news?sport=nfl&pa=sitefooter&utm_source=sitefooter)[![Image 41](https://www.rotoballer.com/wp-content/uploads/2026/03/trophy-01.svg)Rankings](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)[![Image 42](https://www.rotoballer.com/wp-content/uploads/2026/03/target-01.svg)Who to Start](https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?pa=sitefooter&utm_source=sitefooter)[![Image 43](https://www.rotoballer.com/wp-content/uploads/2026/08/10-injury-list.svg)Injuries](https://www.rotoballer.com/nfl-injuries-report-fantasy-football-injury-updates?pa=sitefooter&utm_source=sitefooter)[![Image 44](https://www.rotoballer.com/wp-content/uploads/2026/03/target-01.svg)Waivers](https://www.rotoballer.com/weekend-waiver-wire-rankings-fantasy-football-week-15-2026/2025644?pa=sitefooter&utm_source=sitefooter&v=2)
 
-![Image 44](https://lantern.roeye.com/track.php?fingerprint=1d667671-2665-4571-adf5-709e1daaee70&referrer=&landingpage=https%3A%2F%2Fwww.rotoballer.com%2Frotoballer-challenge-homepage&useragent=Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&site=128693)
-
-✕
-## Do not sell or share my personal information.
-
-You have chosen to opt-out of the sale or sharing of your information from this site and any of its affiliates. To opt back in please click the "Reenable Personalization" link.  
-  
-This site collects information through the use of cookies and other tracking tools. Cookies and these tools do not contain any information that personally identifies a user, but personal information that would be stored about you may be linked to the information stored in and obtained from them. This information would be used and shared for Analytics, Ad Serving, Interest Based Advertising, among other purposes.  
-  
-For more information please visit this site's Privacy Policy.
-
-CANCEL
-
-CONTINUE
-
-![Image 45](https://pixel.rubiconproject.com/token?pid=49096&us_privacy=1YNY)
-
-×
-
-Information from your device can be used to personalize your ad experience.   
-  
-[Do not sell or share my personal information.](https://www.rotoballer.com/)
-
-A Raptive Partner Site
+![Image 45](https://lantern.roeye.com/track.php?fingerprint=080f10a2-bc1d-47d1-b69a-6eadf95f51a3&referrer=&landingpage=https%3A%2F%2Fwww.rotoballer.com%2Frotoballer-challenge-homepage&useragent=Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F158.0.0.0%20Safari%2F537.36&site=128693)
 
