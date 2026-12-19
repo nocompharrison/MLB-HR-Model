@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-19 11:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-19 16:05 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -111,14 +111,19 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Brandon Miller](https://www.espn.com/nba/player/_/id/4433287/brandon-miller) | F | Dec 19 | Day-To-Day | Dec 18: Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes. |
+| [Brandon Miller](https://www.espn.com/nba/player/_/id/4433287/brandon-miller) | F | Dec 19 | Day-To-Day | Dec 19: Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers. |
 | [Kon Knueppel](https://www.espn.com/nba/player/_/id/5061575/kon-knueppel) | G | Dec 21 | Out | Dec 10: Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports. |
 
 ![Image 17: Chicago Bulls](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/chi.png&h=40&w=40)Chicago Bulls
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Noa Essengue](https://www.espn.com/nba/player/_/id/5242496/noa-essengue) | F | Dec 19 | Day-To-Day | Dec 18: Essengue (neck) is out for Friday's game against the Spurs. |
+| [Norman Powell](https://www.espn.com/nba/player/_/id/2595516/norman-powell) | G | Dec 19 | Day-To-Day | Dec 19: Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks. |
+| [Patrick Williams](https://www.espn.com/nba/player/_/id/4431687/patrick-williams) | F | Dec 19 | Day-To-Day | Dec 19: Williams (hamstring) is listed as probable for Saturday's game against the Mavericks. |
+| [Jalen Smith](https://www.espn.com/nba/player/_/id/4397189/jalen-smith) | F | Dec 19 | Day-To-Day | Dec 19: Smith (calf) is listed as doubtful for Saturday's game versus Dallas. |
+| [Tre Jones](https://www.espn.com/nba/player/_/id/4395626/tre-jones) | G | Dec 19 | Day-To-Day | Dec 19: Jones is questionable for Saturday's game against Dallas due to an illness. |
+| [Noa Essengue](https://www.espn.com/nba/player/_/id/5242496/noa-essengue) | F | Dec 19 | Day-To-Day | Dec 19: Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion. |
+| [Josh Giddey](https://www.espn.com/nba/player/_/id/4871145/josh-giddey) | G | Dec 19 | Day-To-Day | Dec 19: Giddey (shoulder) is listed as probable for Saturday's game in Dallas. |
 | [Caleb Wilson](https://www.espn.com/nba/player/_/id/5095151/caleb-wilson) | F | Jan 2 | Out | Dec 16: Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports. |
 
 ![Image 18: Cleveland Cavaliers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cle.png&h=40&w=40)Cleveland Cavaliers
@@ -131,9 +136,9 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 19 | Out | Dec 19: De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls. |
+| [Tarik Biberovic](https://www.espn.com/nba/player/_/id/5148538/tarik-biberovic) | F | Dec 22 | Out | Dec 19: Biberovic (heel) has been ruled out for Saturday's game against Chicago. |
 | [Jett Howard](https://www.espn.com/nba/player/_/id/5105806/jett-howard) | G | Dec 22 | Out | Dec 18: Howard (knee) has been ruled out for Saturday's game against the Bulls. |
-| [Sergio de Larrea](https://www.espn.com/nba/player/_/id/5279129/sergio-de-larrea) | F | Dec 19 | Out | Dec 18: De Larrea (knee) is listed as questionable for Saturday's game against the Bulls. |
-| [Tarik Biberovic](https://www.espn.com/nba/player/_/id/5148538/tarik-biberovic) | F | Dec 19 | Out | Dec 18: Biberovic (heel) is doubtful to play Saturday against the Bulls. |
 | [Kyrie Irving](https://www.espn.com/nba/player/_/id/6442/kyrie-irving) | G | Dec 22 | Out | Dec 18: Irving (knee) has been ruled out for Saturday's game against the Bulls. |
 | [P.J. Washington](https://www.espn.com/nba/player/_/id/4278078/pj-washington) | F | Dec 26 | Out | Dec 16: Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports. |
 | [Dereck Lively II](https://www.espn.com/nba/player/_/id/4683688/dereck-lively-ii) | C | Dec 22 | Out | Dec 7: Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks. |
@@ -142,10 +147,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Derrick Jones Jr.](https://www.espn.com/nba/player/_/id/3936099/derrick-jones-jr) | F | Dec 19 | Day-To-Day | Dec 18: Jones (trade pending) is listed as questionable for Saturday's game against the Lakers. |
-| [Rui Hachimura](https://www.espn.com/nba/player/_/id/4066648/rui-hachimura) | F | Dec 19 | Day-To-Day | Dec 18: Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers. |
 | [Trevon Brazile](https://www.espn.com/nba/player/_/id/4698719/trevon-brazile) | F | Dec 21 | Out | Dec 18: Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain. |
-| [Kris Dunn](https://www.espn.com/nba/player/_/id/2991139/kris-dunn) | G | Dec 19 | Day-To-Day | Dec 18: Dunn (trade) is questionable for Saturday's game against the Lakers. |
 
 ![Image 21: Detroit Pistons](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/det.png&h=40&w=40)Detroit Pistons
 
@@ -197,8 +199,10 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Matisse Thybulle](https://www.espn.com/nba/player/_/id/3907498/matisse-thybulle) | G | Dec 19 | Day-To-Day | Dec 18: Thybulle (knee) will not return to Friday's game at Minnesota, Thuc Nhi Nguyen of the Los Angeles Times reports. He'll finish with two steals in six minutes. |
-| [Bronny James](https://www.espn.com/nba/player/_/id/4683774/bronny-james) | G | Dec 19 | Out | Dec 17: James (illness) is listed as out for Friday's game in Minnesota. |
+| [Adou Thiero](https://www.espn.com/nba/player/_/id/5060631/adou-thiero) | F | Dec 19 | Day-To-Day | Dec 19: Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports. |
+| [Matisse Thybulle](https://www.espn.com/nba/player/_/id/3907498/matisse-thybulle) | G | Dec 19 | Day-To-Day | Dec 19: Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports. |
+| [Bronny James](https://www.espn.com/nba/player/_/id/4683774/bronny-james) | G | Dec 21 | Out | Dec 19: James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports. |
+| [Luka Doncic](https://www.espn.com/nba/player/_/id/3945274/luka-doncic) | G | Dec 21 | Out | Dec 19: Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports. |
 
 ![Image 27: Memphis Grizzlies](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mem.png&h=40&w=40)Memphis Grizzlies
 
@@ -260,9 +264,9 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Ajay Mitchell](https://www.espn.com/nba/player/_/id/4900671/ajay-mitchell) | G | Oct 1 | Out | Dec 19: The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports. |
 | [Alex Caruso](https://www.espn.com/nba/player/_/id/2991350/alex-caruso) | G | Dec 20 | Day-To-Day | Dec 18: Caruso (ankle) won't play in Friday's game against the Hornets. |
 | [Jaylin Williams](https://www.espn.com/nba/player/_/id/4432823/jaylin-williams) | F | Dec 20 | Day-To-Day | Dec 18: Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes. |
-| [Ajay Mitchell](https://www.espn.com/nba/player/_/id/4900671/ajay-mitchell) | G | Dec 20 | Day-To-Day | Dec 18: Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes. |
 | [Jalen Williams](https://www.espn.com/nba/player/_/id/4593803/jalen-williams) | G | Mar 2 | Out | Nov 23: Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report. |
 | [Thomas Sorber](https://www.espn.com/nba/player/_/id/5061603/thomas-sorber) | C | Jan 31 | Out | Nov 17: Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports. |
 | [Cason Wallace](https://www.espn.com/nba/player/_/id/4683692/cason-wallace) | G | Mar 2 | Out | Oct 30: Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports. |
@@ -272,7 +276,7 @@ NBA TV
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Wendell Carter Jr.](https://www.espn.com/nba/player/_/id/4277847/wendell-carter-jr) | C | Dec 19 | Day-To-Day | Dec 18: Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle. |
+| [Wendell Carter Jr.](https://www.espn.com/nba/player/_/id/4277847/wendell-carter-jr) | C | Dec 19 | Day-To-Day | Dec 19: Carter (ankle) is listed as questionable for Saturday's game in Atlanta. |
 | [Noah Penda](https://www.espn.com/nba/player/_/id/5214637/noah-penda) | F | Jan 6 | Out | Dec 15: Penda (hamstring) has been ruled out for Wednesday's game against Cleveland. |
 | [Jonathan Isaac](https://www.espn.com/nba/player/_/id/4065654/jonathan-isaac) | F | Dec 29 | Out | Dec 15: Isaac (knee) won't play Wednesday versus the Cavs. |
 | [Paolo Banchero](https://www.espn.com/nba/player/_/id/4432573/paolo-banchero) | F | Dec 23 | Out | Dec 15: Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers. |
@@ -350,35 +354,15 @@ NBA TV
 
 Data Provided by Rotowire
 
-Sponsored Headlines
-
-[](https://www.thedoctorschannel.com/view/the-state-of-ad-symposium)[31 Million Americans Have AD. Is Care Keeping Up?The Doctor's Channel | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://www.thedoctorschannel.com/view/the-state-of-ad-symposium "31 Million Americans Have AD. Is Care Keeping Up?")
-
-[](https://invest.ditagtech.com/)[The Future of Farming Starts Here.DIT AgTech | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://invest.ditagtech.com/ "The Future of Farming Starts Here.")
-
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
-
-[](https://www.theskinmag.com/cpbc-1973-v2pt04-tb)[Don’t Moisturize Crepe Skin! Tighten It With This Drugstore Item Instead Flawless Skin | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://www.theskinmag.com/cpbc-1973-v2pt04-tb "Don’t Moisturize Crepe Skin! Tighten It With This Drugstore Item Instead")
-
-[](https://tkp.pupsreport.com/6ac661988ad6ab03ce900f98)[Senior Dog Can’t Climb Stairs Anymore? Watch This Pupsreport | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://tkp.pupsreport.com/6ac661988ad6ab03ce900f98 "Senior Dog Can’t Climb Stairs Anymore? Watch This")
-
-[](https://tkp.petsguthealth.com/6b212a40826e2b3340be0f36)[Dog Licking His Paws Nonstop? Stop the Licking From the Inside With This!Petsguthealth | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)](https://tkp.petsguthealth.com/6b212a40826e2b3340be0f36 "Dog Licking His Paws Nonstop? Stop the Licking From the Inside With This!")
-
 ### NBA News
 
-[![Image 43: Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte](https://a.espncdn.com/combiner/i?img=/photo/2026/1219/r1761893_1296x729_16-9.jpg&w=220) ## Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte Naz Reid has been at the center of rampant trade speculation in the past week, but the Hornets' veteran forward says he would prefer to stay in Charlotte. * 3h](https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets)
+[![Image 43: Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out](https://a.espncdn.com/combiner/i?img=/photo/2026/1219/r1762038_600x400_3-2.jpg&w=220) ## Nuggets' newcomers to make team debut vs. Lakers; Doncic ruled out Denver's newly acquired trio of veterans are set to make their Nuggets debuts Saturday night against the Lakers. * 1h](https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers)
 
-[![Image 44: Cleveland plays Utah on 5-game home skid](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910152.png?templateId=espn.all.awayhome.1x1.1) ## Cleveland plays Utah on 5-game home skid Utah Jazz (7-22, 13th in the Western Conference) vs. Cleveland Cavaliers (11-17, 11th in the Eastern Conference) * 9h](https://www.espn.com/nba/preview/_/gameId/401910152)
+[![Image 44: NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season](https://a.espncdn.com/combiner/i?img=/photo/2026/1217/r1761052_608x342_16-9.jpg&w=220) ## NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline. * 2h * ESPN staff](https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals)
 
-[![Image 45: Golden State plays Milwaukee, aims to stop road slide](https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910157.png?templateId=espn.all.awayhome.1x1.1) ## Golden State plays Milwaukee, aims to stop road slide Golden State Warriors (14-13, 10th in the Western Conference) vs. Milwaukee Bucks (5-24, 15th in the Eastern Conference) * 9h](https://www.espn.com/nba/preview/_/gameId/401910157)
+[![Image 45: Thunder lose Ajay Mitchell for season with torn ACL, MCL](https://a.espncdn.com/combiner/i?img=/photo/2026/1219/r1761820_600x400_3-2.jpg&w=220) ## Thunder lose Ajay Mitchell for season with torn ACL, MCL Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee. * 28m * Tim MacMahon](https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl)
 
 [All NBA News](https://www.espn.com/nba/)
-
-Sponsored Headlines
-
-[](https://www.thedoctorschannel.com/view/the-state-of-ad-symposium)[1 in 10 Americans Has AD Every state has room to improve.The Doctor's Channel | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://www.thedoctorschannel.com/view/the-state-of-ad-symposium "1 in 10 Americans Has AD")
-
-[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
 
 ![Image 46: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

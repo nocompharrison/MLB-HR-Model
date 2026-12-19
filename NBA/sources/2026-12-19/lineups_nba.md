@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-19 11:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-19 16:05 ET -->
 
 
 ---
@@ -306,7 +306,7 @@ Your command centre for offers
 
 [![Image 23: Ven-Allen Lubin](https://www.lineups.com/wp-content/uploads/2026/12/Ven-Allen-Lubin-150x150.jpg)4 days ago Tobacco Road Classic Check out the Tobacco Road Classic game preview for UNC vs. NC State!![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/articles/unc-nc-state-picks-predictions-odds-college-basketball/)
 
-[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)7 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
+[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)8 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
 
 [![Image 27: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)17 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 28: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
@@ -400,7 +400,7 @@ He’s also averaging 35.0 points + rebounds across 31.1 minutes per contest on 
 
 [![Image 48: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/underdog_sc)[O/U Total Rebounds (@ ATL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/underdog_sc)
 
-[![Image 49: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/underdog_sc)[O/U Total Assists (@ ATL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/underdog_sc)
+[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/kalshi_sc)[O/U Total Assists (@ ATL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/kalshi_sc)
 
 [![Image 50](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/kevin_porter_jr./player_132780 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -416,7 +416,7 @@ Both Paolo Banchero (ankle) and Franz Wagner (ankle) will remain sidelined for t
 
 ![Image 51](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10217.png)Darius Acuff Jr.
 
-[![Image 52: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_rookie_of_the_year/276447/kalshi_sc)[To Win Rookie of the Year](https://lineups.go.metabet.io/bet/nba_rookie_of_the_year/276447/kalshi_sc)[39¢](https://lineups.go.metabet.io/bet/nba_rookie_of_the_year/276447/kalshi_sc)
+[![Image 52: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_rookie_of_the_year/276447/kalshi_sc)[To Win Rookie of the Year](https://lineups.go.metabet.io/bet/nba_rookie_of_the_year/276447/kalshi_sc)[40¢](https://lineups.go.metabet.io/bet/nba_rookie_of_the_year/276447/kalshi_sc)
 
 [![Image 53](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/darius_acuff_jr./player_276447 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -955,7 +955,7 @@ Your command centre for offers
 
 [![Image 23: Ven-Allen Lubin](https://www.lineups.com/wp-content/uploads/2026/12/Ven-Allen-Lubin-150x150.jpg)4 days ago Tobacco Road Classic Check out the Tobacco Road Classic game preview for UNC vs. NC State!![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/articles/unc-nc-state-picks-predictions-odds-college-basketball/)
 
-[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)7 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
+[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)8 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
 
 [![Image 27: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)17 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 28: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
@@ -1047,9 +1047,9 @@ The Trail Blazers are ranked No. 23 in offensive efficiency rating allowed to ce
 
 [![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662809/kalshi_sc)[O/U Points Scored (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662809/kalshi_sc)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662809/kalshi_sc)
 
-[![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662809/kalshi_sc)[O/U Total Rebounds (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662809/kalshi_sc)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662809/kalshi_sc)
+[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662809/polymarket_sc)[O/U Total Rebounds (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662809/polymarket_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662809/polymarket_sc)
 
-[![Image 49: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662809/underdog_sc)[O/U Total Assists (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662809/underdog_sc)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662809/underdog_sc)
+[![Image 49: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662809/polymarket_sc)[O/U Total Assists (vs. LAL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662809/polymarket_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662809/polymarket_sc)
 
 [![Image 50](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/nikola_jokic/player_13007 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -1065,7 +1065,7 @@ Jokic has a team-high 31.6% usage rate with Gordon off the floor as well, along 
 
 ![Image 51](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10187.png)Kingston Flemings
 
-[![Image 52: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/polymarket_sc)[O/U Points Scored (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/polymarket_sc)[12.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/polymarket_sc)
+[![Image 52: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/underdog_sc)[O/U Points Scored (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/underdog_sc)[12.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/underdog_sc)
 
 [![Image 53: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/kalshi_sc)[O/U Total Rebounds (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/kalshi_sc)
 
@@ -1608,7 +1608,7 @@ Your command centre for offers
 
 [![Image 23: Ven-Allen Lubin](https://www.lineups.com/wp-content/uploads/2026/12/Ven-Allen-Lubin-150x150.jpg)4 days ago Tobacco Road Classic Check out the Tobacco Road Classic game preview for UNC vs. NC State!![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/articles/unc-nc-state-picks-predictions-odds-college-basketball/)
 
-[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)7 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
+[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)8 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
 
 [![Image 27: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)17 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 28: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
@@ -1704,7 +1704,7 @@ The Suns are ranked No. 21 in offensive efficiency rating allowed to point guard
 
 ![Image 45](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10194.png)Cooper Flagg
 
-[![Image 46: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/polymarket_sc)[O/U Points Scored (vs. CHI)](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/polymarket_sc)[28.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/polymarket_sc)
+[![Image 46: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/polymarket_sc)[O/U Points Scored (vs. CHI)](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/polymarket_sc)[29.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/polymarket_sc)
 
 [![Image 47: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/polymarket_sc)[O/U Total Rebounds (vs. CHI)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/polymarket_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/polymarket_sc)
 
@@ -2247,7 +2247,7 @@ Your command centre for offers
 
 [![Image 23: Ven-Allen Lubin](https://www.lineups.com/wp-content/uploads/2026/12/Ven-Allen-Lubin-150x150.jpg)4 days ago Tobacco Road Classic Check out the Tobacco Road Classic game preview for UNC vs. NC State!![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/articles/unc-nc-state-picks-predictions-odds-college-basketball/)
 
-[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)7 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
+[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)8 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
 
 [![Image 27: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)17 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 28: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
@@ -2340,7 +2340,7 @@ The Cavaliers are ranked No. 25 in offensive efficiency rating allowed to backco
 
 [![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662806/kalshi_sc)[O/U Total Rebounds (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662806/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662806/kalshi_sc)
 
-[![Image 49: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662806/polymarket_sc)[O/U Total Assists (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662806/polymarket_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662806/polymarket_sc)
+[![Image 49: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662806/kalshi_sc)[O/U Total Assists (@ CHA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662806/kalshi_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662806/kalshi_sc)
 
 [![Image 50](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/ja_morant/player_132810 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -2879,7 +2879,7 @@ Your command centre for offers
 
 [![Image 23: Ven-Allen Lubin](https://www.lineups.com/wp-content/uploads/2026/12/Ven-Allen-Lubin-150x150.jpg)4 days ago Tobacco Road Classic Check out the Tobacco Road Classic game preview for UNC vs. NC State!![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/articles/unc-nc-state-picks-predictions-odds-college-basketball/)
 
-[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)7 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
+[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)8 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
 
 [![Image 27: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)17 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 28: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
@@ -2951,9 +2951,9 @@ Without further ado, let’s dive into a trio of player props for Monday’s act
 
 [![Image 42: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/underdog_sc)[O/U Points Scored (@ DAL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/underdog_sc)[11.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662808/underdog_sc)
 
-[![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/underdog_sc)[O/U Total Rebounds (@ DAL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/underdog_sc)[6.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/underdog_sc)
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/kalshi_sc)[O/U Total Rebounds (@ DAL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662808/kalshi_sc)
 
-[![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662808/kalshi_sc)[O/U Total Assists (@ DAL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662808/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662808/kalshi_sc)
+[![Image 44: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662808/polymarket_sc)[O/U Total Assists (@ DAL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662808/polymarket_sc)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662808/polymarket_sc)
 
 [![Image 45](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/logo-watermark.svg)](https://www.metabet.io/?utm_source=lineups&utm_medium=adtile-watermark&utm_campaign=nba/josh_giddey/player_147557 "Powered by MetaBet")[](https://www.metabet.io/odds)
 
@@ -2987,9 +2987,9 @@ The Bulls have been almost as vulnerable to point guard production as the Heat, 
 
 ![Image 50](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10187.png)Onyeka Okongwu
 
-[![Image 51: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/polymarket_sc)[O/U Points Scored (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/polymarket_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/polymarket_sc)
+[![Image 51: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/kalshi_sc)[O/U Points Scored (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/kalshi_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662807/kalshi_sc)
 
-[![Image 52: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/polymarket_sc)[O/U Total Rebounds (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/polymarket_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/polymarket_sc)
+[![Image 52: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/kalshi_sc)[O/U Total Rebounds (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662807/kalshi_sc)
 
 [![Image 53: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/underdog_sc)[O/U Total Assists (vs. ORL)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/underdog_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662807/underdog_sc)
 
