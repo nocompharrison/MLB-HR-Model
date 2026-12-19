@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-19 16:34 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-19 17:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,118 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
+G - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/stephon-castle.php)  
+[» More News](https://www.fantasypros.com/nba/news/stephon-castle.php)
+[Stephon Castle stuffs stat sheet in Friday's loss to Bulls](https://www.fantasypros.com/nba/news/627843/stephon-castle-stuffs-stat-sheet-fridays-loss-to-bulls.php)  
+
+Sat, Dec 19th 4:52pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Stephon Castle stuffed the stat sheet for the Spurs Friday night, dishing out 10 assists, recording three steals, grabbing four rebounds, blocking one shot, and chipping in 15 points (3-11 FG, 2-4 3PT, 7-8 FT) in a 111-107 loss to the Bulls.
+**_Fantasy Impact:_** Castle continues a solid stretch on both ends of the floor, grabbing two or more rebounds, dishing out five or more assists, and scoring 15 or more points in each of his last five games. The guard remains another dynamic option in a talented San Antonio starting five for head coach Mitch Johnson, averaging 17.8 points, 5.4 rebounds, and 6.9 assists per game while posting a 24.5% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Norman Powell](https://images.fantasypros.com/images/players/nba/3073/headshot/100x100.png)](https://www.fantasypros.com/nba/players/norman-powell.php)
+G - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/norman-powell.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/norman-powell.php)  
+[» More News](https://www.fantasypros.com/nba/news/norman-powell.php)
+[Norman Powell leads offense Friday against Spurs](https://www.fantasypros.com/nba/news/627842/norman-powell-leads-offense-friday-against-spurs.php)  
+
+Sat, Dec 19th 4:47pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Norman Powell led the Bulls offense Friday night, scoring 24 points (6-16 FG, 4-8 3PT, 8-10 FT) while also grabbing one rebound, dishing out one assist, and recording one steal in a 111-107 win over the Spurs.
+**_Fantasy Impact:_** Powell continues a steady stretch on the offensive end of the floor since returning to the lineup, finishing with 14 or more points in each of his last four games. The veteran offers head coach Tiago Splitter one of the more reliable offensive options in the Chicago starting five, averaging 21.0 points per game on 45.0% shooting from the field to go along with a usage rate of 26.6% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Josh Giddey](https://images.fantasypros.com/images/players/nba/5360/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-giddey.php)
+G - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/josh-giddey.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/josh-giddey.php)  
+[» More News](https://www.fantasypros.com/nba/news/josh-giddey.php)
+[Josh Giddey records triple-double in Friday's win over Spurs](https://www.fantasypros.com/nba/news/627841/josh-giddey-records-triple-double-fridays-win-over-spurs.php)  
+
+Sat, Dec 19th 4:44pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Josh Giddey recorded a triple-double for the Bulls Friday night, dishing out 10 assists, grabbing 10 rebounds, and chipping in 13 points (6-11 FG, 1-2 3PT, 0-1 FT) while also recording two steals in a 111-107 win over the Spurs.
+**_Fantasy Impact:_** Giddey continues a modest stretch on both ends of the floor, finishing with three or more rebounds, four or more assists, and nine or more points in each of his last five games. The guard remains one of the more versatile options in the Chicago starting five to this point for head coach Tiago Splitter, averaging 10.8 points, 6.6 rebounds, and 8.8 assists per game to go along with a usage rate of 19.5% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
+F - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
+[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
+[Giannis Antetokounmpo flirts with triple-double in Friday's win ](https://www.fantasypros.com/nba/news/627840/giannis-antetokounmpo-flirts-with-triple-double-fridays-win.php)  
+
+Sat, Dec 19th 4:40pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Giannis Antetokounmpo flirted with a triple-double for the Heat Friday night, grabbing 14 rebounds, dishing out six assists, and scoring 30 points (13-18 FG, 4-12 FT) while also recording one steal and blocking one shot in a 117-106 win over the Clippers.
+**_Fantasy Impact:_** Antetokounmpo continues a steady stretch on both ends of the floor, blocking one or more shots, recording one or more steals, dishing out three or more assists, grabbing four or more rebounds, and scoring 12 or more points in each of his last five games. The superstar forward has rewarded the Miami starting five as one of the more explosive options for head coach Erik Spoelstra to this point, averaging 27.3 points, 13.0 rebounds, and 5.4 assists per game while carrying a 30.5% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Bam Adebayo](https://images.fantasypros.com/images/players/nba/3332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/bam-adebayo.php)
+C - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/bam-adebayo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/bam-adebayo.php)  
+[» More News](https://www.fantasypros.com/nba/news/bam-adebayo.php)
+[Bam Adebayo posts double-double Friday against Clippers](https://www.fantasypros.com/nba/news/627839/bam-adebayo-posts-double-double-friday-against-clippers.php)  
+
+Sat, Dec 19th 4:37pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Bam Adebayo posted a double-double for the Heat Friday night, grabbing 10 rebounds and scoring 18 points (5-13 FG, 2-6 3PT, 6-8 FT) while also blocking one shot, dishing out four assists, and recording one steal in a 117-106 win over the Clippers.
+**_Fantasy Impact:_** Adebayo continues a solid stretch on both ends of the floor, finishing with five or more rebounds and 11 or more points in each of his last five contests. The center has provided head coach Erik Spoelstra with another impactful option in the Miami starting five on a nightly basis, averaging 19.6 points, 8.5 rebounds, 3.5 assists, and 1.6 steals per game while posting a usage rate of 21.3% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Karl-Anthony Towns](https://images.fantasypros.com/images/players/nba/3012/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)
+C - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/karl-anthony-towns.php)  
+[» More News](https://www.fantasypros.com/nba/news/karl-anthony-towns.php)
+[Karl-Anthony Towns posts double-double in Friday's loss to Wizards](https://www.fantasypros.com/nba/news/627838/karl-anthony-towns-posts-double-double-fridays-loss-to-wizards.php)  
+
+Sat, Dec 19th 4:33pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Karl-Anthony Towns posted a double-double for the Knicks Friday night, grabbing 15 rebounds and scoring 23 points (7-10 FG, 2-3 3PT, 7-8 FT) while also dishing out four assists in a 108-105 loss to the Wizards.
+**_Fantasy Impact:_** Towns continues a solid stretch on both ends of the floor, grabbing 10 or more rebounds and scoring 15 or more points in each of his last five games. The center remains one of the few dynamic options in an inconsistent New York starting five to this point for head coach Mike Brown, averaging 21.3 points, 13.2 rebounds, and 4.0 assists per game while posting a 24.7% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
+[Jalen Brunson leads offense in Friday's loss to Wizards](https://www.fantasypros.com/nba/news/627837/jalen-brunson-leads-offense-fridays-loss-to-wizards.php)  
+
+Sat, Dec 19th 4:29pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jalen Brunson led the Knicks offense Friday night, scoring 28 points (10-22 FG, 2-7 3PT, 6-10 FT) while also dishing out four assists and grabbing one rebound in a 108-105 loss to the Wizards.
+**_Fantasy Impact:_** Brunson continues a steady stretch on the offensive end of the floor, dishing out three or more assists and scoring 17 or more points in each of his last five games. The guard has offered head coach Mike Brown one of the few stable options in an underperforming New York starting five, averaging 25.4 points and 6.0 assists per game while posting a 31.2% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Immanuel Quickley](https://images.fantasypros.com/images/players/nba/5141/headshot/100x100.png)](https://www.fantasypros.com/nba/players/immanuel-quickley.php)
+G - TOR
+[» Rankings](https://www.fantasypros.com/nba/players/immanuel-quickley.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/immanuel-quickley.php)  
+[» More News](https://www.fantasypros.com/nba/news/immanuel-quickley.php)
+[Immanuel Quickley leads offense in Friday's win over Warriors](https://www.fantasypros.com/nba/news/627836/immanuel-quickley-leads-offense-fridays-win-over-warriors.php)  
+
+Sat, Dec 19th 4:26pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Immanuel Quickley led the Raptors offense Friday night, scoring 30 points (9-19 FG, 4-12 3PT, 8-8 FT) while also grabbing one rebound and dishing out six assists in a 115-112 win over the Warriors.
+**_Fantasy Impact:_** Quickley continues a modest stretch on both ends of the floor, grabbing one or more rebounds, dishing out two or more assists, and scoring nine or more points in each of his last five games. The 27-year-old has offered fantasy managers one of the more impactful options in the Toronto starting five to this point, averaging 17.1 points, 3.9 rebounds, and 7.2 assists per game to go along with a usage rate of 22.0% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![RJ Barrett](https://images.fantasypros.com/images/players/nba/4470/headshot/100x100.png)](https://www.fantasypros.com/nba/players/rj-barrett.php)
 F - TOR
 [» Rankings](https://www.fantasypros.com/nba/players/rj-barrett.php)  
@@ -172,118 +284,6 @@ Sat, Dec 19th 12:33pm EST
 By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
 Julius Randle scored 24 points (9-19 FG, 3-7 3PT, 3-4 FT) to go with nine rebounds in Friday's 101-97 loss to the Orlando Magic.
 **_Fantasy Impact:_** Randle was Brooklyn's leading scorer on Friday night, finishing with 24 points in their narrow loss to the Magic. He will continue to be a good fantasy option moving forward, even if his upside is limited on this poor Nets roster.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Anthony Black](https://images.fantasypros.com/images/players/nba/5973/headshot/100x100.png)](https://www.fantasypros.com/nba/players/anthony-black.php)
-G - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/anthony-black.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/anthony-black.php)  
-[» More News](https://www.fantasypros.com/nba/news/anthony-black.php)
-[Anthony Black inefficient in win Friday](https://www.fantasypros.com/nba/news/627819/anthony-black-inefficient-win-friday.php)  
-
-Sat, Dec 19th 12:31pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Anthony Black scored nine points (4-14 FG, 1-4 3PT) to go with five rebounds, five assists, and four steals in Friday night's 101-97 win over the Brooklyn Nets.
-**_Fantasy Impact:_** Black struggled as a scorer on Friday night, missing over two-thirds of his field-goal attempts over the course of the game. He was able to make up for that a bit by contributing well in several other areas of the game, however, including defensively with a team-high four steals. He will continue to be a pretty good fantasy asset moving forward.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Nikola Vucevic](https://images.fantasypros.com/images/players/nba/2373/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nikola-vucevic.php)
-C - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/nikola-vucevic.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/nikola-vucevic.php)  
-[» More News](https://www.fantasypros.com/nba/news/nikola-vucevic.php)
-[Nikola Vucevic grabs 11 rebounds in win Friday](https://www.fantasypros.com/nba/news/627818/nikola-vucevic-grabs-11-rebounds-win-friday.php)  
-
-Sat, Dec 19th 12:28pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Nikola Vucevic scored six points (3-12 FG, 0-2 3PT) and grabbed 11 rebounds in Friday's 101-97 win over the Brooklyn Nets.
-**_Fantasy Impact:_** The big man got the start on Friday night in the absence of Wendell Carter Jr. (ankle). He was able to grab 11 rebounds in his increased minutes, but he finished with just six points on poor efficiency, which left him with an underwhelming fantasy total. Fantasy managers shouldn't have high expectations for him at this point in his career.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Goga Bitadze](https://images.fantasypros.com/images/players/nba/4473/headshot/100x100.png)](https://www.fantasypros.com/nba/players/goga-bitadze.php)
-C - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/goga-bitadze.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/goga-bitadze.php)  
-[» More News](https://www.fantasypros.com/nba/news/goga-bitadze.php)
-[Goga Bitadze logs double-double in win Friday](https://www.fantasypros.com/nba/news/627817/goga-bitadze-logs-double-double-win-friday.php)  
-
-Sat, Dec 19th 12:26pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Goga Bitadze scored 11 points (4-5 FG, 3-4 FT) to go with 12 rebounds and two blocks in Friday's 101-97 win over the Brooklyn Nets.
-**_Fantasy Impact:_** The Magic were able to pick up a win over Brooklyn on Friday. Bitadze did his job in that game, finishing with an 11-point double-double through 34 minutes of action. He will continue to be a worthwhile fantasy option moving forward.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Suggs](https://images.fantasypros.com/images/players/nba/5317/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-suggs.php)
-G - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-suggs.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-suggs.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-suggs.php)
-[Jalen Suggs sets career high in win Friday](https://www.fantasypros.com/nba/news/627816/jalen-suggs-sets-career-high-win-friday.php)  
-
-Sat, Dec 19th 12:22pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Jalen Suggs dropped a career-high 45 points (17-28 FG, 3-9 3PT, 8-11 FT) to go with seven rebounds, seven assists, and two steals in Friday night's 101-97 win over the Brooklyn Nets.
-**_Fantasy Impact:_** Suggs has one of the best games of his career on Friday night. He set a new career high in points with 45 over the course of 36 minutes of action, and he was also able to contribute very effectively in several other facets of the game. He has been playing very well lately and will continue to be a good fantasy option for as long as Franz Wagner (ankle) remains out of the lineup for Orlando.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Saddiq Bey](https://images.fantasypros.com/images/players/nba/5095/headshot/100x100.png)](https://www.fantasypros.com/nba/players/saddiq-bey.php)
-F - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/saddiq-bey.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/saddiq-bey.php)  
-[» More News](https://www.fantasypros.com/nba/news/saddiq-bey.php)
-[Saddiq Bey leads bench in scoring Friday](https://www.fantasypros.com/nba/news/627815/saddiq-bey-leads-bench-scoring-friday.php)  
-
-Sat, Dec 19th 12:18pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Saddiq Bey scored 16 points (6-12 FG, 2-5 3PT, 2-3 FT) and logged three steals in Friday's 123-112 loss to the Sacramento Kings.
-**_Fantasy Impact:_** Bey came off of the bench on Friday night, but he was still able to play well for the Pelicans, leading the second unit in points and steals through 23 minutes of action. He won't produce this well on a game-to-game basis moving forward, however.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jeremiah Fears](https://images.fantasypros.com/images/players/nba/6313/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jeremiah-fears.php)
-G - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/jeremiah-fears.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jeremiah-fears.php)  
-[» More News](https://www.fantasypros.com/nba/news/jeremiah-fears.php)
-[Jeremiah Fears struggles in loss Friday](https://www.fantasypros.com/nba/news/627814/jeremiah-fears-struggles-loss-friday.php)  
-
-Sat, Dec 19th 12:17pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Jeremiah Fears scored eight points (1-10 FG, 0-2 3PT, 6-6 FT) to go with seven rebounds and five assists in Friday's 123-112 loss to the Sacramento Kings.
-**_Fantasy Impact:_** Fears wasn't able to do much offensively on Friday night. He made just one of his ten field-goal attempts over the course of the night, but he was still able to leave his mark on the game by leading the team in rebounds and assists. He should be viewed as a solid, but not great, fantasy option for the foreseeable future.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Green](https://images.fantasypros.com/images/players/nba/5252/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-green.php)
-G - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-green.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-green.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-green.php)
-[Jalen Green puts up 23 points in loss Friday](https://www.fantasypros.com/nba/news/627813/jalen-green-puts-up-23-points-loss-friday.php)  
-
-Sat, Dec 19th 12:15pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Jalen Green scored 23 points (8-16 FG, 2-7 3PT, 5-5 FT) to go with five rebounds, four assists, and two steals in Friday night's 123-112 loss to the Sacramento Kings.
-**_Fantasy Impact:_** The Pelicans suffered a tough loss a the hands of the Kings on Friday night. Green was able to contribute decently well in that game, finishing with 23 points while contributing decently enough in other areas of the game. Fantasy managers shouldn't expect him to be much more than a solid starter moving forward, however.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Zion Williamson](https://images.fantasypros.com/images/players/nba/4468/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zion-williamson.php)
-F - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/zion-williamson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/zion-williamson.php)  
-[» More News](https://www.fantasypros.com/nba/news/zion-williamson.php)
-[Zion Williamson inefficient in loss Friday](https://www.fantasypros.com/nba/news/627812/zion-williamson-inefficient-loss-friday.php)  
-
-Sat, Dec 19th 12:13pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Zion Williamson scored 20 points (4-15 FG, 0-1 3PT, 12-12 FT) and grabbed six rebounds in Friday night's 123-112 loss to the Sacramento Kings.
-**_Fantasy Impact:_** Williamson was able to finish Friday's game with 20 points, but it was a rocky road getting there. He missed more than two-thirds of his attempted shots from the field, and he wasn't able to do much in other areas of the game to make up for that. He should bounce back and return to being a quality fantasy contributor in the near future.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

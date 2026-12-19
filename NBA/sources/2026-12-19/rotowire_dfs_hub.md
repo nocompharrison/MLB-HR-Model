@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-19 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-19 17:04 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,24 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, December 19 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (8) All NBA news Atlanta Hawks (ORL @ ATL) Charlotte Hornets (POR @ CHA) Chicago Bulls (CHI @ DAL) Dallas Mavericks (CHI @ DAL) Denver Nuggets (LAL @ DEN) Los Angeles Lakers (LAL @ DEN) Orlando Magic (ORL @ ATL) Portland Trail Blazers (POR @ CHA)
+Atlanta HawksORL @ ATL - 7:00 PM ET
+**[Aaron Wiggins](https://www.rotowire.com/basketball/player/aaron-wiggins-5412)** _F_ OUT _Top_ 4:43 PM ET
+#### Will be re-evaluated in 10-14 days
+Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports.
+Analysis
+While Wiggins will be re-evaluated in 10-14 days, his absence could extend beyond that window, depending on how his Achilles responds to treatment. While he's out, there will be more minutes available for guys like Luguentz Dort and Corey Kispert.
+Charlotte HornetsPOR @ CHA - 6:00 PM ET
+**[Brandon Miller](https://www.rotowire.com/basketball/player/brandon-miller-5896)** _F_ _Top_ 4:39 PM ET
+#### Available to play
+Miller (head) is available for Saturday's game against the Trail Blazers.
+Analysis
+Miller took an elbow to the face from Giannis Antetokounmpo on Friday, which prematurely ended his evening, but he won't be required to miss any additional game-time action. Miller is averaging 19.2 points, 4.8 rebounds, 3.0 assists, 2.6 triples and 1.6 stocks per game this season.
+Portland Trail BlazersPOR @ CHA - 6:00 PM ET
+**[Jrue Holiday](https://www.rotowire.com/basketball/player/jrue-holiday-3029)** _G_ _Top_ 4:32 PM ET
+#### Good to go Saturday
+Holiday (shoulder) will be available for Saturday's game against Charlotte.
+Analysis
+After missing five straight games due to a shoulder injury, Holiday will officially return to action Saturday. The veteran guard has averaged 15.1 points, 5.2 assists, 4.3 rebounds and 1.5 steals in 30.3 minutes across his last 10 appearances, and the absence of Damian Lillard (calf) may open up more scoring opportunities for Holiday.
 Portland Trail BlazersPOR @ CHA - 6:00 PM ET
 **[Yang Hansen](https://www.rotowire.com/basketball/player/yang-hansen-6617)** _C_ 4:25 PM ET
 #### Available to play
@@ -33,25 +51,7 @@ Los Angeles LakersLAL @ DEN - 9:00 PM ET
 Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.
 Analysis
 With this game being the second in a back-to-back set, the Lakers won't host a shootaround, so Thiero will essentially be a game-time call. If he's ruled out, Ziare Williams could see a marginal bump in minutes.
-Los Angeles LakersLAL @ DEN - 9:00 PM ET
-**[Matisse Thybulle](https://www.rotowire.com/basketball/player/matisse-thybulle-4802)** _F_ Q3:14 PM ET
-#### Marked questionable
-Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports.
-Analysis
-Thybulle made an early exit from Friday's game after suffering a knee contusion, and it remains to be seen whether he'll suit up for Saturday's contest.
-Los Angeles LakersLAL @ DEN - 9:00 PM ET
-**[Bronny James](https://www.rotowire.com/basketball/player/bronny-james-6251)** _G_ OUT3:13 PM ET
-#### Won't play Saturday
-James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.
-Analysis
-This will be James' fourth straight game on the inactive list due to an illness. His next chance to play will come Monday against the Pacers.
-Los Angeles LakersLAL @ DEN - 9:00 PM ET
-**[Luka Doncic](https://www.rotowire.com/basketball/player/luka-doncic-4396)** _G_ OUT _Top_ 3:10 PM ET
-#### Out against Nuggets
-Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.
-Analysis
-Doncic has given the Lakers 42 points in each of his last two appearances, but a bruised calf will keep him from playing in the second half of this back-to-back set. Collin Sexton and Quentin Grimes should see additional minutes as a result; meanwhile, Austin Reaves figures to take over as the main playmaker.
-Show 5 more (26 remaining)
+Show 5 more (29 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -78,7 +78,7 @@ _Implied_**104.5** _Spread_**+4.5**
 | C  | Moussa Diabate  | $5,700  | 25.1  |  
 | PF  | Naz Reid  | $6,900  | 31.5  |  
 | PG  | Coby White  | $6,600  | 31.4  |  
-| SF  | Brandon MillerP  | $6,800  | 30.0  |  
+| SF  | Brandon Miller  | $6,800  | 30.0  |  
 | SG  | Grayson Allen  | $4,900  | 24.1  |  
 **ORL @ ATL**
 O/U 216.57:00 PM ET
