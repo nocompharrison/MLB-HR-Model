@@ -1,159 +1,170 @@
-TITLE	FanDuel lineup plan - 12/19/2026  (built 4:11 PM)			
-READY	11 of 12 entries ready.   |   PLAYING Sims Optimal: no ">>> PLAY" line in AI_Lineups.csv - slate-size fallback (4 games); the 4-6 game AI: Tournament switch was NOT checked - run AI_Lineups first			
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 46) ($5, 5/20 entered, LEAGUE)			entry 3788157441
-SKIP	SKIP: Sims Optimal: Cam Spencer: not in this contest			
+TITLE	FanDuel lineup plan - 12/19/2026  (built 5:09 PM)			
+READY	12 of 12 entries ready.   |   PLAYING Sims p80: 4 games (4-6) -> base rule Sims p80; 4-6 switch not triggered (AI: Tournament source edge +9.7 < +25; sim-vs-sources gap +22.4 (sim 329.2 vs sources 306.8) < +40) -> stays Sims p80; star rule: Sims p80 adds Cooper Flagg $11200 ($9000+ and not in Sims Optimal) -> play Sims p80; sim file used: modified 12/19 17:06			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 46) ($5, 7/20 entered, LEAGUE)			entry 3788157441
+HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
+WHY	Bro Code -> Sims p80 (slate rule) | PLAYING Sims p80: 4 games (4-6) -> base rule Sims p80; 4-6 switch not triggered (AI: Tournament source edge +9.7 < +25; sim-vs-sources gap +22.4 (sim 329.2 vs sources 306.8) < +40) -> stays Sims p80; star rule: Sims p80 adds Cooper Flagg $11200 ($9000+ and not in Sims Optimal) -> play Sims p80; sim file used: modified 12/19 17:06			
+ROW	Josh Giddey	PG	6700	36.11
+ROW	Anthony Black	SG	6200	31.25
+ROW	Zaccharie Risacher	SF	4100	22.85
+ROW	Cooper Flagg	PF	11200	56.00
+ROW	Donovan Clingan	C	7200	36.01
+ROW	Collin Sexton	G/F	3900	21.98
+ROW	Nic Claxton	F/C	4000	23.81
+ROW	Walker Kessler	UTIL	7900	37.84
+ROW	Jamal Murray	UTIL	8600	44.62
+TOTAL	Total		59800	310.46
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3788158035
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #8: AI: League (support 13%)			
-ROW	Kingston Flemings	PG	5200	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nic Claxton	C	4000	
-ROW	Josh Giddey	G/F	6700	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Nikola Jokic	UTIL	11600	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		59900	
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Leagues pool #1: Best 4 Avg (support 54%)			
+ROW	Jamal Murray	PG	8600	44.62
+ROW	Grayson Allen	SG	4600	26.49
+ROW	Cooper Flagg	SF	11200	56.00
+ROW	Goga Bitadze	PF	5200	29.77
+ROW	Nikola Jokic	C	11600	60.05
+ROW	Josh Giddey	G/F	6700	36.11
+ROW	Naji Marshall	F/C	4200	25.70
+ROW	Nic Claxton	UTIL	4000	23.81
+ROW	Collin Sexton	UTIL	3900	21.98
+TOTAL	Total		60000	324.51
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3788158037
-HEAD	Optimal Lineup - MKT-only shadow	Pos	Salary	Projection
-WHY	Leagues pool #9: MKT-only shadow (support 6%)			
-ROW	Kingston Flemings	PG	5200	
-ROW	Nickeil Alexander-Walker	SG	7000	
-ROW	Luguentz Dort	SF	4000	
-ROW	Cooper Flagg	PF	11200	
-ROW	Daniel Gafford	C	6100	
-ROW	Josh Giddey	G/F	6700	
-ROW	Naji Marshall	F/C	4200	
-ROW	Nikola Jokic	UTIL	11600	
-ROW	Nic Claxton	UTIL	4000	
-TOTAL	Total		60000	
+HEAD	Optimal Lineup - Weighted	Pos	Salary	Projection
+WHY	Leagues pool #2: Weighted (support 51%)			
+ROW	Jamal Murray	PG	8600	44.62
+ROW	Grayson Allen	SG	4600	26.49
+ROW	Naji Marshall	SF	4200	25.70
+ROW	Cooper Flagg	PF	11200	56.00
+ROW	Nikola Jokic	C	11600	60.05
+ROW	Josh Giddey	G/F	6700	36.11
+ROW	Nic Claxton	F/C	4000	23.81
+ROW	Kingston Flemings	UTIL	5200	29.96
+ROW	Collin Sexton	UTIL	3900	21.98
+TOTAL	Total		60000	324.71
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3788158038
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #8: AI: League (support 13%) - REUSED, more entries than usable pool lineups			
-ROW	Kingston Flemings	PG	5200	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nic Claxton	C	4000	
-ROW	Josh Giddey	G/F	6700	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Nikola Jokic	UTIL	11600	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		59900	
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #3: SportsLine (support 35%)			
+ROW	Ja Morant	PG	7100	33.79
+ROW	Dyson Daniels	SG	8000	41.03
+ROW	Cooper Flagg	SF	11200	56.00
+ROW	Goga Bitadze	PF	5200	29.77
+ROW	Onyeka Okongwu	C	6900	34.68
+ROW	Nickeil Alexander-Walker	G/F	7000	37.31
+ROW	Nic Claxton	F/C	4000	23.81
+ROW	Desmond Bane	UTIL	6400	33.87
+ROW	Kevin Porter	UTIL	4100	23.27
+TOTAL	Total		59900	313.53
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 31/100 entered, LEAGUE)			entry 3788158220
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #8: AI: League (support 13%) - REUSED, more entries than usable pool lineups			
-ROW	Kingston Flemings	PG	5200	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nic Claxton	C	4000	
-ROW	Josh Giddey	G/F	6700	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Nikola Jokic	UTIL	11600	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		59900	
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 38/100 entered, LEAGUE)			entry 3788158220
+HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
+WHY	Leagues pool #4: AVG (support 50%)			
+ROW	Jamal Murray	PG	8600	44.62
+ROW	Dyson Daniels	SG	8000	41.03
+ROW	Naji Marshall	SF	4200	25.70
+ROW	Goga Bitadze	PF	5200	29.77
+ROW	Nikola Jokic	C	11600	60.05
+ROW	Nickeil Alexander-Walker	G/F	7000	37.31
+ROW	Nic Claxton	F/C	4000	23.81
+ROW	Josh Giddey	UTIL	6700	36.11
+ROW	Grayson Allen	UTIL	4600	26.49
+TOTAL	Total		59900	324.89
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 31/100 entered, LEAGUE)			entry 3788158222
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #8: AI: League (support 13%) - REUSED, more entries than usable pool lineups			
-ROW	Kingston Flemings	PG	5200	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nic Claxton	C	4000	
-ROW	Josh Giddey	G/F	6700	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Nikola Jokic	UTIL	11600	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		59900	
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 38/100 entered, LEAGUE)			entry 3788158222
+HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
+WHY	Sims p80 (Bro Code lineup) - replaced duplicate AI: League, which plays in the fuller $30K Sat NBA Floater ($5K to 1st) (entry 3788158944)			
+ROW	Josh Giddey	PG	6700	36.11
+ROW	Anthony Black	SG	6200	31.25
+ROW	Zaccharie Risacher	SF	4100	22.85
+ROW	Cooper Flagg	PF	11200	56.00
+ROW	Donovan Clingan	C	7200	36.01
+ROW	Collin Sexton	G/F	3900	21.98
+ROW	Nic Claxton	F/C	4000	23.81
+ROW	Walker Kessler	UTIL	7900	37.84
+ROW	Jamal Murray	UTIL	8600	44.62
+TOTAL	Total		59800	310.46
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 31/100 entered, LEAGUE)			entry 3788158225
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #8: AI: League (support 13%) - REUSED, more entries than usable pool lineups			
-ROW	Kingston Flemings	PG	5200	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nic Claxton	C	4000	
-ROW	Josh Giddey	G/F	6700	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Nikola Jokic	UTIL	11600	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		59900	
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 38/100 entered, LEAGUE)			entry 3788158225
+HEAD	Optimal Lineup - Market = MKT-only shadow	Pos	Salary	Projection
+WHY	Leagues pool #6: Market = MKT-only shadow (support 42%)			
+ROW	Josh Giddey	PG	6700	36.11
+ROW	Quentin Grimes	SG	5400	28.45
+ROW	Cooper Flagg	SF	11200	56.00
+ROW	Goga Bitadze	PF	5200	29.77
+ROW	Nikola Jokic	C	11600	60.05
+ROW	Kingston Flemings	G/F	5200	29.96
+ROW	Daniel Gafford	F/C	6100	31.41
+ROW	Grayson Allen	UTIL	4600	26.49
+ROW	Nic Claxton	UTIL	4000	23.81
+TOTAL	Total		60000	322.04
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 25/100 entered, LEAGUE)			entry 3788157930
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #8: AI: League (support 13%) - REUSED, more entries than usable pool lineups			
-ROW	Kingston Flemings	PG	5200	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nic Claxton	C	4000	
-ROW	Josh Giddey	G/F	6700	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Nikola Jokic	UTIL	11600	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		59900	
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 27/100 entered, LEAGUE)			entry 3788157930
+HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #7: FantasyLabs (support 40%)			
+ROW	Jamal Murray	PG	8600	44.62
+ROW	Austin Reaves	SG	9000	45.95
+ROW	Naji Marshall	SF	4200	25.70
+ROW	Tristan da Silva	PF	4500	24.21
+ROW	Nikola Jokic	C	11600	60.05
+ROW	Josh Giddey	G/F	6700	36.11
+ROW	Nic Claxton	F/C	4000	23.81
+ROW	Jalen Suggs	UTIL	6200	33.21
+ROW	Kingston Flemings	UTIL	5200	29.96
+TOTAL	Total		60000	323.62
 END				
-ENTRY	$30K Sat NBA Floater ($5K to 1st) ($3, 11622/11904 entered, guaranteed, TOURNAMENT)			entry 3788158944
+ENTRY	$30K Sat NBA Floater ($5K to 1st) ($3, 11904/11904 entered - full, guaranteed, TOURNAMENT)			entry 3788158944
+HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
+WHY	Tournaments pool #1: AI: League (support 43%)			
+ROW	Kingston Flemings	PG	5200	29.96
+ROW	Quentin Grimes	SG	5400	28.45
+ROW	Naji Marshall	SF	4200	25.70
+ROW	Goga Bitadze	PF	5200	29.77
+ROW	Nic Claxton	C	4000	23.81
+ROW	Josh Giddey	G/F	6700	36.11
+ROW	Nikola Jokic	F/C	11600	60.05
+ROW	Austin Reaves	UTIL	9000	45.95
+ROW	Jamal Murray	UTIL	8600	44.62
+TOTAL	Total		59900	324.41
+END				
+ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 782/952 entered, guaranteed, TOURNAMENT)			entry 3788158412
+HEAD	Optimal Lineup - Sims	Pos	Salary	Projection
+WHY	Tournaments pool #2: Sims (support 40%)			
+ROW	Jamal Murray	PG	8600	44.62
+ROW	Anthony Black	SG	6200	31.25
+ROW	Dyson Daniels	SF	8000	41.03
+ROW	Deni Avdija	PF	9400	44.71
+ROW	Walker Kessler	C	7900	37.84
+ROW	Grayson Allen	G/F	4600	26.49
+ROW	Donovan Clingan	F/C	7200	36.01
+ROW	Nic Claxton	UTIL	4000	23.81
+ROW	Collin Sexton	UTIL	3900	21.98
+TOTAL	Total		59800	307.74
+END				
+ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 782/952 entered, guaranteed, TOURNAMENT)			entry 3788158415
+HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
+WHY	Tournaments pool #3: My Projection (support 35%)			
+ROW	Jamal Murray	PG	8600	44.62
+ROW	Austin Reaves	SG	9000	45.95
+ROW	Cooper Flagg	SF	11200	56.00
+ROW	Toumani Camara	PF	4900	25.04
+ROW	Nic Claxton	C	4000	23.81
+ROW	Nickeil Alexander-Walker	G/F	7000	37.31
+ROW	Christian Braun	F/C	4800	25.86
+ROW	Desmond Bane	UTIL	6400	33.87
+ROW	Zaccharie Risacher	UTIL	4100	22.85
+TOTAL	Total		60000	315.31
+END				
+ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 782/952 entered, guaranteed, TOURNAMENT)			entry 3788158420
 HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #3: AI: Tournament (support 17%)			
-ROW	Kevin Porter	PG	4100	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nikola Jokic	C	11600	
-ROW	Kingston Flemings	G/F	5200	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Josh Giddey	UTIL	6700	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		60000	
-END				
-ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 691/952 entered, guaranteed, TOURNAMENT)			entry 3788158412
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Tournaments pool #4: AI: League (support 13%)			
-ROW	Kingston Flemings	PG	5200	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nic Claxton	C	4000	
-ROW	Josh Giddey	G/F	6700	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Nikola Jokic	UTIL	11600	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		59900	
-END				
-ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 691/952 entered, guaranteed, TOURNAMENT)			entry 3788158415
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #3: AI: Tournament (support 17%) - REUSED, more entries than usable pool lineups			
-ROW	Kevin Porter	PG	4100	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nikola Jokic	C	11600	
-ROW	Kingston Flemings	G/F	5200	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Josh Giddey	UTIL	6700	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		60000	
-END				
-ENTRY	$800 Sat NBA Swat (3 Entries Max) ($1, 691/952 entered, guaranteed, TOURNAMENT)			entry 3788158420
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #3: AI: Tournament (support 17%) - REUSED, more entries than usable pool lineups			
-ROW	Kevin Porter	PG	4100	
-ROW	Austin Reaves	SG	9000	
-ROW	Naji Marshall	SF	4200	
-ROW	Goga Bitadze	PF	5200	
-ROW	Nikola Jokic	C	11600	
-ROW	Kingston Flemings	G/F	5200	
-ROW	Quentin Grimes	F/C	5400	
-ROW	Josh Giddey	UTIL	6700	
-ROW	Jamal Murray	UTIL	8600	
-TOTAL	Total		60000	
+WHY	Tournaments pool #4: AI: Tournament (support 27%)			
+ROW	Kingston Flemings	PG	5200	29.96
+ROW	Luguentz Dort	SG	4000	23.67
+ROW	Cooper Flagg	SF	11200	56.00
+ROW	Goga Bitadze	PF	5200	29.77
+ROW	Santi Aldama	C	4300	25.17
+ROW	Kevin Porter	G/F	4100	23.27
+ROW	Quentin Grimes	F/C	5400	28.45
+ROW	Austin Reaves	UTIL	9000	45.95
+ROW	Nikola Jokic	UTIL	11600	60.05
+TOTAL	Total		60000	322.29
 END				
