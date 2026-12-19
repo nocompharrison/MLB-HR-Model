@@ -1,20 +1,22 @@
-# NBABets transcripts | 2026-12-18 | updated 2026-12-18 18:54 ET
+# NBABets transcripts | 2026-12-19 | updated 2026-12-19 11:11 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-12-18:
+# 0 files in NBABets/transcripts/2026-12-19:
 
+# also filed this run under the slate their titles name: NBABets/transcripts/2026-12-18
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NOCAPS  ChrisBets rlhJLPvUtdc Dec 18th NBA Betting Angles | ChrisBeCappinn Show  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBABets/transcripts/2026-12-18/rlhJLPvUtdc_ChrisBets_Dec_18th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (9,091 words)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork 6BWFZQH0H9o Top NBA Picks, Player Props & Best Bets for Saturday 12/19!   (not aired yet - scheduled for 12/18/26 11:00PM)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
