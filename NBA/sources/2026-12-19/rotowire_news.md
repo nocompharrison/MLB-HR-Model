@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-19 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-19 16:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,36 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Scottie Barnes](https://www.rotowire.com/basketball/player/scottie-barnes-5390)[Ruled out for Sunday](https://www.rotowire.com/basketball/headlines/scottie-barnes-injury-ruled-out-for-sunday-544512)
+**F** Toronto Raptors
+Knee
+December 19, 2026
+Barnes (knee) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf) for Sunday's tilt with the Rockets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
+[Yang Hansen](https://www.rotowire.com/basketball/player/yang-hansen-6617)[Available to play](https://www.rotowire.com/basketball/headlines/yang-hansen-news-available-to-play-544511)
+**C** Portland Trail Blazers
+December 19, 2026
+Hansen (ankle) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf) for Saturday's game in Charlotte.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/neemias-queta-injury-iffy-for-sunday-544510)
+**C** Boston Celtics
+Knee
+December 19, 2026
+Queta (knee) is [questionable ](https://x.com/celtics/status/2134395091011997915?a=_Gr98_F2S1BVNh5Fwm0&s=20)for Sunday's game against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Egor Demin](https://www.rotowire.com/basketball/player/egor-demin-6559)[Not listed on injury report](https://www.rotowire.com/basketball/headlines/egor-demin-news-not-listed-on-injury-report-544509)
+**G** Brooklyn Nets
+December 19, 2026
+Demin (illness) has been removed from the injury report ahead of Sunday's meeting with the Wizards, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2134392873764474915) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
 [Adou Thiero](https://www.rotowire.com/basketball/player/adou-thiero-6578)[Questionable for Saturday](https://www.rotowire.com/basketball/headlines/adou-thiero-injury-questionable-for-saturday-544508)
 **F** Los Angeles Lakers
@@ -172,34 +202,6 @@ Anderson ended with 16 points (6-13 FG, 4-8 3Pt), three rebounds and four assist
 **F** New Orleans Pelicans
 December 19, 2026
 Bey closed with 16 points (6-12 FG, 2-5 3Pt, 2-3 FT), three rebounds, two assists, one block and three steals over 23 minutes during Friday's 123-112 loss to the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[Zion Williamson](https://www.rotowire.com/basketball/player/zion-williamson-4777)[Perfect from charity stripe in loss](https://www.rotowire.com/basketball/headlines/zion-williamson-news-perfect-from-charity-stripe-in-loss-544485)
-**F** New Orleans Pelicans
-December 19, 2026
-Williamson closed with 20 points (4-15 FG, 0-1 3Pt, 12-12 FT), six rebounds and three assists across 36 minutes during Friday's 123-112 loss to the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[Michael Porter](https://www.rotowire.com/basketball/player/michael-porter-4375)[Connects on four triples in loss](https://www.rotowire.com/basketball/headlines/michael-porter-news-connects-on-four-triples-in-loss-544484)
-**F** New Orleans Pelicans
-December 19, 2026
-Porter logged 24 points (8-19 FG, 4-14 3Pt, 4-4 FT), six rebounds, three assists and one block in 31 minutes during Friday's 123-112 loss to the Kings.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[De'Andre Hunter](https://www.rotowire.com/basketball/player/deandre-hunter-4776)[Scores in double figures again](https://www.rotowire.com/basketball/headlines/deandre-hunter-news-scores-in-double-figures-again-544483)
-**F** Sacramento Kings
-December 19, 2026
-Hunter contributed 12 points (4-8 FG, 2-6 3Pt, 2-6 FT), six rebounds, three assists and one block over 36 minutes during Friday's 123-112 win over the Pelicans.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[Precious Achiuwa](https://www.rotowire.com/basketball/player/precious-achiuwa-5249)[Shines in return to starting lineup](https://www.rotowire.com/basketball/headlines/precious-achiuwa-news-shines-in-return-to-starting-lineup-544482)
-**F** Sacramento Kings
-December 19, 2026
-Achiuwa racked up 21 points (7-8 FG, 1-1 3Pt, 6-9 FT), 11 rebounds, two assists, two blocks and two steals across 37 minutes during Friday's 123-112 victory over the Pelicans.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

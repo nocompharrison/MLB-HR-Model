@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-19 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-19 16:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![RJ Barrett](https://images.fantasypros.com/images/players/nba/4470/headshot/100x100.png)](https://www.fantasypros.com/nba/players/rj-barrett.php)
+F - TOR
+[» Rankings](https://www.fantasypros.com/nba/players/rj-barrett.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/rj-barrett.php)  
+[» More News](https://www.fantasypros.com/nba/news/rj-barrett.php)
+[RJ Barrett fills stat sheet Friday against Warriors](https://www.fantasypros.com/nba/news/627835/rj-barrett-fills-stat-sheet-friday-against-warriors.php)  
+
+Sat, Dec 19th 4:22pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+RJ Barrett filled the stat sheet for the Raptors Friday night, dishing out six assists, recording one steal, grabbing eight rebounds, and scoring 19 points (7-19 FG, 0-6 3PT, 5-6 FT) in a 115-112 win over the Warriors.
+**_Fantasy Impact:_** Barrett continues a steady stretch on both ends of the floor, finishing with two or more assists, two or more rebounds, and 16 or more points in each of his last five contests. The 26-year-old remains one of the more stable options in a shorthanded Toronto starting five to this point, averaging 20.1 points, 4.2 assists, and 5.9 rebounds per game while posting a 25.7% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Stephen Curry](https://images.fantasypros.com/images/players/nba/2135/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephen-curry.php)
+G - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/stephen-curry.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/stephen-curry.php)  
+[» More News](https://www.fantasypros.com/nba/news/stephen-curry.php)
+[Stephen Curry flirts with triple-double in Friday's loss to Raptors](https://www.fantasypros.com/nba/news/627834/stephen-curry-flirts-with-triple-double-fridays-loss-to-raptors.php)  
+
+Sat, Dec 19th 4:17pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Stephen Curry flirted with a triple-double for the Warriors Friday night, dishing out seven assists, grabbing seven rebounds, and scoring 19 points (5-12 FG, 2-7 3PT, 7-7 FT) in a 115-112 loss to the Raptors.
+**_Fantasy Impact:_** Curry continues a productive stretch on the offensive end of the floor, dishing out two or more assists and scoring 19 or more points in each of his last five games. The veteran guard remains one of the more impactful options in an inconsistent Golden State lineup for head coach Steve Kerr, averaging 28.7 points, 3.7 rebounds, and 4.0 assists per game while carrying a usage rate of 31.4% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
 G - LAL
 [» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
@@ -256,34 +284,6 @@ Sat, Dec 19th 12:13pm EST
 By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
 Zion Williamson scored 20 points (4-15 FG, 0-1 3PT, 12-12 FT) and grabbed six rebounds in Friday night's 123-112 loss to the Sacramento Kings.
 **_Fantasy Impact:_** Williamson was able to finish Friday's game with 20 points, but it was a rocky road getting there. He missed more than two-thirds of his attempted shots from the field, and he wasn't able to do much in other areas of the game to make up for that. He should bounce back and return to being a quality fantasy contributor in the near future.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Michael Porter Jr.](https://images.fantasypros.com/images/players/nba/3471/headshot/100x100.png)](https://www.fantasypros.com/nba/players/michael-porter.php)
-F - NOR
-[» Rankings](https://www.fantasypros.com/nba/players/michael-porter.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/michael-porter.php)  
-[» More News](https://www.fantasypros.com/nba/news/michael-porter.php)
-[Michael Porter Jr. leads team in scoring Friday](https://www.fantasypros.com/nba/news/627811/michael-porter-jr-leads-team-scoring-friday.php)  
-
-Sat, Dec 19th 12:11pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Michael Porter Jr. put up 24 points (8-19 FG, 4-14 3PT, 4-4 FT) and grabbed six rebounds in Friday night's 123-112 loss to the Sacramento Kings.
-**_Fantasy Impact:_** Porter was New Orleans' leading scorer on Friday night, finishing with 24 points in their loss to the Kings. He should continue to be a quality fantasy asset on his new team moving forward.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Darius Acuff Jr.](https://images.fantasypros.com/images/players/nba/6614/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darius-acuff.php)
-G - SAC
-[» Rankings](https://www.fantasypros.com/nba/players/darius-acuff.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/darius-acuff.php)  
-[» More News](https://www.fantasypros.com/nba/news/darius-acuff.php)
-[Darius Acuff Jr. logs double-double Friday](https://www.fantasypros.com/nba/news/627810/darius-acuff-jr-logs-double-double-friday.php)  
-
-Sat, Dec 19th 12:08pm EST  
-By [Leo Sells](https://www.fantasypros.com/news/correspondents/leo-sells.php)
-Darius Acuff Jr. scored 20 points (8-26 FG, 1-9 3PT, 3-4 FT) and dished out 11 assists in Friday night's 123-112 win over the New Orleans Pelicans.
-**_Fantasy Impact:_** The rookie scored 20 points and was able to pair that with a team-high 11 assists to complete the double-double on Friday night. He really struggled with shooting efficiency in the process, however, which threw some cold water on his overall fantasy finish.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
