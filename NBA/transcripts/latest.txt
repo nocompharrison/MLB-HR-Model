@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-19 | updated 2026-12-19 16:07 ET
+# NBA transcripts | 2026-12-19 | updated 2026-12-19 16:34 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 7 files in NBA/transcripts/2026-12-19:
 NBA/transcripts/2026-12-19/6BWFZQH0H9o_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Saturday_12_19_Buckets_Podcas.txt
@@ -10,11 +10,11 @@ NBA/transcripts/2026-12-19/vPhntEOyeLE_LockedOnNBA_GAME_NIGHT_Lakers_Rockets_Bul
 NBA/transcripts/2026-12-19/y584BjryYVg_PickDawgz_LOS_ANGELES_LAKERS_VS_DENVER_NUGGETS_FREE_NBA_PICK_PREDICTION_The_Yang.txt
 
 # this run:
-NEW     NBA/transcripts/2026-12-19/6BWFZQH0H9o_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Saturday_12_19_Buckets_Podcas.txt  (4,980 words)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-19/9Ut1NqMVues_WagerTalk_Best_NBA_Bets_TODAY_Bulls_vs_Mavericks_Lakers_vs_Nuggets_SATURDAY_NBA.txt  (1,733 words)
+NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
@@ -34,6 +34,5 @@ NONE    channel SlopRules: nothing new in the date window (or everything already
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-19/E608njinLWk_PickDawgz_NBA_Picks_Saturday_12_19_26_Jay_s_NBA_Jam_Session.txt  (1,108 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
