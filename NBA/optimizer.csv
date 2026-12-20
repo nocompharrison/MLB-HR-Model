@@ -1,46 +1,46 @@
 0,PLAYER,SALARY,PROJ,POS,PG,SG,SF,PF,PG/SG,SG/SF,SF/PF,PF/C,C,Team,,,,,Total,,Max,Min,,All (Exclude?),Count,,Locks?,Skip Google,Today's Schedule
-0,Victor Wembanyama,13200,61.2,C,,46165,,,,,,,0,SA,,Salary,Score,Players,PG,3,2,2,,ATL,1,,,,Washington Wizards vs Brooklyn Nets 3:00p
-1,Giannis Antetokounmpo,11800,56.8,PF,,,,1,,,,,,MIA,,60000,328.90000000000003,24442,SG,46165,2,2,,BKN,0,,,,Houston Rockets vs Toronto Raptors 3:30p
-1,Shai Gilgeous-Alexander,9900,52.6,PG,1,,,,,,,,,OKC,,,,,SF,1,2,2,,BOS,0,1,,,Phoenix Suns vs Memphis Grizzlies 4:00p
-0,Jayson Tatum,10300,43.8,PF/SF,,,,,,,0,,,BOS,,60000,,9,PF,2,2,2,,CHA,0,3,,,Utah Jazz vs Cleveland Cavaliers 6:00p
-1,Stephen Curry,7800,38,PG,1,,,,,,,,,GSW,,,,,C,1,1,1,,CHI,0,46170,,,Sacramento Kings vs Miami Heat 6:00p
-0,Donovan Mitchell,8300,44.2,SG,,0,,,,,,,,CLE,,,,,PG/SG,5,4,2,,CLE,0,46167,,,Oklahoma City Thunder vs Atlanta Hawks 7:00p
-0,Darius Acuff,8400,42.6,PG,0,,,,,,,,,SAC,,,,,SG/SF,46165,4,1,,DAL,0,1,,,San Antonio Spurs vs New Orleans Pelicans 7:00p
-0,Brandon Ingram,6900,30.7,SF,,,0,,,,,,,LAC,,,,,SF/PF,3,4,1,,DEN,0,3,,,Detroit Pistons vs Boston Celtics 8:00p
-0,Dyson Daniels,8000,45.1,SF/SG,,,,,,0,p,,,ATL,,,,,PF/C,1,3,1,,DET,0,46167,,,Golden State Warriors vs Milwaukee Bucks 8:00p
-0,Yaxel Lendeborg,7400,37.2,PF/SF,,,,,,,0,,,GSW,,,,,Total,46174,46170,,,GSW,1,2,,,Indiana Pacers vs Los Angeles Clippers 10:00p
-0,Bam Adebayo,8200,41.7,C,,,,,,,,,0,MIA,Optimal Lineup - SportsLine,Pos,Salary,Projection,12/19/26 5:50 PM,,,,,HOU,0,,,,
-1,Pascal Siakam,7500,33.9,PF,,,,1,,,,,,IND,Nickeil Alexander-Walker,PG,7000,38.5,,,,,,IND,2,,,,
-0,James Harden,7400,37,PG,0,,,,,,,,,CLE,Austin Reaves,SG,9000,45.6,,,,,,LAC,0,,,,
-0,Nickeil Alexander-Walker,7100,38.6,SG/PG,,,,,0,,,,,ATL,Cooper Flagg,SF,11200,54.2,,,,,,LAL,0,,,,
-0,Domantas Sabonis,7200,32.4,C,,,,,,,,,0,SAC,Goga Bitadze,PF,5200,27.3,,,,,,MEM,0,,,,
-0,Tyler Herro,6700,40.4,SG/PG,,,,,0,,,,,MIL,Onyeka Okongwu,C,6900,41.5,,,,,,MIA,1,,,,
-0,Zion Williamson,8100,35.3,PF,,,,0,,,,,,NO,Grayson Allen,G/F,4600,25.2,,,,,,MIL,1,,,,
-1,Stephon Castle,7600,37.4,SG/PG,,,,,1,,,,,SA,Dyson Daniels,F/C,8000,47,,,,,,MIN,0,,,,
-0,Evan Mobley,7200,37.7,PF/C,,,,,,,,0,,CLE,Kevin Porter,UTIL,4100,25,,,,,,NO,0,,,,
-1,Ryan Rollins,5800,30.2,PG,1,,,,,,,,,MIL,Nic Claxton,UTIL,4000,24.6,,,,,,NY,0,,,,
-0,Paul George,6600,27.7,SF,,,0,,,,,,,BOS,Total,,60000,328.90000000000003,,,,,,OKC,1,,,,
+0,Victor Wembanyama,13200,61.2,C,,46165,,,,,,,0,SA,,Salary,Score,Players,PG,3,2,2,,ATL,2,,,,Washington Wizards vs Brooklyn Nets 3:00p
+0,Giannis Antetokounmpo,11800,56.8,PF,,,,0,,,,,,MIA,,60000,346.2,24442,SG,46166,2,2,,BKN,0,,,,Houston Rockets vs Toronto Raptors 3:30p
+1,Shai Gilgeous-Alexander,9900,52.6,PG,1,,,,,,,,,OKC,,,,,SF,0,2,2,,BOS,0,1,,,Phoenix Suns vs Memphis Grizzlies 4:00p
+0,Jayson Tatum,10300,43.8,PF/SF,,,,,,,0,,,BOS,,60000,,9,PF,0,2,2,,CHA,0,0,,,Utah Jazz vs Cleveland Cavaliers 6:00p
+0,Stephen Curry,7800,38,PG,0,,,,,,,,,GSW,,,,,C,2,1,1,,CHI,0,46171,,,Sacramento Kings vs Miami Heat 6:00p
+1,Donovan Mitchell,8300,44.2,SG,,1,,,,,,,,CLE,,,,,PG/SG,4,4,2,,CLE,2,46168,,,Oklahoma City Thunder vs Atlanta Hawks 7:00p
+0,Darius Acuff,8400,42.6,PG,0,,,,,,,,,SAC,,,,,SG/SF,46167,4,1,,DAL,0,1,,,San Antonio Spurs vs New Orleans Pelicans 7:00p
+0,Brandon Ingram,6900,30.7,SF,,,0,,,,,,,LAC,,,,,SF/PF,0,4,1,,DEN,0,3,,,Detroit Pistons vs Boston Celtics 8:00p
+1,Dyson Daniels,8000,45.1,SF/SG,,,,,,1,p,,,ATL,,,,,PF/C,3,3,1,,DET,0,46168,,,Golden State Warriors vs Milwaukee Bucks 8:00p
+0,Yaxel Lendeborg,7400,37.2,PF/SF,,,,,,,0,,,GSW,,,,,Total,46174,46170,,,GSW,0,1,,,Indiana Pacers vs Los Angeles Clippers 10:00p
+0,Bam Adebayo,8200,41.7,C,,,,,,,,,0,MIA,Optimal Lineup - SportsLine,Pos,Salary,Projection,12/20/26 3:33 PM,,,,,HOU,0,,,,
+0,Pascal Siakam,7500,33.9,PF,,,,0,,,,,,IND,Shai Gilgeous-Alexander,PG,9900,52.6,,,,,,IND,1,,,,
+0,James Harden,7400,37,PG,0,,,,,,,,,CLE,Donovan Mitchell,SG,8300,44.2,,,,,,LAC,2,,,,
+0,Nickeil Alexander-Walker,7100,38.6,SG/PG,,,,,0,,,,,ATL,Dyson Daniels,SF,8000,45.1,,,,,,LAL,0,,,,
+0,Domantas Sabonis,7200,32.4,C,,,,,,,,,0,SAC,Jarrett Allen,PF,5700,30.7,,,,,,MEM,0,,,,
+1,Tyler Herro,6700,40.4,SG/PG,,,,,1,,,,,MIL,Onyeka Okongwu,C,7000,40.7,,,,,,MIA,0,,,,
+0,Zion Williamson,8100,35.3,PF,,,,0,,,,,,NO,Tyler Herro,G/F,6700,40.4,,,,,,MIL,1,,,,
+0,Stephon Castle,7600,37.4,SG/PG,,,,,0,,,,,SA,Brook Lopez,F/C,4100,26.4,,,,,,MIN,0,,,,
+0,Evan Mobley,7200,37.7,PF/C,,,,,,,,0,,CLE,Darius Garland,UTIL,6200,40.9,,,,,,NO,0,,,,
+0,Ryan Rollins,5800,30.2,PG,0,,,,,,,,,MIL,TJ McConnell,UTIL,4100,25.2,,,,,,NY,0,,,,
+0,Paul George,6600,27.7,SF,,,0,,,,,,,BOS,Total,,60000,346.2,,,,,,OKC,1,,,,
 0,Dylan Harper,6700,32.9,SG/SF,,,,,,0,,,,SA,,,,,,,,,,ORL,0,,,,
 0,Kel'el Ware,6800,34.95,C,,,,,,,,,0,MIL,,,,,,,,,,PHI,0,,,,
 0,Ausar Thompson,7700,34.4,SF/SG,,,,,,0,,,,DET,,,,,,,,,,PHO,0,,,,
 0,Isaiah Hartenstein,5700,29.1,C/PF,,,,,,,,0,,OKC,,,,,,,,,,POR,0,,,,
 0,Aday Mara,6400,31.9,C,,,,,,,,,0,OKC,,,,,,,,,,SAC,0,,,,
-0,Darius Garland,6200,40.9,PG,0,,,,,,,,,LAC,,,,,,,,,,SA,2,,,,
+1,Darius Garland,6200,40.9,PG,1,,,,,,,,,LAC,,,,,,,,,,SA,0,,,,
 0,Keyonte George,6600,29.5,PG,0,,,,,,,,,UTA,,,,,,,,,,TOR,0,,,,
 0,Ivica Zubac,6300,29.8,C,,,,,,,,,0,IND,,,,,,,,,,UTA,0,,,,
 0,Lauri Markkanen,5900,27.3,PF/SF,,,,,,,0,,,UTA,,,,,,,,,,WAS,0,,,,
-1,Andrew Nembhard,6100,28.3,SG/PG,,,,,1,,,,,IND,,,,,,,,,,,9,,,,
+0,Andrew Nembhard,6100,28.3,SG/PG,,,,,0,,,,,IND,,,,,,,,,,,9,,,,
 0,Davion Mitchell,6700,30.8,PG,0,,,,,,,,,MIA,,,,,,,,,,,,,,,
 0,Brandin Podziemski,6100,27.4,SG/PG,,,,,0,,,,,GSW,,,,,,,,,,,,,,,
 0,Michael Porter,6900,29.9,SF/PF,,,,,,,0,,,NO,,,,,,,,,,,,,,,
 0,Charles Bassey,4600,23.2,C,,,,,,,,,0,GSW,,,,,,,,,,,,,,,
 0,Jusuf Nurkic,5900,26.4,C,,,,,,,,,0,UTA,,,,,,,,,,,,,,,
-0,Jarrett Allen,5700,30.7,C/PF,,,,,,,,0,,CLE,,,,,,,,,,,,,,,
+1,Jarrett Allen,5700,30.7,C/PF,,,,,,,,1,,CLE,,,,,,,,,,,,,,,
 0,Derrick White,6000,28.7,PG/SG,,,,,0,,,,,BOS,,,,,,,,,,,,,,,
 0,Jalen Green,5500,25.1,SG,,0,,,,,,,,NO,,,,,,,,,,,,,,,
 1,Onyeka Okongwu,7000,40.7,C,,,,,,,,,1,ATL,Last Data Scrape: 12/20/2026 3:30:26 PM,,,,,,,,,,,,,,
 0,Jeremiah Fears,5800,29.9,PG,0,,,,,,,,,NO,,,,,,,,,,,,,,,
-1,Devin Vassell,5100,24.6,SF,,,1,,,,,,,SA,,,,,,,,,,,,,,,
+0,Devin Vassell,5100,24.6,SF,,,0,,,,,,,SA,,,,,,,,,,,,,,,
 0,Kingston Flemings,5500,26.9,PG,0,,,,,,,,,ATL,,,,,,,,,,,,,,,
 0,Kelly Oubre,4900,24.2,SF,,,0,,,,,,,IND,,,,,,,,,,,,,,,
 0,De'Andre Hunter,4900,24.75,SF,,,0,,,,,,,SAC,,,,,,,,,,,,,,,
@@ -64,7 +64,7 @@
 0,Klay Thompson,4300,21.6,SG,,0,,,,,,,,MIA,,,,,,,,,,,,,,,
 0,Duncan Robinson,4300,20.2,SG/SF,,,,,,0,,,,DET,,,,,,,,,,,,,,,
 0,De'Anthony Melton,4900,22.77,PG/SG,,,,,0,,,,,GSW,,,,,,,,,,,,,,,
-0,Brook Lopez,4100,26.4,C,,,,,,,,,0,LAC,,,,,,,,,,,,,,,
+1,Brook Lopez,4100,26.4,C,,,,,,,,,1,LAC,,,,,,,,,,,,,,,
 0,Luguentz Dort,4200,24.1,SF/SG,,,,,,0,,,,ATL,,,,,,,,,,,,,,,
 0,Keaton Wagler,4100,24.5,SG/PG,,,,,0,,,,,LAC,,,,,,,,,,,,,,,
 0,Corey Kispert,4100,21.4,SF,,,0,,,,,,,ATL,,,,,,,,,,,,,,,
@@ -74,7 +74,7 @@
 0,Jock Landale,3800,21.01,C,,,,,,,,,0,ATL,,,,,,,,,,,,,,,
 0,Pelle Larsson,4100,20.4,SG/SF,,,,,,0,,,,MIA,,,,,,,,,,,,,,,
 0,Saddiq Bey,4400,18.9,SF,,,0,,,,,,,NO,,,,,,,,,,,,,,,
-0,TJ McConnell,4100,25.2,PG,0,,,,,,,,,IND,,,,,,,,,,,,,,,
+1,TJ McConnell,4100,25.2,PG,1,,,,,,,,,IND,,,,,,,,,,,,,,,
 0,Bennett Stirtz,4000,20.7,SG/PG,,,,,0,,,,,OKC,,,,,,,,,,,,,,,
 0,Gui Santos,4000,19.4,SF,,,0,,,,,,,GSW,,,,,,,,,,,,,,,
 0,Sam Merrill,4000,15.2,SG,,0,,,,,,,,CLE,,,,,,,,,,,,,,,
