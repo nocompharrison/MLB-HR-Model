@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/top-picks-dec-20-2026 | fetched: 2026-12-20 16:08 ET -->
+<!-- source: https://www.covers.com/nba/top-picks-dec-20-2026 | fetched: 2026-12-20 16:36 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -9,14 +9,14 @@ CODE:  COVERS
 # NBA Best Bets Today: Top Picks From Every Game Preview
 ![](https://img.covers.com/covers/icons/global-icons/covers-c-new.svg)
 [Chris Gregory](https://www.covers.com/writers/chris-gregory) • Betting Analyst 5+ years betting experience
-Updated: Dec 20, 2026 , 03:13 PM ET • 4 min read
+Updated: Dec 20, 2026 , 04:05 PM ET • 4 min read
 The Rockets lay points in Toronto and the Celtics host a banged-up Pistons team in our Sunday NBA top picks.
 Jump to section:
-[HOU/TOR](https://www.covers.com/nba/top-picks-dec-20-2026#HOU/TOR) [OKC/ATL](https://www.covers.com/nba/top-picks-dec-20-2026#OKC/ATL) [SAS/NOP](https://www.covers.com/nba/top-picks-dec-20-2026#SAS/NOP) [DET/BOS](https://www.covers.com/nba/top-picks-dec-20-2026#DET/BOS)
+[HOU/TOR](https://www.covers.com/nba/top-picks-dec-20-2026#HOU/TOR) [OKC/ATL](https://www.covers.com/nba/top-picks-dec-20-2026#OKC/ATL) [SAS/NOP](https://www.covers.com/nba/top-picks-dec-20-2026#SAS/NOP) [DET/BOS](https://www.covers.com/nba/top-picks-dec-20-2026#DET/BOS) [GSW/MIL](https://www.covers.com/nba/top-picks-dec-20-2026#GSW/MIL)
 ![NBA best bets today. Custom image of Kevin Durant, Shai Gilgeous-Alexander, and Jayson Tatum.](https://img.covers.com/cms/covers/e33d480d-70a2-4d4c-b7f8-9e13e34d3d6d.webp?w=64&h=64&ar=1:1&fit=crop)
 Photo By - Reuters Connect. Custom image of Kevin Durant, Shai Gilgeous-Alexander, and Jayson Tatum.
-Our analysts found four spots they like in Sunday's NBA action, from a big favorite in Toronto to a pair of totals in the early evening.
-Today’s **NBA predictions** bring four top picks from our analysts—including the Rockets laying points against the Raptors, the Celtics against a banged-up Pistons team, and totals in Thunder vs. Hawks and Spurs vs. Pelicans.
+Our analysts found five spots they like in Sunday's NBA action, from a big favorite in Toronto to a pair of totals in the early evening.
+Today’s **NBA predictions** bring five top picks from our analysts—including the Rockets laying points against the Raptors, the Celtics against a banged-up Pistons team, the Warriors in Milwaukee, and totals in Thunder vs. Hawks and Spurs vs. Pelicans.
 Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Dec. 20.
 ## NBA top picks at a glance (Sunday, Dec. 20)  
 | Matchup  | Top pick  |  
@@ -40,6 +40,11 @@ Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Dec
 ![Celtics](https://img.covers.com/covers/data/svg_logos/nba/bos.svg?width=25&height=25) Celtics  
 8 p.m. ET  
 [Pistons vs. Celtics predictions](https://www.covers.com/nba/pistons-vs-celtics-prediction-picks-dec-20-2026)  |  [**Celtics -7.5**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
+![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
+|  ![Warriors](https://img.covers.com/covers/data/svg_logos/nba/gs.svg?width=25&height=25) Warriors  
+![Bucks](https://img.covers.com/covers/data/svg_logos/nba/mil.svg?width=25&height=25) Bucks  
+8 p.m. ET  
+[Warriors vs. Bucks predictions](https://www.covers.com/nba/warriors-vs-bucks-prediction-picks-dec-20-2026)  |  [**Warriors -3.5**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
 ![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
 _Picks courtesy of[Polymarket](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial), one of our [best prediction market apps](https://www.covers.com/betting/prediction-sites)._
 ### Trade at Polymarket!
@@ -83,6 +88,15 @@ Victor Wembanyama's ability to take over a game should lead the Spurs, who sit a
 🎯 **Top pick:[Celtics -7.5](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to -8)
 Chris Walder is backing Boston at -7.5 but only up to -8, even with the Celtics just 4-7 ATS at home when favored by this amount. Their net rating of 15.1 during an eight-game run is 5.4 points better than any other team's.
 Detroit is producing only 112.1 points per 100 possessions (21st) over that stretch, may have Jalen Duren back for just his fourth game of the season, and remains an unappealing pick without Cade Cunningham. Walder lays out the case in his [Pistons vs. Celtics predictions](https://www.covers.com/nba/pistons-vs-celtics-prediction-picks-dec-20-2026).
+## Warriors vs Bucks pick: Warriors -3.5
+  * 🕒 Time: 8 p.m. ET
+  * 📺 TV: NBCS-Bay Area, Bucks+
+  * ✍️ Analyst: [Tom Oldfield](https://www.covers.com/writers/tom-oldfield) (11-11, +1.00 units)
+
+
+🎯 **Top pick:[Warriors -3.5](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to -4.5)
+Tom Oldfield is backing Golden State at -3.5 and will lay the points up to -4.5, despite the Warriors' rough road record. With Stephen Curry questionable but likely to play, Oldfield expects the Warriors' 3-ball to overwhelm a Bucks team that has lost six in a row.
+Golden State averages 15.1 3-point makes per game (fourth most in the league), while Milwaukee is 2-4 ATS in its past six outings and has given up 119+ points in each of those contests. The Bucks also shoot just 44.4% from the field, and Oldfield says the hosts' scoring droughts will be fatal against a Warriors offense in the Top 10 in eFG% and TS%, as he explains in his [Warriors vs. Bucks predictions](https://www.covers.com/nba/warriors-vs-bucks-prediction-picks-dec-20-2026).
 ## More NBA picks
 Want to build a bigger card? These Covers roundups cover every bet type for today’s games:
   * [NBA moneyline picks](https://www.covers.com/nba/moneyline-predictions-picks-dec-20-2026)
@@ -117,12 +131,12 @@ Read More
 ![](https://img.covers.com/cms/covers/9c184c8d-d92f-4784-86e9-380aa9119493.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Ducks vs Oilers Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/ducks-vs-oilers-prediction-picks-dec-20-2026)
 ![Rangers vs Islanders Predictions](https://img.covers.com/cms/covers/b39ae9f8-5ef3-4ee5-acb7-e93b227d831f.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Rangers vs Islanders Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/rangers-vs-islanders-prediction-picks-dec-20-2026)
 ###  Popular Content
-![Warriors vs. Bucks prediction. Custom image of Steph Curry and Tyler Herro.](https://img.covers.com/cms/covers/d834ceef-ecec-4ef6-8580-cce315c387cc.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Warriors vs Bucks Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/warriors-vs-bucks-prediction-picks-dec-20-2026)
+![NBA parlays. Custom image of Jalen Duren, Victor Wembanyama, and Fred VanVleet.](https://img.covers.com/cms/covers/b219384f-dd29-4344-8b10-4f377a3a43a1.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Parlays Today: Top Same-Game Parlays & Combos for Sunday, Dec. 20 ](https://www.covers.com/nba/top-parlays-combos-dec-20-2026)
 ![NBA player props. Custom image of Michael Porter Jr., Jared McCain, and Payton Pritchard.](https://img.covers.com/cms/covers/5dcde3df-efcd-4d07-b6dd-0843a195347c.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Player Props Today: Picks & Predictions for Sunday, Dec. 20 ](https://www.covers.com/nba/player-props-dec-20-2026)
+![Warriors vs. Bucks prediction. Custom image of Steph Curry and Tyler Herro.](https://img.covers.com/cms/covers/d834ceef-ecec-4ef6-8580-cce315c387cc.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Warriors vs Bucks Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/warriors-vs-bucks-prediction-picks-dec-20-2026)
 ![Pistons vs Celtics Computer Picks. Ausar Thompson, Paul George, Detroit Pistons, Boston Celtics, NBA.](https://img.covers.com/cms/covers/30f2f103-e639-4122-97fb-dda9836ea5f5.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pistons vs Celtics Computer Picks: Our Best NBA Player Prop Projections ](https://www.covers.com/nba/pistons-vs-celtics-player-props-computer-projections-dec-20-2026)
 ![Pistons vs Celtics Prediction. Ausar Thompson, Payton Pritchard, Detroit Pistons, Boston Celtics, NBA](https://img.covers.com/cms/covers/957d961e-f897-4e82-a9e3-e12bcff70137.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pistons vs Celtics Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/pistons-vs-celtics-prediction-picks-dec-20-2026)
 ![NBA against the spread picks. Custom image of Tyrese Haliburton, Jayson Tatum, and Donovan Mitchell.](https://img.covers.com/cms/covers/eea851f8-582f-4bf8-801e-83646b3784d4.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ NBA Against the Spread Picks: Sunday, Dec. 20 ](https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026)
-![ Spurs vs. Pelicans predictions NBA](https://img.covers.com/cms/covers/5c92d994-24c0-4462-ae4a-0d5459e1e369.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Spurs vs Pelicans Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/spurs-vs-pelicans-prediction-picks-dec-20-2026)
 ### Prediction Apps
 [Prediction Market Apps](https://www.covers.com/betting/prediction-sites) [Prediction Market Promos](https://www.covers.com/betting/best-prediction-market-promos) [Kalshi Promo Code](https://www.covers.com/betting/bonuses/kalshi-promo-code) [Kalshi Referral Code](https://www.covers.com/betting/bonuses/kalshi-referral-code) [Polymarket Promo Code](https://www.covers.com/betting/bonuses/polymarket-promo-code) [Novig Promo Code](https://www.covers.com/betting/bonuses/novig-promo-code) [ProphetX Promo Code](https://www.covers.com/betting/bonuses/prophetx-promo-code) [Underdog Promo Code](https://www.covers.com/betting/bonuses/underdog-fantasy-promo-code) [Betr Promo Code](https://www.covers.com/betting/bonuses/betr-promo-code) [OG Promo Code](https://www.covers.com/betting/bonuses/og-promo-code) [Plus500 Promo Code](https://www.covers.com/betting/bonuses/plus500-promo-code) [Gemini Predictions Promo Code](https://www.covers.com/betting/bonuses/gemini-predictions-promo-code) [DraftKings Predictions Promo Code](https://www.covers.com/betting/bonuses/draftkings-predictions-promo-code)
 [About Us](https://www.covers.com/about)
