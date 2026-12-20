@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-20 | updated 2026-12-20 17:07 ET
+# NBABets transcripts | 2026-12-20 | updated 2026-12-20 18:08 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 0 files in NBABets/transcripts/2026-12-20:
 
@@ -8,7 +8,7 @@ NONE    channel CallingOurShot: nothing new in the date window (or everything al
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
+UPCOMING NBAGamblingPod ffEG4zBkh4Q NBA Monday Picks - 12/21/26 | NBA Bets, Player Props and Pre  (not aired yet - scheduled for 12/20/26 9:05PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
