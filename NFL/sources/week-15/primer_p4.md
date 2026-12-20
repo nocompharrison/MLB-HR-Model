@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/4/ | fetched: 2026-12-17 10:03 ET -->
+<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/4/ | fetched: 2026-12-20 09:33 ET -->
 
 ![The Primer: Week 15 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/primer_week_15_fantasy_football_2026/716x316.jpg)
 [
@@ -78,7 +78,7 @@ LAR -3.5, O/U 51.5
 | [George Pickens](https://www.fantasypros.com/nfl/players/george-pickens.php)  | WR  | WR1  |  
 | [Ryan Flournoy](https://www.fantasypros.com/nfl/players/ryan-flournoy.php)  | WR  | WR4/5  |  
 | [Jake Ferguson](https://www.fantasypros.com/nfl/players/jake-ferguson.php)  | TE  | TE2  |  
-| [Brevyn Spann-Ford](https://www.fantasypros.com/nfl/players/brevyn-spann-ford.php)  | TE  | TE2  |  
+| [Brevyn Spann-Ford](https://www.fantasypros.com/nfl/players/brevyn-spann-ford.php)  | TE  | TE3  |  
 #### **Rams Players & Weekly Rankings**  
 | Player  | Position  | Rank  |  
 | --- | --- | --- |  
@@ -127,8 +127,8 @@ MIN -4.5, O/U 44.5
 | --- | --- | --- |  
 | [Jared Goff](https://www.fantasypros.com/nfl/players/jared-goff.php)  | QB  | QB1/2  |  
 | [Jahmyr Gibbs](https://www.fantasypros.com/nfl/players/jahmyr-gibbs.php)  | RB  | RB1  |  
-| [Isiah Pacheco](https://www.fantasypros.com/nfl/players/isiah-pacheco.php)  | RB  | RB4  |  
-| [Sione Vaki](https://www.fantasypros.com/nfl/players/sione-vaki.php)  | RB  | TBD  |  
+| [Isiah Pacheco](https://www.fantasypros.com/nfl/players/isiah-pacheco.php)  | RB  | Out  |  
+| [Sione Vaki](https://www.fantasypros.com/nfl/players/sione-vaki.php)  | RB  | Out  |  
 | [Amon-Ra St. Brown](https://www.fantasypros.com/nfl/players/amonra-stbrown.php)  | WR  | WR1  |  
 | [Jameson Williams](https://www.fantasypros.com/nfl/players/jameson-williams.php)  | WR  | WR2  |  
 | [Isaac TeSlaa](https://www.fantasypros.com/nfl/players/isaac-teslaa.php)  | WR  | WR4/5  |  
@@ -183,7 +183,7 @@ KC -10.5, O/U 37.5
 | [Tommy DeVito](https://www.fantasypros.com/nfl/players/tommy-devito.php)  | QB  | QB2  |  
 | [Rhamondre Stevenson](https://www.fantasypros.com/nfl/players/rhamondre-stevenson.php)  | RB  | RB2  |  
 | [Corey Kiner](https://www.fantasypros.com/nfl/players/corey-kiner.php)  | RB  | RB4  |  
-| [TreVeyon Henderson](https://www.fantasypros.com/nfl/players/treveyon-henderson.php)  | RB  | TBD  |  
+| [TreVeyon Henderson](https://www.fantasypros.com/nfl/players/treveyon-henderson.php)  | RB  | RB3/4  |  
 | [Romeo Doubs](https://www.fantasypros.com/nfl/players/romeo-doubs.php)  | WR  | WR4  |  
 | [DeMario Douglas](https://www.fantasypros.com/nfl/players/demario-douglas.php)  | WR  | WR4  |  
 | [Mack Hollins](https://www.fantasypros.com/nfl/players/mack-hollins.php)  | WR  | WR5  |  
@@ -245,7 +245,7 @@ Rate this article
 BoomBust
 [ ![](https://www.fantasypros.com/assets/images/google-icon-mono.svg) Add FantasyPros on Google ](https://www.google.com/preferences/source?q=fantasypros.com)
 ## More Articles
-[ ![Fantasy Football Start/Sit: Omarion Hampton, Ladd McConkey, Justin Herbert](https://cdn.fantasypros.com/wp-content/images/chargers_justin_herbert_quentin_johnston_ladd_mcconkey/265x117.jpg) Fantasy Football Start/Sit: Omarion Hampton, Ladd McConkey, Justin Herbert ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 1 min read ](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-omarion-hampton-ladd-mcconkey-justin-herbert-week-15-2026/) [ ![Fantasy Football Start/Sit Lineup Advice: Quarterbacks \(Week 15\)](https://cdn.fantasypros.com/wp-content/images/baker_mayfield_buccaneers/265x117.jpg) Fantasy Football Start/Sit Lineup Advice: Quarterbacks (Week 15) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 2 min read ](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-quarterbacks-week-15-2026/) [ ![Fantasy Football Start/Sit Lineup Advice: Running Backs \(Week 15\)](https://cdn.fantasypros.com/wp-content/images/rj_harvey_broncos_3-1/265x117.jpg) Fantasy Football Start/Sit Lineup Advice: Running Backs (Week 15) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 2 min read ](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-running-backs-week-15-2026/) [ ![Fantasy Football Start/Sit Lineup Advice: Wide Receivers \(Week 15\)](https://cdn.fantasypros.com/wp-content/images/ted_hurst_buccaneers_1/265x117.jpg) Fantasy Football Start/Sit Lineup Advice: Wide Receivers (Week 15) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 2 min read ](https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-wide-receivers-week-15-2026/)
+[ ![Fantasy Football Rankings From the Most Accurate Experts \(Week 15\)](https://cdn.fantasypros.com/wp-content/images/Kenneth_Walker_III_Chiefs_5/265x117.jpg) Fantasy Football Rankings From the Most Accurate Experts (Week 15) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 4 min read ](https://www.fantasypros.com/2026/12/fantasy-football-rankings-from-the-most-accurate-experts-week-15-2026/) [ ![Fantasy Football: Last-Minute Advice for Week 15 \(2026\)](https://cdn.fantasypros.com/wp-content/images/Amon-Ra_St_Brown_Lions_1470x650_1/265x117.jpg) Fantasy Football: Last-Minute Advice for Week 15 (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 2 min read ](https://www.fantasypros.com/2026/12/fantasy-football-last-minute-advice-for-week-15-2026/) [ ![Fantasy Football Week 15 Player Grades & Start/Sit Advice \(2026\)](https://cdn.fantasypros.com/wp-content/images/christian_Watson_packers_13-1/265x117.jpg) Fantasy Football Week 15 Player Grades & Start/Sit Advice (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 4 min read ](https://www.fantasypros.com/2026/12/fantasy-football-week-15-player-grades-start-sit-advice-2026/) [ ![Fantasy Football Rankings, Tiers & Start/Sit Advice \(Week 15\)](https://cdn.fantasypros.com/wp-content/images/Sean_Tucker_Buccaneers_1/265x117.jpg) Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 15) ![fp-headshot](https://cdn.fantasypros.com/wp-content/uploads/fitz_avatar.png) by **Pat Fitzmaurice** | 6 min read ](https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-15-2026/)
 ## About Author
 ![fp-headshot](https://wordpress.fantasypros.com/wp-content/uploads/dbro_avatar.png)
 [Derek Brown ](https://www.fantasypros.com/news/correspondents/derek-brown.php)
