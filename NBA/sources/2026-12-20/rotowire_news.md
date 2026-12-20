@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-20 18:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-20 18:48 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,13 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Bennett Stirtz](https://www.rotowire.com/basketball/player/bennett-stirtz-6982)[Starting Sunday](https://www.rotowire.com/basketball/headlines/bennett-stirtz-news-starting-sunday-544697)
+**G** Oklahoma City Thunder
+December 20, 2026
+Stirtz will start Sunday's game against the Hawks, [Justin Martinez of The Oklahoman](https://twitter.com/Justintohoops/status/2134794320956059995) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
 [Tyler Herro](https://www.rotowire.com/basketball/player/tyler-herro-4780)[Questionable versus Golden State](https://www.rotowire.com/basketball/headlines/tyler-herro-injury-questionable-versus-golden-state-544696)
 **G** Milwaukee Bucks
@@ -194,14 +201,6 @@ Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, 
 Hamstring
 December 20, 2026
 Knueppel (hamstring) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_00PM.pdf) for Monday's game against the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)[Likely to play Monday](https://www.rotowire.com/basketball/headlines/dominick-barlow-injury-likely-to-play-monday-544671)
-**C** Philadelphia 76ers
-Illness
-December 20, 2026
-Barlow (illness) is [probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_00PM.pdf) for Monday's game against the Hornets.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

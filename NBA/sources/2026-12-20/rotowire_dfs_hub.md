@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-20 18:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-20 18:48 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, December 20 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (20) All NBA news Atlanta Hawks (OKC @ ATL) Boston Celtics (DET @ BOS) Brooklyn Nets (WSH @ BKN) Cleveland Cavaliers (UTA @ CLE) Detroit Pistons (DET @ BOS) Golden State Warriors (GSW @ MIL) Houston Rockets (HOU @ TOR) Indiana Pacers (IND @ LAC) Los Angeles Clippers (IND @ LAC) Memphis Grizzlies (PHX @ MEM) Miami Heat (SAC @ MIA) Milwaukee Bucks (GSW @ MIL) New Orleans Pelicans (SAN @ NOP) Oklahoma City Thunder (OKC @ ATL) Phoenix Suns (PHX @ MEM) Sacramento Kings (SAC @ MIA) San Antonio Spurs (SAN @ NOP) Toronto Raptors (HOU @ TOR) Utah Jazz (UTA @ CLE) Washington Wizards (WSH @ BKN)
+Oklahoma City ThunderOKC @ ATL - 7:00 PM ET
+**[Bennett Stirtz](https://www.rotowire.com/basketball/player/bennett-stirtz-6982)** _G_ 6:37 PM ET
+#### Starting Sunday
+Stirtz will start Sunday's game against the Hawks, Justin Martinez of The Oklahoman reports.
+Analysis
+Stirtz gets the start for a Thunder team decimated by injuries. In his previous four starts, Stirtz has averaged 6.8 points, 1.5 rebounds, 1.5 assists and 1.3 steals in 22.0 minutes per contest.
 Milwaukee BucksGSW @ MIL - 8:00 PM ET
 **[Tyler Herro](https://www.rotowire.com/basketball/player/tyler-herro-4780)** _G_ Q _Top_ 6:28 PM ET
 #### Questionable versus Golden State
@@ -45,13 +51,7 @@ Utah JazzUTA @ CLE - 6:00 PM ET
 Nurkic will start Sunday's game against the Cavaliers, independent writer Eric Spyropoulos reports.
 Analysis
 Nurkic came off the bench during Friday's game against the Celtics, but he will return to the starting lineup Sunday. In his last five games in a starting role, Nurkic averaged 7.4 points, 8.8 rebounds, 5.4 assists and 1.8 steals in 21.8 minutes per contest.
-Utah JazzUTA @ CLE - 6:00 PM ET
-**[Jaren Jackson](https://www.rotowire.com/basketball/player/jaren-jackson-4384)** _F_ _Top_ 5:43 PM ET
-#### Starting Sunday
-Jackson will start Sunday's game against the Cavaliers, per Eric Spyropoulos of the Jazz's official site.
-Analysis
-After missing 22 straight games and coming off the bench in each of the past three, Jackson will return to the starting five Sunday. Through seven regular-season appearances (four starts), he's averaging 15.3 points, 3.9 rebounds, 1.6 assists, 1.1 blocks and 0.9 steals in 22.0 minutes per showing.
-Show 5 more (39 remaining)
+Show 5 more (40 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -98,16 +98,16 @@ HeatConfirmedHome
 | SG  | Klay Thompson  | $4,900  | 26.1  |  
 **OKC @ ATL**
 O/U 229.57:00 PM ET
-ThunderExpectedAway
+ThunderConfirmedAway
 _Implied_**114.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Isaiah Hartenstein  | $6,100  | 34.7  |  
-| PF  | Aday Mara  | $6,300  | 35.5  |  
+| PF  | Kenrich Williams  | $4,400  | 26.0  |  
 | PG  | Shai Gilgeous-Alexander  | $10,100  | 50.5  |  
-| SF  | Kenrich Williams  | $4,400  | 26.0  |  
+| SF  | Bennett Stirtz  | $4,300  | 20.6  |  
 | SG  | Jared McCain  | $5,100  | 28.4  |  
-HawksExpectedHome
+HawksConfirmedHome
 _Implied_**115.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -127,7 +127,7 @@ _Implied_**118.0** _Spread_**-10.5**
 | PG  | Dylan Harper  | $6,900  | 34.8  |  
 | SF  | Julian Champagnie  | $4,900  | 26.9  |  
 | SG  | Stephon Castle  | $8,300  | 45.3  |  
-PelicansExpectedHome
+PelicansConfirmedHome
 _Implied_**107.5** _Spread_**+10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -137,9 +137,9 @@ _Implied_**107.5** _Spread_**+10.5**
 | SF  | Michael Porter  | $7,100  | 35.2  |  
 | SG  | Jalen Green  | $5,300  | 26.0  |  
 **DET @ BOS**
-O/U 214.58:00 PM ET
+O/U 213.58:00 PM ET
 PistonsExpectedAway
-_Implied_**102.5** _Spread_**+9.5**  
+_Implied_**102.5** _Spread_**+8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | John Collins  | $5,200  | 25.1  |  
@@ -148,7 +148,7 @@ _Implied_**102.5** _Spread_**+9.5**
 | SF  | Duncan Robinson  | $4,900  | 23.6  |  
 | SG  | Isaiah Joe  | $6,000  | 22.9  |  
 CelticsExpectedHome
-_Implied_**112.0** _Spread_**-9.5**  
+_Implied_**111.0** _Spread_**-8.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Mitchell Robinson  | $4,100  | 22.7  |  
@@ -157,9 +157,9 @@ _Implied_**112.0** _Spread_**-9.5**
 | SF  | Jayson Tatum  | $10,600  | 47.7  |  
 | SG  | Jordan Walsh  | $3,400  | 8.4  |  
 **GSW @ MIL**
-O/U 230.58:00 PM ET
+O/U 231.58:00 PM ET
 WarriorsExpectedAway
-_Implied_**118.0** _Spread_**-5.5**  
+_Implied_**118.5** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Charles Bassey  | $4,900  | 28.6  |  
@@ -168,7 +168,7 @@ _Implied_**118.0** _Spread_**-5.5**
 | SF  | Gui SantosP  | $4,200  | 22.4  |  
 | SG  | Brandin Podziemski  | $6,500  | 32.1  |  
 BucksExpectedHome
-_Implied_**112.5** _Spread_**+5.5**  
+_Implied_**113.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Kel'el Ware  | $6,900  | 37.6  |  

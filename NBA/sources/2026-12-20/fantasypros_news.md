@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-20 18:33 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-20 18:48 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jalen Smith](https://images.fantasypros.com/images/players/nba/5126/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-smith.php)
+F - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-smith.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-smith.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-smith.php)
+[Jalen Smith (calf) ruled out Monday ](https://www.fantasypros.com/nba/news/628050/jalen-smith-calf-ruled-out-monday.php)  
+
+Sun, Dec 20th 6:32pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jalen Smith has been ruled out for Monday’s game against the Heat.
+**_Fantasy Impact:_** Smith will miss a second straight game. Nic Claxton should see another spot start in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Damian Lillard](https://images.fantasypros.com/images/players/nba/2761/headshot/100x100.png)](https://www.fantasypros.com/nba/players/damian-lillard.php)
+G - POR
+[» Rankings](https://www.fantasypros.com/nba/players/damian-lillard.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/damian-lillard.php)  
+[» More News](https://www.fantasypros.com/nba/news/damian-lillard.php)
+[Damian Lillard (calf) ruled out Monday ](https://www.fantasypros.com/nba/news/628048/damian-lillard-calf-ruled-out-monday.php)  
+
+Sun, Dec 20th 6:31pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Damian Lillard has been ruled out for Monday’s game against the Nets.
+**_Fantasy Impact:_** Lillard remains without a clear timetable to return. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
+[Jalen Brunson (wrist) ruled out Monday ](https://www.fantasypros.com/nba/news/628047/jalen-brunson-wrist-ruled-out-monday.php)  
+
+Sun, Dec 20th 6:30pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jalen Brunson has been ruled out for Monday’s game against the Cavaliers.
+**_Fantasy Impact:_** Brunson has been managing a left wrist injury. Jose Alvarado and Tyler Kolek will see more run in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Landry Shamet](https://images.fantasypros.com/images/players/nba/3532/headshot/100x100.png)](https://www.fantasypros.com/nba/players/landry-shamet.php)
 G - NYK
 [» Rankings](https://www.fantasypros.com/nba/players/landry-shamet.php)  
@@ -242,48 +284,6 @@ Sun, Dec 20th 3:54pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Yanic Konan Niederhauser has been ruled out for Sunday’s game against the Pacers. 
 **_Fantasy Impact:_** Niederhauser remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Isaiah Jackson](https://images.fantasypros.com/images/players/nba/5358/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-jackson.php)
-F - LAC
-[» Rankings](https://www.fantasypros.com/nba/players/isaiah-jackson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/isaiah-jackson.php)  
-[» More News](https://www.fantasypros.com/nba/news/isaiah-jackson.php)
-[Isaiah Jackson (head) now probable Sunday ](https://www.fantasypros.com/nba/news/628008/isaiah-jackson-head-now-probable-sunday.php)  
-
-Sun, Dec 20th 3:53pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Isaiah Jackson is now probable for Sunday’s game against the Pacers.
-**_Fantasy Impact:_** Jackson is on track to be good to go after leaving Friday's game early. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Brandon Ingram](https://images.fantasypros.com/images/players/nba/3167/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-ingram.php)
-F - LAC
-[» Rankings](https://www.fantasypros.com/nba/players/brandon-ingram.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/brandon-ingram.php)  
-[» More News](https://www.fantasypros.com/nba/news/brandon-ingram.php)
-[Brandon Ingram (head) now probable Sunday ](https://www.fantasypros.com/nba/news/628007/brandon-ingram-head-now-probable-sunday.php)  
-
-Sun, Dec 20th 3:52pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Brandon Ingram is now probable for Sunday’s game against the Pacers.
-**_Fantasy Impact:_** Ingram is on track to be good to go after leaving Friday's game early. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Olivier-Maxence Prosper](https://images.fantasypros.com/images/players/nba/5999/headshot/100x100.png)](https://www.fantasypros.com/nba/players/olivier-maxence-prosper.php)
-F - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/olivier-maxence-prosper.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/olivier-maxence-prosper.php)  
-[» More News](https://www.fantasypros.com/nba/news/olivier-maxence-prosper.php)
-[Olivier-Maxence Prosper (head) available Sunday ](https://www.fantasypros.com/nba/news/628006/olivier-maxence-prosper-head-available-sunday.php)  
-
-Sun, Dec 20th 3:51pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Olivier-Maxence Prosper is available for Sunday’s game against the Suns.
-**_Fantasy Impact:_** Prosper remains off the fantasy radar. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

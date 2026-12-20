@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-20 18:33 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-20 18:48 ET -->
 
 
 ---
@@ -491,7 +491,6 @@ A Raptive Partner Site
 ---
 ## SOURCE: https://www.rotoballer.com/nba-best-bets-for-novig-12-10-26-expert-player-prop-picks/2017431
 
-![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=6%2C7&gpp_string=DBABzw~1YNY~BVQqAAAAAgA&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=1YNY)
 ![](https://www.rotoballer.com/wp-content/uploads/mobilenav.svg)![](https://www.rotoballer.com/wp-content/uploads/2019/08/cancel-white-x.svg)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/rotoballer_logo_nfl_white_transparent.png)](https://www.rotoballer.com/)
 [](https://www.rotoballer.com/nba-best-bets-for-novig-12-10-26-expert-player-prop-picks/2017431)
@@ -1079,7 +1078,7 @@ DEF
 [Josh Jacobs](http://www.rotoballer.com/nfl/player/20824/Josh+Jacobs) GB
 15
 [View All Players](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/09/ProphetX-RotoBaller-small.png)](https://www.rotoballer.com/x)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
 [![](https://cdn.rotoballer.com/2024/08/RotoBaller-fantasy-football-rankings-accuracy-mariano-top-five-small.jpg)](https://www.rotoballer.com/nfl-fantasy-football-cheat-sheet-draft-kit)
 ######  RANKINGS  Roto Points Dynasty
 C
@@ -1139,17 +1138,17 @@ RP
   * [NHL](https://www.rotoballer.com/nba-best-bets-for-novig-12-10-26-expert-player-prop-picks/2017431)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Kedon Slovis11 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Kedon Slovis26 min ago   
 Ruled Out with Abdominal Injury on Sunday](https://www.rotoballer.com/player-news/kedon-slovis-out-with-abdominal-injury/2027100)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Cody Glass33 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Cody Glass48 min ago   
 Rejoins Devils Lineup Sunday](https://www.rotoballer.com/player-news/cody-glass-rejoins-devils-lineup-sunday/2027091)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Owen Tippett41 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Owen Tippett56 min ago   
 Likely Out Monday](https://www.rotoballer.com/player-news/owen-tippett-likely-out-monday/2027086)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) BOS52 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) BOS1 h ago   
 William Borgen Expected to Be Out Through Christmas](https://www.rotoballer.com/player-news/william-borgen-expected-to-be-out-through-christmas/2027077)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Chuba Hubbard57 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Chuba Hubbard1 h ago   
 Records Another Monster Game in Week 15](https://www.rotoballer.com/player-news/chuba-hubbard-records-another-monster-game-in-week-15/2027069)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Yaroslav Askarov59 min ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Yaroslav Askarov1 h ago   
 Moved to Injured Reserve](https://www.rotoballer.com/player-news/yaroslav-askarov-moved-to-injured-reserve/2027067)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson1 h ago   
 Injury Not Viewed as Serious](https://www.rotoballer.com/player-news/bijan-robinson-could-have-re-entered-sundays-game-injury-not-viewed-as-serious/2027048)
@@ -1163,9 +1162,9 @@ to Miss Time with Hand Injury](https://www.rotoballer.com/player-news/mikko-rant
 Avalanche Activate Nathan MacKinnon From Injured Reserve](https://www.rotoballer.com/player-news/avalanche-activate-nathan-mackinnon-from-injured-reserve/2027043)
 [![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Jordan Love1 h ago   
 Gives Fantasy Managers an Unexpected Boost on the Ground](https://www.rotoballer.com/player-news/jordan-love-gives-fantasy-managers-an-unexpected-boost-on-the-ground/2027038)
-[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Tetairoa McMillan1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Tetairoa McMillan2 h ago   
 Delivers a Gem on Just Six Targets](https://www.rotoballer.com/player-news/tetairoa-mcmillan-delivers-a-gem-on-just-six-targets/2027018)
-[![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate2 h ago   
 Needs MRI After Injury-Hampered Week 15 Performance](https://www.rotoballer.com/player-news/carnell-tate-has-low-ankle-sprain-mri-monday/2027001)
 [![](https://upload.wikimedia.org/wikipedia/commons/6/60/New_York_Giants_logo.svg) Malik Nabers2 h ago   
 Carries Giants' Passing Game in Fantasy Playoff Opener](https://www.rotoballer.com/player-news/malik-nabers-carries-giants-passing-game-in-fantasy-playoff-opener/2027005)
@@ -1195,9 +1194,9 @@ Active for Commanders](https://www.rotoballer.com/player-news/antonio-williams-a
 Active for Bengals](https://www.rotoballer.com/player-news/samaje-perine-active-for-bengals/2026802)
 [![](https://upload.wikimedia.org/wikipedia/en/1/1c/Carolina_Panthers_logo.svg) Darren Waller6 h ago   
 Inactive on Sunday](https://www.rotoballer.com/player-news/darren-waller-inactive-on-sunday/2026814)
-[![](https://upload.wikimedia.org/wikipedia/en/f/fb/Miami_Heat_logo.svg) Davion Mitchell7 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/fb/Miami_Heat_logo.svg) Davion Mitchell8 h ago   
 Listed as Probable for Sunday](https://www.rotoballer.com/player-news/davion-mitchell-listed-as-probable-for-sunday/2026763)
-[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Cameron Boozer7 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/f/f1/Memphis_Grizzlies.svg) Cameron Boozer8 h ago   
 Doubtful Against Phoenix](https://www.rotoballer.com/player-news/cameron-boozer-doubtful-against-phoenix/2026759)
 [![](https://upload.wikimedia.org/wikipedia/en/3/36/Toronto_Raptors_logo.svg) Jakob Poeltl8 h ago   
 Questionable Against Houston](https://www.rotoballer.com/player-news/jakob-poeltl-questionable-against-houston/2026755)
@@ -1209,7 +1208,7 @@ Questionable for Sunday Against Nets](https://www.rotoballer.com/player-news/ant
 a Game-Time Call Sunday](https://www.rotoballer.com/player-news/sean-durzi-a-game-time-call-sunday/2026730)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Pavel Dorofeyev8 h ago   
 Set to Return Sunday](https://www.rotoballer.com/player-news/pavel-dorofeyev-set-to-return-sunday/2026713)
-[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Yaroslav Askarov8 h ago   
+[![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Yaroslav Askarov9 h ago   
 Suffers Apparent Hand Injury Saturday](https://www.rotoballer.com/player-news/yaroslav-askarov-suffers-apparent-hand-injury-saturday/2026693)
 [![](https://www.rotoballer.com/wp-content/uploads/teamlogos/nhl/nhl.png) Stuart Skinner9 h ago   
 Exits After Two Periods Due to Illness](https://www.rotoballer.com/player-news/stuart-skinner-exits-after-two-periods-due-to-illness/2026684)
@@ -1302,5 +1301,4 @@ Information from your device can be used to personalize your ad experience.
   
 [Do not sell or share my personal information.](https://www.rotoballer.com/)
 A Raptive Partner Site
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792616917-O3VPLPPH-T5SZ)
 
