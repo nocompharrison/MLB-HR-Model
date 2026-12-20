@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-20 09:33 ET -->
+<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-20 11:48 ET -->
 
 # Fantasy Football News
 ##  Latest Player Updates 
@@ -12,12 +12,26 @@ WR - WAS
 [» Rankings](https://www.fantasypros.com/nfl/players/antonio-williams-wr.php)  
 [» Stats](https://www.fantasypros.com/nfl/stats/antonio-williams-wr.php)  
 [» More News](https://www.fantasypros.com/nfl/news/antonio-williams-wr.php)
-[Antonio Williams (knee) likely to play Sunday ](https://www.fantasypros.com/nfl/news/627920/antonio-williams-knee-likely-to-play-sunday.php)  
+[Antonio Williams (knee) officially active for Week 15 ](https://www.fantasypros.com/nfl/news/627944/antonio-williams-knee-officially-active-week-15.php)  
 
-Sun, Dec 20th 8:40am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Antonio Williams (knee) is likely to play for the Washington Commanders against the Atlanta Falcons Sunday according to Ian Rapoport. (Source: [Ian Rapoport on Twitter](https://x.com/rapsheet/status/2134619992763355258?a=9Lhe5yi-eTvYbWtVqXU&s=46))
-**_Fantasy Impact:_** Williams seems poised to take the field after missing the last two games after undergoing a procedure on his meniscus, potentially boosting a Washington passing attack for head coach Dan Quinn against the Falcons Sunday.
+Sun, Dec 20th 11:40am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Commanders WR Antonio Williams (knee) is officially active for a Week 15 matchup with the Falcons. 
+**_Fantasy Impact:_** Williams has been forced to miss the last two games as he tended to a knee injury. He will provide Jayden Daniels with another pass catching option against Atlanta. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Samaje Perine](https://images.fantasypros.com/images/players/nfl/16423/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/samaje-perine.php)
+RB - CIN
+[» Rankings](https://www.fantasypros.com/nfl/players/samaje-perine.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/samaje-perine.php)  
+[» More News](https://www.fantasypros.com/nfl/news/samaje-perine.php)
+[Samaje Perine (hip) officially active for Week 15 ](https://www.fantasypros.com/nfl/news/627943/samaje-perine-hip-officially-active-week-15.php)  
+
+Sun, Dec 20th 11:37am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Bengals RB Samaje Perine (hip) is officially active for a Week 15 matchup with the Panthers.
+**_Fantasy Impact:_** With Perine active, fantasy managers should expect the Bengals to have Perine log touches behind Chase Brown in a matchup with Carolina. 
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -26,12 +40,12 @@ RB - MIA
 [» Rankings](https://www.fantasypros.com/nfl/players/ollie-gordon.php)  
 [» Stats](https://www.fantasypros.com/nfl/stats/ollie-gordon.php)  
 [» More News](https://www.fantasypros.com/nfl/news/ollie-gordon.php)
-[Ollie Gordon II (ankle) not expected to play Sunday](https://www.fantasypros.com/nfl/news/627919/ollie-gordon-ii-ankle-not-expected-to-play-sunday.php)  
+[Ollie Gordon II (ankle) inactive for Week 15](https://www.fantasypros.com/nfl/news/627942/ollie-gordon-ii-ankle-inactive-week-15.php)  
 
-Sun, Dec 20th 8:37am EST  
+Sun, Dec 20th 11:37am EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Ollie Gordon II (ankle) is not expected to play for the Miami Dolphins against the Green Bay Packers Sunday according to Ian Rapoport. (Source: [Ian Rapoport on Twitter ](https://x.com/rapsheet/status/2134621313545453588?a=IvMxuvVgIYe_7a9PaEs&s=46))
-**_Fantasy Impact:_** Gordon II has struggled to progress throughout the week for head coach Jeff Hafley and now seems poised to remain sidelined. Kaytron Allen, Jaylen Wright, and Carlos Washington Jr. will handle backfield touches against the Packers Sunday.
+Ollie Gordon II (ankle) is officially inactive for Week 15 for the Miami Dolphins against the Green Bay Packers. (Source: [Miami Dolphins on Twitter](https://x.com/miamidolphins/status/2134688297847026039?a=XjyhrfnohhzVsNKKCOI&s=46))
+**_Fantasy Impact:_** Gordon II will not suit up for the second consecutive week while counting to progress through his make injury, with Kaytron Allen, Jaylen Wright, and Carlos Washington Jr. to handle backfield duties for head coach Jeff Hafley against the Packers Sunday.
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -40,251 +54,237 @@ WR - CLE
 [» Rankings](https://www.fantasypros.com/nfl/players/denzel-boston.php)  
 [» Stats](https://www.fantasypros.com/nfl/stats/denzel-boston.php)  
 [» More News](https://www.fantasypros.com/nfl/news/denzel-boston.php)
-[Denzel Boston (concussion) expected to play Sunday](https://www.fantasypros.com/nfl/news/627918/denzel-boston-concussion-expected-to-play-sunday.php)  
+[Denzel Boston (concussion) officially active for Week 15 ](https://www.fantasypros.com/nfl/news/627941/denzel-boston-concussion-officially-active-week-15.php)  
 
-Sun, Dec 20th 8:21am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Denzel Boston (concussion) is expected to play for the Cleveland Browns against the New York Giants Sunday according to Tom Pelissero. (Source: [Tom Pelissero on Twitter](https://x.com/tompelissero/status/2134603718750540277?a=E3qQnMznqjNqmiSprzM&s=46))
-**_Fantasy Impact:_** Boston will take the field barring any setbacks after passing through the league’s concussion protocols Saturday. The wideout offers quarterback Shedeur Sanders another impactful pass-catcher against the Giants Sunday.
+Sun, Dec 20th 11:33am EST  
+By [Jesse Garcia](https://www.fantasypros.com/news/correspondents/jesse-garcia.php)
+Browns WR Denzel Boston (concussion) is officially active for a Week 15 matchup with the Giants. 
+**_Fantasy Impact:_** Boston has cleared the league's concussion protocol and had no issues in pregame warmups. Boston's return will provide Shedeur Sanders with one of his top pass catching options in a matchup with the Giants. 
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![T.J. Hockenson](https://images.fantasypros.com/images/players/nfl/18290/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tj-hockenson.php)
-TE - MIN
-[» Rankings](https://www.fantasypros.com/nfl/players/tj-hockenson.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/tj-hockenson.php)  
-[» More News](https://www.fantasypros.com/nfl/news/tj-hockenson.php)
-[T.J. Hockenson (chest/illness) expected to play Sunday](https://www.fantasypros.com/nfl/news/627917/tj-hockenson-chestillness-expected-to-play-sunday.php)  
+[![DeVonta Smith](https://images.fantasypros.com/images/players/nfl/19222/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/devonta-smith.php)
+WR - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/devonta-smith.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/devonta-smith.php)  
+[» More News](https://www.fantasypros.com/nfl/news/devonta-smith.php)
+[DeVonta Smith reaches end zone in Week 15 loss to Seahawks](https://www.fantasypros.com/nfl/news/627940/devonta-smith-reaches-end-zone-week-15-loss-to-seahawks.php)  
 
-Sun, Dec 20th 8:18am EST  
+Sun, Dec 20th 11:28am EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-T.J. Hockenson (chest/illness) is expected to play for the Minnesota Vikings against the Detroit Lions Sunday night according to Tom Pelissero. (Source: [Tom Pelissero on Twitter](https://x.com/tompelissero/status/2134603970718876056?a=MtlWaZ7rfaGZ1CbatRI&s=46))
-**_Fantasy Impact:_** Hockenson is poised to suit up barring any pregame setbacks after carrying a questionable designation into the weekend, boosting a Minnesota passing attack in a pivotal NFC North matchup against the Lions Sunday night.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+DeVonta Smith hauled in four of his team-leading seven targets for 99 yards and one touchdown in the Eagles' 25-17 Week 15 loss to the Seahawks.
+**_Fantasy Impact:_** Smith has been impactful despite inconsistent quarterback play since returning from injury, recording 60 or more receiving yards and one or more receiving touchdowns in three of his last four games. The wideout remains the lone stable option in all formats in the underperforming Eagles offense entering a Week 16 matchup against the Houston Texans.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Will Shipley](https://images.fantasypros.com/images/players/nfl/22930/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/will-shipley.php)
+[![Makai Lemon](https://images.fantasypros.com/images/players/nfl/25420/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/makai-lemon.php)
+WR - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/makai-lemon.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/makai-lemon.php)  
+[» More News](https://www.fantasypros.com/nfl/news/makai-lemon.php)
+[Makai Lemon hauls in four passes in Week 15 loss to Seahawks](https://www.fantasypros.com/nfl/news/627939/makai-lemon-hauls-four-passes-week-15-loss-to-seahawks.php)  
+
+Sun, Dec 20th 11:25am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Makai Lemon hauled in four of his five targets for 64 yards in the Eagles' 25-17 Week 15 loss to the Seahawks.
+**_Fantasy Impact:_** Lemon has struggled to make a consistent impact in the Philadelphia passing attack of late, recording over 60 receiving yards for the first time in his last five games. The rookie wideout remains difficult to trust in all formats ahead of a Week 16 matchup against the Houston Texans.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tank Bigsby](https://images.fantasypros.com/images/players/nfl/22908/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tank-bigsby.php)
 RB - PHI
-[» Rankings](https://www.fantasypros.com/nfl/players/will-shipley.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/will-shipley.php)  
-[» More News](https://www.fantasypros.com/nfl/news/will-shipley.php)
-[Will Shipley (oblique) questionable to return Saturday](https://www.fantasypros.com/nfl/news/627870/will-shipley-oblique-questionable-to-return-saturday.php)  
+[» Rankings](https://www.fantasypros.com/nfl/players/tank-bigsby.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tank-bigsby.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tank-bigsby.php)
+[Tank Bigsby logs four carries in Week 15](https://www.fantasypros.com/nfl/news/627938/tank-bigsby-logs-four-carries-week-15.php)  
 
-Sat, Dec 19th 7:47pm EST  
+Sun, Dec 20th 11:22am EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Will Shipley (oblique) is questionable to return for the Philadelphia Eagles Saturday the team announced. (Source: [Philadelphia Eagles on Twitter](https://x.com/eagles/status/2134448788555141464?a=G26sysruEgRT7KAhoKY&s=46))
-**_Fantasy Impact:_** Shipley joins RB1 Saquon Barkley (stinger) on the sidelines, rushing five times for 17 yards while failing to catch either of his two targets prior to exiting. Tank Bigsby will look to handle the remaining backfield duties for head coach Nick Sirianni.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+Tank Bigsby rushed four times for 13 yards while also failing to catch his only target in the Eagles' 25-17 loss to the Seahawks in Week 15.
+**_Fantasy Impact:_** Bigsby has made minimal impact on offense since returning from injury, finishing with less than 15 rushing yards in each of his last two games. The running back could be in line for an increased role after Saquon Barkley (stinger) and Will Shipley (oblique) exited early Saturday night, with a Week 16 contest against the Houston Texans up next.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Joe Milton III](https://images.fantasypros.com/images/players/nfl/25967/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/joe-milton.php)
-QB - PHI
-[» Rankings](https://www.fantasypros.com/nfl/players/joe-milton.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/joe-milton.php)  
-[» More News](https://www.fantasypros.com/nfl/news/joe-milton.php)
-[Joe Milton III (ankle) carted to locker room Saturday](https://www.fantasypros.com/nfl/news/627864/joe-milton-iii-ankle-carted-to-locker-room-saturday.php)  
+[![Eli Stowers](https://images.fantasypros.com/images/players/nfl/23144/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/eli-stowers.php)
+TE - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/eli-stowers.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/eli-stowers.php)  
+[» More News](https://www.fantasypros.com/nfl/news/eli-stowers.php)
+[Eli Stowers catches four passes in Week 15 loss](https://www.fantasypros.com/nfl/news/627937/eli-stowers-catches-four-passes-week-15-loss.php)  
 
-Sat, Dec 19th 7:39pm EST  
+Sun, Dec 20th 11:19am EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Joe Milton III (ankle) has been carted to the locker room by the Philadelphia Eagles according to Mike Garafolo. (Source: [Mike Garafolo on Twitter](https://x.com/mikegarafolo/status/2134447298465996811?a=V1vnsLBwOPaLef6R8MY&s=46))
-**_Fantasy Impact:_** Milton III was unable to out wait on his left ankle after being sacked late in the fourth quarter, completing 16-of-24 pass attempts for 235 yards and one touchdown while also rushing three times for 34 yards and one touchdown prior to exiting. Tanner McKee will take over behind center for head coach Nick Sirianni.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+Eli Stowers caught four of his five targets for 38 yards in the Eagles' 25-17 loss to the Seahawks in Week 15.
+**_Fantasy Impact:_** Stowers has struggled to make an impact in the Philadelphia offense, finishing with less than 20 receiving yards in six of his eight games. The tight end can remain off rosters in all formats entering a Week 16 matchup against the Houston Texans.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Zach Charbonnet](https://images.fantasypros.com/images/players/nfl/23152/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/zach-charbonnet.php)
+[![Zach Ertz](https://images.fantasypros.com/images/players/nfl/11689/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/zach-ertz.php)
+TE - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/zach-ertz.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/zach-ertz.php)  
+[» More News](https://www.fantasypros.com/nfl/news/zach-ertz.php)
+[Zach Ertz quiet in Week 15](https://www.fantasypros.com/nfl/news/627936/zach-ertz-quiet-week-15.php)  
+
+Sun, Dec 20th 11:16am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Zach Ertz caught both of his targets for 12 yards in the Eagles' 25-17 loss to the Seahawks in Week 15.
+**_Fantasy Impact:_** Ertz has made minimal impact in the Philadelphia offense, finishing with less than 15 receiving yards in seven of his eight contests. The tight end can remain off rosters in all formats ahead of a Week 16 contest against the Houston Texans.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Elijah Moore](https://images.fantasypros.com/images/players/nfl/20114/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/elijah-moore.php)
+WR - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/elijah-moore.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/elijah-moore.php)  
+[» More News](https://www.fantasypros.com/nfl/news/elijah-moore.php)
+[Elijah Moore catches two passes in Week 15](https://www.fantasypros.com/nfl/news/627935/elijah-moore-catches-two-passes-week-15.php)  
+
+Sun, Dec 20th 11:13am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Elijah Moore caught both of his targets for 22 yards in the Eagles' 25-17 loss to the Seahawks in Week 15.
+**_Fantasy Impact:_** Moore has made minimal impact in the Philadelphia offense to this point, finishing with two or less touches in 11 of his 12 contests. The wideout can be left off rosters in all formats ahead of a Week 16 contest against the Houston Texans.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Britain Covey](https://images.fantasypros.com/images/players/nfl/24234/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/britain-covey.php)
+WR - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/britain-covey.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/britain-covey.php)  
+[» More News](https://www.fantasypros.com/nfl/news/britain-covey.php)
+[Britain Covey sees one touch in Week 15](https://www.fantasypros.com/nfl/news/627934/britain-covey-sees-one-touch-week-15.php)  
+
+Sun, Dec 20th 11:10am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Britain Covey rushed once for 11 yards while failing to record a target in the Eagles' 25-17 loss to the Seahawks in Week 15.
+**_Fantasy Impact:_** Covey has made minimal impact in the Philadelphia offense to this point, finishing with two or less touches in each of his 11 contests. The wideout remains best left off rosters in all formats ahead of a Week 16 contest against the Houston Texans.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[PHI](https://www.fantasypros.com/nfl/players/philadelphia-defense.php)
+DST - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/philadelphia-defense.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/philadelphia-defense.php)  
+[» More News](https://www.fantasypros.com/nfl/news/philadelphia-defense.php)
+[Eagles D/ST quiet in Week 15](https://www.fantasypros.com/nfl/news/627933/eagles-dst-quiet-week-15.php)  
+
+Sun, Dec 20th 11:08am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+The Eagles D/ST recorded two sacks while failing to force any turnovers in a 25-17 loss to the Seahawks in Week 15.
+**_Fantasy Impact:_** The defense struggled to make stops when needed, allowing 332 offensive yards in the losing effort. The unit remains difficult to trust ahead of a Week 16 Christmas Eve contest against the Houston Texans.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jake Elliott](https://images.fantasypros.com/images/players/nfl/16540/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jake-elliott.php)
+K - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/jake-elliott.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/jake-elliott.php)  
+[» More News](https://www.fantasypros.com/nfl/news/jake-elliott.php)
+[Jake Elliott picks up five points in Week 15](https://www.fantasypros.com/nfl/news/627932/jake-elliott-picks-up-five-points-week-15.php)  
+
+Sun, Dec 20th 11:05am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jake Elliott converted his lone field goal attempt as well as both of his extra point attempts to finish with five points in the Eagles' 25-17 loss to the Seahawks in Week 15.
+**_Fantasy Impact:_** Elliott has fallen victim to an underwhelming Philadelphia offense of late, finishing with under six points in each of his last two contests. The kicker remains difficult to trust in related formats entering a Week 16 Christmas Eve contest against the Houston Texans.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaxon Smith-Njigba](https://images.fantasypros.com/images/players/nfl/23070/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jaxon-smith-njigba.php)
+WR - SEA
+[» Rankings](https://www.fantasypros.com/nfl/players/jaxon-smith-njigba.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/jaxon-smith-njigba.php)  
+[» More News](https://www.fantasypros.com/nfl/news/jaxon-smith-njigba.php)
+[Jaxon Smith-Njigba leads pass-catchers in Week 15 win over Eagles](https://www.fantasypros.com/nfl/news/627931/jaxon-smith-njigba-leads-pass-catchers-week-15-win-over-eagles.php)  
+
+Sun, Dec 20th 11:00am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jaxon Smith-Njigba hauled in five of his team-leading eight targets for 65 yards and one touchdown in the Seahawks' 25-17 Week 15 win over the Eagles.
+**_Fantasy Impact:_** Smith-Njigba continues a dynamic stretch in the Seattle offense, recording over 60 receiving yards and one or more receiving touchdowns in six of his last eight contests. The pass-catcher remains locked in as an explosive WR1 option in all formats entering a Week 16 matchup against the Los Angeles Rams.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Sam Darnold](https://images.fantasypros.com/images/players/nfl/17236/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/sam-darnold.php)
+QB - SEA
+[» Rankings](https://www.fantasypros.com/nfl/players/sam-darnold.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/sam-darnold.php)  
+[» More News](https://www.fantasypros.com/nfl/news/sam-darnold.php)
+[Sam Darnold tosses two touchdowns in Week 15 win over Eagles](https://www.fantasypros.com/nfl/news/627930/sam-darnold-tosses-two-touchdowns-week-15-win-over-eagles.php)  
+
+Sun, Dec 20th 10:57am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Sam Darnold completed 21-of-28 pass attempts for 221 yards and two touchdowns in the Seahawks' 25-17 Week 15 win over the Eagles.
+**_Fantasy Impact:_** Darnold continues a steady stretch behind center since returning from injury, throwing for two or more touchdowns in three of his last four games. The quarterback will look to offer fantasy managers another reliable performance in a Week 16 matchup against the Los Angeles Rams.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Cooper Kupp](https://images.fantasypros.com/images/players/nfl/16433/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/cooper-kupp.php)
+WR - SEA
+[» Rankings](https://www.fantasypros.com/nfl/players/cooper-kupp.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/cooper-kupp.php)  
+[» More News](https://www.fantasypros.com/nfl/news/cooper-kupp.php)
+[Cooper Kupp finds end zone in Week 15 win over Eagles](https://www.fantasypros.com/nfl/news/627929/cooper-kupp-finds-end-zone-week-15-win-over-eagles.php)  
+
+Sun, Dec 20th 10:54am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Cooper Kupp hauls in six of his seven targets for 46 yards and one touchdown in the Seahawks' 25-17 Week 15 win over the Eagles.
+**_Fantasy Impact:_** Kupp has had a nose for the end zone of late, catching one touchdown in five of his last seven games. The veteran wideout remains one of the more stable pass-catching options in the Seattle passing attack entering a Week 16 matchup against the Los Angeles Rams.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Emanuel Wilson](https://images.fantasypros.com/images/players/nfl/25885/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/emanuel-wilson.php)
 RB - SEA
-[» Rankings](https://www.fantasypros.com/nfl/players/zach-charbonnet.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/zach-charbonnet.php)  
-[» More News](https://www.fantasypros.com/nfl/news/zach-charbonnet.php)
-[Zach Charbonnet (concussion) ruled out Saturday](https://www.fantasypros.com/nfl/news/627860/zach-charbonnet-concussion-ruled-out-saturday.php)  
+[» Rankings](https://www.fantasypros.com/nfl/players/emanuel-wilson.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/emanuel-wilson.php)  
+[» More News](https://www.fantasypros.com/nfl/news/emanuel-wilson.php)
+[Emanuel Wilson records over 80 offensive yards in Week 15 win over Eagles](https://www.fantasypros.com/nfl/news/627928/emanuel-wilsomn-records-over-80-offensive-yards-week-15-win-over-eagles.php)  
 
-Sat, Dec 19th 7:35pm EST  
+Sun, Dec 20th 10:51am EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Zach Charbonnet (concussion) has been ruled out for the remainder of Saturday’s matchup between the Seattle Seahawks and Philadelphia Eagles according to Mike Garafolo. (Source: [Mike Garafolo on Twitter](https://x.com/mikegarafolo/status/2134446677666775381?a=kePiw6eJt4bUhuyiYqY&s=46))
-**_Fantasy Impact:_** Charbonnet headed to the locker room midway through the fourth quarter, rushing 15 times for 60 yards and catching one of his two targets for seven yards prior to exiting. Emanuel Wilson takes over RB1 duties for head coach Mike Macdonald against the Eagles.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+Emanuel Wilson rushed nine times for 49 yards while also hauling in three of his four targets for 37 yards in the Seahawks' 25-17 Week 15 win over the Eagles.
+**_Fantasy Impact:_** Wilson has been impactful out of the backfield of late, recording over 70 offensive yards in four of his last five games. The running back could be in line for RB1 duties if Zach Charbonnet (concussion) is not cleared in time for a Week 16 Christmas matchup against the Los Angeles Rams.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Saquon Barkley](https://images.fantasypros.com/images/players/nfl/17240/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/saquon-barkley.php)
-RB - PHI
-[» Rankings](https://www.fantasypros.com/nfl/players/saquon-barkley.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/saquon-barkley.php)  
-[» More News](https://www.fantasypros.com/nfl/news/saquon-barkley.php)
-[Saquon Barkley (stinger) ruled out Saturday](https://www.fantasypros.com/nfl/news/627854/saquon-barkley-stinger-ruled-out-saturday.php)  
+[![AJ Barner](https://images.fantasypros.com/images/players/nfl/26335/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/aj-barner.php)
+TE - SEA
+[» Rankings](https://www.fantasypros.com/nfl/players/aj-barner.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/aj-barner.php)  
+[» More News](https://www.fantasypros.com/nfl/news/aj-barner.php)
+[AJ Barner sees four touches in Week 15 win](https://www.fantasypros.com/nfl/news/627927/aj-barner-sees-four-touches-week-15-win.php)  
 
-Sat, Dec 19th 6:49pm EST  
+Sun, Dec 20th 10:47am EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Saquon Barkley (stinger) has been ruled out for the remainder of Saturday’s contest between the Philadelphia Eagles and Seattle Seahawks according to Adam Schefter. (Source: [Adam Schefter on Twitter](https://x.com/adamschefter/status/2134431063388897665?a=NAQJVXREDB8QXtbddTQ&s=46))
-**_Fantasy Impact:_** Barkley looked to be favoring his arm after being tackled awkwardly in the first half, rushing 11 times for 37 yards and catching both of his targets for 19 yards prior to exiting. Will Shipley and Tank Bigsby will handle RB1 duties for head coach Nick Sirianni.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+AJ Barner hauled in all three of his targets for 48 yards while also rushing once for two yards in the Seahawks' 25-17 win over the Eagles in Week 15.
+**_Fantasy Impact:_** Barner has made minimal impact in the Seattle offense of late, finishing with under six touches in each of his last seven contests despite three touchdowns in that same span. The tight end offers more value as a blocker in the Seattle offense for head coach Mike MacDonald, with a Week 16 matchup against the Los Angeles Rams up next.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Patrick Mahomes II](https://images.fantasypros.com/images/players/nfl/16413/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/patrick-mahomes.php)
-QB - KC
-[» Rankings](https://www.fantasypros.com/nfl/players/patrick-mahomes.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/patrick-mahomes.php)  
-[» More News](https://www.fantasypros.com/nfl/news/patrick-mahomes.php)
-[Patrick Mahomes II (hamstring) off injury report for Monday night](https://www.fantasypros.com/nfl/news/627832/patrick-mahomes-ii-hamstring-off-injury-report-monday-night.php)  
+[![Rashid Shaheed](https://images.fantasypros.com/images/players/nfl/24687/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/rashid-shaheed.php)
+WR - SEA
+[» Rankings](https://www.fantasypros.com/nfl/players/rashid-shaheed.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/rashid-shaheed.php)  
+[» More News](https://www.fantasypros.com/nfl/news/rashid-shaheed.php)
+[Rashid Shaheed sees one touch in Week 15](https://www.fantasypros.com/nfl/news/627926/rashid-shaheed-sees-one-touch-week-15.php)  
 
-Sat, Dec 19th 3:11pm EST  
+Sun, Dec 20th 10:43am EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Patrick Mahomes II (hamstring) is off of the injury report for Week 15 for the Kansas City Chiefs against the New England Patriots according to Adam Schefter. (Source: [Adam Schefter on Twitter](https://x.com/adamschefter/status/2134378276663497021?a=9u8ClnhJS1ieaFJCXKk&s=46))
-**_Fantasy Impact:_**
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+Rashid Shaheed rushed once for 18 yards while failing to record a target in the Seahawks' 25-17 Week 15 win over the Eagles. 
+**_Fantasy Impact:_** Shaheed has made minimal impact on offense of late, finishing with two or less touches in each of his last six games. The speedy wideout can remain out of lineups in all formats ahead of a Week 16 contest against the Los Angeles Rams.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Tommy DeVito](https://images.fantasypros.com/images/players/nfl/25746/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tommy-devito.php)
-QB - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/tommy-devito.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/tommy-devito.php)  
-[» More News](https://www.fantasypros.com/nfl/news/tommy-devito.php)
-[Tommy DeVito (chest) listed questionable for Week 15](https://www.fantasypros.com/nfl/news/627830/tommy-devito-chest-listed-questionable-week-15.php)  
+[![Tory Horton](https://images.fantasypros.com/images/players/nfl/26022/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tory-horton.php)
+WR - SEA
+[» Rankings](https://www.fantasypros.com/nfl/players/tory-horton.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tory-horton.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tory-horton.php)
+[Tory Horton catches pass in Week 15](https://www.fantasypros.com/nfl/news/627925/tory-horton-catches-pass-week-15.php)  
 
-Sat, Dec 19th 1:40pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Tommy DeVito is listed as questionable for Monday's game against the Chiefs. (Source: [Adam Schefter on Twitter](https://x.com/AdamSchefter/status/2134351795577324010))
-**_Fantasy Impact:_** DeVito has been limited in practice with a chest injury. Patriots coach Mike Vrabel said the team expects DeVito to play. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Malik Willis](https://images.fantasypros.com/images/players/nfl/23499/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/malik-willis.php)
-QB - MIA
-[» Rankings](https://www.fantasypros.com/nfl/players/malik-willis.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/malik-willis.php)  
-[» More News](https://www.fantasypros.com/nfl/news/malik-willis.php)
-[Malik Willis (groin) activated from injured reserve ](https://www.fantasypros.com/nfl/news/627829/malik-willis-groin-activated-from-injured-reserve.php)  
-
-Sat, Dec 19th 1:03pm EST  
+Sun, Dec 20th 10:40am EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Malik Willis (groin) has been activated from injured reserve by the Miami Dolphins Saturday according to Tom Pelissero. (Source: [Tom Pelissero on Twitter](https://x.com/tompelissero/status/2134348072603861474?a=ciQUkoMG7yubryrNrrE&s=46))
-**_Fantasy Impact:_** Willis is expected to start behind center after being sidelined since Week 9, offering dual-threat potential against the Green Bay Packers Sunday.
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Charles Woods](https://images.fantasypros.com/images/players/nfl/26192/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/charles-woods.php)
-CB - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/charles-woods.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/charles-woods.php)  
-[» More News](https://www.fantasypros.com/nfl/news/charles-woods.php)
-[Charles Woods (ankle) logs full practice Friday ](https://www.fantasypros.com/nfl/news/627704/charles-woods-ankle-logs-full-practice-friday.php)  
-
-Fri, Dec 18th 5:37pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Charles Woods was a full participant in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/1))
-**_Fantasy Impact:_** Woods opens the week with back-to-back full practices. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Rhamondre Stevenson](https://images.fantasypros.com/images/players/nfl/22726/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/rhamondre-stevenson.php)
-RB - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/rhamondre-stevenson.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/rhamondre-stevenson.php)  
-[» More News](https://www.fantasypros.com/nfl/news/rhamondre-stevenson.php)
-[Rhamondre Stevenson (knee) limited in practice Friday ](https://www.fantasypros.com/nfl/news/627703/rhamondre-stevenson-knee-limited-practice-friday.php)  
-
-Fri, Dec 18th 5:36pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Rhamondre Stevenson was limited in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/1))
-**_Fantasy Impact:_** Stevenson remains on track to be good to go as an RB2 play for Monday's game against the Chiefs. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Matt Pryor](https://images.fantasypros.com/images/players/nfl/17579/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/matt-pryor.php)
-OT - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/matt-pryor.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/matt-pryor.php)  
-[» More News](https://www.fantasypros.com/nfl/news/matt-pryor.php)
-[Matt Pryor (thumb) limited in practice Friday ](https://www.fantasypros.com/nfl/news/627702/matt-pryor-thumb-limited-practice-friday.php)  
-
-Fri, Dec 18th 5:35pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Matt Pryor was limited in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/1))
-**_Fantasy Impact:_** Pryor opens the week with consecutive limited practices due to a thumb injury. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Darius Muasau](https://images.fantasypros.com/images/players/nfl/26482/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/darius-muasau.php)
-LB - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/darius-muasau.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/darius-muasau.php)  
-[» More News](https://www.fantasypros.com/nfl/news/darius-muasau.php)
-[Darius Muasau (shoulder) limited in practice Friday ](https://www.fantasypros.com/nfl/news/627701/darius-muasau-shoulder-limited-practice-friday.php)  
-
-Fri, Dec 18th 5:34pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Darius Muasau was limited in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/))
-**_Fantasy Impact:_** Muasau has logged back-to-back limited practices to begin the week. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Morgan Moses](https://images.fantasypros.com/images/players/nfl/15324/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/morgan-moses.php)
-OL - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/morgan-moses.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/morgan-moses.php)  
-[» More News](https://www.fantasypros.com/nfl/news/morgan-moses.php)
-[Morgan Moses (knee) limited in practice Friday ](https://www.fantasypros.com/nfl/news/627699/morgan-moses-knee-limited-practice-friday.php)  
-
-Fri, Dec 18th 5:33pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Morgan Moses was limited in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/1))
-**_Fantasy Impact:_** Moses opens the week with back-to-back limited practices due to a knee injury. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![TreVeyon Henderson](https://images.fantasypros.com/images/players/nfl/23065/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/treveyon-henderson.php)
-RB - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/treveyon-henderson.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/treveyon-henderson.php)  
-[» More News](https://www.fantasypros.com/nfl/news/treveyon-henderson.php)
-[TreVeyon Henderson (illness) limited in practice Friday ](https://www.fantasypros.com/nfl/news/627698/treveyon-henderson-illness-limited-practice-friday.php)  
-
-Fri, Dec 18th 5:32pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-TreVeyon Henderson was limited in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/1))
-**_Fantasy Impact:_** Henderson had his practice window opened this week. His status for Week 15 remains up in the air. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Reggie Gilliam](https://images.fantasypros.com/images/players/nfl/19844/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/reggie-gilliam.php)
-RB - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/reggie-gilliam.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/reggie-gilliam.php)  
-[» More News](https://www.fantasypros.com/nfl/news/reggie-gilliam.php)
-[Reggie Gilliam (knee/back) limited in practice Friday ](https://www.fantasypros.com/nfl/news/627697/reggie-gilliam-kneeback-limited-practice-friday.php)  
-
-Fri, Dec 18th 5:31pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Reggie Gilliam was limited in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/1))
-**_Fantasy Impact:_** Gilliam has opened the week with back-to-back limited practices. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![DeMario Douglas](https://images.fantasypros.com/images/players/nfl/25304/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/demario-douglas.php)
-WR - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/demario-douglas.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/demario-douglas.php)  
-[» More News](https://www.fantasypros.com/nfl/news/demario-douglas.php)
-[DeMario Douglas (ankle/hip) limited in practice Friday ](https://www.fantasypros.com/nfl/news/627696/demario-douglas-anklehip-limited-practice-friday.php)  
-
-Fri, Dec 18th 5:30pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-DeMario Douglas was limited in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/1))
-**_Fantasy Impact:_** Douglas remains on track to be good to go as a WR3/WR4 for fantasy managers. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Will Campbell](https://images.fantasypros.com/images/players/nfl/27011/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/will-campbell.php)
-OT - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/will-campbell.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/will-campbell.php)  
-[» More News](https://www.fantasypros.com/nfl/news/will-campbell.php)
-[Will Campbell (ankle) limited in practice Friday ](https://www.fantasypros.com/nfl/news/627693/will-campbell-ankle-limited-practice-friday.php)  
-
-Fri, Dec 18th 5:28pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Will Campbell was limited in practice on Friday. (Source: [Matt McMullen on Twitter](https://x.com/KCChiefs_Matt/status/2134038018939830657/photo/1))
-**_Fantasy Impact:_** Campbell remained limited. He is on track to be good to go for Week 15. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+Tory Horton caught his only target for nine yards in the Seahawks' 25-17 win over the Eagles in Week 15.
+**_Fantasy Impact:_** Horton has been an afterthought in the Seattle offense of late, registering one target or less in each of his last five contests. The wideout can remain off rosters in all formats ahead of a Week 16 contest against the Los Angeles Rams.
+Category: [Game Recaps](https://www.fantasypros.com/nfl/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nfl/player-news.php?page=2)

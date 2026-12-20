@@ -1,15 +1,15 @@
-# NFL sources | season 2026 | week 15 | updated 2026-12-20 09:33 ET
+# NFL sources | season 2026 | week 15 | updated 2026-12-20 11:48 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NFL/sources/week-15/primer_p1.md                     UPDATED (changed since 2026-12-17 10:03) 48,488 chars https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/
-OK      NFL/sources/week-15/primer_p2.md                     UPDATED (changed since 2026-12-17 10:03) 51,102 chars https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/2/
-OK      NFL/sources/week-15/primer_p3.md                     UPDATED (changed since 2026-12-17 10:03) 51,182 chars https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/3/
-OK      NFL/sources/week-15/primer_p4.md                     UPDATED (changed since 2026-12-17 10:03) 46,535 chars https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/4/
-SHORT   NFL/sources/week-15/fantasypros_grades.md            291 words of article text - not published, paywalled or blocked? https://www.fantasypros.com/2026/12/fantasy-football-week-15-player-grades-start-sit-advice-2026/
-OK      NFL/sources/week-15/fantasypoints_startsit.md        UPDATED (changed since 2026-12-17 10:03) 103,417 chars https://www.fantasypoints.com/nfl/articles/2026/week-15-fantasy-football-start-em-sit-em-advice
-OK      NFL/sources/week-15/rotoballer_startsit.md           137,195 chars                      https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-15-2026
+OK      NFL/sources/week-15/primer_p1.md                     UPDATED (changed since 2026-12-20 09:33) 47,775 chars https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/
+OK      NFL/sources/week-15/primer_p2.md                     UPDATED (changed since 2026-12-20 09:33) 50,059 chars https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/2/
+OK      NFL/sources/week-15/primer_p3.md                     UPDATED (changed since 2026-12-20 09:33) 51,275 chars https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/3/
+OK      NFL/sources/week-15/primer_p4.md                     no changes since 2026-12-20 09:33  https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/4/
+SHORT   NFL/sources/week-15/fantasypros_grades.md            no changes since 2026-12-20 09:33  https://www.fantasypros.com/2026/12/fantasy-football-week-15-player-grades-start-sit-advice-2026/
+OK      NFL/sources/week-15/fantasypoints_startsit.md        no changes since 2026-12-20 09:33  https://www.fantasypoints.com/nfl/articles/2026/week-15-fantasy-football-start-em-sit-em-advice
+OK      NFL/sources/week-15/rotoballer_startsit.md           UPDATED (changed since 2026-12-20 09:33) 137,603 chars https://www.rotoballer.com/fantasy-football-start-em-sit-em-for-week-15-2026
 FAILED  NFL/sources/week-15/fftoday.md                       HTTP 307                           https://www.fftoday.com/articles/ff/26-ff-wk15.html
-OK      NFL/sources/week-15/4for4_startsit.md                UPDATED (changed since 2026-12-17 10:03) 75,068 chars https://www.4for4.com/2026/w15/fantasy-football-week-15-start-em-sit-em-every-game-previewed-hoopes-there-it
-OK      NFL/sources/week-15/fantasypros_news.md              UPDATED (changed since 2026-12-17 10:03) 29,081 chars https://www.fantasypros.com/nfl/player-news.php
-OK      NFL/sources/week-15/4for4_oline.md                   UPDATED (changed since 2026-12-17 10:03) 29,238 chars https://www.4for4.com/2026/w15/nfl-offensive-line-rankings-week-15-matchups-exploit
-OK      NFL/sources/week-15/rotoballer_betting.md            UPDATED (changed since 2026-12-17 10:03) 88,233 chars [today's 1 article(s)] https://www.rotoballer.com/nfl-betting-picks-player-props-and-parlays-for-thursday-night-football-2026-12/2008891
+OK      NFL/sources/week-15/4for4_startsit.md                UPDATED (changed since 2026-12-20 09:33) 72,468 chars https://www.4for4.com/2026/w15/fantasy-football-week-15-start-em-sit-em-every-game-previewed-hoopes-there-it
+OK      NFL/sources/week-15/fantasypros_news.md              UPDATED (changed since 2026-12-20 09:33) 29,504 chars https://www.fantasypros.com/nfl/player-news.php
+OK      NFL/sources/week-15/4for4_oline.md                   UPDATED (changed since 2026-12-20 09:33) 29,344 chars https://www.4for4.com/2026/w15/nfl-offensive-line-rankings-week-15-matchups-exploit
+OK      NFL/sources/week-15/rotoballer_betting.md            UPDATED (changed since 2026-12-20 09:33) 88,106 chars [today's 1 article(s)] https://www.rotoballer.com/nfl-betting-picks-player-props-and-parlays-for-thursday-night-football-2026-12/2008891
