@@ -1,10 +1,10 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-20 16:36 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-20 18:08 ET -->
 
 
 ---
 ## SOURCE: https://www.fanduel.com/research/nba-predictions-odds-12-20-2026
 
-Title: NBA Predictions, Odds and Betting Lines - December 20
+Title: NBA Predictions, Odds and Betting Lines - December 20 | FanDuel Research
 
 URL Source: https://www.fanduel.com/research/nba-predictions-odds-12-20-2026
 
@@ -329,7 +329,7 @@ START YOUR OWN WINNING STREAK
 
 ![Image 48: SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
 
-[See Promos](https://sportsbook.fanduel.com/promotions)
+[](https://www.fanduel.com/research/[slug])
 
 ![Image 49: Chevrons Texture](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe0b0a425fa82026919c0e289dd2624c153536b20-485x66.png&w=1080&q=100)
 
@@ -344,7 +344,7 @@ START YOUR OWN WINNING STREAK
 
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
 
-19h
+21h
 
 Subscribe to our newsletter
 
@@ -496,41 +496,41 @@ I confirm I am 21+ years of age
 
 ### Recent Stories
 
-[Miami (FL) vs Utah Prediction, Odds, Picks, Best Bets for Fiesta Bowl 2026](https://www.fanduel.com/research/miami-fl-vs-utah-fiesta-bowl-college-football-odds-picks-best-bets-12-30-2026)
+[4 Best Anytime Touchdown NFL Player Prop Bets for SNF Lions vs Vikings](https://www.fanduel.com/research/4-best-anytime-touchdown-nfl-player-prop-bets-for-snf-lions-vs-vikings)
+
+37m
+
+![Image 54: 4 Best Anytime Touchdown NFL Player Prop Bets for SNF Lions vs Vikings ](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F98d3c54501bab8c8aa0e40b1d7417e934d5dec3d-5292x3340.jpg%3Frect%3D156%2C0%2C4980%2C2700%26w%3D332%26h%3D180&w=330&q=100)
+
+[Capitals vs Maple Leafs NHL Prediction, Odds, Picks, Best Bets for Dec. 21](https://www.fanduel.com/research/capitals-vs-maple-leafs-prediction-nhl-odds-12-21-2026)
 
 1h
 
-![Image 54: Miami (FL) vs Utah Prediction, Odds, Picks, Best Bets for Fiesta Bowl 2026](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0122fb5f88a9b756aa1c351619382907b2b35505-7834x5223.jpg%3Frect%3D0%2C489%2C7834%2C4247%26w%3D332%26h%3D180&w=330&q=100)
+![Image 55: Capitals vs Maple Leafs NHL Prediction, Odds, Picks, Best Bets for Dec. 21](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdf43546ff177f268a9a6f5828ff59a8e238ad146-7392x4928.jpg%3Frect%3D0%2C460%2C7392%2C4008%26w%3D332%26h%3D180&w=330&q=100)
+
+[Lions vs Vikings Prediction, Odds, Picks, Props & Best Bets for NFL Sunday Night Football](https://www.fanduel.com/research/lions-vs-vikings-prediction-odds-picks-props-and-best-bets-for-nfl-sunday-night-football)
+
+2h
+
+![Image 56: Lions vs Vikings Prediction, Odds, Picks, Props & Best Bets for NFL Sunday Night Football](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F764b2affb54089aa511ac3249416b359b07299f8-5414x3610.jpg%3Frect%3D0%2C338%2C5414%2C2935%26w%3D332%26h%3D180&w=330&q=100)
+
+[Miami (FL) vs Utah Prediction, Odds, Picks, Best Bets for Fiesta Bowl 2026](https://www.fanduel.com/research/miami-fl-vs-utah-fiesta-bowl-college-football-odds-picks-best-bets-12-30-2026)
+
+3h
+
+![Image 57: Miami (FL) vs Utah Prediction, Odds, Picks, Best Bets for Fiesta Bowl 2026](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0122fb5f88a9b756aa1c351619382907b2b35505-7834x5223.jpg%3Frect%3D0%2C489%2C7834%2C4247%26w%3D332%26h%3D180&w=330&q=100)
 
 [Jets vs Cardinals Prediction, NFL Odds, NFL Picks, Props & 4 Best Bets Today for Week 15](https://www.fanduel.com/research/jets-vs-cardinals-prediction-nfl-odds-nfl-picks-props-and-4-best-bets-today-for-week-15)
 
-3h
+5h
 
-![Image 55: Jets vs Cardinals Prediction, NFL Odds, NFL Picks, Props & 4 Best Bets Today for Week 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff661052e3221ec08a4f047815334b000fa6109f1-2142x1428.jpg%3Frect%3D0%2C134%2C2142%2C1161%26w%3D332%26h%3D180&w=330&q=100)
+![Image 58: Jets vs Cardinals Prediction, NFL Odds, NFL Picks, Props & 4 Best Bets Today for Week 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff661052e3221ec08a4f047815334b000fa6109f1-2142x1428.jpg%3Frect%3D0%2C134%2C2142%2C1161%26w%3D332%26h%3D180&w=330&q=100)
 
 [NFL Predictions Today: Best NFL Late Slate Picks for This Afternoon](https://www.fanduel.com/research/nfl-predictions-today-late-slate-picks-week-15)
 
-3h
+5h
 
-![Image 56: NFL Predictions Today: Best NFL Late Slate Picks for This Afternoon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F44858fb50d7d9b60c4ae5931f9a990ae28267917-5511x3674.jpg%3Frect%3D454%2C0%2C4604%2C2496%26w%3D332%26h%3D180&w=330&q=100)
-
-[Cowboys vs Rams Prediction, NFL Props, NFL Odds, Picks & Best NFL Bets Today for Week 15](https://www.fanduel.com/research/cowboys-vs-rams-prediction-nfl-props-nfl-odds-picks-and-best-nfl-bets-today-for-week-15)
-
-4h
-
-![Image 57: Cowboys vs Rams Prediction, NFL Props, NFL Odds, Picks & Best NFL Bets Today for Week 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F57b68746e5586895c619b8870413981b1960a088-6348x4232.jpg%3Frect%3D0%2C395%2C6348%2C3442%26w%3D332%26h%3D180&w=330&q=100)
-
-[Broncos vs Raiders Prediction, NFL Odds, NFL Picks, Props, & 4 Best Bets for Week 15](https://www.fanduel.com/research/broncos-vs-raiders-prediction-nfl-odds-nfl-picks-props-and-4-best-bets-for-week-15)
-
-4h
-
-![Image 58: Broncos vs Raiders Prediction, NFL Odds, NFL Picks, Props, & 4 Best Bets for Week 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F4860de789f7665acb5fcc8653aace6df773e10d8-5826x3884.jpg%3Frect%3D0%2C363%2C5826%2C3159%26w%3D332%26h%3D180&w=330&q=100)
-
-[Falcons vs Commanders Prediction, 4 Best NFL Bets, Odds, Picks, & Props Today for Week 15](https://www.fanduel.com/research/falcons-vs-commanders-prediction-4-best-nfl-bets-odds-picks-and-props-today-for-week-15)
-
-4h
-
-![Image 59: Falcons vs Commanders Prediction, 4 Best NFL Bets, Odds, Picks, & Props Today for Week 15](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F06e73238bf5c478e8534292951929932ba0feebe-4896x3264.jpg%3Frect%3D314%2C0%2C4268%2C2314%26w%3D332%26h%3D180&w=330&q=100)
+![Image 59: NFL Predictions Today: Best NFL Late Slate Picks for This Afternoon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F44858fb50d7d9b60c4ae5931f9a990ae28267917-5511x3674.jpg%3Frect%3D454%2C0%2C4604%2C2496%26w%3D332%26h%3D180&w=330&q=100)
 
 Show more news
 
@@ -538,59 +538,21 @@ Show more news
 
 [View All](https://sportsbook.fanduel.com/promotions)
 
-![Image 60: Amazon Prime Video: Thursday Night Football](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F9%2F16%2F2026-09-16_17-31-11_600x300.jpg&w=1920&q=100)
+![Image 60: Refer-A-Friend Get Bonus Bets](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F9%2F29%2F2026-09-29_18-54-00_600x300.jpg&w=1920&q=100)
 
-[More Info](https://nj.sportsbook.fanduel.com/promotions?promoCode=APVTNFSTATIC0917)[Learn More](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
+[More Info](https://mo.sportsbook.fanduel.com/promotions?promoCode=RAF121126STAT)[Invite friends](https://sportsbook.fanduel.com/refer)
 
-![Image 61: NBA Parlay/SGP Profit Boost](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F15%2F2026-12-15_18-58-26_600x300.jpg&w=1920&q=100)
+![Image 61: Amazon Prime Video: Thursday Night Football](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F9%2F16%2F2026-09-16_17-31-11_600x300.jpg&w=1920&q=100)
 
-[More Info](https://ks.sportsbook.fanduel.com/promotions?promoCode=LONBAPARPBT1220)[Log In](https://sportsbook.fanduel.com/login)
+[More Info](https://tn.sportsbook.fanduel.com/promotions?promoCode=APVTNFSTATIC0917)[Learn More](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
 
 ![Image 62: Bet $5, Get $10 for 15 days](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F17%2F2026-12-17_14-22-13_600x300.jpg&w=1920&q=100)
 
-[More Info](https://az.sportsbook.fanduel.com/promotions?promoCode=ACQB5G10DL121826)[Join Now](https://va.sportsbook.fanduel.com/login?external-referrer-next=promotions%3FpromoCode%3DACQB5G10DL121826)
+[More Info](https://sd.sportsbook.fanduel.com/promotions?promoCode=ACQB5G10DL121826)[Join Now](https://va.sportsbook.fanduel.com/login?external-referrer-next=promotions%3FpromoCode%3DACQB5G10DL121826)
 
-![Image 63: Faceoff First Game Bonus Promotion](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F2%2F2026-12-02_21-20-52_600x300.jpg&w=1920&q=100)
+![Image 63: NFL SGP Profit Boost](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F16%2F2026-12-16_16-57-39_600x300.png&w=1920&q=100)
 
-[More Info](https://ny.sportsbook.fanduel.com/promotions?promoCode=FONCPAGG10120726)[Play Now](https://sportsbook.fanduel.com/faceoff)
-
-## More Articles You May Like
-
-[NBA](https://www.fanduel.com/research/nba)
-## [Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-
-13h
-
-Find Hawks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
-
-[![Image 64: Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F51627ef8b4f5bd966f74032b79e4aea4528eb7f5-3502x2335.jpg%3Frect%3D0%2C302%2C3502%2C1733%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-
-[NBA](https://www.fanduel.com/research/nba)
-## [Bucks vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-
-13h
-
-Find Bucks vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
-
-[![Image 65: Bucks vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F43e71cb69959bf2663c30917fce860ad9f3bf139-6132x4088.jpg%3Frect%3D0%2C527%2C6132%2C3034%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-
-[NBA](https://www.fanduel.com/research/nba)
-## [Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-
-17h
-
-Find Celtics vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
-
-[![Image 66: Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F660c4285220277894755c031d7e6291d434cd4b7-7491x4994.jpg%3Frect%3D0%2C644%2C7491%2C3707%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-
-[NBA](https://www.fanduel.com/research/nba)
-## [Clippers vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-
-17h
-
-Find Clippers vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
-
-[![Image 67: Clippers vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7077a06150d9e1f60a4b6eb81b97a48dc00463f6-5824x3276.jpg%3Frect%3D0%2C197%2C5824%2C2882%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
+[More Info](https://oh.sportsbook.fanduel.com/promotions?promoCode=LONFLPARPBT1220)[Log in](https://sportsbook.fanduel.com/login)
 
 *   ### ABOUT
 
@@ -726,33 +688,33 @@ Find Clippers vs. Pacers predictions, betting odds, moneyline, spread, over/unde
 
 © Betfair Interactive US LLC, 2026
 
-Gambling Problem? Call![Image 68: One Eight Hundred G A M B L E R](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/06b870aaf8c5e6b4ea9b3db90527d34e9144ad34-87x10.png?fit=max&w=600&h=600)or![Image 69: One Eight Hundred My Reset](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/c09e98cd9ff32c26d08d935739e6339aef50a4a9-87x8.png). Call![Image 70: Eight Eight Eight Seven Eight Nine Seven Seven Seven Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/a60b10d5292d0694bca33412097898ceb46beaa2-81x10.png?fit=max&w=600&h=600)or visit[ccpg.org/chat](https://ccpg.org/chat)(CT). Hope is here.[GamblingHelpLineMA.org](https://gamblinghelplinema.org/)or call![Image 71: Eight Hundred Three Two Seven Five Zero Five Zero](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/b339733068af2b92ac9fc0a7fc726d0e207b686f-83x12.png?fit=max&w=600&h=600)for 24/7 support (MA). Visit[www.mdgamblinghelp.org](https://www.mdgamblinghelp.org/)(MD). Call![Image 72: Eight Seven Seven Eight H O P E N Y](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/f4f96326463e6e46e182b387887c45136c88111b-89x10.png?fit=max&w=1200&h=1200)or text HOPENY (467369) (NY). 21+ (18+ D.C., WY) and present in select states (for KS, in affiliation with Kansas Star Casino). Call![Image 73: One Eight Seven Seven Seven Seven Zero Seven Eight Six Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/3569e988fe6c9c6016f2025af80305ad425a0afd-81x8.png)(LA).
+Gambling Problem? Call![Image 64: One Eight Hundred G A M B L E R](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/06b870aaf8c5e6b4ea9b3db90527d34e9144ad34-87x10.png?fit=max&w=600&h=600)or![Image 65: One Eight Hundred My Reset](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/c09e98cd9ff32c26d08d935739e6339aef50a4a9-87x8.png). Call![Image 66: Eight Eight Eight Seven Eight Nine Seven Seven Seven Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/a60b10d5292d0694bca33412097898ceb46beaa2-81x10.png?fit=max&w=600&h=600)or visit[ccpg.org/chat](https://ccpg.org/chat)(CT). Hope is here.[GamblingHelpLineMA.org](https://gamblinghelplinema.org/)or call![Image 67: Eight Hundred Three Two Seven Five Zero Five Zero](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/b339733068af2b92ac9fc0a7fc726d0e207b686f-83x12.png?fit=max&w=600&h=600)for 24/7 support (MA). Visit[www.mdgamblinghelp.org](https://www.mdgamblinghelp.org/)(MD). Call![Image 68: Eight Seven Seven Eight H O P E N Y](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/f4f96326463e6e46e182b387887c45136c88111b-89x10.png?fit=max&w=1200&h=1200)or text HOPENY (467369) (NY). 21+ (18+ D.C., WY) and present in select states (for KS, in affiliation with Kansas Star Casino). Call![Image 69: One Eight Seven Seven Seven Seven Zero Seven Eight Six Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/3569e988fe6c9c6016f2025af80305ad425a0afd-81x8.png)(LA).
 
 Persons under 21 are not permitted to engage in sports wagering. For customer support please[contact us](https://sportsbook.fanduel.com/support).
 
-[![Image 74: ROGA](https://cdn.sanity.io/images/pbwem9y5/ch_production/83fa764e05224a943f9e798ecc699768c087927e-200x200.webp)](https://www.responsibleonlinegaming.org/certification/)
+[![Image 70: ROGA](https://cdn.sanity.io/images/pbwem9y5/ch_production/83fa764e05224a943f9e798ecc699768c087927e-200x200.webp)](https://www.responsibleonlinegaming.org/certification/)
 
-![Image 75: 21+](https://cdn.sanity.io/images/pbwem9y5/ch_production/2c809da4a713e60852d48e93967fbe9ffebafa23-48x48.svg)
+![Image 71: 21+](https://cdn.sanity.io/images/pbwem9y5/ch_production/2c809da4a713e60852d48e93967fbe9ffebafa23-48x48.svg)
 
-![Image 76: ACH](https://cdn.sanity.io/images/pbwem9y5/ch_production/90f92c6e9715404acd947b770e6c685300a89246-80x48.svg)
+![Image 72: ACH](https://cdn.sanity.io/images/pbwem9y5/ch_production/90f92c6e9715404acd947b770e6c685300a89246-80x48.svg)
 
-![Image 77: ADG](https://cdn.sanity.io/images/pbwem9y5/ch_production/b371429b167187b22deaa5f6d92a13e588369645-352x46.svg)
+![Image 73: ADG](https://cdn.sanity.io/images/pbwem9y5/ch_production/b371429b167187b22deaa5f6d92a13e588369645-352x46.svg)
 
-![Image 78: GameOn](https://cdn.sanity.io/images/pbwem9y5/ch_production/4af5da9d6f3dc7ed2f2b3983f543fe8d773cba3a-162x40.svg)
+![Image 74: GameOn](https://cdn.sanity.io/images/pbwem9y5/ch_production/4af5da9d6f3dc7ed2f2b3983f543fe8d773cba3a-162x40.svg)
 
-![Image 79: Mastercard](https://cdn.sanity.io/images/pbwem9y5/ch_production/27c49e62deda03c3231c39df036d26f24b454279-80x48.svg)
+![Image 75: Mastercard](https://cdn.sanity.io/images/pbwem9y5/ch_production/27c49e62deda03c3231c39df036d26f24b454279-80x48.svg)
 
-![Image 80: pay-near-me](https://cdn.sanity.io/images/pbwem9y5/ch_production/4b31d5b5788fa070dc45f41aa722da1065c36728-84x46.svg)
+![Image 76: pay-near-me](https://cdn.sanity.io/images/pbwem9y5/ch_production/4b31d5b5788fa070dc45f41aa722da1065c36728-84x46.svg)
 
-![Image 81: Responsible_Gaming](https://cdn.sanity.io/images/pbwem9y5/ch_production/1f916614c98ab832b1843a0853bace4a1403c0cd-46x46.svg)
+![Image 77: Responsible_Gaming](https://cdn.sanity.io/images/pbwem9y5/ch_production/1f916614c98ab832b1843a0853bace4a1403c0cd-46x46.svg)
 
-![Image 82: Paypal](https://cdn.sanity.io/images/pbwem9y5/ch_production/d365026dc4b3329b90ae14b43a97661f3d8fb6b7-80x48.svg)
+![Image 78: Paypal](https://cdn.sanity.io/images/pbwem9y5/ch_production/d365026dc4b3329b90ae14b43a97661f3d8fb6b7-80x48.svg)
 
-![Image 83: sightline](https://cdn.sanity.io/images/pbwem9y5/ch_production/3733c1f0bf99e25c1978e8149c5c992d8eb358c0-156x46.svg)
+![Image 79: sightline](https://cdn.sanity.io/images/pbwem9y5/ch_production/3733c1f0bf99e25c1978e8149c5c992d8eb358c0-156x46.svg)
 
-![Image 84: Venmo](https://cdn.sanity.io/images/pbwem9y5/ch_production/8d0691e76cac389a74ecc8fd9a455428ff91e07c-80x48.svg)
+![Image 80: Venmo](https://cdn.sanity.io/images/pbwem9y5/ch_production/8d0691e76cac389a74ecc8fd9a455428ff91e07c-80x48.svg)
 
-![Image 85: Visa](https://cdn.sanity.io/images/pbwem9y5/ch_production/83e726365ab2a5dd51ef826824feeec24081abd7-74x44.svg)
+![Image 81: Visa](https://cdn.sanity.io/images/pbwem9y5/ch_production/83e726365ab2a5dd51ef826824feeec24081abd7-74x44.svg)
 
 [Back to top](https://www.fanduel.com/research/nba-predictions-odds-12-20-2026#)
 
@@ -772,7 +734,7 @@ START YOUR OWN WINNING STREAK
 # Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-18h
+19h
 Link
 ![Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F660c4285220277894755c031d7e6291d434cd4b7-7491x4994.jpg%3Frect%3D0%2C644%2C7491%2C3707%26w%3D964%26h%3D477&w=1920&q=100)
 ## Celtics vs. Pistons Game Info
@@ -825,22 +787,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Hawks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Bucks vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Celtics vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Clippers vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Clippers vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 
@@ -860,7 +822,7 @@ START YOUR OWN WINNING STREAK
 # Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-14h
+15h
 Link
 ![Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F51627ef8b4f5bd966f74032b79e4aea4528eb7f5-3502x2335.jpg%3Frect%3D0%2C302%2C3502%2C1733%26w%3D964%26h%3D477&w=1920&q=100)
 ## Hawks vs. Thunder Game Info
@@ -913,22 +875,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Hawks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Bucks vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Celtics vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Clippers vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Clippers vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 
@@ -948,7 +910,7 @@ START YOUR OWN WINNING STREAK
 # Cavaliers vs. Jazz Prediction, Odds, Picks, Best Bets for Dec. 20
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-18h
+19h
 Link
 ![Cavaliers vs. Jazz Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F22318cf83155a78e86034cc4300c1312d74b9952-3950x2634.jpg%3Frect%3D0%2C340%2C3950%2C1955%26w%3D964%26h%3D477&w=1920&q=100)
 ## Cavaliers vs. Jazz Game Info
@@ -1001,22 +963,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Hawks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Bucks vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Celtics vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Clippers vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Clippers vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 
@@ -1036,7 +998,7 @@ START YOUR OWN WINNING STREAK
 # Pelicans vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 20
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-18h
+19h
 Link
 ![Pelicans vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F44af78b795ffc173f48e31e3db5d221495cad858-5599x3919.jpg%3Frect%3D0%2C575%2C5599%2C2770%26w%3D964%26h%3D477&w=1920&q=100)
 ## Pelicans vs. Spurs Game Info
@@ -1089,22 +1051,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Hawks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Bucks vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Celtics vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Clippers vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Clippers vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 
@@ -1124,7 +1086,7 @@ START YOUR OWN WINNING STREAK
 # Grizzlies vs. Suns Prediction, Odds, Picks, Best Bets for Dec. 20
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-18h
+19h
 Link
 ![Grizzlies vs. Suns Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7535e83259a4282b68658449f71f6c7a4b12e6f7-8256x5504.jpg%3Frect%3D0%2C710%2C8256%2C4085%26w%3D964%26h%3D477&w=1920&q=100)
 ## Grizzlies vs. Suns Game Info
@@ -1177,22 +1139,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Hawks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Bucks vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Celtics vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Clippers vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Clippers vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 
@@ -1212,7 +1174,7 @@ START YOUR OWN WINNING STREAK
 # Raptors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 20
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-18h
+19h
 Link
 ![Raptors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbbef7917a2e8b6b7d8f8c297ad3c335a05463242-5466x3644.jpg%3Frect%3D0%2C470%2C5466%2C2705%26w%3D964%26h%3D477&w=1920&q=100)
 ## Raptors vs. Rockets Game Info
@@ -1265,22 +1227,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hawks vs. Thunder Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Hawks vs. Thunder predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/hawks-vs-thunder-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bucks vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-14h
+15h
 Find Bucks vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/bucks-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Celtics vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Celtics vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/celtics-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Clippers vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 20](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
-18h
+19h
 Find Clippers vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 20 NBA matchup.
 [](https://www.fanduel.com/research/clippers-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-20-2026)
 
