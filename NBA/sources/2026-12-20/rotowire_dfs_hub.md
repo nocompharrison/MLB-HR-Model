@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-20 16:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-20 17:03 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -81,9 +81,9 @@ _Implied_**123.0** _Spread_**-8.5**
 | SF  | Sam Merrill  | $3,900  | 21.0  |  
 | SG  | Donovan Mitchell  | $8,900  | 44.2  |  
 **SAC @ MIA**
-O/U 232.56:00 PM ET
+O/U 233.56:00 PM ET
 KingsExpectedAway
-_Implied_**109.5** _Spread_**+13.5**  
+_Implied_**109.5** _Spread_**+14.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Domantas Sabonis  | $7,600  | 39.8  |  
@@ -92,7 +92,7 @@ _Implied_**109.5** _Spread_**+13.5**
 | SF  | De'Andre Hunter  | $5,200  | 26.8  |  
 | SG  | Zach LaVine  | $5,700  | 31.4  |  
 HeatExpectedHome
-_Implied_**123.0** _Spread_**-13.5**  
+_Implied_**124.0** _Spread_**-14.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Bam Adebayo  | $8,200  | 40.1  |  

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-20 16:33 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-20 17:03 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Jabari Smith](https://www.rotowire.com/basketball/player/jabari-smith-5643)[Exits to locker room](https://www.rotowire.com/basketball/headlines/jabari-smith-injury-exits-to-locker-room-544669)
+**F** Houston Rockets
+Ankle
+December 20, 2026
+Smith (ankle) exited Sunday's game against Toronto, [Will Guillory of The Athletic](https://x.com/WillGuillory/status/2134761775782601033?a=t_bGuZZTnw_qex7hToQ&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
 [Day'Ron Sharpe](https://www.rotowire.com/basketball/player/dayron-sharpe-5418)[Returns Sunday](https://www.rotowire.com/basketball/headlines/dayron-sharpe-news-returns-sunday-544668)
 **C** Brooklyn Nets
@@ -193,14 +201,6 @@ Duren (hamstring) has been [ruled out](https://ak-static.cms.nba.com/referee/inj
 Achilles
 December 20, 2026
 Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, [Jack Azoulay-Haron of ClutchPoints.com](https://x.com/AzoulayHaron/status/2134713524819505264?a=KqRmPg13iXu8QHHRkdk&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Caris LeVert](https://www.rotowire.com/basketball/player/caris-levert-3914)[Won't suit up Sunday](https://www.rotowire.com/basketball/headlines/caris-levert-injury-wont-suit-up-sunday-544637)
-**G** Milwaukee Bucks
-Knee
-December 20, 2026
-LeVert (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_00PM.pdf) for Sunday's game against the Warriors.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
