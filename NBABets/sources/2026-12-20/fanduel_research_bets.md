@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-20 18:36 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-20 18:51 ET -->
 
 
 ---
@@ -744,7 +744,7 @@ Link
   * **Coverage:** NBCS-BOS, PCK-BOS, WMYD, and DAZN-DET
 
 
-The Boston Celtics (20-8) host the Detroit Pistons (16-11) after winning five home games in a row. The Celtics are favored by 9.5 points in the matchup, which tips at 8 p.m. ET on Sunday, December 20, 2026. The matchup has an over/under of 214.5.
+The Boston Celtics (20-8) are favored (-9.5) to continue a nine-game win streak when they host the Detroit Pistons (16-11) at 8 p.m. ET on Sunday, December 20, 2026 at TD Garden. The game airs on NBCS-BOS, PCK-BOS, WMYD, and DAZN-DET. The over/under is 214.5 for the matchup.
 ## Celtics vs. Pistons Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -754,30 +754,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Celtics win (62.8%)
 ## Celtics vs. Pistons Betting Trends
-  * The Celtics have compiled a 14-14-0 record against the spread this season.
+  * The Celtics have covered the spread in a matchup 14 times this season (14-14-0).
   * Against the spread, the Pistons are 15-12-0 this season.
-  * This season, Celtics games have hit the over 14 times out of 27 chances.
-  * Pistons games this season have hit the over on 14 of 27 set point totals (51.9%).
-  * Boston owns a worse record against the spread in home games (5-7-0) than it does on the road (9-7-0).
-  * The Celtics have eclipsed the total more often when playing at home, hitting the over in seven of 12 home matchups (58.3%). In away games, they have hit the over in seven of 16 games (43.8%).
-  * In 2026-27 against the spread, Detroit has a lower winning percentage at home (.500, 7-7-0 record) than on the road (.615, 8-5-0).
-  * In terms of the over/under, Pistons games have finished over more often at home (eight of 14, 57.1%) than away (six of 13, 46.2%).
+  * Celtics games have gone over the total 14 times out of 27 chances this season.
+  * Pistons games this year have gone over the total in 14 of 27 opportunities (51.9%).
+  * Against the spread, Boston has performed worse when playing at home, covering five times in 12 home games, and nine times in 16 road games.
+  * The Celtics have exceeded the over/under more consistently at home, hitting the over in seven of 12 home matchups (58.3%). In road games, they have hit the over in seven of 16 games (43.8%).
+  * Detroit has performed better against the spread on the road (8-5-0) than at home (7-7-0) this season.
+  * Pistons games have finished above the over/under more often at home (eight times out of 14) than away (six of 13) this year.
 
 
 ## Celtics Leaders
-  * Jayson Tatum averages 27.4 points, 7.1 rebounds and 7 assists.
-  * Paul George's numbers on the season are 18.4 points, 5 boards and 3.9 assists per game, shooting 43.7% from the field and 39.5% from downtown, with an average of 3 made treys.
-  * Derrick White's numbers on the season are 13.5 points, 3.2 rebounds and 5.1 assists per game, shooting 42.3% from the floor and 34.4% from beyond the arc, with an average of 2 made 3-pointers.
-  * Neemias Queta's numbers on the season are 10.7 points, 7.3 rebounds and 2.2 assists per contest, shooting 61.5% from the floor (sixth in NBA).
-  * Payton Pritchard's numbers on the season are 13.8 points, 2.8 rebounds and 4.3 assists per contest, shooting 42.1% from the field and 35.4% from downtown, with an average of 2.3 made treys.
+  * Jayson Tatum averages 27.4 points, 7.1 rebounds and 7.0 assists.
+  * Paul George averages 18.4 points, 5.0 rebounds and 3.9 assists.
+  * Derrick White is averaging 13.5 points, 5.1 assists and 3.2 boards.
+  * Neemias Queta's numbers on the season are 10.7 points, 7.3 rebounds and 2.2 assists per game, shooting 61.5% from the floor (sixth in league).
+  * Payton Pritchard is averaging 13.8 points, 2.8 boards and 4.3 assists. At the other end, he averages 0.7 steals and 0.1 blocked shots.
 
 
 ## Pistons Leaders
-  * Ausar Thompson's numbers on the season are 11.4 points, 8.6 rebounds and 5.5 assists per game. He is also draining 55.4% of his shots from the field.
-  * Daniss Jenkins' numbers on the season are 15 points, 3.3 rebounds and 4.4 assists per contest. He is making 43.6% of his shots from the floor and 40.5% from 3-point range, with an average of 2.4 triples.
-  * The Pistons receive 12.4 points per game from John Collins, plus 5.5 rebounds and 0.9 assists.
-  * The Pistons get 11.3 points per game from Paul Reed, plus 6.9 boards and 2.1 assists.
-  * Kevin Huerter's numbers on the season are 10 points, 3.1 rebounds and 3.1 assists per game. He is draining 44.1% of his shots from the floor and 30.7% from beyond the arc, with an average of 1.3 treys.
+  * Ausar Thompson's numbers on the season are 11.4 points, 8.6 rebounds and 5.5 assists per game. He is also sinking 55.4% of his shots from the floor.
+  * Daniss Jenkins' numbers on the season are 15.0 points, 3.3 boards and 4.4 assists per game. He is making 43.6% of his shots from the field and 40.5% from beyond the arc, with an average of 2.4 triples.
+  * Per game, John Collins gets the Pistons 12.4 points, 5.5 boards and 0.9 assists, plus 0.7 steals and 0.9 blocks.
+  * Paul Reed's numbers on the season are 11.3 points, 6.9 boards and 2.1 assists per game. He is making 56.4% of his shots from the field.
+  * Kevin Huerter's numbers on the season are 10.0 points, 3.1 rebounds and 3.1 assists per game. He is draining 44.1% of his shots from the field and 30.7% from 3-point range, with an average of 1.3 triples.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -832,7 +832,7 @@ Link
   * **Coverage:**
 
 
-The Oklahoma City Thunder (14-13) are favored by 1.5 points against the Atlanta Hawks (17-10) on Sunday, December 20, 2026 at 7 p.m. ET. The matchup airs on Atlanta Hawks. The matchup has an over/under of 228.5 points.
+The Atlanta Hawks (17-10) are only 1.5-point underdogs against the Oklahoma City Thunder (14-13) at State Farm Arena on Sunday, December 20, 2026. The game begins at 7 p.m. ET on Oklahoma City Thunder. The point total in the matchup is 229.5.
 ## Hawks vs. Thunder Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -842,30 +842,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Thunder win (55.4%)
 ## Hawks vs. Thunder Betting Trends
-  * The Thunder have gone 10-17-0 against the spread this season.
+  * The Thunder are 10-17-0 against the spread this season.
   * The Hawks are 13-14-0 against the spread this year.
-  * Thunder games have finished with a final combined score above the over/under 16 times this season.
-  * Hawks games this season have gone over the point total 13 times in 27 opportunities (48.1%).
-  * Oklahoma City has done a better job covering the spread at home (5-7-0) than it has in road games (5-10-0).
-  * The Thunder have exceeded the total in seven of 12 home games (58.3%). They've done better in road games, topping the total in nine of 15 matchups (60%).
-  * Atlanta has been better against the spread on the road (8-7-0) than at home (5-7-0) this year.
-  * Looking at the over/under, Hawks games have finished over more frequently at home (six of 12, 50%) than on the road (seven of 15, 46.7%).
+  * Games involving the Thunder have hit the over 16 times this season.
+  * Hawks games this season have eclipsed the over/under 13 times in 27 opportunities (48.1%).
+  * At home, Oklahoma City owns a better record against the spread (5-7-0) compared to its ATS record on the road (5-10-0).
+  * In terms of point totals, the Thunder hit the over less consistently at home, as they've eclipsed the total seven times in 12 opportunities this season (58.3%). In road games, they have hit the over nine times in 15 opportunities (60%).
+  * This season, Atlanta is 5-7-0 at home against the spread (.417 winning percentage). On the road, it is 8-7-0 ATS (.533).
+  * Looking at the over/under, Hawks games have finished over more frequently at home (six of 12, 50%) than away (seven of 15, 46.7%).
 
 
 ## Thunder Leaders
-  * Shai Gilgeous-Alexander is averaging 30.7 points, 5.2 assists and 4.2 rebounds.
-  * Isaiah Hartenstein's numbers on the season are 7.9 points, 10.9 boards and 3.6 assists per game, shooting 53.7% from the field.
-  * Jared McCain averages 14.9 points, 2.9 boards and 1.7 assists, shooting 43.5% from the floor and 33.9% from beyond the arc, with 2.3 made treys per game.
-  * Aday Mara is averaging 10.9 points, 1.9 assists and 7.8 boards.
-  * Kenrich Williams is averaging 8.5 points, 1.6 assists and 4.1 rebounds.
+  * Shai Gilgeous-Alexander averages 30.7 points, 4.2 rebounds and 5.2 assists, shooting 46.2% from the field and 36.0% from beyond the arc, with 2.3 made treys per game.
+  * Isaiah Hartenstein averages 7.9 points, 10.9 boards and 3.6 assists.
+  * Jared McCain is averaging 14.9 points, 1.7 assists and 2.9 rebounds.
+  * Aday Mara is averaging 10.9 points, 7.8 rebounds and 1.9 assists. At the other end, he averages 0.2 steals and 1.7 blocked shots (fourth in NBA).
+  * Kenrich Williams' numbers on the season are 8.5 points, 4.1 boards and 1.6 assists per game, shooting 44.3% from the field and 40.0% from downtown, with an average of 1.6 made 3-pointers.
 
 
 ## Hawks Leaders
-  * Dyson Daniels averages 9.4 points for the Hawks, plus 8.4 rebounds and 5.9 assists.
-  * Nickeil Alexander-Walker averages 20.9 points, 3.5 boards and 3 assists. He is also making 40% of his shots from the field and 33.6% from 3-point range, with 3.2 triples per contest (seventh in NBA).
-  * Onyeka Okongwu's numbers on the season are 14.2 points, 7.9 boards and 2.6 assists per contest. He is making 48% of his shots from the field and 31.8% from beyond the arc, with an average of 1.9 triples.
-  * Aaron Wiggins' numbers on the season are 13.7 points, 3.3 boards and 2.2 assists per contest. He is sinking 43.8% of his shots from the field and 39.8% from 3-point range, with an average of 2.7 triples.
-  * Per game, Kingston Flemings gets the Hawks 8.5 points, 3 rebounds and 5 assists, plus 0.7 steals and 0.2 blocks.
+  * Dyson Daniels' numbers on the season are 9.4 points, 8.4 boards and 5.9 assists per game. He is also draining 48.7% of his shots from the floor.
+  * Nickeil Alexander-Walker averages 20.9 points, 3.5 rebounds and 3.0 assists. He is also sinking 40.0% of his shots from the field and 33.6% from 3-point range, with 3.2 treys per game (seventh in league).
+  * Per game, Onyeka Okongwu provides the Hawks 14.2 points, 7.9 boards and 2.6 assists, plus 0.9 steals and 0.9 blocks.
+  * The Hawks are receiving 13.7 points, 3.3 boards and 2.2 assists per game from Aaron Wiggins.
+  * Kingston Flemings' numbers on the season are 8.5 points, 3.0 boards and 5.0 assists per contest. He is sinking 46.7% of his shots from the field.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1008,7 +1008,7 @@ Link
   * **Coverage:** Gulf Coast Sports, Pelicans+, and DAZN-SAS
 
 
-The New Orleans Pelicans (8-21) are heavy underdogs (+10.5) as they look to end a six-game home losing streak when they take on the San Antonio Spurs (23-6) on Sunday, December 20, 2026 at Smoothie King Center. The game airs at 7 p.m. ET on Gulf Coast Sports, Pelicans+, and DAZN-SAS. The matchup's over/under is set at 225.5.
+The New Orleans Pelicans (8-21) are heavy underdogs (+10.5) as they attempt to break a three-game losing streak when they host the San Antonio Spurs (23-6) at 7 p.m. ET on Sunday, December 20, 2026 at Smoothie King Center. The game airs on Gulf Coast Sports, Pelicans+, and DAZN-SAS. The matchup's point total is 225.5.
 ## Pelicans vs. Spurs Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1018,30 +1018,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Spurs win (80.3%)
 ## Pelicans vs. Spurs Betting Trends
-  * The Spurs have compiled an 11-18-0 record against the spread this season.
-  * The Pelicans have 17 wins against the spread in 29 games this season.
-  * Spurs games have finished with a final combined score above the over/under 11 times this season.
-  * Pelicans games this year have eclipsed the over/under 58.6% of the time (17 out of 29 games with a set point total).
-  * San Antonio owns a worse record against the spread when playing at home (5-10-0) than it does in road games (6-8-0).
-  * The Spurs have eclipsed the over/under less often when playing at home, hitting the over in five of 15 home matchups (33.3%). In away games, they have hit the over in six of 14 games (42.9%).
-  * Against the spread, New Orleans has had better results away (8-5-0) than at home (9-7-0).
-  * Looking at the over/under, Pelicans games have gone over 11 of 16 times at home (68.8%), and six of 13 on the road (46.2%).
+  * The Spurs have covered the spread 11 times this season (11-18-0).
+  * In the Pelicans' 29 games this year, they have 17 wins against the spread.
+  * This season, Spurs games have hit the over 11 times.
+  * Pelicans games this season have hit the over on 17 of 29 set point totals (58.6%).
+  * Against the spread, San Antonio has performed worse when playing at home, covering five times in 15 home games, and six times in 14 road games.
+  * The Spurs have eclipsed the total in five of 15 home games (33.3%). They've fared better on the road, eclipsing the total in six of 14 matchups (42.9%).
+  * New Orleans' winning percentage against the spread at home is .562 (9-7-0). Away, it is .615 (8-5-0).
+  * In terms of the over/under, Pelicans games have finished over more often at home (11 of 16, 68.8%) than away (six of 13, 46.2%).
 
 
 ## Spurs Leaders
-  * Victor Wembanyama averages 32 points, 12.6 boards and 3.1 assists.
-  * Stephon Castle averages 17.8 points, 5.4 rebounds and 6.9 assists.
-  * Dylan Harper averages 19.1 points, 4.8 boards and 4.4 assists.
-  * Devin Vassell's numbers on the season are 11.9 points, 3.7 boards and 2.9 assists per game, shooting 41.6% from the floor and 34.3% from beyond the arc, with an average of 1.8 made treys.
-  * Julian Champagnie is averaging 10.3 points, 4.6 rebounds and 1.6 assists. At the other end, he averages 0.8 steals and 0.6 blocked shots.
+  * Victor Wembanyama averages 32.0 points, 12.6 boards and 3.1 assists, shooting 53.3% from the field and 34.5% from downtown, with 2.2 made treys per contest.
+  * Stephon Castle's numbers on the season are 17.8 points, 5.4 boards and 6.9 assists per game, shooting 43.8% from the floor and 38.8% from downtown, with an average of 2.4 made 3-pointers.
+  * Dylan Harper averages 19.1 points, 4.8 boards and 4.4 assists, shooting 52.0% from the floor and 29.6% from beyond the arc, with 1.1 made 3-pointers per contest.
+  * Devin Vassell is averaging 11.9 points, 3.7 rebounds and 2.9 assists. At the other end, he averages 1.7 steals (sixth in NBA) and 0.6 blocked shots.
+  * Julian Champagnie averages 10.3 points, 4.6 rebounds and 1.6 assists, shooting 41.2% from the field and 37.3% from beyond the arc, with 2.6 made 3-pointers per game.
 
 
 ## Pelicans Leaders
-  * Zion Williamson is averaging 23.2 points, 5.7 boards and 3.1 assists for the Pelicans.
-  * Jeremiah Fears' numbers on the season are 15 points, 4.6 boards and 5.4 assists per game. He is draining 39.8% of his shots from the floor and 27% from 3-point range, with an average of 1.1 treys.
-  * The Pelicans get 20.3 points per game from Michael Porter Jr., plus 6.7 boards and 1.8 assists.
-  * Derik Queen averages 11.7 points, 7 rebounds and 2.1 assists. He is sinking 50% of his shots from the floor.
-  * Per game, Saddiq Bey gives the Pelicans 14.3 points, 4.4 boards and 2.5 assists, plus 0.9 steals and 0.3 blocks.
+  * Zion Williamson averages 23.2 points, 5.7 boards and 3.1 assists. He is also draining 58.4% of his shots from the field (10th in NBA).
+  * The Pelicans receive 15.0 points per game from Jeremiah Fears, plus 4.6 rebounds and 5.4 assists.
+  * Per game, Michael Porter Jr. gives the Pelicans 20.3 points, 6.7 boards and 1.8 assists, plus 1.0 steal and 0.4 blocks.
+  * Derik Queen's numbers on the season are 11.7 points, 7.0 rebounds and 2.1 assists per game. He is making 50.0% of his shots from the floor.
+  * The Pelicans are getting 14.3 points, 4.4 boards and 2.5 assists per game from Saddiq Bey.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
