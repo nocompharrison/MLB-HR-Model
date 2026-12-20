@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-20 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-20 16:33 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,62 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Yanic Konan Niederhauser](https://images.fantasypros.com/images/players/nba/6358/headshot/100x100.png)](https://www.fantasypros.com/nba/players/yanic-konan-niederhauser.php)
+C - LAC
+[» Rankings](https://www.fantasypros.com/nba/players/yanic-konan-niederhauser.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/yanic-konan-niederhauser.php)  
+[» More News](https://www.fantasypros.com/nba/news/yanic-konan-niederhauser.php)
+[Yanic Konan Niederhauser (toe) ruled out Sunday ](https://www.fantasypros.com/nba/news/628009/yanic-konan-niederhauser-toe-ruled-out-sunday.php)  
+
+Sun, Dec 20th 3:54pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Yanic Konan Niederhauser has been ruled out for Sunday’s game against the Pacers. 
+**_Fantasy Impact:_** Niederhauser remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Isaiah Jackson](https://images.fantasypros.com/images/players/nba/5358/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-jackson.php)
+F - LAC
+[» Rankings](https://www.fantasypros.com/nba/players/isaiah-jackson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/isaiah-jackson.php)  
+[» More News](https://www.fantasypros.com/nba/news/isaiah-jackson.php)
+[Isaiah Jackson (head) now probable Sunday ](https://www.fantasypros.com/nba/news/628008/isaiah-jackson-head-now-probable-sunday.php)  
+
+Sun, Dec 20th 3:53pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Isaiah Jackson is now probable for Sunday’s game against the Pacers.
+**_Fantasy Impact:_** Jackson is on track to be good to go after leaving Friday's game early. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Brandon Ingram](https://images.fantasypros.com/images/players/nba/3167/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-ingram.php)
+F - LAC
+[» Rankings](https://www.fantasypros.com/nba/players/brandon-ingram.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/brandon-ingram.php)  
+[» More News](https://www.fantasypros.com/nba/news/brandon-ingram.php)
+[Brandon Ingram (head) now probable Sunday ](https://www.fantasypros.com/nba/news/628007/brandon-ingram-head-now-probable-sunday.php)  
+
+Sun, Dec 20th 3:52pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Brandon Ingram is now probable for Sunday’s game against the Pacers.
+**_Fantasy Impact:_** Ingram is on track to be good to go after leaving Friday's game early. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Olivier-Maxence Prosper](https://images.fantasypros.com/images/players/nba/5999/headshot/100x100.png)](https://www.fantasypros.com/nba/players/olivier-maxence-prosper.php)
+F - MEM
+[» Rankings](https://www.fantasypros.com/nba/players/olivier-maxence-prosper.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/olivier-maxence-prosper.php)  
+[» More News](https://www.fantasypros.com/nba/news/olivier-maxence-prosper.php)
+[Olivier-Maxence Prosper (head) available Sunday ](https://www.fantasypros.com/nba/news/628006/olivier-maxence-prosper-head-available-sunday.php)  
+
+Sun, Dec 20th 3:51pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Olivier-Maxence Prosper is available for Sunday’s game against the Suns.
+**_Fantasy Impact:_** Prosper remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Goga Bitadze](https://images.fantasypros.com/images/players/nba/4473/headshot/100x100.png)](https://www.fantasypros.com/nba/players/goga-bitadze.php)
 C - ORL
 [» Rankings](https://www.fantasypros.com/nba/players/goga-bitadze.php)  
@@ -46,20 +102,6 @@ Sun, Dec 20th 3:16pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Dillon Brooks has been ruled out for Sunday’s game against the Grizzlies.
 **_Fantasy Impact:_** Brooks will be sidelined as expected after being listed as doubtful. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Olivier-Maxence Prosper](https://images.fantasypros.com/images/players/nba/5999/headshot/100x100.png)](https://www.fantasypros.com/nba/players/olivier-maxence-prosper.php)
-F - MEM
-[» Rankings](https://www.fantasypros.com/nba/players/olivier-maxence-prosper.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/olivier-maxence-prosper.php)  
-[» More News](https://www.fantasypros.com/nba/news/olivier-maxence-prosper.php)
-[Olivier-Maxence Prosper (head) now questionable Sunday ](https://www.fantasypros.com/nba/news/628000/olivier-maxence-prosper-head-now-questionable-sunday.php)  
-
-Sun, Dec 20th 3:15pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Olivier-Maxence Prosper is now questionable for Sunday’s game against the Suns.
-**_Fantasy Impact:_** Prosper is a late addition to the injury report. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -241,48 +283,6 @@ Sun, Dec 20th 1:17pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Joel Embiid did not practice on Sunday. (Source: [Adam Aaronson on Twitter](https://x.com/SixersAdam/status/2134697763510296928))
 **_Fantasy Impact:_** Embiid is managing an ankle injury. His status will need to be monitored heading into Monday's game against the Hornets. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dominick Barlow](https://images.fantasypros.com/images/players/nba/5470/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dominick-barlow.php)
-F - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/dominick-barlow.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dominick-barlow.php)  
-[» More News](https://www.fantasypros.com/nba/news/dominick-barlow.php)
-[Dominick Barlow (illness) misses practice Sunday ](https://www.fantasypros.com/nba/news/627979/dominick-barlow-illness-misses-practice-sunday.php)  
-
-Sun, Dec 20th 1:15pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Dominick Barlow did not practice on Sunday due to an illness. (Source: [Adam Aaronson on Twitter](https://x.com/SixersAdam/status/2134697763510296928))
-**_Fantasy Impact:_** Barlow will need to be monitored heading into Monday's game against the Hornets. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Davion Mitchell](https://images.fantasypros.com/images/players/nba/5332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/davion-mitchell.php)
-G - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/davion-mitchell.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/davion-mitchell.php)  
-[» More News](https://www.fantasypros.com/nba/news/davion-mitchell.php)
-[Davion Mitchell (hamstring) available Sunday ](https://www.fantasypros.com/nba/news/627978/davion-mitchell-hamstring-available-sunday.php)  
-
-Sun, Dec 20th 1:12pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Davion Mitchell is available for Sunday’s game against the Kings.
-**_Fantasy Impact:_** Mitchell is good to go after missing one game for the Heat. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Andrew Wiggins](https://images.fantasypros.com/images/players/nba/2945/headshot/100x100.png)](https://www.fantasypros.com/nba/players/andrew-wiggins.php)
-F - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/andrew-wiggins.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/andrew-wiggins.php)  
-[» More News](https://www.fantasypros.com/nba/news/andrew-wiggins.php)
-[Andrew Wiggins (personal) available Sunday ](https://www.fantasypros.com/nba/news/627976/andrew-wiggins-personal-available-sunday.php)  
-
-Sun, Dec 20th 1:11pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Andrew Wiggins is available for Sunday’s game against the Kings.
-**_Fantasy Impact:_** Wiggins will return from a one-game absence after being listed as questionable. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

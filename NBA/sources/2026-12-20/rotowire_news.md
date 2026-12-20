@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-20 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-20 16:33 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,21 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Day'Ron Sharpe](https://www.rotowire.com/basketball/player/dayron-sharpe-5418)[Returns Sunday](https://www.rotowire.com/basketball/headlines/dayron-sharpe-news-returns-sunday-544668)
+**C** Brooklyn Nets
+December 20, 2026
+Sharpe (undisclosed) returned to Sunday's game against the Wizards with 4:00 minutes remaining in the second quarter, per the broadcast.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Day'Ron Sharpe](https://www.rotowire.com/basketball/player/dayron-sharpe-5418)[Exits to locker room](https://www.rotowire.com/basketball/headlines/dayron-sharpe-injury-exits-to-locker-room-544667)
+**C** Brooklyn Nets
+Undisclosed
+December 20, 2026
+Sharpe (undisclosed) exited to the locker room in the second quarter of Sunday's game against Washington, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2134755519554551822?a=2tVvjIBJ1FwQ5Vv_5Nw&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
 [Ryan Dunn](https://www.rotowire.com/basketball/player/ryan-dunn-6276)[Starting versus Memphis](https://www.rotowire.com/basketball/headlines/ryan-dunn-news-starting-versus-memphis-544666)
 **F** Phoenix Suns
@@ -186,21 +201,6 @@ Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sund
 Knee
 December 20, 2026
 LeVert (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_00PM.pdf) for Sunday's game against the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Nate Ament](https://www.rotowire.com/basketball/player/nate-ament-6965)[Remaining out Sunday](https://www.rotowire.com/basketball/headlines/nate-ament-injury-remaining-out-sunday-544636)
-**F** Milwaukee Bucks
-Back
-December 20, 2026
-Ament (back) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_00PM.pdf) for Sunday's game against Golden State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Andrew Wiggins](https://www.rotowire.com/basketball/player/andrew-wiggins-3571)[Good to go Sunday](https://www.rotowire.com/basketball/headlines/andrew-wiggins-news-good-to-go-sunday-544634)
-**F** Miami Heat
-December 20, 2026
-Wiggins (personal) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_45PM.pdf) for Sunday's game against the Kings.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
