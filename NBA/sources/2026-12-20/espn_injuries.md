@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-20 18:05 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-20 18:33 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -401,6 +401,44 @@ Final
 
 Data Provided by Rotowire
 
+Sponsored Headlines
+
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Why Your Rotator Cuff Won’t Heal (What Most Doctors Miss)")
+
+Undo
+
+[](https://insisdomwitered.com/688f6376-16a0-4b31-959c-791e1e1908c0)[The Discreet Hearing Device Helping Over-50s Reclaim Clear Conversations Hearing Loss Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn More](https://insisdomwitered.com/688f6376-16a0-4b31-959c-791e1e1908c0 "The Discreet Hearing Device Helping Over-50s Reclaim Clear Conversations")
+
+Undo
+
+[](https://www.espn.com/nba/injuries)[One Resort, Endless Possibilities Atlantis Paradise Island | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-04-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%201:) Book Now](https://www.espn.com/nba/injuries "One Resort, Endless Possibilities")
+
+Undo
+
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[3 Materials South Carolina Officials Are Banning From Kitchens What do surgical implants and this breakthrough frying pan have in common? Discover how a unique, coating-free material is changing the way we make breakfast, preventing sticking without hidden chemicals.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "3 Materials South Carolina Officials Are Banning From Kitchens")
+
+Undo
+
+[](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready)[Get Tailgate Ready With Brock Purdy & Josh Hoover Brock Purdy and Josh Hoover team up for the perfect tailgate look.Ariat | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Read More](https://www.ariat.com/al/brock-purdy-and-josh-hoover-get-tailgate-ready "Get Tailgate Ready With Brock Purdy & Josh Hoover")
+
+Undo
+
+[](https://tkp.pupsreport.com/6ac661988ad6ab03ce900f98)[Forget Another Joint Chew — This Is What Finally Quiets A Limping Senior Dog Pupsreport | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://tkp.pupsreport.com/6ac661988ad6ab03ce900f98 "Forget Another Joint Chew — This Is What Finally Quiets A Limping Senior Dog")
+
+Undo
+
+[](https://insisdomwitered.com/688f6376-16a0-4b31-959c-791e1e1908c0)[Seniors Are Switching To This $79 Hearing Aid. (It's Not Just The Price, It's...A small, affordable hearing device is doing something many doctors didn't expect. It doesn't just help over-50s hear more clearly: it helps protect their mental sharpness and end-of-day energy, all without the $5,000 clinic markup.Hearing Loss Information | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://insisdomwitered.com/688f6376-16a0-4b31-959c-791e1e1908c0 "Seniors Are Switching To This $79 Hearing Aid. (It's Not Just The Price, It's...")
+
+Undo
+
+[](https://costcrow.com/products/-e2-99-a8-ef-b8-8fwearable-heated-blanket-8-heating-zones-3-heat-levels-1)[This Cozy Poncho Comes With Built-In Heat Zip into a hooded heated poncho and settle in for a cozy evening of reading, watching TV, or simply unwinding.Costcrow | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:) Shop Now](https://costcrow.com/products/-e2-99-a8-ef-b8-8fwearable-heated-blanket-8-heating-zones-3-heat-levels-1 "This Cozy Poncho Comes With Built-In Heat")
+
+Undo
+
+[](https://www.homes.com/homes-for-sale/acreage)[View Homes for Sale with Acreage Homes.com | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01-b:below%20content%20-%20dead%20end%20-%20nba%20|%20Card%203:)](https://www.homes.com/homes-for-sale/acreage "View Homes for Sale with Acreage")
+
+Undo
+
 ### NBA News
 
 [![Image 55: Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755722_600x400_3-2.jpg&w=220) ## Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week 76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week. * 1h * Kris Rhim](https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week)
@@ -410,6 +448,20 @@ Data Provided by Rotowire
 [![Image 57: Magic's Goga Bitadze out for season with ruptured pectoral tendon](https://a.espncdn.com/combiner/i?img=/photo/2026/1220/r1762453_600x400_3-2.jpg&w=220) ## Magic's Goga Bitadze out for season with ruptured pectoral tendon Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday. * 2h](https://www.espn.com/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon)
 
 [All NBA News](https://www.espn.com/nba/)
+
+Sponsored Headlines
+
+[](https://www.espn.com/nba/injuries)[2026 NFL Schedule: How to Watch Titans Games Live Is it their year? Follow live games, and find out.Paramount+ | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%201:) Learn more](https://www.espn.com/nba/injuries "2026 NFL Schedule: How to Watch Titans Games Live")
+
+Undo
+
+[](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1)[Toxic Cookware Is Being Banned - Here's The Safe Alternative A doctor threw out her non-stick pans, then spent six months failing to replace them. The answer came from a lab that can't risk contamination.Kitchen Story Time | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%202:) Learn More](https://trkv.plateful.co/9d69be7f-af0f-4c64-972f-c11863f9b1b1 "Toxic Cookware Is Being Banned - Here's The Safe Alternative")
+
+Undo
+
+[](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195)[Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)FootRenew | [Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:)[Sponsored](https://popup.taboola.com/en/?template=colorbox&utm_source=espnnetwork-espn&utm_medium=referral&utm_content=thumbs-feed-01:right%20rail%20-%20dead%20end%20-%20nba%20|%20Card%203:) Learn More](https://ad.rejuvacare.com/5b96808e-b94d-4032-a46b-958da4a70195 "Your Shoulder Isn’t Broken or Torn, It’s Actually Suffocating! (Here’s Why)")
+
+Undo
 
 ![Image 58: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 

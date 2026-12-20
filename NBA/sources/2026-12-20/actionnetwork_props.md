@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-sunday-december-20 | fetched: 2026-12-20 18:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-sunday-december-20 | fetched: 2026-12-20 18:33 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -89,22 +89,27 @@ Jayson Tatum Assists Escalator
 NBA
 [NBA Best Bets for Spurs vs Pelicans, Pistons vs Celtics, More (Sunday, December 20)](https://www.actionnetwork.com/nba/nba-best-bets-for-spurs-vs-pelicans-pistons-vs-celtics-more-sunday-december-20)
 Action Network Staff
-8 hours ago
+9 hours ago
 [![Spurs vs Pelicans Prediction, Pick, NBA Odds for Sunday, December 20](https://images.actionnetwork.com/blog/2026/12/san-antonio-spurs-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-sunday-december-20.jpg)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-sunday-december-20)
 NBA
 [Spurs vs Pelicans Prediction, Pick, NBA Odds for Sunday, December 20](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-sunday-december-20)
 Joe Dellera
-7 hours ago
+8 hours ago
 [![Pistons vs Celtics Prediction, Pick, NBA Odds for Sunday, December 20](https://images.actionnetwork.com/blog/2026/12/detroit-pistons-vs-boston-celtics-prediction-pick-nba-odds-for-sunday-december-20.jpg)](https://www.actionnetwork.com/nba/detroit-pistons-vs-boston-celtics-prediction-pick-nba-odds-for-sunday-december-20)
 NBA
 [Pistons vs Celtics Prediction, Pick, NBA Odds for Sunday, December 20](https://www.actionnetwork.com/nba/detroit-pistons-vs-boston-celtics-prediction-pick-nba-odds-for-sunday-december-20)
 Action Network Staff
-9 hours ago
+10 hours ago
 [![Pacers vs Clippers Prediction, Pick, NBA Odds for Sunday, December 20](https://images.actionnetwork.com/blog/2026/12/Pacers-Clippers-12202026.jpg)](https://www.actionnetwork.com/nba/indiana-pacers-vs-los-angeles-clippers-prediction-pick-nba-odds-for-sunday-december-20)
 NBA
 [Pacers vs Clippers Prediction, Pick, NBA Odds for Sunday, December 20](https://www.actionnetwork.com/nba/indiana-pacers-vs-los-angeles-clippers-prediction-pick-nba-odds-for-sunday-december-20)
 Michael Arinze
 7 hours ago
+[![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
+NBA
+[NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
+Evan Abrams
+Dec 19, 2026 EST
 [![Jazz vs Cavaliers Prediction, Pick, NBA Odds for Sunday, December 20](https://images.actionnetwork.com/blog/2026/12/Jazz-Cavaliers-12202026.jpg)](https://www.actionnetwork.com/nba/utah-jazz-vs-cleveland-cavaliers-prediction-pick-nba-odds-for-sunday-december-20)
 NBA
 [Jazz vs Cavaliers Prediction, Pick, NBA Odds for Sunday, December 20](https://www.actionnetwork.com/nba/utah-jazz-vs-cleveland-cavaliers-prediction-pick-nba-odds-for-sunday-december-20)
@@ -114,12 +119,7 @@ Matt Moore
 NBA
 [Kings vs Heat Prediction, Pick, NBA Odds for Sunday, December 20](https://www.actionnetwork.com/nba/sacramento-kings-vs-miami-heat-prediction-pick-nba-odds-for-sunday-december-20)
 Matt Moore
-9 hours ago
-[![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
-NBA
-[NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
-Evan Abrams
-Dec 19, 2026 EST
+10 hours ago
 [![Suns vs Grizzlies Prediction, Pick, NBA Odds for Sunday, December 20](https://images.actionnetwork.com/blog/2026/12/phoenix-suns-vs-memphis-grizzlies-prediction-pick-nba-odds-for-sunday-december-20.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-memphis-grizzlies-prediction-pick-nba-odds-for-sunday-december-20)
 NBA
 [Suns vs Grizzlies Prediction, Pick, NBA Odds for Sunday, December 20](https://www.actionnetwork.com/nba/phoenix-suns-vs-memphis-grizzlies-prediction-pick-nba-odds-for-sunday-december-20)
@@ -129,8 +129,8 @@ Matt Moore
 NBA
 [Rockets vs Raptors Prediction, Pick, NBA Odds for Sunday, December 20](https://www.actionnetwork.com/nba/houston-rockets-vs-toronto-raptors-prediction-pick-nba-odds-for-sunday-december-20)
 Action Network Staff
-8 hours ago
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=411b9b9e-dfbe-49fc-8ae0-829eee9b04f5&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0bb40836-f6d6-4a36-a2b4-6cc134e610fa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-20&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=233&tw_session_id=1797807773013-268854081&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=411b9b9e-dfbe-49fc-8ae0-829eee9b04f5&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0bb40836-f6d6-4a36-a2b4-6cc134e610fa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-20&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=233&tw_session_id=1797807773013-268854081&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=ce161410-b356-4af2-b77a-2a981bca0c1d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0bb40836-f6d6-4a36-a2b4-6cc134e610fa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-20&tw_engaged_ms=7402&tw_iframe_status=0&tw_pid_src=2&tw_session_count=233&tw_session_id=1797807773013-268854081&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=ce161410-b356-4af2-b77a-2a981bca0c1d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0bb40836-f6d6-4a36-a2b4-6cc134e610fa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-20&tw_engaged_ms=7402&tw_iframe_status=0&tw_pid_src=2&tw_session_count=233&tw_session_id=1797807773013-268854081&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=5a4b57a6-e9fe-4207-afc5-9c0b5ff18413&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dee19c80-ab58-471c-814d-dc30ae998267&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-20&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=233&tw_session_id=1797807773013-268854081&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=5a4b57a6-e9fe-4207-afc5-9c0b5ff18413&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dee19c80-ab58-471c-814d-dc30ae998267&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-20&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=233&tw_session_id=1797807773013-268854081&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=34efe89d-4f20-4f15-9c07-8225f4312633&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dee19c80-ab58-471c-814d-dc30ae998267&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-20&tw_engaged_ms=7494&tw_iframe_status=0&tw_pid_src=2&tw_session_count=233&tw_session_id=1797807773013-268854081&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=34efe89d-4f20-4f15-9c07-8225f4312633&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dee19c80-ab58-471c-814d-dc30ae998267&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-sunday-december-20&tw_engaged_ms=7494&tw_iframe_status=0&tw_pid_src=2&tw_session_count=233&tw_session_id=1797807773013-268854081&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

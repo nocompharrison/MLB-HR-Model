@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-20 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-20 18:33 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,37 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Tyler Herro](https://www.rotowire.com/basketball/player/tyler-herro-4780)[Questionable versus Golden State](https://www.rotowire.com/basketball/headlines/tyler-herro-injury-questionable-versus-golden-state-544696)
+**G** Milwaukee Bucks
+Back
+December 20, 2026
+Herro (back) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_15PM.pdf) for Sunday's game versus the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
+[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)[Out Sunday](https://www.rotowire.com/basketball/headlines/neemias-queta-injury-out-sunday-544695)
+**C** Boston Celtics
+Knee
+December 20, 2026
+Queta (knee) is out for Sunday's game against the Pistons, [Jack Simone of BostonSportsJournal.com](https://twitter.com/JackSimoneNBA/status/2134789472130830804) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Questionable for Monday](https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-questionable-for-monday-544694)
+**F** Minnesota Timberwolves
+Wrist
+December 20, 2026
+Shannon (wrist) is [questionable](https://x.com/Twolves_PR/status/2134783768191701360?a=AmJUJV7AYoztavtPRys&s=20) for Monday's game against Phoenix.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)[Paces Washington in loss](https://www.rotowire.com/basketball/headlines/anthony-davis-news-paces-washington-in-loss-544693)
+**C** Washington Wizards
+December 20, 2026
+Davis contributed 23 points (8-15 FG, 0-1 3Pt, 7-8 FT), nine rebounds, three assists, three steals and three blocks across 35 minutes in Sunday's 105-102 loss to the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
 [Bones Hyland](https://www.rotowire.com/basketball/player/bones-hyland-5397)[Iffy for Monday](https://www.rotowire.com/basketball/headlines/bones-hyland-injury-iffy-for-monday-544692)
 **G** Minnesota Timberwolves
@@ -171,37 +202,6 @@ Knueppel (hamstring) is listed as [out](https://ak-static.cms.nba.com/referee/in
 Illness
 December 20, 2026
 Barlow (illness) is [probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_00PM.pdf) for Monday's game against the Hornets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Jabari Smith](https://www.rotowire.com/basketball/player/jabari-smith-5643)[Won't return Sunday](https://www.rotowire.com/basketball/headlines/jabari-smith-injury-wont-return-sunday-544670)
-**F** Houston Rockets
-Ankle
-December 20, 2026
-Smith (ankle) won't return to Sunday's game versus Toronto, [Adam Wexler of Sportstalk 790 Houston](https://x.com/AdamJWexler/status/2134769694204920197?a=inigAUarHzsRblAxgJw&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Jabari Smith](https://www.rotowire.com/basketball/player/jabari-smith-5643)[Exits to locker room](https://www.rotowire.com/basketball/headlines/jabari-smith-injury-exits-to-locker-room-544669)
-**F** Houston Rockets
-Ankle
-December 20, 2026
-Smith (ankle) exited Sunday's game against Toronto, [Will Guillory of The Athletic](https://x.com/WillGuillory/status/2134761775782601033?a=t_bGuZZTnw_qex7hToQ&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Day'Ron Sharpe](https://www.rotowire.com/basketball/player/dayron-sharpe-5418)[Returns Sunday](https://www.rotowire.com/basketball/headlines/dayron-sharpe-news-returns-sunday-544668)
-**C** Brooklyn Nets
-December 20, 2026
-Sharpe (undisclosed) returned to Sunday's game against the Wizards with 4:00 minutes remaining in the second quarter, per the broadcast.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Day'Ron Sharpe](https://www.rotowire.com/basketball/player/dayron-sharpe-5418)[Exits to locker room](https://www.rotowire.com/basketball/headlines/dayron-sharpe-injury-exits-to-locker-room-544667)
-**C** Brooklyn Nets
-Undisclosed
-December 20, 2026
-Sharpe (undisclosed) exited to the locker room in the second quarter of Sunday's game against Washington, [Erik Slater of ClutchPoints.com](https://x.com/ErikSlater_/status/2134755519554551822?a=2tVvjIBJ1FwQ5Vv_5Nw&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

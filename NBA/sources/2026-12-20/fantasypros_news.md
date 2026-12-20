@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-20 18:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-20 18:33 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,118 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Landry Shamet](https://images.fantasypros.com/images/players/nba/3532/headshot/100x100.png)](https://www.fantasypros.com/nba/players/landry-shamet.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/landry-shamet.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/landry-shamet.php)  
+[» More News](https://www.fantasypros.com/nba/news/landry-shamet.php)
+[Landry Shamet (calf) ruled out Monday ](https://www.fantasypros.com/nba/news/628046/landry-shamet-calf-ruled-out-monday.php)  
+
+Sun, Dec 20th 6:29pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Landry Shamet has been ruled out for Monday’s game against the Cavaliers.
+**_Fantasy Impact:_** Shamet will remain sidelined for a third straight game for the Knicks. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jordan Clarkson](https://images.fantasypros.com/images/players/nba/2837/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-clarkson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jordan-clarkson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jordan-clarkson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jordan-clarkson.php)
+[Jordan Clarkson (foot) ruled out Monday ](https://www.fantasypros.com/nba/news/628045/jordan-clarkson-foot-ruled-out-monday.php)  
+
+Sun, Dec 20th 6:28pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jordan Clarkson has been ruled out for Monday’s game against the Cavaliers.
+**_Fantasy Impact:_** Clarkson remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Miles McBride](https://images.fantasypros.com/images/players/nba/5351/headshot/100x100.png)](https://www.fantasypros.com/nba/players/miles-mcbride.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/miles-mcbride.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/miles-mcbride.php)  
+[» More News](https://www.fantasypros.com/nba/news/miles-mcbride.php)
+[Miles McBride (groin) ruled out Monday ](https://www.fantasypros.com/nba/news/628044/miles-mcbride-groin-ruled-out-monday.php)  
+
+Sun, Dec 20th 6:28pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Miles McBride has been ruled out for Monday’s game against the Cavaliers.
+**_Fantasy Impact:_** McBride will remain sidelined for a fourth straight game. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Neemias Queta](https://images.fantasypros.com/images/players/nba/5349/headshot/100x100.png)](https://www.fantasypros.com/nba/players/neemias-queta.php)
+C - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/neemias-queta.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/neemias-queta.php)  
+[» More News](https://www.fantasypros.com/nba/news/neemias-queta.php)
+[Neemias Queta (knee) ruled out Sunday ](https://www.fantasypros.com/nba/news/628042/neemias-queta-knee-ruled-out-sunday.php)  
+
+Sun, Dec 20th 6:26pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Neemias Queta has been ruled out for Sunday’s game against the Pistons.
+**_Fantasy Impact:_** Mitchell Robinson should see the spot start in the absence of Queta. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tyler Herro](https://images.fantasypros.com/images/players/nba/4496/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyler-herro.php)
+G - MIL
+[» Rankings](https://www.fantasypros.com/nba/players/tyler-herro.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/tyler-herro.php)  
+[» More News](https://www.fantasypros.com/nba/news/tyler-herro.php)
+[Tyler Herro (spine) now questionable Sunday ](https://www.fantasypros.com/nba/news/628041/tyler-herro-spine-now-questionable-sunday.php)  
+
+Sun, Dec 20th 6:25pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Tyler Herro is now questionable for Sunday’s game against the Warriors.
+**_Fantasy Impact:_** Herro will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Andrew Wiggins](https://images.fantasypros.com/images/players/nba/2945/headshot/100x100.png)](https://www.fantasypros.com/nba/players/andrew-wiggins.php)
+F - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/andrew-wiggins.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/andrew-wiggins.php)  
+[» More News](https://www.fantasypros.com/nba/news/andrew-wiggins.php)
+[Andrew Wiggins (back) ruled out Sunday ](https://www.fantasypros.com/nba/news/628034/andrew-wiggins-back-ruled-out-sunday.php)  
+
+Sun, Dec 20th 5:55pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Andrew Wiggins has been ruled out for Sunday’s game against the Kings.
+**_Fantasy Impact:_** Wiggins will be sidelined after he was initially listed as questionable. Tim Hardaway Jr. should see some more run in his place. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaylin Williams](https://images.fantasypros.com/images/players/nba/5491/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylin-williams.php)
+C - OKC
+[» Rankings](https://www.fantasypros.com/nba/players/jaylin-williams.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylin-williams.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylin-williams.php)
+[Jaylin Williams (back) ruled out Sunday ](https://www.fantasypros.com/nba/news/628033/jaylin-williams-back-ruled-out-sunday.php)  
+
+Sun, Dec 20th 5:54pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaylin Williams has been ruled out for Sunday’s game against the Hawks.
+**_Fantasy Impact:_** Williams will be sidelined for a short-handed Oklahoma City front court after being listed as questionable. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Bryce McGowens](https://images.fantasypros.com/images/players/nba/5460/headshot/100x100.png)](https://www.fantasypros.com/nba/players/bryce-mcgowens.php)
+G - NOR
+[» Rankings](https://www.fantasypros.com/nba/players/bryce-mcgowens.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/bryce-mcgowens.php)  
+[» More News](https://www.fantasypros.com/nba/news/bryce-mcgowens.php)
+[Bryce McGowens (illness) available Sunday ](https://www.fantasypros.com/nba/news/628032/bryce-mcgowens-illness-available-sunday.php)  
+
+Sun, Dec 20th 5:53pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Bryce McGowens is available for Sunday’s game against the Spurs. 
+**_Fantasy Impact:_** McGowens is good to go as expected after being listed as probable. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Trendon Watford](https://images.fantasypros.com/images/players/nba/5216/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trendon-watford.php)
 F - NOR
 [» Rankings](https://www.fantasypros.com/nba/players/trendon-watford.php)  
@@ -172,118 +284,6 @@ Sun, Dec 20th 3:51pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Olivier-Maxence Prosper is available for Sunday’s game against the Suns.
 **_Fantasy Impact:_** Prosper remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Goga Bitadze](https://images.fantasypros.com/images/players/nba/4473/headshot/100x100.png)](https://www.fantasypros.com/nba/players/goga-bitadze.php)
-C - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/goga-bitadze.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/goga-bitadze.php)  
-[» More News](https://www.fantasypros.com/nba/news/goga-bitadze.php)
-[Goga Bitadze (pec) out for season](https://www.fantasypros.com/nba/news/628003/goga-bitadze-pec-out-season.php)  
-
-Sun, Dec 20th 3:20pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Goga Bitadze will miss the remainder of the season with a pectoral injury. (Source: [Jason Beede on Twitter](https://x.com/therealBeede/status/2134738111708209261))
-**_Fantasy Impact:_** Bitadze was injured during Saturday’s loss to the Hawks. Nikola Vučević could see more run with Franz Wagner and Paolo Banchero both sidelined. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Luke Kennard](https://images.fantasypros.com/images/players/nba/3331/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luke-kennard.php)
-G - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/luke-kennard.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/luke-kennard.php)  
-[» More News](https://www.fantasypros.com/nba/news/luke-kennard.php)
-[Luke Kennard (back) available Sunday ](https://www.fantasypros.com/nba/news/628002/luke-kennard-back-available-sunday.php)  
-
-Sun, Dec 20th 3:17pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Luke Kennard is available for Sunday’s game against the Grizzlies.
-**_Fantasy Impact:_** Kennard is good to go after being listed as questionable. He will return from a five-game absence. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dillon Brooks](https://images.fantasypros.com/images/players/nba/3352/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dillon-brooks.php)
-F - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/dillon-brooks.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dillon-brooks.php)  
-[» More News](https://www.fantasypros.com/nba/news/dillon-brooks.php)
-[Dillon Brooks (knee) ruled out Sunday ](https://www.fantasypros.com/nba/news/628001/dillon-brooks-knee-ruled-out-sunday.php)  
-
-Sun, Dec 20th 3:16pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Dillon Brooks has been ruled out for Sunday’s game against the Grizzlies.
-**_Fantasy Impact:_** Brooks will be sidelined as expected after being listed as doubtful. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Anthony Davis](https://images.fantasypros.com/images/players/nba/2746/headshot/100x100.png)](https://www.fantasypros.com/nba/players/anthony-davis.php)
-F - WAS
-[» Rankings](https://www.fantasypros.com/nba/players/anthony-davis.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/anthony-davis.php)  
-[» More News](https://www.fantasypros.com/nba/news/anthony-davis.php)
-[Anthony Davis (back) in starting lineup Sunday](https://www.fantasypros.com/nba/news/627996/anthony-davis-back-starting-lineup-sunday.php)  
-
-Sun, Dec 20th 2:41pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Anthony Davis (back) is off of the injury report and in the starting lineup for the Washington Wizards against the Brooklyn Nets Sunday. (Source: [Greg Finberg on Twitter](https://x.com/gregfinberg/status/2134725697176531076?a=jzA4zZp4atI65c2tFFA&s=46))
-**_Fantasy Impact:_** Davis is good to after carrying a questionable designation, boosting a Washington starting five against the Nets Sunday.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jakob Poeltl](https://images.fantasypros.com/images/players/nba/3172/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jakob-poeltl.php)
-C - TOR
-[» Rankings](https://www.fantasypros.com/nba/players/jakob-poeltl.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jakob-poeltl.php)  
-[» More News](https://www.fantasypros.com/nba/news/jakob-poeltl.php)
-[Jakob Poeltl (oblique) ruled out Sunday ](https://www.fantasypros.com/nba/news/627994/jakob-poeltl-oblique-ruled-out-sunday.php)  
-
-Sun, Dec 20th 2:16pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jakob Poeltl has been ruled out for Sunday's game against the Rockets. 
-**_Fantasy Impact:_** Poeltl will be sidelined after being listed as questionable. Collin Murray-Boyles should see more run in his place. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jamison Battle](https://images.fantasypros.com/images/players/nba/6264/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamison-battle.php)
-F - TOR
-[» Rankings](https://www.fantasypros.com/nba/players/jamison-battle.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jamison-battle.php)  
-[» More News](https://www.fantasypros.com/nba/news/jamison-battle.php)
-[Jamison Battle (back) available Sunday ](https://www.fantasypros.com/nba/news/627993/jamison-battle-back-available-sunday.php)  
-
-Sun, Dec 20th 2:14pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jamison Battle is available for Sunday’s game against the Rockets.
-**_Fantasy Impact:_** Battle is good to go after being listed as questionable. It is unclear if he will return to the starting lineup for the Raptors. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jamal Shead](https://images.fantasypros.com/images/players/nba/6201/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamal-shead.php)
-G - TOR
-[» Rankings](https://www.fantasypros.com/nba/players/jamal-shead.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jamal-shead.php)  
-[» More News](https://www.fantasypros.com/nba/news/jamal-shead.php)
-[Jamal Shead (illness) available Sunday ](https://www.fantasypros.com/nba/news/627992/jamal-shead-illness-available-sunday.php)  
-
-Sun, Dec 20th 2:13pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jamal Shead is available for Sunday’s game against the Rockets.
-**_Fantasy Impact:_** Shead is good to go after being listed as questionable. He could return to his reserve role with Jamison Battle available. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Scottie Barnes](https://images.fantasypros.com/images/players/nba/5318/headshot/100x100.png)](https://www.fantasypros.com/nba/players/scottie-barnes.php)
-F - TOR
-[» Rankings](https://www.fantasypros.com/nba/players/scottie-barnes.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/scottie-barnes.php)  
-[» More News](https://www.fantasypros.com/nba/news/scottie-barnes.php)
-[Scottie Barnes (knee) to be re-evaluated in one week](https://www.fantasypros.com/nba/news/627990/scottie-barnes-knee-to-be-re-evaluated-one-week.php)  
-
-Sun, Dec 20th 2:11pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Scottie Barnes will be re-evaluated in one week. (Source: [Blake Murphy on Twitter](https://x.com/BlakeMurphyODC/status/2134722745594503245))
-**_Fantasy Impact:_** Barnes injured his right knee during the Raptors loss to the Spurs earlier this week. There should be an update on his status next week. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
