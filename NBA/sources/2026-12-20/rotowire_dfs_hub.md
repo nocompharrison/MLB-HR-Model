@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-20 17:03 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-20 18:05 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, December 20 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (20) All NBA news Atlanta Hawks (OKC @ ATL) Boston Celtics (DET @ BOS) Brooklyn Nets (WSH @ BKN) Cleveland Cavaliers (UTA @ CLE) Detroit Pistons (DET @ BOS) Golden State Warriors (GSW @ MIL) Houston Rockets (HOU @ TOR) Indiana Pacers (IND @ LAC) Los Angeles Clippers (IND @ LAC) Memphis Grizzlies (PHX @ MEM) Miami Heat (SAC @ MIA) Milwaukee Bucks (GSW @ MIL) New Orleans Pelicans (SAN @ NOP) Oklahoma City Thunder (OKC @ ATL) Phoenix Suns (PHX @ MEM) Sacramento Kings (SAC @ MIA) San Antonio Spurs (SAN @ NOP) Toronto Raptors (HOU @ TOR) Utah Jazz (UTA @ CLE) Washington Wizards (WSH @ BKN)
-Houston RocketsHOU @ TOR - 3:30 PM ET
-**[Jabari Smith](https://www.rotowire.com/basketball/player/jabari-smith-5643)** _F_ Q _Top_ 4:30 PM ET
-#### Exits to locker room
-Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.
+Utah JazzUTA @ CLE - 6:00 PM ET
+**[Jusuf Nurkic](https://www.rotowire.com/basketball/player/jusuf-nurkic-3580)** _C_ 5:44 PM ET
+#### Starting Sunday
+Nurkic will start Sunday's game against the Cavaliers, independent writer Eric Spyropoulos reports.
 Analysis
-Smith inadvertently stepped on the foot of Alperen Sengun in the second quarter and turned his ankle. After getting up from the court, he limped to the locker room. Smith should be considered questionable to return. If he can't get back on the floor, Tari Eason will presumably see more minutes.
-Brooklyn NetsWSH @ BKN - 3:00 PM ET
-**[Day'Ron Sharpe](https://www.rotowire.com/basketball/player/dayron-sharpe-5418)** _C_ _Top_ 4:06 PM ET
-#### Returns Sunday
-Sharpe (undisclosed) returned to Sunday's game against the Wizards with 4:00 minutes remaining in the second quarter, per the broadcast.
+Nurkic came off the bench during Friday's game against the Celtics, but he will return to the starting lineup Sunday. In his last five games in a starting role, Nurkic averaged 7.4 points, 8.8 rebounds, 5.4 assists and 1.8 steals in 21.8 minutes per contest.
+Utah JazzUTA @ CLE - 6:00 PM ET
+**[Jaren Jackson](https://www.rotowire.com/basketball/player/jaren-jackson-4384)** _F_ _Top_ 5:43 PM ET
+#### Starting Sunday
+Jackson will start Sunday's game against the Cavaliers, per Eric Spyropoulos of the Jazz's official site.
 Analysis
-Sharpe got tangled up with an opposing player and briefly exited to the locker room before checking back in shortly thereafter.
-Brooklyn NetsWSH @ BKN - 3:00 PM ET
-**[Day'Ron Sharpe](https://www.rotowire.com/basketball/player/dayron-sharpe-5418)** _C_ _Top_ 4:02 PM ET
-#### Exits to locker room
-Sharpe (undisclosed) exited to the locker room in the second quarter of Sunday's game against Washington, Erik Slater of ClutchPoints.com reports.
+After missing 22 straight games and coming off the bench in each of the past three, Jackson will return to the starting five Sunday. Through seven regular-season appearances (four starts), he's averaging 15.3 points, 3.9 rebounds, 1.6 assists, 1.1 blocks and 0.9 steals in 22.0 minutes per showing.
+Utah JazzUTA @ CLE - 6:00 PM ET
+**[Jaxson Hayes](https://www.rotowire.com/basketball/player/jaxson-hayes-4771)** _C_ 5:40 PM ET
+#### Back to bench
+Hayes will come off the bench during Sunday's game against the Cavaliers, independent writer Eric Spyropoulos reports.
 Analysis
-Sharpe got tangled up with an opposing player before heading to the locker room. He can be considered questionable to return until more information comes to light.
-Phoenix SunsPHX @ MEM - 4:00 PM ET
-**[Ryan Dunn](https://www.rotowire.com/basketball/player/ryan-dunn-6276)** _F_ 3:37 PM ET
-#### Starting versus Memphis
-Dunn will start Sunday's game against the Grizzlies.
+Hayes started Friday's game against the Celtics, but he will return to a bench role Sunday. In his last five games in a reserve role, Hayes has averaged 12.0 points, 5.0 rebounds, 2.0 assists and 1.2 blocks in 21.6 minutes per contest.
+Utah JazzUTA @ CLE - 6:00 PM ET
+**[Isaiah Collier](https://www.rotowire.com/basketball/player/isaiah-collier-6260)** _G_ 5:40 PM ET
+#### Not starting Sunday
+Collier is not listed in the starting lineup for Sunday's game in Cleveland, Eric Spyropoulus reports.
 Analysis
-With Dillon Brooks (knee) ruled out, Dunn will make his first start of the season. In 16 starts during the 2025-26 campaign, the 23-year-old averaged 9.3 points, 5.4 rebounds, 2.1 assists and 1.3 steals over 25.6 minutes per contest.
-Los Angeles ClippersIND @ LAC - 10:00 PM ET
-**[Yanic Konan Niederhauser](https://www.rotowire.com/basketball/player/yanic-konan-niederhauser-6616)** _C_ OUT3:33 PM ET
-#### Ruled out against Indiana
-Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.
+Collier got the start for the first time this season in Friday's 144-129 loss to Boston. However, with Jaren Jackson and Jusuf Nurkic starting Sunday against Cleveland, Collier will return to a reserve role.
+Miami HeatSAC @ MIA - 6:00 PM ET
+**[Dru Smith](https://www.rotowire.com/basketball/player/dru-smith-5352)** _G_ 5:35 PM ET
+#### Sliding to second unit
+Smith won't start Sunday's game against the Kings.
 Analysis
-Niederhauser was initially listed as questionable but has since been downgraded for the first game of a back-to-back for the Clippers. However, with Isaiah Jackson (head) upgraded to probable, Niederhauser's absence won't be as massive of a blow to the rotation.
-Show 5 more (26 remaining)
+Davion Mitchell (hamstrings) is back in the lineup, pushing Smith to the second unit. He's averaged 1.8 points, 2.0 assists, 1.6 rebounds and 1.0 steals in 11.8 minutes per game over his last five appearances off the bench.
+Show 5 more (36 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -61,49 +61,45 @@ DraftKings FanDuel
 Main Slate - 6 games - 6:00 PM Dec 21 - Main Slate - 8 games - 7:00 PM (lineups pending) Main Slate - 3 games - 3:00 PM Main Slate - 3 games - 8:00 PM Dec 21 - Main Slate - 2 games - 10:00 PM (lineups pending) Main Slate - 2 games - 7:00 PM Dec 21 - Main Slate - 2 games - 7:30 PM (lineups pending) Dec 21 - Main Slate - 3 games - 8:00 PM (lineups pending) Dec 21 - Showdown - DEN @ LAC - 11:30 PM (lineups pending) Showdown - IND @ LAC - 11:00 PM Dec 21 - Showdown - DEN @ LAC - 10:30 PM (lineups pending) Showdown - IND @ LAC - 10:00 PM Dec 21 - Showdown - IND @ LAL - 10:00 PM (lineups pending) Dec 21 - Showdown - NYK @ CLE - 7:00 PM (lineups pending) Showdown - PHX @ MEM - 4:00 PM Showdown - UTA @ CLE - 6:00 PM Showdown - WSH @ BKN - 3:00 PM Main Slate - 6 games - 6:00 PM Dec 21 - Main Slate - 8 games - 7:00 PM (lineups pending) All games (6) UTA @ CLE - 6:00 PM ET SAC @ MIA - 6:00 PM ET OKC @ ATL - 7:00 PM ET SAS @ NOP - 7:00 PM ET DET @ BOS - 8:00 PM ET GSW @ MIL - 8:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **UTA @ CLE**
-O/U 237.56:00 PM ET
-JazzExpectedAway
-_Implied_**114.5** _Spread_**+8.5**  
+6:00 PM ET
+JazzConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Jusuf Nurkic  | $5,400  | 28.6  |  
-| PF  | Lauri Markkanen  | $6,300  | 31.3  |  
+| C  | Jusuf Nurkic  | $5,400  | 28.5  |  
+| PF  | Jaren Jackson  | $5,000  | 25.3  |  
 | PG  | Keyonte George  | $7,000  | 38.3  |  
-| SF  | Ace Bailey  | $5,700  | 28.6  |  
-| SG  | Svi Mykhailiuk  | $3,600  | 13.6  |  
-CavaliersExpectedHome
-_Implied_**123.0** _Spread_**-8.5**  
+| SF  | Lauri Markkanen  | $6,300  | 31.3  |  
+| SG  | Ace Bailey  | $5,700  | 28.6  |  
+CavaliersConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Jarrett Allen  | $6,100  | 30.6  |  
+| C  | Jarrett Allen  | $6,100  | 30.7  |  
 | PF  | Evan Mobley  | $7,300  | 38.3  |  
 | PG  | James Harden  | $7,800  | 39.3  |  
 | SF  | Sam Merrill  | $3,900  | 21.0  |  
 | SG  | Donovan Mitchell  | $8,900  | 44.2  |  
 **SAC @ MIA**
-O/U 233.56:00 PM ET
-KingsExpectedAway
-_Implied_**109.5** _Spread_**+14.5**  
+6:00 PM ET
+KingsConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Domantas Sabonis  | $7,600  | 39.8  |  
+| C  | Domantas Sabonis  | $7,600  | 39.7  |  
 | PF  | Precious Achiuwa  | $4,300  | 21.2  |  
 | PG  | Darius Acuff  | $9,100  | 40.8  |  
-| SF  | De'Andre Hunter  | $5,200  | 26.8  |  
+| SF  | De'Andre Hunter  | $5,200  | 26.7  |  
 | SG  | Zach LaVine  | $5,700  | 31.4  |  
-HeatExpectedHome
-_Implied_**124.0** _Spread_**-14.5**  
+HeatConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Bam Adebayo  | $8,200  | 40.1  |  
-| PF  | Giannis Antetokounmpo  | $11,200  | 57.3  |  
+| C  | Bam Adebayo  | $8,200  | 40.2  |  
+| PF  | Giannis Antetokounmpo  | $11,200  | 57.7  |  
 | PG  | Davion Mitchell  | $6,800  | 33.8  |  
-| SF  | Pelle Larsson  | $4,300  | 23.2  |  
-| SG  | Klay Thompson  | $4,900  | 26.0  |  
+| SF  | Pelle Larsson  | $4,300  | 23.3  |  
+| SG  | Klay Thompson  | $4,900  | 26.1  |  
 **OKC @ ATL**
 O/U 229.57:00 PM ET
 ThunderExpectedAway
-_Implied_**115.5** _Spread_**-1.5**  
+_Implied_**114.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Isaiah Hartenstein  | $6,100  | 34.4  |  
@@ -112,7 +108,7 @@ _Implied_**115.5** _Spread_**-1.5**
 | SF  | Kenrich Williams  | $4,400  | 23.8  |  
 | SG  | Jared McCain  | $5,100  | 26.7  |  
 HawksExpectedHome
-_Implied_**114.0** _Spread_**+1.5**  
+_Implied_**115.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,700  | 33.5  |  
@@ -121,24 +117,24 @@ _Implied_**114.0** _Spread_**+1.5**
 | SF  | Dyson Daniels  | $8,100  | 35.4  |  
 | SG  | Nickeil Alexander-Walker  | $7,200  | 38.0  |  
 **SAS @ NOP**
-O/U 224.57:00 PM ET
+O/U 225.57:00 PM ET
 SpursExpectedAway
-_Implied_**117.5** _Spread_**-10.5**  
+_Implied_**118.0** _Spread_**-10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Victor Wembanyama  | $12,200  | 76.6  |  
 | PF  | Devin Vassell  | $5,400  | 27.5  |  
-| PG  | Dylan Harper  | $6,900  | 34.8  |  
+| PG  | Dylan Harper  | $6,900  | 34.7  |  
 | SF  | Julian Champagnie  | $4,900  | 26.9  |  
 | SG  | Stephon Castle  | $8,300  | 45.3  |  
 PelicansExpectedHome
-_Implied_**107.0** _Spread_**+10.5**  
+_Implied_**107.5** _Spread_**+10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Yves Missi  | $4,100  | 18.0  |  
 | PF  | Zion Williamson  | $8,000  | 35.9  |  
 | PG  | Jeremiah Fears  | $6,000  | 29.1  |  
-| SF  | Michael Porter  | $7,100  | 35.2  |  
+| SF  | Michael Porter  | $7,100  | 35.3  |  
 | SG  | Jalen Green  | $5,300  | 15.3  |  
 **DET @ BOS**
 O/U 214.58:00 PM ET
@@ -155,7 +151,7 @@ CelticsExpectedHome
 _Implied_**112.0** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Neemias QuetaQ  | $5,700  | 21.5  |  
+| C  | Neemias QuetaQ  | $5,700  | 21.4  |  
 | PF  | Paul George  | $7,700  | 32.2  |  
 | PG  | Derrick White  | $6,400  | 28.2  |  
 | SF  | Jayson Tatum  | $10,600  | 46.6  |  
@@ -192,14 +188,14 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Victor WembanyamaSAS - C  | @ NOP  | $12,200  | 37  | 76.6  | **6.28**  |  
-| 2  |  Andrew WigginsMIA - SF  | vs SAC  | $3,200  | 24  | 19.0  | **5.93**  |  
+| 2  |  Andrew WigginsOUTMIA - SF  | vs SAC  | $3,200  | 24  | 19.0  | **5.95**  |  
 | 3  |  Charles BasseyGSW - C  | @ MIL  | $4,900  | 23  | 28.6  | **5.83**  |  
 | 4  |  Kyle KuzmaMIL - PF  | vs GSW  | $4,800  | 30  | 27.9  | **5.82**  |  
-| 5  |  Kingston FlemingsATL - PG  | vs OKC  | $5,300  | 33  | 30.4  | **5.73**  |  
+| 5  |  Kingston FlemingsATL - PG  | vs OKC  | $5,300  | 33  | 30.4  | **5.74**  |  
 | 6  |  Jock LandaleATL - C  | vs OKC  | $3,700  | 20  | 21.1  | **5.71**  |  
 | 7  |  Isaiah HartensteinOKC - C  | @ ATL  | $6,100  | 30  | 34.4  | **5.63**  |  
 | 8  |  Aday MaraOKC - PF  | @ ATL  | $6,300  | 30  | 35.2  | **5.59**  |  
-| 9  |  Zach LaVineSAC - SG  | @ MIA  | $5,700  | 32  | 31.4  | **5.51**  |  
+| 9  |  Zach LaVineSAC - SG  | @ MIA  | $5,700  | 32  | 31.3  | **5.50**  |  
 | 10  |  Julian ChampagnieSAS - SG  | @ NOP  | $4,900  | 34  | 26.9  | **5.50**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
@@ -218,27 +214,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−15−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)LandaleJakucionisFearsWembanyamaJacksonWareDort
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)LandaleJakucionisFearsWembanyamaJacksonWareDort
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** OKC@ATL, DET@BOS, UTA@CLE, GSW@MIL, SAC@MIA, SAS@NOP  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Jock LandaleATL · C · OKC@ATL  | $3,700  | 3.7  | 21.1  | **35.2**  |   | +8.9  | +20  | 98  |  
-| 2  |  Kasparas JakucionisMIL · PG/SG · GSW@MIL  | $3,200  | 0.6  | 17.1  | **28.6**  |   | +5.6  | +23  | 93  |  
-| 3  |  Jeremiah FearsNOP · PG · SAS@NOP  | $6,000  | 10.2  | 29.1  | **48.0**  |   | +6.3  | +18  | 93  |  
-| 4  |  Victor WembanyamaSAS · C · SAS@NOP  | $12,200  | 42.2  | 76.6  | **96.7**  |   | +13.6  | +11  | 93  |  
-| 5  |  Pelle LarssonMIA · SG/SF · SAC@MIA  | $4,300  | 4.3  | 23.2  | **36.8**  |   | +6.5  | +16  | 92  |  
-| 6  |  Dylan CardwellSAC · C · SAC@MIA  | $3,000  | 2.0  | 15.4  | **27.3**  |   | +5.7  | +18  | 92  |  
-| 7  |  Jaren JacksonUTA · PF/C · UTA@CLE  | $5,000  | 6.6  | 25.3  | **41.1**  |   | +6.1  | +17  | 91  |  
-| 8  |  Kel'el WareMIL · PF/C · GSW@MIL  | $6,900  | 15.1  | 37.8  | **56.1**  |   | +8.4  | +10  | 91  |  
-| 9  |  Luguentz DortATL · SF/PF · OKC@ATL  | $4,400  | 6.8  | 23.8  | **37.6**  |   | +6.6  | +6  | 85  |  
-| 10  |  Dylan HarperSAS · PG/SG · SAS@NOP  | $6,900  | 14.8  | 34.8  | **53.3**  |   | +5.7  | +8  | 85  |  
-| 11  |  Harrison BarnesSAS · SG/SF · SAS@NOP  | $3,200  | 0.0  | 15.1  | **25.0**  |   | +2.1  | +19  | 82  |  
-| 12  |  Gui SantosGSW · SF · GSW@MIL  | $4,200  | 4.9  | 22.5  | **34.9**  |   | +5.2  | +8  | 81  |  
-| 13  |  Peyton WatsonCLE · SF/PF · UTA@CLE  | $4,600  | 2.3  | 20.6  | **33.8**  |   | +1.5  | +22  | 81  |  
-| 14  |  Kyle KuzmaMIL · PF · GSW@MIL  | $4,800  | 11.2  | 27.9  | **43.7**  |   | +10.0  | +2  | 80  |  
-| 15  |  Stephon CastleSAS · SG · SAS@NOP  | $8,300  | 19.5  | 45.3  | **62.5**  |   | +5.5  | +7  | 80  |  
+| 1  |  Jock LandaleATL · C · OKC@ATL  | $3,700  | 3.7  | 21.1  | **34.2**  |   | +8.1  | +17  | 95  |  
+| 2  |  Kasparas JakucionisMIL · PG/SG · GSW@MIL  | $3,200  | 0.6  | 17.1  | **28.6**  |   | +5.9  | +25  | 94  |  
+| 3  |  Jeremiah FearsNOP · PG · SAS@NOP  | $6,000  | 10.2  | 29.1  | **48.0**  |   | +6.3  | +20  | 93  |  
+| 4  |  Dylan CardwellSAC · C · SAC@MIA  | $3,000  | 2.1  | 15.5  | **27.3**  |   | +6.0  | +20  | 93  |  
+| 5  |  Victor WembanyamaSAS · C · SAS@NOP  | $12,200  | 42.7  | 76.6  | **96.7**  |   | +12.8  | +12  | 93  |  
+| 6  |  Jaren JacksonUTA · PF/C · UTA@CLE  | $5,000  | 6.6  | 25.3  | **41.1**  |   | +6.2  | +19  | 92  |  
+| 7  |  Kel'el WareMIL · PF/C · GSW@MIL  | $6,900  | 15.1  | 37.8  | **56.1**  |   | +8.2  | +12  | 92  |  
+| 8  |  Pelle LarssonMIA · SG/SF · SAC@MIA  | $4,300  | 4.8  | 23.3  | **36.8**  |   | +6.7  | +16  | 92  |  
+| 9  |  Luguentz DortATL · SF/PF · OKC@ATL  | $4,400  | 6.8  | 23.8  | **37.6**  |   | +6.7  | +9  | 85  |  
+| 10  |  Dylan HarperSAS · PG/SG · SAS@NOP  | $6,900  | 14.8  | 34.7  | **53.3**  |   | +5.5  | +10  | 84  |  
+| 11  |  Harrison BarnesSAS · SG/SF · SAS@NOP  | $3,200  | 0.0  | 15.1  | **25.0**  |   | +2.3  | +21  | 84  |  
+| 12  |  Gui SantosGSW · SF · GSW@MIL  | $4,200  | 4.9  | 22.5  | **34.9**  |   | +5.4  | +10  | 83  |  
+| 13  |  Peyton WatsonCLE · SF/PF · UTA@CLE  | $4,600  | 2.3  | 20.6  | **33.8**  |   | +1.6  | +24  | 82  |  
+| 14  |  Ousmane DiengMIL · SF/PF · GSW@MIL  | $4,400  | 5.3  | 23.0  | **35.6**  |   | +4.8  | +9  | 81  |  
+| 15  |  Kyle KuzmaMIL · PF · GSW@MIL  | $4,800  | 11.2  | 27.9  | **43.7**  |   | +10.1  | +4  | 81  |  
 Show all 106 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 6:00 PM ET · 6 games slate · 2026-12-20.
 ## **NBA Injury Report**

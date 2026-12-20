@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-20 16:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-20 18:05 ET -->
 
 
 ---
@@ -414,7 +414,7 @@ Both Paolo Banchero (ankle) and Franz Wagner (ankle) will remain sidelined for t
 
 [![Image 50: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/kalshi_sc)[O/U Points Scored (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/kalshi_sc)[24.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/kalshi_sc)
 
-[![Image 51: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/polymarket_sc)[O/U Total Rebounds (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/polymarket_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/polymarket_sc)
+[![Image 51: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/kalshi_sc)[O/U Total Rebounds (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/kalshi_sc)
 
 [![Image 52: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662814/kalshi_sc)[O/U Total Assists (@ MIA)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662814/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662814/kalshi_sc)
 
@@ -1678,7 +1678,7 @@ Without further ado, let’s dive into a trio of player props for Wednesday’s 
 
 ![Image 41](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10189.png)Neemias Queta
 
-[![Image 42: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/underdog_sc)[O/U Points Scored (vs. DET)](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/underdog_sc)[9.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/underdog_sc)
+[![Image 42: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/underdog_sc)[O/U Points Scored (vs. DET)](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/underdog_sc)[8.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/underdog_sc)
 
 [![Image 43: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/underdog_sc)[O/U Total Rebounds (vs. DET)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/underdog_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/underdog_sc)
 
@@ -1700,7 +1700,7 @@ Queta has a 19.1% usage rate without White on the floor this season, as well as 
 
 [![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/kalshi_sc)[O/U Points Scored (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/kalshi_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662817/kalshi_sc)
 
-[![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/kalshi_sc)[O/U Total Rebounds (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/kalshi_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/kalshi_sc)
+[![Image 48: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/polymarket_sc)[O/U Total Rebounds (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/polymarket_sc)[3.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662817/polymarket_sc)
 
 [![Image 49: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662817/underdog_sc)[O/U Total Assists (@ BOS)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662817/underdog_sc)[4.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662817/underdog_sc)
 
@@ -2330,9 +2330,9 @@ Without further ado, let’s dive into a pair of player props for Tuesday’s ac
 
 ![Image 41](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10218.png)Stephon Castle
 
-[![Image 42: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662816/underdog_sc)[O/U Points Scored (@ NOP)](https://lineups.go.metabet.io/bet/nba_game_player_points/662816/underdog_sc)[17.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662816/underdog_sc)
+[![Image 42: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662816/polymarket_sc)[O/U Points Scored (@ NOP)](https://lineups.go.metabet.io/bet/nba_game_player_points/662816/polymarket_sc)[17.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662816/polymarket_sc)
 
-[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662816/kalshi_sc)[O/U Total Rebounds (@ NOP)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662816/kalshi_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662816/kalshi_sc)
+[![Image 43: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662816/polymarket_sc)[O/U Total Rebounds (@ NOP)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662816/polymarket_sc)[5.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662816/polymarket_sc)
 
 [![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662816/kalshi_sc)[O/U Total Assists (@ NOP)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662816/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662816/kalshi_sc)
 
@@ -2969,9 +2969,9 @@ The Heat have been gashed by point guards all season, conceding an Eastern Confe
 
 ![Image 41](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10207.png)Davion Mitchell
 
-[![Image 42: Underdog](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/underdog.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/underdog_sc)[O/U Points Scored (vs. SAC)](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/underdog_sc)[13.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/underdog_sc)
+[![Image 42: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/kalshi_sc)[O/U Points Scored (vs. SAC)](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/kalshi_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662814/kalshi_sc)
 
-[![Image 43: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/polymarket_sc)[O/U Total Rebounds (vs. SAC)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/polymarket_sc)[2.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/polymarket_sc)
+[![Image 43: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/kalshi_sc)[O/U Total Rebounds (vs. SAC)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/kalshi_sc)[1.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662814/kalshi_sc)
 
 [![Image 44: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662814/kalshi_sc)[O/U Total Assists (vs. SAC)](https://lineups.go.metabet.io/bet/nba_game_player_assists/662814/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_assists/662814/kalshi_sc)
 
@@ -2989,7 +2989,7 @@ The Bulls have been almost as vulnerable to point guard production as the Heat, 
 
 ![Image 46](https://metabet.static.areyouwatchingthis.com/03325fb169d4ca908f52c07a4505bb8f/images/teams/80x80/10187.png)Onyeka Okongwu
 
-[![Image 47: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662815/kalshi_sc)[O/U Points Scored (vs. OKC)](https://lineups.go.metabet.io/bet/nba_game_player_points/662815/kalshi_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662815/kalshi_sc)
+[![Image 47: Polymarket](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/polymarket.svg)](https://lineups.go.metabet.io/bet/nba_game_player_points/662815/polymarket_sc)[O/U Points Scored (vs. OKC)](https://lineups.go.metabet.io/bet/nba_game_player_points/662815/polymarket_sc)[14.5](https://lineups.go.metabet.io/bet/nba_game_player_points/662815/polymarket_sc)
 
 [![Image 48: Kalshi](https://go.metabet.io/03325fb169d4ca908f52c07a4505bb8f/img/sportsbooks/square/kalshi.svg)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662815/kalshi_sc)[O/U Total Rebounds (vs. OKC)](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662815/kalshi_sc)[7.5](https://lineups.go.metabet.io/bet/nba_game_player_rebounds/662815/kalshi_sc)
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-20 16:33 ET -->
+<!-- source: https://www.espn.com/nba/injuries | fetched: 2026-12-20 18:05 ET -->
 
 Title: NBA Injury Status - 2026-27 Season - ESPN
 
@@ -9,32 +9,32 @@ Markdown Content:
 
 Skip to main content Skip to navigation
 
-[](https://www.espn.com/nba/game/_/gameId/401910149)
-
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910149)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910149)
-
-*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/wsh.png&w=32&h=32&scale=crop&cquality=40&location=origin)WSH  43  
-*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN  39  
-
-4:16 - 2nd
-
 [](https://www.espn.com/nba/game/_/gameId/401910150)
 
 [Gamecast](https://www.espn.com/nba/game/_/gameId/401910150)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910150)
 
-*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/hou.png&w=32&h=32&scale=crop&cquality=40&location=origin)HOU  23  
-*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  26  
+*   ![Image 2](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/hou.png&w=32&h=32&scale=crop&cquality=40&location=origin)HOU  103  
+*   ![Image 3](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/tor.png&w=32&h=32&scale=crop&cquality=40&location=origin)TOR  106  
 
-2:44 - 1st
+3.8 - 4th
 
-[](https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies)
+[](https://www.espn.com/nba/game/_/gameId/401910151)
 
-[Gamecast](https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies)[Tickets](https://www.vividseats.com/memphis-grizzlies-tickets-fedexforum-12-20-2026/production/7431560?wsUser=717&wsVar=us~NBA~scoreboard,NBA,en)
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910151)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910151)
 
-*   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  13-14  
-*   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  19-10  
+*   ![Image 4](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/phx.png&w=32&h=32&scale=crop&cquality=40&location=origin)PHX  91  
+*   ![Image 5](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/mem.png&w=32&h=32&scale=crop&cquality=40&location=origin)MEM  84  
 
-4:00 PM
+7:32 - 4th
+
+[](https://www.espn.com/nba/game/_/gameId/401910149/wizards-nets)
+
+[Gamecast](https://www.espn.com/nba/game/_/gameId/401910149/wizards-nets)[Box Score](https://www.espn.com/nba/boxscore/_/gameId/401910149)
+
+*   ![Image 6](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/wsh.png&w=32&h=32&scale=crop&cquality=40&location=origin)WSH  102  
+*   ![Image 7](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/scoreboard/bkn.png&w=32&h=32&scale=crop&cquality=40&location=origin)BKN  105  
+
+Final
 
 [](https://www.espn.com/nba/game/_/gameId/401910152/jazz-cavaliers)
 
@@ -161,14 +161,15 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Kon Knueppel](https://www.espn.com/nba/player/_/id/5061575/kon-knueppel) | G | Dec 21 | Out | Dec 10: Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports. |
+| [Kon Knueppel](https://www.espn.com/nba/player/_/id/5061575/kon-knueppel) | G | Dec 23 | Out | Dec 20: Knueppel (hamstring) is listed as out for Monday's game against the 76ers. |
 
 ![Image 29: Chicago Bulls](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/chi.png&h=40&w=40)Chicago Bulls
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Noa Essengue](https://www.espn.com/nba/player/_/id/5242496/noa-essengue) | F | Dec 21 | Day-To-Day | Dec 20: Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports. |
-| [Jalen Smith](https://www.espn.com/nba/player/_/id/4397189/jalen-smith) | F | Dec 21 | Day-To-Day | Dec 20: Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports. |
+| [Noa Essengue](https://www.espn.com/nba/player/_/id/5242496/noa-essengue) | F | Dec 21 | Day-To-Day | Dec 20: Essengue (pelvis) is listed as questionable for Monday's game against Miami. |
+| [Nic Claxton](https://www.espn.com/nba/player/_/id/4278067/nic-claxton) | C | Dec 21 | Day-To-Day | Dec 20: Claxton is probable for Monday's game against the Heat due to right groin soreness. |
+| [Jalen Smith](https://www.espn.com/nba/player/_/id/4397189/jalen-smith) | F | Dec 23 | Out | Dec 20: Smith (calf) has been ruled out for Monday's game at Miami. |
 | [Caleb Wilson](https://www.espn.com/nba/player/_/id/5095151/caleb-wilson) | F | Jan 2 | Out | Dec 16: Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports. |
 
 ![Image 30: Cleveland Cavaliers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/cle.png&h=40&w=40)Cleveland Cavaliers
@@ -220,6 +221,7 @@ Skip to main content Skip to navigation
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Jabari Smith Jr.](https://www.espn.com/nba/player/_/id/4432639/jabari-smith-jr) | F | Dec 23 | Day-To-Day | Dec 20: Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports. |
 | [Steven Adams](https://www.espn.com/nba/player/_/id/2991235/steven-adams) | C | Dec 23 | Out | Dec 19: Adams (back) won't play Sunday in Toronto. |
 
 ![Image 36: Indiana Pacers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ind.png&h=40&w=40)Indiana Pacers
@@ -264,7 +266,13 @@ Skip to main content Skip to navigation
 | [GG Jackson](https://www.espn.com/nba/player/_/id/5105550/gg-jackson) | F | Jan 18 | Out | Nov 17: Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months. |
 | [Richie Saunders](https://www.espn.com/nba/player/_/id/5105462/richie-saunders) | G | Jan 18 | Out | Nov 7: Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports. |
 
-![Image 40: Milwaukee Bucks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mil.png&h=40&w=40)Milwaukee Bucks
+![Image 40: Miami Heat](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mia.png&h=40&w=40)Miami Heat
+
+| NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
+| --- | --- | --- | --- | --- |
+| [Andrew Wiggins](https://www.espn.com/nba/player/_/id/3059319/andrew-wiggins) | F | Dec 21 | Out | Dec 20: Wiggins (back) has been ruled out for Sunday's game against the Kings. |
+
+![Image 41: Milwaukee Bucks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/mil.png&h=40&w=40)Milwaukee Bucks
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -273,7 +281,7 @@ Skip to main content Skip to navigation
 | [Jaime Jaquez Jr.](https://www.espn.com/nba/player/_/id/4432848/jaime-jaquez-jr) | F | Dec 21 | Out | Dec 19: Jaquez (ankle) won't play Sunday against the Warriors. |
 | [Myles Turner](https://www.espn.com/nba/player/_/id/3133628/myles-turner) | C | Jan 12 | Out | Nov 30: The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks. |
 
-![Image 41: Minnesota Timberwolves](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/min.png&h=40&w=40)Minnesota Timberwolves
+![Image 42: Minnesota Timberwolves](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/min.png&h=40&w=40)Minnesota Timberwolves
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -282,38 +290,38 @@ Skip to main content Skip to navigation
 | [Joan Beringer](https://www.espn.com/nba/player/_/id/5279133/joan-beringer) | F | Dec 25 | Out | Dec 16: Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days. |
 | [Anthony Edwards](https://www.espn.com/nba/player/_/id/4594268/anthony-edwards) | G | Dec 21 | Out | Oct 29: Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced. |
 
-![Image 42: New Orleans Pelicans](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/no.png&h=40&w=40)New Orleans Pelicans
+![Image 43: New Orleans Pelicans](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/no.png&h=40&w=40)New Orleans Pelicans
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Trendon Watford](https://www.espn.com/nba/player/_/id/4431675/trendon-watford) | F | Dec 21 | Out | Dec 20: Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports. |
 | [Bennedict Mathurin](https://www.espn.com/nba/player/_/id/4683634/bennedict-mathurin) | G | Dec 26 | Out | Dec 19: Mathurin (foot) won't play in Sunday's game versus San Antonio. |
 | [Karlo Matkovic](https://www.espn.com/nba/player/_/id/4997538/karlo-matkovic) | F | Dec 26 | Out | Dec 19: Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs. |
-| [Bryce McGowens](https://www.espn.com/nba/player/_/id/4576086/bryce-mcgowens) | G | Dec 20 | Day-To-Day | Dec 19: McGowens (illness) is probable to face the Spurs on Sunday. |
-| [Trendon Watford](https://www.espn.com/nba/player/_/id/4431675/trendon-watford) | F | Dec 20 | Day-To-Day | Dec 19: Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain. |
 | [AJ Johnson](https://www.espn.com/nba/player/_/id/5170947/aj-johnson) | G | Dec 20 | Day-To-Day | Dec 16: New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday. |
 
-![Image 43: New York Knicks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ny.png&h=40&w=40)New York Knicks
+![Image 44: New York Knicks](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/ny.png&h=40&w=40)New York Knicks
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Landry Shamet](https://www.espn.com/nba/player/_/id/3914044/landry-shamet) | G | Dec 21 | Day-To-Day | Dec 18: Shamet won't play Friday against the Wizards due to a right calf injury. |
+| [Landry Shamet](https://www.espn.com/nba/player/_/id/3914044/landry-shamet) | G | Dec 23 | Out | Dec 20: Shamet won't play Friday against the Wizards due to a right calf injury. |
+| [Jalen Brunson](https://www.espn.com/nba/player/_/id/3934672/jalen-brunson) | G | Dec 23 | Out | Dec 20: Brunson (wrist) won't play in Monday's game against Cleveland, Stefan Bondy of The New York Post reports. |
 | [Mohamed Diawara](https://www.espn.com/nba/player/_/id/5289900/mohamed-diawara) | F | Dec 25 | Out | Dec 18: Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports. |
-| [Miles McBride](https://www.espn.com/nba/player/_/id/4431823/miles-mcbride) | G | Dec 21 | Out | Dec 18: McBride (groin) has been ruled out for Friday's game against the Wizards. |
+| [Miles McBride](https://www.espn.com/nba/player/_/id/4431823/miles-mcbride) | G | Dec 23 | Out | Dec 18: McBride (groin) has been ruled out for Friday's game against the Wizards. |
 | [Jordan Clarkson](https://www.espn.com/nba/player/_/id/2528426/jordan-clarkson) | G | Dec 23 | Out | Dec 16: Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports. |
 
-![Image 44: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
+![Image 45: Oklahoma City Thunder](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/okc.png&h=40&w=40)Oklahoma City Thunder
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
+| [Jaylin Williams](https://www.espn.com/nba/player/_/id/4432823/jaylin-williams) | F | Dec 22 | Out | Dec 20: Williams (back) is out for Sunday's game against the Hawks. |
 | [Alex Caruso](https://www.espn.com/nba/player/_/id/2991350/alex-caruso) | G | Dec 22 | Out | Dec 19: Caruso (ankle) is out for Sunday's game in Atlanta. |
-| [Jaylin Williams](https://www.espn.com/nba/player/_/id/4432823/jaylin-williams) | F | Dec 20 | Day-To-Day | Dec 19: Williams (back) is listed as questionable for Sunday's game against the Hawks. |
 | [Ajay Mitchell](https://www.espn.com/nba/player/_/id/4900671/ajay-mitchell) | G | Oct 1 | Out | Dec 19: The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports. |
 | [Jalen Williams](https://www.espn.com/nba/player/_/id/4593803/jalen-williams) | G | Mar 2 | Out | Nov 23: Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report. |
 | [Thomas Sorber](https://www.espn.com/nba/player/_/id/5061603/thomas-sorber) | C | Jan 31 | Out | Nov 17: Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports. |
 | [Cason Wallace](https://www.espn.com/nba/player/_/id/4683692/cason-wallace) | G | Mar 2 | Out | Oct 30: Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports. |
 | [Chet Holmgren](https://www.espn.com/nba/player/_/id/4433255/chet-holmgren) | C | Jan 2 | Out | Oct 30: Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports. |
 
-![Image 45: Orlando Magic](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/orl.png&h=40&w=40)Orlando Magic
+![Image 46: Orlando Magic](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/orl.png&h=40&w=40)Orlando Magic
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -324,16 +332,16 @@ Skip to main content Skip to navigation
 | [Franz Wagner](https://www.espn.com/nba/player/_/id/4566434/franz-wagner) | F | Dec 23 | Out | Dec 13: Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports. |
 | [Izaiyah Nelson](https://www.espn.com/nba/player/_/id/5107251/izaiyah-nelson) | F | Jan 1 | Out | Dec 10: Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports. |
 
-![Image 46: Philadelphia 76ers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phi.png&h=40&w=40)Philadelphia 76ers
+![Image 47: Philadelphia 76ers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phi.png&h=40&w=40)Philadelphia 76ers
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
-| [Dominick Barlow](https://www.espn.com/nba/player/_/id/4870562/dominick-barlow) | F | Dec 21 | Day-To-Day | Dec 20: Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports. |
-| [Joel Embiid](https://www.espn.com/nba/player/_/id/3059318/joel-embiid) | C | Dec 21 | Day-To-Day | Dec 20: Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports. |
-| [Jabari Walker](https://www.espn.com/nba/player/_/id/4432446/jabari-walker) | F | Dec 21 | Day-To-Day | Dec 17: Walker (illness) is out Thursday against Dallas. |
+| [Rayan Rupert](https://www.espn.com/nba/player/_/id/5099752/rayan-rupert) | G | Dec 21 | Day-To-Day | Dec 20: Rupert (personal) is listed as doubtful for Monday's game versus Charlotte. |
+| [Joel Embiid](https://www.espn.com/nba/player/_/id/3059318/joel-embiid) | C | Dec 29 | Out | Dec 20: Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports. |
+| [Dominick Barlow](https://www.espn.com/nba/player/_/id/4870562/dominick-barlow) | F | Dec 21 | Day-To-Day | Dec 20: Barlow (illness) is probable for Monday's game against the Hornets. |
 | [Ariel Hukporti](https://www.espn.com/nba/player/_/id/4871141/ariel-hukporti) | C | Oct 1 | Out | Oct 6: Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN. |
 
-![Image 47: Phoenix Suns](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phx.png&h=40&w=40)Phoenix Suns
+![Image 48: Phoenix Suns](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/phx.png&h=40&w=40)Phoenix Suns
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -342,7 +350,7 @@ Skip to main content Skip to navigation
 | [Collin Gillespie](https://www.espn.com/nba/player/_/id/4278585/collin-gillespie) | G | Dec 21 | Out | Dec 19: Gillespie (ankle) has been ruled out for Sunday's game against Memphis. |
 | [Mark Williams](https://www.espn.com/nba/player/_/id/4701232/mark-williams) | C | Feb 3 | Out | Sep 11: Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports. |
 
-![Image 48: Portland Trail Blazers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/por.png&h=40&w=40)Portland Trail Blazers
+![Image 49: Portland Trail Blazers](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/por.png&h=40&w=40)Portland Trail Blazers
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -350,14 +358,14 @@ Skip to main content Skip to navigation
 | [Vit Krejci](https://www.espn.com/nba/player/_/id/4578893/vit-krejci) | G | Jan 12 | Out | Nov 11: Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports. |
 | [Shaedon Sharpe](https://www.espn.com/nba/player/_/id/4914336/shaedon-sharpe) | G | Mar 2 | Out | Aug 24: Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN. |
 
-![Image 49: Sacramento Kings](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sac.png&h=40&w=40)Sacramento Kings
+![Image 50: Sacramento Kings](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sac.png&h=40&w=40)Sacramento Kings
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Keegan Murray](https://www.espn.com/nba/player/_/id/4594327/keegan-murray) | F | Dec 21 | Out | Dec 19: Murray (ankle) has been ruled out for Sunday's game against the Heat. |
 | [Ben Simmons](https://www.espn.com/nba/player/_/id/3907387/ben-simmons) | G | Oct 1 | Out | Oct 21: Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports. |
 
-![Image 50: San Antonio Spurs](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sa.png&h=40&w=40)San Antonio Spurs
+![Image 51: San Antonio Spurs](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/sa.png&h=40&w=40)San Antonio Spurs
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -366,7 +374,7 @@ Skip to main content Skip to navigation
 | [De'Aaron Fox](https://www.espn.com/nba/player/_/id/4066259/deaaron-fox) | G | Jan 6 | Out | Dec 14: Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports. |
 | [Keldon Johnson](https://www.espn.com/nba/player/_/id/4395723/keldon-johnson) | F | Jan 1 | Out | Dec 10: Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports. |
 
-![Image 51: Toronto Raptors](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/tor.png&h=40&w=40)Toronto Raptors
+![Image 52: Toronto Raptors](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/tor.png&h=40&w=40)Toronto Raptors
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -375,14 +383,14 @@ Skip to main content Skip to navigation
 | [Kawhi Leonard](https://www.espn.com/nba/player/_/id/6450/kawhi-leonard) | F | Feb 26 | Out | Dec 17: Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports. |
 | [Trayce Jackson-Davis](https://www.espn.com/nba/player/_/id/4431684/trayce-jackson-davis) | F | Dec 22 | Out | Dec 7: Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports. |
 
-![Image 52: Utah Jazz](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/utah.png&h=40&w=40)Utah Jazz
+![Image 53: Utah Jazz](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/utah.png&h=40&w=40)Utah Jazz
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
 | [Darryn Peterson](https://www.espn.com/nba/player/_/id/5041955/darryn-peterson) | G | Dec 23 | Out | Dec 15: Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports. |
 | [Josh Green](https://www.espn.com/nba/player/_/id/4432811/josh-green) | G | Dec 23 | Out | Dec 5: Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports. |
 
-![Image 53: Washington Wizards](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/wsh.png&h=40&w=40)Washington Wizards
+![Image 54: Washington Wizards](https://a.espncdn.com/combiner/i?img=/i/teamlogos/nba/500/wsh.png&h=40&w=40)Washington Wizards
 
 | NAME | POS | EST. RETURN DATE | STATUS | COMMENT |
 | --- | --- | --- | --- | --- |
@@ -395,15 +403,15 @@ Data Provided by Rotowire
 
 ### NBA News
 
-[![Image 54: Grizzlies' Cameron Boozer on verge of return from ankle injury](https://a.espncdn.com/combiner/i?img=/photo/2026/1120/r1748454_600x400_3-2.jpg&w=220) ## Grizzlies' Cameron Boozer on verge of return from ankle injury Grizzlies rookie Cameron Boozer appears to be on the verge of returning from a right ankle sprain that's kept him out since Nov. 21. * 8m](https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury)
+[![Image 55: Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week](https://a.espncdn.com/combiner/i?img=/photo/2026/1205/r1755722_600x400_3-2.jpg&w=220) ## Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week 76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week. * 1h * Kris Rhim](https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week)
 
-[![Image 55: Magic's Goga Bitadze out for season with ruptured pectoral tendon](https://a.espncdn.com/combiner/i?img=/photo/2026/1220/r1762453_600x400_3-2.jpg&w=220) ## Magic's Goga Bitadze out for season with ruptured pectoral tendon Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday. * 26m](https://www.espn.com/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon)
+[![Image 56: Grizzlies' Cameron Boozer on verge of return from ankle injury](https://a.espncdn.com/combiner/i?img=/photo/2026/1120/r1748454_600x400_3-2.jpg&w=220) ## Grizzlies' Cameron Boozer on verge of return from ankle injury Grizzlies rookie Cameron Boozer appears to be on the verge of returning from a right ankle sprain that has kept him out since Nov. 21. * 2h](https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury)
 
-[![Image 56: Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?](https://a.espncdn.com/combiner/i?img=/photo/2026/1220/r1762347_576x324_16-9.jpg&w=220) ## Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder? Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make. * 5h * Jim McCormick](https://www.espn.com/fantasy/basketball/story/_/id/50836816/fantasy-basketball-tips-nba-betting-picks-today)
+[![Image 57: Magic's Goga Bitadze out for season with ruptured pectoral tendon](https://a.espncdn.com/combiner/i?img=/photo/2026/1220/r1762453_600x400_3-2.jpg&w=220) ## Magic's Goga Bitadze out for season with ruptured pectoral tendon Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday. * 2h](https://www.espn.com/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon)
 
 [All NBA News](https://www.espn.com/nba/)
 
-![Image 57: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
+![Image 58: ESPN](https://a.espncdn.com/redesign/assets/img/logos/espn-404@2x.png)
 
 *   [Terms of Use](https://disneytermsofuse.com/english/)
 *   [Privacy Policy](https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/)
@@ -421,7 +429,7 @@ GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit 
 
 Copyright: © 2026 ESPN Enterprises, LLC. All rights reserved.
 
-![Image 58: Company Logo](https://cdn.cookielaw.org/logos/static/ot_company_logo.png)
+![Image 59: Company Logo](https://cdn.cookielaw.org/logos/static/ot_company_logo.png)
 
 ## Notice of Right to Opt Out of Sale/Sharing
 
@@ -459,5 +467,5 @@ Consent Leg.Interest
 
 Submit
 
-[![Image 59: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
+[![Image 60: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/products/cookie-consent/)
 
