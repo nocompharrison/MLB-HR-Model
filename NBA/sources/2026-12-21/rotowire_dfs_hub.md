@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-21 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-21 18:49 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -22,6 +22,24 @@ Stay on top of the most important news impacting today's slate with our live new
 Monday, December 21 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (20) All NBA news Brooklyn Nets (POR @ BKN) Charlotte Hornets (PHI @ CHA) Chicago Bulls (CHI @ MIA) Cleveland Cavaliers (NYK @ CLE) Denver Nuggets (DEN @ LAC) Indiana Pacers (IND @ LAL) Los Angeles Clippers (DEN @ LAC) Los Angeles Lakers (IND @ LAL) Memphis Grizzlies (MEM @ NOP) Miami Heat (CHI @ MIA) Milwaukee Bucks (MIL @ SAN) Minnesota Timberwolves (PHX @ MIN) New Orleans Pelicans (MEM @ NOP) New York Knicks (NYK @ CLE) Orlando Magic (SAC @ ORL) Philadelphia 76ers (PHI @ CHA) Phoenix Suns (PHX @ MIN) Portland Trail Blazers (POR @ BKN) Sacramento Kings (SAC @ ORL) San Antonio Spurs (MIL @ SAN)
+Orlando MagicSAC @ ORL - 7:00 PM ET
+**[Nikola Vucevic](https://www.rotowire.com/basketball/player/nikola-vucevic-3212)** _C_ 6:35 PM ET
+#### Starting vs. Kings
+Vucevic will start Monday's game against the Kings.
+Analysis
+Vucevic will earn his second start of the season due to Goga Bitadze's season-ending pectoral injury. Over the last two games, Vucevic has averaged 4.5 points, 10.0 rebounds and 4.0 assists in 31.7 minutes.
+Philadelphia 76ersPHI @ CHA - 7:00 PM ET
+**[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)** _C_ 6:35 PM ET
+#### Starting sans Embiid
+Bona will start Monday's game against the Hornets, Kris Rhim of ESPN reports.
+Analysis
+With Joel Embiid (ankle) on the shelf, Bona will get the starting nod Monday. As a starter this season (three games), the big man has averaged 8.0 points, 9.0 rebounds, 2.7 assists and 1.4 combined steals-plus-blocks in 25.3 minutes per showing.
+Minnesota TimberwolvesPHX @ MIN - 8:00 PM ET
+**[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)** _F_ 6:34 PM ET
+#### Available Monday
+Shannon (wrist) is available for Monday's game against the Suns.
+Analysis
+Shannon is available after a four-game absence. The former Alabama standout should provide depth in the backcourt behind the starting duo of LaMelo Ball and Ayo Dosunmu. Shannon is averaging 13.6 points, 3.0 rebounds and 3.0 assists per game this season.
 San Antonio SpursMIL @ SAN - 8:00 PM ET
 **[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)** _C_ 6:27 PM ET
 #### Starting sans Wembanyama Monday
@@ -34,25 +52,7 @@ San Antonio SpursMIL @ SAN - 8:00 PM ET
 Bryant will start Monday's game against Milwaukee, Tom Orsborn of the San Antonio Express-News reports.
 Analysis
 The second-year forward is drawing his second career start in the absence of Devin Vassell (hip). Bryant has played at least 20 minutes in five straight games (one start), averaging 5.8 points, 3.6 rebounds, 1.8 assists and 1.4 steals in 27.0 minutes per tilt during that span.
-New York KnicksNYK @ CLE - 7:00 PM ET
-**[Tyler Kolek](https://www.rotowire.com/basketball/player/tyler-kolek-6273)** _G_ 6:24 PM ET
-#### Starting vs. Cleveland
-Kolek is starting for the Knicks against the Cavaliers on Monday, Stefan Bondy of The New York Post reports.
-Analysis
-Kolek will get the nod at point guard with Jalen Brunson (wrist) and Landry Shamet (calf) sidelined. This will be Kolek's first start of the season. He's averaging 3.9 points, 3.7 assists and 1.7 rebounds per game in 23 outings in 2026-27.
-Cleveland CavaliersNYK @ CLE - 7:00 PM ET
-**[Peyton Watson](https://www.rotowire.com/basketball/player/peyton-watson-5722)** _F_ OUT6:13 PM ET
-#### Out Monday
-Watson (back) has been ruled out for Monday's game against New York, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.
-Analysis
-Watson will miss his first game since Nov. 18 due to lower-back soreness, and his next chance to play will come Wednesday at Washington. Sam Merrill and Meleek Thomas will likely see increased burn in Watson's absence, while Jaylon Tyson could reenter the rotation.
-Philadelphia 76ersPHI @ CHA - 7:00 PM ET
-**[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)** _C_ 6:01 PM ET
-#### Playing Monday
-Barlow (illness) is available for Monday's game against the Hornets.
-Analysis
-Barlow was battling an illness after not practicing Sunday, but he will indeed play through the ailment in Charlotte.
-Show 5 more (90 remaining)
+Show 5 more (93 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -62,9 +62,9 @@ DraftKings FanDuel
 Main Slate - 8 games - 7:00 PM Dec 22 - Main Slate - 3 games - 7:00 PM (lineups pending) Dec 22 - Main Slate - 2 games - 8:00 PM (lineups pending) Main Slate - 2 games - 10:00 PM Main Slate - 2 games - 7:30 PM Main Slate - 3 games - 8:00 PM Dec 22 - Showdown - DAL @ GSW - 11:30 PM (lineups pending) Showdown - DEN @ LAC - 11:30 PM Dec 22 - Showdown - DAL @ GSW - 10:30 PM (lineups pending) Showdown - DEN @ LAC - 10:30 PM Dec 22 - Showdown - DET @ OKC - 8:00 PM (lineups pending) Showdown - IND @ LAL - 10:00 PM Showdown - NYK @ CLE - 7:00 PM Dec 22 - Showdown - TOR @ WSH - 7:00 PM (lineups pending) Main Slate - 8 games - 7:00 PM Dec 22 - Main Slate - 3 games - 7:00 PM (lineups pending) All games (8) PHI @ CHA - 7:00 PM ET NYK @ CLE - 7:00 PM ET SAC @ ORL - 7:00 PM ET POR @ BKN - 7:30 PM ET CHI @ MIA - 7:30 PM ET PHX @ MIN - 8:00 PM ET MEM @ NOP - 8:00 PM ET MIL @ SAS - 8:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **PHI @ CHA**
-O/U 212.57:00 PM ET
-76ersExpectedAway
-_Implied_**107.0** _Spread_**-1.5**  
+O/U 213.57:00 PM ET
+76ersConfirmedAway
+_Implied_**107.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Adem Bona  | $3,100  | 17.1  |  
@@ -72,8 +72,8 @@ _Implied_**107.0** _Spread_**-1.5**
 | PG  | Tyrese Maxey  | $8,100  | 37.3  |  
 | SF  | Jaylen Brown  | $7,100  | 29.9  |  
 | SG  | VJ Edgecombe  | $6,300  | 29.1  |  
-HornetsExpectedHome
-_Implied_**105.5** _Spread_**+1.5**  
+HornetsConfirmedHome
+_Implied_**106.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Moussa Diabate  | $5,800  | 25.6  |  
@@ -83,7 +83,7 @@ _Implied_**105.5** _Spread_**+1.5**
 | SG  | Grayson Allen  | $5,100  | 24.4  |  
 **NYK @ CLE**
 O/U 219.57:00 PM ET
-KnicksExpectedAway
+KnicksConfirmedAway
 _Implied_**108.5** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -102,9 +102,9 @@ _Implied_**111.0** _Spread_**-2.5**
 | SF  | Sam Merrill  | $4,100  | 21.8  |  
 | SG  | Donovan Mitchell  | $8,600  | 42.1  |  
 **SAC @ ORL**
-O/U 217.57:00 PM ET
-KingsExpectedAway
-_Implied_**103.0** _Spread_**+11.5**  
+O/U 218.57:00 PM ET
+KingsConfirmedAway
+_Implied_**103.5** _Spread_**+11.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Domantas Sabonis  | $7,800  | 36.7  |  
@@ -112,15 +112,15 @@ _Implied_**103.0** _Spread_**+11.5**
 | PG  | Darius Acuff  | $8,700  | 37.5  |  
 | SF  | De'Andre Hunter  | $5,200  | 24.7  |  
 | SG  | Zach LaVine  | $5,700  | 28.5  |  
-MagicExpectedHome
-_Implied_**114.5** _Spread_**-11.5**  
+MagicConfirmedHome
+_Implied_**115.0** _Spread_**-11.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Wendell Carter  | $5,900  | 27.9  |  
-| PF  | Tristan da Silva  | -  | 25.3  |  
+| C  | Nikola Vucevic  | $4,200  | 24.7  |  
+| PF  | Wendell Carter  | $5,900  | 27.9  |  
 | PG  | Jalen Suggs  | $6,700  | 34.0  |  
-| SF  | Desmond Bane  | $7,200  | 34.4  |  
-| SG  | Anthony Black  | $6,100  | 33.1  |  
+| SF  | Tristan da Silva  | -  | 25.3  |  
+| SG  | Desmond Bane  | $7,200  | 34.4  |  
 **POR @ BKN**
 O/U 221.57:30 PM ET
 Trail BlazersExpectedAway

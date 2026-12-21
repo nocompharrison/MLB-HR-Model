@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-21 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-21 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,27 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Nikola Vucevic](https://www.rotowire.com/basketball/player/nikola-vucevic-3212)[Starting vs. Kings](https://www.rotowire.com/basketball/headlines/nikola-vucevic-news-starting-vs-kings-544909)
+**C** Orlando Magic
+December 21, 2026
+Vucevic [will start](https://x.com/OrlandoMagic/status/2135155887543079344) Monday's game against the Kings.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)[Starting sans Embiid](https://www.rotowire.com/basketball/headlines/adem-bona-news-starting-sans-embiid-544908)
+**C** Philadelphia 76ers
+December 21, 2026
+Bona will start Monday's game against the Hornets, [Kris Rhim of ESPN](https://x.com/krisrhim1/status/2135156061132997094) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Available Monday](https://www.rotowire.com/basketball/headlines/terrence-shannon-news-available-monday-544907)
+**F** Minnesota Timberwolves
+December 21, 2026
+Shannon (wrist) is [available](https://x.com/Twolves_PR/status/2135155664221503725?a=9x58gz9HzjDCB-L80Mk&s=20) for Monday's game against the Suns.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
 [Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Starting sans Wembanyama Monday](https://www.rotowire.com/basketball/headlines/luke-kornet-news-starting-sans-wembanyama-monday-544906)
 **C** San Antonio Spurs
@@ -178,28 +199,6 @@ McConnell (hamstring) is [questionable](https://ak-static.cms.nba.com/referee/in
 Illness
 December 21, 2026
 Smith (illness) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_00PM.pdf) for Monday's game against the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Yanic Konan Niederhauser](https://www.rotowire.com/basketball/player/yanic-konan-niederhauser-6616)[Fades injury report](https://www.rotowire.com/basketball/headlines/yanic-konan-niederhauser-news-fades-injury-report-544879)
-**C** Los Angeles Clippers
-December 21, 2026
-Niederhauser (toe) isn't listed on the [injury report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf) for Monday's game against Denver.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)[Out Monday](https://www.rotowire.com/basketball/headlines/isaiah-jackson-injury-out-monday-544878)
-**C** Los Angeles Clippers
-Illness
-December 21, 2026
-Jackson (illness) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf) for Monday's game against Denver.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Aaron Gordon](https://www.rotowire.com/basketball/player/aaron-gordon-3577)[Slated to make Clippers debut](https://www.rotowire.com/basketball/headlines/aaron-gordon-news-slated-to-make-clippers-debut-544877)
-**F** Los Angeles Clippers
-December 21, 2026
-Gordon (reconditioning) isn't [listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf) on the injury report for Monday's game against the Nuggets.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

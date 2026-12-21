@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-21 18:34 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-21 18:49 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,47 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Peyton Watson](https://images.fantasypros.com/images/players/nba/5523/headshot/100x100.png)](https://www.fantasypros.com/nba/players/peyton-watson.php)
+F - CLE
+[» Rankings](https://www.fantasypros.com/nba/players/peyton-watson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/peyton-watson.php)  
+[» More News](https://www.fantasypros.com/nba/news/peyton-watson.php)
+[Peyton Watson (back) ruled out Monday ](https://www.fantasypros.com/nba/news/628314/peyton-watson-back-ruled-out-monday.php)  
+
+Mon, Dec 21st 6:32pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Peyton Watson has been ruled for Monday’s game against the Knicks.
+**_Fantasy Impact:_** Watson will be sidelined after being listed as questionable. His absence is unlikely to impact the Cavaliers rotation for fantasy managers. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tyler Kolek](https://images.fantasypros.com/images/players/nba/6184/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyler-kolek.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/tyler-kolek.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/tyler-kolek.php)  
+[» More News](https://www.fantasypros.com/nba/news/tyler-kolek.php)
+[Tyler Kolek to start Monday for Knicks](https://www.fantasypros.com/nba/news/628313/tyler-kolek-to-start-monday.php)  
+
+Mon, Dec 21st 6:31pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Tyler Kolek is getting the start for the Knicks on Monday against the Cavaliers. 
+**_Fantasy Impact:_** Jalen Brunson is day-to-day after he received a cortisone shot in his surgically repaired left wrist. Kolek and Jose Alvarado will see more run at point guard. 
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
+[Jalen Brunson (wrist) day-to-day after receiving cortisone shot](https://www.fantasypros.com/nba/news/628312/jalen-brunson-wrist-day-to-day-after-receiving-cortisone-shot.php)  
+
+Mon, Dec 21st 6:30pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jalen Brunson received a cortisone shot in his surgically repaired left wrist and is day-to-day. (Source: [Stefan Bondy on Twitter](https://x.com/SbondyNBA/status/2135145738367647874))
+**_Fantasy Impact:_** Brunson has been ruled out for Monday's game against the Cavaliers. Tyler Kolek is getting the start on Monday. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Tre Johnson](https://images.fantasypros.com/images/players/nba/6316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tre-johnson.php)
 G - WAS
 [» Rankings](https://www.fantasypros.com/nba/players/tre-johnson.php)  
@@ -241,47 +282,6 @@ Mon, Dec 21st 5:06pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Isaiah Jackson has been ruled out for Monday’s game against the Nuggets.
 **_Fantasy Impact:_** Jackson played eight minutes before exiting Sunday’s loss to the Pacers. Aaron Gordon will make his debut with the Clippers on Monday. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Aaron Gordon](https://images.fantasypros.com/images/players/nba/2850/headshot/100x100.png)](https://www.fantasypros.com/nba/players/aaron-gordon.php)
-F - LAC
-[» Rankings](https://www.fantasypros.com/nba/players/aaron-gordon.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/aaron-gordon.php)  
-[» More News](https://www.fantasypros.com/nba/news/aaron-gordon.php)
-[Aaron Gordon off injury report Monday ](https://www.fantasypros.com/nba/news/628291/aaron-gordon-off-injury-report-monday.php)  
-
-Mon, Dec 21st 5:05pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Aaron Gordon is off the injury report for Monday’s game against the Nuggets.
-**_Fantasy Impact:_** Gordon is officially set to make his Clippers debut. It remains unclear what his exact role will be. 
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Yanic Konan Niederhauser](https://images.fantasypros.com/images/players/nba/6358/headshot/100x100.png)](https://www.fantasypros.com/nba/players/yanic-konan-niederhauser.php)
-C - LAC
-[» Rankings](https://www.fantasypros.com/nba/players/yanic-konan-niederhauser.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/yanic-konan-niederhauser.php)  
-[» More News](https://www.fantasypros.com/nba/news/yanic-konan-niederhauser.php)
-[Yanic Konan Niederhauser (toe) off injury report Monday ](https://www.fantasypros.com/nba/news/628290/yanic-konan-niederhauser-toe-off-injury-report-monday.php)  
-
-Mon, Dec 21st 5:04pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Yanic Konan Niederhauser is off the injury report for Monday’s game against the Nuggets.
-**_Fantasy Impact:_** Niederhauser will be good to go for the second game of the back-to-back. He remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Brandon Ingram](https://images.fantasypros.com/images/players/nba/3167/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-ingram.php)
-F - LAC
-[» Rankings](https://www.fantasypros.com/nba/players/brandon-ingram.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/brandon-ingram.php)  
-[» More News](https://www.fantasypros.com/nba/news/brandon-ingram.php)
-[Brandon Ingram (head) off injury report Monday ](https://www.fantasypros.com/nba/news/628289/brandon-ingram-head-off-injury-report-monday.php)  
-
-Mon, Dec 21st 5:03pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Brandon Ingram is off the injury report for Monday’s game against the Nuggets.
-**_Fantasy Impact:_** Ingram will play in both games of the back-to-back for the Clippers. He should remain in his usual starting role. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
