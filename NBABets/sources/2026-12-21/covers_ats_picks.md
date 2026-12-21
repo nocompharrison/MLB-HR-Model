@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026 | fetched: 2026-12-21 18:08 ET -->
+<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026 | fetched: 2026-12-21 18:38 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -16,7 +16,7 @@ Jump to section:
 ![NBA against the spread picks. Custom image of Devin Booker, Luka Doncic, and Nikola Jokic.](https://img.covers.com/cms/covers/45007d45-21a7-4b4c-aaa1-1ee264409f37.webp?w=64&h=64&ar=1:1&fit=crop)
 Photo By - Reuters Connect. Custom image of Devin Booker, Luka Doncic, and Nikola Jokic.
 Check out our **NBA against-the-spread picks** for tonight's 10-game slate, with expert analysis and the latest probabilities at Polymarket.
-For more NBA predictions for Monday, Dec. 21, see out our [NBA picks.](https://www.covers.com/picks/nba)
+For more NBA predictions for Monday, Dec. 21, see our [NBA picks.](https://www.covers.com/picks/nba)
 ## NBA against the spread picks: Dec. 21
 _For help understanding Polymarket probabilities, see our_ _[odds calculator](https://www.covers.com/tools/odds-converter)_ _._  
 | Matchup  | Pick  |  
@@ -120,7 +120,6 @@ Read More
 ![Pacers vs. Lakers prediction. ](https://img.covers.com/cms/covers/c17511d6-b671-4345-9e5b-d530ad2d9c76.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pacers vs Lakers Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/pacers-vs-lakers-prediction-picks-dec-21-2026)
 ![Suns vs. Timberwolves prediction. Custom image of Devin Booker and LaMelo Ball.](https://img.covers.com/cms/covers/b2f52bdb-dba9-42ce-841a-9f887ca2768d.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Suns vs Timberwolves Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/suns-vs-timberwolves-prediction-picks-dec-21-2026)
 ![Bucks vs. Spurs prediction. ](https://img.covers.com/cms/covers/58130ffc-bd9f-48bc-9a37-f45c8e2d111f.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Bucks vs Spurs Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/bucks-vs-spurs-prediction-picks-dec-21-2026)
-![Bulls vs. Heat prediction. Custom image of Matas Buzelis and Bam Adebayo.](https://img.covers.com/cms/covers/a55b35eb-b77a-4637-a719-89b31cbe069a.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Bulls vs Heat Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/bulls-vs-heat-prediction-picks-dec-21-2026)
 ![Patriots vs Chiefs Prediction, Picks & Early Odds. Patriots QB Tommy DeVito. Chiefs QB Patrick Mahomes NFL](https://img.covers.com/cms/covers/42a73d18-733b-4a3c-8727-6380a2b37a58.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Patriots vs Chiefs Prediction, Picks & Early Odds: Monday Night Football ](https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-early-leans-week-15-2026)
 ![](https://img.covers.com/cms/covers/916ac79d-fa04-469c-a3d0-8c99e6dcf8c4.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Patriots vs Chiefs Anytime Touchdown Scorer Predictions: Monday Night Football ](https://www.covers.com/nfl/patriots-vs-chiefs-anytime-touchdown-props-week-15-2026)
 ###  Popular Content
