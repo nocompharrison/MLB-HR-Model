@@ -1,2 +1,128 @@
-TITLE	FanDuel NBA lineup plan - 12/20/2026  (built 6:03 PM)			
-READY	0 entries ready. No reserved NBA entries to fill - reserve your entries on FanDuel, then press Rebuild plan.			
+TITLE	FanDuel lineup plan - 12/21/2026  (built 6:34 PM)			
+READY	9 of 9 entries ready.   |   PLAYING Best 4 Avg: 8 games (7+) -> overlap switch not fired (Best 4 Avg shares 4.9 of 9, switch under 3.3) -> plays Best 4 Avg			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 48) ($5, 6/20 entered, LEAGUE)			entry 3790041329
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Bro Code -> Best 4 Avg (slate rule) | PLAYING Best 4 Avg: 8 games (7+) -> overlap switch not fired (Best 4 Avg shares 4.9 of 9, switch under 3.3) -> plays Best 4 Avg			
+ROW	Devin Booker	PG	8100	41.72
+ROW	Stephon Castle	SG	7500	45.91
+ROW	Julian Champagnie	SF	4300	30.48
+ROW	Julius Randle	PF	7400	41.75
+ROW	Karl-Anthony Towns	C	9100	48.18
+ROW	Jalen Suggs	G/F	6000	37.24
+ROW	LeBron James	F/C	7300	38.54
+ROW	Kel'el Ware	UTIL	6400	35.88
+ROW	Nikola Vucevic	UTIL	3700	28.91
+TOTAL	Total		59800	348.60
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790060487
+HEAD	Optimal Lineup - Weighted = AVG = Market = DailyFantasyFuel	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = AVG = Market = DailyFantasyFuel (support 58%)			
+ROW	Stephon Castle	PG	7500	45.91
+ROW	Brayden Burries	SG	5700	32.68
+ROW	Julian Champagnie	SF	4300	30.48
+ROW	Giannis Antetokounmpo	PF	12100	57.21
+ROW	Karl-Anthony Towns	C	9100	48.18
+ROW	Jalen Suggs	G/F	6000	37.24
+ROW	Julius Randle	F/C	7400	41.75
+ROW	Kevin Porter	UTIL	4100	26.68
+ROW	Nikola Vucevic	UTIL	3700	28.91
+TOTAL	Total		59900	349.04
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790060488
+HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #2: FantasyLabs (support 51%)			
+ROW	Josh Giddey	PG	6400	35.83
+ROW	Stephon Castle	SG	7500	45.91
+ROW	Deni Avdija	SF	9300	46.11
+ROW	LeBron James	PF	7300	38.54
+ROW	Karl-Anthony Towns	C	9100	48.18
+ROW	Jalen Suggs	G/F	6000	37.24
+ROW	Kel'el Ware	F/C	6400	35.88
+ROW	Nikola Vucevic	UTIL	3700	28.91
+ROW	Julian Champagnie	UTIL	4300	30.48
+TOTAL	Total		60000	347.06
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790060490
+HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
+WHY	Leagues pool #3: AI: League (support 49%)			
+ROW	Jalen Suggs	PG	6000	37.24
+ROW	Dylan Harper	SG	6500	40.70
+ROW	Julian Champagnie	SF	4300	30.48
+ROW	LeBron James	PF	7300	38.54
+ROW	Nikola Vucevic	C	3700	28.91
+ROW	Tyrese Maxey	G/F	8000	40.71
+ROW	Karl-Anthony Towns	F/C	9100	48.18
+ROW	Julius Randle	UTIL	7400	41.75
+ROW	Stephon Castle	UTIL	7500	45.91
+TOTAL	Total		59800	352.42
+END				
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 33/100 entered, LEAGUE)			entry 3790060363
+HEAD	Optimal Lineup - MKT-only shadow	Pos	Salary	Projection
+WHY	Leagues pool #4: MKT-only shadow (support 44%)			
+ROW	Tyler Kolek	PG	3700	26.62
+ROW	Egor Demin	SG	3900	27.37
+ROW	Dylan Harper	SF	6500	40.70
+ROW	Julius Randle	PF	7400	41.75
+ROW	Nikola Vucevic	C	3700	28.91
+ROW	Jalen Suggs	G/F	6000	37.24
+ROW	Karl-Anthony Towns	F/C	9100	48.18
+ROW	Giannis Antetokounmpo	UTIL	12100	57.21
+ROW	Stephon Castle	UTIL	7500	45.91
+TOTAL	Total		59900	353.89
+END				
+ENTRY	$40K Mon NBA Floater ($10K to 1st) ($3, 15873/15873 entered - full, guaranteed, $40,000 prizes, TOURNAMENT)			entry 3790068260
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Best 4 Avg (Bro Code lineup) - replaced duplicate FantasyLabs, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3790060488)			
+ROW	Devin Booker	PG	8100	41.72
+ROW	Stephon Castle	SG	7500	45.91
+ROW	Julian Champagnie	SF	4300	30.48
+ROW	Julius Randle	PF	7400	41.75
+ROW	Karl-Anthony Towns	C	9100	48.18
+ROW	Jalen Suggs	G/F	6000	37.24
+ROW	LeBron James	F/C	7300	38.54
+ROW	Kel'el Ware	UTIL	6400	35.88
+ROW	Nikola Vucevic	UTIL	3700	28.91
+TOTAL	Total		59800	348.60
+END				
+ENTRY	$800 Mon NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, $800 prizes, TOURNAMENT)			entry 3790068182
+HEAD	Optimal Lineup - Max	Pos	Salary	Projection
+WHY	Tournaments pool #2: Max (support 53%)			
+ROW	Josh Giddey	PG	6400	35.83
+ROW	Stephon Castle	SG	7500	45.91
+ROW	Julian Champagnie	SF	4300	30.48
+ROW	Giannis Antetokounmpo	PF	12100	57.21
+ROW	Karl-Anthony Towns	C	9100	48.18
+ROW	Jalen Suggs	G/F	6000	37.24
+ROW	Kel'el Ware	F/C	6400	35.88
+ROW	Nikola Vucevic	UTIL	3700	28.91
+ROW	Tobias Harris	UTIL	4500	29.96
+TOTAL	Total		60000	349.59
+END				
+ENTRY	$800 Mon NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, $800 prizes, TOURNAMENT)			entry 3790068183
+HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
+WHY	Tournaments pool #3: AI: Leverage (support 50%)			
+ROW	Jalen Suggs	PG	6000	37.24
+ROW	Dylan Harper	SG	6500	40.70
+ROW	Julian Champagnie	SF	4300	30.48
+ROW	LeBron James	PF	7300	38.54
+ROW	Karl-Anthony Towns	C	9100	48.18
+ROW	Julius Randle	G/F	7400	41.75
+ROW	Nikola Vucevic	F/C	3700	28.91
+ROW	Devin Booker	UTIL	8100	41.72
+ROW	Stephon Castle	UTIL	7500	45.91
+TOTAL	Total		59900	353.43
+END				
+ENTRY	$800 Mon NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, $800 prizes, TOURNAMENT)			entry 3790068186
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Best 4 Avg (Bro Code lineup) - replaced duplicate AI: League, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3790060490)			
+ROW	Devin Booker	PG	8100	41.72
+ROW	Stephon Castle	SG	7500	45.91
+ROW	Julian Champagnie	SF	4300	30.48
+ROW	Julius Randle	PF	7400	41.75
+ROW	Karl-Anthony Towns	C	9100	48.18
+ROW	Jalen Suggs	G/F	6000	37.24
+ROW	LeBron James	F/C	7300	38.54
+ROW	Kel'el Ware	UTIL	6400	35.88
+ROW	Nikola Vucevic	UTIL	3700	28.91
+TOTAL	Total		59800	348.60
+END				
