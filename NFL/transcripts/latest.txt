@@ -1,4 +1,4 @@
-# NFL transcripts | week 15 | updated 2026-12-20 11:57 ET
+# NFL transcripts | week 15 | updated 2026-12-20 20:15 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 107 files in NFL/transcripts/week-15:
 NFL/transcripts/week-15/-E5teKz9Dnc_FootballersDFS_Week_15_DFS_Picks_Sentimental_Dads_Fantasy_Football_DFS_Betting.txt
@@ -110,34 +110,34 @@ NFL/transcripts/week-15/ys9dF8q7_mQ_SGPNPropcast_NFL_Week_15_Thursday_Night_Foot
 NFL/transcripts/week-15/zB4WvWW0yBU_ShipItNation_NFL_DFS_Week_15_Sunday_Shippers_Main_Slate_DraftKings_FanDuel_Picks_Pl.txt
 
 # this run:
-NONE    channel Footballers: nothing new in the date window (or everything already saved)
+DEFER   Footballers S8gMzhKLqTc Mike Wright is LIVE! Week 15 Fantasy Football Start/Sit Advi  (YouTube rate limit - stopping transcript pulls this run)
 NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
-NOCAPS  RotoGrinders HRA84GoltPg LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (no captions; Groq: still live - audio not final yet)
-UPCOMING RotoGrinders QwL6C3kt4AM Patriots vs. Chiefs MNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/21/26 7:30PM)
-UPCOMING RotoGrinders e_2mvJPXfdk Lions vs. Vikings SNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/20/26 7:30PM)
-NOCAPS  ShipItNation 9UH6oazgcR8 NFL DFS Week 15 Contrarian Constructions | Main Slate DraftK  (no captions; Groq: still live - audio not final yet)
-NEW     NFL/transcripts/week-15/zB4WvWW0yBU_ShipItNation_NFL_DFS_Week_15_Sunday_Shippers_Main_Slate_DraftKings_FanDuel_Picks_Pl.txt  (18,653 words)
-UPCOMING ShipItNation AboOuT_U7gE Lions vs Vikings NFL DFS Showdown | SNF Week 15 Sunday Sweat  (not aired yet - scheduled for 12/20/26 6:00PM)
-NONE    channel SGPN: nothing new in the date window (or everything already saved)
-NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
-NOCAPS  ActionNetwork yiZaILosc0w NFL Betting Picks LIVE: Best Bets, Player Props & Parlays fo  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  DFSArmy OcgR-UkeUEo NFL Week 15  | DFS Pre-Lock Show | DFS Army  (no captions; Groq: still live - audio not final yet)
-FAILED  DFSArmy 74Lf9lMCAdA Razzled & Burned | NFL DFS Preview | Week 15: ERROR: [youtube] 74Lf9lMCAdA: Join this channel to get access to members-only co
+DEFER   RotoGrinders HRA84GoltPg LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (YouTube rate limit hit earlier this run)
+DEFER   RotoGrinders QwL6C3kt4AM Patriots vs. Chiefs MNF Showdown! - NFL DFS Picks & Strategy  (YouTube rate limit hit earlier this run)
+DEFER   RotoGrinders e_2mvJPXfdk Lions vs. Vikings SNF Showdown! - NFL DFS Picks & Strategy  (YouTube rate limit hit earlier this run)
+DEFER   ShipItNation AboOuT_U7gE Lions vs Vikings NFL DFS Showdown | SNF Week 15 Sunday Sweat  (YouTube rate limit hit earlier this run)
+DEFER   ShipItNation 9UH6oazgcR8 NFL DFS Week 15 Contrarian Constructions | Main Slate DraftK  (YouTube rate limit hit earlier this run)
+DEFER   SGPN cO6lxmLwYaM NFL Week 15 Betting Pregame Show: NFL Picks, Prop Bets, DFS   (YouTube rate limit hit earlier this run)
+DEFER   SGPNPropcast rvRxTH-VMfo NFL Week 15 Monday Night Football Player Props - 12/21/26  (YouTube rate limit hit earlier this run)
+DEFER   ActionNetwork qmQ1wBr5OfY Patriots vs Chiefs Picks! Best Bets for Monday Night Footbal  (YouTube rate limit hit earlier this run)
+DEFER   ActionNetwork yiZaILosc0w NFL Betting Picks LIVE: Best Bets, Player Props & Parlays fo  (YouTube rate limit hit earlier this run)
+DEFER   DFSArmy OcgR-UkeUEo NFL Week 15  | DFS Pre-Lock Show | DFS Army  (YouTube rate limit hit earlier this run)
+DEFER   DFSArmy 74Lf9lMCAdA Razzled & Burned | NFL DFS Preview | Week 15  (YouTube rate limit hit earlier this run)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel TheAudible: nothing new in the date window (or everything already saved)
-NOCAPS  PlayerProfiler WiyvWHepP9Q Week 15 Start/Sits with Chuck Bass and The Podfather  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  Stokastic 4tDXl3jurHQ NFL DFS Live Before Lock | Week 15 NFL DFS Picks for DraftKi  (no captions; Groq: still live - audio not final yet)
-UPCOMING BettingPros lnOFGR0LUrI Sunday NFL Week 15 Best Bets | Expert Picks, Predictions & P  (not aired yet - scheduled for 12/20/26 12:00PM)
+DEFER   PlayerProfiler WiyvWHepP9Q Week 15 Start/Sits with Chuck Bass and The Podfather  (YouTube rate limit hit earlier this run)
+DEFER   Stokastic 4tDXl3jurHQ NFL DFS Live Before Lock | Week 15 NFL DFS Picks for DraftKi  (YouTube rate limit hit earlier this run)
+DEFER   Stokastic F2E-N6lmBis NFL DFS Showdown Live Before Lock | Lions-Vikings SNF Week 1  (YouTube rate limit hit earlier this run)
+DEFER   BettingPros lnOFGR0LUrI Sunday NFL Week 15 Best Bets | Expert Picks, Predictions & P  (YouTube rate limit hit earlier this run)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm UVrOWewGzm8 Fantasy Football Week 15 Start/Sit, Best Bets & DFS Picks &   (no captions; Groq: still live - audio not final yet)
-NEW     NFL/transcripts/week-15/XyBwFZQbsIo_FantasyAces_4_0_Sweep_Best_NFL_Picks_Bets_for_Sunday_12_20.txt  (5,690 words)
-NEW     NFL/transcripts/week-15/2x5A_gOj3As_PickDawgz_Free_NFL_Betting_Picks_Predictions_Today_12_20_2026_Brian_s_Take_it_to.txt  (307 words)
-NEW     NFL/transcripts/week-15/l4FtCVt4KG8_PickDawgz_NFL_Picks_Predictions_For_Today_Sunday_12_20_26_FREE_NFL_Best_Bets_and.txt  (2,259 words)
+DEFER   FantasyAlarm UVrOWewGzm8 Fantasy Football Week 15 Start/Sit, Best Bets & DFS Picks &   (YouTube rate limit hit earlier this run)
+NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
+NOTE    deferred videos are picked up automatically on the next scheduled run
