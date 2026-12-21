@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-21 | updated 2026-12-21 18:36 ET
+# NBA transcripts | 2026-12-21 | updated 2026-12-21 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 17 files in NBA/transcripts/2026-12-21:
 NBA/transcripts/2026-12-21/0tbxr6u-SVE_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Monday_12_21_Buckets_Podcast.txt
@@ -28,7 +28,7 @@ NOCAPS  WagerTalk 7EWFEY1QYiw Monday's NBA Game Previews & Best Bets Today | Pro
 NOCAPS  WagerTalk eHCGL5NvOf0 NBA Picks & Best Bets Today | Monday Profit Picks LIVE 12/21  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  DFSArmy 2b3EgLRlgWw NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
+NOCAPS  DFSArmy 2b3EgLRlgWw NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 DEFER   Stokastic exKt3mwPHco NBA DFS Strategy Tuesday 12/22/26 | DraftKings & FanDuel NBA  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
 UPCOMING Stokastic AbkTCtBiEG8 NBA DFS Strategy Wednesday 12/23/26 | DraftKings & FanDuel N  (not aired yet - scheduled for 12/23/26 9:00AM)
@@ -47,7 +47,7 @@ UPCOMING SportsLine 5cTfc5pHcqo NBA Picks + College Football Bowl Bets + NHL | E
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-21/UX9vPm5aMCw_FantasyAlarm_NBA_DFS_Picks_Today_12_21_DraftKings_Lineup_Strategy_Top_Values.txt  (10,715 words, via Groq)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NOCAPS  KrisFDHelp B4KBT_Q86aU NBA FanDuel Top Plays LIVE! 12/21/26  (no captions; Groq: live stream still processing - audio not final yet)
