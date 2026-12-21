@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-monday-december-21 | fetched: 2026-12-21 18:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-monday-december-21 | fetched: 2026-12-21 18:34 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -91,7 +91,7 @@ Jamal Murray Assists Escalator
 NBA
 [NBA Best Bets for Cavaliers vs Knicks, Lakers vs Pacers, More (Monday, December 21)](https://www.actionnetwork.com/nba/nba-best-bets-for-cavaliers-vs-knicks-lakers-vs-pacers-more-monday-december-21)
 Action Network Staff
-6 hours ago
+7 hours ago
 [![Knicks vs Cavaliers Prediction, Pick, NBA Odds for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/Knicks-vs-Cavaliers-12_21_26.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-cleveland-cavaliers-prediction-pick-odds-nba-monday-december-21)
 NBA
 [Knicks vs Cavaliers Prediction, Pick, NBA Odds for Monday, December 21](https://www.actionnetwork.com/nba/new-york-knicks-vs-cleveland-cavaliers-prediction-pick-odds-nba-monday-december-21)
@@ -106,17 +106,17 @@ Andrew O'Connor-Watts
 NBA
 [Bulls vs Heat Prediction, Pick, NBA Odds for Monday, December 21](https://www.actionnetwork.com/nba/chicago-bulls-vs-miami-heat-prediction-pick-odds-nba-monday-december-21)
 Ryan Minion
-5 hours ago
+6 hours ago
 [![Pacers vs Lakers Prediction, Pick, NBA Odds for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/Pacers-vs-Lakers-12_21_26.jpg)](https://www.actionnetwork.com/nba/indiana-pacers-vs-los-angeles-lakers-prediction-pick-odds-nba-monday-december-21)
 NBA
 [Pacers vs Lakers Prediction, Pick, NBA Odds for Monday, December 21](https://www.actionnetwork.com/nba/indiana-pacers-vs-los-angeles-lakers-prediction-pick-odds-nba-monday-december-21)
 Joe Dellera
-7 hours ago
+8 hours ago
 [![NBA Prop Bet for Pelicans vs Grizzlies on Monday, December 21](https://images.actionnetwork.com/blog/2026/12/PropBomb122126.jpg)](https://www.actionnetwork.com/nba/nba-prop-bet-for-pelicans-vs-grizzlies-on-monday-december-21)
 NBA
 [NBA Prop Bet for Pelicans vs Grizzlies on Monday, December 21](https://www.actionnetwork.com/nba/nba-prop-bet-for-pelicans-vs-grizzlies-on-monday-december-21)
 Prop Bomb
-4 hours ago
+5 hours ago
 [![Nuggets vs Clippers Prediction, Pick, NBA Odds for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/Nuggets-vs-Clippers-12_21_26.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-los-angeles-clippers-prediction-pick-odds-nba-monday-december-21)
 NBA
 [Nuggets vs Clippers Prediction, Pick, NBA Odds for Monday, December 21](https://www.actionnetwork.com/nba/denver-nuggets-vs-los-angeles-clippers-prediction-pick-odds-nba-monday-december-21)
@@ -126,7 +126,7 @@ Action Network Staff
 NBA
 [NBA Moneyline Parlay: +325 Prediction for Monday, December 21](https://www.actionnetwork.com/nba/nba-moneyline-parlay-325-prediction-for-monday-december-21)
 Ryan Minion
-6 hours ago
+7 hours ago
 [![Grizzlies vs Pelicans Prediction, Pick, NBA Odds for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/Grizzilies-Pelicans-12212026.jpg)](https://www.actionnetwork.com/nba/memphis-grizzlies-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-monday-december-21)
 NBA
 [Grizzlies vs Pelicans Prediction, Pick, NBA Odds for Monday, December 21](https://www.actionnetwork.com/nba/memphis-grizzlies-vs-new-orleans-pelicans-prediction-pick-nba-odds-for-monday-december-21)
@@ -136,7 +136,7 @@ Michael Fiddle
 NBA
 [Trail Blazers vs Nets Prediction, Pick, NBA Odds for Monday, December 21](https://www.actionnetwork.com/nba/portland-trail-blazers-vs-brooklyn-nets-prediction-pick-nba-odds-for-monday-december-21)
 Action Network Staff
-6 hours ago
+7 hours ago
 [![Kings vs Magic Prediction, Pick, NBA Odds for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/sacramento-kings-vs-orlando-magic-prediction-pick-nba-odds-for-monday-december-21.jpg)](https://www.actionnetwork.com/nba/sacramento-kings-vs-orlando-magic-prediction-pick-nba-odds-for-monday-december-21)
 NBA
 [Kings vs Magic Prediction, Pick, NBA Odds for Monday, December 21](https://www.actionnetwork.com/nba/sacramento-kings-vs-orlando-magic-prediction-pick-nba-odds-for-monday-december-21)
@@ -144,5 +144,5 @@ Action Network Staff
 6 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fcb6dbda-696a-4aca-86e7-543d207bc4a6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3e0dd95c-b1f8-4ef0-b286-72f1852af5c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=237&tw_session_id=1797894180126-806624793&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fcb6dbda-696a-4aca-86e7-543d207bc4a6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3e0dd95c-b1f8-4ef0-b286-72f1852af5c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=237&tw_session_id=1797894180126-806624793&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=82f111b8-b04c-4da4-bab3-748771943655&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3e0dd95c-b1f8-4ef0-b286-72f1852af5c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-monday-december-21&tw_engaged_ms=7452&tw_iframe_status=0&tw_pid_src=2&tw_session_count=237&tw_session_id=1797894180126-806624793&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=82f111b8-b04c-4da4-bab3-748771943655&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3e0dd95c-b1f8-4ef0-b286-72f1852af5c1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-monday-december-21&tw_engaged_ms=7452&tw_iframe_status=0&tw_pid_src=2&tw_session_count=237&tw_session_id=1797894180126-806624793&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=cd728c32-fcc3-4ea9-b6c9-bc4e94c0945d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f93235fe-687e-422e-a0e6-47d6f94ea5e1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=237&tw_session_id=1797894180126-806624793&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=cd728c32-fcc3-4ea9-b6c9-bc4e94c0945d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f93235fe-687e-422e-a0e6-47d6f94ea5e1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=237&tw_session_id=1797894180126-806624793&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=51d6a2cc-5acf-4c82-8f2a-a473977ea620&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f93235fe-687e-422e-a0e6-47d6f94ea5e1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-monday-december-21&tw_engaged_ms=7498&tw_iframe_status=0&tw_pid_src=2&tw_session_count=237&tw_session_id=1797894180126-806624793&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=51d6a2cc-5acf-4c82-8f2a-a473977ea620&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f93235fe-687e-422e-a0e6-47d6f94ea5e1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-prop-ladders-escalator-picks-for-monday-december-21&tw_engaged_ms=7498&tw_iframe_status=0&tw_pid_src=2&tw_session_count=237&tw_session_id=1797894180126-806624793&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 

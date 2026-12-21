@@ -1,6 +1,6 @@
-<!-- source: https://www.cbssports.com/nba/injuries/ | fetched: 2026-12-21 18:05 ET -->
+<!-- source: https://www.cbssports.com/nba/injuries/ | fetched: 2026-12-21 18:34 ET -->
 
-![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=&gpp_string=&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=)
+![](https://cs.media.net/cksync?cs=3&gdpr=0&gdpr_consent=&gpp_sid=&gpp_string=&ovsid=8e98fd0e-cc18-49d6-a765-39007e5c0653&redirect=https%3A%2F%2Fids.api.gcprivacy.id%2Fv1%2Frt%2Fsync%2Fmedianet%3Fgcid%3D8e98fd0e-cc18-49d6-a765-39007e5c0653%26id%3D%24%7Bssp_id%7D&type=gc&us_privacy=)[click](https://www.cbssports.com/nba/injuries/?_pmch=1797895861279)
 site: media | arena: nba | pageType: injuries | section: | slug: | sport: basketball | route: player_injuries_by_team | 6-keys: media/spln/nba/reg/free/injury 
 [Skip to Main Content](https://www.cbssports.com/nba/injuries/#page-content)
 # NBA Injuries
@@ -26,9 +26,9 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 [Brooklyn](https://www.cbssports.com/nba/teams/BKN/brooklyn-nets/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
-|  [E. Demin](https://www.cbssports.com/nba/players/29556852/egor-demin/)[Egor Demin](https://www.cbssports.com/nba/players/29556852/egor-demin/)  |  PG   |  Mon, Dec 21   |  Hip   |  Game Time Decision   |  
 |  [D. Sharpe](https://www.cbssports.com/nba/players/3177612/dayron-sharpe/)[Day'Ron Sharpe](https://www.cbssports.com/nba/players/3177612/dayron-sharpe/)  |  C   |  Mon, Dec 21   |  Hip   |  Expected to be out until at least Dec 23   |  
 |  [M. Brown Jr.](https://www.cbssports.com/nba/players/28906173/mikel-brown-jr/)[Mikel Brown Jr.](https://www.cbssports.com/nba/players/28906173/mikel-brown-jr/)  |  PG   |  Mon, Dec 21   |  Rest   |  Expected to be out until at least Dec 23   |  
+|  [E. Demin](https://www.cbssports.com/nba/players/29556852/egor-demin/)[Egor Demin](https://www.cbssports.com/nba/players/29556852/egor-demin/)  |  PG   |  Mon, Dec 21   |  Hip   |  Game Time Decision   |  
 |  [T. Murphy III](https://www.cbssports.com/nba/players/3041735/trey-murphy-iii/)[Trey Murphy III](https://www.cbssports.com/nba/players/3041735/trey-murphy-iii/)  |  SF   |  Mon, Dec 21   |  Rest   |  Expected to be out until at least Dec 23   |  
 |  [N. Traore](https://www.cbssports.com/nba/players/29596185/nolan-traore/)[Nolan Traore](https://www.cbssports.com/nba/players/29596185/nolan-traore/)  |  PG   |  Mon, Nov 23   |  Hamstring   |  Expected to be out until at least Jan 27   |  
 #### 
@@ -43,8 +43,6 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
 |  [J. Smith](https://www.cbssports.com/nba/players/3041310/jalen-smith/)[Jalen Smith](https://www.cbssports.com/nba/players/3041310/jalen-smith/)  |  C   |  Sun, Dec 20   |  Calf   |  Expected to be out until at least Dec 23   |  
-|  [N. Essengue](https://www.cbssports.com/nba/players/29596189/noa-essengue/)[Noa Essengue](https://www.cbssports.com/nba/players/29596189/noa-essengue/)  |  PF   |  Sun, Dec 20   |  Pelvis   |  Game Time Decision   |  
-|  [N. Claxton](https://www.cbssports.com/nba/players/2892387/nicolas-claxton/)[Nicolas Claxton](https://www.cbssports.com/nba/players/2892387/nicolas-claxton/)  |  C   |  Sun, Dec 20   |  Groin   |  Game Time Decision   |  
 |  [C. Wilson](https://www.cbssports.com/nba/players/28906155/caleb-wilson/)[Caleb Wilson](https://www.cbssports.com/nba/players/28906155/caleb-wilson/)  |  PF   |  Wed, Dec 16   |  Hand   |  Expected to be out until at least Jan 2   |  
 #### 
 [![team logo](https://sports.cbsimg.net/fly/images/team-logos/337.svg)](https://www.cbssports.com/nba/teams/CLE/cleveland-cavaliers/)
@@ -60,9 +58,9 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 | --- | --- | --- | --- | --- |  
 |  [D. Lively II](https://www.cbssports.com/nba/players/28951880/dereck-lively-ii/)[Dereck Lively II](https://www.cbssports.com/nba/players/28951880/dereck-lively-ii/)  |  C   |  Mon, Dec 21   |  Foot   |  Expected to be out until at least Dec 26   |  
 |  [K. Irving](https://www.cbssports.com/nba/players/1779901/kyrie-irving/)[Kyrie Irving](https://www.cbssports.com/nba/players/1779901/kyrie-irving/)  |  PG   |  Mon, Dec 21   |  Knee   |  Expected to be out until at least Dec 26   |  
-|  [T. Biberovic](https://www.cbssports.com/nba/players/29136325/tarik-biberovic/)[Tarik Biberovic](https://www.cbssports.com/nba/players/29136325/tarik-biberovic/)  |  SF   |  Sun, Dec 20   |  Heel   |  Game Time Decision   |  
-|  [J. Howard](https://www.cbssports.com/nba/players/28955540/jett-howard/)[Jett Howard](https://www.cbssports.com/nba/players/28955540/jett-howard/)  |  SF   |  Sun, Dec 20   |  Knee   |  Game Time Decision   |  
 |  [S. de Larrea](https://www.cbssports.com/nba/players/50033520/sergio-de-larrea/)[Sergio de Larrea](https://www.cbssports.com/nba/players/50033520/sergio-de-larrea/)  |  SG   |  Sun, Dec 20   |  Knee   |  Game Time Decision   |  
+|  [J. Howard](https://www.cbssports.com/nba/players/28955540/jett-howard/)[Jett Howard](https://www.cbssports.com/nba/players/28955540/jett-howard/)  |  SF   |  Sun, Dec 20   |  Knee   |  Game Time Decision   |  
+|  [T. Biberovic](https://www.cbssports.com/nba/players/29136325/tarik-biberovic/)[Tarik Biberovic](https://www.cbssports.com/nba/players/29136325/tarik-biberovic/)  |  SF   |  Sun, Dec 20   |  Heel   |  Game Time Decision   |  
 |  [P. Washington](https://www.cbssports.com/nba/players/2892549/pj-washington/)[PJ Washington](https://www.cbssports.com/nba/players/2892549/pj-washington/)  |  PF   |  Wed, Dec 16   |  Finger   |  Expected to be out until at least Dec 26   |  
 #### 
 [![team logo](https://sports.cbsimg.net/fly/images/team-logos/339.svg)](https://www.cbssports.com/nba/teams/DEN/denver-nuggets/)
@@ -75,16 +73,16 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 [Detroit](https://www.cbssports.com/nba/teams/DET/detroit-pistons/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
-|  [J. Duren](https://www.cbssports.com/nba/players/26776364/jalen-duren/)[Jalen Duren](https://www.cbssports.com/nba/players/26776364/jalen-duren/)  |  C   |  Mon, Dec 21   |  Hamstring   |  Game Time Decision   |  
-|  [T. Prince](https://www.cbssports.com/nba/players/2245318/taurean-prince/)[Taurean Prince](https://www.cbssports.com/nba/players/2245318/taurean-prince/)  |  SF   |  Thu, Dec 10   |  Knee   |  Expected to be out until at least Dec 27   |  
+|  [J. Duren](https://www.cbssports.com/nba/players/26776364/jalen-duren/)[Jalen Duren](https://www.cbssports.com/nba/players/26776364/jalen-duren/)  |  C   |  Mon, Dec 21   |  Hamstring   |  Expected to be out until at least Dec 23   |  
 |  [C. Cunningham](https://www.cbssports.com/nba/players/3177949/cade-cunningham/)[Cade Cunningham](https://www.cbssports.com/nba/players/3177949/cade-cunningham/)  |  PG   |  Thu, Dec 10   |  Knee   |  Expected to be out until at least Dec 27   |  
+|  [T. Prince](https://www.cbssports.com/nba/players/2245318/taurean-prince/)[Taurean Prince](https://www.cbssports.com/nba/players/2245318/taurean-prince/)  |  SF   |  Thu, Dec 10   |  Knee   |  Expected to be out until at least Dec 27   |  
 #### 
 [![team logo](https://sports.cbsimg.net/fly/images/team-logos/341.svg)](https://www.cbssports.com/nba/teams/GS/golden-state-warriors/)
 [Golden St.](https://www.cbssports.com/nba/teams/GS/golden-state-warriors/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
-|  [D. Melton](https://www.cbssports.com/nba/players/2268604/deanthony-melton/)[De'Anthony Melton](https://www.cbssports.com/nba/players/2268604/deanthony-melton/)  |  SG   |  Mon, Dec 21   |  Knee   |  Game Time Decision   |  
 |  [D. Green](https://www.cbssports.com/nba/players/1992792/draymond-green/)[Draymond Green](https://www.cbssports.com/nba/players/1992792/draymond-green/)  |  PF   |  Mon, Dec 21   |  Abdomen   |  Game Time Decision   |  
+|  [D. Melton](https://www.cbssports.com/nba/players/2268604/deanthony-melton/)[De'Anthony Melton](https://www.cbssports.com/nba/players/2268604/deanthony-melton/)  |  SG   |  Mon, Dec 21   |  Knee   |  Game Time Decision   |  
 |  [J. Butler](https://www.cbssports.com/nba/players/1646703/jimmy-butler/)[Jimmy Butler](https://www.cbssports.com/nba/players/1646703/jimmy-butler/)  |  SF   |  Thu, Dec 10   |  Knee   |  Expected to be out until at least Jan 15   |  
 |  [M. Moody](https://www.cbssports.com/nba/players/3177810/moses-moody/)[Moses Moody](https://www.cbssports.com/nba/players/3177810/moses-moody/)  |  SG   |  Thu, Dec 10   |  Knee   |  Expected to be out until at least Jan 15   |  
 |  [K. Porzingis](https://www.cbssports.com/nba/players/2108420/kristaps-porzingis/)[Kristaps Porzingis](https://www.cbssports.com/nba/players/2108420/kristaps-porzingis/)  |  C   |  Fri, Nov 6   |  Illness   |  Expected to be out until at least Jan 2   |  
@@ -100,8 +98,8 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 [Indiana](https://www.cbssports.com/nba/teams/IND/indiana-pacers/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
-|  [J. Furphy](https://www.cbssports.com/nba/players/29234623/johnny-furphy/)[Johnny Furphy](https://www.cbssports.com/nba/players/29234623/johnny-furphy/)  |  SG   |  Mon, Dec 21   |  Knee   |  Game Time Decision   |  
 |  [B. Smith](https://www.cbssports.com/nba/players/28954688/braden-smith/)[Braden Smith](https://www.cbssports.com/nba/players/28954688/braden-smith/)  |  PG   |  Mon, Dec 21   |  Illness   |  Expected to be out until at least Dec 23   |  
+|  [J. Furphy](https://www.cbssports.com/nba/players/29234623/johnny-furphy/)[Johnny Furphy](https://www.cbssports.com/nba/players/29234623/johnny-furphy/)  |  SG   |  Mon, Dec 21   |  Knee   |  Game Time Decision   |  
 |  [T. McConnell](https://www.cbssports.com/nba/players/2198705/tj-mcconnell/)[T.J. McConnell](https://www.cbssports.com/nba/players/2198705/tj-mcconnell/)  |  PG   |  Mon, Dec 21   |  Hamstring   |  Game Time Decision   |  
 |  [T. Haliburton](https://www.cbssports.com/nba/players/3041074/tyrese-haliburton/)[Tyrese Haliburton](https://www.cbssports.com/nba/players/3041074/tyrese-haliburton/)  |  PG   |  Fri, Dec 18   |  Hamstring   |  Expected to be out until at least Jan 9   |  
 |  [Q. Jackson](https://www.cbssports.com/nba/players/3149117/quenton-jackson/)[Quenton Jackson](https://www.cbssports.com/nba/players/3149117/quenton-jackson/)  |  SG   |  Wed, Dec 9   |  Foot   |  Expected to be out until at least Mar 2   |  
@@ -111,8 +109,8 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 [L.A. Clippers](https://www.cbssports.com/nba/teams/LAC/los-angeles-clippers/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
-|  [D. Garland](https://www.cbssports.com/nba/players/3042335/darius-garland/)[Darius Garland](https://www.cbssports.com/nba/players/3042335/darius-garland/)  |  PG   |  Mon, Dec 21   |  Rest   |  Expected to be out until at least Dec 23   |  
 |  [I. Jackson](https://www.cbssports.com/nba/players/3177551/isaiah-jackson/)[Isaiah Jackson](https://www.cbssports.com/nba/players/3177551/isaiah-jackson/)  |  C   |  Mon, Dec 21   |  Illness   |  Expected to be out until at least Dec 23   |  
+|  [D. Garland](https://www.cbssports.com/nba/players/3042335/darius-garland/)[Darius Garland](https://www.cbssports.com/nba/players/3042335/darius-garland/)  |  PG   |  Mon, Dec 21   |  Rest   |  Expected to be out until at least Dec 23   |  
 |  [B. Beal](https://www.cbssports.com/nba/players/1992783/bradley-beal/)[Bradley Beal](https://www.cbssports.com/nba/players/1992783/bradley-beal/)  |  SG   |  Mon, Dec 7   |  Knee   |  Expected to be out until at least Dec 31   |  
 |  [J. Miller](https://www.cbssports.com/nba/players/3041753/jordan-miller/)[Jordan Miller](https://www.cbssports.com/nba/players/3041753/jordan-miller/)  |  SG   |  Mon, Oct 19   |  Shoulder   |  Expected to be out until at least Mar 2   |  
 #### 
@@ -134,20 +132,14 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 |  [R. Saunders](https://www.cbssports.com/nba/players/28953137/richie-saunders/)[Richie Saunders](https://www.cbssports.com/nba/players/28953137/richie-saunders/)  |  SG   |  Mon, Nov 30   |  Knee   |  Expected to be out until at least Jan 18   |  
 |  [G. Jackson](https://www.cbssports.com/nba/players/28952672/gregory-jackson/)[Gregory Jackson](https://www.cbssports.com/nba/players/28952672/gregory-jackson/)  |  PF   |  Mon, Nov 16   |  Foot   |  Expected to be out until at least Jan 18   |  
 #### 
-[![team logo](https://sports.cbsimg.net/fly/images/team-logos/346.svg)](https://www.cbssports.com/nba/teams/MIA/miami-heat/)
-[Miami](https://www.cbssports.com/nba/teams/MIA/miami-heat/)  
-|  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
-| --- | --- | --- | --- | --- |  
-|  [A. Wiggins](https://www.cbssports.com/nba/players/2135571/andrew-wiggins/)[Andrew Wiggins](https://www.cbssports.com/nba/players/2135571/andrew-wiggins/)  |  SF   |  Mon, Dec 21   |  Back   |  Game Time Decision   |  
-#### 
 [![team logo](https://sports.cbsimg.net/fly/images/team-logos/347.svg)](https://www.cbssports.com/nba/teams/MIL/milwaukee-bucks/)
 [Milwaukee](https://www.cbssports.com/nba/teams/MIL/milwaukee-bucks/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
 |  [T. Herro](https://www.cbssports.com/nba/players/3042352/tyler-herro/)[Tyler Herro](https://www.cbssports.com/nba/players/3042352/tyler-herro/)  |  PG   |  Mon, Dec 21   |  Back   |  Expected to be out until at least Dec 23   |  
 |  [J. Jaquez Jr.](https://www.cbssports.com/nba/players/3142048/jaime-jaquez-jr/)[Jaime Jaquez Jr.](https://www.cbssports.com/nba/players/3142048/jaime-jaquez-jr/)  |  SF   |  Mon, Dec 21   |  Ankle   |  Expected to be out until at least Dec 23   |  
-|  [K. Kuzma](https://www.cbssports.com/nba/players/2842826/kyle-kuzma/)[Kyle Kuzma](https://www.cbssports.com/nba/players/2842826/kyle-kuzma/)  |  PF   |  Mon, Dec 21   |  Groin   |  Expected to be out until at least Dec 23   |  
 |  [C. LeVert](https://www.cbssports.com/nba/players/2019069/caris-levert/)[Caris LeVert](https://www.cbssports.com/nba/players/2019069/caris-levert/)  |  SG   |  Mon, Dec 21   |  Knee   |  Expected to be out until at least Dec 23   |  
+|  [K. Kuzma](https://www.cbssports.com/nba/players/2842826/kyle-kuzma/)[Kyle Kuzma](https://www.cbssports.com/nba/players/2842826/kyle-kuzma/)  |  PF   |  Mon, Dec 21   |  Groin   |  Expected to be out until at least Dec 23   |  
 |  [M. Turner](https://www.cbssports.com/nba/players/2152935/myles-turner/)[Myles Turner](https://www.cbssports.com/nba/players/2152935/myles-turner/)  |  C   |  Mon, Nov 30   |  Knee   |  Expected to be out until at least Jan 12   |  
 #### 
 [![team logo](https://sports.cbsimg.net/fly/images/team-logos/348.svg)](https://www.cbssports.com/nba/teams/MIN/minnesota-timberwolves/)
@@ -166,16 +158,16 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 | --- | --- | --- | --- | --- |  
 |  [T. Watford](https://www.cbssports.com/nba/players/3141898/trendon-watford/)[Trendon Watford](https://www.cbssports.com/nba/players/3141898/trendon-watford/)  |  PF   |  Mon, Dec 21   |  Ankle   |  Game Time Decision   |  
 |  [M. Porter Jr.](https://www.cbssports.com/nba/players/2892728/michael-porter-jr/)[Michael Porter Jr.](https://www.cbssports.com/nba/players/2892728/michael-porter-jr/)  |  SF   |  Mon, Dec 21   |  Illness   |  Game Time Decision   |  
-|  [B. Mathurin](https://www.cbssports.com/nba/players/3178537/bennedict-mathurin/)[Bennedict Mathurin](https://www.cbssports.com/nba/players/3178537/bennedict-mathurin/)  |  SG   |  Thu, Dec 17   |  Foot   |  Expected to be out until at least Dec 26   |  
 |  [K. Matkovic](https://www.cbssports.com/nba/players/28870629/karlo-matkovic/)[Karlo Matkovic](https://www.cbssports.com/nba/players/28870629/karlo-matkovic/)  |  C   |  Thu, Dec 17   |  Achilles   |  Expected to be out until at least Dec 26   |  
+|  [B. Mathurin](https://www.cbssports.com/nba/players/3178537/bennedict-mathurin/)[Bennedict Mathurin](https://www.cbssports.com/nba/players/3178537/bennedict-mathurin/)  |  SG   |  Thu, Dec 17   |  Foot   |  Expected to be out until at least Dec 26   |  
 #### 
 [![team logo](https://sports.cbsimg.net/fly/images/team-logos/350.svg)](https://www.cbssports.com/nba/teams/NY/new-york-knicks/)
 [New York](https://www.cbssports.com/nba/teams/NY/new-york-knicks/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
 |  [J. Brunson](https://www.cbssports.com/nba/players/2203517/jalen-brunson/)[Jalen Brunson](https://www.cbssports.com/nba/players/2203517/jalen-brunson/)  |  PG   |  Sun, Dec 20   |  Wrist   |  Expected to be out until at least Dec 23   |  
-|  [M. McBride](https://www.cbssports.com/nba/players/3141929/miles-mcbride/)[Miles McBride](https://www.cbssports.com/nba/players/3141929/miles-mcbride/)  |  SG   |  Sun, Dec 20   |  Groin   |  Expected to be out until at least Dec 23   |  
 |  [L. Shamet](https://www.cbssports.com/nba/players/2203585/landry-shamet/)[Landry Shamet](https://www.cbssports.com/nba/players/2203585/landry-shamet/)  |  SF   |  Sun, Dec 20   |  Calf   |  Expected to be out until at least Dec 23   |  
+|  [M. McBride](https://www.cbssports.com/nba/players/3141929/miles-mcbride/)[Miles McBride](https://www.cbssports.com/nba/players/3141929/miles-mcbride/)  |  SG   |  Sun, Dec 20   |  Groin   |  Expected to be out until at least Dec 23   |  
 |  [M. Diawara](https://www.cbssports.com/nba/players/29751299/mohamed-diawara/)[Mohamed Diawara](https://www.cbssports.com/nba/players/29751299/mohamed-diawara/)  |  PF   |  Fri, Dec 18   |  Calf   |  Expected to be out until at least Dec 25   |  
 |  [J. Clarkson](https://www.cbssports.com/nba/players/2135523/jordan-clarkson/)[Jordan Clarkson](https://www.cbssports.com/nba/players/2135523/jordan-clarkson/)  |  PG   |  Wed, Dec 16   |  Foot   |  Expected to be out until at least Dec 23   |  
 #### 
@@ -184,7 +176,7 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
 |  [J. Williams](https://www.cbssports.com/nba/players/3177455/jaylin-williams/)[Jaylin Williams](https://www.cbssports.com/nba/players/3177455/jaylin-williams/)  |  PF   |  Mon, Dec 21   |  Back   |  Game Time Decision   |  
-|  [A. Caruso](https://www.cbssports.com/nba/players/2269489/alex-caruso/)[Alex Caruso](https://www.cbssports.com/nba/players/2269489/alex-caruso/)  |  SF   |  Mon, Dec 21   |  Ankle   |  Game Time Decision   |  
+|  [A. Caruso](https://www.cbssports.com/nba/players/2269489/alex-caruso/)[Alex Caruso](https://www.cbssports.com/nba/players/2269489/alex-caruso/)  |  SF   |  Mon, Dec 21   |  Ankle   |  Expected to be out until at least Dec 23   |  
 |  [A. Mitchell](https://www.cbssports.com/nba/players/26776721/ajay-mitchell/)[Ajay Mitchell](https://www.cbssports.com/nba/players/26776721/ajay-mitchell/)  |  SG   |  Sat, Dec 19   |  Knee   |  Out for the season   |  
 |  [T. Sorber](https://www.cbssports.com/nba/players/29556042/thomas-sorber/)[Thomas Sorber](https://www.cbssports.com/nba/players/29556042/thomas-sorber/)  |  C   |  Tue, Nov 17   |  Knee   |  Expected to be out until at least Jan 31   |  
 |  [C. Holmgren](https://www.cbssports.com/nba/players/26776724/chet-holmgren/)[Chet Holmgren](https://www.cbssports.com/nba/players/26776724/chet-holmgren/)  |  PF   |  Fri, Oct 30   |  Knee   |  Expected to be out until at least Jan 2   |  
@@ -198,8 +190,8 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 |  [F. Wagner](https://www.cbssports.com/nba/players/3142358/franz-wagner/)[Franz Wagner](https://www.cbssports.com/nba/players/3142358/franz-wagner/)  |  SF   |  Mon, Dec 21   |  Ankle   |  Expected to be out until at least Dec 29   |  
 |  [P. Banchero](https://www.cbssports.com/nba/players/26775953/paolo-banchero/)[Paolo Banchero](https://www.cbssports.com/nba/players/26775953/paolo-banchero/)  |  PF   |  Mon, Dec 21   |  Ankle   |  Expected to be out until at least Dec 29   |  
 |  [G. Bitadze](https://www.cbssports.com/nba/players/3118839/goga-bitadze/)[Goga Bitadze](https://www.cbssports.com/nba/players/3118839/goga-bitadze/)  |  C   |  Sun, Dec 20   |  Pectoral   |  Out for the season   |  
-|  [J. Isaac](https://www.cbssports.com/nba/players/2844715/jonathan-isaac/)[Jonathan Isaac](https://www.cbssports.com/nba/players/2844715/jonathan-isaac/)  |  PF   |  Tue, Dec 15   |  Knee   |  Expected to be out until at least Dec 29   |  
 |  [N. Penda](https://www.cbssports.com/nba/players/29666168/noah-penda/)[Noah Penda](https://www.cbssports.com/nba/players/29666168/noah-penda/)  |  SF   |  Tue, Dec 15   |  Hamstring   |  Expected to be out until at least Jan 6   |  
+|  [J. Isaac](https://www.cbssports.com/nba/players/2844715/jonathan-isaac/)[Jonathan Isaac](https://www.cbssports.com/nba/players/2844715/jonathan-isaac/)  |  PF   |  Tue, Dec 15   |  Knee   |  Expected to be out until at least Dec 29   |  
 |  [I. Nelson](https://www.cbssports.com/nba/players/28953260/izaiyah-nelson/)[Izaiyah Nelson](https://www.cbssports.com/nba/players/28953260/izaiyah-nelson/)  |  PF   |  Thu, Dec 10   |  Ankle   |  Expected to be out until at least Jan 1   |  
 #### 
 [![team logo](https://sports.cbsimg.net/fly/images/team-logos/352.svg)](https://www.cbssports.com/nba/teams/PHI/philadelphia-76ers/)
@@ -208,7 +200,6 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 | --- | --- | --- | --- | --- |  
 |  [R. Rupert](https://www.cbssports.com/nba/players/29074354/rayan-rupert/)[Rayan Rupert](https://www.cbssports.com/nba/players/29074354/rayan-rupert/)  |  SG   |  Mon, Dec 21   |  Personal   |  Expected to be out until at least Dec 23   |  
 |  [J. Embiid](https://www.cbssports.com/nba/players/2135528/joel-embiid/)[Joel Embiid](https://www.cbssports.com/nba/players/2135528/joel-embiid/)  |  C   |  Sun, Dec 20   |  Ankle   |  Expected to be out until at least Dec 29   |  
-|  [D. Barlow](https://www.cbssports.com/nba/players/28870489/dom-barlow/)[Dom Barlow](https://www.cbssports.com/nba/players/28870489/dom-barlow/)  |  PF   |  Sun, Dec 20   |  Illness   |  Game Time Decision   |  
 |  [A. Hukporti](https://www.cbssports.com/nba/players/26658754/ariel-hukporti/)[Ariel Hukporti](https://www.cbssports.com/nba/players/26658754/ariel-hukporti/)  |  C   |  Wed, Oct 7   |  Achilles   |  Out for the season   |  
 #### 
 [![team logo](https://sports.cbsimg.net/fly/images/team-logos/353.svg)](https://www.cbssports.com/nba/teams/PHO/phoenix-suns/)
@@ -224,7 +215,6 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 [Portland](https://www.cbssports.com/nba/teams/POR/portland-trail-blazers/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
-|  [J. Holiday](https://www.cbssports.com/nba/players/1685257/jrue-holiday/)[Jrue Holiday](https://www.cbssports.com/nba/players/1685257/jrue-holiday/)  |  PG   |  Sun, Dec 20   |  Shoulder   |  Game Time Decision   |  
 |  [D. Lillard](https://www.cbssports.com/nba/players/1992810/damian-lillard/)[Damian Lillard](https://www.cbssports.com/nba/players/1992810/damian-lillard/)  |  SG   |  Tue, Dec 15   |  Calf   |  Expected to be out until at least Jan 2   |  
 |  [V. Krejci](https://www.cbssports.com/nba/players/26555945/vit-krejci/)[Vit Krejci](https://www.cbssports.com/nba/players/26555945/vit-krejci/)  |  SF   |  Wed, Nov 11   |  Ankle   |  Expected to be out until at least Jan 12   |  
 |  [S. Sharpe](https://www.cbssports.com/nba/players/26893318/shaedon-sharpe/)[Shaedon Sharpe](https://www.cbssports.com/nba/players/26893318/shaedon-sharpe/)  |  SG   |  Mon, Sep 28   |  Knee   |  Expected to be out until at least Mar 2   |  
@@ -240,8 +230,8 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 [San Antonio](https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/)  
 |  Player   |  Position   |  Updated   |  Injury   |  Injury Status   |  
 | --- | --- | --- | --- | --- |  
-|  [D. Vassell](https://www.cbssports.com/nba/players/3041409/devin-vassell/)[Devin Vassell](https://www.cbssports.com/nba/players/3041409/devin-vassell/)  |  SF   |  Mon, Dec 21   |  Hip   |  Expected to be out until at least Dec 23   |  
 |  [V. Wembanyama](https://www.cbssports.com/nba/players/29005036/victor-wembanyama/)[Victor Wembanyama](https://www.cbssports.com/nba/players/29005036/victor-wembanyama/)  |  C   |  Mon, Dec 21   |  Rest   |  Expected to be out until at least Dec 23   |  
+|  [D. Vassell](https://www.cbssports.com/nba/players/3041409/devin-vassell/)[Devin Vassell](https://www.cbssports.com/nba/players/3041409/devin-vassell/)  |  SF   |  Mon, Dec 21   |  Hip   |  Expected to be out until at least Dec 23   |  
 |  [D. Fox](https://www.cbssports.com/nba/players/2355019/deaaron-fox/)[De'Aaron Fox](https://www.cbssports.com/nba/players/2355019/deaaron-fox/)  |  PG   |  Mon, Dec 14   |  Hamstring   |  Expected to be out until at least Jan 6   |  
 |  [J. Quaintance](https://www.cbssports.com/nba/players/29556936/jayden-quaintance/)[Jayden Quaintance](https://www.cbssports.com/nba/players/29556936/jayden-quaintance/)  |  PF   |  Mon, Dec 14   |  Knee   |  Expected to be out until at least Jan 1   |  
 |  [K. Johnson](https://www.cbssports.com/nba/players/3042075/keldon-johnson/)[Keldon Johnson](https://www.cbssports.com/nba/players/3042075/keldon-johnson/)  |  SF   |  Thu, Dec 10   |  Hamstring   |  Expected to be out until at least Jan 1   |  
@@ -271,5 +261,8 @@ site: media | arena: nba | pageType: injuries | section: | slug: | sport: basket
 |  [T. Vukcevic](https://www.cbssports.com/nba/players/29118351/tristan-vukcevic/)[Tristan Vukcevic](https://www.cbssports.com/nba/players/29118351/tristan-vukcevic/)  |  PF   |  Tue, Dec 15   |  Hip   |  Expected to be out until at least Dec 26   |  
 |  [J. Champagnie](https://www.cbssports.com/nba/players/3142275/justin-champagnie/)[Justin Champagnie](https://www.cbssports.com/nba/players/3142275/justin-champagnie/)  |  SF   |  Wed, Oct 28   |  Foot   |  Expected to be out until at least Feb 25   |  
 |  [J. Watkins](https://www.cbssports.com/nba/players/26548278/jamir-watkins/)[Jamir Watkins](https://www.cbssports.com/nba/players/26548278/jamir-watkins/)  |  SF   |  Sat, Oct 17   |  Knee   |  Expected to be out until at least Apr 2   |  
-Your Privacy Choices![](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=98aaa847-c370-49a3-91f4-79b36bd9c715&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=40c52c06-f5a0-4585-8dc1-c3a56dc30d76&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fnba%2Finjuries%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=232&tw_session_id=1797894072526-936498817&tw_session_start=1&twpid=tw.1792524927076.274216715711097563&txn_id=o0cq4&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=98aaa847-c370-49a3-91f4-79b36bd9c715&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=40c52c06-f5a0-4585-8dc1-c3a56dc30d76&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fnba%2Finjuries%2F&tw_engaged_ms=1&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=232&tw_session_id=1797894072526-936498817&tw_session_start=1&twpid=tw.1792524927076.274216715711097563&txn_id=o0cq4&type=javascript&version=2.4.14)![iiq_pixel](https://sync.intentiq.com/profiles_engine/ProfilesEngineServlet?at=20&mi=10&secure=1&dpi=270675768&pid=WcNItrh8r0&dbsaved=true&iiqidtype=2&iiqpcid=6dca8f6f-306b-0e32-83c8-7cef1f51fca6&iiqpciddate=1792524929422&tsrnd=256_1797894076746&fbp=1213409047&jsver=6.142&cz=0%3A600%2C1%3A1080%2C2%3A1%2C3%3A600%2C4%3A1080%2C5%3Aen-US&dw=1080&dh=600&dpr=1&lan=en-US&testPercentage=-1&testGroup=A&uh=%7B%220%22%3A%22%5C%22HeadlessChrome%5C%22%3Bv%3D%5C%22153%5C%22%2C%20%5C%22Not_A%20Brand%5C%22%3Bv%3D%5C%228%5C%22%2C%20%5C%22Chromium%5C%22%3Bv%3D%5C%22153%5C%22%22%2C%221%22%3A%22%3F0%22%2C%222%22%3A%22%5C%22Linux%5C%22%22%2C%223%22%3A%22%5C%22x86%5C%22%22%2C%224%22%3A%22%5C%2264%5C%22%22%2C%227%22%3A%22%3F0%22%2C%228%22%3A%22%5C%22HeadlessChrome%5C%22%3Bv%3D%5C%22153.0.8010.12%5C%22%2C%20%5C%22Not_A%20Brand%5C%22%3Bv%3D%5C%228.0.0.0%5C%22%2C%20%5C%22Chromium%5C%22%3Bv%3D%5C%22153.0.8010.12%5C%22%22%7D&spd=eJyrVsotSE1RsqpWMjQzMDQBMSoygXxdQx2lijIYKys%2FUckqLTGnOFVHKb2kPCgluQTOL0ot9CxQslIyN9KzMNYzttQzMlbSUSouBqow0FEqSVayMjYzNDevra0FAKZQHsk%3D&vrref=https%3A%2F%2Fwww.cbssports.com%2Fnba%2Finjuries%2F&gdpr_consent=undefined&us_privacy=1YNN&gpp=DBABLA~CVQqAAAAAABY.QA&gpc=undefined&gdpr=0)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524930-4XZTCIMY-R34A&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524930-4XZTCIMY-R34A)![](http://router.infolinks.com/dyn/cch?cknm=dd_1377&ckval=296db73c-fde4-4f12-a935-200e53f7061a~1~)
+Your Privacy Choices![](https://t.co/i/adsct?bci=3&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6404a0b3-a7e8-4a89-8404-f983fb54e4cf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dcb3d0b4-2773-465f-aee7-c58ed04950cc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fnba%2Finjuries%2F&tw_engaged_ms=8&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=232&tw_session_id=1797894072526-936498817&twpid=tw.1792524927076.274216715711097563&txn_id=o0cq4&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=3&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6404a0b3-a7e8-4a89-8404-f983fb54e4cf&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dcb3d0b4-2773-465f-aee7-c58ed04950cc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.cbssports.com%2Fnba%2Finjuries%2F&tw_engaged_ms=8&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=232&tw_session_id=1797894072526-936498817&twpid=tw.1792524927076.274216715711097563&txn_id=o0cq4&type=javascript&version=2.4.14)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524930-4XZTCIMY-R34A&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524930-4XZTCIMY-R34A)
+[close dialog](javascript:void\(0\))
+![](https://assets.bounceexchange.com/assets/uploads/clients/1682/ads/e0dd2acd3574679864cd76965aa5dce2.png)
+[close dialog](javascript:void\(0\))
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-21 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-21 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,66 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Starting sans Wembanyama Monday](https://www.rotowire.com/basketball/headlines/luke-kornet-news-starting-sans-wembanyama-monday-544906)
+**C** San Antonio Spurs
+December 21, 2026
+Kornet will start Monday's game against the Bucks, [Tom Orsborn of the San Antonio Express-News](https://x.com/tom_orsborn/status/2135154225663361258?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Carter Bryant](https://www.rotowire.com/basketball/player/carter-bryant-6556)[Starting Monday](https://www.rotowire.com/basketball/headlines/carter-bryant-news-starting-monday-544905)
+**F** San Antonio Spurs
+December 21, 2026
+Bryant will start Monday's game against Milwaukee, [Tom Orsborn of the San Antonio Express-News](https://x.com/tom_orsborn/status/2135154225663361258?a=qnwXGhZVZ_VJkWL_6CU&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Tyler Kolek](https://www.rotowire.com/basketball/player/tyler-kolek-6273)[Starting vs. Cleveland](https://www.rotowire.com/basketball/headlines/tyler-kolek-news-starting-vs-cleveland-544904)
+**G** New York Knicks
+December 21, 2026
+Kolek is starting for the Knicks against the Cavaliers on Monday, [Stefan Bondy of The New York Post](https://x.com/SbondyNBA/status/2135153409208799678?a=TRGdwZn80NexQQVjD_w&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Peyton Watson](https://www.rotowire.com/basketball/player/peyton-watson-5722)[Out Monday](https://www.rotowire.com/basketball/headlines/peyton-watson-injury-out-monday-544903)
+**F** Cleveland Cavaliers
+Back
+December 21, 2026
+Watson (back) has been ruled out for Monday's game against New York, [Danny Cunningham of Sports Radio 92.3 The Fan Cleveland](https://x.com/RealDCunningham/status/2135150359358185753?a=vrRYDH862BUUsMBoIYE&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Ruled out for Tuesday](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-ruled-out-for-tuesday-544902)
+**C** Detroit Pistons
+Hamstring
+December 21, 2026
+Duren (hamstring) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf) for Tuesday's game against the Thunder.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Alex Caruso](https://www.rotowire.com/basketball/player/alex-caruso-3952)[Set to miss third straight game on Tuesday](https://www.rotowire.com/basketball/headlines/alex-caruso-injury-set-to-miss-third-straight-game-on-tuesday-544901)
+**F** Oklahoma City Thunder
+Ankle
+December 21, 2026
+Caruso (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf) for Tuesday's game against Detroit.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)[Iffy for Tuesday](https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-iffy-for-tuesday-544900)
+**C** Oklahoma City Thunder
+Back
+December 21, 2026
+Williams (back) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf) for Tuesday's game against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Dominick Barlow](https://www.rotowire.com/basketball/player/dominick-barlow-5670)[Playing Monday](https://www.rotowire.com/basketball/headlines/dominick-barlow-news-playing-monday-544899)
+**C** Philadelphia 76ers
+December 21, 2026
+Barlow (illness) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf) for Monday's game against the Hornets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
 [Jalen Brunson](https://www.rotowire.com/basketball/player/jalen-brunson-4405)[Considered day-to-day](https://www.rotowire.com/basketball/headlines/jalen-brunson-injury-considered-day-to-day-544898)
 **G** New York Knicks
@@ -140,68 +200,6 @@ Jackson (illness) has been [ruled out](https://ak-static.cms.nba.com/referee/inj
 **F** Los Angeles Clippers
 December 21, 2026
 Gordon (reconditioning) isn't [listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf) on the injury report for Monday's game against the Nuggets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)[Resting Monday](https://www.rotowire.com/basketball/headlines/darius-garland-injury-resting-monday-544876)
-**G** Los Angeles Clippers
-Rest
-December 21, 2026
-Garland (rest) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf) for Monday's game against the Nuggets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Koa Peat](https://www.rotowire.com/basketball/player/koa-peat-6988)[Set to miss fifth straight game](https://www.rotowire.com/basketball/headlines/koa-peat-injury-set-to-miss-fifth-straight-game-544871)
-**F** Phoenix Suns
-Ankle
-December 21, 2026
-Peat (ankle) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf) for Monday's game against Minnesota due to left ankle bone edema.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Jordan Goodwin](https://www.rotowire.com/basketball/player/jordan-goodwin-5460)[Not listed on injury report](https://www.rotowire.com/basketball/headlines/jordan-goodwin-news-not-listed-on-injury-report-544870)
-**G** Phoenix Suns
-December 21, 2026
-Goodwin (leg) isn't [listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf) on the injury report for Monday's game against the Timberwolves.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Collin Gillespie](https://www.rotowire.com/basketball/player/collin-gillespie-5732)[Doubtful Monday](https://www.rotowire.com/basketball/headlines/collin-gillespie-injury-doubtful-monday-544869)
-**G** Phoenix Suns
-Ankle
-December 21, 2026
-Gillespie (ankle) is [listed as doubtful](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf) for Monday's game at Minnesota.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Caris LeVert](https://www.rotowire.com/basketball/player/caris-levert-3914)[Remaining sidelined Monday](https://www.rotowire.com/basketball/headlines/caris-levert-injury-remaining-sidelined-monday-544868)
-**G** Milwaukee Bucks
-Knee
-December 21, 2026
-LeVert (knee) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf) for Monday's game against San Antonio due to left patellar tendinopathy.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Nate Ament](https://www.rotowire.com/basketball/player/nate-ament-6965)[Off injury report](https://www.rotowire.com/basketball/headlines/nate-ament-news-off-injury-report-544867)
-**F** Milwaukee Bucks
-December 21, 2026
-Ament (back) isn't listed on the [injury report](https://x.com/Bucks/status/2135091733864349888?a=IrEJaGiz7Brl1yVLEHk&s=20) for Monday's game at San Antonio.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Kyle Kuzma](https://www.rotowire.com/basketball/player/kyle-kuzma-4167)[Out Monday](https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-out-monday-544865)
-**F** Milwaukee Bucks
-Groin
-December 21, 2026
-Kuzma (adductor injury management) has been [ruled out](https://x.com/Bucks/status/2135091733864349888?a=IrEJaGiz7Brl1yVLEHk&s=20) for Monday's game at San Antonio.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Dillon Brooks](https://www.rotowire.com/basketball/player/dillon-brooks-4125)[Ruled out Monday](https://www.rotowire.com/basketball/headlines/dillon-brooks-injury-ruled-out-monday-544864)
-**F** Phoenix Suns
-Knee
-December 21, 2026
-Brooks (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf) for Monday's game at Minnesota.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
