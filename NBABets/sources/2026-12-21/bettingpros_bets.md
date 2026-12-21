@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-21 18:08 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-21 18:52 ET -->
 
 
 ---
@@ -50,7 +50,6 @@ Even though they’re dealing with injuries, the Magic should be able to roll at
 Desmond Bane has gone Over this number in three of his last five games. With Wagner injured, that means more usage for Bane, so it’s a good spot for him.
 ### **How many NBA games are on Monday, December 21?**
 There are 10 NBA games scheduled for Monday, December 21, including the Kings at the Magic.
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 

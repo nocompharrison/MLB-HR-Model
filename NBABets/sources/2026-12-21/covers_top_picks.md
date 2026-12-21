@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/top-picks-dec-21-2026 | fetched: 2026-12-21 18:38 ET -->
+<!-- source: https://www.covers.com/nba/top-picks-dec-21-2026 | fetched: 2026-12-21 18:52 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -9,14 +9,14 @@ CODE:  COVERS
 # NBA Best Bets Today: Top Picks From Every Game Preview
 ![](https://img.covers.com/covers/icons/global-icons/covers-c-new.svg)
 [Kyle LaRusic](https://www.covers.com/writers/kyle-larusic) • Betting Analyst 5+ years betting experience
-Updated: Dec 21, 2026 , 03:37 PM ET • 4 min read
+Updated: Dec 21, 2026 , 06:42 PM ET • 4 min read
 Our NBA experts are backing Cleveland against a shorthanded Knicks squad, Phoenix to keep things close in Minnesota, and a low-scoring affair in San Antonio.
 Jump to section:
-[NY/CLE](https://www.covers.com/nba/top-picks-dec-21-2026#NY/CLE) [CHI/MIA](https://www.covers.com/nba/top-picks-dec-21-2026#CHI/MIA) [PHO/MIN](https://www.covers.com/nba/top-picks-dec-21-2026#PHO/MIN) [MIL/SA](https://www.covers.com/nba/top-picks-dec-21-2026#MIL/SA) [IND/LAL](https://www.covers.com/nba/top-picks-dec-21-2026#IND/LAL)
+[NY/CLE](https://www.covers.com/nba/top-picks-dec-21-2026#NY/CLE) [CHI/MIA](https://www.covers.com/nba/top-picks-dec-21-2026#CHI/MIA) [PHO/MIN](https://www.covers.com/nba/top-picks-dec-21-2026#PHO/MIN) [MIL/SA](https://www.covers.com/nba/top-picks-dec-21-2026#MIL/SA) [IND/LAL](https://www.covers.com/nba/top-picks-dec-21-2026#IND/LAL) [DEN/LAC](https://www.covers.com/nba/top-picks-dec-21-2026#DEN/LAC)
 ![NBA Top Picks Today](https://img.covers.com/cms/covers/dac07f89-5f5a-4b28-a98c-cc9d521466d7.webp?w=64&h=64&ar=1:1&fit=crop)
 Photo By - Reuters Connect. Donovan Mitchell, Devin Booker, and Stephon Castle. 
 Monday’s 10-game NBA slate features several intriguing matchups, including the Knicks and Cavaliers renewing their Eastern Conference rivalry and the red-hot Suns visiting the Timberwolves.
-Today’s **NBA predictions** slate features five top picks from our analysts — including the Cavaliers to win outright, the Suns to cover a sizable road spread, and a low-scoring affair in San Antonio.
+Today’s **NBA predictions** slate features six top picks from our analysts — including the Cavaliers to win outright, the Suns to cover a sizable road spread, and a low-scoring affair in San Antonio.
 Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Dec. 21.
 ## NBA top picks at a glance (Monday, Dec. 21)  
 | Matchup  | Top pick  |  
@@ -45,6 +45,11 @@ Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Dec
 ![Lakers](https://img.covers.com/covers/data/svg_logos/nba/lal.svg?width=25&height=25) Lakers  
 10 p.m. ET  
 [Pacers vs. Lakers predictions](https://www.covers.com/nba/pacers-vs-lakers-prediction-picks-dec-21-2026)  |  [**Pacers +9.5**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
+![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
+|  ![Nuggets](https://img.covers.com/covers/data/svg_logos/nba/den.svg?width=25&height=25) Nuggets  
+![Clippers](https://img.covers.com/covers/data/svg_logos/nba/lac.svg?width=25&height=25) Clippers  
+10:30 p.m. ET  
+[Nuggets vs. Clippers predictions](https://www.covers.com/nba/nuggets-vs-clippers-prediction-picks-dec-21-2026)  |  [**Clippers +10.5**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
 ![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
 _Picks courtesy of[Polymarket](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial), one of our [best prediction market apps](https://www.covers.com/betting/prediction-sites)._
 ### Trade at Polymarket!
@@ -94,6 +99,16 @@ The [San Antonio Spurs](https://www.covers.com/sport/basketball/nba/teams/main/s
 
 🎯 **Top pick:[Pacers +9.5](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to +7.5)
 The [Indiana Pacers](https://www.covers.com/sport/basketball/nba/teams/main/indiana-pacers) rank third in net rating over the past two weeks and have a favorable travel situation despite playing on consecutive nights. The [Los Angeles Lakers](https://www.covers.com/sport/basketball/nba/teams/main/los-angeles-lakers) return from a three-game road trip for their fourth contest in six nights and are just 3-5 ATS when favored by at least 7.5 points, prompting Geoff Clark to grab the points in his [Pacers vs. Lakers predictions](https://www.covers.com/nba/pacers-vs-lakers-prediction-picks-dec-21-2026).
+## Nuggets vs Clippers pick: Clippers +10.5
+  * 🕒 Time: 10:30 p.m. ET
+  * 📺 TV: Altitude Sports, ClipperVision
+  * ✍️ Analyst: [Ed Scimia](https://www.covers.com/writers/ed-scimia) (10-18, -8.74 units)
+
+
+🎯 **Top pick:[Clippers +10.5](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to +9.5)
+The [Denver Nuggets](https://www.covers.com/sport/basketball/nba/teams/main/denver-nuggets/odds) are no longer a powerhouse. They are still struggling on defense — [they rank 23rd in defensive efficiency this season](https://www.espn.com/nba/hollinger/teamstats/_/sort/defensiveEff/order/false) — and no longer have an otherworldly version of [Nikola Jokic](https://www.covers.com/sport/basketball/nba/players/1850/nikola-jokic) to lean on. A trade last week brought in new players, but none are likely to meaningfully change this trend.
+The [Los Angeles Clippers](https://www.covers.com/sport/basketball/nba/teams/main/la-clippers/odds) have been awful, going 1-14 in their last 15 games. They're also playing the second night of a back-to-back. However, they have a fresh face from Denver in [Aaron Gordon](https://www.covers.com/sport/basketball/nba/players/548/aaron-gordon) and are at least playing at home tonight.
+The Nuggets haven't done nearly enough to justify this spread against anyone this season **and have gone 3-6 straight up in their last nine games.** I'm backing the Clippers at +9.5 or better.
 ## More NBA picks
 Want to build a bigger card? These Covers roundups cover every bet type for today’s games:
   * [Best NBA player props today](https://www.covers.com/nba/player-props-dec-21-2026)
@@ -124,18 +139,19 @@ Kyle has been an avid bettor for over five years, starting with just one Sports 
 Kyle’s biggest tip for any bettor is simple: gamble responsibly. Only bet what you’re willing to lose and make sure to install a proper bankroll method to keep track of your ROI. If you’re still dwelling on the amount you lost the next day, it’s time to decrease your spending.
 Read More
 ### Upcoming Picks
+![Nuggets vs Clippers prediction. Nikola Jokic, Max Strus, NBA.](https://img.covers.com/cms/covers/aad9596d-fac9-41bb-a7ce-d3057d1d10c6.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Nuggets vs Clippers Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/nuggets-vs-clippers-prediction-picks-dec-21-2026)
 ![Pacers vs. Lakers prediction. ](https://img.covers.com/cms/covers/c17511d6-b671-4345-9e5b-d530ad2d9c76.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pacers vs Lakers Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/pacers-vs-lakers-prediction-picks-dec-21-2026)
 ![Suns vs. Timberwolves prediction. Custom image of Devin Booker and LaMelo Ball.](https://img.covers.com/cms/covers/b2f52bdb-dba9-42ce-841a-9f887ca2768d.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Suns vs Timberwolves Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/suns-vs-timberwolves-prediction-picks-dec-21-2026)
 ![Bucks vs. Spurs prediction. ](https://img.covers.com/cms/covers/58130ffc-bd9f-48bc-9a37-f45c8e2d111f.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Bucks vs Spurs Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/bucks-vs-spurs-prediction-picks-dec-21-2026)
 ![Patriots vs Chiefs Prediction, Picks & Early Odds. Patriots QB Tommy DeVito. Chiefs QB Patrick Mahomes NFL](https://img.covers.com/cms/covers/42a73d18-733b-4a3c-8727-6380a2b37a58.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Patriots vs Chiefs Prediction, Picks & Early Odds: Monday Night Football ](https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-early-leans-week-15-2026)
 ![](https://img.covers.com/cms/covers/916ac79d-fa04-469c-a3d0-8c99e6dcf8c4.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Patriots vs Chiefs Anytime Touchdown Scorer Predictions: Monday Night Football ](https://www.covers.com/nfl/patriots-vs-chiefs-anytime-touchdown-props-week-15-2026)
 ###  Popular Content
-![NBA moneyline picks. Custom image of Nikola Jokic, Jaden McDaniels, and Giannis Antetokounmpo.](https://img.covers.com/cms/covers/13a55e76-548d-4629-b0dd-b39e2bd988fe.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ NBA Predictions and Moneyline Picks: Monday, Dec. 21 ](https://www.covers.com/nba/moneyline-predictions-picks-dec-21-2026)
 ![Best NBA Player Props Today. LaMelo Ball, Devin Booker, and Bam Adebayo, Minnesota Timberwolves, Phoenix Suns, Miami Heat, NBA.](https://img.covers.com/cms/covers/0a73204c-0984-4459-a327-035ea951f3b4.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Player Props Today: Picks & Predictions for Monday, Dec. 21 ](https://www.covers.com/nba/player-props-dec-21-2026)
+![Nuggets vs Clippers prediction. Nikola Jokic, Max Strus, NBA.](https://img.covers.com/cms/covers/aad9596d-fac9-41bb-a7ce-d3057d1d10c6.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Nuggets vs Clippers Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/nuggets-vs-clippers-prediction-picks-dec-21-2026)
+![NBA moneyline picks. Custom image of Nikola Jokic, Jaden McDaniels, and Giannis Antetokounmpo.](https://img.covers.com/cms/covers/13a55e76-548d-4629-b0dd-b39e2bd988fe.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ NBA Predictions and Moneyline Picks: Monday, Dec. 21 ](https://www.covers.com/nba/moneyline-predictions-picks-dec-21-2026)
 ![Best NBA Parlays & Combos Today](https://img.covers.com/cms/covers/bd78fa25-82fc-4a9f-beb4-99ea41cb31d8.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Parlays Today: Top Same-Game Parlays & Combos for Monday, Dec. 21 ](https://www.covers.com/nba/top-parlays-combos-dec-21-2026)
 ![](https://img.covers.com/cms/covers/2648c90c-5af2-4aca-8aef-3a2dceb0b75b.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pacers vs Lakers Computer Picks: Our Best NBA Player Prop Projections ](https://www.covers.com/nba/pacers-vs-lakers-player-props-computer-projections-dec-21-2026)
 ![Pacers vs. Lakers prediction. ](https://img.covers.com/cms/covers/c17511d6-b671-4345-9e5b-d530ad2d9c76.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pacers vs Lakers Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/pacers-vs-lakers-prediction-picks-dec-21-2026)
-![NBA against the spread picks. Custom image of Devin Booker, Luka Doncic, and Nikola Jokic.](https://img.covers.com/cms/covers/45007d45-21a7-4b4c-aaa1-1ee264409f37.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ NBA Against the Spread Picks: Monday, Dec. 21 ](https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026)
 ### Prediction Apps
 [Prediction Market Apps](https://www.covers.com/betting/prediction-sites) [Prediction Market Promos](https://www.covers.com/betting/best-prediction-market-promos) [Kalshi Promo Code](https://www.covers.com/betting/bonuses/kalshi-promo-code) [Kalshi Referral Code](https://www.covers.com/betting/bonuses/kalshi-referral-code) [Polymarket Promo Code](https://www.covers.com/betting/bonuses/polymarket-promo-code) [Novig Promo Code](https://www.covers.com/betting/bonuses/novig-promo-code) [ProphetX Promo Code](https://www.covers.com/betting/bonuses/prophetx-promo-code) [Underdog Promo Code](https://www.covers.com/betting/bonuses/underdog-fantasy-promo-code) [Betr Promo Code](https://www.covers.com/betting/bonuses/betr-promo-code) [OG Promo Code](https://www.covers.com/betting/bonuses/og-promo-code) [Plus500 Promo Code](https://www.covers.com/betting/bonuses/plus500-promo-code) [Gemini Predictions Promo Code](https://www.covers.com/betting/bonuses/gemini-predictions-promo-code) [DraftKings Predictions Promo Code](https://www.covers.com/betting/bonuses/draftkings-predictions-promo-code)
 [About Us](https://www.covers.com/about)
