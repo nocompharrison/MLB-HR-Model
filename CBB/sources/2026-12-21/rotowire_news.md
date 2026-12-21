@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-21 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-21 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,216 +6,209 @@ Conference
 News Display Mode
 Compact 
 Expanded 
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Jamarion Davis-Fleming](https://www.rotowire.com/cbasketball/player/jamarion-davis-fleming-26125)
-Won't suit up vs. Iowa
-**F** Alabama
-Undisclosed
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[Ethan Brown](https://www.rotowire.com/cbasketball/player/ethan-brown-28106)
+Scores six for the third straight game
+**G** Illinois
 December 21, 2026
-Davis-Fleming (leg) won't play at Iowa on Monday night, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135029331579551744).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Jaxon Richardson](https://www.rotowire.com/cbasketball/player/jaxon-richardson-28311)
-Won't face Hawkeyes
-**F** Alabama
-Finger
-December 21, 2026
-Richardson (finger) is out against Iowa on Monday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135029331579551744).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Keitenn Bristow](https://www.rotowire.com/cbasketball/player/keitenn-bristow-24195)
-Sidelined vs. Iowa
-**F** Alabama
-Undisclosed
-December 21, 2026
-Bristow (undisclosed) won't play against Iowa on Monday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135029331579551744).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas.png?v=16)
-[Mikey Lewis](https://www.rotowire.com/cbasketball/player/mikey-lewis-23709)
-Ruled out for Monday
-**G** Texas
-Foot
-December 21, 2026
-Lewis (foot) is out for Texas' tilt with Prairie View on Monday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135037693361090818?a=bkZxUxc7RHiaJMBpc1A&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![New Mexico](https://assets.rotowire.com/images/teamlogo/cbasketball/New-Mexico.png?v=16)
-[Hudson Mayes](https://www.rotowire.com/cbasketball/player/hudson-mayes-27581)
-Game-time call at Oregon State
-**G** New Mexico
-Knee
-December 21, 2026
-Mayes (knee) is a game-time decision for New Mexico's tilt with Oregon State on Monday, per [Geoff Grammer of the Albuquerque Journal](https://x.com/GeoffGrammer/status/2135014173801140412).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arizona](https://assets.rotowire.com/images/teamlogo/cbasketball/Arizona.png?v=16)
-[Ivan Kharchenkov](https://www.rotowire.com/cbasketball/player/ivan-kharchenkov-26037)
-Unlikely to face Northern Illinois
-**F** Arizona
-Foot
-December 21, 2026
-Kharchenkov (foot) is unlikely to play Monday against Northern Illinois, per, [Brian Pederson of SB Nation](https://www.azdesertswarm.com/basketball/87305/arizona-wildcats-mens-basketball-northern-illinois-huskies-preview-horizon-big12-2026).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas.png?v=16)
-[Mikey Lewis](https://www.rotowire.com/cbasketball/player/mikey-lewis-23709)
-Will be listed as game-time call
-**G** Texas
-Foot
-December 21, 2026
-Lewis (foot) will be listed as a game-time decision ahead of Texas' tilt with Prairie View, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135022068089688354?a=ag1J6Rj5bfvotx4gf64&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Creighton](https://assets.rotowire.com/images/teamlogo/cbasketball/Creighton.png?v=16)
-[BJ Davis](https://www.rotowire.com/cbasketball/player/bj-davis-22568)
-Expected to be a game-time call Tuesday
-**G** Creighton
-Undisclosed
-December 21, 2026
-Davis (undisclosed) is expected to be a game-time decision for Creighton's tilt with Xavier on Tuesday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135020894447882684?a=rmFWZncuMS9pL03afds&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
-[Jason Crowe](https://www.rotowire.com/cbasketball/player/jason-crowe-28094)
-Bounces back with 29 points
-**G** Missouri
-December 21, 2026
-Crowe registered 29 points (11-24 FG, 2-9 3Pt, 5-6 FT), five rebounds, three assists and one steal in 34 minutes during Sunday's 103-91 loss to Illinois.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
-[Jamier Jones](https://www.rotowire.com/cbasketball/player/jamier-jones-25754)
-Starts again, scores 14
-**G** Missouri
-December 21, 2026
-Jones registered 14 points (6-11 FG, 0-1 3Pt, 2-5 FT), five rebounds and one steal over 25 minutes during Sunday's 103-91 loss to Illinois.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
-[Cord Stansberry](https://www.rotowire.com/cbasketball/player/cord-stansberry-20624)
-Pops for 17 points
-**G** Missouri
-December 21, 2026
-Stansberry provided a season-high 17 points (4-6 FG, 3-4 3Pt, 6-6 FT), one rebound, four assists and one steal over 29 minutes during Sunday's 103-91 loss to Illinois.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arizona State](https://assets.rotowire.com/images/teamlogo/cbasketball/Arizona-State.png?v=16)
-[Dillan Shaw](https://www.rotowire.com/cbasketball/player/dillan-shaw-26319)
-Continues breakout season
-**G** Arizona State
-December 20, 2026
-Shaw closed Sunday's 78-59 win over San Diego with 15 points (6-13 FG, 3-7 3Pt), seven rebounds, three assists, two blocks and two steals across 37 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arizona State](https://assets.rotowire.com/images/teamlogo/cbasketball/Arizona-State.png?v=16)
-[Joel Foxwell](https://www.rotowire.com/cbasketball/player/joel-foxwell-26174)
-Scores 20, dishes five in win
-**G** Arizona State
-December 20, 2026
-Foxwell notched 20 points (7-13 FG, 4-9 3Pt, 2-4 FT), six rebounds, five assists, one block and one steal in 38 minutes during Sunday's 78-59 win over San Diego.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arizona State](https://assets.rotowire.com/images/teamlogo/cbasketball/Arizona-State.png?v=16)
-[Paulius Murauskas](https://www.rotowire.com/cbasketball/player/paulius-murauskas-22372)
-Dominates with fifth double double
-**F** Arizona State
-December 20, 2026
-Murauskas closed with 20 points (6-9 FG, 2-2 3Pt, 6-9 FT), 13 rebounds and three assists across 38 minutes during Sunday's 78-59 win over San Diego.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma-State.png?v=16)
-[Parker Robinson](https://www.rotowire.com/cbasketball/player/parker-robinson-28190)
-Remains hot from long range
-**G** Oklahoma State
-December 20, 2026
-Robinson registered 12 points (4-7 FG, 4-5 3Pt), one rebound, one assist and one steal across 15 minutes during Sunday's 96-71 win over Northwestern.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado State](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado-State.png?v=16)
-[Kyle Jorgensen](https://www.rotowire.com/cbasketball/player/kyle-jorgensen-23725)
-Leads with 19 points, six boards
-**F** Colorado State
-December 20, 2026
-Jorgensen ended Sunday's 96-74 victory over Florida Atlantic with 19 points (7-11 FG, 3-6 3Pt, 2-4 FT), six rebounds, three assists and one block across 32 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
-[Chase McCarty](https://www.rotowire.com/cbasketball/player/chase-mccarty-23488)
-Sets new career high with 22 points
-**F** Houston
-December 20, 2026
-McCarty logged 22 points (6-12 FG, 4-7 3Pt, 6-7 FT), seven rebounds and two steals in 33 minutes during Sunday's 81-70 victory over Florida State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Colorado State](https://assets.rotowire.com/images/teamlogo/cbasketball/Colorado-State.png?v=16)
-[Pops Dunson](https://www.rotowire.com/cbasketball/player/pops-dunson-28725)
-Goes for 11 points
-**G** Colorado State
-December 20, 2026
-Dunson chipped in 11 points (4-7 FG, 3-6 3Pt), two rebounds and one assist in 13 minutes during Sunday's 96-74 victory over Florida Atlantic.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
-[Dedan Thomas](https://www.rotowire.com/cbasketball/player/dedan-thomas-22662)
-Shooting woes continue
-**G** Houston
-December 20, 2026
-Thomas notched 11 points (4-11 FG, 0-1 3Pt, 3-4 FT), six rebounds, eight assists and one steal in 36 minutes during Sunday's 81-70 win over Florida State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma-State.png?v=16)
-[Jordan Burks](https://www.rotowire.com/cbasketball/player/jordan-burks-22386)
-Out for extended time
-**F** Oklahoma State
-Undisclosed
-December 20, 2026
-Burks (knee) is expected to miss extended time following knee surgery, per [Zachary Lancaster of PokesReport.com](https://pokesreport.com/s/9774/jordan-burks-out-extended-period-of-time-following-knee-scope).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
-[Mercy Miller](https://www.rotowire.com/cbasketball/player/mercy-miller-23487)
-Will be fine for next game
-**G** Houston
-Undisclosed
-December 20, 2026
-Miller (undisclosed) exited Sunday's contest after just six minutes due to an undisclosed injury but will be good to go for Houston's next game against Texas A&M Corpus Christi on December 29, per [Joseph Duarte of the Houston Chronicle](https://x.com/Joseph_Duarte/status/2134757772847673623?a=vm9Il68lWe0BA4L7Jko&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Nebraska](https://assets.rotowire.com/images/teamlogo/cbasketball/Nebraska.png?v=16)
-[Braden Frager](https://www.rotowire.com/cbasketball/player/braden-frager-23528)
-Breaks school scoring record
-**F** Nebraska
-December 20, 2026
-Frager ended with 44 points (15-21 FG, 12-17 3Pt, 2-3 FT), five rebounds and three steals in 26 minutes during Sunday's 99-57 win over FDU.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Washington State](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington-State.png?v=16)
-[Sebastian Akins](https://www.rotowire.com/cbasketball/player/sebastian-akins-25882)
-Did not travel with team Saturday
-**G** Washington State
-Illness
-December 20, 2026
-Akins (illness) is sick and did not travel with the team for Saturday's 78-48 loss to Seattle, per [Jamey Vinnick of 247Sports.com](https://247sports.com/college/washington-state/article/washington-state-basketball-cant-shoot-cant-protect-ball-and-cant-stop-bleeding-in-78-48-loss-to-seattle-u-294638446/).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
-[Mark Mitchell](https://www.rotowire.com/cbasketball/player/mark-mitchell-20347)
-Out Sunday
-**G** Missouri
-Ankle
-December 20, 2026
-Mitchell (ankle) is out for Sunday's matchup against Illinois, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2134789852894052488?a=DkCn7nI2PmAFf2wa0J0&s=20).
+Brown finished with six points (2-8 FG, 2-4 3Pt, 0-1 FT), five rebounds, two assists and one steal in 22 minutes during Sunday's 103-91 win over Missouri.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
-[Lincoln Williams](https://www.rotowire.com/cbasketball/player/lincoln-williams-28105)
-Coming off bench Sunday
+[Quentin Coleman](https://www.rotowire.com/cbasketball/player/quentin-coleman-28102)
+Another strong outing in win
 **G** Illinois
-December 20, 2026
-Williams is not listed in the starting lineup for Illinois ahead of Sunday's matchup against Missouri, per [On3.com](https://x.com/IllinoisRivals/status/2134804691171336196?a=c3NKzdPggr1Qzeh7KG4&s=20).
+December 21, 2026
+Coleman logged 17 points (5-8 FG, 0-2 3Pt, 7-8 FT), five rebounds, three assists and one steal over 24 minutes during Sunday's 103-91 victory over Missouri.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
+[Andrej Stojakovic](https://www.rotowire.com/cbasketball/player/andrej-stojakovic-22364)
+Drops 33 in victory
+**G** Illinois
+December 21, 2026
+Stojakovic ended Sunday's 103-91 victory over Missouri with 33 points (10-15 FG, 2-2 3Pt, 11-16 FT), seven rebounds, three assists and one block in 31 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Iowa State](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa-State.png?v=16)
+[Dominykas Pleta](https://www.rotowire.com/cbasketball/player/dominykas-pleta-25195)
+Warming up ahead of NAU clash
+**F** Iowa State
+Lower Leg
+December 21, 2026
+Pleta (lower leg) is warming up ahead of Iowa State's tilt with Northern Arizona on Monday, per [Cyclone Fanatic](https://x.com/cyclonefanatic/status/2135124219063054544).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Purdue](https://assets.rotowire.com/images/teamlogo/cbasketball/Purdue.png?v=16)
+[Luke Ertel](https://www.rotowire.com/cbasketball/player/luke-ertel-28147)
+Out vs. Cal Baptist
+**G** Purdue
+Ankle
+December 21, 2026
+Ertel won't play against Cal Baptist on Monday after spraining his ankle in the win over Colorado, per [Brian Neubert of GoldandBlack.com](https://x.com/brianneubert/status/2135118770595385422).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Northwestern](https://assets.rotowire.com/images/teamlogo/cbasketball/Northwestern.png?v=16)
+[Yohan Traore](https://www.rotowire.com/cbasketball/player/yohan-traore-20380)
+Joins Northwestern, eligible immediately
+**F** Northwestern
+December 21, 2026
+Traore will transfer to Northwestern and is immediately eligible to play, the program [announced](https://x.com/NUMensBball/status/2135119792160022847?a=3cpCN1SyKdoM7huo2_s&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Wei Lin](https://www.rotowire.com/cbasketball/player/wei-lin-26323)
+Offers 11 off the bench
+**G** Oregon
+December 21, 2026
+Lin closed Sunday's 86-76 victory over Portland State with 11 points (2-4 FG, 1-2 3Pt, 6-6 FT) and two assists in 29 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Fred Payne](https://www.rotowire.com/cbasketball/player/fred-payne-22341)
+Another solid game in win
+**G** Oregon
+December 21, 2026
+Payne provided 16 points (4-12 FG, 0-2 3Pt, 8-11 FT), four rebounds, five assists and three steals across 35 minutes during Sunday's 86-76 win over Portland State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Malique Ewin](https://www.rotowire.com/cbasketball/player/malique-ewin-20582)
+Notches third straight double-double
+**C** Oregon
+December 21, 2026
+Ewin recorded 18 points (5-13 FG, 8-8 FT), 12 rebounds, two assists, two blocks and one steal over 27 minutes during Sunday's 86-76 victory over Portland State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Tajh Ariza](https://www.rotowire.com/cbasketball/player/tajh-ariza-28160)
+Nearly silent in start
+**F** Oregon
+December 21, 2026
+Ariza had two points (1-3 FG, 0-1 3Pt), three rebounds, one assist, one block and two steals over 16 minutes during Sunday's 86-76 win over Portland State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Oregon](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon.png?v=16)
+[Dwayne Aristode](https://www.rotowire.com/cbasketball/player/dwayne-aristode-25822)
+Best start yet for Oregon
+**F** Oregon
+December 21, 2026
+Aristode provided 12 points (5-10 FG, 1-5 3Pt, 1-4 FT), six rebounds, one assist and two steals in 34 minutes during Sunday's 86-76 victory over Portland State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
+[Kyan Evans](https://www.rotowire.com/cbasketball/player/kyan-evans-22678)
+Another double-double in win
+**G** Minnesota
+December 21, 2026
+Evans ended Sunday's 113-59 win over Alcorn State with 11 points (4-7 FG, 3-5 3Pt), six rebounds, 12 assists and two steals across 27 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
+[Jaylen Crocker-Johnson](https://www.rotowire.com/cbasketball/player/jaylen-crocker-johnson-23087)
+Stays hot in win
+**F** Minnesota
+December 21, 2026
+Crocker-Johnson accumulated 17 points (6-10 FG, 3-6 3Pt, 2-2 FT), two rebounds and one assist across 21 minutes during Sunday's 113-59 win over Alcorn State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Minnesota](https://assets.rotowire.com/images/teamlogo/cbasketball/Minnesota.png?v=16)
+[Malick Kordel](https://www.rotowire.com/cbasketball/player/malick-kordel-26091)
+Career-high points in blowout win
+**C** Minnesota
+December 21, 2026
+Kordel chipped in 17 points (8-11 FG, 1-2 FT), five rebounds, one block and one steal across 19 minutes before fouling out of Sunday's 113-59 win over Alcorn State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Michigan](https://assets.rotowire.com/images/teamlogo/cbasketball/Michigan.png?v=16)
+[Moustapha Thiam](https://www.rotowire.com/cbasketball/player/moustapha-thiam-23599)
+Won't play vs. Detroit Mercy
+**F** Michigan
+Ankle
+December 21, 2026
+Thiam (ankle) won't play Monday against Detroit Mercy, per [Anthony Broome of On3.com](https://x.com/anthonytbroome/status/2135112192299016223).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Michigan](https://assets.rotowire.com/images/teamlogo/cbasketball/Michigan.png?v=16)
+[J.P. Estrella](https://www.rotowire.com/cbasketball/player/jp-estrella-22605)
+Ruled out Monday
+**F** Michigan
+Undisclosed
+December 21, 2026
+Estrella won't play against Detroit Mercy on Monday, per [Anthony Broome of On3.com](https://x.com/anthonytbroome/status/2135112192299016223).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Northwestern](https://assets.rotowire.com/images/teamlogo/cbasketball/Northwestern.png?v=16)
+[LA Pratt](https://www.rotowire.com/cbasketball/player/la-pratt-21004)
+Nails five threes in loss
+**G** Northwestern
+December 21, 2026
+Pratt chipped in 16 points (5-15 FG, 5-8 3Pt, 1-2 FT), one rebound and one steal in 29 minutes during Sunday's 96-71 loss to Oklahoma State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Northwestern](https://assets.rotowire.com/images/teamlogo/cbasketball/Northwestern.png?v=16)
+[Phoenix Gill](https://www.rotowire.com/cbasketball/player/phoenix-gill-26243)
+Another good outing in second start
+**G** Northwestern
+December 21, 2026
+Gill logged 11 points (4-9 FG, 1-4 3Pt, 2-7 FT), six rebounds, five assists and two steals across 36 minutes during Sunday's 96-71 loss to Oklahoma State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Northwestern](https://assets.rotowire.com/images/teamlogo/cbasketball/Northwestern.png?v=16)
+[Angelo Ciaravino](https://www.rotowire.com/cbasketball/player/angelo-ciaravino-23542)
+Limited output in loss
+**G** Northwestern
+December 21, 2026
+Ciaravino accumulated five points (1-2 FG, 0-1 3Pt, 3-4 FT), two rebounds, one assist and two steals over 13 minutes during Sunday's 96-71 loss to Oklahoma State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Northwestern](https://assets.rotowire.com/images/teamlogo/cbasketball/Northwestern.png?v=16)
+[Jack Karasinski](https://www.rotowire.com/cbasketball/player/jack-karasinski-21518)
+Struggles from field in loss
+**F** Northwestern
+December 21, 2026
+Karasinski recorded nine points (2-8 FG, 1-5 3Pt, 4-6 FT) and four rebounds over 28 minutes during Sunday's 96-71 loss to Oklahoma State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Northwestern](https://assets.rotowire.com/images/teamlogo/cbasketball/Northwestern.png?v=16)
+[Okku Federiko](https://www.rotowire.com/cbasketball/player/okku-federiko-23696)
+Stays quiet despite start
+**F** Northwestern
+December 21, 2026
+Federiko had two points (1-3 FG), three rebounds, four assists and two blocks across 21 minutes during Sunday's 96-71 loss to Oklahoma State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Rutgers](https://assets.rotowire.com/images/teamlogo/cbasketball/Rutgers.png?v=16)
+[Darren Buchanan](https://www.rotowire.com/cbasketball/player/darren-buchanan-20510)
+Un-assertive in loss
+**G** Rutgers
+December 21, 2026
+Buchanan produced five points (2-3 FG, 1-2 3Pt), two rebounds and one block over 15 minutes during Sunday's 85-54 victory over Army West Point.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Rutgers](https://assets.rotowire.com/images/teamlogo/cbasketball/Rutgers.png?v=16)
+[Tariq Francis](https://www.rotowire.com/cbasketball/player/tariq-francis-22882)
+Stays hot for Rutgers
+**G** Rutgers
+December 21, 2026
+Francis amassed 19 points (7-14 FG, 5-11 3Pt), three rebounds and one assist across 28 minutes during Sunday's 85-54 win over Army West Point.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![West Virginia](https://assets.rotowire.com/images/teamlogo/cbasketball/West-Virginia.png?v=16)
+[Finley Bizjack](https://www.rotowire.com/cbasketball/player/finley-bizjack-22537)
+Won't play Monday
+**G** West Virginia
+Knee
+December 21, 2026
+Bizjack (knee) is out Monday against South Carolina State, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135086743112061360?a=4QwaOG0wpedBgBJNWz0&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Texas A&M](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-A&M.png?v=16)
+[Zach Clemence](https://www.rotowire.com/cbasketball/player/zach-clemence-18705)
+Available vs. North Florida
+**F** Texas A&M
+December 21, 2026
+Clemence (illness) is available against North Florida, per [Luke Evangelist of TexAgs](https://x.com/lukeevangelist_/status/2135048260976791871).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

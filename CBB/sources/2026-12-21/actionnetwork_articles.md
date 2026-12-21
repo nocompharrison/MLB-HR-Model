@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-21 11:17 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-21 17:02 ET -->
 
 
 ---
@@ -120,935 +120,39 @@ Duke vs. Texas Tech
 Right Arrow
 Oregon State vs. New Mexico
 ### Top Stories
-[![USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jaijai.jpg)](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
+[ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/Tommy-Lloyd-Arizonaaa.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
 NCAAB
-[USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
+[College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
+Tyler Shoemaker
+Dec 20, 2026 EST
+[![Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+Colby Marchio
+3 hours ago
+[![Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/pearso.jpg)](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+Sean Paul
+11 hours ago
+[![Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/aggagg.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
 Colby Marchio
 10 hours ago
-[ PRO ![College Basketball Monday Odds, Picks, +624 Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/sebastian.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
+[![Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/dukewell.jpg)](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
 NCAAB
-[College Basketball Monday Odds, Picks, +624 Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-Alex Kolodziej
-3 hours ago
-[ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/Tommy-Lloyd-Arizonaaa.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
-NCAAB
-[College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
-Tyler Shoemaker
-11 hours ago
-[![Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jpe.jpg)](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-Sean Paul
-6 hours ago
-[![Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/konkol.jpg)](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-Jonathan Jorcin
-6 hours ago
-[![Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+[Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
 Colby Marchio
-6 hours ago
+10 hours ago
+[![Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/garitide.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+Greg Waddell
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=365002d8-e04b-43d6-821d-d1c80a3da243&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8ad6f9d9-b047-442a-97ed-2fe3a5a41799&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=365002d8-e04b-43d6-821d-d1c80a3da243&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8ad6f9d9-b047-442a-97ed-2fe3a5a41799&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f2141322-5945-4c96-ac42-98eb45a88c42&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8ad6f9d9-b047-442a-97ed-2fe3a5a41799&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-monday-december-21&tw_engaged_ms=7538&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f2141322-5945-4c96-ac42-98eb45a88c42&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8ad6f9d9-b047-442a-97ed-2fe3a5a41799&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-monday-december-21&tw_engaged_ms=7538&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
-Betting Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 21, 2026, 11:06 AM EST
-Updated:
-Dec 21, 2026, 11:06 AM EST
-Credit:
-Dec 2, 2026; Coral Gables, Florida, USA; Miami Hurricanes head coach Jai Lucas signals from the sideline against the Alabama Crimson Tide during the first half at Watsco Center. Mandatory Credit: Sam Navarro-Imagn Images
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [USC Upstate](https://www.actionnetwork.com/ncaab/odds/usc-upstate-spartans) Spartans take on the [Miami](https://www.actionnetwork.com/ncaab/odds/miami-fl-hurricanes) Hurricanes in Coral Gables, FL. Tip-off is set for 1 p.m. ET on ACC Network Extra.
-Miami is favored by 40.5 points on the spread, and the total is set at 151.5 points.
-Here’s my **USC Upstate vs. Miami prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 21, 2026.
-* * *
-## USC Upstate vs Miami Prediction
-**Pick:[ USC Upstate +41.5 (Play to +40.5)](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3352777328&context=action-articles&sport=basketball)**
-My**USC Upstate vs Miami best bet** is on the Spartans to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## USC Upstate vs Miami Odds, Spread, Total
-[![USC Upstate Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uscu.png)](https://www.actionnetwork.com/ncaab/odds/usc-upstate-spartans)
-Monday, Dec 21
-1 p.m. ET
-ACC Network Extra
-[![Miami \(FL\) Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mfl.png)](https://www.actionnetwork.com/ncaab/odds/miami-fl-hurricanes)  
-| USC Upstate Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +40.5 -106  |  151.5 -107o / -113u  |   |  
-| Miami (FL) Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -40.5 -114  |  151.5 -107o / -113u  |   |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **USC Upstate vs Miami spread:** USC Upstate +40.5 (-106), Miami -40.5 (-114)
-  * **USC Upstate vs Miami over/under:** 151.5 (-107o / -113u)
-
-
-* * *
-## USC Upstate vs Miami Betting Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uscu.png)
-### USC Upstate Basketball
-These poor kids have to get beaten by 40 in back-to-back games, and it is sad. The Spartans are coming off a 40-point loss to [Butler](https://www.actionnetwork.com/ncaab/odds/butler-bulldogs) on Wednesday and now have to try to hold their own against a Miami team that just beat [Alcorn State](https://www.actionnetwork.com/ncaab/odds/alcorn-state-braves) by 63.
-To be a fly on the wall and hear what head coach Marty Richter tells his boys before tipoff.
-USC Upstate has done some things very well for a bottom-feeding team. For starters, the Spartans defend the interior at a top-100 level while doing a very good job of keeping their hands to themselves and keeping opponents off the free-throw line.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mfl.png)
-### Miami Basketball
-Aside from losses to [Florida](https://www.actionnetwork.com/ncaab/odds/florida-gators) and [TCU](https://www.actionnetwork.com/ncaab/odds/tcu-horned-frogs), the Hurricanes have been rolling. Sure, Miami fell to [Texas](https://www.actionnetwork.com/ncaab/odds/texas-longhorns) in overtime, but the Longhorns needed some good fortune to escape with that win, making it a gut punch for Jai Lucas and his squad.
-Still, the Hurricanes responded in a big way, taking down [Alabama](https://www.actionnetwork.com/ncaab/odds/alabama-crimson-tide) in back-to-back games, including a 33-point demolition.
-Lucas has himself a very strong bunch.
-As of Dec. 20, Miami ranks 16th in adjusted offensive efficiency and 11th in adjusted defensive efficiency. The Hurricanes also rank inside the top five in both effective field goal percentage defense and 2-point defense.
-Monday night's matchup against the Spartans should be just as easy as the one against Alcorn State.
-But will Miami be motivated enough to win by 60-plus again?
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uscu.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mfl.png)
-## USC Upstate vs. Miami Expert College Basketball Picks, Best Bet
-Folks, I know what you're thinking, but I need you to hear me out.
-If the books knew everything we know about how Miami has blown out every bottom-feeder it has played this season, while also knowing Butler just beat USC Upstate by 40 on the 16th, why would the spread be this low?
-Miami just played Alcorn State, and the spread was nearly 50 points. The Hurricanes covered by 63.
-The holiday break is the only reason I can see the Hurricanes playing conservatively. Miami knows it's going to win this game, and once it's over, the players will get to see their families and loved ones before coming back to kick off ACC play against [NC State](https://www.actionnetwork.com/ncaab/odds/north-carolina-state-wolfpack) on December 29.
-The Spartans have not been truly battle-tested this season, but they have held their own on the perimeter. Against [Davidson](https://www.actionnetwork.com/ncaab/odds/davidson-wildcats) and Butler, they held both teams under 35% from 3-point range.
-On top of that, the team's effective field goal percentage defense ranks 110th against top-100 opponents, while also keeping opponents off the free-throw line and allowing a very low close 2-point share.
-Again, this is the 10th-worst team in the country. We are grasping at straws here. Despite the Hurricanes' track record, I am not trusting them to win by 50-plus again with a vacation on the horizon.
-**Pick:[ USC Upstate +41.5 (Play to +40.5)](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3352777328&context=action-articles&sport=basketball)**
-* * *
-### How To Watch USC Upstate vs Miami (FL)
-Location:
-Watsco Center in Coral Gables, FL
-Date:
-Mon, Dec 21
-Tipoff Time:
-1:00 PM EST
-TV/Streaming:
-ACC Network Extra
-USC Upstate vs Miami (FL) is scheduled for 1:00 PM EST live from Watsco Center on Monday. The game will be broadcast on ACC Network Extra.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)[](https://twitter.com/intent/tweet?text=USC%20Upstate%20vs%20Miami%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Odds%20for%20Monday%2C%20Dec.%2021&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Colby Marchio • Betting Analyst
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-USC Upstate vs Miami Prediction
-Right Arrow
-USC Upstate vs Miami Odds, Spread, Total
-Right Arrow
-USC Upstate vs Miami Betting Preview
-Right Arrow
-USC Upstate Basketball
-Right Arrow
-Miami Basketball
-Right Arrow
-USC Upstate vs. Miami Expert College Basketball Picks, Best Bet
-Right Arrow
-How To Watch USC Upstate vs Miami (FL)
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/scheyer122126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
-NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
-Carter Elliott
-1 hour ago
-[ PRO ![College Basketball Monday Odds, Picks, +624 Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/sebastian.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-NCAAB
-[College Basketball Monday Odds, Picks, +624 Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-Alex Kolodziej
-3 hours ago
-[ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/Tommy-Lloyd-Arizonaaa.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
-NCAAB
-[College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
-Tyler Shoemaker
-11 hours ago
-[![Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jpe.jpg)](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-Sean Paul
-6 hours ago
-[![Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/konkol.jpg)](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-Jonathan Jorcin
-6 hours ago
-[![Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
-Colby Marchio
-6 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c198e710-9961-42ed-a0c9-fe097a47a1c3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8c496b52-5f98-4453-ba3d-2c390db525b5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=c198e710-9961-42ed-a0c9-fe097a47a1c3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8c496b52-5f98-4453-ba3d-2c390db525b5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=2b9ea82b-9c8d-4203-aba3-d93d668f97d2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8c496b52-5f98-4453-ba3d-2c390db525b5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7612&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=2b9ea82b-9c8d-4203-aba3-d93d668f97d2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=8c496b52-5f98-4453-ba3d-2c390db525b5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7612&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early
-
-Title: College Basketball Monday Odds, Picks, +624 Parlay (Early Slate)
-
-URL Source: https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early
-
-Published Time: 2026-12-21T12:22:07.000Z
-
-Markdown Content:
-[](https://www.actionnetwork.com/)
-
-Sports
-
-Odds
-
-Picks
-
-Tools
-
-PRO
-
-Prediction Markets
-
-Sports Betting
-
-Casinos
-
-Card Rips
-
-*       *   [NFL](https://www.actionnetwork.com/nfl)
-        [NFL Home](https://www.actionnetwork.com/nfl)
-        [Odds](https://www.actionnetwork.com/nfl/odds)
-        [Props](https://www.actionnetwork.com/nfl/props)
-        [Futures](https://www.actionnetwork.com/nfl/futures)
-        [Picks](https://www.actionnetwork.com/nfl/picks)
-        [Teams](https://www.actionnetwork.com/nfl/teams)
-        [ATS Standings](https://www.actionnetwork.com/nfl/against-the-spread-standings)
-        [Weather](https://www.actionnetwork.com/nfl/weather)
-        [Injuries](https://www.actionnetwork.com/nfl/injury-report)
-        [Officials](https://www.actionnetwork.com/nfl/referee-assignments)
-        [Signals](https://www.actionnetwork.com/nfl/sharp-report)
-        [Public Betting](https://www.actionnetwork.com/nfl/public-betting)
-        [Prop Projections](https://www.actionnetwork.com/nfl/prop-projections)
-        [Game Projections](https://www.actionnetwork.com/nfl/projections)
-        [Systems](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [NBA](https://www.actionnetwork.com/nba)
-        [NBA Home](https://www.actionnetwork.com/nba)
-        [Odds](https://www.actionnetwork.com/nba/odds)
-        [Props](https://www.actionnetwork.com/nba/props)
-        [Futures](https://www.actionnetwork.com/nba/futures)
-        [Picks](https://www.actionnetwork.com/nba/picks)
-        [Teams](https://www.actionnetwork.com/nba/teams)
-        [ATS Standings](https://www.actionnetwork.com/nba/against-the-spread-standings)
-        [Injuries](https://www.actionnetwork.com/nba/injury-report)
-        [Officials](https://www.actionnetwork.com/nba/referee-assignments)
-        [Signals](https://www.actionnetwork.com/nba/sharp-report)
-        [Public Betting](https://www.actionnetwork.com/nba/public-betting)
-        [Prop Projections](https://www.actionnetwork.com/nba/prop-projections)
-        [Game Projections](https://www.actionnetwork.com/nba/projections)
-        [Systems](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [MLB](https://www.actionnetwork.com/mlb)
-        [MLB Home](https://www.actionnetwork.com/mlb)
-        [Odds](https://www.actionnetwork.com/mlb/odds)
-        [Props](https://www.actionnetwork.com/mlb/props)
-        [Futures](https://www.actionnetwork.com/mlb/futures)
-        [Picks](https://www.actionnetwork.com/mlb/picks)
-        [Teams](https://www.actionnetwork.com/mlb/teams)
-        [ATS Standings](https://www.actionnetwork.com/mlb/against-the-spread-standings)
-        [Weather](https://www.actionnetwork.com/mlb/weather)
-        [Injuries](https://www.actionnetwork.com/mlb/injury-report)
-        [Officials](https://www.actionnetwork.com/mlb/referee-assignments)
-        [Signals](https://www.actionnetwork.com/mlb/sharp-report)
-        [Public Betting](https://www.actionnetwork.com/mlb/public-betting)
-        [Prop Projections](https://www.actionnetwork.com/mlb/prop-projections)
-        [Game Projections](https://www.actionnetwork.com/mlb/projections)
-        [Systems](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [NHL](https://www.actionnetwork.com/nhl)
-        [NHL Home](https://www.actionnetwork.com/nhl)
-        [Odds](https://www.actionnetwork.com/nhl/odds)
-        [Props](https://www.actionnetwork.com/nhl/props)
-        [Futures](https://www.actionnetwork.com/nhl/futures)
-        [Picks](https://www.actionnetwork.com/nhl/picks)
-        [Teams](https://www.actionnetwork.com/nhl/teams)
-        [ATS Standings](https://www.actionnetwork.com/nhl/against-the-spread-standings)
-        [Injuries](https://www.actionnetwork.com/nhl/injury-report)
-        [Signals](https://www.actionnetwork.com/nhl/sharp-report)
-        [Public Betting](https://www.actionnetwork.com/nhl/public-betting)
-        [Game Projections](https://www.actionnetwork.com/nhl/projections)
-        [Prop Projections](https://www.actionnetwork.com/nhl/prop-projections)
-        [Systems](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [SOCCER](https://www.actionnetwork.com/soccer)
-        [Soccer Home](https://www.actionnetwork.com/soccer)
-        [Odds](https://www.actionnetwork.com/soccer/odds)
-        [Picks](https://www.actionnetwork.com/soccer/picks)
-        [Public Betting](https://www.actionnetwork.com/soccer/public-betting)
-        [Game Projections](https://www.actionnetwork.com/soccer/projections)
-        [Prop Projections](https://www.actionnetwork.com/worldcup/prop-projections)
-        [Systems](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [GOLF](https://www.actionnetwork.com/golf)
-        [Golf Home](https://www.actionnetwork.com/golf)
-        [Odds](https://www.actionnetwork.com/pga/odds)
-
-    *   [NCAAB](https://www.actionnetwork.com/ncaab)
-        [NCAAB Home](https://www.actionnetwork.com/ncaab)
-        [Odds](https://www.actionnetwork.com/ncaab/odds)
-        [Props](https://www.actionnetwork.com/ncaab/props)
-        [Futures](https://www.actionnetwork.com/ncaab/futures)
-        [Picks](https://www.actionnetwork.com/ncaab/picks)
-        [Teams](https://www.actionnetwork.com/ncaab/teams)
-        [ATS Standings](https://www.actionnetwork.com/ncaab/against-the-spread-standings)
-        [Injuries](https://www.actionnetwork.com/ncaab/injury-report)
-        [Signals](https://www.actionnetwork.com/ncaab/sharp-report)
-        [Public Betting](https://www.actionnetwork.com/ncaab/public-betting)
-        [Game Projections](https://www.actionnetwork.com/ncaab/projections)
-        [Prop Projections](https://www.actionnetwork.com/ncaab/prop-projections)
-        [Systems](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [NCAAF](https://www.actionnetwork.com/ncaaf)
-        [NCAAF Home](https://www.actionnetwork.com/ncaaf)
-        [Odds](https://www.actionnetwork.com/ncaaf/odds)
-        [Props](https://www.actionnetwork.com/ncaaf/props)
-        [Futures](https://www.actionnetwork.com/ncaaf/futures)
-        [Picks](https://www.actionnetwork.com/ncaaf/picks)
-        [Teams](https://www.actionnetwork.com/ncaaf/teams)
-        [ATS Standings](https://www.actionnetwork.com/ncaaf/against-the-spread-standings)
-        [Weather](https://www.actionnetwork.com/ncaaf/weather)
-        [Injuries](https://www.actionnetwork.com/ncaaf/injury-report)
-        [Signals](https://www.actionnetwork.com/ncaaf/sharp-report)
-        [Public Betting](https://www.actionnetwork.com/ncaaf/public-betting)
-        [Prop Projections](https://www.actionnetwork.com/ncaaf/prop-projections)
-        [Game Projections](https://www.actionnetwork.com/ncaaf/projections)
-        [Systems](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [WNBA](https://www.actionnetwork.com/wnba)
-        [WNBA Home](https://www.actionnetwork.com/wnba)
-        [Odds](https://www.actionnetwork.com/wnba/odds)
-        [Props](https://www.actionnetwork.com/wnba/props)
-        [Futures](https://www.actionnetwork.com/wnba/futures)
-        [Picks](https://www.actionnetwork.com/wnba/picks)
-        [ATS Standings](https://www.actionnetwork.com/wnba/against-the-spread-standings)
-        [Injuries](https://www.actionnetwork.com/wnba/injury-report)
-        [Signals](https://www.actionnetwork.com/wnba/sharp-report)
-        [Public Betting](https://www.actionnetwork.com/wnba/public-betting)
-        [Prop Projections](https://www.actionnetwork.com/wnba/prop-projections)
-        [Game Projections](https://www.actionnetwork.com/wnba/projections)
-        [Systems](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [TENNIS](https://www.actionnetwork.com/tennis)
-        [Tennis Home](https://www.actionnetwork.com/tennis)
-        [Men's](https://www.actionnetwork.com/atp/odds)
-        [Women's](https://www.actionnetwork.com/wta/odds)
-
-    *   [NASCAR](https://www.actionnetwork.com/nascar)
-        [NASCAR Home](https://www.actionnetwork.com/nascar)
-        [Odds](https://www.actionnetwork.com/nascar/odds)
-
-    *   [UFC](https://www.actionnetwork.com/mma)
-        [UFC Home](https://www.actionnetwork.com/mma)
-        [Odds](https://www.actionnetwork.com/ufc/odds)
-
-    *   [NCAA BASEBALL](https://www.actionnetwork.com/ncaa-baseball)
-        [NCAA Baseball Home](https://www.actionnetwork.com/ncaa-baseball)
-
-*       *   [NFL](https://www.actionnetwork.com/nfl/odds)
-
-    *   [NBA](https://www.actionnetwork.com/nba/odds)
-
-    *   [MLB](https://www.actionnetwork.com/mlb/odds)
-
-    *   [NHL](https://www.actionnetwork.com/nhl/odds)
-
-    *   [SOCCER](https://www.actionnetwork.com/soccer/odds)
-
-    *   [GOLF](https://www.actionnetwork.com/pga/odds)
-
-    *   [NCAAB](https://www.actionnetwork.com/ncaab/odds)
-
-    *   [NCAAF](https://www.actionnetwork.com/ncaaf/odds)
-
-    *   [UFC](https://www.actionnetwork.com/ufc/odds)
-
-    *   [WNBA](https://www.actionnetwork.com/wnba/odds)
-
-    *   [NASCAR](https://www.actionnetwork.com/nascar/odds)
-
-    *   [TENNIS](https://www.actionnetwork.com/atp/odds)
-
-    *   [PROPS](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-        [NBA Props](https://www.actionnetwork.com/nba/props)
-        [NFL Props](https://www.actionnetwork.com/nfl/props)
-        [NCAAF Props](https://www.actionnetwork.com/ncaaf/props)
-        [NCAAB Props](https://www.actionnetwork.com/ncaab/props)
-        [NHL Props](https://www.actionnetwork.com/nhl/props)
-        [MLB Props](https://www.actionnetwork.com/mlb/props)
-        [WNBA Props](https://www.actionnetwork.com/wnba/props)
-
-    *   [FUTURES](https://www.actionnetwork.com/futures)
-        [NBA Futures](https://www.actionnetwork.com/nba/futures)
-        [NFL Futures](https://www.actionnetwork.com/nfl/futures)
-        [NCAAF Futures](https://www.actionnetwork.com/ncaaf/futures)
-        [NCAAB Futures](https://www.actionnetwork.com/ncaab/futures)
-        [NCAAW Futures](https://www.actionnetwork.com/ncaaw/futures)
-        [NHL Futures](https://www.actionnetwork.com/nhl/futures)
-        [MLB Futures](https://www.actionnetwork.com/mlb/futures)
-        [WNBA Futures](https://www.actionnetwork.com/wnba/futures)
-
-*       *   [ALL PICKS](https://www.actionnetwork.com/picks)
-
-    *   [PICKS BY GAME](https://www.actionnetwork.com/picks/game)
-
-    *   [NFL](https://www.actionnetwork.com/nfl/picks)
-
-    *   [NBA](https://www.actionnetwork.com/nba/picks)
-
-    *   [MLB](https://www.actionnetwork.com/mlb/picks)
-
-    *   [NHL](https://www.actionnetwork.com/nhl/picks)
-
-    *   [NCAAB](https://www.actionnetwork.com/ncaab/picks)
-
-    *   [NCAAF](https://www.actionnetwork.com/ncaaf/picks)
-
-    *   [WNBA](https://www.actionnetwork.com/wnba/picks)
-
-    *   [SOCCER](https://www.actionnetwork.com/soccer/picks)
-
-    *   [DISCOVER EXPERTS](https://www.actionnetwork.com/picks/top-experts)
-
-*       *   [SIGNALS](https://www.actionnetwork.com/sharp-report)
-
-    *   [PUBLIC BETTING](https://www.actionnetwork.com/public-betting)
-
-    *   [GAME PROJECTIONS](https://www.actionnetwork.com/projections)
-
-    *   [SYSTEMS](https://www.actionnetwork.com/pro-systems/discover)
-
-    *   [PROP PROJECTIONS](https://www.actionnetwork.com/nba/prop-projections)
-
-    *   [MY PRO DASHBOARD](https://www.actionnetwork.com/pro-dashboard)
-
-*       *   [Best Prediction Market Promo Codes](https://www.actionnetwork.com/prediction-markets/promo-codes)
-        [Polymarket Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/polymarket)
-        [Kalshi Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/kalshi)
-        [Novig Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/novig)
-        [ProphetX Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/prophetx)
-        [FanDuel Predicts Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/fanduel-predicts)
-        [DraftKings Predictions Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/draftkings-predictions)
-        [NFL Prediction Market Promos](https://www.actionnetwork.com/prediction-markets/promo-codes/nfl)
-        [College Football Prediction Market Promos](https://www.actionnetwork.com/prediction-markets/promo-codes/ncaaf)
-
-    *   [Prediction Market Reviews](https://www.actionnetwork.com/prediction-markets)
-        [Polymarket Review](https://www.actionnetwork.com/prediction-markets/polymarket)
-        [Kalshi Review](https://www.actionnetwork.com/prediction-markets/kalshi)
-        [Novig Review](https://www.actionnetwork.com/prediction-markets/novig)
-        [ProphetX Review](https://www.actionnetwork.com/prediction-markets/prophetx)
-        [Kalshi vs Polymarket Comparison](https://www.actionnetwork.com/prediction-markets/kalshi-vs-polymarket)
-        [Kalshi vs Novig Comparison](https://www.actionnetwork.com/prediction-markets/kalshi-vs-novig)
-
-    *   [Prediction Markets Info](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-        [Markets](https://www.actionnetwork.com/prediction-markets/markets)
-        [Leaderboard](https://www.actionnetwork.com/prediction-markets/leaderboard)
-        [Odds Converter](https://www.actionnetwork.com/prediction-markets/odds-converter)
-
-    *   [Politics](https://www.actionnetwork.com/politics)
-        [Political Prediction Market Apps](https://www.actionnetwork.com/prediction-markets/politics)
-        [Prediction Markets vs. Polling](https://www.actionnetwork.com/politics/2026-midterm-predictions-what-prediction-markets-say-vs-the-polls)
-        [How Accurate Are Prediction Markets?](https://www.actionnetwork.com/education/how-accurate-are-prediction-markets-what-9-markets-show)
-        [2028 Presidential Odds (Democrat)](https://www.actionnetwork.com/news/top-10-democratic-presidential-candidates-2028-odds-updated-democratic-presidential-candidates-predictions-presidential-election-2028)
-
-    *   [Guides](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-        [Best Prediction Market Apps](https://www.actionnetwork.com/prediction-markets/apps)
-        [Best Prediction Markets for Crypto Trading](https://www.actionnetwork.com/prediction-markets/crypto)
-        [How We Rate Prediction Markets](https://www.actionnetwork.com/prediction-markets/how-we-rate)
-        [Liquidity vs. Accuracy](https://www.actionnetwork.com/education/liquidity-vs-accuracy-prediction-markets-guide-for-traders)
-        [Open Interest vs. Volume](https://www.actionnetwork.com/education/open-interest-vs-volume-prediction-markets-guide-for-traders)
-        [Prediction Markets vs. Sportsbooks for NFL](https://www.actionnetwork.com/nfl/prediction-market-vs-sportsbook)
-        [Prediction Markets Lawsuit Tracker](https://www.actionnetwork.com/education/tracking-prediction-market-lawsuits)
-        [Prediction Markets Regulations](https://www.actionnetwork.com/education/how-are-prediction-markets-regulated-the-cftcs-role-with-kalshi-and-other-operators)
-        [Responsible Trading Guide](https://www.actionnetwork.com/general/responsible-trading-for-prediction-markets-and-event-contracts)
-        [Latest News On Prediction Markets](https://www.actionnetwork.com/news)
-        [How to Bet on Polymarket](https://www.actionnetwork.com/prediction-markets/polymarket/how-to-bet)
-        [Polymarket Bitcoin 15-Minute Up/Down](https://www.actionnetwork.com/prediction-markets/polymarket/up-down)
-        [Polymarket Combos](https://www.actionnetwork.com/prediction-markets/polymarket/combos)
-        [Polymarket Legal in California?](https://www.actionnetwork.com/prediction-markets/polymarket/california)
-        [Polymarket Legal in Florida?](https://www.actionnetwork.com/prediction-markets/polymarket/florida)
-        [Polymarket Legal in Texas?](https://www.actionnetwork.com/prediction-markets/polymarket/texas)
-        [Polymarket Referral Code & Guide](https://www.actionnetwork.com/prediction-markets/polymarket/refer-a-friend)
-        [Polymarket Squads](https://www.actionnetwork.com/prediction-markets/polymarket/squads)
-        [Does Polymarket Void Injuries?](https://www.actionnetwork.com/education/does-polymarket-void-injuries)
-        [Best Polymarket Tools](https://www.actionnetwork.com/prediction-markets/polymarket/tools)
-        [How Kalshi Works](https://www.actionnetwork.com/prediction-markets/kalshi/how-it-works)
-        [Kalshi Combos](https://www.actionnetwork.com/prediction-markets/kalshi/combos)
-        [Kalshi Incentive Program](https://www.actionnetwork.com/education/kalshis-incentive-programs-a-complete-guide-to-earning-rewards-based-on-liquidity-volume)
-        [Kalshi Legal in California?](https://www.actionnetwork.com/prediction-markets/kalshi/california)
-        [Kalshi Legal in Florida?](https://www.actionnetwork.com/prediction-markets/kalshi/florida)
-        [Kalshi Legal in Texas?](https://www.actionnetwork.com/prediction-markets/kalshi/texas)
-        [Kalshi Refer-a-Friend Guide](https://www.actionnetwork.com/prediction-markets/kalshi/refer-a-friend)
-        [Does Kalshi Void Injuries?](https://www.actionnetwork.com/education/does-kalshi-void-injuries)
-        [Best Kalshi Tools](https://www.actionnetwork.com/prediction-markets/kalshi/tools)
-
-*       *   [Online Sportsbooks & Bonuses](https://www.actionnetwork.com/online-sports-betting/reviews)
-        [Fanatics Sportsbook Promo](https://www.actionnetwork.com/online-sports-betting/reviews/fanatics-sportsbook)
-        [BetMGM Bonus Code](https://www.actionnetwork.com/online-sports-betting/reviews/betmgm)
-        [bet365 Bonus Code](https://www.actionnetwork.com/online-sports-betting/reviews/bet365)
-        [DraftKings Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-        [FanDuel Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-        [theScore Bet Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/thescore-bet)
-        [betPARX Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/parx)
-        [Hard Rock Bet Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/hard-rock-sportsbook)
-        [BetRivers Bonus Code](https://www.actionnetwork.com/online-sports-betting/reviews/betrivers)
-        [Borgata Bonus Code](https://www.actionnetwork.com/online-sports-betting/reviews/borgata)
-        [Caesars Sportsbook Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/caesars-sportsbook)
-
-    *   [DFS Apps & Bonuses](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-        [Dabble Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/dabble)
-        [Bleacher Nation Fantasy Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/bleacher-nation-fantasy)
-        [Betr Picks Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/betr-sportsbook)
-        [DraftKings Pick6 Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings-pick6)
-        [Boom Fantasy Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/boom-fantasy)
-        [Underdog Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/underdog-fantasy)
-        [PrizePicks Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/prizepicks)
-
-    *   [Social Sportsbooks & Bonuses](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-        [Onyx Odds Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/onyx-odds)
-        [Rebet Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/rebet)
-        [Thrillzz Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/thrillzz-social-sportsbook)
-        [PlayBracco Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/bracco)
-
-    *   [U.S. Legal States Tracker](https://www.actionnetwork.com/online-sports-betting)
-        [Arizona Sports Betting](https://www.actionnetwork.com/online-sports-betting/arizona)
-        [Colorado Sports Betting](https://www.actionnetwork.com/online-sports-betting/colorado)
-        [Florida Sports Betting](https://www.actionnetwork.com/online-sports-betting/florida)
-        [Illinois Sports Betting](https://www.actionnetwork.com/online-sports-betting/illinois)
-        [Indiana Sports Betting](https://www.actionnetwork.com/online-sports-betting/indiana)
-        [Louisiana Sports Betting](https://www.actionnetwork.com/online-sports-betting/louisiana)
-        [Maryland Sports Betting](https://www.actionnetwork.com/online-sports-betting/maryland)
-        [Massachusetts Sports Betting](https://www.actionnetwork.com/online-sports-betting/massachusetts)
-        [Michigan Sports Betting](https://www.actionnetwork.com/online-sports-betting/michigan)
-        [New Jersey Sports Betting](https://www.actionnetwork.com/online-sports-betting/new-jersey)
-        [New York Sports Betting](https://www.actionnetwork.com/online-sports-betting/new-york)
-        [North Carolina Sports Betting](https://www.actionnetwork.com/online-sports-betting/north-carolina)
-        [Ohio Sports Betting](https://www.actionnetwork.com/online-sports-betting/ohio)
-        [Pennsylvania Sports Betting](https://www.actionnetwork.com/online-sports-betting/pennsylvania)
-        [Tennessee Sports Betting](https://www.actionnetwork.com/online-sports-betting/tennessee)
-        [Virginia Sports Betting](https://www.actionnetwork.com/online-sports-betting/virginia)
-        [Alabama Sports Betting](https://www.actionnetwork.com/online-sports-betting/alabama)
-        [Alaska Sports Betting](https://www.actionnetwork.com/online-sports-betting/alaska)
-        [California Sports Betting](https://www.actionnetwork.com/online-sports-betting/california)
-        [Georgia Sports Betting](https://www.actionnetwork.com/online-sports-betting/georgia)
-        [Hawaii Sports Betting](https://www.actionnetwork.com/online-sports-betting/hawaii)
-        [Idaho Sports Betting](https://www.actionnetwork.com/online-sports-betting/idaho)
-        [Minnesota Sports Betting](https://www.actionnetwork.com/online-sports-betting/minnesota)
-        [Mississippi Sports Betting](https://www.actionnetwork.com/online-sports-betting/mississippi)
-        [Nebraska Sports Betting](https://www.actionnetwork.com/online-sports-betting/nebraska)
-        [New Mexico Sports Betting](https://www.actionnetwork.com/online-sports-betting/new-mexico)
-        [Oklahoma Sports Betting](https://www.actionnetwork.com/online-sports-betting/oklahoma)
-        [South Carolina Sports Betting](https://www.actionnetwork.com/online-sports-betting/south-carolina)
-        [Texas Sports Betting](https://www.actionnetwork.com/online-sports-betting/texas)
-        [Utah Sports Betting](https://www.actionnetwork.com/online-sports-betting/utah)
-        [Washington Sports Betting](https://www.actionnetwork.com/online-sports-betting/washington)
-        [Wisconsin Sports Betting](https://www.actionnetwork.com/online-sports-betting/wisconsin)
-
-*       *   [Online Casinos](https://www.actionnetwork.com/casino)
-        [Bally Bet](https://www.actionnetwork.com/casino/bally-online-casino)
-        [bet365](https://www.actionnetwork.com/casino/bet365)
-        [Betinia Casino](https://www.actionnetwork.com/casino/betinia-casino)
-        [BetMGM](https://www.actionnetwork.com/casino/betmgm)
-        [betOcean](https://www.actionnetwork.com/casino/ocean-casino)
-        [betPARX](https://www.actionnetwork.com/casino/parx)
-        [BetRivers](https://www.actionnetwork.com/casino/betrivers-casino)
-        [Borgata](https://www.actionnetwork.com/casino/borgata-casino)
-        [DraftKings](https://www.actionnetwork.com/casino/draftkings)
-        [Fanatics](https://www.actionnetwork.com/casino/fanatics-casino)
-        [FanDuel](https://www.actionnetwork.com/casino/fanduel)
-        [Golden Nugget](https://www.actionnetwork.com/casino/golden-nugget)
-        [Hard Rock Bet](https://www.actionnetwork.com/casino/hard-rock-casino)
-        [Hollywood](https://www.actionnetwork.com/casino/hollywood)
-        [PartyCasino](https://www.actionnetwork.com/casino/partycasino)
-        [Play Gun Lake](https://www.actionnetwork.com/casino/gun-lake-casino)
-        [PlayStar NJ](https://www.actionnetwork.com/casino/playstar)
-        [Vegas Club](https://www.actionnetwork.com/casino/vegas-club)
-        [Wheel of Fortune](https://www.actionnetwork.com/casino/wheel-of-fortune)
-
-    *   [Sweepstakes Casinos](https://www.actionnetwork.com/sweepstakes-casinos)
-        [BankRolla](https://www.actionnetwork.com/sweepstakes-casinos/bankrolla)
-        [Chanced](https://www.actionnetwork.com/sweepstakes-casinos/chanced)
-        [Coinsback](https://www.actionnetwork.com/sweepstakes-casinos/coinsback)
-        [Crown Coins](https://www.actionnetwork.com/sweepstakes-casinos/crown-coins)
-        [Funrize](https://www.actionnetwork.com/sweepstakes-casinos/funrize)
-        [FunzCity](https://www.actionnetwork.com/sweepstakes-casinos/funzcity)
-        [Go Go Gold](https://www.actionnetwork.com/sweepstakes-casinos/go-go-gold)
-        [Hello Millions](https://www.actionnetwork.com/sweepstakes-casinos/hello-millions)
-        [Jackpota](https://www.actionnetwork.com/sweepstakes-casinos/jackpota)
-        [Lucky Bunny](https://www.actionnetwork.com/sweepstakes-casinos/luckybunny)
-        [McLuck](https://www.actionnetwork.com/sweepstakes-casinos/mcluck)
-        [Mega Bonanza](https://www.actionnetwork.com/sweepstakes-casinos/mega-bonanza)
-        [NoLimitCoins](https://www.actionnetwork.com/sweepstakes-casinos/nolimitcoins)
-        [PlayBracco](https://www.actionnetwork.com/sweepstakes-casinos/playbracco)
-        [Playtana](https://www.actionnetwork.com/sweepstakes-casinos/playtana)
-        [Pulsz](https://www.actionnetwork.com/sweepstakes-casinos/pulsz)
-        [Rebet Casino](https://www.actionnetwork.com/sweepstakes-casinos/rebet)
-        [Rich Sweeps](https://www.actionnetwork.com/sweepstakes-casinos/rich-sweeps)
-        [Shuffle.us](https://www.actionnetwork.com/sweepstakes-casinos/shuffle-us)
-        [Sixty6](https://www.actionnetwork.com/sweepstakes-casinos/sixty6)
-        [SpinBlitz](https://www.actionnetwork.com/sweepstakes-casinos/spinblitz)
-        [Spree](https://www.actionnetwork.com/sweepstakes-casinos/spree)
-        [Stake.us](https://www.actionnetwork.com/sweepstakes-casinos/stake-us)
-        [Sweep Las Vegas](https://www.actionnetwork.com/sweepstakes-casinos/sweep-las-vegas)
-        [The Boss](https://www.actionnetwork.com/sweepstakes-casinos/the-boss-casino)
-        [WOW Vegas](https://www.actionnetwork.com/sweepstakes-casinos/wow-vegas)
-
-    *   [Social Casinos](https://www.actionnetwork.com/social-casinos)
-        [New Social Casinos](https://www.actionnetwork.com/social-casinos/new)
-        [Social Casino Apps](https://www.actionnetwork.com/social-casinos/apps)
-        [Social Casino Bonuses](https://www.actionnetwork.com/social-casinos/bonus)
-        [Social Casino Games](https://www.actionnetwork.com/social-casinos/games)
-        [Social Casino Payment Methods](https://www.actionnetwork.com/social-casinos/payments)
-        [Safety at Social Casinos](https://www.actionnetwork.com/social-casinos/safety)
-        [Signing Up at Social Casinos](https://www.actionnetwork.com/social-casinos/sign-up)
-
-    *   [More Casino Resources](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-        [Are Online Casinos Rigged or Legit?](https://www.actionnetwork.com/casino/are-online-casinos-rigged-or-legit)
-        [How We Rate Online Casinos (ActionTrust Score)](https://www.actionnetwork.com/casino/how-we-rate)
-        [Untrustworthy Casinos](https://www.actionnetwork.com/casino/untrustworthy-casinos)
-        [3-Card Poker](https://www.actionnetwork.com/casino/3-card-poker)
-        [Baccarat](https://www.actionnetwork.com/casino/baccarat)
-        [Blackjack](https://www.actionnetwork.com/casino/blackjack)
-        [Craps](https://www.actionnetwork.com/casino/craps)
-        [Keno](https://www.actionnetwork.com/casino/keno)
-        [Online Slots](https://www.actionnetwork.com/casino/online-slots)
-        [Pai Gow Poker](https://www.actionnetwork.com/casino/pai-gow-poker)
-        [Roulette](https://www.actionnetwork.com/casino/roulette)
-        [Video Poker](https://www.actionnetwork.com/casino/video-poker)
-        [Canada Online Casinos](https://www.actionnetwork.com/ca/casino)
-        [Stake Casino India](https://www.actionnetwork.com/sweepstakes-casinos/stake-casino-india)
-        [Connecticut](https://www.actionnetwork.com/casino/connecticut)
-        [Delaware](https://www.actionnetwork.com/casino/delaware)
-        [Maine](https://www.actionnetwork.com/casino/maine)
-        [Michigan](https://www.actionnetwork.com/casino/michigan)
-        [New Jersey](https://www.actionnetwork.com/casino/new-jersey)
-        [Pennsylvania](https://www.actionnetwork.com/casino/pennsylvania)
-        [Rhode Island](https://www.actionnetwork.com/casino/rhode-island)
-        [West Virginia](https://www.actionnetwork.com/casino/west-virginia)
-        [Maryland](https://www.actionnetwork.com/casino/maryland)
-        [New York](https://www.actionnetwork.com/casino/new-york)
-        [Virginia](https://www.actionnetwork.com/casino/virginia)
-        [Apple Pay Casinos](https://www.actionnetwork.com/casino/payment-methods/apple-pay)
-        [Bitcoin Casinos](https://www.actionnetwork.com/casino/payment-methods/bitcoin)
-        [Instant Withdrawal Casinos](https://www.actionnetwork.com/casino/instant-withdrawal)
-        [PayPal Casinos](https://www.actionnetwork.com/casino/payment-methods/paypal)
-        [Prepaid Card Casinos](https://www.actionnetwork.com/casino/payment-methods/prepaid-cards)
-
-*       *   [Card Rips Apps & Sites](https://www.actionnetwork.com/cards)
-        [ClutchPacks Coupon Code](https://www.actionnetwork.com/cards/clutchpacks)
-        [Pack Buys Promo Code](https://www.actionnetwork.com/cards/pack-buys)
-        [WOW Rips Promo Code](https://www.actionnetwork.com/cards/wow-rips)
-        [Riply Promo Code](https://www.actionnetwork.com/cards/riply)
-        [Slabz Promo Code](https://www.actionnetwork.com/cards/slabz)
-        [Betr Rips Promo Code](https://www.actionnetwork.com/cards/betr-rips)
-        [GOATbox Promo Code](https://www.actionnetwork.com/cards/goatbox)
-        [HeroRips Promo Code](https://www.actionnetwork.com/cards/herorips)
-        [Cardinal Referral Code](https://www.actionnetwork.com/cards/cardinal)
-        [Card Crush Promo Code](https://www.actionnetwork.com/cards/card-crush)
-        [Crown Rips Promo Code](https://www.actionnetwork.com/cards/crown-rips)
-        [Packed Promo Code](https://www.actionnetwork.com/cards/packed)
-        [Stadium Vault Promo Code](https://www.actionnetwork.com/cards/stadium-vault)
-        [Courtyard Promo Code](https://www.actionnetwork.com/cards/courtyard)
-        [Collector Crypt Promo Code](https://www.actionnetwork.com/cards/collector-crypt)
-
-    *   [More Card Ripping Resources](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-        [Responsible Play for Card Rips](https://www.actionnetwork.com/cards/responsible-play)
-        [What Are Digital Card Rips?](https://www.actionnetwork.com/education/what-digital-pack-ripping-beginners-guide)
-        [The Math Behind Card Rip Returns](https://www.actionnetwork.com/education/the-math-on-card-pack-ripping-returns)
-        [Card Rips Glossary](https://www.actionnetwork.com/cards/glossary)
-        [How We Rate Card Rips Sites & Apps](https://www.actionnetwork.com/cards/how-we-rate)
-        [Are Card Rips Apps Legit?](https://www.actionnetwork.com/cards/are-card-ripping-apps-legit)
-
-[Get App](https://action.onelink.me/qhpb/a141f9c4)Get App
-
-[Save Big on PRO!](https://www.actionnetwork.com/upgrade?intcmp=ArticleNavBarLoggedOut&intcid=604697276&etf=default)Sign In
-
-[NCAAB Home](https://www.actionnetwork.com/ncaab)
-
-Odds
-
-Tools
-
-PRO
-
-Picks
-
-[Teams](https://www.actionnetwork.com/ncaab/teams)
-
-[ATS Standings](https://www.actionnetwork.com/ncaab/against-the-spread-standings)
-
-[Injuries](https://www.actionnetwork.com/ncaab/injury-report)
-
-[![Image 1: promotion logo](https://assets.actionnetwork.com/816137_square-xxl.png) Turn your sports knowledge into winning predictions 21+ or 18+ in Certain Locations. 19+ in ON. Please Play Responsibly. Gambling Problem? Call 1-800-GAMBLER. Visit connexontario.ca or Call 1-866-531-2600 in ON. No Code Needed](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early#)
-
-[Home](https://www.actionnetwork.com/)[NCAAB](https://www.actionnetwork.com/ncaab)
-
-# College Basketball Monday Odds, Picks, +624 Parlay (Early Slate)
-
-![Image 2: Author Profile](https://images.actionnetwork.com/blog/2024/08/801146_Alex-Kolodziej-headshot-150x150.png)
-
-[Alex Kolodziej](https://www.actionnetwork.com/article/author/alex-kolodziej)
-
-Senior News Editor
-
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-
-Updated:
-
-Dec 21, 2026, 07:23 AM EST
-
-Updated:
-
-Dec 21, 2026, 07:23 AM EST
-
-![Image 3: College Basketball Monday Odds, Picks, +624 Parlay (Early Slate) article feature image](https://images.actionnetwork.com/blog/2026/12/sebastian.jpg)
-
-1 min read
-
-PRO
-
-Credit:
-A general view of the Miami Hurricanes logo on the scorers table. Credit: Jasen Vinlove-USA TODAY Sports
-
-_If you want more Action Network content, be sure to [add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-
-Monday begins a fun stretch of holiday hoops. Let the day games, obscure matchups and tournament play begin. Today's menu is packed with early action, so we're diving into public betting data and picks for the opening games:
-
-*   New Orleans vs. Incarnate Word (12 p.m. ET) – **PICK**
-*   USC Upstate vs. Miami (FL) (1 p.m. ET)
-*   North Florida vs. Texas A&M (2 p.m. ET)
-*   Merrimack vs. Maine (2 p.m. ET) – **PICK**
-*   Le Moyne vs. Notre Dame (2 p.m. ET)
-*   Appalachian State vs. Grambling (2 p.m. ET) – **PICK**
-
-For the sharpest predictions, we're leaning on predictive model projections, top expert picks and sharp action.
-
-Let’s jump into the morning/afternoon slates, where three actionable picks and a +624 parlay are listed below for subscribers.
-
-### 6 Early College Basketball Games Monday: Public Betting Data, Picks, +624 Parlay
-
-### New Orleans vs. Incarnate Word Predictions
-
-New Orleans vs. Incarnate Word is the first lined game on the board. The best bet here is a projection edge on the total.
-
-Based on the line and total (Incarnate Word -2.5, 144.5) the market is expecting a rough score of Incarnate Word 73-71.
-
-Action PRO spits out an over/under that's more like
-
-![Image 4: Paywall CTA Image](https://assets.actionnetwork.com/160549_Light.png)
-### Unlock this article with PRO
-
-[Get PRO Now](https://www.actionnetwork.com/upgrade?tan_deeplink=actionnetwork://proOnboarding&product=prod_SU9qgP97ZJJM6K&redirectUrl=https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early&intcmp=ArticlePaywall&intcid=604697276)
-
-![Image 5: Paywall Image](https://assets.actionnetwork.com/325073_415x258.png)
-
-### Top Stories
-
-[![Image 6: College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/scheyer122126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
-
-NCAAB
-
-[College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
-
-Carter Elliott
-
-Dec 21, 2026 UTC
-
-[![Image 7: USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jaijai.jpg)](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
-
-NCAAB
-
-[USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
-
-Colby Marchio
-
-Dec 21, 2026 UTC
-
-[PRO ![Image 8: College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/Tommy-Lloyd-Arizonaaa.png)](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
-
-NCAAB
-
-[College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
-
-Tyler Shoemaker
-
-Dec 21, 2026 UTC
-
-[![Image 9: Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jpe.jpg)](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-
-NCAAB
-
-[Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-
-Sean Paul
-
-Dec 21, 2026 UTC
-
-[![Image 10: Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/konkol.jpg)](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-
-NCAAB
-
-[Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-
-Jonathan Jorcin
-
-Dec 21, 2026 UTC
-
-[![Image 11: Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
-
-NCAAB
-
-[Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
-
-Colby Marchio
-
-Dec 21, 2026 UTC
-
-### Free Guide: 10 Tips to Hit Bigger Same Game Parlays More Often
-
-10 real, data-backed strategies for SGP bettors. Just enter your email and we'll send it.
-
-First Name
-
- 
-
-Last Name
-
- 
-
-Email
-
- 
-
-Submit
-
-### Follow Us On Social
-
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-
-### [Sports Betting Odds](https://www.actionnetwork.com/odds)
-*   [NFL Odds & Betting Lines](https://www.actionnetwork.com/nfl/odds)
-*   [NBA Odds & Betting Lines](https://www.actionnetwork.com/nba/odds)
-*   [College Football Odds & Betting Lines](https://www.actionnetwork.com/ncaaf/odds)
-*   [Men's College Basketball Odds & Betting Lines](https://www.actionnetwork.com/ncaab/odds)
-*   [Women's College Basketball Odds & Betting Lines](https://www.actionnetwork.com/ncaaw/odds)
-*   [MLB Odds & Betting Lines](https://www.actionnetwork.com/mlb/odds)
-*   [NHL Odds & Betting Lines](https://www.actionnetwork.com/nhl/odds)
-
-### Expert Picks
-
-*   [NFL Picks & Analysis](https://www.actionnetwork.com/nfl/picks)
-*   [NBA Picks & Analysis](https://www.actionnetwork.com/nba/picks)
-*   [College Football Picks & Analysis](https://www.actionnetwork.com/ncaaf/picks)
-*   [College Basketball Picks & Analysis](https://www.actionnetwork.com/ncaab/picks)
-*   [MLB Picks & Analysis](https://www.actionnetwork.com/mlb/picks)
-*   [NHL Picks & Analysis](https://www.actionnetwork.com/nhl/picks)
-
-### [Online Sports Betting News & Offers](https://www.actionnetwork.com/online-sports-betting)
-*   [Legalization Tracker](https://www.actionnetwork.com/news/legal-sports-betting-united-states-projections)
-*   [New York](https://www.actionnetwork.com/online-sports-betting/new-york)
-*   [Louisiana](https://www.actionnetwork.com/online-sports-betting/louisiana)
-*   [Maryland](https://www.actionnetwork.com/online-sports-betting/maryland)
-*   [Arizona](https://www.actionnetwork.com/online-sports-betting/arizona)
-*   [Colorado](https://www.actionnetwork.com/online-sports-betting/colorado)
-*   [New Jersey](https://www.actionnetwork.com/online-sports-betting/new-jersey)
-*   [Pennsylvania](https://www.actionnetwork.com/online-sports-betting/pennsylvania)
-*   [Illinois](https://www.actionnetwork.com/online-sports-betting/illinois)
-*   [Michigan](https://www.actionnetwork.com/online-sports-betting/michigan)
-*   [Ohio](https://www.actionnetwork.com/online-sports-betting/ohio)
-*   [Massachusetts](https://www.actionnetwork.com/online-sports-betting/massachusetts)
-*   [Kansas](https://www.actionnetwork.com/online-sports-betting/kansas)
-*   [North Carolina](https://www.actionnetwork.com/online-sports-betting/north-carolina)
-*   [Missouri](https://www.actionnetwork.com/online-sports-betting/missouri)
-*   [Canada](https://www.actionnetwork.com/online-sports-betting/canada)
-
-### Best U.S. Sportsbook & Prediction Market Promos
-
-*   [Fanatics Sportsbook Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/fanatics-sportsbook)
-*   [BetMGM Bonus Code](https://www.actionnetwork.com/online-sports-betting/reviews/betmgm)
-*   [bet365 Bonus Code](https://www.actionnetwork.com/online-sports-betting/reviews/bet365)
-*   [Polymarket Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/polymarket)
-*   [FanDuel Predicts Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/fanduel-predicts)
-*   [Kalshi Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/kalshi)
-*   [Novig Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/novig)
-*   [DraftKings Predictions Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/draftkings-predictions)
-*   [ProphetX Promo Code](https://www.actionnetwork.com/prediction-markets/promo-codes/prophetx)
-*   [DraftKings Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-*   [FanDuel Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-*   [theScore Bet Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/thescore-bet)
-*   [betPARX Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/parx)
-*   [Hard Rock Bet Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/hard-rock-sportsbook)
-*   [BetRivers Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/betrivers)
-*   [DraftKings Pick6 Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings-pick6)
-*   [Dabble Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/dabble)
-*   [Bleacher Nation Fantasy Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/bleacher-nation-fantasy)
-*   [Betr Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/betr-sportsbook)
-*   [Rebet Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/rebet)
-*   [PlayBracco Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/bracco)
-*   [Thrillzz Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/thrillzz-social-sportsbook)
-*   [PrizePicks Promo Code](https://www.actionnetwork.com/online-sports-betting/reviews/prizepicks)
-
-### The Action Network
-
-*   [About](https://www.actionnetwork.com/about)
-*   [Our Authors](https://www.actionnetwork.com/article/author)
-*   [Editorial Policy](https://www.actionnetwork.com/editorial-policy)
-*   [Careers](https://bettercollective.recruitee.com/northamerica)
-*   [Action Store](https://store.actionnetwork.com/)
-*   [Press](https://www.actionnetwork.com/press)
-*   [Support](https://actionnetworkhq.zendesk.com/hc/en-us)
-*   [Podcasts](https://linktr.ee/actionpodcasts)
-*   [Newsletter](https://www.actionnetwork.com/sub)
-*   [Contact Us](https://actionnetworkhq.zendesk.com/hc/en-us/requests/new)
-*   Your Privacy Choices 
-
-### Social
-
-*   [Follow on Twitter](https://twitter.com/ActionNetworkHQ)
-*   [Like on Facebook](https://facebook.com/ActionNetworkHQ)
-*   [Follow on Instagram](https://instagram.com/ActionNetworkHQ)
-*   [Subscribe on YouTube](https://www.youtube.com/TheActionNetwork)
-*   [Follow on Twitch](https://www.twitch.tv/actionnetworkhq)
-*   [Follow on Discord](https://discord.com/invite/actionnetwork)
-
-### Mobile Apps
-
-[](https://itunes.apple.com/app/apple-store/id1083677479?pt=118035255&ct=slashapp&mt=8)
-
-[](https://play.google.com/store/apps/details?id=com.sportsaction.action&utm_source=AN.com&utm_campaign=slashapp)
-
-Action Network is a part of the digital sports media group Better Collective  
-Better Collective owns and operates a group of leading digital sports media brands across the world  
-Better Collective is dual listed on Nasdaq Stockholm and Nasdaq Copenhagen
-
-Copyright 2026 © Action Network Inc, All Rights Reserved.[Privacy Policy](https://www.actionnetwork.com/privacy) | [Terms of Service](https://www.actionnetwork.com/terms) | [AdChoices](https://www.actionnetwork.com/privacy#adchoices) | [Responsible Gambling](https://www.actionnetwork.com/general/responsible-gambling)
-
-DISCLAIMER: This site is 100% for entertainment purposes only and does not involve real money betting.
-
-This site contains commercial content.[Disclosure](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure).
-
-Gambling Problem? [Call 1-800-Gambler](https://www.ncpgambling.org/).
-
-[![Image 12: State Gambling Disclosure Logo](https://assets.actionnetwork.com/750619_general-responsible-gambling-logo.png)](https://www.ncpgambling.org/)![Image 13: Age Requirement Logo](https://assets.actionnetwork.com/257013_age-requirement-logo.png)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8b3ac52e-dd86-4ee3-988f-42cecb34a17a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=de819cae-9109-4a2e-a36d-9e4d7f4e88e3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8b3ac52e-dd86-4ee3-988f-42cecb34a17a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=de819cae-9109-4a2e-a36d-9e4d7f4e88e3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=31d5336f-0b31-4078-b489-af6b3f1a2705&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=de819cae-9109-4a2e-a36d-9e4d7f4e88e3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-monday-december-21&tw_engaged_ms=7552&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=31d5336f-0b31-4078-b489-af6b3f1a2705&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=de819cae-9109-4a2e-a36d-9e4d7f4e88e3&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-monday-december-21&tw_engaged_ms=7552&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
@@ -1623,57 +727,57 @@ NCAAB
 
 Carter Elliott
 
-1 hour ago
+7 hours ago
 
-[![Image 6: USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jaijai.jpg)](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
+[![Image 6: Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
 
 NCAAB
 
-[USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
+[Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+
+Colby Marchio
+
+3 hours ago
+
+[![Image 7: Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/pearso.jpg)](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+
+NCAAB
+
+[Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+
+Sean Paul
+
+11 hours ago
+
+[![Image 8: Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/aggagg.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
+
+NCAAB
+
+[Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
 
 Colby Marchio
 
 10 hours ago
 
-[PRO ![Image 7: College Basketball Monday Odds, Picks, +624 Parlay (Early Slate)](https://images.actionnetwork.com/blog/2026/12/sebastian.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
+[![Image 9: Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/dukewell.jpg)](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
 
 NCAAB
 
-[College Basketball Monday Odds, Picks, +624 Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-
-Alex Kolodziej
-
-3 hours ago
-
-[![Image 8: Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jpe.jpg)](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-
-NCAAB
-
-[Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-
-Sean Paul
-
-6 hours ago
-
-[![Image 9: Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/konkol.jpg)](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-
-NCAAB
-
-[Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-
-Jonathan Jorcin
-
-6 hours ago
-
-[![Image 10: Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
-
-NCAAB
-
-[Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+[Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
 
 Colby Marchio
 
-6 hours ago
+10 hours ago
+
+[![Image 10: Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/garitide.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+
+NCAAB
+
+[Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+
+Greg Waddell
+
+9 hours ago
 
 ### Free Guide: 10 Tips to Hit Bigger Same Game Parlays More Often
 
@@ -1870,98 +974,238 @@ Reject All Confirm My Choices
 
 [![Image 16: Powered by Onetrust](https://cdn.cookielaw.org/logos/static/powered_by_logo.svg)](https://www.onetrust.com/solutions/consent-and-preferences/)
 
-![Image 17](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![Image 18](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=6db7d383-9f0c-414b-89b8-40801ca4ac69&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=67811686-bb53-47c8-b1b4-22533430743c&tw_ch_fvl=Google%20Chrome%2F159.0.8154.112%2CNot%2FA)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-monday-december-21&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-monday-december-21&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797869821338-566713448&tw_session_start=1&twpid=tw.1797869821338.448740561840711886&txn_id=o403j&type=javascript&version=2.4.14)![Image 19](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=6db7d383-9f0c-414b-89b8-40801ca4ac69&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=67811686-bb53-47c8-b1b4-22533430743c&tw_ch_fvl=Google%20Chrome%2F159.0.8154.112%2CNot%2FA)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-monday-december-21&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-monday-december-21&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797869821338-566713448&tw_session_start=1&twpid=tw.1797869821338.448740561840711886&txn_id=o403j&type=javascript&version=2.4.14)
+![Image 17](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=eed86625-d124-4c4d-8b5a-50fac58b0cb1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=531e3118-b14c-4a39-956e-50b2b216fc4b&tw_ch_fvl=Google%20Chrome%2F159.0.8154.112%2CNot%2FA)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-monday-december-21&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-monday-december-21&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797890491763-599794340&tw_session_start=1&twpid=tw.1797890491763.165805451466728943&txn_id=o403j&type=javascript&version=2.4.14)![Image 18](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261280%261280%266%2624%261280%261280%260%26na%261&eci=3&event=%7B%7D&event_id=eed86625-d124-4c4d-8b5a-50fac58b0cb1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=531e3118-b14c-4a39-956e-50b2b216fc4b&tw_ch_fvl=Google%20Chrome%2F159.0.8154.112%2CNot%2FA)Brand%2F8.0.0.0%2CChromium%2F159.0.8154.112&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-monday-december-21&tw_document_referrer=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-monday-december-21&tw_engaged_ms=4&tw_iframe_status=0&tw_pid_src=1&tw_session_count=1&tw_session_id=1797890491763-599794340&tw_session_start=1&twpid=tw.1797890491763.165805451466728943&txn_id=o403j&type=javascript&version=2.4.14)![Image 19](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)
 
 
 
 ---
-## SOURCE: https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21
+## SOURCE: https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21
+# Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 21, 2026, 01:26 PM EST
+Updated:
+Dec 21, 2026, 01:26 PM EST
+Credit:
+Dec 18, 2026; Nashville, Tennessee, USA; Vanderbilt Commodores guard Tyler Tanner (3) reacts after a made three point basket against the Southern Indiana Screaming Eagles during the first half at Memorial Gymnasium. Mandatory Credit: Steve Roberts-Imagn Images
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The [Milwaukee](https://www.actionnetwork.com/ncaab/odds/milwaukee-panthers) Panthers take on the [Vanderbilt](https://www.actionnetwork.com/ncaab/odds/vanderbilt-commodores) Commodores in Nashville, TN. Tip-off is set for 5 p.m. ET on SEC Network+.
+Vanderbilt is favored by 31.5 points on the spread, and the total is set at 153.5 points.
+Here’s my **Milwaukee vs. Vanderbilt prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 21, 2026.
+* * *
+## Milwaukee vs Vanderbilt Prediction
+**Pick:[ Over 154.5 (Play to 156.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352547738&context=action-articles&sport=basketball)**
+My**Milwaukee vs Vanderbilt best bet** is on the over. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Milwaukee vs Vanderbilt Odds, Spread
+[![Milwaukee Logo](https://static.sprtactn.co/teamlogos/ncaab/100/milw.png)](https://www.actionnetwork.com/ncaab/odds/milwaukee-panthers)
+Monday, Dec 21
+5 p.m. ET
+SEC Network+
+[![Vanderbilt Logo](https://assets.actionnetwork.com/693986_vandy.png)](https://www.actionnetwork.com/ncaab/odds/vanderbilt-commodores)  
+| Milwaukee Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +31.5 -108  |  153.5 -106o / -114u  | OFF  |  
+| Vanderbilt Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -31.5 -112  |  153.5 -106o / -114u  | OFF  |  
+Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
+  * **Milwaukee vs Vanderbilt spread:** Milwaukee +31.5 (-108), Vanderbilt -31.5 (-112)
+  * **Milwaukee vs Vanderbilt over/under:** 153.5 (-106o / -114u)
+
+
+* * *
+## Milwaukee vs Vanderbilt College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/milw.png)
+### Milwaukee Basketball
+Some will see that the Panthers have just two wins on the season, with only one coming against a Division I opponent in [Indiana State](https://www.actionnetwork.com/ncaab/odds/indiana-state-sycamores).
+Their other victory came against non-Division I Ripon.
+However, despite the horrific record, Milwaukee has actually put up a fight against the five top-100 teams it has faced this season. The Panthers kept things close against [TCU](https://www.actionnetwork.com/ncaab/odds/tcu-horned-frogs) and [Florida](https://www.actionnetwork.com/ncaab/odds/florida-gators) while taking [Oregon State](https://www.actionnetwork.com/ncaab/odds/oregon-state-beavers) to overtime.
+However, they also suffered losses of 20+ points to [Santa Clara](https://www.actionnetwork.com/ncaab/odds/santa-clara-broncos) and [USC](https://www.actionnetwork.com/ncaab/odds/usc-trojans).
+Will we see the Panthers go into Nashville and keep it close against the Commodores, or will they lose by 32 as they did against USC?
+![Header First Logo](https://assets.actionnetwork.com/693986_vandy.png)
+### Vanderbilt Basketball
+I have fallen in love with this Vanderbilt team so much that I sprinkled on the Dores to win it all following their win over [Notre Dame](https://www.actionnetwork.com/ncaab/odds/notre-dame-fighting-irish) in South Bend.
+Four days later, they went to Cal and took down the Golden Bears. Are they as good as [Illinois](https://www.actionnetwork.com/ncaab/odds/illinois-fighting-illini)? No, but they are very well coached and could definitely make some noise come March.
+In addition to those two road wins, they have victories over [Wake Forest](https://www.actionnetwork.com/ncaab/odds/wake-forest-demon-deacons), [Memphis](https://www.actionnetwork.com/ncaab/odds/memphis-tigers), [UCF](https://www.actionnetwork.com/ncaab/odds/ucf-knights) and [Ohio State](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes).
+With [Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers), [Mississippi State](https://www.actionnetwork.com/ncaab/odds/mississippi-state-bulldogs) and Florida looming in conference play, Mark Byington and his boys will likely be eyeing some much-needed rest this coming week.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/milw.png)
+![Header Second Logo](https://assets.actionnetwork.com/693986_vandy.png)
+## Milwaukee vs. Vanderbilt Pick, Betting Analysis
+If you need a side lean in this one, I like Milwaukee, but I know Vanderbilt has the capability to light it up and win by 35+, which is why the over feels like the better look.
+Milwaukee has done an incredible job keeping its top-100 matchups fairly competitive. In five games against top-100 teams, the Panthers have maintained a top-200 offense and top-120 defense.
+In the team's nine road games, the offense has performed at a much higher level, while the defense has struggled.
+With Vanderbilt likely looking ahead to its holiday break, the tempo should still be fairly fast. The Commodores rank 116th nationally in pace this season. On top of that, their top-ranked offense should be able to exploit all of Milwaukee's defensive flaws.
+If Vanderbilt can get over the 90-point mark, this total should be smooth sailing.
+**Pick:[ Over 154.5 (Play to 156.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352547738&context=action-articles&sport=basketball)**
+* * *
+### How To Watch Milwaukee vs Vanderbilt
+Location:
+Memorial Gymnasium in Nashville, TN
+Date:
+Mon, Dec 21
+Tipoff Time:
+5:00 PM EST
+TV/Streaming:
+SEC Network+
+Milwaukee vs Vanderbilt is scheduled for 5:00 PM EST live from Memorial Gymnasium on Monday. The game will be broadcast on SEC Network+.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmilwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)[](https://twitter.com/intent/tweet?text=Milwaukee%20vs%20Vanderbilt%20Predictions%2C%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Monday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmilwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmilwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Colby Marchio • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Milwaukee vs Vanderbilt Prediction
+Right Arrow
+Milwaukee vs Vanderbilt Odds, Spread
+Right Arrow
+Milwaukee vs Vanderbilt College Basketball Preview
+Right Arrow
+Milwaukee Basketball
+Right Arrow
+Vanderbilt Basketball
+Right Arrow
+Milwaukee vs. Vanderbilt Pick, Betting Analysis
+Right Arrow
+How To Watch Milwaukee vs Vanderbilt
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/scheyer122126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
+Carter Elliott
+7 hours ago
+[ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/Tommy-Lloyd-Arizonaaa.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
+NCAAB
+[College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
+Tyler Shoemaker
+Dec 20, 2026 EST
+[![Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/pearso.jpg)](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+Sean Paul
+11 hours ago
+[![Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/aggagg.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
+Colby Marchio
+10 hours ago
+[![Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/dukewell.jpg)](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
+Colby Marchio
+10 hours ago
+[![Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/garitide.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+Greg Waddell
+9 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5a2114d8-53f2-48e9-806f-fc76fc6359c3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbf9e237-cb13-489f-99cb-04d0997e8791&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmilwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5a2114d8-53f2-48e9-806f-fc76fc6359c3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbf9e237-cb13-489f-99cb-04d0997e8791&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmilwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5d230541-e7bc-4ef0-a740-e5da021655b8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbf9e237-cb13-489f-99cb-04d0997e8791&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmilwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7605&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5d230541-e7bc-4ef0-a740-e5da021655b8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbf9e237-cb13-489f-99cb-04d0997e8791&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmilwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7605&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 21, 2026, 05:01 AM EST
+Dec 21, 2026, 12:58 PM EST
 Updated:
-Dec 21, 2026, 05:01 AM EST
+Dec 21, 2026, 12:58 PM EST
 Credit:
-Nov 21, 2026; Philadelphia, Pennsylvania, USA; Michigan Wolverines forward J.P. Estrella (13) shoots against the Villanova Wildcats during the first half at Xfinity Mobile Arena. Mandatory Credit: Bill Streicher-Imagn Images
+Mar 4, 2025; Colorado Springs, Colorado, USA; Boise State Broncos forward Pearson Carmichael (6) controls the ball as Air Force Falcons forward Will Cooper (6) guards in the first half at Clune Arena. Mandatory Credit: Isaiah J. Downing-Imagn Images
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [Detroit Mercy](https://www.actionnetwork.com/ncaab/odds/detroit-titans) Titans take on the [Michigan](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines) Wolverines in Ann Arbor, MI. Tip-off is set for 4 p.m. ET on BTN.
-Michigan is favored by 36.5 points on the spread, and the total is set at 161.5 points.
-Here’s my **Detroit vs. Michigan prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 21, 2026.
+The [Santa Clara](https://www.actionnetwork.com/ncaab/odds/santa-clara-broncos) Broncos take on the [Boise State](https://www.actionnetwork.com/ncaab/odds/boise-state-broncos) Broncos in San Juan, CA. Tip-off is set for 5:30 p.m. ET on YouTube.
+Boise State is favored by 4.5 points on the spread with a moneyline of -200. The total is set at 167.5 points.
+Here’s my **Santa Clara vs. Boise State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 21, 2026.
 * * *
-## Detroit vs Michigan Prediction
-**Pick:[ Michigan -36.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352547685&context=action-articles&sport=basketball)**
-My**Detroit vs Michigan best bet** is on the Wolverines to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+## Santa Clara vs Boise State Prediction
+**Pick:[ Boise State -5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352547741&context=action-articles&sport=basketball)**
+My**Santa Clara vs Boise State best bet** is on the Broncos to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Detroit vs Michigan Odds
-[![Detroit Logo](https://static.sprtactn.co/teamlogos/ncaab/100/det.png)](https://www.actionnetwork.com/ncaab/odds/detroit-titans)
+## Santa Clara vs Boise State Odds, Spread, Total
+[![Santa Clara Logo](https://assets.actionnetwork.com/961996_santaclara.png)](https://www.actionnetwork.com/ncaab/odds/santa-clara-broncos)
 Monday, Dec 21
-4 p.m. ET
-BTN
-[![Michigan Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines)  
-| Detroit Odds |  
+5:30 p.m. ET
+YouTube
+[![Boise State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/boise.png)](https://www.actionnetwork.com/ncaab/odds/boise-state-broncos)  
+| Santa Clara Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +36.5 -110  |  161.5 -115o / -105u  | OFF  |  
-| Michigan Odds |  
+|  +4.5 -106  |  167.5 -115o / -105u  | +164  |  
+| Boise State Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -36.5 -110  |  161.5 -115o / -105u  | OFF  |  
+|  -4.5 -114  |  167.5 -115o / -105u  | -200  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Detroit vs Michigan spread:** Detroit +36.5 (-110), Michigan -36.5 (-110)
-  * **Detroit vs Michigan over/under:** 161.5 (-115o / -105u)
+  * **Santa Clara vs Boise State spread:** Santa Clara +4.5 (-106), Boise State -4.5 (-114)
+  * **Santa Clara vs Boise State over/under:** 167.5 (-115o / -105u)
+  * **Santa Clara vs Boise State moneyline:** Santa Clara +164, Boise State -200
 
 
 * * *
-## Detroit vs Michigan College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/det.png)
-### Detroit Basketball
-Last season appeared to be a building block campaign for Mark Montgomery at Detroit Mercy, with the team winning 17 games and nearly capturing the Horizon League tournament.
-It's a different story this season, though, as the Titans are 2-8 with just one win over a Division I opponent.
-Detroit Mercy is one of the worst defensive teams in the country, ranking 346th in defensive efficiency while opponents shoot 60.7% on 2-pointers against the Titans.
-Plus, they force turnovers just 13% of the time (354th) and struggle on the glass (231st in defensive rebound rate). All of those issues point towards them getting bludgeoned by a bigger Michigan team.
-Things aren’t much sweeter on the offensive end, where Detroit Mercy is 305th in offensive efficiency. It’s a pretty bad sign when a team has an effective field goal percentage below 50%, and the Titans have a 41.7% effective field goal percentage.
-Only two players on the Titans roster average 10+ points per game. Tyler Spratt is the team leader with 12 points a night, but he shoots just 35% from the field. The other is Ayden Carter, a non-shooting wing who drills 37% from the field.
-And I’d consider the point guard (Lance Stone) and big man (London Maiden) to be pretty big weaknesses. Both are porous on the defensive end and Stone’s lack of size is a major hindrance against high-major teams.
+## Santa Clara vs Boise State Betting Preview
+![Header First Logo](https://assets.actionnetwork.com/961996_santaclara.png)
+### Santa Clara Basketball
+Santa Clara is in the midst of a really tough stretch — losing three straight games (two to top-50 squads) — and now faces a full strength Boise State team staring down a fourth straight loss.
+The Broncos are a totally different team with Sash Gavalyugov in the lineup. The junior from Bulgaria averages 15.5 points per game in eight games, and Santa Clara is 6-2 in games he plays.
+In the three losses sans Gavalyugov, Santa Clara scored more than 1.10 points per possession just once. And given the Broncos' defensive issues (122nd in defensive efficiency), that numbers needs to rest in the 1.20 points-per-possession range.
+The Broncos' formula is simple – they want to spread the floor and launch 3s, as 46% of their shots come from long range.
+Herb Sendek starts a lineup built to create space and shoot. Jake Ensminger, who leads the team in assists at the four, speaks to the lineup versatility.
+On the flip side, Santa Clara has some major defensive issues. Not only do the Broncos rank 122nd in defensive efficiency, but they rank 232nd in 2-point field goal defense and 306th in free-throw rate.
+Both of the Broncos' bigs have some pretty serious foul issues. The starter is Sidi Gueye, who racks up 2.1 fouls in 12 minutes a night. Meanwhile, Chris Tadjo is just shy of four fouls per game in 17 minutes per evening.
+That hurts Santa Clara in two ways. One is, the Broncos might run out of bigs eventually. The other is that the bigs can’t be as aggressive without fouling, which leads to easier buckets for the opponent.
 ![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
 [Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
 Last 30d: 28-27-1 (-1.2u)
 Follow
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)
-### Michigan Basketball
-Michigan is having quite the national title hangover. After losing just three games last season, the Wolverines already have five losses before the new year.
-The core principles of what made Michigan so effective last season still exist — the Wolverines dominate at the rim, shooting 59% on 2s (20th) while holding teams to 46% on 2s (47th).
-That’s not quite to last season's level, but they also don’t have three lottery-pick forwards on the 2026-27 team.
-The Wolverines do still have two solid bigs in J.P. Estrella and Moustapha Thiam. That pair has a major size advantage over Detroit’s bigs, with Estrella standing at 6-foot-11 and Thiam at 7-foot-2.
-Estrella is one of the most reliable post scorers in the country, posting 16.6 points with 7.3 rebounds per game on 73% shooting.
-He’s one of four players who average double figures, with guard Trey McKenney’s 17.4 points per game leading the charge. McKenney is the only Wolverine who’s shot it well from deep this season.
-That’s been the overarching issue for Michigan, as it shoots just 30% from deep despite taking them close to 50% of the time.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/det.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)
-## Detroit vs. Michigan Pick, Betting Analysis
-Is this a big number for a team that’s proven nothing this season? Absolutely.
-However, Detroit Mercy is without a doubt one of the worst teams in the country. I just can’t figure out how the Titans score against the massive length the Wolverines have.
-Even if Michigan can’t shoot it well from deep, it should beat Detroit Mercy by close to 40.
-**Pick:[Michigan -36.5 (Play to -38)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352547685&context=action-articles&sport=basketball)**
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/boise.png)
+### Boise State Basketball
+Leon Rice is enjoying a Ben Jacobsen-esque season. No, not in terms of having a top-10-level team, but in terms of totally shifting his coaching DNA.
+Previous Rice-coached teams finished outside the top-200 in adjusted tempo. This season? Boise State is 14th in adjusted tempo and the Broncos launch 3s on 46% of their field goal attempts.
+Boise State will look to win the turnover battle. It ranks top-20 in both offensive and defensive turnover rates, helping it secure a shot-volume win.
+Pressuring Santa Clara could be a useful tactic for Boise State. The Broncos struggled to get the ball past [Murray State](https://www.actionnetwork.com/ncaab/odds/murray-state-racers) and [McNeese](https://www.actionnetwork.com/ncaab/odds/mcneese-state-cowboys), two teams that pressure heavily.
+Boise State’s interior will have a clear advantage in this one. Dovydas Butka is the team’s top scorer with 17.7 points per game, and he could be tough to defend for Santa Clara’s overly aggressive bigs.
+The change in style has worked nicely for 6-10 sharpshooter Spencer Ahrens, who pitches in 17.3 points a night.
+If the opposing team can avoid turning the ball over, it'll have a chance to score against Boise State. The Broncos struggle to defend the rim, as opponents shoot 54% on 2-pointers. That also can lead to open 3s off guards touching the paint, which leads to Boise State allowing 3s to fall at a 35% clip.
+![Header First Logo](https://assets.actionnetwork.com/961996_santaclara.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/boise.png)
+## Santa Clara vs. Boise State Expert College Basketball Picks, Best Bet
+Give me Boise State. There’s still no update on Gavalyugov, and the line leads me to believe he’s out.
+After seeing how badly Santa Clara struggled with turnovers in two of its last three games, Boise State has the formula to make the Broncos uncomfortable.
+Plus, adding Lamar Washington and Ty Rodgers gives Boise State a small boost on the defensive end.
+Lay the points with the healthier team.
+**Pick:[ Boise State -5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352547741&context=action-articles&sport=basketball)**
 * * *
-### How To Watch Detroit vs Michigan
+### How To Watch Santa Clara vs Boise State
 Location:
-Crisler Center in Ann Arbor, MI
+JSerra Pavilion in San Juan, CA
 Date:
 Mon, Dec 21
 Tipoff Time:
-4:00 PM EST
+5:30 PM EST
 TV/Streaming:
-BTN
-Detroit vs Michigan is scheduled for 4:00 PM EST live from Crisler Center on Monday. The game will be broadcast on BTN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdetroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)[](https://twitter.com/intent/tweet?text=Detroit%20vs%20Michigan%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Monday%2C%20Dec.%2021&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdetroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdetroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
+YouTube
+Santa Clara vs Boise State is scheduled for 5:30 PM EST live from JSerra Pavilion on Monday. The game will be broadcast on YouTube.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsanta-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)[](https://twitter.com/intent/tweet?text=Santa%20Clara%20vs%20Boise%20State%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Monday%2C%20Dec.%2021&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsanta-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsanta-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -1969,185 +1213,331 @@ Sean is a contributor for the Action Network college basketball and baseball ver
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Detroit vs Michigan Prediction
+Santa Clara vs Boise State Prediction
 Right Arrow
-Detroit vs Michigan Odds
+Santa Clara vs Boise State Odds, Spread, Total
 Right Arrow
-Detroit vs Michigan College Basketball Preview
+Santa Clara vs Boise State Betting Preview
 Right Arrow
-Detroit Basketball
+Santa Clara Basketball
 Right Arrow
-Michigan Basketball
+Boise State Basketball
 Right Arrow
-Detroit vs. Michigan Pick, Betting Analysis
+Santa Clara vs. Boise State Expert College Basketball Picks, Best Bet
 Right Arrow
-How To Watch Detroit vs Michigan
+How To Watch Santa Clara vs Boise State
 ### Top Stories
 [![College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/scheyer122126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
 Carter Elliott
-1 hour ago
-[![USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jaijai.jpg)](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
-Colby Marchio
-10 hours ago
-[ PRO ![College Basketball Monday Odds, Picks, +624 Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/sebastian.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-NCAAB
-[College Basketball Monday Odds, Picks, +624 Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-Alex Kolodziej
-3 hours ago
+7 hours ago
 [ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/Tommy-Lloyd-Arizonaaa.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
 NCAAB
 [College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
 Tyler Shoemaker
-11 hours ago
-[![Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/konkol.jpg)](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
+Dec 20, 2026 EST
+[![Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
 NCAAB
-[Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
-Jonathan Jorcin
-6 hours ago
-[![Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+[Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
 Colby Marchio
-6 hours ago
+3 hours ago
+[![Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/aggagg.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
+Colby Marchio
+10 hours ago
+[![Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/dukewell.jpg)](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
+Colby Marchio
+10 hours ago
+[![Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/garitide.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+Greg Waddell
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9fb5e51e-b4ef-4046-aaa5-3fbf9614ab45&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=08b307d2-9c3c-410e-a5ba-62584e62bc09&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdetroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9fb5e51e-b4ef-4046-aaa5-3fbf9614ab45&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=08b307d2-9c3c-410e-a5ba-62584e62bc09&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdetroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d6290dcc-7af4-45e4-95b8-5c0ffd86918f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=08b307d2-9c3c-410e-a5ba-62584e62bc09&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdetroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7600&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d6290dcc-7af4-45e4-95b8-5c0ffd86918f&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=08b307d2-9c3c-410e-a5ba-62584e62bc09&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdetroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7600&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=63ef3ea7-6974-4597-a4b8-0ef85ebe7260&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=79e603d0-5db5-4ba0-ac82-5fde1a334f89&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsanta-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=63ef3ea7-6974-4597-a4b8-0ef85ebe7260&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=79e603d0-5db5-4ba0-ac82-5fde1a334f89&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsanta-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b68b4809-386f-4d4a-b54a-e386799242d2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=79e603d0-5db5-4ba0-ac82-5fde1a334f89&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsanta-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7597&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b68b4809-386f-4d4a-b54a-e386799242d2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=79e603d0-5db5-4ba0-ac82-5fde1a334f89&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsanta-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7597&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
 
 
 ---
-## SOURCE: https://www.actionnetwork.com/ncaab/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21
+## SOURCE: https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Tulsa vs San Francisco Prediction, Pick, College Basketball Odds for Monday, Dec. 21
+# Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Jonathan Jorcin](https://www.actionnetwork.com/article/author/jjorcin)
+[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
+Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 21, 2026, 05:11 AM EST
+Dec 21, 2026, 06:36 AM EST
 Updated:
-Dec 21, 2026, 05:11 AM EST
+Dec 21, 2026, 06:36 AM EST
 Credit:
-Nov 17, 2025; Manhattan, Kansas, USA; Tulsa Golden Hurricane head coach Eric Konkol yells at his team during the second half against the Kansas State Wildcats at Bramlage Coliseum. Mandatory Credit: Scott Sewell-Imagn Images
+Dec 9, 2026; Provo, Utah, USA; Utah State Aggies guard Solomon Callaghan (10) and forward Karson Templin (22) react after a win over the BYU Cougars at Marriott Center. Mandatory Credit: Aaron Baker-Imagn Images
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [Tulsa](https://www.actionnetwork.com/ncaab/odds/tulsa-golden-hurricane) Golden Hurricane take on the [San Francisco](https://www.actionnetwork.com/ncaab/odds/san-francisco-dons) Dons in Frisco, Texas. Tip-off is set for 4 p.m. ET on CBS Sports Network.
-Tulsa is favored by 3.5 points on the spread with a moneyline of -160. The total is set at 136.5 points.
-Here’s my **Tulsa vs. San Francisco prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 21, 2026.
+The [George Washington](https://www.actionnetwork.com/ncaab/odds/george-washington-colonials) Revolutionaries take on the [Utah State](https://www.actionnetwork.com/ncaab/odds/utah-state-aggies) Aggies in Frisco, Texas. Tip-off is set for 6:30 p.m. ET on CBS Sports Network.
+Utah State is favored by 8.5 points on the spread with a moneyline of -375. The total is set at 155.5 points.
+Here’s my **George Washington vs. Utah State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 21, 2026.
 * * *
-## Tulsa vs San Francisco Prediction
-**Pick:[ Tulsa -3.5 (Play to -4.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352547704&context=action-articles&sport=basketball)**
-My**Tulsa vs San Francisco best bet** is on the Golden Hurricane to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+## George Washington vs Utah State Prediction
+**Pick:[ Utah State -8.5 (Play to -10)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352548238&context=action-articles&sport=basketball)**
+My**George Washington vs Utah State best bet** is on the Aggies to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Tulsa vs San Francisco Odds
-[![Tulsa Logo](https://static.sprtactn.co/teamlogos/ncaab/100/tsa.png)](https://www.actionnetwork.com/ncaab/odds/tulsa-golden-hurricane)
+## George Washington vs Utah State Odds
+[![George Washington Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gw.png)](https://www.actionnetwork.com/ncaab/odds/george-washington-colonials)
 Monday, Dec 21
-4 p.m. ET
+6:30 p.m. ET
 CBS Sports Network
-[![San Francisco Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usf.png)](https://www.actionnetwork.com/ncaab/odds/san-francisco-dons)  
-| Tulsa Odds |  
+[![Utah State Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uts.png)](https://www.actionnetwork.com/ncaab/odds/utah-state-aggies)  
+| George Washington Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -3.5 -110  |  136.5 -115o / -105u  | -160  |  
-| San Francisco Odds |  
+|  +8.5 -110  |  155.5 -115o / -105u  | +290  |  
+| Utah State Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +3.5 -110  |  136.5 -115o / -105u  | +134  |  
+|  -8.5 -110  |  155.5 -115o / -105u  | -375  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Tulsa vs San Francisco spread:** Tulsa -3.5 (-110), San Francisco +3.5 (-110)
-  * **Tulsa vs San Francisco over/under:** 136.5 (-115o / -105u)
-  * **Tulsa vs San Francisco moneyline:** Tulsa -160, San Francisco +134
+  * **George Washington vs Utah State spread:** George Washington +8.5 (-110), Utah State -8.5 (-110)
+  * **George Washington vs Utah State over/under:** 155.5 (-115o / -105u)
+  * **George Washington vs Utah State moneyline:** George Washington +290, Utah State -375
 
 
 * * *
-## Tulsa vs San Francisco College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/tsa.png)
-### Tulsa Basketball
-Tulsa comes in at 9-4, but its record is a little misleading, considering its strength of schedule so far.
-I do want to caution any side involving Tulsa, because all four of its losses have been away from home. The Golden Hurricane only have won once on the road.
-They average 82.7 points per game, but they struggle with turnovers, ranking 265th nationally while committing a turnover on 19.2% of possessions.
-That becomes an issue when they also rank 261st in creating defensive turnovers.
-This matchup presents a problem for them, as the Dons rank top-80 in manufacturing turnovers.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usf.png)
-### San Francisco Basketball
-The Dons are 9-5, and even though they have a solid record, they have been unable to stay healthy. Both Gustav Knudsen and Ben Oosterbaan, players who have double-digit scoring ability, are going to be out.
-They have done a really good job at creating turnovers (19.6% of defensive possessions) and also rank 74th in defensive adjusted efficiency.
-It's the offensive end where San Francisco struggles most, ranking 231st in offensive adjusted efficiency.
-The biggest issue for the Dons will be their lack of experience, as four of their top five players with the highest contribution numbers are freshmen.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/tsa.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usf.png)
-## Tulsa vs. San Francisco Pick, Betting Analysis
-This is a very hard game to read, but I have more confidence in taking Tulsa to cover the 3.5 points.
-Tulsa has more experience, and I expect the Golden Hurricane's defense to make it hard for the Dons to find clean locks.
-**Pick:[Tulsa -3.5 (Play to -4.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352547704&context=action-articles&sport=basketball)**
+## George Washington vs Utah State College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gw.png)
+### George Washington Basketball
+Coming off an overtime win over [San Francisco](https://www.actionnetwork.com/ncaab/odds/san-francisco-dons) on Saturday, George Washington now has to quickly turn things around and head to Frisco, Texas, to take on one of the hottest teams in the country.
+That is not going to be the easiest task, especially considering the lack of quality opponents the Revolutionaries have faced this season. The two best teams on their schedule have been Western [Kentucky](https://www.actionnetwork.com/ncaab/odds/kentucky-wildcats) and [Boston College](https://www.actionnetwork.com/ncaab/odds/boston-college-eagles), both of which sit just inside Bart Torvik's top 100.
+On paper, the Revolutionaries boast a top-80 offense and a top-80 defense, along with the 13th-best effective field goal percentage.
+But what does that really mean when you've endured a cupcake schedule through the first half of the season? Is this team good enough to keep it within 8.5 points against a red-hot Utah State squad?
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uts.png)
+### Utah State Basketball
+Have the Aggies gone too public since taking down [BYU](https://www.actionnetwork.com/ncaab/odds/byu-cougars) on the road December 9?
+Is everyone finally aware that this Utah State team is the real deal? You better be.
+The only blemish on this team's record is a six-point loss to [New Mexico](https://www.actionnetwork.com/ncaab/odds/new-mexico-lobos), which came shortly after the Aggies beat [SMU](https://www.actionnetwork.com/ncaab/odds/southern-methodist-mustangs) and [USC](https://www.actionnetwork.com/ncaab/odds/usc-trojans) on back-to-back days.
+Sitting at 4-1 against top-100 teams, Ben Jacobson and his boys are looking legit.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gw.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/uts.png)
+## George Washington vs. Utah State Pick, Betting Analysis
+In theory, Utah State should steamroll this George Washington team, which has not played a single team ranked inside the top 80.
+The Revolutionaries have endured the 39th-easiest schedule in the country, while Utah State has gone through the 150th-toughest.
+On top of that, George Washington has struggled on the road, ranks in the bottom 100 in both free-throw percentage and 3-point percentage, and owns the 228th-ranked effective field goal percentage offense.
+Meanwhile, Utah State has the 11th-best offense in the country through five games away from home, complemented by the 26th-ranked defense.
+With the holiday break looming, the Aggies could be looking ahead, but Jacobson has his team ready and fully motivated.
+Utah State should win this one comfortably by double digits.
+This bunch is simply too talented to let a team like George Washington hang around.
+**Pick:[ Utah State -8.5 (Play to -10)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3352548238&context=action-articles&sport=basketball)**
 * * *
-### How To Watch Tulsa vs San Francisco
+### How To Watch G Washington vs Utah State
 Location:
 Comerica Center in Frisco, TX
 Date:
 Mon, Dec 21
 Tipoff Time:
-4:00 PM EST
+6:30 PM EST
 TV/Streaming:
 CBS Sports Network
-Tulsa vs San Francisco is scheduled for 4:00 PM EST live from Comerica Center on Monday. The game will be broadcast on CBS Sports Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)[](https://twitter.com/intent/tweet?text=Tulsa%20vs%20San%20Francisco%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Monday%2C%20Dec.%2021&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21)
+G Washington vs Utah State is scheduled for 6:30 PM EST live from Comerica Center on Monday. The game will be broadcast on CBS Sports Network.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)[](https://twitter.com/intent/tweet?text=Utah%20State%20vs%20George%20Washington%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Monday%2C%20Dec.%2021&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
-Jonathan Jorcin • Verified Action Expert
+Colby Marchio • Betting Analyst
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Tulsa vs San Francisco Prediction
+George Washington vs Utah State Prediction
 Right Arrow
-Tulsa vs San Francisco Odds
+George Washington vs Utah State Odds
 Right Arrow
-Tulsa vs San Francisco College Basketball Preview
+George Washington vs Utah State College Basketball Preview
 Right Arrow
-Tulsa Basketball
+George Washington Basketball
 Right Arrow
-San Francisco Basketball
+Utah State Basketball
 Right Arrow
-Tulsa vs. San Francisco Pick, Betting Analysis
+George Washington vs. Utah State Pick, Betting Analysis
 Right Arrow
-How To Watch Tulsa vs San Francisco
+How To Watch G Washington vs Utah State
 ### Top Stories
 [![College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/scheyer122126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
 Carter Elliott
-1 hour ago
-[![USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jaijai.jpg)](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[USC Upstate vs Miami Prediction, Odds, Start Time: Expert College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/usc-upstate-spartans-vs-miami-hurricanes-prediction-pick-odds-college-basketball-monday-december-21)
-Colby Marchio
-10 hours ago
-[ PRO ![College Basketball Monday Odds, Picks, +624 Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/sebastian.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-NCAAB
-[College Basketball Monday Odds, Picks, +624 Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-monday-odds-picks-12-21-2026-early)
-Alex Kolodziej
-3 hours ago
+7 hours ago
 [ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/Tommy-Lloyd-Arizonaaa.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
 NCAAB
 [College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
 Tyler Shoemaker
-11 hours ago
-[![Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/jpe.jpg)](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
+Dec 20, 2026 EST
+[![Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
 NCAAB
-[Detroit vs Michigan Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/detroit-mercy-titans-vs-michigan-wolverines-prediction-pick-odds-college-basketball-monday-december-21)
-Sean Paul
-6 hours ago
-[![Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
-NCAAB
-[Milwaukee vs Vanderbilt Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+[Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
 Colby Marchio
-6 hours ago
+3 hours ago
+[![Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/pearso.jpg)](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+Sean Paul
+11 hours ago
+[![Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/dukewell.jpg)](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
+Colby Marchio
+10 hours ago
+[![Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/garitide.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+Greg Waddell
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2a232743-978b-4704-9e7c-33f916eca4f0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3ac0370c-6f1d-4cc7-9d68-a50014d616e0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2a232743-978b-4704-9e7c-33f916eca4f0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3ac0370c-6f1d-4cc7-9d68-a50014d616e0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bb5f29c3-02aa-4dc0-9ef6-7fa734a57472&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3ac0370c-6f1d-4cc7-9d68-a50014d616e0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7617&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bb5f29c3-02aa-4dc0-9ef6-7fa734a57472&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3ac0370c-6f1d-4cc7-9d68-a50014d616e0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftulsa-golden-hurricane-vs-san-francisco-dons-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7617&tw_iframe_status=0&tw_pid_src=2&tw_session_count=234&tw_session_id=1797868955180-393579486&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=35678050-7894-4641-bbf7-253e4802c4fb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cff2e5ff-2354-4006-a528-b4b696c08247&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=35678050-7894-4641-bbf7-253e4802c4fb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cff2e5ff-2354-4006-a528-b4b696c08247&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=19529caa-c593-473e-b303-7e33aeb42c19&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cff2e5ff-2354-4006-a528-b4b696c08247&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7656&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=19529caa-c593-473e-b303-7e33aeb42c19&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cff2e5ff-2354-4006-a528-b4b696c08247&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Futah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7656&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/texas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Texas Tech vs Duke Prediction, NCAAB Odds, Time: 2026 College Basketball Picks for Monday, Dec. 21
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 21, 2026, 04:16 PM EST
+Updated:
+Dec 21, 2026, 04:16 PM EST
+Credit:
+Dec 17, 2026; Durham, North Carolina, USA; Duke Blue Devils guard John Blackwell (13) drives to the basket as Grambling State Tigers guard Antoine Shannon (2) defends during the second half at Cameron Indoor Stadium. Mandatory Credit: Rob Kinnan-Imagn Images
+Starts in 1 hours
+Odds Updated at Dec 21, 2026, 5:02 PM EST  
+| Matchup - 12/21 7:00pm EST  | Spread  | Total  | Moneyline  |  
+| --- | --- | --- | --- |  
+| [![Texas Tech logo](https://assets.actionnetwork.com/991168_tech.png) TTU 9-2 ](https://www.actionnetwork.com/ncaab/odds/texas-tech-red-raiders)  |  +3.5-110  |  o140.5-109  | +145  |  
+| [![Duke logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png) DUKE 10-2 ](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils)  |  -3.5-110  |  u140.5-111  | -173  |  
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The [Texas Tech](https://www.actionnetwork.com/ncaab/odds/texas-tech-red-raiders) Red Raiders take on the [Duke](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils) Blue Devils in New York, NY. Tip-off is set for 7 p.m. ET on Amazon Prime Video.
+Duke is favored by 3.5 points on the spread with a moneyline of -178. The total is set at 140.5 points.
+Here’s my **Texas Tech vs. Duke prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 21, 2026.
+* * *
+## Texas Tech vs Duke Prediction
+**Pick:[ Duke ML -155 (Play to -160)](https://playbookbot.com/books/fanatics/passthrough?deeplinkId%5B0%5D=ML3352427725&context=action-articles&sport=basketball)**
+My**Texas Tech vs Duke best bet** is on the Blue Devils to win outright. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Texas Tech vs Duke Odds: Spread & Over/Under
+[![Texas Tech Logo](https://assets.actionnetwork.com/991168_tech.png)](https://www.actionnetwork.com/ncaab/odds/texas-tech-red-raiders)
+Monday, Dec 21
+7 p.m. ET
+Amazon Prime Video
+[![Duke Logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png)](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils)  
+| Texas Tech Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +3.5 -105  |  140.5 -108o / -112u  | +150  |  
+| Duke Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -3.5 -115  |  140.5 -108o / -112u  | -178  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+* * *
+## Texas Tech vs Duke Betting Analysis
+![Header First Logo](https://assets.actionnetwork.com/991168_tech.png)
+### Texas Tech Basketball
+This matchup will mark the Red Raiders' furthest trip of the season, but it still won't be the team's first true road game.
+That doesn't come until Jan. 2, when they take on the Bearcats in [Cincinnati](https://www.actionnetwork.com/ncaab/odds/cincinnati-bearcats).
+Texas Tech has looked as strong as it normally does, boasting a top-45 offense and a top-five defense. Despite taking down the clear-cut No. 1 team in the country in early November, the Red Raiders have been a bit underwhelming against quality opponents.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png)
+### Duke Basketball
+The Duke haters were having a field day in early November when the Blue Devils lost two straight big games against Michigan State and Illinois.
+Since that 20-point loss to the Fighting Illini at home, the Blue Devils have won three straight games against top-50 opponents.
+With a true road game under this team's belt, does that give the Blue Devils somewhat of an advantage in this neutral-site matchup? I would say so, especially after coming out on top in a hostile environment like Gainesville.
+Given how well Duke has looked against quality opponents this season, I expect that to continue Monday night.
+![Header First Logo](https://assets.actionnetwork.com/991168_tech.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png)
+## Texas Tech vs. Duke 2026 College Basketball Picks
+I could be eating my words come Monday night, but I think Texas Tech is a bit overrated.
+Sure, the Red Raiders took down Illinois earlier in the season, but since that loss, the Illini have proven to be everything we expected and more.
+Meanwhile, if you take away that win, Texas Tech has wins over a Tony Stubblefield-led [Oregon](https://www.actionnetwork.com/ncaab/odds/oregon-ducks) Ducks team, along with a very underwhelming [San Diego State](https://www.actionnetwork.com/ncaab/odds/san-diego-state-aztecs) squad. Now, add in losses to [Louisville](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals) and [USC](https://www.actionnetwork.com/ncaab/odds/usc-trojans).
+On the other side, Duke's biggest losses of the season have come against Michigan State and Illinois. Following those two tough losses, the Blue Devils proceeded to beat [UConn](https://www.actionnetwork.com/ncaab/odds/connecticut-huskies), [Florida](https://www.actionnetwork.com/ncaab/odds/florida-gators) on the road and [Georgia](https://www.actionnetwork.com/ncaab/odds/georgia-bulldogs), holding all three teams to just 63 points.
+Despite those brutal November losses, the Blue Devils own a top-65 offense complemented by a top-10 defense against top-100 teams.
+Texas Tech still boasts a solid offense and defense against top-100 competition, but its offensive effective field goal percentage drops to 179th, as the Red Raiders have struggled to shoot from deep and find consistency on the inside.
+On the defensive end, Texas Tech drops to 103rd in effective field goal percentage defense, struggling to rebound and protect the rim.
+With this being the last big game for both teams before the break, I want to play it as safe as I can while still getting a reasonable price.
+I'll take Duke to win at -155 and play this up to -160. Anything past that, take the spread up to -3.5.
+**Pick:[ Duke ML -155 (Play to -160)](https://playbookbot.com/books/fanatics/passthrough?deeplinkId%5B0%5D=ML3352427725&context=action-articles&sport=basketball)**
+* * *
+### How To Watch Texas Tech vs Duke
+Location:
+Madison Square Garden in New York, NY
+Date:
+Mon, Dec 21
+Tipoff Time:
+7:00 PM EST
+TV/Streaming:
+Amazon Prime Video
+Texas Tech vs Duke is scheduled for 7:00 PM EST live from Madison Square Garden on Monday. The game will be broadcast on Amazon Prime Video.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftexas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)[](https://twitter.com/intent/tweet?text=Texas%20Tech%20vs%20Duke%20Prediction%2C%20NCAAB%20Odds%2C%20Time%3A%202026%20College%20Basketball%20Picks%20for%20Monday%2C%20Dec.%2021&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftexas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftexas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Colby Marchio • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Texas Tech vs Duke Prediction
+Right Arrow
+Texas Tech vs Duke Odds: Spread & Over/Under
+Right Arrow
+Texas Tech vs Duke Betting Analysis
+Right Arrow
+Texas Tech Basketball
+Right Arrow
+Duke Basketball
+Right Arrow
+Texas Tech vs. Duke 2026 College Basketball Picks
+Right Arrow
+How To Watch Texas Tech vs Duke
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://images.actionnetwork.com/blog/2026/12/scheyer122126.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Monday, December 21](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-21)
+Carter Elliott
+7 hours ago
+[ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/Tommy-Lloyd-Arizonaaa.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
+NCAAB
+[College Basketball Projections: 3 Picks Using T Shoe Index Model for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-monday-december-21)
+Tyler Shoemaker
+Dec 20, 2026 EST
+[![Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://images.actionnetwork.com/blog/2026/12/tano.jpg)](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Milwaukee vs Vanderbilt Predictions, Time, Odds: NCAAB Picks for Monday](https://www.actionnetwork.com/ncaab/milwaukee-panthers-vs-vanderbilt-commodores-prediction-pick-odds-college-basketball-monday-december-21)
+Colby Marchio
+3 hours ago
+[![Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/pearso.jpg)](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Santa Clara vs Boise State Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/santa-clara-broncos-vs-boise-state-broncos-prediction-pick-odds-college-basketball-monday-december-21)
+Sean Paul
+11 hours ago
+[![Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/aggagg.jpg)](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Utah State vs George Washington Prediction, Pick, College Basketball Odds for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/utah-state-aggies-vs-george-washington-revolutionaries-prediction-pick-odds-college-basketball-monday-december-21)
+Colby Marchio
+10 hours ago
+[![Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://images.actionnetwork.com/blog/2026/12/garitide.jpg)](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+NCAAB
+[Alabama vs Iowa Prediction, Odds, Start Time: Expert College Basketball Picks for Monday, Dec. 21](https://www.actionnetwork.com/ncaab/alabama-crimson-tide-vs-iowa-hawkeyes-prediction-pick-odds-college-basketball-monday-december-21)
+Greg Waddell
+9 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=09316f43-fe30-40f1-bf32-d566d64da831&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b4ccfdd8-d520-46e5-8320-d783695889d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftexas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=09316f43-fe30-40f1-bf32-d566d64da831&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b4ccfdd8-d520-46e5-8320-d783695889d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftexas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9181ddc8-fc5b-4858-9f7f-3baae3853847&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b4ccfdd8-d520-46e5-8320-d783695889d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftexas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7582&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9181ddc8-fc5b-4858-9f7f-3baae3853847&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b4ccfdd8-d520-46e5-8320-d783695889d2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftexas-tech-red-raiders-vs-duke-blue-devils-prediction-pick-odds-college-basketball-monday-december-21&tw_engaged_ms=7582&tw_iframe_status=0&tw_pid_src=2&tw_session_count=236&tw_session_id=1797890451860-95603623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.14)
 
