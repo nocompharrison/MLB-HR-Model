@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-22 14:47 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-22 17:03 ET -->
 
 
 ---
@@ -149,39 +149,39 @@ UC San Diego vs. San Jose State
 Right Arrow
 Harvard vs. Saint Mary's
 ### Top Stories
-[![UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/JaylenPetty-12222026.jpg)](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-Ryan Minion
-1 hour ago
-[![Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/omiss.jpg)](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-Carter Elliott
-1 hour ago
-[![Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/Tom-Izzo.png)](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
-Sean Paul
-1 hour ago
-[![Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
-Sean Paul
-8 hours ago
 [ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/Wyoming-sundance.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 NCAAB
 [College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 Tyler Shoemaker
 TODAY / 12:10 AM EST
+[ PRO ![College Basketball Tuesday Odds, Picks, Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/hilltoppers-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+NCAAB
+[College Basketball Tuesday Odds, Picks, Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+Alex Kolodziej
+8 hours ago
 [![College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/bc122226.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
 Kyle Hunter
-4 hours ago
+6 hours ago
+[![Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/Tom-Izzo.png)](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
+Sean Paul
+3 hours ago
+[![Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+Sean Paul
+1 hour ago
+[![Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22.jpg)](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+Colby Marchio
+10 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ecbbc529-22dd-4759-b1f9-a9e0ab0ec4a9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6bd33ed1-f140-4766-ad2f-025d6f3b1d6b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ecbbc529-22dd-4759-b1f9-a9e0ab0ec4a9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6bd33ed1-f140-4766-ad2f-025d6f3b1d6b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0eb33430-6cda-49fb-8fed-3326cc5c056e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6bd33ed1-f140-4766-ad2f-025d6f3b1d6b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-22&tw_engaged_ms=7611&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0eb33430-6cda-49fb-8fed-3326cc5c056e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=6bd33ed1-f140-4766-ad2f-025d6f3b1d6b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-22&tw_engaged_ms=7611&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0ca4a021-1dd2-49b2-b7e6-325c162a4f10&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0a95fdc0-a94b-4349-b496-9d99bcb01bcd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0ca4a021-1dd2-49b2-b7e6-325c162a4f10&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0a95fdc0-a94b-4349-b496-9d99bcb01bcd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=53b7bdca-517a-4839-9507-cac7bd29fea5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0a95fdc0-a94b-4349-b496-9d99bcb01bcd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-22&tw_engaged_ms=7572&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=53b7bdca-517a-4839-9507-cac7bd29fea5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=0a95fdc0-a94b-4349-b496-9d99bcb01bcd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-tuesday-december-22&tw_engaged_ms=7572&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -279,199 +279,152 @@ NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
 Action Network Staff
 TODAY / 12:05 AM EST
-[![UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/JaylenPetty-12222026.jpg)](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-Ryan Minion
-1 hour ago
-[![Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/omiss.jpg)](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-Carter Elliott
-1 hour ago
-[![Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/Tom-Izzo.png)](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
-Sean Paul
-1 hour ago
-[![Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
-Sean Paul
-8 hours ago
 [ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/Wyoming-sundance.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 NCAAB
 [College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 Tyler Shoemaker
 TODAY / 12:10 AM EST
+[ PRO ![College Basketball Tuesday Odds, Picks, Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/hilltoppers-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+NCAAB
+[College Basketball Tuesday Odds, Picks, Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+Alex Kolodziej
+8 hours ago
+[![Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/Tom-Izzo.png)](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
+Sean Paul
+3 hours ago
+[![Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+Sean Paul
+1 hour ago
+[![Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22.jpg)](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+Colby Marchio
+10 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=bb460b84-1c04-4d58-8871-3266d7598f85&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2cd27b86-a4b0-42ce-b33a-c46cb5dfca54&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=bb460b84-1c04-4d58-8871-3266d7598f85&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2cd27b86-a4b0-42ce-b33a-c46cb5dfca54&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5c14b30f-8603-46d7-a6b5-95804bf5fc9e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2cd27b86-a4b0-42ce-b33a-c46cb5dfca54&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22&tw_engaged_ms=7652&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5c14b30f-8603-46d7-a6b5-95804bf5fc9e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2cd27b86-a4b0-42ce-b33a-c46cb5dfca54&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22&tw_engaged_ms=7652&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2c94bfbd-fe6d-49f9-b47e-158bbc5c3e29&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=92b89dc6-e10a-46f5-bd42-196e4e72935d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=2c94bfbd-fe6d-49f9-b47e-158bbc5c3e29&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=92b89dc6-e10a-46f5-bd42-196e4e72935d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4b3686cf-9f35-4b4c-9cc0-8959d181dd43&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=92b89dc6-e10a-46f5-bd42-196e4e72935d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22&tw_engaged_ms=7615&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4b3686cf-9f35-4b4c-9cc0-8959d181dd43&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=92b89dc6-e10a-46f5-bd42-196e4e72935d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22&tw_engaged_ms=7615&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
 ---
-## SOURCE: https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22
+## SOURCE: https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday
-![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
-[Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
-Contributing Writer 
+# College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22
+![Author Profile](https://images.actionnetwork.com/blog/2026/09/QS2HPHtr_400x400-150x150.jpg)
+[Tyler Shoemaker](https://www.actionnetwork.com/article/author/tshoemaker)
+Sports Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 22, 2026, 01:14 PM EST
+Dec 22, 2026, 12:11 AM EST
 Updated:
-Dec 22, 2026, 01:14 PM EST
+Dec 22, 2026, 12:11 AM EST
 Credit:
-Pictured: UCLA Bruins guard Jaylen Petty. (Credit: Kiyoshi Mio-Imagn Images)
+IMAGN IMAGES via Reuters Connect. Pictured: Sundance Wicks (Wyoming)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The UC Riverside Highlanders take on the UCLA Bruins in Los Angeles, CA. Tip-off is set for 4 p.m. ET on B1G+.
-UCLA is favored by 28.5 points on the spread, and the total is set at 152.5 points.
-Here’s my **UC Riverside vs. UCLA prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 22, 2026.
+Tuesday has the last big slate of the week, with just a handful of games on Wednesday before teams go on a mini Christmas break until next week.
+I’ve found these late-December games to be a bit tricky historically, as it’s hard to gauge motivation and mental focus heading into the break. I’m not expecting to fire away with a high volume of bets; although I will have my usual three best bets for Tuesday in this article.
+As always, make sure you’re following me on X @TShoeIndex and in the [Action Network app](https://action.onelink.me/qhpb/tylershoemaker) to stay up to date with my picks.
+Now that you’re all set, let's get into my **college basketball projections** , including three picks for Tuesday, December 22.
+_Be sure to download the[Action Network app](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for more expert picks and analysis!_
 * * *
-## UC Riverside vs UCLA Prediction
-**Pick: UCLA 1H ATS**
-My**UC Riverside vs UCLA best bet** is on the Bruins to cover the spread in the first half. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## UC Riverside vs UCLA Odds, Spread
-[![UC Riverside Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucr.png)](https://www.actionnetwork.com/ncaab/odds/uc-riverside-highlanders)
-Tuesday, Dec 22
-4 p.m. ET
-B1G+
-[![UCLA Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucla.png)](https://www.actionnetwork.com/ncaab/odds/ucla-bruins)  
-| UC Riverside Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +28.5 -106  |  152.5 -112o / -108u  | +3000  |  
-| UCLA Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -28.5 -114  |  152.5 -112o / -108u  | -9400  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **UC Riverside vs UCLA spread:** UC Riverside +28.5 (-106), UCLA -28.5 (-114)
-  * **UC Riverside vs UCLA over/under:** 152.5 (-112o / -108u)
-  * **UC Riverside vs UCLA moneyline:** UC Riverside +3000
-
-
-* * *
-## UC Riverside vs UCLA College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucr.png)
-### UC Riverside Basketball
-The [UC Riverside Highlanders](https://www.actionnetwork.com/ncaab/odds/uc-riverside-highlanders) have won just four of their first 11 games this season, dropping seven of eight heading into Tuesday’s clash versus UCLA.
-Saint Mary’s transfer guard Tony Duckett has thrived in his first season in Riverside, racking up nearly 19 points per game.
-Duckett is the leading scorer and floor general for a Highlander offense scoring over 78 points on average, ranking inside the top 165 nationally in scoring.
-UC Riverside boasts sizable depth at the guard position with Devon Malcolm, Aidan Rice and Ben Waller all having made a solid impact playing alongside Duckett in the Highlander backcourt.
-The Highlanders are converting from the field at a dreadful 41% clip on the season, which ranks outside the top 340 in the country.
-Riverside has been even less efficient from beyond the perimeter, knocking down just 28% of its 3-point field goal attempts.
-Despite its lackluster efforts from 3-point land, the Highlanders attack the glass relentlessly, ranking inside the top 30 in the country with 14.8 offensive rebounds. They're led by senior forward Tyus Parrish-Tillman’s near seven boards per contest.
-![Ryan Minion](https://s3.amazonaws.com/tan-user-assets/profile_images/284665/1771025276588-9c63cf533c824c8b9df3401b5b4eb21b.jpg)
-[Ryan Minion](https://www.actionnetwork.com/picks/profile/VegasMinion)
-Last 30d: 261-259-8 (+8.4u)
-Follow
-![BOS](https://static.sprtactn.co/teamlogos/nba/100/bos.png)
-![ATL](https://static.sprtactn.co/teamlogos/nba/100/atl.png)
-Celtics @ Hawks Picks
-Dec 8th
-/
-7:00 PM on Amazon Prime Video
-•
-38.1k bets
-K.Flemings Pts+Rebs+Ast
--110 (1.1u)
-![bet365 IL](https://assets.actionnetwork.com/240081_Bet365ALT.png)
-Bet Now
-Copy Bet
-https://discord.gg/wA7wc4GA3
-![DEL](https://static.sprtactn.co/teamlogos/ncaaf/100/del.png)
-![M-OH](https://static.sprtactn.co/teamlogos/ncaaf/100/moh.png)
-Delaware @ Miami (OH) Picks
-Today
-/
-1:30 PM on ESPN
-•
-33.8k bets
-Over 55
--135 (1.35u)
-![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
-Bet Now
-Copy Bet
-https://discord.gg/ZXYvfevn9
-See All
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucla.png)
-### UCLA Basketball
-[UCLA](https://www.actionnetwork.com/ncaab/odds/ucla-bruins) is off to a remarkably impressive start to head coach Mick Cronin’s eighth year at the helm, prevailing in 11 of its first 12 games this season.
-Despite losing star guard Donovan Dent to [LSU](https://www.actionnetwork.com/ncaab/odds/lsu-tigers), Cronin did a phenomenal job replacing his two-way production via both the portal and traditional recruiting methods.
-Cronin landed [Texas Tech](https://www.actionnetwork.com/ncaab/odds/texas-tech-red-raiders) transfer Jaylen Petty in the transfer portal, who has thrived playing alongside junior returnee Trent Perry in a loaded Bruin backcourt.
-UCLA’s backcourt duo collectively averages upwards of 30 points per game, and are the two leading scorers for a Bruins offense that ranks eighth nationally with 91.3 points per game on the season.
-Cronin recruited five-star freshman Nikola Kusturica as well, bolstering a UCLA frontcourt already oozing with depth and athleticism.
-The Serbian boasts impressive offensive versatility, capable of scoring both inside the paint and from beyond the arc. Kusturica is scoring over 12 points on average, along with five rebounds.
-UCLA returned Xavier Booker and Eric Dailey Jr., maintaining some much-needed experience.
-Booker and Dailey are both posting double-figure scoring efforts this season, and round out a UCLA lineup that has all five starters scoring at least 10 points on average.
-The Bruins rank ninth nationally in adjusted offensive efficiency rating and have thrived on the defensive end of the floor as well.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucr.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ucla.png)
-## UC Riverside vs. UCLA Pick, Betting Analysis
-While UC Riverside has made tremendous strides over the course of the season thus far, I am expecting a UCLA beatdown on Tuesday afternoon.
-UCLA owns a massive schematic and efficiency edge over the Highlanders due to the Bruins’ elite ball security, interior size and perimeter shooting efficiency.
-Riverside has one of the worst 3-point defenses in all of college basketball, which concerns me prior to a road game versus a UCLA team boasting one of the best offenses in the country.
-I favor backing UCLA to cover its first-half spread in what I expect to be an extremely dominant first 20 minutes of play.
-**Pick: UCLA 1H ATS**
-* * *
-### How To Watch UC Riverside vs UCLA
-Location:
-Pauley Pavilion in Los Angeles, CA
-Date:
-Tue, Dec 22
-Tipoff Time:
-4:00 PM EST
-TV/Streaming:
-B1G+
-UC Riverside vs UCLA is scheduled for 4:00 PM EST live from Pauley Pavilion on Tuesday. The game will be broadcast on B1G+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)[](https://twitter.com/intent/tweet?text=UC%20Riverside%20vs%20UCLA%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Tuesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
-About the Author
-Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
-[Follow @vegasminion on X](https://x.com/vegasminion)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+## Men's College Basketball TSI Projections — Tuesday, Dec. 22
 ### On This Page
 Right Arrow
-UC Riverside vs UCLA Prediction
-Right Arrow
-UC Riverside vs UCLA Odds, Spread
-Right Arrow
-UC Riverside vs UCLA College Basketball Preview
-Right Arrow
-UC Riverside Basketball
-Right Arrow
-UCLA Basketball
-Right Arrow
-UC Riverside vs. UCLA Pick, Betting Analysis
-Right Arrow
-How To Watch UC Riverside vs UCLA
+Men's College Basketball TSI Projections — Tuesday, Dec. 22
 ### Top Stories
 [![College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://images.actionnetwork.com/blog/2026/12/Tommy-A.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
 Action Network Staff
 TODAY / 12:05 AM EST
-[![Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/omiss.jpg)](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
+[ PRO ![College Basketball Tuesday Odds, Picks, Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/hilltoppers-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
 NCAAB
-[Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-Carter Elliott
-1 hour ago
+[College Basketball Tuesday Odds, Picks, Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+Alex Kolodziej
+8 hours ago
+[![College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/bc122226.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
+NCAAB
+[College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
+Kyle Hunter
+6 hours ago
 [![Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/Tom-Izzo.png)](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
 NCAAB
 [Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
 Sean Paul
-1 hour ago
-[![Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+3 hours ago
+[![Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
 NCAAB
-[Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+[Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
 Sean Paul
-8 hours ago
+1 hour ago
+[![Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22.jpg)](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+Colby Marchio
+10 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fb4a9fb6-08fc-4f8b-aaa2-18954dcd880d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=edacd13d-b371-4fcb-b7d2-d7c0d3f6fddc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fb4a9fb6-08fc-4f8b-aaa2-18954dcd880d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=edacd13d-b371-4fcb-b7d2-d7c0d3f6fddc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=80a88421-0316-45de-9ac2-da78b657ecd6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=edacd13d-b371-4fcb-b7d2-d7c0d3f6fddc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-tuesday-december-22&tw_engaged_ms=7721&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=80a88421-0316-45de-9ac2-da78b657ecd6&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=edacd13d-b371-4fcb-b7d2-d7c0d3f6fddc&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-projections-3-picks-model-tuesday-december-22&tw_engaged_ms=7721&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# College Basketball Tuesday Odds, Picks, Parlay (Early Slate)
+![Author Profile](https://images.actionnetwork.com/blog/2024/08/801146_Alex-Kolodziej-headshot-150x150.png)
+[Alex Kolodziej](https://www.actionnetwork.com/article/author/alex-kolodziej)
+Senior News Editor
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 22, 2026, 08:20 AM EST
+Updated:
+Dec 22, 2026, 08:20 AM EST
+Credit:
+Western Kentucky Hilltoppers mascot. Credit: Kim Klement-USA TODAY Sports-Reuters
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+It’s not quite Christmas, but today’s college hoops slate sure feels like it.
+Action runs all day, with a whopping seven lined games tipping _before_ noon on the West Coast:
+  * Western Kentucky vs. Tulane
+  * Coastal Carolina vs. William & Mary
+  * Charleston Southern vs. IUIN – **PICK**
+  * Sacred Heart vs. Kentucky
+  * Alabama A&M vs. NC State
+  * Towson vs. UCF – **PICK**
+  * Fairfield vs. New Hampshire – **PICK**
+
+
+Below, subscribers to Action PRO will find visual screenshots of public betting data (ticket % vs. money %) for all seven early games. Four actionable picks make the cut after scoping out sharp report and projections, including a +142 underdog with a shot to win outright. A +782 parlay slip is also included.
+Here’s your early college hoops betting primer for Tuesday using PRO data.
+### College Basketball Tuesday Odds, Picks, Parlay (Early Slate)
+### Western Kentucky vs. Tulane Betting Splits
+### Coastal Carolina vs. William & Mary Betting Splits
+### Charleston Southern vs. IUIN Betting Splits
+The best way to pick this low-profile game is the total.
+PRO Projections flash an edge on the Charleston Southern vs. IUIN 
+### On This Page
+Right Arrow
+College Basketball Tuesday Odds, Picks, Parlay (Early Slate)
+Right Arrow
+Western Kentucky vs. Tulane Betting Splits
+Right Arrow
+Coastal Carolina vs. William & Mary Betting Splits
+Right Arrow
+Charleston Southern vs. IUIN Betting Splits
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://images.actionnetwork.com/blog/2026/12/Tommy-A.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
+Action Network Staff
+TODAY / 12:05 AM EST
 [ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/Wyoming-sundance.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 NCAAB
 [College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
@@ -481,149 +434,25 @@ TODAY / 12:10 AM EST
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
 Kyle Hunter
-4 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b5df67cc-8343-477b-a22a-1addb321a59a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f500313-5d69-43e0-8d8e-43316d770893&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b5df67cc-8343-477b-a22a-1addb321a59a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f500313-5d69-43e0-8d8e-43316d770893&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=df5ff96c-3e18-4843-986d-5aa9354e5387&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f500313-5d69-43e0-8d8e-43316d770893&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7630&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=df5ff96c-3e18-4843-986d-5aa9354e5387&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3f500313-5d69-43e0-8d8e-43316d770893&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7630&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-[Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
-Betting Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 22, 2026, 01:16 PM EST
-Updated:
-Dec 22, 2026, 01:16 PM EST
-Credit:
-Dec 19, 2026; Jackson, Mississippi, USA; Mississippi Rebels guard Corey Stephenson (3) reacts after a three point basket during the second half against the NC State Wolfpack at The Mississippi Coliseum. Mandatory Credit: Petre Thomas-Imagn Images
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The [Southern Miss](https://www.actionnetwork.com/ncaab/odds/southern-miss-golden-eagles) Golden Eagles take on the [Ole Miss](https://www.actionnetwork.com/ncaab/odds/ole-miss-rebels) Rebels in Biloxi, MS. Tip-off is set for 4 p.m. ET on SEC Network+.
-Ole Miss is favored by 27.5 points on the spread with a moneyline of -7300. The total is set at 149.5 points.
-Here’s my **Southern Miss vs. Ole Miss prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 22, 2026.
-* * *
-## Southern Miss vs Ole Miss Prediction
-**Pick:[Ole Miss -27.5 (Play to -28.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3356507575&context=action-articles&sport=basketball)**
-My**Southern Miss vs Ole Miss best bet** is on the Rebels to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Southern Miss vs Ole Miss Odds, Spread
-[![Southern Miss Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usm.png)](https://www.actionnetwork.com/ncaab/odds/southern-miss-golden-eagles)
-Tuesday, Dec 22
-4 p.m. ET
-SEC Network+
-[![Ole Miss Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mis.png)](https://www.actionnetwork.com/ncaab/odds/ole-miss-rebels)  
-| Southern Miss Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +27.5 -107  |  148.5 -107o / -113u  | +2600  |  
-| Ole Miss Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -27.5 -113  |  148.5 -107o / -113u  | -7300  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Southern Miss vs Ole Miss spread:** Southern Miss +27.5 (-107), Ole Miss -27.5 (-113)
-  * **Southern Miss vs Ole Miss over/under:** 148.5 (-107o / -113u)
-  * **Southern Miss vs Ole Miss moneyline:** Southern Miss +2600, Ole Miss -7300
-
-
-* * *
-## Southern Miss vs Ole Miss College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usm.png)
-### Southern Miss Basketball
-Southern Miss is nearly outside of the top 300 on KenPom, and much of that is due to its lack of notable wins.
-The Golden Eagles have one win this season against an opponent inside the top 200, when they beat [Valparaiso](https://www.actionnetwork.com/ncaab/odds/valparaiso-crusaders) earlier this season.
-When facing KenPom top-100 opponents, the Golden Eagles are 0-3 with an average loss of 20 points.
-This matchup with Ole Miss is a very unfavorable one, as the Golden Eagles are a team that's top 50 in adjusted tempo. That ultimately comes with erratic/inefficient shot-making and massive turnover issues (268th at preventing turnovers).
-The one thing Southern Miss does well that's redeemable on the offensive end is that it does get to the foul line a lot (seventh nationally at offensive free-throw rate). That's the one area the Golden Eagles may be able to find success, especially versus teams that have trouble avoiding fouls — like Ole Miss.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mis.png)
-### Ole Miss Basketball
-The Rebels have continued to rise up in both the AP Poll and many analytic polls, as well.
-The Rebels are up to 15th on KenPom, mainly due to their fifth-ranked defense and their ability to create turnovers.
-Ole Miss currently is third in the country at forcing turnovers, and with their veteran-filled team, the Rebels really get after the other team on that end of the floor. They use that defense to get out and run, getting easy baskets in the process.
-In games against lesser opponents (especially ones that turn it over and play fast), they control the game and cut off the water.
-If they can avoid fouling (271st at avoiding fouls), then it's extremely tough to score on them with the way they can turn you over.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usm.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mis.png)
-## Southern Miss vs. Ole Miss Pick, Betting Analysis
-I like Ole Miss to cover in this game, even at this big number. It's the game before the holiday break and it has a weird tip time, but the Rebels will feast on the fact that Southern Miss wants to play extremely fast.
-Expect the Golden Eagles to turn the ball over a ton.
-Earlier in the season, Southern Miss played [Iowa State](https://www.actionnetwork.com/ncaab/odds/iowa-hawkeyes), a team that forces a high rate of turnovers, and the Golden Eagles lost by 26 because, while Iowa State caused turnovers, many of them were of the live ball variety.
-Ole Miss not only causes a lot of turnovers, but it's also top 10 in the country at not turning the basketball over.
-If Ole Miss shows up and is ready to play, this could be a 30-point win, so I'll take the Rebels to cover this number.
-**Pick:[Ole Miss -27.5 (Play to 28.5)](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3356507575&context=action-articles&sport=basketball)**
-* * *
-### How To Watch Southern Miss vs Ole Miss
-Location:
-Mississippi Coast Coliseum in Biloxi, MS
-Date:
-Tue, Dec 22
-Tipoff Time:
-4:00 PM EST
-TV/Streaming:
-SEC Network+
-Southern Miss vs Ole Miss is scheduled for 4:00 PM EST live from Mississippi Coast Coliseum on Tuesday. The game will be broadcast on SEC Network+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsouthern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)[](https://twitter.com/intent/tweet?text=Southern%20Miss%20vs%20Ole%20Miss%20Predictions%2C%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Tuesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsouthern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsouthern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
-About the Author
-Carter Elliott • Betting Analyst
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Southern Miss vs Ole Miss Prediction
-Right Arrow
-Southern Miss vs Ole Miss Odds, Spread
-Right Arrow
-Southern Miss vs Ole Miss College Basketball Preview
-Right Arrow
-Southern Miss Basketball
-Right Arrow
-Ole Miss Basketball
-Right Arrow
-Southern Miss vs. Ole Miss Pick, Betting Analysis
-Right Arrow
-How To Watch Southern Miss vs Ole Miss
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://images.actionnetwork.com/blog/2026/12/Tommy-A.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
-NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
-Action Network Staff
-TODAY / 12:05 AM EST
-[![UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/JaylenPetty-12222026.jpg)](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-Ryan Minion
-1 hour ago
+6 hours ago
 [![Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/Tom-Izzo.png)](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
 NCAAB
 [Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
 Sean Paul
-1 hour ago
-[![Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+3 hours ago
+[![Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
 NCAAB
-[Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+[Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
 Sean Paul
-8 hours ago
-[ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/Wyoming-sundance.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
+1 hour ago
+[![Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22.jpg)](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
 NCAAB
-[College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
-Tyler Shoemaker
-TODAY / 12:10 AM EST
-[![College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/bc122226.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
-NCAAB
-[College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
-Kyle Hunter
-4 hours ago
+[Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+Colby Marchio
+10 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=de188459-e45f-4f32-b998-c05914416e76&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b2388f98-1b50-4d10-b93d-b41b19b00b45&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsouthern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=de188459-e45f-4f32-b998-c05914416e76&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b2388f98-1b50-4d10-b93d-b41b19b00b45&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsouthern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=90f2e412-91ca-4129-ae11-ed33eaf25061&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b2388f98-1b50-4d10-b93d-b41b19b00b45&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsouthern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7643&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=90f2e412-91ca-4129-ae11-ed33eaf25061&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b2388f98-1b50-4d10-b93d-b41b19b00b45&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fsouthern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7643&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=db3443ef-8475-4c41-b1d5-e0605bb73e53&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d7ba108-48fd-48a9-86b7-e9dc1ca3c29e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-tuesday-odds-picks-parlay-early-slate-12-22&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=db3443ef-8475-4c41-b1d5-e0605bb73e53&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d7ba108-48fd-48a9-86b7-e9dc1ca3c29e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-tuesday-odds-picks-parlay-early-slate-12-22&tw_engaged_ms=3&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=12607f93-0419-4722-871f-9336a17187b0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d7ba108-48fd-48a9-86b7-e9dc1ca3c29e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-tuesday-odds-picks-parlay-early-slate-12-22&tw_engaged_ms=7738&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=12607f93-0419-4722-871f-9336a17187b0&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d7ba108-48fd-48a9-86b7-e9dc1ca3c29e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-tuesday-odds-picks-parlay-early-slate-12-22&tw_engaged_ms=7738&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -745,34 +574,34 @@ NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
 Action Network Staff
 TODAY / 12:05 AM EST
-[![UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/JaylenPetty-12222026.jpg)](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-Ryan Minion
-1 hour ago
-[![Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/omiss.jpg)](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-Carter Elliott
-1 hour ago
-[![Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
-Sean Paul
-8 hours ago
 [ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/Wyoming-sundance.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 NCAAB
 [College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 Tyler Shoemaker
 TODAY / 12:10 AM EST
+[ PRO ![College Basketball Tuesday Odds, Picks, Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/hilltoppers-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+NCAAB
+[College Basketball Tuesday Odds, Picks, Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+Alex Kolodziej
+8 hours ago
 [![College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/bc122226.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
 Kyle Hunter
-4 hours ago
+6 hours ago
+[![Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://images.actionnetwork.com/blog/2026/12/skyymo.jpg)](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Louisiana vs LSU Predictions, Picks, Odds — 12/22](https://www.actionnetwork.com/ncaab/louisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+Sean Paul
+1 hour ago
+[![Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22.jpg)](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+Colby Marchio
+10 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f37e86e4-600f-4d87-a3ae-481a32fa7b20&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c947ea62-beea-4d9f-8857-b6de809762a8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f37e86e4-600f-4d87-a3ae-481a32fa7b20&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c947ea62-beea-4d9f-8857-b6de809762a8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1386d613-9f96-4566-ab3b-5bd11347103c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c947ea62-beea-4d9f-8857-b6de809762a8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7639&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=1386d613-9f96-4566-ab3b-5bd11347103c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c947ea62-beea-4d9f-8857-b6de809762a8&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7639&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=44509663-a509-4b75-9fd1-1b32d3b9dabb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=05edf457-ce3a-484a-ac92-011769af1a2c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=44509663-a509-4b75-9fd1-1b32d3b9dabb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=05edf457-ce3a-484a-ac92-011769af1a2c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8ea7e5f5-ce62-4c2e-96a8-371616f22082&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=05edf457-ce3a-484a-ac92-011769af1a2c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7623&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8ea7e5f5-ce62-4c2e-96a8-371616f22082&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=05edf457-ce3a-484a-ac92-011769af1a2c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7623&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -781,15 +610,15 @@ Kyle Hunter
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Louisiana vs LSU Prediction, Odds, Start Time: Expert College Basketball Picks for Tuesday, Dec. 22
+# Louisiana vs LSU Predictions, Picks, Odds — 12/22
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 22, 2026, 01:20 PM EST
+Dec 22, 2026, 03:24 PM EST
 Updated:
-Dec 22, 2026, 01:20 PM EST
+Dec 22, 2026, 03:24 PM EST
 Credit:
 Dec 13, 2026; Houston, TX, USA; LSU Tigers forward Mo Dioubate (10) celebrates with guard Skyy Clark (55) after the win over Houston Cougars at Toyota Center. Mandatory Credit: Maria Lysaker-Imagn Images
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
@@ -797,11 +626,7 @@ The [Louisiana](https://www.actionnetwork.com/ncaab/odds/louisiana-lafayette-rag
 LSU is favored by 26.5 points on the spread, a moneyline of -20000 and the total is set at 139.5 points.
 Here’s my **Louisiana vs. LSU prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 22, 2026.
 * * *
-## Louisiana vs LSU Prediction
-**Pick:[ Over 138.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3356575581&context=action-articles&sport=basketball)**
-My**Louisiana vs LSU best bet** is on the over. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Louisiana vs LSU Odds, Spread, Total
+## Louisiana vs LSU Odds, Spread, Pick
 [![Louisiana Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ull.png)](https://www.actionnetwork.com/ncaab/odds/louisiana-lafayette-ragin-cajuns)
 Tuesday, Dec 22
 6 p.m. ET
@@ -817,15 +642,13 @@ SEC Network
 |  -26.5 -115  |  139.5 -110o / -110u  | -20000  |  
 Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Louisiana vs LSU spread:** Louisiana +26.5 (-105), LSU -26.5 (-115)
-  * **Louisiana vs LSU over/under:** 139.5 (-110o / -110u)
-  * **Louisiana vs LSU moneyline:** Louisiana +3500, LSU -20000
+  * **Pick:[ Over 138.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3356575581&context=action-articles&sport=basketball)**
 
 
+My**Louisiana vs LSU best bet** is on the over. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Louisiana vs LSU Betting Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ull.png)
-### Louisiana Basketball
+## Louisiana vs LSU NCAAB Betting Preview
+**Louisiana Basketball**
 Is Louisiana finding its footing? It’s been a tough stretch for Quannas White since taking over as the Rajun Cajuns’ head man. They won 11 games last season and they're 4-8 so far this season, but White’s team has shown a reason for optimism.
 They’re bringing that Kelvin Sampson-style defensive intensity, which is part of the allure in hiring White, a longtime Sampson assistant.
 Louisiana is 120th in defensive efficiency, along with boasting a 22% turnover rate (27th). If teams beat the press, the Cajuns are a beatable defense, as they foul the second-highest rate in college basketball.
@@ -840,8 +663,7 @@ The Cajuns will need someone else to emerge if they want a chance to beat a real
 [Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
 Last 30d: 28-27-1 (-1.2u)
 Follow
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lsu.png)
-### LSU Basketball
+**LSU Basketball**
 LSU has quickly established itself as one of the premier teams in college basketball. The Tigers have an unblemished 12-0 record and are coming off a 39-point win over a [High Point](https://www.actionnetwork.com/ncaab/odds/high-point-panthers) team that's possibly the best mid-major team in the country.
 Will Wade caught a lot of flak for his roster-building approach, which is fair given some of his players ended up not being eligible.
 But the ones that did have been brilliant.
@@ -852,7 +674,7 @@ This team doesn’t have a ton of shooters, but Skyy Clark and Abdi Bashir Jr. a
 The Tigers are elite on the other end, too, ranking 29th in defensive efficiency. They’ll look to press often, leading to a 20% turnover rate, and their towering size leads to teams shooting just 45% on 2-pointers.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ull.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lsu.png)
-## Louisiana vs. LSU Expert College Basketball Picks, Best Bet
+## Louisiana vs. LSU Picks, Best Bet
 I tried finding a few different angles for this article, and the one that stands out the most is the over, which is 138.5 at the time of writing.
 It feels low, given that Louisiana likes to end defensive possessions quickly and LSU can take advantage of that.
 Yes, Louisiana plays slow in general, but that’s due to its offense.
@@ -870,7 +692,7 @@ Tipoff Time:
 TV/Streaming:
 SEC Network
 Louisiana vs LSU is scheduled for 6:00 PM EST live from Pete Maravich Assembly Center on Tuesday. The game will be broadcast on SEC Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)[](https://twitter.com/intent/tweet?text=Louisiana%20vs%20LSU%20Prediction%2C%20Odds%2C%20Start%20Time%3A%20Expert%20College%20Basketball%20Picks%20for%20Tuesday%2C%20Dec.%2022&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)[](https://twitter.com/intent/tweet?text=Louisiana%20vs%20LSU%20Predictions%2C%20Picks%2C%20Odds%20%E2%80%94%2012%2F22&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -878,17 +700,11 @@ Sean is a contributor for the Action Network college basketball and baseball ver
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Louisiana vs LSU Prediction
+Louisiana vs LSU Odds, Spread, Pick
 Right Arrow
-Louisiana vs LSU Odds, Spread, Total
+Louisiana vs LSU NCAAB Betting Preview
 Right Arrow
-Louisiana vs LSU Betting Preview
-Right Arrow
-Louisiana Basketball
-Right Arrow
-LSU Basketball
-Right Arrow
-Louisiana vs. LSU Expert College Basketball Picks, Best Bet
+Louisiana vs. LSU Picks, Best Bet
 Right Arrow
 How To Watch Louisiana vs LSU
 ### Top Stories
@@ -897,32 +713,32 @@ NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Tuesday, December 22](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-22)
 Action Network Staff
 TODAY / 12:05 AM EST
-[![UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/JaylenPetty-12222026.jpg)](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[UC Riverside vs UCLA Predictions, Start Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/uc-riverside-highlanders-vs-ucla-bruins-prediction-pick-odds-college-basketball-tuesday-december-22)
-Ryan Minion
-1 hour ago
-[![Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/omiss.jpg)](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Southern Miss vs Ole Miss Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/southern-miss-golden-eagles-vs-ole-miss-rebels-prediction-pick-odds-college-basketball-tuesday-december-22)
-Carter Elliott
-1 hour ago
-[![Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/Tom-Izzo.png)](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
-NCAAB
-[Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
-Sean Paul
-1 hour ago
 [ PRO ![College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/Wyoming-sundance.png) ](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 NCAAB
 [College Basketball Projections: 3 Picks Using T Shoe Index Model for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-projections-3-picks-model-tuesday-december-22)
 Tyler Shoemaker
 TODAY / 12:10 AM EST
+[ PRO ![College Basketball Tuesday Odds, Picks, Parlay \(Early Slate\)](https://images.actionnetwork.com/blog/2026/12/hilltoppers-1-1.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+NCAAB
+[College Basketball Tuesday Odds, Picks, Parlay (Early Slate)](https://www.actionnetwork.com/ncaab/college-basketball-tuesday-odds-picks-parlay-early-slate-12-22)
+Alex Kolodziej
+8 hours ago
 [![College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/bc122226.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
 NCAAB
 [College Basketball Predictions, Picks: 3 Market Misreads to Target on Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-to-target-tuesday-dec-22)
 Kyle Hunter
-4 hours ago
+6 hours ago
+[![Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://images.actionnetwork.com/blog/2026/12/Tom-Izzo.png)](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Oakland vs Michigan State Predictions, Time, Odds: NCAAB Picks for Tuesday](https://www.actionnetwork.com/ncaab/oakland-golden-grizzlies-vs-michigan-state-spartans-prediction-pick-odds-college-basketball-tuesday-december-22)
+Sean Paul
+3 hours ago
+[![Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://images.actionnetwork.com/blog/2026/12/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22.jpg)](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+NCAAB
+[Indiana State vs Kansas Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22](https://www.actionnetwork.com/ncaab/indiana-state-sycamores-vs-kansas-jayhawks-prediction-pick-odds-college-basketball-tuesday-december-22)
+Colby Marchio
+10 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0d83b765-3a0f-42ea-8322-0e0f2a3b6f85&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ca0024e0-5f5a-4cf1-ba3e-0d62a2665d65&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=0d83b765-3a0f-42ea-8322-0e0f2a3b6f85&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ca0024e0-5f5a-4cf1-ba3e-0d62a2665d65&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=83f79ee3-cfd4-4ef1-9d43-00ad33104c23&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ca0024e0-5f5a-4cf1-ba3e-0d62a2665d65&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7734&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=83f79ee3-cfd4-4ef1-9d43-00ad33104c23&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=ca0024e0-5f5a-4cf1-ba3e-0d62a2665d65&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7734&tw_iframe_status=0&tw_pid_src=2&tw_session_count=239&tw_session_id=1797968729725-769936629&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5f77fd82-d834-469a-b71e-8451633ab25a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=da00ba06-9a86-471a-9ef5-11b02a26859c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5f77fd82-d834-469a-b71e-8451633ab25a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=da00ba06-9a86-471a-9ef5-11b02a26859c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=69d3d85a-dee4-449c-ae4f-0c10e0a80e6e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=da00ba06-9a86-471a-9ef5-11b02a26859c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7685&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=69d3d85a-dee4-449c-ae4f-0c10e0a80e6e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=da00ba06-9a86-471a-9ef5-11b02a26859c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisiana-ragin-cajuns-vs-lsu-tigers-prediction-pick-odds-college-basketball-tuesday-december-22&tw_engaged_ms=7685&tw_iframe_status=0&tw_pid_src=2&tw_session_count=241&tw_session_id=1797976851135-128538156&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 

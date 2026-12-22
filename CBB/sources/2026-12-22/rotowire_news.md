@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-22 14:47 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-22 17:03 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,50 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Tyran Stokes](https://www.rotowire.com/cbasketball/player/tyran-stokes-28068)
+Won't play Tuesday
+**G** Kansas
+Knee
+December 22, 2026
+Head coach Bill Self said Stokes (knee) won't play in Tuesday's game against Indiana State, [Michael Swain of 247Sports.com](https://x.com/MSwain247/status/2135485199777698257?a=hhzpaKQkL1ZMx5bTkuk&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Sadiq White](https://www.rotowire.com/cbasketball/player/sadiq-white-26088)
+Not starting Tuesday
+**F** Syracuse
+Undisclosed
+December 22, 2026
+White (undisclosed) is [not in the starting lineup](https://x.com/Cuse_MBB/status/2135475886270902458?a=2Aq4LsynYefMxkOOUlY&s=20) for Tuesday's game against Binghamton.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Kentucky](https://assets.rotowire.com/images/teamlogo/cbasketball/Kentucky.png?v=16)
+[Ousmane N'Diaye](https://www.rotowire.com/cbasketball/player/ousmane-ndiaye-27893)
+Posts 10 points amidst ankle injury
+**F** Kentucky
+December 22, 2026
+N'Diaye (ankle) posted 10 points (4-6 FG, 1-3 3Pt, 1-2 FT), four rebounds and one assist over 16 minutes during Tuesday's 91-66 win over Sacred Heart.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Georgia State](https://assets.rotowire.com/images/teamlogo/cbasketball/Georgia-State.png?v=16)
+[Jaden Jackson](https://www.rotowire.com/cbasketball/player/jaden-jackson-24649)
+Misses another game
+**G** Georgia State
+Undisclosed
+December 22, 2026
+Jackson (undisclosed) did not play in Tuesday's 94-62 win over Coastal Georgia.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![UCLA](https://assets.rotowire.com/images/teamlogo/cbasketball/UCLA.png?v=16)
+[Trent Perry](https://www.rotowire.com/cbasketball/player/trent-perry-23510)
+Out again with groin injury
+**G** UCLA
+Groin
+December 22, 2026
+Perry (groin) is out for Tuesday's game against UC Riverside, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135460099170701508?a=eD3EzaSF83jf8qz3GlQ&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
 [Tae Davis](https://www.rotowire.com/cbasketball/player/tae-davis-20532)
 Slated to return at SMU
@@ -169,47 +213,6 @@ December 21, 2026
 Lipsey recorded 11 points (4-9 FG, 0-1 3Pt, 3-4 FT), two rebounds, eight assists and four steals in 35 minutes during Monday's 75-52 victory over Northern Arizona.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas Tech](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-Tech.png?v=16)
-[JT Toppin](https://www.rotowire.com/cbasketball/player/jt-toppin-22578)
-Won't return in early January
-**F** Texas Tech
-Knee
-December 21, 2026
-Toppin (knee) isn't expected to return to the hardwood in early January as previously anticipated, according to [Jeff Borzello of ESPN.com](https://x.com/jeffborzello/status/2135206485621891201). "I was really hopeful for [the start of] Big 12 play. I'm not as hopeful anymore," head coach Grant McCasland said after Monday's loss to Duke.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Iowa State](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa-State.png?v=16)
-[Jamarion Batemon](https://www.rotowire.com/cbasketball/player/jamarion-batemon-26064)
-Perfect from long range
-**G** Iowa State
-December 21, 2026
-Batemon racked up 25 points (7-8 FG, 6-6 3Pt, 5-5 FT), three rebounds and two assists in 22 minutes during Monday's 75-52 win over Northern Arizona.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Baylor](https://assets.rotowire.com/images/teamlogo/cbasketball/Baylor.png?v=16)
-[Isaac Williams](https://www.rotowire.com/cbasketball/player/isaac-williams-24204)
-Reaches 20-point mark again
-**G** Baylor
-December 21, 2026
-Williams registered 20 points (7-10 FG, 0-2 3Pt, 6-6 FT), one rebound, five assists and two steals over 19 minutes during Monday's 83-49 win over College of the Ozarks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Baylor](https://assets.rotowire.com/images/teamlogo/cbasketball/Baylor.png?v=16)
-[Juslin Bodo Bodo](https://www.rotowire.com/cbasketball/player/juslin-bodo-bodo-23251)
-Nearly doubles season point total
-**C** Baylor
-December 21, 2026
-Bodo Bodo ended Monday's 83-49 win over College of the Ozarks with 11 points (5-5 FG, 1-2 FT), four rebounds, one assist, two blocks and three steals over 14 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Aden Holloway](https://www.rotowire.com/cbasketball/player/aden-holloway-22587)
-Goes for 17 points
-**G** Alabama
-December 21, 2026
-Holloway ended with 17 points (7-10 FG, 3-6 3Pt), two rebounds, four assists and three steals over 37 minutes during Monday's 76-69 loss to Iowa.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a659d9c969d9f9d9b9f9c6666uokewi0e0y6k6i606k6o6k6g6o6i00)
+![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)
 
