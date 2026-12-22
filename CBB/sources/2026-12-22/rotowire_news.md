@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-22 11:18 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-22 14:47 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,23 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
+[Tae Davis](https://www.rotowire.com/cbasketball/player/tae-davis-20532)
+Slated to return at SMU
+**F** Oklahoma
+December 22, 2026
+Davis is slated to make a return for Tuesday's game at SMU, [Carson Field of Sooners On SI](https://x.com/CarsonDField/status/2135409587536764929?a=YT6NDXurOBDgSTCFT8U&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SMU](https://assets.rotowire.com/images/teamlogo/cbasketball/SMU.png?v=16)
+[Jaylin Stewart](https://www.rotowire.com/cbasketball/player/jaylin-stewart-22334)
+Out Tuesday
+**F** SMU
+Undisclosed
+December 22, 2026
+Stewart (undisclosed) is out for Tuesday's game against Oklahoma, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2135413226305474578?a=d1nrEqBbG7NgW8AUCSg&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Baylor](https://assets.rotowire.com/images/teamlogo/cbasketball/Baylor.png?v=16)
 [Isaac Celiscar](https://www.rotowire.com/cbasketball/player/isaac-celiscar-24986)
 Sits out for precautionary reasons
@@ -193,22 +210,6 @@ December 21, 2026
 Holloway ended with 17 points (7-10 FG, 3-6 3Pt), two rebounds, four assists and three steals over 37 minutes during Monday's 76-69 loss to Iowa.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
-[Brandon Garrison](https://www.rotowire.com/cbasketball/player/brandon-garrison-22297)
-Scores 14 in loss
-**F** Alabama
-December 21, 2026
-Garrison logged 14 points (6-8 FG, 1-1 3Pt, 1-2 FT), five rebounds and one steal in 26 minutes during Monday's 76-69 loss to Iowa.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
-[Rueben Chinyelu](https://www.rotowire.com/cbasketball/player/rueben-chinyelu-22388)
-Scores 23 in double-double
-**F** Florida
-December 21, 2026
-Chinyelu closed with 23 points (10-12 FG, 3-5 FT), 10 rebounds, one assist and one steal across 24 minutes during Monday's 109-48 win over Florida A&M.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)
+![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a659d9c969d9f9d9b9f9c6666uokewi0e0y6k6i606k6o6k6g6o6i00)
 
