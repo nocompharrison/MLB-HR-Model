@@ -1,11 +1,12 @@
-# NBA transcripts | 2026-12-22 | updated 2026-12-22 18:06 ET
+# NBA transcripts | 2026-12-22 | updated 2026-12-22 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 18 files in NBA/transcripts/2026-12-22:
+# 19 files in NBA/transcripts/2026-12-22:
 NBA/transcripts/2026-12-22/1ui3WuRlbxo_WagerTalk_Daily_Double_Pistons_vs_Thunder_Mavericks_vs_Warriors_NBA_Tuesday_BEST.txt
 NBA/transcripts/2026-12-22/3gEGBe4Wmww_PickDawgz_DETROIT_PISTONS_VS_OKLAHOMA_CITY_THUNDER_FREE_NBA_PICK_PREDICTION_The.txt
 NBA/transcripts/2026-12-22/3mya9WcqU8k_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_December_22nd.txt
 NBA/transcripts/2026-12-22/49XnCLNWmbM_LockedOnNBA_The_Philadelphia_76ers_Are_CRUMBLING_and_LeBron_James_Can_t_Stop_It_NB.txt
 NBA/transcripts/2026-12-22/5cTfc5pHcqo_SportsLine_NBA_Picks_College_Football_Bowl_Bets_NHL_Early_Edge.txt
+NBA/transcripts/2026-12-22/D24lN-yTj-0_FantasyAlarm_NBA_DFS_Picks_Today_12_22_DraftKings_Lineup_Strategy_Top_Values.txt
 NBA/transcripts/2026-12-22/E0wNnDMVLRU_WagerTalk_NBA_Picks_Best_Bets_Today_Tuesday_Profit_Picks_LIVE_12_22.txt
 NBA/transcripts/2026-12-22/KAZqHHLZDdc_NBAGamblingPod_NBA_Tuesday_Picks_12_22_26_NBA_Bets_Player_Props_and_Predictions.txt
 NBA/transcripts/2026-12-22/M0efrBda4DI_PickDawgz_NBA_Picks_Tuesday_12_22_26_Jay_s_NBA_Jam_Session.txt
@@ -31,7 +32,7 @@ UPCOMING RotoGrinders n2eToMVTw3A NBA DFS Picks & Strategy for #DraftKings & #Fa
 UPCOMING RotoGrinders GaGyByruAk8 NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/23/2  (not aired yet - scheduled for 12/23/26 5:40PM)
 NOCAPS  RotoGrinders QZF8F1wZaWg NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/22/2  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  DFSArmy 3rMpmISOyO0 NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
+NOCAPS  DFSArmy 3rMpmISOyO0 NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 UPCOMING Stokastic HOlK-k3RUJY NBA DFS Live Before Lock (Saturday 12/26/26) | DraftKings &   (not aired yet - scheduled for 12/26/26 6:00PM)
 UPCOMING Stokastic fJ7tmRuqgfA NBA DFS Strategy Friday 12/25/26 | DraftKings & FanDuel NBA   (not aired yet - scheduled for 12/25/26 9:00AM)
@@ -47,7 +48,7 @@ UPCOMING SportsLine 7G-OY-jBX1E NBA Picks + College Football Bowl Bets | Early E
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm D24lN-yTj-0 NBA DFS Picks Today 12/22 DraftKings Lineup Strategy & Top V  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBA/transcripts/2026-12-22/D24lN-yTj-0_FantasyAlarm_NBA_DFS_Picks_Today_12_22_DraftKings_Lineup_Strategy_Top_Values.txt  (10,524 words)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
