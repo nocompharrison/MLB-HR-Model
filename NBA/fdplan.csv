@@ -1,128 +1,128 @@
-TITLE	FanDuel lineup plan - 12/22/2026  (built 6:08 PM)			
-READY	9 of 9 entries ready.   |   PLAYING Sims p80: 3 games (2-3) -> STAR RULE: Sims p80 adds Cooper Flagg $11500; Anthony Davis $10300 ($9000+ and not in Sims Optimal) -> plays Sims p80 INSTEAD OF Sims Optimal			
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 49) ($5, 6/20 entered, LEAGUE)			entry 3790628145
-HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
-WHY	Bro Code -> Sims p80 (slate rule) | PLAYING Sims p80: 3 games (2-3) -> STAR RULE: Sims p80 adds Cooper Flagg $11500; Anthony Davis $10300 ($9000+ and not in Sims Optimal) -> plays Sims p80 INSTEAD OF Sims Optimal			
-ROW	De'Anthony Melton	PG	4900	
-ROW	Ausar Thompson	SG	7600	
-ROW	Jared McCain	SF	4800	
-ROW	Collin Murray-Boyles	PF	5800	
-ROW	Anthony Davis	C	10300	
-ROW	Brandon Williams	G/F	4200	
-ROW	Cooper Flagg	F/C	11500	
-ROW	Charles Bassey	UTIL	4800	
-ROW	Daniel Gafford	UTIL	6000	
-TOTAL	Total		59900	
+TITLE	FanDuel lineup plan - 12/22/2026  (built 6:50 PM)			
+READY	9 of 9 entries ready.   |   PLAYING Sims Optimal: 3 games (2-3) -> STAR RULE: Sims p80 adds no $9000+ player (highest add Trae Young $6700) -> plays Sims Optimal INSTEAD OF Sims p80			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 49) ($5, 7/20 entered, LEAGUE)			entry 3790628145
+HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
+WHY	Bro Code -> Sims Optimal (slate rule) | PLAYING Sims Optimal: 3 games (2-3) -> STAR RULE: Sims p80 adds no $9000+ player (highest add Trae Young $6700) -> plays Sims Optimal INSTEAD OF Sims p80			
+ROW	Shai Gilgeous-Alexander	PG	10000	47.94
+ROW	Ausar Thompson	SG	7600	37.43
+ROW	Cooper Flagg	SF	11500	53.93
+ROW	Yaxel Lendeborg	PF	7500	42.03
+ROW	Daniel Gafford	C	6000	28.88
+ROW	Jamal Shead	G/F	4300	24.58
+ROW	Charles Bassey	F/C	4800	30.11
+ROW	Brandon Williams	UTIL	4200	21.88
+ROW	Bennett Stirtz	UTIL	4100	21.18
+TOTAL	Total		60000	307.94
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 97/100 entered, LEAGUE)			entry 3790628393
-HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
-WHY	Leagues pool #1: Weighted = AVG (support 64%)			
-ROW	Shai Gilgeous-Alexander	PG	10000	
-ROW	Ausar Thompson	SG	7600	
-ROW	RJ Barrett	SF	7100	
-ROW	Yaxel Lendeborg	PF	7500	
-ROW	Charles Bassey	C	4800	
-ROW	Trae Young	G/F	6700	
-ROW	Kyshawn George	F/C	6300	
-ROW	Brandin Podziemski	UTIL	6000	
-ROW	Gui Santos	UTIL	4000	
-TOTAL	Total		60000	
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790628393
+HEAD	Optimal Lineup - Weighted = Best 4 Avg	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = Best 4 Avg (support 65%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	47.94
+ROW	RJ Barrett	SG	7100	39.90
+ROW	Cooper Flagg	SF	11500	53.93
+ROW	Yaxel Lendeborg	PF	7500	42.03
+ROW	Charles Bassey	C	4800	30.11
+ROW	Brandin Podziemski	G/F	6000	34.18
+ROW	Jared McCain	F/C	4800	25.29
+ROW	Jamal Shead	UTIL	4300	24.58
+ROW	Gui Santos	UTIL	4000	24.95
+TOTAL	Total		60000	322.90
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 97/100 entered, LEAGUE)			entry 3790628394
-HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	Leagues pool #2: FantasyLabs (support 62%)			
-ROW	Shai Gilgeous-Alexander	PG	10000	
-ROW	RJ Barrett	SG	7100	
-ROW	Kyshawn George	SF	6300	
-ROW	Yaxel Lendeborg	PF	7500	
-ROW	Charles Bassey	C	4800	
-ROW	Immanuel Quickley	G/F	7400	
-ROW	Gui Santos	F/C	4000	
-ROW	Trae Young	UTIL	6700	
-ROW	Brandin Podziemski	UTIL	6000	
-TOTAL	Total		59800	
-END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 97/100 entered, LEAGUE)			entry 3790628395
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790628394
 HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Leagues pool #3: SportsLine (support 59%)			
-ROW	Shai Gilgeous-Alexander	PG	10000	
-ROW	RJ Barrett	SG	7100	
-ROW	Cooper Flagg	SF	11500	
-ROW	Yaxel Lendeborg	PF	7500	
-ROW	Charles Bassey	C	4800	
-ROW	Brandin Podziemski	G/F	6000	
-ROW	Naji Marshall	F/C	4400	
-ROW	Jamal Shead	UTIL	4300	
-ROW	Gui Santos	UTIL	4000	
-TOTAL	Total		59600	
+WHY	Leagues pool #2: SportsLine (support 62%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	47.94
+ROW	RJ Barrett	SG	7100	39.90
+ROW	Cooper Flagg	SF	11500	53.93
+ROW	Yaxel Lendeborg	PF	7500	42.03
+ROW	Charles Bassey	C	4800	30.11
+ROW	Brandin Podziemski	G/F	6000	34.18
+ROW	Naji Marshall	F/C	4400	23.01
+ROW	Jamal Shead	UTIL	4300	24.58
+ROW	Gui Santos	UTIL	4000	24.95
+TOTAL	Total		59600	320.63
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 44/100 entered, LEAGUE)			entry 3790628315
-HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	Leagues pool #4: Best 4 Avg (support 61%)			
-ROW	Shai Gilgeous-Alexander	PG	10000	
-ROW	RJ Barrett	SG	7100	
-ROW	Cooper Flagg	SF	11500	
-ROW	Yaxel Lendeborg	PF	7500	
-ROW	Charles Bassey	C	4800	
-ROW	Brandin Podziemski	G/F	6000	
-ROW	Jared McCain	F/C	4800	
-ROW	Jamal Shead	UTIL	4300	
-ROW	Gui Santos	UTIL	4000	
-TOTAL	Total		60000	
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790628395
+HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
+WHY	Leagues pool #3: AVG (support 61%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	47.94
+ROW	Ausar Thompson	SG	7600	37.43
+ROW	RJ Barrett	SF	7100	39.90
+ROW	Yaxel Lendeborg	PF	7500	42.03
+ROW	Charles Bassey	C	4800	30.11
+ROW	Trae Young	G/F	6700	34.62
+ROW	Kyshawn George	F/C	6300	31.84
+ROW	Brandin Podziemski	UTIL	6000	34.18
+ROW	Gui Santos	UTIL	4000	24.95
+TOTAL	Total		60000	323.01
 END				
-ENTRY	$150K Tue NBA Shot ($30K to 1st) ($6, 23651/29761 entered, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3790628728
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 56/100 entered, LEAGUE)			entry 3790628315
+HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #4: FantasyLabs (support 59%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	47.94
+ROW	RJ Barrett	SG	7100	39.90
+ROW	Kyshawn George	SF	6300	31.84
+ROW	Yaxel Lendeborg	PF	7500	42.03
+ROW	Charles Bassey	C	4800	30.11
+ROW	Immanuel Quickley	G/F	7400	37.29
+ROW	Gui Santos	F/C	4000	24.95
+ROW	Trae Young	UTIL	6700	34.62
+ROW	Brandin Podziemski	UTIL	6000	34.18
+TOTAL	Total		59800	322.87
+END				
+ENTRY	$150K Tue NBA Shot ($30K to 1st) ($6, 26205/29761 entered, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3790628728
 HEAD	Optimal Lineup - Sims	Pos	Salary	Projection
-WHY	Tournaments pool #1: Sims (support 60%)			
-ROW	Shai Gilgeous-Alexander	PG	10000	
-ROW	Ausar Thompson	SG	7600	
-ROW	RJ Barrett	SF	7100	
-ROW	Yaxel Lendeborg	PF	7500	
-ROW	Daniel Gafford	C	6000	
-ROW	Trae Young	G/F	6700	
-ROW	Charles Bassey	F/C	4800	
-ROW	Brandon Williams	UTIL	4200	
-ROW	Brandin Podziemski	UTIL	6000	
-TOTAL	Total		59900	
+WHY	Tournaments pool #1: Sims (support 58%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	47.94
+ROW	Ausar Thompson	SG	7600	37.43
+ROW	RJ Barrett	SF	7100	39.90
+ROW	Yaxel Lendeborg	PF	7500	42.03
+ROW	Daniel Gafford	C	6000	28.88
+ROW	Trae Young	G/F	6700	34.62
+ROW	Charles Bassey	F/C	4800	30.11
+ROW	Brandon Williams	UTIL	4200	21.88
+ROW	Brandin Podziemski	UTIL	6000	34.18
+TOTAL	Total		59900	316.97
 END				
-ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1351/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628626
-HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
-WHY	Tournaments pool #2: My Projection (support 52%)			
-ROW	Trae Young	PG	6700	
-ROW	RJ Barrett	SG	7100	
-ROW	Cooper Flagg	SF	11500	
-ROW	Yaxel Lendeborg	PF	7500	
-ROW	Charles Bassey	C	4800	
-ROW	Brandin Podziemski	G/F	6000	
-ROW	AJ Dybantsa	F/C	6800	
-ROW	Ja'Kobe Walter	UTIL	5000	
-ROW	Duncan Robinson	UTIL	4600	
-TOTAL	Total		60000	
-END				
-ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1351/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628628
+ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1428/1428 entered - full, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628626
 HEAD	Optimal Lineup - AI: Tournament = AI: League	Pos	Salary	Projection
-WHY	Tournaments pool #3: AI: Tournament = AI: League (support 51%)			
-ROW	Immanuel Quickley	PG	7400	
-ROW	RJ Barrett	SG	7100	
-ROW	Gui Santos	SF	4000	
-ROW	Isaiah Hartenstein	PF	5900	
-ROW	Collin Murray-Boyles	C	5800	
-ROW	Brandin Podziemski	G/F	6000	
-ROW	Yaxel Lendeborg	F/C	7500	
-ROW	Charles Bassey	UTIL	4800	
-ROW	Cooper Flagg	UTIL	11500	
-TOTAL	Total		60000	
+WHY	Tournaments pool #2: AI: Tournament = AI: League (support 55%)			
+ROW	Immanuel Quickley	PG	7400	37.29
+ROW	Brandin Podziemski	SG	6000	34.18
+ROW	RJ Barrett	SF	7100	39.90
+ROW	Collin Murray-Boyles	PF	5800	32.99
+ROW	Isaiah Hartenstein	C	5900	33.45
+ROW	Yaxel Lendeborg	G/F	7500	42.03
+ROW	Charles Bassey	F/C	4800	30.11
+ROW	Gui Santos	UTIL	4000	24.95
+ROW	Cooper Flagg	UTIL	11500	53.93
+TOTAL	Total		60000	328.83
 END				
-ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1351/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628630
-HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
-WHY	Sims p80 (Bro Code lineup) - replaced duplicate Sims, which plays in the fuller $150K Tue NBA Shot ($30K to 1st) (entry 3790628728)			
-ROW	De'Anthony Melton	PG	4900	
-ROW	Ausar Thompson	SG	7600	
-ROW	Jared McCain	SF	4800	
-ROW	Collin Murray-Boyles	PF	5800	
-ROW	Anthony Davis	C	10300	
-ROW	Brandon Williams	G/F	4200	
-ROW	Cooper Flagg	F/C	11500	
-ROW	Charles Bassey	UTIL	4800	
-ROW	Daniel Gafford	UTIL	6000	
-TOTAL	Total		59900	
+ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1428/1428 entered - full, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628628
+HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
+WHY	Tournaments pool #3: My Projection (support 52%)			
+ROW	Trae Young	PG	6700	34.62
+ROW	RJ Barrett	SG	7100	39.90
+ROW	Cooper Flagg	SF	11500	53.93
+ROW	Yaxel Lendeborg	PF	7500	42.03
+ROW	Charles Bassey	C	4800	30.11
+ROW	Brandin Podziemski	G/F	6000	34.18
+ROW	AJ Dybantsa	F/C	6800	33.66
+ROW	Ja'Kobe Walter	UTIL	5000	23.80
+ROW	Duncan Robinson	UTIL	4600	24.49
+TOTAL	Total		60000	316.71
+END				
+ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1428/1428 entered - full, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628630
+HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
+WHY	Sims Optimal (Bro Code lineup) - replaced duplicate Sims, which plays in the fuller $150K Tue NBA Shot ($30K to 1st) (entry 3790628728)			
+ROW	Shai Gilgeous-Alexander	PG	10000	47.94
+ROW	Ausar Thompson	SG	7600	37.43
+ROW	Cooper Flagg	SF	11500	53.93
+ROW	Yaxel Lendeborg	PF	7500	42.03
+ROW	Daniel Gafford	C	6000	28.88
+ROW	Jamal Shead	G/F	4300	24.58
+ROW	Charles Bassey	F/C	4800	30.11
+ROW	Brandon Williams	UTIL	4200	21.88
+ROW	Bennett Stirtz	UTIL	4100	21.18
+TOTAL	Total		60000	307.94
 END				
