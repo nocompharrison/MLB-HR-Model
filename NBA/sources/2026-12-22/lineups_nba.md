@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-22 16:06 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-22 18:05 ET -->
 
 
 ---
@@ -330,29 +330,33 @@ Your command centre for offers
 
 Christmas week begins with a big 10-game slate Monday night, one that features some of the most defensively challenged teams in the league in action.
 
-[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $150** in Bonus Bets 
+4.5/5 Rating
 
-**Get $150** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $10 in Bonus Bets Every Day for 15 days (Up to $150 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Monday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -939,29 +943,33 @@ Your command centre for offers
 
 We have a full day of hardwood action Sunday with 10 games on tap, much more than usual for that day of the week. There are several big men in particularly advantageous spots, which helps inform our selections for today.
 
-[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $150** in Bonus Bets 
+4.5/5 Rating
 
-**Get $150** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $10 in Bonus Bets Every Day for 15 days (Up to $150 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Sunday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -1023,30 +1031,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 35: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[![Image 36: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 #### [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)[NFL Monday Medical Report Recap: Joe Milton Likely Out For Eagles, Amon-Ra St. Brown Injured Sunday Night](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 37: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 38: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)[NBA Player Props Today: Karl-Anthony Towns, Josh Giddey and Wendell Carter Jr. Best Bets](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
-[![Image 38: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 39: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 #### [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)[Patriots-Chiefs Picks, Predictions & Odds: NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[![Image 39: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
-[](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-#### [](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)[Patriots-Chiefs DFS Picks: Best Value Plays, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 About the Author
 
@@ -1069,7 +1077,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 42: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+ Our NBA first basket pick for Grizzlies vs. Pelicans on 12/21 is Zach Edey. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 21, 2026
+
+[![Image 43: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1079,7 +1097,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 21, 2026
 
-[![Image 43: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 44: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1089,7 +1107,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 21, 2026
 
-[![Image 44: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 45: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1099,7 +1117,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 20, 2026
 
-[![Image 45: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
+[![Image 46: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1109,7 +1127,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 20, 2026
 
-[![Image 46: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
+[![Image 47: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1118,16 +1136,6 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Check out the best Patriots vs. Chiefs anytime touchdown picks and predictions for Monday Night Football from Lineups.com. 
 
 [Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)December 20, 2026
-
-[![Image 47: Travis Kelce](https://www.lineups.com/wp-content/uploads/2026/12/Travis-Kelce-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Best NFL Week 15 Player Props](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
- Our best NFL Week 15 player prop picks for Patriots vs. Chiefs on Monday Night Football with plays on DeVito, Kelce and Henry. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 20, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -1548,29 +1556,33 @@ Your command centre for offers
 
 We have a compact four-game slate on tap Saturday, one that sees half the teams in action on the second night of back-to-back sets and that features Magic-Hawks and Lakers-Nuggets showdowns.
 
-[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $150** in Bonus Bets 
+4.5/5 Rating
 
-**Get $150** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $10 in Bonus Bets Every Day for 15 days (Up to $150 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Saturday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -1632,30 +1644,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 35: D'Shawntae Jones](https://www.lineups.com/wp-content/uploads/2026/12/DShawntae-Jones-150x150.jpg)](https://www.lineups.com/articles/delaware-miami-ohio-picks-predictions-odds-college-football-puerto-rico-bowl/)
+
+[](https://www.lineups.com/articles/delaware-miami-ohio-picks-predictions-odds-college-football-puerto-rico-bowl/)
+#### [](https://www.lineups.com/articles/delaware-miami-ohio-picks-predictions-odds-college-football-puerto-rico-bowl/)[Delaware-Miami Ohio Picks, Predictions & Odds: College Football Puerto Rico Bowl](https://www.lineups.com/articles/delaware-miami-ohio-picks-predictions-odds-college-football-puerto-rico-bowl/)
+
+[![Image 36: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[![Image 37: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 #### [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)[NFL Monday Medical Report Recap: Joe Milton Likely Out For Eagles, Amon-Ra St. Brown Injured Sunday Night](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 38: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 39: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)[NBA Player Props Today: Karl-Anthony Towns, Josh Giddey and Wendell Carter Jr. Best Bets](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
-
-[![Image 38: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-#### [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)[Patriots-Chiefs Picks, Predictions & Odds: NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[![Image 39: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
-[](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-#### [](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)[Patriots-Chiefs DFS Picks: Best Value Plays, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 About the Author
 
@@ -1678,7 +1690,27 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 42: D'Shawntae Jones](https://www.lineups.com/wp-content/uploads/2026/12/DShawntae-Jones-390x230.jpg)](https://www.lineups.com/articles/delaware-miami-ohio-picks-predictions-odds-college-football-puerto-rico-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Delaware-Miami Ohio Picks, Predictions & Odds: College Football Puerto Rico Bowl](https://www.lineups.com/articles/delaware-miami-ohio-picks-predictions-odds-college-football-puerto-rico-bowl/)
+
+ Check out the college football Puerto Rico Bowl game preview for Delaware vs. Miami-Ohio with picks and odds from Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 21, 2026
+
+[![Image 43: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+ Our NBA first basket pick for Grizzlies vs. Pelicans on 12/21 is Zach Edey. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 21, 2026
+
+[![Image 44: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1688,7 +1720,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 21, 2026
 
-[![Image 43: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 45: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1698,7 +1730,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 21, 2026
 
-[![Image 44: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 46: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1708,7 +1740,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 20, 2026
 
-[![Image 45: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
+[![Image 47: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1717,26 +1749,6 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Our best DraftKings DFS value plays for Patriots vs. Chiefs on Monday Night Football, built around salary, matchup, and recent form. 
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 20, 2026
-
-[![Image 46: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Touchdown Picks: Rhamondre Stevenson & Cyrus Allen Anytime TD Bets, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
-
- Check out the best Patriots vs. Chiefs anytime touchdown picks and predictions for Monday Night Football from Lineups.com. 
-
-[Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)December 20, 2026
-
-[![Image 47: Travis Kelce](https://www.lineups.com/wp-content/uploads/2026/12/Travis-Kelce-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Best NFL Week 15 Player Props](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
- Our best NFL Week 15 player prop picks for Patriots vs. Chiefs on Monday Night Football with plays on DeVito, Kelce and Henry. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 20, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -2157,29 +2169,33 @@ Your command centre for offers
 
 We’re set for a typically robust Friday night slate, as there are 12 games on tap. There are a couple of marquee matchups among the dozen games, those being Rockets-Grizzlies and Lakers-Timberwolves conference clashes.
 
-[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $150** in Bonus Bets 
+4.5/5 Rating
 
-**Get $150** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $10 in Bonus Bets Every Day for 15 days (Up to $150 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Friday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -2241,30 +2257,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 35: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[![Image 36: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 #### [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)[NFL Monday Medical Report Recap: Joe Milton Likely Out For Eagles, Amon-Ra St. Brown Injured Sunday Night](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 37: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 38: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)[NBA Player Props Today: Karl-Anthony Towns, Josh Giddey and Wendell Carter Jr. Best Bets](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
-[![Image 38: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 39: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 #### [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)[Patriots-Chiefs Picks, Predictions & Odds: NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[![Image 39: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
-[](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-#### [](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)[Patriots-Chiefs DFS Picks: Best Value Plays, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 About the Author
 
@@ -2287,7 +2303,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 42: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+ Our NBA first basket pick for Grizzlies vs. Pelicans on 12/21 is Zach Edey. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 21, 2026
+
+[![Image 43: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2297,7 +2323,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 21, 2026
 
-[![Image 43: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 44: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2307,7 +2333,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 21, 2026
 
-[![Image 44: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 45: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2317,7 +2343,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 20, 2026
 
-[![Image 45: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
+[![Image 46: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2327,7 +2353,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 20, 2026
 
-[![Image 46: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
+[![Image 47: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2336,16 +2362,6 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Check out the best Patriots vs. Chiefs anytime touchdown picks and predictions for Monday Night Football from Lineups.com. 
 
 [Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)December 20, 2026
-
-[![Image 47: Travis Kelce](https://www.lineups.com/wp-content/uploads/2026/12/Travis-Kelce-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Best NFL Week 15 Player Props](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
- Our best NFL Week 15 player prop picks for Patriots vs. Chiefs on Monday Night Football with plays on DeVito, Kelce and Henry. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 20, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -2766,29 +2782,33 @@ Your command centre for offers
 
 The NBA’s rollercoaster week continues with a three-game night Thursday that includes Mavericks-76ers and Hawks-Nuggets clashes.
 
-[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $150** in Bonus Bets 
+4.5/5 Rating
 
-**Get $150** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $10 in Bonus Bets Every Day for 15 days (Up to $150 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Thursday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -2850,30 +2870,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 35: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[![Image 36: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 #### [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)[NFL Monday Medical Report Recap: Joe Milton Likely Out For Eagles, Amon-Ra St. Brown Injured Sunday Night](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 37: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 38: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)[NBA Player Props Today: Karl-Anthony Towns, Josh Giddey and Wendell Carter Jr. Best Bets](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
-[![Image 38: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 39: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 #### [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)[Patriots-Chiefs Picks, Predictions & Odds: NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[![Image 39: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
-[](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-#### [](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)[Patriots-Chiefs DFS Picks: Best Value Plays, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 About the Author
 
@@ -2896,7 +2916,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 42: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+ Our NBA first basket pick for Grizzlies vs. Pelicans on 12/21 is Zach Edey. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 21, 2026
+
+[![Image 43: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2906,7 +2936,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 21, 2026
 
-[![Image 43: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 44: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2916,7 +2946,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 21, 2026
 
-[![Image 44: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 45: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2926,7 +2956,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 20, 2026
 
-[![Image 45: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
+[![Image 46: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2936,7 +2966,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 20, 2026
 
-[![Image 46: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
+[![Image 47: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2945,16 +2975,6 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
  Check out the best Patriots vs. Chiefs anytime touchdown picks and predictions for Monday Night Football from Lineups.com. 
 
 [Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)December 20, 2026
-
-[![Image 47: Travis Kelce](https://www.lineups.com/wp-content/uploads/2026/12/Travis-Kelce-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Best NFL Week 15 Player Props](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
- Our best NFL Week 15 player prop picks for Patriots vs. Chiefs on Monday Night Football with plays on DeVito, Kelce and Henry. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 20, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -3375,29 +3395,33 @@ Your command centre for offers
 
 Following a quiet two-game night Tuesday, the pendulum swings the other way in the form of a 13-game slate Wednesday that’s replete with betting opportunities.
 
-[![Image 34: Fanduel Sportsbook - Horizontal Light Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/fccf4bbd-3b56-41cb-33a0-0c4fa9836900/public)](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=operator-column-logo&aid=fanduel-sportsbook&geo=US-IA)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
-**Get $150** in Bonus Bets 
+4.5/5 Rating
 
-**Get $150** in Bonus Bets 
+**$100** In Predicts Bonus 
 
-[FanDuel Sportsbook Review](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+**$100** In Predicts Bonus 
 
-T&Cs Apply. View Here.
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
 
 - [x] 
 
- 21+ and present in IA. Gambling Problem? Call 1-800-BETS-OFF. 
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
 
  
 
-*   Bet $5 ONCE, Get $10 in Bonus Bets Every Day for 15 days (Up to $150 Total)
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
 
-*   Available on Desktop, Android & iOS
+*   Make Predictions on Real World Events Right in Your Phone
 
-*   Easy Deposits, Fast Withdrawals
+*   Trade on Sports to Culture, Financials, Crypto and More
 
-[Play Now](https://www.lineups.com/claim/fanduel-sportsbook/?cid=fanduel-sportsbook&tag=action-column-link&aid=fanduel-sportsbook&geo=US-IA)
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
 
 Without further ado, let’s dive into a trio of player props for Wednesday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
 
@@ -3459,30 +3483,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 35: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
+
+[![Image 36: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 #### [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)[NFL Monday Medical Report Recap: Joe Milton Likely Out For Eagles, Amon-Ra St. Brown Injured Sunday Night](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 37: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 38: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)[NBA Player Props Today: Karl-Anthony Towns, Josh Giddey and Wendell Carter Jr. Best Bets](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
-[![Image 38: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 39: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 #### [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)[Patriots-Chiefs Picks, Predictions & Odds: NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[![Image 39: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
-[](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-#### [](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)[Patriots-Chiefs DFS Picks: Best Value Plays, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 About the Author
 
@@ -3505,606 +3529,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NFL Monday Medical Report Recap: Joe Milton Likely Out For Eagles, Amon-Ra St. Brown Injured Sunday Night](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
-
- Our NFL Monday medical report recap, covering the Amon-Ra St. Brown injury and others, what it means going forward. 
-
-[Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 21, 2026
-
-[![Image 43: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA Player Props Today: Karl-Anthony Towns, Josh Giddey and Wendell Carter Jr. Best Bets](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
-
- Our best NBA player prop picks for today's action with plays on Karl-Anthony Towns, Josh Giddey and Wendell Carter Jr. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 21, 2026
-
-[![Image 44: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Picks, Predictions & Odds: NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
- Check out the NFL Week 15 game preview for Monday Night Football Patriots vs. Chiefs with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 20, 2026
-
-[![Image 45: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs DFS Picks: Best Value Plays, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
- Our best DraftKings DFS value plays for Patriots vs. Chiefs on Monday Night Football, built around salary, matchup, and recent form. 
-
-[Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 20, 2026
-
-[![Image 46: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Touchdown Picks: Rhamondre Stevenson & Cyrus Allen Anytime TD Bets, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
-
- Check out the best Patriots vs. Chiefs anytime touchdown picks and predictions for Monday Night Football from Lineups.com. 
-
-[Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)December 20, 2026
-
-[![Image 47: Travis Kelce](https://www.lineups.com/wp-content/uploads/2026/12/Travis-Kelce-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Best NFL Week 15 Player Props](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
- Our best NFL Week 15 player prop picks for Patriots vs. Chiefs on Monday Night Football with plays on DeVito, Kelce and Henry. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 20, 2026
-
-lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
-
-For U.S. problem gambling help: call 1-800-GAMBLER or visit ncpgambling.org 21+ only. Please play responsibly.
-
-For Alberta: 18+ only. Only play with operators authorised in your province. Gambling problem? Call the Addiction Helpline at 1-866-332-2322 (24/7). Please gamble responsibly.
-
-For Ontario: 19+ only. Only play with operators authorised in your province. Gambling problem? Call ConnexOntario at 1-866-531-2600 (24/7). Please gamble responsibly.
-
-Affiliate disclosure: Some links may earn us compensation. This doesn’t influence our editorial content. Offers and terms can change—always check the operator’s official terms.
-
-Sports
-
-[NFL](https://www.lineups.com/nfl/)
-
-[NBA](https://www.lineups.com/nba/)
-
-[MLB](https://www.lineups.com/mlb/)
-
-[NHL](https://www.lineups.com/nhl/)
-
-[College Football](https://www.lineups.com/college-football/)
-
-[College Basketball](https://www.lineups.com/college-basketball/)
-
-[WNBA](https://www.lineups.com/wnba/)
-
-[Soccer](https://www.lineups.com/soccer/)
-
-[Golf](https://www.lineups.com/golf/)
-
-[Tennis](https://www.lineups.com/tennis/)
-
-[UFC](https://www.lineups.com/ufc/)
-
-Betting & Predictions
-
-[Sports Betting](https://www.lineups.com/sports-betting/)
-
-[Prediction Markets](https://www.lineups.com/prediction-markets/)
-
-[DFS Sites](https://www.lineups.com/dfs-sites/)
-
-[Fantasy Football](https://www.lineups.com/fantasy-football/)
-
-Casino & Lottery
-
-[Online Casinos](https://www.lineups.com/online-casinos/)
-
-[List of Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/#list)
-
-[Social Casinos](https://www.lineups.com/social-casinos/)
-
-[Online Lottery](https://www.lineups.com/online-lottery/)
-
-Company
-
-[About Us](https://www.lineups.com/about/)
-
-[Contact](https://www.lineups.com/about/contact/)
-
-[Sitemap](https://www.lineups.com/sitemap/)
-
-[Our Experts](https://www.lineups.com/authors/)
-
-Terms
-
-[Terms Of Use](https://www.lineups.com/about/terms/)
-
-[Privacy Policy](https://www.lineups.com/about/privacy-policy/)
-
-[Responsible Gaming](https://www.lineups.com/responsible-gambling/)
-
-[License](https://www.lineups.com/about/license/)
-
-Lineups brings you sports odds, stats, schedules and expert guides to sports betting, online casinos and prediction markets.
-
-[Sports Calendar 2026](https://www.lineups.com/sports-events-calendar/)
-
-Search..
-
-You must be 21+ years old to wager. Bet within your means. If you have a gambling problem, call 1-800-GAMBLER. Copyright © 2026 Catena Operations Ltd. 
-
-[Visit our Facebook](https://www.facebook.com/lineups)
-
-[Visit our X](https://x.com/Lineups_US)
-
-[Visit our YouTube](https://www.youtube.com/@Lineups)
-
-
-
----
-## SOURCE: https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/
-
-Title: NBA First Basket Pick Today (12/21/26): Zach Edey vs. Pelicans
-
-URL Source: https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/
-
-Published Time: 2026-12-21T15:17:15-05:00
-
-Markdown Content:
-[Skip to content](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/#main-site-content)
-
-[To Top](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/#top)
-
-- [x] 
-
-[![Image 1: Lineups Logo](https://www.lineups.com/wp-content/uploads/2026/09/Logo.svg)Lineups](https://www.lineups.com/) Toggle Menu  
-
-*   [NFL Week 15](https://www.lineups.com/nfl/)Submenu opener 
-
-        *   [NFL Schedule TODAY](https://www.lineups.com/nfl/schedule/)
-    *   [NFL Betting Sites TOP](https://www.lineups.com/sports-betting/nfl/)Submenu opener 
-
-                *   [NFL Betting Promos](https://www.lineups.com/sports-betting/nfl/promos/)
-        *   [NFL Betting Trends](https://www.lineups.com/nfl/odds/betting-trends/)
-
-    *   [NFL Articles](https://www.lineups.com/nfl-articles/)
-
-        *   [NFL Betting Odds](https://www.lineups.com/nfl/odds/)Submenu opener 
-
-                *   [Sunday Night Football Odds](https://www.lineups.com/nfl/odds/snf/)
-        *   [Monday Night Football Odds](https://www.lineups.com/nfl/odds/mnf/)
-        *   [Thursday Night Football Odds](https://www.lineups.com/nfl/odds/tnf/)
-        *   [NFL Player Props Odds](https://www.lineups.com/nfl/odds/player-props/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NFL Depth Charts](https://www.lineups.com/nfl/depth-charts/)
-        *   [NFL Teams](https://www.lineups.com/nfl/teams/)
-        *   [NFL Rosters](https://www.lineups.com/nfl/roster/)
-        *   [NFL Players](https://www.lineups.com/nfl/players/)
-        *   [NFL Standings](https://www.lineups.com/nfl/standings/)
-        *   [NFL Injuries](https://www.lineups.com/nfl/player-injuries/)
-        *   [NFL Matchups](https://www.lineups.com/nfl/matchups/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [NFL Team Stats](https://www.lineups.com/nfl/team-stats/)
-        *   [NFL Redzone Stats](https://www.lineups.com/nfl/redzone/)
-        *   [NFL Snap Counts](https://www.lineups.com/nfl/snap-counts/)
-        *   [NFL Time of Possession](https://www.lineups.com/nfl/time-of-possession/)
-        *   [NFL Team Rankings](https://www.lineups.com/nfl/team-rankings/)
-        *   [NFL Projections](https://www.lineups.com/nfl/dfs-projections/)
-
-*   [NBA](https://www.lineups.com/nba/)Submenu opener 
-
-        *   [NBA Schedule TODAY](https://www.lineups.com/nba/schedule/)
-    *   BETTING & ODDS GET READY Submenu opener 
-
-                *   [NBA Betting Sites](https://www.lineups.com/sports-betting/nba/)
-        *   [NBA Odds](https://www.lineups.com/nba/odds/)
-        *   [NBA Betting Trends](https://www.lineups.com/nba/odds/betting-trends/)
-
-    *   [NBA Articles](https://www.lineups.com/nba-articles/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NBA Starting Lineups](https://www.lineups.com/nba/lineups/)
-        *   [NBA Rosters](https://www.lineups.com/nba/roster/)
-        *   [NBA Teams](https://www.lineups.com/nba/teams/)
-        *   [NBA Players](https://www.lineups.com/nba/players/)
-        *   [NBA Matchups](https://www.lineups.com/nba/matchups/)
-        *   [NBA Depth Charts](https://www.lineups.com/nba/depth-charts/)
-        *   [NBA Injuries](https://www.lineups.com/nba/player-injuries/)
-        *   [NBA Standings](https://www.lineups.com/nba/standings/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [NBA Team Stats](https://www.lineups.com/nba/team-stats/)
-        *   [NBA Team Rankings](https://www.lineups.com/nba/team-rankings/)
-        *   [NBA Projected Minutes](https://www.lineups.com/nba/nba-player-minutes-per-game/)
-        *   [NBA Fantasy Projections](https://www.lineups.com/nba/nba-fantasy-basketball-projections/)
-
-*   [MLB](https://www.lineups.com/mlb/)Submenu opener 
-
-        *   [MLB Schedule TODAY](https://www.lineups.com/mlb/schedule/)
-    *   BETTING & ODDS GET READY Submenu opener 
-
-                *   [Best MLB Betting Sites](https://www.lineups.com/sports-betting/mlb/)
-        *   [MLB Odds](https://www.lineups.com/mlb/odds/)
-        *   [MLB Betting Trends](https://www.lineups.com/mlb/odds/betting-trends/)
-
-    *   [MLB Articles](https://www.lineups.com/mlb-articles/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [MLB Starting Lineups](https://www.lineups.com/mlb/lineups/)
-        *   [MLB Probable Pitchers](https://www.lineups.com/mlb/probable-pitchers/)
-        *   [MLB Rosters](https://www.lineups.com/mlb/roster/)
-        *   [MLB Teams](https://www.lineups.com/mlb/teams/)
-        *   [MLB Players](https://www.lineups.com/mlb/players/)
-        *   [MLB Matchups](https://www.lineups.com/mlb/matchups/)
-        *   [MLB Depth Charts](https://www.lineups.com/mlb/depth-charts/)
-        *   [MLB Injuries](https://www.lineups.com/mlb/player-injuries/)
-        *   [MLB Standings](https://www.lineups.com/mlb/standings/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [MLB Team Stats](https://www.lineups.com/mlb/team-stats/)
-        *   [MLB Team Rankings](https://www.lineups.com/mlb/team-rankings/)
-        *   [MLB Fantasy Projections](https://www.lineups.com/mlb/fantasy-baseball-dfs-projections/)
-
-*   [NHL](https://www.lineups.com/nhl/)Submenu opener 
-
-        *   [NHL Schedule TODAY](https://www.lineups.com/nhl/schedule/)
-    *   [NHL Betting Sites](https://www.lineups.com/sports-betting/nhl/)Submenu opener 
-
-                *   [NHL Betting Trends](https://www.lineups.com/nhl/odds/betting-trends/)
-
-    *   [NHL Articles](https://www.lineups.com/nhl-articles/)
-
-        *   [NHL Betting Lines](https://www.lineups.com/nhl/odds/)Submenu opener 
-
-                *   [NHL Stanley Cup](https://www.lineups.com/nhl/odds/stanley-cup/)
-        *   [NHL Norris Trophy Odds](https://www.lineups.com/nhl/odds/norris/)
-        *   [NHL Calder Trophy Odds](https://www.lineups.com/nhl/odds/calder/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NHL Line Combinations](https://www.lineups.com/nhl/line-combinations/)
-        *   [NHL Starting Goalies](https://www.lineups.com/nhl/starting-goalies/)
-        *   [NHL Standings](https://www.lineups.com/nhl/standings/)
-
-    *   STATS & ANALYSIS Submenu opener 
-
-                *   [NHL Team Rankings](https://www.lineups.com/nhl/team-rankings/)
-        *   [NHL Fantasy Projections](https://www.lineups.com/nhl/dfs-projections/)
-
-*   [Sports Betting](https://www.lineups.com/sports-betting/)Submenu opener 
-
-        *   [Sportsbook Promos HOT](https://www.lineups.com/sports-betting/promos/)Submenu opener 
-
-                *   [bet365 Bonus Code](https://www.lineups.com/sports-betting/bet365-bonus-code/)Submenu opener 
-        *   [BetRivers Bonus Code](https://www.lineups.com/sports-betting/betrivers-bonus-code/)
-        *   [BetMGM Bonus Code](https://www.lineups.com/sports-betting/betmgm-promo-code/)
-        *   [DraftKings Promo Code](https://www.lineups.com/sports-betting/draftkings-promo-code/)
-        *   [FanDuel Promo Code](https://www.lineups.com/sports-betting/fanduel-promo-code/)
-        *   [Fanatics Sportsbook Promo](https://www.lineups.com/sports-betting/fanatics-sportsbook-promo/)
-        *   [Hard Rock Bet Promo Code](https://www.lineups.com/sports-betting/hard-rock-bet-promo/)
-
-        *   [Best Sportsbooks & Sports Betting Sites](https://www.lineups.com/sports-betting/)
-    *   [Where is Sports Betting Legal in the US?](https://www.lineups.com/sports-betting/states/)
-    *   [Top Sports Betting Apps](https://www.lineups.com/sports-betting/)
-    *   [New Betting Sites](https://www.lineups.com/sports-betting/)
-    *   [Fastest Payout Betting Sites](https://www.lineups.com/sports-betting/fast-withdrawal/)Submenu opener 
-
-                *   [![Image 2: Venmo Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/venmo-logo-40x40-1.webp)Venmo Betting Sites](https://www.lineups.com/sports-betting/venmo/)
-        *   [![Image 3: PayPal Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/paypal-logo-40x40-1.webp)PayPal Betting Sites](https://www.lineups.com/sports-betting/paypal/)
-
-    *   [List of Online Sportsbooks](https://www.lineups.com/sports-betting/)
-    *   [Live Betting Sites](https://www.lineups.com/sports-betting/)
-
-        *   🍁 CANADA 🍁
-    *   [Canada Sports Betting](https://www.lineups.com/sports-betting/canada/)Submenu opener 
-
-                *   [Alberta Sports Betting NEW](https://www.lineups.com/sports-betting/canada/alberta/)
-        *   [Ontario Sports Betting](https://www.lineups.com/sports-betting/canada/ontario/)
-
-*   [Prediction Markets](https://www.lineups.com/prediction-markets/)Submenu opener 
-
-        *   TOP PREDICTION MARKETS
-    *   [![Image 4: Fanduel Predicts](https://www.lineups.com/wp-content/uploads/2026/08/fanduel-logo-40x40-2.webp)Fanduel Predicts TOP CHOICE](https://www.lineups.com/prediction-markets/fanduel-predicts-promo-code/)
-    *   [![Image 5: OG.com](https://www.lineups.com/wp-content/uploads/2026/08/og-com-logo-40x40-1.webp)OG.com](https://www.lineups.com/prediction-markets/og-com-promo-code/)
-    *   [![Image 6: Polymarket](https://www.lineups.com/wp-content/uploads/2026/08/polymarket-logo-40x40-1.webp)Polymarket](https://www.lineups.com/prediction-markets/polymarket-promo-code/)
-    *   [![Image 7: ProphetX](https://www.lineups.com/wp-content/uploads/2026/08/prophetx-logo-40x40-1.webp)ProphetX](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
-    *   [![Image 8: DraftKings Predictions](https://www.lineups.com/wp-content/uploads/2026/08/draftkings-logo-40x40-1.webp)DraftKings Predictions](https://www.lineups.com/prediction-markets/draftkings-predictions-promo-code/)
-    *   [![Image 9: Crypto.com](https://www.lineups.com/wp-content/uploads/2026/08/crypto-com-logo-40x40-1.webp)Crypto.com](https://www.lineups.com/prediction-markets/crypto-com-promo-code/)
-    *   [![Image 10: MooMoo](https://www.lineups.com/wp-content/uploads/2026/08/moomoo-5-1-110x110.png)MooMoo](https://www.lineups.com/prediction-markets/moomoo/)
-    *   [![Image 11: Gemini](https://www.lineups.com/wp-content/uploads/2026/10/gemini.svg)Gemini](https://www.lineups.com/prediction-markets/gemini-promo-code/)
-
-        *   Other Prediction Markets Platforms Submenu opener 
-
-                *   [Fanatics Market](https://www.lineups.com/prediction-markets/fanatics-markets-promo-code/)
-        *   [Forecastex](https://www.lineups.com/prediction-markets/forecastex-promo-code/)
-        *   [Kalshi](https://www.lineups.com/prediction-markets/kalshi-promo-code/)
-
-                *   [Novig](https://www.lineups.com/prediction-markets/novig-promo-code/)
-        *   [PredictIt](https://www.lineups.com/prediction-markets/predictit-promo-code/)
-        *   [Underdog Prediction](https://www.lineups.com/prediction-markets/underdog-prediction-market-promo-code/)
-
-    *   [Prediction Markets Tools](https://www.lineups.com/prediction-markets/tools/)Submenu opener 
-
-                *   [ArbBets Explained](https://www.lineups.com/prediction-markets/tools/arbbets/)
-        *   [Stand.trade Review](https://www.lineups.com/prediction-markets/tools/stand-trade/)
-        *   [Mention Metrix Review](https://www.lineups.com/prediction-markets/tools/mention-metrix/)
-
-                *   [Rainmaker AI Guide](https://www.lineups.com/prediction-markets/tools/rainmaker-ai/)
-        *   [Hashdive Review](https://www.lineups.com/prediction-markets/tools/hashdive/)
-
-*   [Online Casinos](https://www.lineups.com/online-casinos/)Submenu opener 
-
-        *   [Online Casino Bonuses](https://www.lineups.com/online-casinos/bonus/)
-    *   [Online Casino No Deposit Bonuses](https://www.lineups.com/online-casinos/no-deposit-bonus/)
-    *   [Casino Apps](https://www.lineups.com/online-casinos/apps/)
-    *   [Online Casino Games](https://www.lineups.com/online-casinos/games/)
-    *   [Online Poker Sites](https://www.lineups.com/online-poker/)
-
-        *   Online Casino Reviews & Promo Codes Submenu opener 
-
-                *   [bet365 Casino](https://www.lineups.com/online-casinos/bet365-casino-bonus/)
-        *   [Bally Casino](https://www.lineups.com/online-casinos/bally-casino-promo-code/)
-        *   [BetMGM Casino](https://www.lineups.com/online-casinos/betmgm-casino-bonus-code/)
-        *   [BetRivers Casino](https://www.lineups.com/online-casinos/betrivers-casino-bonus-code/)
-        *   [Caesars Casino](https://www.lineups.com/online-casinos/caesars-casino-promo-code/)
-        *   [DraftKings Casino](https://www.lineups.com/online-casinos/draftkings-casino-promo-code/)
-        *   [Fanatics Casino](https://www.lineups.com/online-casinos/fanatics-casino-promo-code/)
-        *   [FanDuel Casino](https://www.lineups.com/online-casinos/fanduel-casino-promo-code/)
-        *   [Golden Nugget Casino](https://www.lineups.com/online-casinos/golden-nugget-casino-bonus-code/)
-        *   [Monopoly Casino](https://www.lineups.com/online-casinos/monopoly-casino-promo-code/)
-
-        *   WHERE TO PLAY ONLINE CASINO Submenu opener 
-
-                *   [Connecticut Online Casinos](https://www.lineups.com/online-casinos/connecticut/)
-        *   [Michigan Online Casinos](https://www.lineups.com/online-casinos/michigan/)
-        *   [New Jersey Online Casinos](https://www.lineups.com/online-casinos/new-jersey/)
-        *   [Pennsylvania Online Casinos](https://www.lineups.com/online-casinos/pennsylvania/)
-        *   [West Virginia Online Casinos](https://www.lineups.com/online-casinos/west-virginia/)
-
-    *   🍁 CANADA 🍁
-    *   [Canada Online Casinos](https://www.lineups.com/online-casinos/canada/)Submenu opener 
-
-                *   [Alberta Online Casinos NEW](https://www.lineups.com/online-casinos/canada/alberta/)
-        *   [Ontario Online Casinos](https://www.lineups.com/online-casinos/canada/ontario/)
-
-*   [Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/)Submenu opener 
-
-        *   [New Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/new/)
-    *   [Top Sweepstakes Casino Apps](https://www.lineups.com/sweepstakes-casinos/apps/)
-    *   [Fast Payout Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/fastest-payout/)
-    *   [Sweepstakes Casino No Deposit Bonuses](https://www.lineups.com/sweepstakes-casinos/no-deposit-bonus/)
-    *   [Sweepstakes Casino Daily Bonus](https://www.lineups.com/sweepstakes-casinos/daily-bonus/)
-
-        *   BEST BONUSES FOR YOU HOT Submenu opener 
-
-                *   [Crown Coins Promo Code](https://www.lineups.com/sweepstakes-casinos/crown-coins-casino/promo-code/)
-        *   [LoneStar Promo Code](https://www.lineups.com/sweepstakes-casinos/lonestar/promo-code/)
-        *   [Megabonanza Casino Promo Code](https://www.lineups.com/sweepstakes-casinos/megabonanza/promo-code/)
-        *   [Pulsz Promo Code](https://www.lineups.com/sweepstakes-casinos/pulsz/promo-code/)
-        *   [WOW Vegas Promo Codes](https://www.lineups.com/sweepstakes-casinos/wow-vegas/promo-code/)
-
-        *   [Sweepstakes Casino Games](https://www.lineups.com/sweepstakes-casinos/games/)Submenu opener 
-
-                *   [Top 10 Chumba Slots](https://www.lineups.com/sweepstakes-casinos/chumba-casino/slots/)
-        *   [Best Slots on MegaBonanza](https://www.lineups.com/sweepstakes-casinos/megabonanza/slots/)
-        *   [Highest RTP Slots at Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/games/slots/rtp/)
-
-    *   [Social Casinos PLAY FREE](https://www.lineups.com/social-casinos/)
-
-*   [Articles](https://www.lineups.com/articles/)
-
-![Image 12: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
-
-![Image 13: Coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000![Image 14: dropdown toggle](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/arrow-next.svg)Toggle gamification menu
-
-![Image 15: Reward coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)
-
-+0 coins
-
-![Image 16: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
-
-[--](https://www.lineups.com/profile/)[![Image 17](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)--](https://www.lineups.com/profile/?section=tab-history)
-
-![Image 18](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000 coins[Go to Rewards](https://www.lineups.com/profile/?section=tab-shop)
-
-[Don't break the chain. Log in tomorrow for more coins. You have completed your 7 day streak! 00 HRS 00 MIN 00 SEC](https://www.lineups.com/profile/?section=tab-earn)
-
-🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
-
-🎉 Check out the Bonus+ Shop to see what your Coins can get you.
-
-[Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/#refer)
-
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=f4f3aacf42)[Go to profile](https://www.lineups.com/profile/)
-
-Your free Bonus+ account
-
-🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
-
-[Sign up with email +500 ![Image 19](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/#register)
-
-Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are, how to earn them, and what you can redeem them for.
-
-[Earn Coins Guidelines](https://www.lineups.com/bonus-plus/earning-coins/)
-
-Already a member?[Login](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/#login)
-
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
-
-Notifications Your inbox All Notifications
-
-![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
-Your command centre for offers
-
- Loading notifications... 
-
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+[![Image 42: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-# NBA First Basket Picks Today (12/21/26): Zach Edey +600
+[NBA First Basket Picks Today (12/21/26): Zach Edey +600](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
 
  Our NBA first basket pick for Grizzlies vs. Pelicans on 12/21 is Zach Edey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-![Image 24: Edey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-20T212453Z_1021194143_MT1USATODAY30637597_RTRMADP_3_NBA-PHOENIX-SUNS-AT-MEMPHIS-GRIZZLIES-1-760x400.jpg)
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 21, 2026
 
-![Image 25: Patrick Monnin Avatar](https://www.lineups.com/wp-content/uploads/2026/10/Patrick-Monnin-Lineups-Author-500x500-1-120x120.webp)
-
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)
-
-2 mins read Published: Dec. 21, 2026 Updated: Dec. 21, 2026
-
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
-
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/&title=NBA%20First%20Basket%20Picks%20Today%20(12/21/26):%20Zach%20Edey%20+600)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20First%20Basket%20Picks%20Today%20(12/21/26):%20Zach%20Edey%20+600&body=https://www.lineups.com/articles/nba-first-basket-picks-today-12-21-26-zach-edey-600/)
-
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/pmonnin21)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:patrick.monnin@catenamedia.com)
-
-Never has a Monday felt more like a Friday than this one. With the NBA’s biggest regular season showcase awaiting us on Friday, we’re hooking you up with a first basket pick to get this holiday week started.
-
-That’s right. We’re rolling with Zach Edey at +600 odds against the Pelicans. Merry Christmas eve eve eve eve!
-
-## Why Zach Edey for NBA First Basket vs. the Pelicans
-
-Zach Edey will take the opening tip for Memphis tonight, and he has been the Grizzlies’ jumper all season. The tip hasn’t been a strength: Edey has won 9 of 24 jumps, and Memphis wins the opening tip only 30% of the time. Tonight he likely jumps against Yves Missi, who has won just 5 of his 18 tips for New Orleans. That makes this one of Edey’s better chances to win it. When he does score first, it’s from right at the rim. He has 6 first baskets in 24 starts (25%), tied for the team lead, including a dunk at Detroit on Dec. 2.
-
-His role grows tonight. Cameron Boozer is out or questionable with an ankle sprain, and Ty Jerome is still out with a hamstring injury. That leaves Edey as the biggest body in a short-handed Memphis lineup. He’s shooting 58.8% from the field and averaging 8.8 points and 7.0 rebounds in 20.7 minutes. He has shown more is there, too: earlier this month he scored 19 points on 7-of-8 shooting against Milwaukee.
-
-The matchup sets up well. New Orleans (8-22) allows 119.5 points per game, 29th in the NBA, and Hoops Nightly ranks the Pelicans as the softest defense in the league against centers. Memphis is a 4.5-point road favorite with a total of 226.5, and both teams are on the second night of a back-to-back. Edey’s +600 odds imply about a 14.3% chance, but he has scored first in 25% of his starts. Against a weak tip team and a soft interior, that gap makes him our first basket pick.
-
-## NBA First Basket Tracker 2026-27 Season
-
-| Date | Pick | Odds | Units Wagered | Overall Record | Units +/- |
-| --- | --- | --- | --- | --- | --- |
-| 12/21/2026 | Zach Edey | +600 | 1.00 | ?? | ?? |
-| 12/18/2026 | Bam Adebayo | +550 | 1.00 | 6.5-26 | ▲13.75 |
-| 12/16/2026 | Paul George | +550 | 1.00 | 6.5-25 | ▲14.75 |
-| 12/14/2026 | Scottie Barnes | +500 | 1.00 | 6.5-24 | ▲15.75 |
-| 12/11/2026 | De'Aaron Fox | +650 | 1.00 | 5.5-24 | ▲10.75 |
-| 12/4/2026 | VJ Edgecombe | +800 | 1.00 | 5.5-23 | ▲11.75 |
-| 12/3/2026 | Donovan Clingan | +850 | 1.00 | 4.5-23 | ▲3.75 |
-| 12/2/2026 | Cooper Flagg | +600 | 1.00 | 4.5-22 | ▲4.75 |
-| 12/1/2026 | Jarrett Allen | +550 | 1.00 | 4.5-21 | ▲5.75 |
-| 11/30/2026 | Kyshawn George | +750 | 1.00 | 3.5-21 | ▲0.25 |
-| 11/24/2026 | Nikola Jokic | +500 | 1.00 | 3.5-20 | ▲1.25 |
-| 11/20/2026 | Brandon Miller | +600 | 1.00 | 3.5-19 | ▲2.25 |
-| 11/19/2026 | Victor Wembanyama | +310 | 1.00 | 3.5-18 | ▲3.25 |
-| 11/18/2026 | Michael Porter Jr. | +500 | 1.00 | 3.5-17 | ▲4.25 |
-| 11/17/2026 | Cade Cunningham | +900 | 1.00 | 3.5-16 | ▲5.25 |
-| 11/16/2026 | Yaxel Lendeborg | +600 | 1.00 | 3.5-15 | ▲6.25 |
-| 11/13/2026 | Jarrett Allen | +625 | 1.00 | 3.5-14 | ▲7.25 |
-| 11/12/2026 | Alex Sarr | +700 | 1.00 | 3.5-13 | ▲8.25 |
-| 11/11/2026 | Luka Doncic | +475 | 1.00 | 3.5-12 | ▲9.25 |
-| 11/10/2026 | Darius Garland | +575 | 1.00 | 3.5-11 | ▲10.25 |
-| 11/07/2026 | Ivica Zubac | +550 | 1.00 | 3.5-10 (free throws) | ▲11.25 |
-| 11/06/2026 | Walker Kessler | +575 | 1.00 | 3-10 | ▲8.50 |
-| 11/05/2026 | Pelle Larsson | +600 | 1.00 | 3-9 | ▲9.50 |
-| 11/04/2026 | De'Aaron Fox | +600 | 1.00 | 3-8 | ▲10.50 |
-| 11/02/2026 | Zach Edey | +470 | 1.00 | 3-7 | ▲11.50 |
-| 10/30/2026 | Bam Adebayo | +600 | 1.00 | 3-6 | ▲ 12.50 |
-| 10/29/2026 | Deni Avdija | +750 | 1.00 | 2-6 | ▲ 6.50 |
-| 10/28/2026 | Tyler Herro | +650 | 1.00 | 2-5 | ▲ 7.50 |
-| 10/27/2026 | Cade Cunningham | +500 | 1.00 | 1-5 | ▲ 1.00 |
-| 10/26/2026 | Josh Giddey | +1400 | 1.00 | 1-4 | ▲ 2.00 |
-| 10/23/2026 | Brandon Miller | +600 | 1.00 | 1-3 | ▲ 3.00 |
-| 10/22/2026 | Jarrett Allen | +600 | 1.00 | 1-2 | ▲ 4.00 |
-| 10/21/2026 | Anthony Edwards | +600 | 1.00 | 0-2 | ▼ 2.00 |
-| 10/20/2026 | Jaylen Brown | +700 | 1.00 | 0-1 | ▼ 1.00 |
-
-For more on how the market works, plus jump ball and opening-play strategy, see our [NBA first basket guide](https://www.lineups.com/nba/first-basket/).
-
- 🔥 Get $4,000+ in Bonuses 
-
- Our top sportsbook offers right now 
-
- BetMGM 
-
- Up to $1,500 in Bonus Bets if First Wager Loses 
-
-[Claim Now](https://www.lineups.com/claim/betmgm-sportsbook/)
-
- Fanatics 
-
- Up to $1,000 In FanCash Matched Bets 
-
-[Claim Now](https://www.lineups.com/claim/fanatics-sportsbook/)
-
- bet365 
-
- Bet $10, Get $200 In Bonus Bets Win or Lose 
-
-[Claim Now](https://www.lineups.com/claim/bet365-sportsbook/)
-
-[See All Sportsbook Promos →](https://www.lineups.com/sports-betting/promos/)
-
-## Latest Betting News
-
-[![Image 34: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-150x150.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
-
-[](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
-#### [](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)[NFL Monday Medical Report Recap: Joe Milton Likely Out For Eagles, Amon-Ra St. Brown Injured Sunday Night](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
-
-[![Image 35: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
-
-[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
-#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
-
-[![Image 36: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
-
-[](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)[NBA Player Props Today: Karl-Anthony Towns, Josh Giddey and Wendell Carter Jr. Best Bets](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
-
-[![Image 37: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-#### [](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)[Patriots-Chiefs Picks, Predictions & Odds: NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
-
-[![Image 38: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-150x150.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
-[](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-#### [](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)[Patriots-Chiefs DFS Picks: Best Value Plays, NFL Week 15](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
-
-About the Author
-
-[VIEW ALL POSTS](https://www.lineups.com/author/patrickmonnin/)
-
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)
-
-[![Image 39: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/pmonnin21)[![Image 40: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:patrick.monnin@catenamedia.com)
-
-With over a half-decade of editorial experience, Patrick has built his career covering the online gambling industry. From sports betting and iGaming to the rise of sweepstakes casinos and prediction markets, his industry analysis has been featured on outlets such as Legal Sports Report, Bonus.com, Gaming Today, Lineups, and more. He currently serves as an editor at Lineups, where he focuses on tracking the industry's continued expansion into new markets and emerging verticals.
-
-*   Expert on:
-*   [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-*   [Sports Betting Industry News](https://www.lineups.com/sports-betting-industry-news/)
-
-[VIEW ALL POSTS](https://www.lineups.com/author/patrickmonnin/)
-
- Related Stories 
-
-[![Image 41: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
+[![Image 43: Amon-Ra St. Brown](https://www.lineups.com/wp-content/uploads/2026/12/Amon-Ra-St.-Brown-390x230.jpg)](https://www.lineups.com/articles/nfl-monday-medical-report-recap-joe-milton-likely-out-for-eagles-amon-ra-st-brown-injured-sunday-night/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4114,7 +3549,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 21, 2026
 
-[![Image 42: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
+[![Image 44: KAT, NYK](https://www.lineups.com/wp-content/uploads/2026/12/KAT-NYK-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4124,7 +3559,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 21, 2026
 
-[![Image 43: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
+[![Image 45: Tommy DeVito](https://www.lineups.com/wp-content/uploads/2026/12/Devito-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-picks-predictions-odds-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4134,7 +3569,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 20, 2026
 
-[![Image 44: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
+[![Image 46: Mahomes](https://www.lineups.com/wp-content/uploads/2026/12/Mahomes-2-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-dfs-picks-best-value-plays-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4144,7 +3579,7 @@ With over a half-decade of editorial experience, Patrick has built his career co
 
 [Anthony Blanco](https://www.lineups.com/author/anthony-blanco/)December 20, 2026
 
-[![Image 45: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
+[![Image 47: Rhamondre Stevenson](https://www.lineups.com/wp-content/uploads/2026/12/Rhamondre-Stevenson-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-touchdown-picks-rhamondre-stevenson-cyrus-allen-anytime-td-bets-nfl-week-15/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4153,16 +3588,6 @@ With over a half-decade of editorial experience, Patrick has built his career co
  Check out the best Patriots vs. Chiefs anytime touchdown picks and predictions for Monday Night Football from Lineups.com. 
 
 [Frank Ammirante](https://www.lineups.com/author/frank-ammirante/)December 20, 2026
-
-[![Image 46: Travis Kelce](https://www.lineups.com/wp-content/uploads/2026/12/Travis-Kelce-390x230.jpg)](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
-[NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Patriots-Chiefs Best NFL Week 15 Player Props](https://www.lineups.com/articles/patriots-chiefs-best-nfl-week-15-player-props/)
-
- Our best NFL Week 15 player prop picks for Patriots vs. Chiefs on Monday Night Football with plays on DeVito, Kelce and Henry. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 20, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
