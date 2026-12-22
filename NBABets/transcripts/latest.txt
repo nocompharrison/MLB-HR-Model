@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-22 | updated 2026-12-22 16:13 ET
+# NBABets transcripts | 2026-12-22 | updated 2026-12-22 18:09 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2026-12-22:
 NBABets/transcripts/2026-12-22/GXeA_czIi10_ChrisBets_Dec_22nd_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
@@ -16,5 +16,5 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 UPCOMING ActionNetwork CHT_kWrY5Nw Top NBA Picks, Player Props & Best Bets for Wednesday 12/23!  (not aired yet - scheduled for 12/22/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+UPCOMING SportsLine 7G-OY-jBX1E NBA Picks + College Football Bowl Bets | Early Edge  (not aired yet - scheduled for 12/23/26 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
