@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/top-picks-dec-22-2026 | fetched: 2026-12-22 16:12 ET -->
+<!-- source: https://www.covers.com/nba/top-picks-dec-22-2026 | fetched: 2026-12-22 18:08 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -9,14 +9,14 @@ CODE:  COVERS
 # NBA Best Bets Today: Top Picks From Every Game Preview
 ![](https://img.covers.com/covers/icons/global-icons/covers-c-new.svg)
 [Chris Gregory](https://www.covers.com/writers/chris-gregory) • Betting Analyst 5+ years betting experience
-Updated: Dec 22, 2026 , 03:16 PM ET • 4 min read
+Updated: Dec 22, 2026 , 05:13 PM ET • 4 min read
 Chris Walder backs the Raptors to cover in Washington, while Quinn Allen likes the Thunder against a shorthanded Pistons team on Tuesday.
 Jump to section:
-[TOR/WAS](https://www.covers.com/nba/top-picks-dec-22-2026#TOR/WAS) [DET/OKC](https://www.covers.com/nba/top-picks-dec-22-2026#DET/OKC)
+[TOR/WAS](https://www.covers.com/nba/top-picks-dec-22-2026#TOR/WAS) [DET/OKC](https://www.covers.com/nba/top-picks-dec-22-2026#DET/OKC) [DAL/GS](https://www.covers.com/nba/top-picks-dec-22-2026#DAL/GS)
 ![NBA best bets today. Custom image of Ja'Kobe Walter and Jared McCain.](https://img.covers.com/cms/covers/31ddbcb5-c295-4021-9e1e-ebb83f2187ff.webp?w=64&h=64&ar=1:1&fit=crop)
 Photo By - Reuters Connect. 
 It's a small slate in the NBA on Tuesday, but our analysts still found plenty to like.
-Today’s **NBA predictions** bring top picks from our analysts — including the Raptors +1.5 against the Wizards and the Thunder -2.5 against the Pistons.
+Today’s **NBA predictions** bring top picks from our analysts — including the Raptors +1.5 against the Wizards, the Thunder -2.5 against the Pistons, and the Mavericks moneyline against the Warriors.
 ## NBA top picks at a glance (Tuesday, Dec. 22)  
 | Matchup  | Top pick  |  
 | --- | --- |  
@@ -29,6 +29,11 @@ Today’s **NBA predictions** bring top picks from our analysts — including th
 ![Thunder](https://img.covers.com/covers/data/svg_logos/nba/okc.svg?width=25&height=25) Thunder  
 8:00 p.m. ET  
 [Pistons vs. Thunder predictions](https://www.covers.com/nba/pistons-vs-thunder-prediction-picks-dec-22-2026)  |  [**Thunder -2.5**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
+![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
+|  ![Mavericks](https://img.covers.com/covers/data/svg_logos/nba/dal.svg?width=25&height=25) Mavericks  
+![Warriors](https://img.covers.com/covers/data/svg_logos/nba/gs.svg?width=25&height=25) Warriors  
+10:30 p.m. ET  
+[Mavericks vs. Warriors predictions](https://www.covers.com/nba/mavericks-vs-warriors-prediction-picks-dec-22-2026)  |  [**Mavericks moneyline (57%)**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
 ![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
 _Picks courtesy of[Polymarket](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial), one of our [best prediction market apps](https://www.covers.com/betting/prediction-sites)._
 ### Trade at Polymarket!
@@ -54,6 +59,15 @@ Washington owns the fourth-worst home net rating at -5.5 and scores just 109.9 p
 🎯 **Top pick:[Thunder -2.5](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to -5.5)
 Quinn Allen likes the Thunder at -2.5 and says to play it up to -5.5, with Detroit missing two of its most important players in Cade Cunningham and Jalen Duren. That leaves the Pistons' rotation thin and creates a potential mismatch on the glass, and Detroit was outrebounded 52-37 against Boston on Sunday without Duren.
 OKC is dealing with plenty of injuries of its own but has won three of its last four games and covered the spread in each victory. Shai Gilgeous-Alexander is coming off a 34-point performance against Atlanta and gives the Thunder a significant offensive advantage with Cunningham sidelined, so Allen is backing OKC at home in his [Pistons vs. Thunder predictions](https://www.covers.com/nba/pistons-vs-thunder-prediction-picks-dec-22-2026).
+## Mavericks vs Warriors pick: Mavericks moneyline
+  * 🕒 Time: 10:30 p.m. ET
+  * 📺 TV: NBC, Peacock
+  * ✍️ Analyst: [Geoff Clark](https://www.covers.com/writers/geoff-clark) (25-24, -0.64 units)
+
+
+🎯 **Top pick:[Mavericks moneyline (57%)](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to 60%)
+Geoff Clark likes the Mavericks on the moneyline at 57% and would play it up to 60%. Dallas leads the NBA in net rating (+15.2) and spread differential (+12.3) over the past two weeks, while the Warriors are dealing with several injuries, including Steph Curry's elbow injury.
+The Mavericks beat Golden State 116-94 at home last month in a game Curry missed, with Cooper Flagg recording game highs of 33 points, nine assists, and five steals. Kyrie Irving and P.J. Washington played that night but are sidelined for the rematch. Dallas also ranks sixth in fast-break offensive efficiency and fourth in fast-break frequency, while Golden State has the second-worst defensive efficiency in transition. Clark sees another favorable matchup for Dallas in his [Mavericks vs. Warriors predictions](https://www.covers.com/nba/mavericks-vs-warriors-prediction-picks-dec-22-2026).
 ## More NBA picks
 Want to build a bigger card? These Covers roundups cover every bet type for today’s games:
   * [NBA player props](https://www.covers.com/nba/player-props-dec-22-2026)
@@ -81,23 +95,23 @@ Betting Analyst
 In his four years on the Covers editorial team, Chris Gregory has helped bolster the site’s golf and college football coverage. He brings a journalism and marketing background to his work as a Publishing Editor and can be found across our site covering the Masters, college football futures, and more.
 Read More
 ### Upcoming Picks
+![Mavericks vs Warriors prediction. Santi Aldama, Yaxel Lendeborg, NBA.](https://img.covers.com/cms/covers/263f9c02-163c-4c89-aec6-42475c67b93c.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Mavericks vs Warriors Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/mavericks-vs-warriors-prediction-picks-dec-22-2026)
 ![Pistons vs Thunder prediction. ](https://img.covers.com/cms/covers/00839414-e2cc-410d-9cb6-fd89457bf6ac.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pistons vs Thunder Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/pistons-vs-thunder-prediction-picks-dec-22-2026)
 ![Liberty vs New Mexico Predictions](https://img.covers.com/cms/covers/8d15f97d-4051-4800-92ec-582a495d26f8.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Liberty vs New Mexico Prediction, Picks & Odds: College Football Frisco Bowl ](https://www.covers.com/ncaaf/liberty-vs-new-mexico-prediction-picks-odds-dec-23-2026)
 ![Stanford vs. Oregon State prediction. Custom image of Nico Brown and Jesse Legree.](https://img.covers.com/cms/covers/6c9894c4-14dc-45fe-97f5-df034b6b91e2.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Stanford vs Oregon State Prediction, Picks & Odds: College Football Poinsettia Bowl ](https://www.covers.com/ncaaf/stanford-vs-oregon-state-prediction-picks-odds-dec-23-2026)
 ![UTSA vs. Air Force prediction. ](https://img.covers.com/cms/covers/31538cd6-e9a2-4498-a5cd-5d08352b3a77.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ UTSA vs Air Force Prediction, Picks & Odds: College Football Armed Forces Bowl ](https://www.covers.com/ncaaf/utsa-vs-air-force-prediction-picks-odds-dec-23-2026)
 ![Louisiana vs Jacksonville State prediction ](https://img.covers.com/cms/covers/7b67a05a-d826-40d4-8375-76b054bea540.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Louisiana vs Jacksonville State Prediction, Picks & Odds: College Football New Orleans Bowl ](https://www.covers.com/ncaaf/louisiana-vs-jacksonville-state-prediction-picks-dec-23-2026)
 ![Golden Knights vs Ducks prediction, Jack Eichel, Gutter Gauthier, NHL](https://img.covers.com/cms/covers/ce9c82f3-753f-4ec5-8c9f-7eabc157326c.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Golden Knights vs Ducks Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/golden-knights-vs-ducks-prediction-picks-dec-22-2026)
-![Creighton vs. Xavier prediction. Custom image of Wes Enis and Mike Nwoko.](https://img.covers.com/cms/covers/c67c89f8-e2e4-4edb-a776-3b4925fef904.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Creighton vs Xavier Prediction, Picks & Odds for Tonight's College Basketball Game ](https://www.covers.com/ncaab/creighton-vs-xavier-prediction-picks-dec-22-2026)
 ![Oklahoma vs SMU prediction. Custom image of Xzayvier Brown and David Terrell Jr.](https://img.covers.com/cms/covers/76f778e7-85ae-49ff-9401-3342bb907078.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Oklahoma vs SMU Prediction, Picks & Odds for Tonight's College Basketball Game ](https://www.covers.com/ncaab/oklahoma-vs-smu-prediction-picks-dec-22-2026)
+![Creighton vs. Xavier prediction. Custom image of Wes Enis and Mike Nwoko.](https://img.covers.com/cms/covers/c67c89f8-e2e4-4edb-a776-3b4925fef904.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Creighton vs Xavier Prediction, Picks & Odds for Tonight's College Basketball Game ](https://www.covers.com/ncaab/creighton-vs-xavier-prediction-picks-dec-22-2026)
 ![Kings vs Wild prediction. ](https://img.covers.com/cms/covers/03c58e7c-5bb9-4001-8817-29af0cabaeea.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Kings vs Wild Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/kings-vs-wild-prediction-picks-dec-22-2026)
-![Bruins vs Islanders prediction, Jeremy Swayman, Semyon Varlamov, NHL](https://img.covers.com/cms/covers/1aad63ce-b0f3-4d6b-b069-f2152cf7f058.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Bruins vs Islanders Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/bruins-vs-islanders-prediction-picks-dec-22-2026)
 ###  Popular Content
+![Best NBA Player Props](https://img.covers.com/cms/covers/8d527891-f3a9-4107-a93e-a34c5fc7e39d.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Player Props Today: Picks & Predictions for Tuesday, Dec. 22 ](https://www.covers.com/nba/player-props-dec-22-2026)
+![Mavericks vs Warriors prediction. Santi Aldama, Yaxel Lendeborg, NBA.](https://img.covers.com/cms/covers/263f9c02-163c-4c89-aec6-42475c67b93c.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Mavericks vs Warriors Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/mavericks-vs-warriors-prediction-picks-dec-22-2026)
+![Pistons vs Thunder prediction. ](https://img.covers.com/cms/covers/00839414-e2cc-410d-9cb6-fd89457bf6ac.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pistons vs Thunder Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/pistons-vs-thunder-prediction-picks-dec-22-2026)
 ![Raptors vs Wizards Predictions. Custom image of Collin Murray-Boyles and AJ Dybantsa.](https://img.covers.com/cms/covers/b06c36c6-65f6-48fa-b3d6-02b3137552fd.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Raptors vs Wizards Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/raptors-vs-wizards-prediction-picks-dec-22-2026)
 ![Best NBA Parlays & Combos](https://img.covers.com/cms/covers/f9b2b24c-87e2-443a-84c3-69e3f2e4f9b7.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Parlays Today: Top Same-Game Parlays & Combos for Tuesday, Dec. 22 ](https://www.covers.com/nba/top-parlays-combos-dec-22-2026)
-![Best NBA Player Props](https://img.covers.com/cms/covers/8d527891-f3a9-4107-a93e-a34c5fc7e39d.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Player Props Today: Picks & Predictions for Tuesday, Dec. 22 ](https://www.covers.com/nba/player-props-dec-22-2026)
 ![Mavericks vs Warriors Computer Picks](https://img.covers.com/cms/covers/0d88eb86-8b9c-4fc2-b4d9-3f5da581f0e8.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Mavericks vs Warriors Computer Picks: Our Best NBA Player Prop Projections ](https://www.covers.com/nba/mavericks-vs-warriors-player-props-computer-projections-dec-22-2026)
-![NBA against the spread picks. Custom image of Shai Gilgeous-Alexander and Cooper Flagg.](https://img.covers.com/cms/covers/29458cbc-fcce-4d95-88c7-eb3ecf0a5808.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ NBA Against the Spread Picks: Tuesday, Dec. 22 ](https://www.covers.com/nba/against-the-spread-predictions-picks-dec-22-2026)
-![Pistons vs Thunder prediction. ](https://img.covers.com/cms/covers/00839414-e2cc-410d-9cb6-fd89457bf6ac.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pistons vs Thunder Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/pistons-vs-thunder-prediction-picks-dec-22-2026)
 ### Prediction Apps
 [Prediction Market Apps](https://www.covers.com/betting/prediction-sites) [Prediction Market Promos](https://www.covers.com/betting/best-prediction-market-promos) [Kalshi Promo Code](https://www.covers.com/betting/bonuses/kalshi-promo-code) [Kalshi Referral Code](https://www.covers.com/betting/bonuses/kalshi-referral-code) [Polymarket Promo Code](https://www.covers.com/betting/bonuses/polymarket-promo-code) [Novig Promo Code](https://www.covers.com/betting/bonuses/novig-promo-code) [ProphetX Promo Code](https://www.covers.com/betting/bonuses/prophetx-promo-code) [Underdog Promo Code](https://www.covers.com/betting/bonuses/underdog-fantasy-promo-code) [Betr Promo Code](https://www.covers.com/betting/bonuses/betr-promo-code) [OG Promo Code](https://www.covers.com/betting/bonuses/og-promo-code) [Plus500 Promo Code](https://www.covers.com/betting/bonuses/plus500-promo-code) [Gemini Predictions Promo Code](https://www.covers.com/betting/bonuses/gemini-predictions-promo-code) [DraftKings Predictions Promo Code](https://www.covers.com/betting/bonuses/draftkings-predictions-promo-code)
 [About Us](https://www.covers.com/about)
