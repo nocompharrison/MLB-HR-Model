@@ -1,164 +1,40 @@
-# NFL transcripts | week 15 | updated 2026-12-21 20:18 ET
+# NFL transcripts | week 16 | updated 2026-12-22 06:47 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 131 files in NFL/transcripts/week-15:
-NFL/transcripts/week-15/-E5teKz9Dnc_FootballersDFS_Week_15_DFS_Picks_Sentimental_Dads_Fantasy_Football_DFS_Betting.txt
-NFL/transcripts/week-15/09diu8mE1KM_RotoGrinders_Week_15_DFS_Strategy_Beer_s_Top_6_Plays_to_Dominate.txt
-NFL/transcripts/week-15/0WboQP1YK6o_SGPN_49ers_vs_Chargers_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/15xAmVR91Q8_FantasyAlarm_Week_15_NFL_DFS_Picks_Props_and_YOUR_Start_Sit_Questions.txt
-NFL/transcripts/week-15/1ObwiYySaNs_FantasyAlarm_Week_15_Waiver_Wire_Adds_For_Fantasy_Football_Playoffs.txt
-NFL/transcripts/week-15/1aX9LBbgYqQ_PlayerProfiler_Week_15_TOP_Kickers_Defenses_High_Upside_Streamers.txt
-NFL/transcripts/week-15/2uWmUplzJ9c_ActionNetwork_Experts_DISAGREE_Lions_vs_Vikings_Sunday_Night_Football_Best_Bets.txt
-NFL/transcripts/week-15/2x5A_gOj3As_PickDawgz_Free_NFL_Betting_Picks_Predictions_Today_12_20_2026_Brian_s_Take_it_to.txt
-NFL/transcripts/week-15/3YJh9Zk6PQs_SGPN_Cowboys_vs_Rams_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/4ExE3cxNIaE_PickDawgz_NEW_ENGLAND_PATRIOTS_VS_KANSAS_CITY_CHIEFS_FREE_NFL_PICK_PREDICTION_Th.txt
-NFL/transcripts/week-15/4tDXl3jurHQ_Stokastic_NFL_DFS_Live_Before_Lock_Week_15_NFL_DFS_Picks_for_DraftKings_FanDuel.txt
-NFL/transcripts/week-15/5Bo6uOw-KJo_PickDawgz_CHIEFS_VS_PATRIOTS_12_21_26_NFL_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDI.txt
-NFL/transcripts/week-15/5giLbyVUllc_SGPN_NFL_Week_15_Locks_Dogs_Teasers_Best_Bets.txt
-NFL/transcripts/week-15/6tNYkdRV6nE_BettingPros_NFL_Monday_Night_Football_Bets_Player_Props_Patriots_vs_Chiefs_Picks_W.txt
-NFL/transcripts/week-15/6xAMwW3Ptm0_PickDawgz_NFL_Alternate_Line_Prediction_12_19_26_The_Extendo_Clip.txt
-NFL/transcripts/week-15/8SLdRhCJDTs_SGPN_Seahawks_vs_Eagles_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/9UH6oazgcR8_ShipItNation_NFL_DFS_Week_15_Contrarian_Constructions_Main_Slate_DraftKings_FanDuel.txt
-NFL/transcripts/week-15/AboOuT_U7gE_ShipItNation_Lions_vs_Vikings_NFL_DFS_Showdown_SNF_Week_15_Sunday_Sweatdown_Picks_P.txt
-NFL/transcripts/week-15/C2_myvKFbmQ_PickDawgz_Bills_vs_Bearss_Picks_Predictions_12_19_26_Saturday_Night_Football_Pic.txt
-NFL/transcripts/week-15/CV6s-mM3Qzw_SportsLine_NFL_Predictions_Bets_for_EVERY_1PM_ET_Game.txt
-NFL/transcripts/week-15/Cp0O16c7o0U_DFSArmy_NFL_Week_15_DraftKings_and_FanDuel_DFS_Strategy_and_Picks_Tournament_T.txt
-NFL/transcripts/week-15/DBbLALW43AE_SGPN_Jets_vs_Cardinals_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/DYU3l0dI-1w_SGPN_Thursday_Night_Football_Week_15_Prop_Bets_Best_Bets_Predictions.txt
-NFL/transcripts/week-15/Do_0MWXsdK4_RotoGrinders_Steelers_vs_Jaguars_MNF_Showdown_NFL_DFS_Picks_Strategy.txt
-NFL/transcripts/week-15/EINIi50X50A_ActionNetwork_NFL_Prediction_Markets_Best_Futures_Bets_Trades_to_Make_RIGHT_NOW.txt
-NFL/transcripts/week-15/EzXTIfrj8m8_CallingOurShot_The_Best_NFL_Parlays_Player_Props_for_Week_15.txt
-NFL/transcripts/week-15/F2E-N6lmBis_Stokastic_NFL_DFS_Showdown_Live_Before_Lock_Lions_Vikings_SNF_Week_15_DFS_Picks.txt
-NFL/transcripts/week-15/FBE1pk1lMMg_Footballers_Playoff_Time_Week_15_Start_Sit_Trust_Issues_Fantasy_Football_2026_Ep_2.txt
-NFL/transcripts/week-15/FHBDJ-ORcBk_ActionNetwork_FULL_NFL_Week_15_Betting_Preview_ATS_Picks_The_Favorites.txt
-NFL/transcripts/week-15/FSWBYMi8u5w_RotoGrinders_NFL_DFS_Tournament_Strategy_for_Week_15_on_DraftKings_FanDuel.txt
-NFL/transcripts/week-15/FydT_aOc9D8_DFSArmy_49ers_vs_Chargers_Showdown_Breakdown_Thursday_Night_Football_DraftKing.txt
-NFL/transcripts/week-15/GRHMqtsdftg_DFSArmy_NFL_DFS_Week_15_Strategy_for_DraftKings_2026.txt
-NFL/transcripts/week-15/GcEhcl7PKbo_Footballers_Starts_of_the_Week_Week_15_Games_Turd_ament_Fantasy_Football_2026_Ep_2.txt
-NFL/transcripts/week-15/GhwMZXH4psg_Stokastic_49ers_Chargers_Showdown_Strategy_TNF_Week_15_DFS_Picks_NFL_DFS_Strateg.txt
-NFL/transcripts/week-15/HRA84GoltPg_RotoGrinders_LIVE_NFL_DFS_Picks_Strategy_for_DraftKings_FanDuel_Week_15.txt
-NFL/transcripts/week-15/HtH6BiDFwbc_SGPN_Bears_vs_Bills_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/ISM3nxpfCLA_PickDawgz_BILLS_VS_BEARS_12_19_26_NFL_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDICTIO.txt
-NFL/transcripts/week-15/IYIP4XOQB5g_SGPN_Lions_vs_Vikings_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/J2sPt2YKrw4_TheAudible_Which_players_need_to_get_DUMPED_before_the_Fantasy_Football_Playoffs.txt
-NFL/transcripts/week-15/JP39Afbo0rQ_ActionNetwork_49ers_vs_Chargers_BEST_BETS_Thursday_Night_Football_Picks_Predictions.txt
-NFL/transcripts/week-15/Kd3j76uK5tg_ActionNetwork_NFL_Expert_Bettors_Build_A_Same_Game_Parlay_For_49ers_vs_Chargers_On_T.txt
-NFL/transcripts/week-15/LwoXXldU2hQ_Stokastic_NFL_DFS_Live_Before_Lock_Saturday_Week_15_NFL_DFS_Picks_Seahawks_Eagle.txt
-NFL/transcripts/week-15/M8P6YqHbQ8E_SGPN_Saints_vs_Buccaneers_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/MV45f7rDz9Q_PickDawgz_CARDINALS_VS_JETS_12_20_26_NFL_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDIC.txt
-NFL/transcripts/week-15/NElpTi3RZpU_PickDawgz_SAN_FRANCISCO_49ERS_VS_LOS_ANGELES_CHARGERS_FREE_NFL_PICK_PREDICTION_T.txt
-NFL/transcripts/week-15/NXh_3pSx8m4_SGPNPropcast_NFL_Week_15_Circa_Million_Spread_Picks_12_17_26.txt
-NFL/transcripts/week-15/NiYSXUwzE6I_Footballers_Week_15_Studs_Duds_Mike_s_Curse_Fantasy_Football_2026_Ep_2039.txt
-NFL/transcripts/week-15/O6kpf9WG5es_TheAudible_Lions_vs_Vikings_playoff_showdown_Can_the_Patriots_shock_Mahomes_The_A.txt
-NFL/transcripts/week-15/Oa2HovtBQN4_SportsLine_Week_15_NFL_PLAYER_PROPS_Picks_and_Bets.txt
-NFL/transcripts/week-15/OcgR-UkeUEo_DFSArmy_NFL_Week_15_DFS_Pre_Lock_Show_DFS_Army.txt
-NFL/transcripts/week-15/QJ499z8OIpI_BettingPros_NFL_Week_15_Early_Picks_Line_Movement_Predictions_2026.txt
-NFL/transcripts/week-15/QiRkdnpeNVM_RotoGrinders_49ers_vs_Chargers_TNF_Showdown_NFL_DFS_Picks_Strategy.txt
-NFL/transcripts/week-15/RMb6EsWuHsA_SGPN_Ravens_vs_Steelers_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/RYcpMWP9Kew_ActionNetwork_Our_Anytime_Touchdown_Picks_for_Week_15_of_The_NFL_Season.txt
-NFL/transcripts/week-15/RhuzK9M6u2k_PickDawgz_SAN_FRAN_49R_S_VS_CHARGERS_12_17_26_NFL_FREE_VALUE_PLAY_OF_THE_DAY_PIC.txt
-NFL/transcripts/week-15/S8gMzhKLqTc_Footballers_Mike_Wright_is_LIVE_Week_15_Fantasy_Football_Start_Sit_Advice_Injury_N.txt
-NFL/transcripts/week-15/SWMO0Yrktbg_ShipItNation_NFL_DFS_Week_15_Leverage_Lane_DraftKings_FanDuel_Strategy.txt
-NFL/transcripts/week-15/ScrSNcLKYmc_LandYourBets_My_Top_2_NFL_Player_Prop_Bets_For_TNF_Week_15_5_Strong_Leans_Free_NFL.txt
-NFL/transcripts/week-15/T2c2le_YSy0_SportsLine_NFL_Predictions_Picks_and_Player_Props_for_BOTH_Saturday_Games.txt
-NFL/transcripts/week-15/TmBhOmcWSNQ_Footballers_Week_15_Waivers_Difference_Makers_Fantasy_Football_2026_Ep_2035.txt
-NFL/transcripts/week-15/TrcxXzxbMfU_SGPNPropcast_NFL_Week_15_Player_Props_12_17_26.txt
-NFL/transcripts/week-15/UVrOWewGzm8_FantasyAlarm_Fantasy_Football_Week_15_Start_Sit_Best_Bets_DFS_Picks_NFL_Inactives.txt
-NFL/transcripts/week-15/Us542fkjZYc_TheAudible_Panthers_put_up_HUGE_fantasy_numbers_McMillan_erupts_as_Bo_Nix_deliver.txt
-NFL/transcripts/week-15/VEl5HyjQ9sk_ShipItNation_NFL_DFS_Week_15_Saturday_Shippers_Saturday_Slate_DraftKings_FanDuel_Pi.txt
-NFL/transcripts/week-15/VXJjcnuH1us_ShipItNation_49ers_vs_Chargers_NFL_DFS_Showdown_TNF_Week_15_Showdown_Shippers_Picks.txt
-NFL/transcripts/week-15/WiyvWHepP9Q_PlayerProfiler_Week_15_Start_Sits_with_Chuck_Bass_and_The_Podfather.txt
-NFL/transcripts/week-15/XaPefb6YCuA_TheAudible_How_much_should_we_trust_Sean_Tucker_with_Bucky_Irving_talking_retirem.txt
-NFL/transcripts/week-15/Xcx8ifvHj_I_TheAudible_Bears_vs_Bills_Super_Bowl_preview_or_fantasy_goldmine_The_Audible.txt
-NFL/transcripts/week-15/Xocbsy6cp0c_FantasyAlarm_49ers_vs_Chargers_Fantasy_Football_Start_Sit_Advice_NFL_Week_15_TNF.txt
-NFL/transcripts/week-15/XpRU8hriLZE_PlayerProfiler_Plays_of_the_Week_Sleepers_Locks_for_Fantasy_Football_Week_15.txt
-NFL/transcripts/week-15/XvcZOc8KCEw_PlayerProfiler_Fantasy_Playoffs_Who_Will_Win_You_a_Championship_Weeks_15_17_Predictio.txt
-NFL/transcripts/week-15/XyBwFZQbsIo_FantasyAces_4_0_Sweep_Best_NFL_Picks_Bets_for_Sunday_12_20.txt
-NFL/transcripts/week-15/ZQknvraosAc_ActionNetwork_NFL_Week_15_Best_Bets_Player_Props_SGPs_Longshots_Brandon_s_Playground.txt
-NFL/transcripts/week-15/ZyznZuAfpCU_PickDawgz_Patriots_vs_Chiefs_Picks_Predictions_12_21_26_Monday_Night_Football_Pi.txt
-NFL/transcripts/week-15/_2Zbhre-LRs_SGPN_NFL_Week_15_Prop_Bets_Best_Bets_Predictions.txt
-NFL/transcripts/week-15/_SlMxs_lbHg_SGPN_Patriots_vs_Chiefs_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/adZE2OZgHRc_ActionNetwork_NFL_Week_15_Betting_Preview_Picks_for_All_16_Games.txt
-NFL/transcripts/week-15/b6-1Nin674I_BettingPros_Early_NFL_BEST_BETS_Survivor_Pool_Picks_Week_15_Predictions_2026.txt
-NFL/transcripts/week-15/b84XCf-UcrE_BettingPros_Chargers_vs_49ers_Predictions_Thursday_Night_Football_Picks_NFL_Player.txt
-NFL/transcripts/week-15/bOWi-5JvVv4_TheAudible_On_the_Hotseat_Fantasy_Playoff_Traps_or_League_Winners.txt
-NFL/transcripts/week-15/cO6lxmLwYaM_SGPN_NFL_Week_15_Betting_Pregame_Show_NFL_Picks_Prop_Bets_DFS_Picks_and_Fan.txt
-NFL/transcripts/week-15/cemaueZx0uo_SGPN_Monday_Night_Football_Prop_Bets_NFL_Week_15_Recap.txt
-NFL/transcripts/week-15/cpnYJfPG9oc_DFSArmy_Week_15_NFL_DFS_Plays_Under_10_Ownership_Draftkings_and_Fanduel.txt
-NFL/transcripts/week-15/e1laAMKtTMc_ShipItNation_Patriots_vs_Chiefs_NFL_DFS_Showdown_MNF_Week_15_Showdown_Shippers_Pick.txt
-NFL/transcripts/week-15/e_2mvJPXfdk_RotoGrinders_Lions_vs_Vikings_SNF_Showdown_NFL_DFS_Picks_Strategy.txt
-NFL/transcripts/week-15/fCjRuCGIVIU_PickDawgz_Seahawks_vs_Eagles_Picks_Predictions_12_19_26_Saturday_Night_Football.txt
-NFL/transcripts/week-15/gSyHEeQgXow_BettingPros_Top_10_NFL_Player_Props_Picks_for_Week_15_Prop_Bets_TD_Scorers_2026.txt
-NFL/transcripts/week-15/hK_0wRWKrg8_RotoGrinders_PICK_SIX_The_BEST_3_NFL_Games_to_Target_in_DFS_for_Week_15.txt
-NFL/transcripts/week-15/hsE-zqfsC2o_DFSArmy_NFL_Week_15_Saturday_DraftKings_and_FanDuel_DFS_Strategy_and_Picks_Tou.txt
-NFL/transcripts/week-15/hzNHR-CBaJo_TheAudible_Week_15_Ask_Me_Anything_Livestream_with_Bob_Harris.txt
-NFL/transcripts/week-15/iK2FpQ-6ugs_SGPN_NFL_Week_15_Picks_Best_Bets_Predictions.txt
-NFL/transcripts/week-15/ifjjY2CKLkU_PickDawgz_NFL_Picks_Predictions_For_Today_Thursday_12_17_26_FREE_NFL_Best_Bets_a.txt
-NFL/transcripts/week-15/jo2dRxNKWB0_BettingPros_Top_NFL_Picks_for_49ers_vs_Chargers_Best_Bets_Props_for_Thursday_Night.txt
-NFL/transcripts/week-15/k8Y--nZz9-E_PlayerProfiler_Week_15_Fantasy_Football_Rankings_Must_Starts_Sean_Tucker_Sleepers_Pla.txt
-NFL/transcripts/week-15/kQDl_WOZMJk_SportsLine_NFL_Picks_Bets_for_Every_Week_15_Game.txt
-NFL/transcripts/week-15/knHn7UeXv3E_CallingOurShot_NFL_Week_15_Best_Picks_Predictions_7_1_Run_Sunday_Monday.txt
-NFL/transcripts/week-15/l4FtCVt4KG8_PickDawgz_NFL_Picks_Predictions_For_Today_Sunday_12_20_26_FREE_NFL_Best_Bets_and.txt
-NFL/transcripts/week-15/lIKWL1mj42g_SGPN_Broncos_vs_Raiders_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/lTJoIMwAWMo_CallingOurShot_The_Best_NFL_Props_and_Picks_for_Saturday.txt
-NFL/transcripts/week-15/lThgbt42Oi0_ActionNetwork_Top_Week_15_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
-NFL/transcripts/week-15/le_cx0gTLMM_SportsLine_College_Football_Playoff_Bets_NFL_Picks_NBA_Bets_Early_Edge.txt
-NFL/transcripts/week-15/lh2PqPv1oxs_BettingPros_Top_3_Bets_for_Sunday_NFL_Week_15_Best_Bets_Football_Betting_Predictio.txt
-NFL/transcripts/week-15/lnOFGR0LUrI_BettingPros_Sunday_NFL_Week_15_Best_Bets_Expert_Picks_Predictions_Player_Props_202.txt
-NFL/transcripts/week-15/lzHveANAVsc_FantasyAlarm_Fantasy_Football_Week_15_Early_DFS_Picks_and_Playoff_Starts_Sits.txt
-NFL/transcripts/week-15/mAL9bWTPph8_LandYourBets_10_NFL_Player_Prop_Bets_For_Week_15_Free_NFL_Best_Bets_December_20.txt
-NFL/transcripts/week-15/mHoLS8ajXOQ_BettingPros_NFL_Sunday_Night_Football_Bets_Player_Props_Lions_vs_Vikings_Picks_Wee.txt
-NFL/transcripts/week-15/mxokj9lWNEE_RotoGrinders_Saturday_2_Gamer_NFL_DFS_Picks_Strategy.txt
-NFL/transcripts/week-15/n7DMEE7Z-ug_FootballersDFS_Week_15_NFL_Preview_Tommy_High_T_Time_Fantasy_Football_DFS_Betting.txt
-NFL/transcripts/week-15/nJSMjoOb5TM_Stokastic_NFL_DFS_Showdown_Live_Before_Lock_49ers_Chargers_TNF_Week_15_DFS_Picks.txt
-NFL/transcripts/week-15/pCbd0XDp7cs_Stokastic_NFL_DFS_Sims_Tournament_Strategy_Week_15_NFL_DFS_Strategy.txt
-NFL/transcripts/week-15/pMKsnxBWVgQ_FantasyAces_Best_NFL_Picks_Bets_for_Saturday_12_19.txt
-NFL/transcripts/week-15/pYbhaEE4m8Y_Stokastic_NFL_DFS_First_Look_Week_15_Picks_NFL_DFS_Strategy.txt
-NFL/transcripts/week-15/q1qtvbwvMsU_BettingPros_10_BEST_BETS_for_NFL_Week_15_Top_Picks_Predictions_to_Make_NOW_2026.txt
-NFL/transcripts/week-15/qh1Yp2vpr-g_PickDawgz_BALTIMORE_RAVENS_VS_PITTSBURGH_STEELERS_FREE_NFL_PICK_PREDICTION_The_Y.txt
-NFL/transcripts/week-15/qmQ1wBr5OfY_ActionNetwork_Patriots_vs_Chiefs_Picks_Best_Bets_for_Monday_Night_Football.txt
-NFL/transcripts/week-15/qt4t__rgC7o_FantasyAlarm_NFL_DFS_Week_15_DraftKings_Cheat_Sheet_Must_Play_Picks_Stacks_Values.txt
-NFL/transcripts/week-15/rgyYMANAz8o_TheAudible_NFL_DFS_Week_15_Best_DraftKings_Plays_Stacks_Sleepers_Fades_Main_Slate.txt
-NFL/transcripts/week-15/svAVifs1T_E_SGPN_Falcons_vs_Commanders_Prediction_Picks_Best_Bets_NFL_Week_15.txt
-NFL/transcripts/week-15/u0Iv2nE9A4A_DFSArmy_Patriots_vs_Chiefs_Showdown_Breakdown_Monday_Night_Football_DraftKings.txt
-NFL/transcripts/week-15/u76rfwRkIVA_Footballers_Week_15_Playoff_Matchups_Owl_Eats_The_Shame_Fantasy_Football_2026_Ep_2.txt
-NFL/transcripts/week-15/uM-eSsR3ZUM_ShipItNation_NFL_DFS_Week_15_Cash_Game_Countdown_DraftKings_FanDuel_DFS_Strategy_an.txt
-NFL/transcripts/week-15/vbWCc1EWdrg_TheAudible_Which_reliable_fantasy_running_back_should_you_drop_to_sabotage_your_o.txt
-NFL/transcripts/week-15/vugMFrBXLc4_BettingPros_4_BEST_BETS_for_Monday_Night_Football_NFL_Chiefs_vs_Patriots_Picks_Pre.txt
-NFL/transcripts/week-15/wKA0pMg70rs_DFSArmy_Week_15_FanDuel_NFL_DFS_Core_Plays_Blake_Corum_Sean_Tucker_Top_Stacks.txt
-NFL/transcripts/week-15/wm68CKu2ncQ_Stokastic_Patriots_Chiefs_Showdown_Strategy_MNF_Week_15_DFS_Picks_NFL_DFS_Strate.txt
-NFL/transcripts/week-15/xe7KZk5f37g_DFSArmy_NFL_DFS_Week_15_Fanduel_BobbyWoww_First_Look.txt
-NFL/transcripts/week-15/yeoHbx6TYVw_SportsLine_NFL_Week_15_Player_Props_and_Bets_to_Make_Now.txt
-NFL/transcripts/week-15/yiZaILosc0w_ActionNetwork_NFL_Betting_Picks_LIVE_Best_Bets_Player_Props_Parlays_for_Week_15.txt
-NFL/transcripts/week-15/yjXFGBrMdPQ_SGPN_NFL_Picks_Week_15_Get_To_The_Points.txt
-NFL/transcripts/week-15/ys9dF8q7_mQ_SGPNPropcast_NFL_Week_15_Thursday_Night_Football_Player_Props_12_16_26.txt
-NFL/transcripts/week-15/zB4WvWW0yBU_ShipItNation_NFL_DFS_Week_15_Sunday_Shippers_Main_Slate_DraftKings_FanDuel_Picks_Pl.txt
+# 3 files in NFL/transcripts/week-16:
+NFL/transcripts/week-16/iccEuikOTqY_BettingPros_NFL_Week_16_Early_Picks_Line_Movement_Predictions_2026.txt
+NFL/transcripts/week-16/keSLu7LtoIY_PlayerProfiler_Week_16_TOP_Kickers_Defenses_High_Upside_Streamers.txt
+NFL/transcripts/week-16/o85gKjrgG7o_SportsLine_NFL_Week_16_Picks_and_Player_Props_to_Take_Now.txt
 
 # this run:
-NEW     NFL/transcripts/week-15/NiYSXUwzE6I_Footballers_Week_15_Studs_Duds_Mike_s_Curse_Fantasy_Football_2026_Ep_2039.txt  (9,547 words)
+NONE    channel Footballers: nothing new in the date window (or everything already saved)
 NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
-NOCAPS  RotoGrinders QwL6C3kt4AM Patriots vs. Chiefs MNF Showdown! - NFL DFS Picks & Strategy  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  ShipItNation jkpHpTt7rUE NFL DFS Week 15 Takedown Breakdown | Winning DraftKings Line  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     NFL/transcripts/week-15/cemaueZx0uo_SGPN_Monday_Night_Football_Prop_Bets_NFL_Week_15_Recap.txt  (16,775 words)
-NOCAPS  SGPNPropcast rvRxTH-VMfo NFL Week 15 Monday Night Football Player Props - 12/21/26  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  ActionNetwork 22p79y3G87E NFL Week 15 Recap & Reactions PLUS Patriots vs. Chiefs Picks  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     NFL/transcripts/week-15/u0Iv2nE9A4A_DFSArmy_Patriots_vs_Chiefs_Showdown_Breakdown_Monday_Night_Football_DraftKings.txt  (11,073 words)
-FAILED  DFSArmy 74Lf9lMCAdA Razzled & Burned | NFL DFS Preview | Week 15: ERROR: [youtube] 74Lf9lMCAdA: Join this channel to get access to members-only co
+NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
+NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
+UPCOMING SGPN RBb-yZwn8_U NFL Week 16 Betting Pregame Show: NFL Picks, Prop Bets, DFS   (not aired yet - scheduled for 12/27/26 12:00PM)
+UPCOMING SGPN 8gb4PU6-XqE NFL Week 16 Picks, Best Bets & Predictions  (not aired yet - scheduled for 12/23/26 11:30PM)
+UPCOMING SGPN tiwQSc3T1rM NFL Week 16 Prop Bets, Best Bets & Predictions  (not aired yet - scheduled for 12/22/26 11:30PM)
+NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-15/Us542fkjZYc_TheAudible_Panthers_put_up_HUGE_fantasy_numbers_McMillan_erupts_as_Bo_Nix_deliver.txt  (11,392 words)
-NOCAPS  PlayerProfiler mpGa5Gzzrwg Top-10 Takeaways - Week 15 Fantasy Playoff Usage and Outcome  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     NFL/transcripts/week-15/wm68CKu2ncQ_Stokastic_Patriots_Chiefs_Showdown_Strategy_MNF_Week_15_DFS_Picks_NFL_DFS_Strate.txt  (13,583 words)
-NEW     NFL/transcripts/week-15/vugMFrBXLc4_BettingPros_4_BEST_BETS_for_Monday_Night_Football_NFL_Chiefs_vs_Patriots_Picks_Pre.txt  (3,249 words)
+NONE    channel TheAudible: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-16/keSLu7LtoIY_PlayerProfiler_Week_16_TOP_Kickers_Defenses_High_Upside_Streamers.txt  (1,706 words)
+UPCOMING Stokastic IlNgs52bAo0 NFL DFS First Look Week 16 Picks | NFL DFS Strategy  (not aired yet - scheduled for 12/23/26 10:00AM)
+UPCOMING Stokastic AfvvGoQVt9g Texans-Eagles Showdown Strategy TNF Week 16 DFS Picks | NFL   (not aired yet - scheduled for 12/24/26 10:00AM)
+UPCOMING Stokastic hYGl-zY4h6E NFL DFS Live Before Lock | Saturday Week 16 NFL DFS Picks (B  (not aired yet - scheduled for 12/26/26 3:30PM)
+UPCOMING Stokastic nW9bKWP_tJ4 NFL DFS Live Before Lock | Week 16 NFL DFS Picks for DraftKi  (not aired yet - scheduled for 12/27/26 10:00AM)
+UPCOMING Stokastic ZHuUVvvb1ew Giants-Lions Showdown Strategy MNF Week 16 DFS Picks | NFL D  (not aired yet - scheduled for 12/28/26 10:00AM)
+UPCOMING Stokastic yWAAUIHPkzA NFL DFS Christmas Slate First Look Week 16 Picks | NFL DFS S  (not aired yet - scheduled for 12/22/26 10:00AM)
+NEW     NFL/transcripts/week-16/iccEuikOTqY_BettingPros_NFL_Week_16_Early_Picks_Line_Movement_Predictions_2026.txt  (14,631 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-16/o85gKjrgG7o_SportsLine_NFL_Week_16_Picks_and_Player_Props_to_Take_Now.txt  (2,264 words)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-15/4ExE3cxNIaE_PickDawgz_NEW_ENGLAND_PATRIOTS_VS_KANSAS_CITY_CHIEFS_FREE_NFL_PICK_PREDICTION_Th.txt  (437 words)
-NEW     NFL/transcripts/week-15/ZyznZuAfpCU_PickDawgz_Patriots_vs_Chiefs_Picks_Predictions_12_21_26_Monday_Night_Football_Pi.txt  (1,013 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-15/e1laAMKtTMc_ShipItNation_Patriots_vs_Chiefs_NFL_DFS_Showdown_MNF_Week_15_Showdown_Shippers_Pick.txt  (11,933 words, via Groq)
 NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
