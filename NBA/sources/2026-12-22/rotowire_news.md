@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-22 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-22 18:35 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,61 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)[Ruled out for Tuesday](https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-ruled-out-for-tuesday-545124)
+**C** Oklahoma City Thunder
+Back
+December 22, 2026
+Williams (back) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_15PM.pdf) for Tuesday's game against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Jaylen Wells](https://www.rotowire.com/basketball/player/jaylen-wells-6305)[Unlikely to play Wednesday](https://www.rotowire.com/basketball/headlines/jaylen-wells-injury-unlikely-to-play-wednesday-545123)
+**F** Memphis Grizzlies
+Neck
+December 22, 2026
+Wells (neck) is [doubtful](https://x.com/GrizzliesPR/status/2135510951977980008?a=6_czH532uhkNaez3JdM&s=20) for Wednesday's game against the Raptors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Quinten Post](https://www.rotowire.com/basketball/player/quinten-post-6299)[Sidelined for Wednesday](https://www.rotowire.com/basketball/headlines/quinten-post-injury-sidelined-for-wednesday-545122)
+**C** Memphis Grizzlies
+Ankle
+December 22, 2026
+Post (ankle) has been [ruled out](https://x.com/GrizzliesPR/status/2135510951977980008?s=20) for Wednesday's game against the Raptors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Cedric Coward](https://www.rotowire.com/basketball/player/cedric-coward-6592)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/cedric-coward-injury-iffy-for-wednesday-545121)
+**G** Memphis Grizzlies
+Neck
+December 22, 2026
+Coward (neck) is [questionable](https://x.com/grizzliespr/status/2135510951977980008?s=61&t=HoCXedcm9PjIHu9dvuVVBA) for Wednesday's game against the Raptors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-iffy-for-wednesday-545120)
+**F** Minnesota Timberwolves
+Wrist
+December 22, 2026
+Shannon (wrist) is [listed as questionable](https://x.com/Twolves_PR/status/2135508620389318912?s=20) for Wednesday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Tre Johnson](https://www.rotowire.com/basketball/player/tre-johnson-6543)[Good to go Tuesday](https://www.rotowire.com/basketball/headlines/tre-johnson-news-good-to-go-tuesday-545119)
+**G** Washington Wizards
+December 22, 2026
+Johnson (knee) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf) for Tuesday's game against the Raptors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Bones Hyland](https://www.rotowire.com/basketball/player/bones-hyland-5397)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/bones-hyland-injury-questionable-for-wednesday-545118)
+**G** Minnesota Timberwolves
+Ankle
+December 22, 2026
+Hyland (ankle) is [questionable](https://x.com/Twolves_PR/status/2135508620389318912?s=20) for Wednesday's game in Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
 [Tyler Herro](https://www.rotowire.com/basketball/player/tyler-herro-4780)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/tyler-herro-injury-iffy-for-wednesday-545117)
 **G** Milwaukee Bucks
@@ -151,60 +206,6 @@ Watson (back) is [listed as questionable](https://ak-static.cms.nba.com/referee/
 Concussion
 December 22, 2026
 Diabate (concussion) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf) for Wednesday's game against the Magic.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Jaylon Tyson](https://www.rotowire.com/basketball/player/jaylon-tyson-6277)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/jaylon-tyson-injury-questionable-for-wednesday-545098)
-**F** Cleveland Cavaliers
-Ankle
-December 22, 2026
-Tyson (ankle management) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf) for Wednesday's game against the Wizards.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)[Expected to play Wednesday](https://www.rotowire.com/basketball/headlines/neemias-queta-injury-expected-to-play-wednesday-545097)
-**C** Boston Celtics
-Knee
-December 22, 2026
-Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per [Taylor Snow of the Celtics' official site](https://x.com/taylorcsnow/status/2135480134064873893).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Marcus Smart](https://www.rotowire.com/basketball/player/marcus-smart-3575)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/marcus-smart-injury-questionable-for-wednesday-545096)
-**G** Houston Rockets
-Back
-December 22, 2026
-Smart (back) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_30PM.pdf) for Wednesday's game against the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Tarik Biberovic](https://www.rotowire.com/basketball/player/tarik-biberovic-6082)[Downgraded to out](https://www.rotowire.com/basketball/headlines/tarik-biberovic-injury-downgraded-to-out-545095)
-**F** Dallas Mavericks
-Heel
-December 22, 2026
-Biberovic (heel) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_30PM.pdf) for Tuesday's game against the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Tari Eason](https://www.rotowire.com/basketball/player/tari-eason-5704)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/tari-eason-injury-iffy-for-wednesday-545094)
-**F** Houston Rockets
-Toe
-December 22, 2026
-Eason (right big toe inflammation) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_30PM.pdf) for Wednesday's game against the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Available for Wednesday](https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-available-for-wednesday-545093)
-**C** San Antonio Spurs
-December 22, 2026
-Wembanyama (rest) is not on the injury report and will be available for Wednesday's game in Brooklyn, per [Raul Dominguez Jr. of the Associated Press](https://x.com/DominguezCinco/status/2135472845446639927).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Devin Vassell](https://www.rotowire.com/basketball/player/devin-vassell-5113)[Available Wednesday](https://www.rotowire.com/basketball/headlines/devin-vassell-news-available-wednesday-545092)
-**F** San Antonio Spurs
-December 22, 2026
-Vassell (hip) is available for Wednesday's game against Brooklyn, per [Raul Dominguez Jr. of the Associated Press](https://x.com/DominguezCinco/status/2135472845446639927).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
