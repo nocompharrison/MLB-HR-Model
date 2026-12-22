@@ -1,128 +1,128 @@
-TITLE	FanDuel lineup plan - 12/21/2026  (built 6:34 PM)			
-READY	9 of 9 entries ready.   |   PLAYING Best 4 Avg: 8 games (7+) -> overlap switch not fired (Best 4 Avg shares 4.9 of 9, switch under 3.3) -> plays Best 4 Avg			
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 48) ($5, 6/20 entered, LEAGUE)			entry 3790041329
-HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	Bro Code -> Best 4 Avg (slate rule) | PLAYING Best 4 Avg: 8 games (7+) -> overlap switch not fired (Best 4 Avg shares 4.9 of 9, switch under 3.3) -> plays Best 4 Avg			
-ROW	Devin Booker	PG	8100	41.72
-ROW	Stephon Castle	SG	7500	45.91
-ROW	Julian Champagnie	SF	4300	30.48
-ROW	Julius Randle	PF	7400	41.75
-ROW	Karl-Anthony Towns	C	9100	48.18
-ROW	Jalen Suggs	G/F	6000	37.24
-ROW	LeBron James	F/C	7300	38.54
-ROW	Kel'el Ware	UTIL	6400	35.88
-ROW	Nikola Vucevic	UTIL	3700	28.91
-TOTAL	Total		59800	348.60
+TITLE	FanDuel lineup plan - 12/22/2026  (built 6:08 PM)			
+READY	9 of 9 entries ready.   |   PLAYING Sims p80: 3 games (2-3) -> STAR RULE: Sims p80 adds Cooper Flagg $11500; Anthony Davis $10300 ($9000+ and not in Sims Optimal) -> plays Sims p80 INSTEAD OF Sims Optimal			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 49) ($5, 6/20 entered, LEAGUE)			entry 3790628145
+HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
+WHY	Bro Code -> Sims p80 (slate rule) | PLAYING Sims p80: 3 games (2-3) -> STAR RULE: Sims p80 adds Cooper Flagg $11500; Anthony Davis $10300 ($9000+ and not in Sims Optimal) -> plays Sims p80 INSTEAD OF Sims Optimal			
+ROW	De'Anthony Melton	PG	4900	
+ROW	Ausar Thompson	SG	7600	
+ROW	Jared McCain	SF	4800	
+ROW	Collin Murray-Boyles	PF	5800	
+ROW	Anthony Davis	C	10300	
+ROW	Brandon Williams	G/F	4200	
+ROW	Cooper Flagg	F/C	11500	
+ROW	Charles Bassey	UTIL	4800	
+ROW	Daniel Gafford	UTIL	6000	
+TOTAL	Total		59900	
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790060487
-HEAD	Optimal Lineup - Weighted = AVG = Market = DailyFantasyFuel	Pos	Salary	Projection
-WHY	Leagues pool #1: Weighted = AVG = Market = DailyFantasyFuel (support 58%)			
-ROW	Stephon Castle	PG	7500	45.91
-ROW	Brayden Burries	SG	5700	32.68
-ROW	Julian Champagnie	SF	4300	30.48
-ROW	Giannis Antetokounmpo	PF	12100	57.21
-ROW	Karl-Anthony Towns	C	9100	48.18
-ROW	Jalen Suggs	G/F	6000	37.24
-ROW	Julius Randle	F/C	7400	41.75
-ROW	Kevin Porter	UTIL	4100	26.68
-ROW	Nikola Vucevic	UTIL	3700	28.91
-TOTAL	Total		59900	349.04
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 97/100 entered, LEAGUE)			entry 3790628393
+HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = AVG (support 64%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	
+ROW	Ausar Thompson	SG	7600	
+ROW	RJ Barrett	SF	7100	
+ROW	Yaxel Lendeborg	PF	7500	
+ROW	Charles Bassey	C	4800	
+ROW	Trae Young	G/F	6700	
+ROW	Kyshawn George	F/C	6300	
+ROW	Brandin Podziemski	UTIL	6000	
+ROW	Gui Santos	UTIL	4000	
+TOTAL	Total		60000	
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790060488
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 97/100 entered, LEAGUE)			entry 3790628394
 HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	Leagues pool #2: FantasyLabs (support 51%)			
-ROW	Josh Giddey	PG	6400	35.83
-ROW	Stephon Castle	SG	7500	45.91
-ROW	Deni Avdija	SF	9300	46.11
-ROW	LeBron James	PF	7300	38.54
-ROW	Karl-Anthony Towns	C	9100	48.18
-ROW	Jalen Suggs	G/F	6000	37.24
-ROW	Kel'el Ware	F/C	6400	35.88
-ROW	Nikola Vucevic	UTIL	3700	28.91
-ROW	Julian Champagnie	UTIL	4300	30.48
-TOTAL	Total		60000	347.06
+WHY	Leagues pool #2: FantasyLabs (support 62%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	
+ROW	RJ Barrett	SG	7100	
+ROW	Kyshawn George	SF	6300	
+ROW	Yaxel Lendeborg	PF	7500	
+ROW	Charles Bassey	C	4800	
+ROW	Immanuel Quickley	G/F	7400	
+ROW	Gui Santos	F/C	4000	
+ROW	Trae Young	UTIL	6700	
+ROW	Brandin Podziemski	UTIL	6000	
+TOTAL	Total		59800	
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3790060490
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #3: AI: League (support 49%)			
-ROW	Jalen Suggs	PG	6000	37.24
-ROW	Dylan Harper	SG	6500	40.70
-ROW	Julian Champagnie	SF	4300	30.48
-ROW	LeBron James	PF	7300	38.54
-ROW	Nikola Vucevic	C	3700	28.91
-ROW	Tyrese Maxey	G/F	8000	40.71
-ROW	Karl-Anthony Towns	F/C	9100	48.18
-ROW	Julius Randle	UTIL	7400	41.75
-ROW	Stephon Castle	UTIL	7500	45.91
-TOTAL	Total		59800	352.42
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 97/100 entered, LEAGUE)			entry 3790628395
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #3: SportsLine (support 59%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	
+ROW	RJ Barrett	SG	7100	
+ROW	Cooper Flagg	SF	11500	
+ROW	Yaxel Lendeborg	PF	7500	
+ROW	Charles Bassey	C	4800	
+ROW	Brandin Podziemski	G/F	6000	
+ROW	Naji Marshall	F/C	4400	
+ROW	Jamal Shead	UTIL	4300	
+ROW	Gui Santos	UTIL	4000	
+TOTAL	Total		59600	
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 33/100 entered, LEAGUE)			entry 3790060363
-HEAD	Optimal Lineup - MKT-only shadow	Pos	Salary	Projection
-WHY	Leagues pool #4: MKT-only shadow (support 44%)			
-ROW	Tyler Kolek	PG	3700	26.62
-ROW	Egor Demin	SG	3900	27.37
-ROW	Dylan Harper	SF	6500	40.70
-ROW	Julius Randle	PF	7400	41.75
-ROW	Nikola Vucevic	C	3700	28.91
-ROW	Jalen Suggs	G/F	6000	37.24
-ROW	Karl-Anthony Towns	F/C	9100	48.18
-ROW	Giannis Antetokounmpo	UTIL	12100	57.21
-ROW	Stephon Castle	UTIL	7500	45.91
-TOTAL	Total		59900	353.89
-END				
-ENTRY	$40K Mon NBA Floater ($10K to 1st) ($3, 15873/15873 entered - full, guaranteed, $40,000 prizes, TOURNAMENT)			entry 3790068260
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 44/100 entered, LEAGUE)			entry 3790628315
 HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	Best 4 Avg (Bro Code lineup) - replaced duplicate FantasyLabs, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3790060488)			
-ROW	Devin Booker	PG	8100	41.72
-ROW	Stephon Castle	SG	7500	45.91
-ROW	Julian Champagnie	SF	4300	30.48
-ROW	Julius Randle	PF	7400	41.75
-ROW	Karl-Anthony Towns	C	9100	48.18
-ROW	Jalen Suggs	G/F	6000	37.24
-ROW	LeBron James	F/C	7300	38.54
-ROW	Kel'el Ware	UTIL	6400	35.88
-ROW	Nikola Vucevic	UTIL	3700	28.91
-TOTAL	Total		59800	348.60
+WHY	Leagues pool #4: Best 4 Avg (support 61%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	
+ROW	RJ Barrett	SG	7100	
+ROW	Cooper Flagg	SF	11500	
+ROW	Yaxel Lendeborg	PF	7500	
+ROW	Charles Bassey	C	4800	
+ROW	Brandin Podziemski	G/F	6000	
+ROW	Jared McCain	F/C	4800	
+ROW	Jamal Shead	UTIL	4300	
+ROW	Gui Santos	UTIL	4000	
+TOTAL	Total		60000	
 END				
-ENTRY	$800 Mon NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, $800 prizes, TOURNAMENT)			entry 3790068182
-HEAD	Optimal Lineup - Max	Pos	Salary	Projection
-WHY	Tournaments pool #2: Max (support 53%)			
-ROW	Josh Giddey	PG	6400	35.83
-ROW	Stephon Castle	SG	7500	45.91
-ROW	Julian Champagnie	SF	4300	30.48
-ROW	Giannis Antetokounmpo	PF	12100	57.21
-ROW	Karl-Anthony Towns	C	9100	48.18
-ROW	Jalen Suggs	G/F	6000	37.24
-ROW	Kel'el Ware	F/C	6400	35.88
-ROW	Nikola Vucevic	UTIL	3700	28.91
-ROW	Tobias Harris	UTIL	4500	29.96
-TOTAL	Total		60000	349.59
+ENTRY	$150K Tue NBA Shot ($30K to 1st) ($6, 23651/29761 entered, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3790628728
+HEAD	Optimal Lineup - Sims	Pos	Salary	Projection
+WHY	Tournaments pool #1: Sims (support 60%)			
+ROW	Shai Gilgeous-Alexander	PG	10000	
+ROW	Ausar Thompson	SG	7600	
+ROW	RJ Barrett	SF	7100	
+ROW	Yaxel Lendeborg	PF	7500	
+ROW	Daniel Gafford	C	6000	
+ROW	Trae Young	G/F	6700	
+ROW	Charles Bassey	F/C	4800	
+ROW	Brandon Williams	UTIL	4200	
+ROW	Brandin Podziemski	UTIL	6000	
+TOTAL	Total		59900	
 END				
-ENTRY	$800 Mon NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, $800 prizes, TOURNAMENT)			entry 3790068183
-HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
-WHY	Tournaments pool #3: AI: Leverage (support 50%)			
-ROW	Jalen Suggs	PG	6000	37.24
-ROW	Dylan Harper	SG	6500	40.70
-ROW	Julian Champagnie	SF	4300	30.48
-ROW	LeBron James	PF	7300	38.54
-ROW	Karl-Anthony Towns	C	9100	48.18
-ROW	Julius Randle	G/F	7400	41.75
-ROW	Nikola Vucevic	F/C	3700	28.91
-ROW	Devin Booker	UTIL	8100	41.72
-ROW	Stephon Castle	UTIL	7500	45.91
-TOTAL	Total		59900	353.43
+ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1351/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628626
+HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
+WHY	Tournaments pool #2: My Projection (support 52%)			
+ROW	Trae Young	PG	6700	
+ROW	RJ Barrett	SG	7100	
+ROW	Cooper Flagg	SF	11500	
+ROW	Yaxel Lendeborg	PF	7500	
+ROW	Charles Bassey	C	4800	
+ROW	Brandin Podziemski	G/F	6000	
+ROW	AJ Dybantsa	F/C	6800	
+ROW	Ja'Kobe Walter	UTIL	5000	
+ROW	Duncan Robinson	UTIL	4600	
+TOTAL	Total		60000	
 END				
-ENTRY	$800 Mon NBA Swat (3 Entries Max) ($1, 952/952 entered - full, guaranteed, $800 prizes, TOURNAMENT)			entry 3790068186
-HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	Best 4 Avg (Bro Code lineup) - replaced duplicate AI: League, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3790060490)			
-ROW	Devin Booker	PG	8100	41.72
-ROW	Stephon Castle	SG	7500	45.91
-ROW	Julian Champagnie	SF	4300	30.48
-ROW	Julius Randle	PF	7400	41.75
-ROW	Karl-Anthony Towns	C	9100	48.18
-ROW	Jalen Suggs	G/F	6000	37.24
-ROW	LeBron James	F/C	7300	38.54
-ROW	Kel'el Ware	UTIL	6400	35.88
-ROW	Nikola Vucevic	UTIL	3700	28.91
-TOTAL	Total		59800	348.60
+ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1351/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628628
+HEAD	Optimal Lineup - AI: Tournament = AI: League	Pos	Salary	Projection
+WHY	Tournaments pool #3: AI: Tournament = AI: League (support 51%)			
+ROW	Immanuel Quickley	PG	7400	
+ROW	RJ Barrett	SG	7100	
+ROW	Gui Santos	SF	4000	
+ROW	Isaiah Hartenstein	PF	5900	
+ROW	Collin Murray-Boyles	C	5800	
+ROW	Brandin Podziemski	G/F	6000	
+ROW	Yaxel Lendeborg	F/C	7500	
+ROW	Charles Bassey	UTIL	4800	
+ROW	Cooper Flagg	UTIL	11500	
+TOTAL	Total		60000	
+END				
+ENTRY	$1.2K Tue NBA Swat (3 Entries Max) ($1, 1351/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3790628630
+HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
+WHY	Sims p80 (Bro Code lineup) - replaced duplicate Sims, which plays in the fuller $150K Tue NBA Shot ($30K to 1st) (entry 3790628728)			
+ROW	De'Anthony Melton	PG	4900	
+ROW	Ausar Thompson	SG	7600	
+ROW	Jared McCain	SF	4800	
+ROW	Collin Murray-Boyles	PF	5800	
+ROW	Anthony Davis	C	10300	
+ROW	Brandon Williams	G/F	4200	
+ROW	Cooper Flagg	F/C	11500	
+ROW	Charles Bassey	UTIL	4800	
+ROW	Daniel Gafford	UTIL	6000	
+TOTAL	Total		59900	
 END				
