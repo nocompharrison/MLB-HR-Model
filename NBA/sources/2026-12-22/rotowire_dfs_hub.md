@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-22 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-22 18:49 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -62,7 +62,7 @@ Dec 23 - Main Slate - 11 games - 7:00 PM (lineups pending) Main Slate - 3 games 
 Implied total vs. the slate _Lowest_ _Highest_
 **TOR @ WSH**
 O/U 221.57:00 PM ET
-RaptorsExpectedAway
+RaptorsConfirmedAway
 _Implied_**111.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
