@@ -1,8 +1,8 @@
-# NBA betting sources | Tue 12/22/2026 | updated 2026-12-22 18:08 ET
+# NBA betting sources | Tue 12/22/2026 | updated 2026-12-22 18:38 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NBABets/sources/2026-12-22/covers_top_picks.md       UPDATED (changed since 2026-12-22 16:12) 21,961 chars https://www.covers.com/nba/top-picks-dec-22-2026
-OK      NBABets/sources/2026-12-22/covers_ats_picks.md       UPDATED (changed since 2026-12-22 16:12) 20,556 chars https://www.covers.com/nba/against-the-spread-predictions-picks-dec-22-2026
-OK      NBABets/sources/2026-12-22/rotowire_bets.md          10,987 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-tuesday-dec-22-152976
-OK      NBABets/sources/2026-12-22/fanduel_research_bets.md  UPDATED (changed since 2026-12-22 16:12) 13,648 chars [today's 1 article(s)] https://www.fanduel.com/research/6-best-nba-bets-and-nba-player-props-today-for-tuesday-december-22-2026
-OK      NBABets/sources/2026-12-22/bettingpros_bets.md       UPDATED (changed since 2026-12-22 16:12) 126,113 chars [4 of 4 articles combined] https://www.bettingpros.com/articles/sports/nba/
+OK      NBABets/sources/2026-12-22/covers_top_picks.md       no changes since 2026-12-22 18:08  https://www.covers.com/nba/top-picks-dec-22-2026
+OK      NBABets/sources/2026-12-22/covers_ats_picks.md       no changes since 2026-12-22 18:08  https://www.covers.com/nba/against-the-spread-predictions-picks-dec-22-2026
+OK      NBABets/sources/2026-12-22/rotowire_bets.md          UPDATED (changed since 2026-12-22 18:08) 10,984 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-tuesday-dec-22-152976
+OK      NBABets/sources/2026-12-22/fanduel_research_bets.md  UPDATED (changed since 2026-12-22 18:08) 13,532 chars [today's 1 article(s)] https://www.fanduel.com/research/6-best-nba-bets-and-nba-player-props-today-for-tuesday-december-22-2026
+OK      NBABets/sources/2026-12-22/bettingpros_bets.md       no changes since 2026-12-22 18:08  https://www.bettingpros.com/articles/sports/nba/
