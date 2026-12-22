@@ -1,6 +1,6 @@
-# CBB transcripts | 2026-12-22 | updated 2026-12-22 14:50 ET
+# CBB transcripts | 2026-12-22 | updated 2026-12-22 17:03 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 16 files in CBB/transcripts/2026-12-22:
+# 17 files in CBB/transcripts/2026-12-22:
 CBB/transcripts/2026-12-22/35plB_D8XYM_WagerTalk_BEST_College_Basketball_BETS_TODAY_Providence_vs_Villanova_Creighton_v.txt
 CBB/transcripts/2026-12-22/7T9QSFsvyWs_WagerTalk_Tuesday_College_Basketball_Picks_4_CBB_BEST_Bets_You_CAN_T_Ignore_Toda.txt
 CBB/transcripts/2026-12-22/AMJ7MY3CMf0_PickDawgz_NCAAB_Alternate_Line_Prediction_12_22_26_The_Extendo_Clip.txt
@@ -17,29 +17,21 @@ CBB/transcripts/2026-12-22/eVGdget4Igg_FieldOf68_Kentucky_Duke_BYU_Kansas_Battle
 CBB/transcripts/2026-12-22/igBzkapZexw_PickDawgz_College_Basketball_Picks_for_Today_12_22_26_Tuesday_Best_College_Baske.txt
 CBB/transcripts/2026-12-22/jRk97p3yuq4_FieldOf68_WEEKEND_RECAP_Kentucky_s_BACK_Virginia_rolls_UConn_the_PCSA.txt
 CBB/transcripts/2026-12-22/uIsZn-A2r-c_WagerTalk_BIG_EAST_BATTLE_Creighton_vs_Xavier_Picks_Today_Tuesday_College_Basket.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-21
+CBB/transcripts/2026-12-22/wUHc8jyN-p0_TCE_College_Basketball_PICKS_ONLY_Tuesday_December_22nd_TCE_Trims.txt
 
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
-DEFER   CBSCollegeBB dD77PPuBKDE Reactions to the Protect College Sports Act of 2026 update 👀  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-UPCOMING CBSCollegeBB 1s1XG8JdR_U 🎁🎄 Holiday Mailbag Special! | Eye on College Basketball 🎁🎄  (not aired yet - scheduled for 12/23/26 9:45AM)
-NEW     CBB/transcripts/2026-12-21/JE4jFoeZ3Bg_CBSCollegeBB_Duke_dominates_Texas_Tech_INSTANT_REACTION_from_Madison_Square_Garden.txt  (3,906 words)
-NEW     CBB/transcripts/2026-12-21/vXE4rvOfk_o_CBSCollegeBB_HUGE_UPSET_George_Washington_vs_No_17_Utah_State_Full_Game_Highlights.txt  (2,776 words)
+UPCOMING CBSCollegeBB 1s1XG8JdR_U 🎁🎄 Parrish + Norlander's Annual Christmas Holiday Mailbag Sp  (not aired yet - scheduled for 12/23/26 9:30AM)
+NOCAPS  FieldOf68 n7sy1GiFH3U WCC INSIDER: Saint Mary's Jeremy Dent-Smith on hitting SEVEN  (no captions; Groq: live stream still processing - audio not final yet)
 NOCAPS  FieldOf68 jZe8MIV0CVU GOODMAN & FRIENDS! Jordan Cornette on college hoops, Ross De  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     CBB/transcripts/2026-12-22/BLOOKYGFNjc_FieldOf68_Ross_Dellenger_EXPLAINS_the_Protect_College_Sports_Act_Who_does_this_M.txt  (1,559 words)
-NEW     CBB/transcripts/2026-12-22/Hs4olF6U1Os_FieldOf68_Jordan_Cornette_Indiana_is_the_second_best_team_in_the_Big_Ten_GOODMAN.txt  (1,742 words)
-NEW     CBB/transcripts/2026-12-22/MgAxd03cAdI_FieldOf68_Cornette_UConn_or_St_John_s_who_has_a_HIGHER_tourney_ceiling_GOODMAN_F.txt  (1,589 words)
-NEW     CBB/transcripts/2026-12-22/Hbi1txvYeDo_FieldOf68_Jordan_Cornette_I_m_OBSESSED_with_this_Illini_team_and_here_s_why_GOOD.txt  (2,004 words)
-UPCOMING FieldOf68 n7sy1GiFH3U WCC INSIDER: Saint Mary's Jeremy Dent-Smith on hitting SEVEN  (not aired yet - scheduled for 12/22/26 3:00PM)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NOCAPS  TCE wUHc8jyN-p0 College Basketball PICKS ONLY - Tuesday, December 22nd | TCE  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
+NEW     CBB/transcripts/2026-12-22/wUHc8jyN-p0_TCE_College_Basketball_PICKS_ONLY_Tuesday_December_22nd_TCE_Trims.txt  (26,126 words)
+NOCAPS  TCE dOUthAsnjF4 College Basketball Picks For December 22nd - NCAA Basketball  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 UPCOMING WagerTalk BAarRI3WulE College Basketball Picks & Best Bets Today | Full Court Pres  (not aired yet - scheduled for 12/23/26 10:00AM)
 UPCOMING WagerTalk a7v3ug5xyGI College Basketball Picks & Best Bets Today | Full Court Pres  (not aired yet - scheduled for 12/23/26 10:00AM)
-NEW     CBB/transcripts/2026-12-22/uIsZn-A2r-c_WagerTalk_BIG_EAST_BATTLE_Creighton_vs_Xavier_Picks_Today_Tuesday_College_Basket.txt  (1,858 words)
-NEW     CBB/transcripts/2026-12-22/Vv_FdfRatjo_WagerTalk_College_Basketball_Picks_Best_Bets_Today_Full_Court_Press_LIVE_12_22.txt  (11,385 words)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
@@ -49,5 +41,3 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOCAPS  TCE dOUthAsnjF4 College Basketball Picks For December 22nd - NCAA Basketball  (no captions; Groq not tried: PIA VPN is connected outside this scraper and Groq blocks VPN traffic (403) - disconnect PIA or it retries next run)
-NOTE    deferred videos are picked up automatically on the next scheduled run
