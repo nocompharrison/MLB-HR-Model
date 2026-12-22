@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-22 | updated 2026-12-22 18:36 ET
+# NBA transcripts | 2026-12-22 | updated 2026-12-22 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 19 files in NBA/transcripts/2026-12-22:
 NBA/transcripts/2026-12-22/1ui3WuRlbxo_WagerTalk_Daily_Double_Pistons_vs_Thunder_Mavericks_vs_Warriors_NBA_Tuesday_BEST.txt
@@ -32,7 +32,7 @@ UPCOMING RotoGrinders n2eToMVTw3A NBA DFS Picks & Strategy for #DraftKings & #Fa
 UPCOMING RotoGrinders GaGyByruAk8 NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/23/2  (not aired yet - scheduled for 12/23/26 5:40PM)
 NOCAPS  RotoGrinders QZF8F1wZaWg NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/22/2  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  DFSArmy 3rMpmISOyO0 NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  DFSArmy 3rMpmISOyO0 NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 UPCOMING Stokastic HOlK-k3RUJY NBA DFS Live Before Lock (Saturday 12/26/26) | DraftKings &   (not aired yet - scheduled for 12/26/26 6:00PM)
 UPCOMING Stokastic fJ7tmRuqgfA NBA DFS Strategy Friday 12/25/26 | DraftKings & FanDuel NBA   (not aired yet - scheduled for 12/25/26 9:00AM)
@@ -48,7 +48,7 @@ UPCOMING SportsLine 7G-OY-jBX1E NBA Picks + College Football Bowl Bets | Early E
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-22/D24lN-yTj-0_FantasyAlarm_NBA_DFS_Picks_Today_12_22_DraftKings_Lineup_Strategy_Top_Values.txt  (10,524 words)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
