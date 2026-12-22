@@ -1,64 +1,51 @@
-# CBB transcripts | 2026-12-21 | updated 2026-12-21 17:05 ET
+# CBB transcripts | 2026-12-22 | updated 2026-12-22 11:25 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 29 files in CBB/transcripts/2026-12-21:
-CBB/transcripts/2026-12-21/-0hvpJszNME_FieldOf68_UConn_is_a_SEVERELY_limited_team_right_now_What_can_Dan_Hurley_tweak.txt
-CBB/transcripts/2026-12-21/-Qyg09T9n3M_CBSCollegeBB_Virginia_outclassed_UConn_at_Madison_Square_Garden.txt
-CBB/transcripts/2026-12-21/-Y6HuG3ZiZA_ActionNetwork_College_Basketball_Picks_Predictions_Best_Bets_For_Monday_Tuesday_Wedn.txt
-CBB/transcripts/2026-12-21/-siqBsxScc8_FieldOf68_Mark_Pope_s_influence_on_Kentucky_s_locker_room_CANNOT_be_overstated.txt
-CBB/transcripts/2026-12-21/0Cht1OQvAe4_LockedOnCBB_Kentucky_DESTROYS_North_Carolina_Is_Virginia_a_national_title_contende.txt
-CBB/transcripts/2026-12-21/4eQAvEMz0Vc_BBOC_College_Basketball_Picks_Best_Bets_for_Monday_Tuesday_Wednesday.txt
-CBB/transcripts/2026-12-21/6-OKqp0fA0Q_WagerTalk_BEST_College_Basketball_BETS_TODAY_Texas_Tech_vs_Duke_Alabama_vs_Iowa.txt
-CBB/transcripts/2026-12-21/6FZ4_NhLzSc_FieldOf68_BREAKING_DOWN_Virginia_s_win_over_UConn_with_Rob_Dauster.txt
-CBB/transcripts/2026-12-21/A6MaJLpSn1k_FieldOf68_EXCLUSIVE_Stefan_Vaaks_breaks_down_Illinois_BIG_win_over_Mizzou_in_St.txt
-CBB/transcripts/2026-12-21/Akeo-RXzMOw_CBSCollegeBB_We_were_all_TOO_QUICK_to_count_out_Kentucky_Jon_Rothstein.txt
-CBB/transcripts/2026-12-21/ApnDuZXwulw_PickDawgz_College_Basketball_Picks_for_Today_12_21_26_Monday_Best_College_Basket.txt
-CBB/transcripts/2026-12-21/BSJF040tuDg_FieldOf68_Kentucky_can_ABSOLUTELY_compete_for_the_SEC_Mark_Pope_s_INCREDIBLE_tu.txt
-CBB/transcripts/2026-12-21/F3pQNTsweig_FieldOf68_Virginia_HANDLES_UConn_in_MSG_Ryan_Odom_has_this_team_ROLLING_AFTER_DA.txt
-CBB/transcripts/2026-12-21/G7QNUsV3Kp4_CBSCollegeBB_Grant_McCasland_Breaks_Down_Duke_NCAA_Eligibility_Chaos_Life_in_the_Bi.txt
-CBB/transcripts/2026-12-21/KtbUuW3Knj0_PickDawgz_College_Basketball_Picks_Predictions_Today_12_21_26_Ron_s_Bank_Shot_Br.txt
-CBB/transcripts/2026-12-21/LbAPFp6hjfY_FieldOf68_Illinois_SURVIVES_against_Missouri_They_played_their_C_game_and_scored.txt
-CBB/transcripts/2026-12-21/PMLi7p4SdEA_FieldOf68_The_impact_of_the_PCSA_on_European_pros_with_two_former_European_pros.txt
-CBB/transcripts/2026-12-21/RDH7pV0F1Jc_FieldOf68_PREVIEW_How_Texas_Tech_can_knock_off_Duke_in_Madison_Square_Garden_AFT.txt
-CBB/transcripts/2026-12-21/WD0Gw-sGte4_FieldOf68_He_is_the_SYRACUSE_SAVIOR_Ryan_Moesch_G_Mac_will_return_the_Orange_to.txt
-CBB/transcripts/2026-12-21/Z7Lyxt9YtTI_TCE_College_Basketball_Picks_For_December_21st_NCAA_Basketball_Banter_Best.txt
-CBB/transcripts/2026-12-21/bBEBGDDijoU_FieldOf68_Here_s_why_Andrej_Stojakovic_should_be_the_FRONTRUNNER_for_NPOY_AFTER.txt
-CBB/transcripts/2026-12-21/eXwWmlHqLKQ_TCE_College_Basketball_Best_Bets_For_December_21st_Spread_Moneyline_Bettin.txt
-CBB/transcripts/2026-12-21/g_JUAPzQQkU_CBSCollegeBB_The_NO_1_REASON_Kentucky_hasn_t_lost_since_Wichita_State_Wildcats_domi.txt
-CBB/transcripts/2026-12-21/i6czo-qW9m0_FieldOf68_Is_the_PCSA_a_GOOD_or_BAD_thing_for_college_basketball_What_YOU_need_t.txt
-CBB/transcripts/2026-12-21/iB4zH74kTC0_PickDawgz_Free_CBB_Betting_Picks_Predictions_Today_12_21_2026_Brian_s_Take_it_to.txt
-CBB/transcripts/2026-12-21/k8idmFDrdAQ_FieldOf68_The_frontline_will_consistently_let_them_down_Rob_Dauster_on_North_Ca.txt
-CBB/transcripts/2026-12-21/n7YX5Hwwc-M_TCE_College_Basketball_PICKS_ONLY_Monday_December_21st_TCE_Trims.txt
-CBB/transcripts/2026-12-21/ppN17UvU2mY_WagerTalk_Monday_College_Basketball_Picks_4_Bets_You_Can_t_Ignore_Today_Mark_Zin.txt
-CBB/transcripts/2026-12-21/wnE2QJYEQ0M_CBSCollegeBB_Virginia_s_one_stumble_powers_Hoos_over_UConn_at_MSG.txt
+# 10 files in CBB/transcripts/2026-12-22:
+CBB/transcripts/2026-12-22/35plB_D8XYM_WagerTalk_BEST_College_Basketball_BETS_TODAY_Providence_vs_Villanova_Creighton_v.txt
+CBB/transcripts/2026-12-22/7T9QSFsvyWs_WagerTalk_Tuesday_College_Basketball_Picks_4_CBB_BEST_Bets_You_CAN_T_Ignore_Toda.txt
+CBB/transcripts/2026-12-22/AMJ7MY3CMf0_PickDawgz_NCAAB_Alternate_Line_Prediction_12_22_26_The_Extendo_Clip.txt
+CBB/transcripts/2026-12-22/BFFvyLDcwu0_FieldOf68_MW_INSIDER_Brayden_Fagbemi_on_UC_Davis_Mountain_West_Debut_and_Growing.txt
+CBB/transcripts/2026-12-22/JPbYDKFErbE_CBSCollegeBB_How_the_Protect_College_Sports_Act_will_ACTUALLY_change_college_basket.txt
+CBB/transcripts/2026-12-22/Z2xG1WP0_go_PickDawgz_College_Basketball_Picks_Predictions_Today_12_22_26_Ron_s_Bank_Shot_Br.txt
+CBB/transcripts/2026-12-22/aPb_fEaXKSM_LockedOnCBB_Duke_DOMINATES_Texas_Tech_Is_Alabama_in_trouble_after_fifth_loss_PCSA.txt
+CBB/transcripts/2026-12-22/eVGdget4Igg_FieldOf68_Kentucky_Duke_BYU_Kansas_Battle_for_Elite_Reclass_Candidates_NEXT_GEN.txt
+CBB/transcripts/2026-12-22/igBzkapZexw_PickDawgz_College_Basketball_Picks_for_Today_12_22_26_Tuesday_Best_College_Baske.txt
+CBB/transcripts/2026-12-22/jRk97p3yuq4_FieldOf68_WEEKEND_RECAP_Kentucky_s_BACK_Virginia_rolls_UConn_the_PCSA.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-21
 
 # this run:
-NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
-DEFER   CBSCollegeBB xil2GeIuZtg Virginia HANDLES UConn in NYC + Kentucky’s December to remem  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   CBSCollegeBB QvY57qRYHF4 College Basketball AP Top 25 Preview: Kentucky BACK in the T  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   CBSCollegeBB xosqXhHsWIk Virginia goes WIRE-TO-WIRE over UConn; Kentucky, Kansas CRUI  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   CBSCollegeBB B8xq29tsG8U Nevada vs. Loyola Chicago Basketball Highlights | Condensed   (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-UPCOMING CBSCollegeBB JE4jFoeZ3Bg Duke vs. Texas Tech INSTANT REACTION from Madison Square Gar  (not aired yet - scheduled for 12/21/26 10:00PM)
-NEW     CBB/transcripts/2026-12-21/Akeo-RXzMOw_CBSCollegeBB_We_were_all_TOO_QUICK_to_count_out_Kentucky_Jon_Rothstein.txt  (817 words)
-NEW     CBB/transcripts/2026-12-21/-Qyg09T9n3M_CBSCollegeBB_Virginia_outclassed_UConn_at_Madison_Square_Garden.txt  (1,551 words)
-UPCOMING FieldOf68 jw0yaxtGYtU WCC INSIDER: Saint Mary's Jeremy Dent-Smith on hitting SEVEN  (not aired yet - scheduled for 12/22/26 3:00PM)
-NEW     CBB/transcripts/2026-12-21/PMLi7p4SdEA_FieldOf68_The_impact_of_the_PCSA_on_European_pros_with_two_former_European_pros.txt  (5,078 words)
-NEW     CBB/transcripts/2026-12-21/6FZ4_NhLzSc_FieldOf68_BREAKING_DOWN_Virginia_s_win_over_UConn_with_Rob_Dauster.txt  (3,084 words)
-NEW     CBB/transcripts/2026-12-21/WD0Gw-sGte4_FieldOf68_He_is_the_SYRACUSE_SAVIOR_Ryan_Moesch_G_Mac_will_return_the_Orange_to.txt  (1,398 words)
-NEW     CBB/transcripts/2026-12-21/k8idmFDrdAQ_FieldOf68_The_frontline_will_consistently_let_them_down_Rob_Dauster_on_North_Ca.txt  (1,259 words)
-NEW     CBB/transcripts/2026-12-21/-siqBsxScc8_FieldOf68_Mark_Pope_s_influence_on_Kentucky_s_locker_room_CANNOT_be_overstated.txt  (1,093 words)
-NOCAPS  FieldOf68 jRk97p3yuq4 WEEKEND RECAP: Kentucky's BACK, Virginia rolls UConn, the PC  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  FieldOf68 eVGdget4Igg Kentucky, Duke, BYU & Kansas Battle for Elite Reclass Candid  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  FieldOf68 BFFvyLDcwu0 MW INSIDER: Brayden Fagbemi on UC Davis' Mountain West Debut  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  FieldOf68 0alDWA0PGcA A-10 INSIDER: George Washington's Chris Caputo on the 11-2 s  (no captions; Groq: live stream still processing - audio not final yet)
-UPCOMING FieldOf68 AXWH4-7zGUo FIELD OF 68 HOLIDAY SPECIAL: What gift will YOUR favorite te  (not aired yet - scheduled for 12/24/26 10:00AM)
+NEW     CBB/transcripts/2026-12-22/aPb_fEaXKSM_LockedOnCBB_Duke_DOMINATES_Texas_Tech_Is_Alabama_in_trouble_after_fifth_loss_PCSA.txt  (7,516 words)
+DEFER   CBSCollegeBB JE4jFoeZ3Bg Duke dominates Texas Tech | INSTANT REACTION from Madison Sq  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+DEFER   CBSCollegeBB vXE4rvOfk_o HUGE UPSET! 🚨 | George Washington vs. No. 17 Utah State | Fu  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+DEFER   CBSCollegeBB dD77PPuBKDE Reactions to the Protect College Sports Act of 2026 update 👀  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+DEFER   CBSCollegeBB aDZ8qDbvOBI Tulsa vs. San Francisco | Full Game Highlights  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2026-12-21/SgDfQ2-6Isw_CBSCollegeBB_Northern_Illinois_vs_No_11_Arizona_Full_Game_Highlights.txt  (2,777 words)
+NEW     CBB/transcripts/2026-12-21/jxvjaOB-OQ8_CBSCollegeBB_No_6_Duke_takes_down_No_16_Texas_Tech_earns_8th_straight_win.txt  (1,272 words)
+NEW     CBB/transcripts/2026-12-22/jRk97p3yuq4_FieldOf68_WEEKEND_RECAP_Kentucky_s_BACK_Virginia_rolls_UConn_the_PCSA.txt  (14,897 words)
+NEW     CBB/transcripts/2026-12-22/eVGdget4Igg_FieldOf68_Kentucky_Duke_BYU_Kansas_Battle_for_Elite_Reclass_Candidates_NEXT_GEN.txt  (6,280 words)
+NEW     CBB/transcripts/2026-12-22/BFFvyLDcwu0_FieldOf68_MW_INSIDER_Brayden_Fagbemi_on_UC_Davis_Mountain_West_Debut_and_Growing.txt  (4,101 words)
+NEW     CBB/transcripts/2026-12-21/9Ga5D9VUyrU_FieldOf68_REACTION_TO_DUKE_TEXAS_TECH_Plus_OVERREACTION_MONDAY_and_much_MORE_AFT.txt  (16,189 words)
+NEW     CBB/transcripts/2026-12-21/YbY-RpJOCB4_FieldOf68_Iowa_takes_down_Alabama_I_don_t_know_where_this_Nate_Oats_team_is_GOIN.txt  (2,077 words)
+NEW     CBB/transcripts/2026-12-21/iZbvFxag77s_FieldOf68_EXCLUSIVE_Jon_Scheyer_breaks_down_Duke_s_BIG_win_over_Texas_Tech_AFTER.txt  (1,914 words)
+NEW     CBB/transcripts/2026-12-21/5HlzT_IpORA_FieldOf68_Texas_Tech_s_BAD_night_at_MSG_A_big_loss_to_Duke_and_a_JT_Toppin_setba.txt  (2,061 words)
+NEW     CBB/transcripts/2026-12-21/dk4Jowi-9aE_FieldOf68_Duke_HAMMERS_Texas_Tech_The_Blue_Devils_are_absolutely_ROLLING_AFTER_D.txt  (2,647 words)
+NEW     CBB/transcripts/2026-12-21/0alDWA0PGcA_FieldOf68_A_10_INSIDER_George_Washington_s_Chris_Caputo_on_the_11_2_start_OT_win.txt  (5,214 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-21/Z7Lyxt9YtTI_TCE_College_Basketball_Picks_For_December_21st_NCAA_Basketball_Banter_Best.txt  (23,739 words)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
+DEFER   WagerTalk zihkeo9k0uM BEST College Basketball BETS TODAY! Texas Tech vs Duke | Nor  (per-channel cap of 6 reached - raise it in the channel list or it comes next run)
+DEFER   WagerTalk UfTcaI3Hh6g MSG SHOWDOWN! Texas Tech vs Duke Picks Today | Monday Colleg  (per-channel cap of 6 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2026-12-22/35plB_D8XYM_WagerTalk_BEST_College_Basketball_BETS_TODAY_Providence_vs_Villanova_Creighton_v.txt  (1,905 words)
+NEW     CBB/transcripts/2026-12-22/7T9QSFsvyWs_WagerTalk_Tuesday_College_Basketball_Picks_4_CBB_BEST_Bets_You_CAN_T_Ignore_Toda.txt  (1,813 words)
+NOCAPS  WagerTalk Vv_FdfRatjo College Basketball Picks & Best Bets Today | Full Court Pres  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  WagerTalk n1bV8FSmZWs College Basketball Picks & Best Bets Today | Full Court Pres  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-21/iS3RBilxDG8_WagerTalk_College_Basketball_Picks_Best_Bets_Today_Full_Court_Press_LIVE_12_21.txt  (11,266 words)
+NEW     CBB/transcripts/2026-12-21/fAI3DJHGS64_WagerTalk_College_Basketball_Picks_Best_Bets_Today_Full_Court_Press_LIVE_12_21.txt  (11,316 words)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-22/AMJ7MY3CMf0_PickDawgz_NCAAB_Alternate_Line_Prediction_12_22_26_The_Extendo_Clip.txt  (1,597 words)
+NEW     CBB/transcripts/2026-12-22/igBzkapZexw_PickDawgz_College_Basketball_Picks_for_Today_12_22_26_Tuesday_Best_College_Baske.txt  (2,706 words)
+NEW     CBB/transcripts/2026-12-22/Z2xG1WP0_go_PickDawgz_College_Basketball_Picks_Predictions_Today_12_22_26_Ron_s_Bank_Shot_Br.txt  (1,511 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -66,5 +53,7 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
+NEW     CBB/transcripts/2026-12-22/JPbYDKFErbE_CBSCollegeBB_How_the_Protect_College_Sports_Act_will_ACTUALLY_change_college_basket.txt  (6,373 words, via Groq)
+NOCAPS  TCE dOUthAsnjF4 College Basketball Picks For December 22nd - NCAA Basketball  (no captions; Groq: Groq 413: upload too large for the free tier ({"error":{"message":"Request too large for model `whisper-large-v3-turbo` in organization `org_01m4nnq2v4e198fs3ptk26d4v6` service tier `on_demand` on seconds of audio per hour (ASPH): Limit 1800, Req))
+NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
