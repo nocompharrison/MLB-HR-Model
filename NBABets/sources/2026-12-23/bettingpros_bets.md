@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-23 18:09 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-23 18:37 ET -->
 
 
 ---
@@ -57,6 +57,7 @@ San Antonio ranks sixth in scoring and third in offensive efficiency. Brooklyn h
 ### **Why bet Luka Dončić over 4.5 made 3-pointers?**
 Dončić has made at least five 3-pointers in four of his last five games and averages 15.0 attempts from deep this month. Denver allows 14.0 made 3-pointers per game, the fifth-most in the NBA.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
