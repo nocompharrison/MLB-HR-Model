@@ -1,39 +1,52 @@
-# CBB transcripts | 2026-12-22 | updated 2026-12-22 17:03 ET
+# CBB transcripts | 2026-12-23 | updated 2026-12-23 11:24 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 17 files in CBB/transcripts/2026-12-22:
-CBB/transcripts/2026-12-22/35plB_D8XYM_WagerTalk_BEST_College_Basketball_BETS_TODAY_Providence_vs_Villanova_Creighton_v.txt
-CBB/transcripts/2026-12-22/7T9QSFsvyWs_WagerTalk_Tuesday_College_Basketball_Picks_4_CBB_BEST_Bets_You_CAN_T_Ignore_Toda.txt
-CBB/transcripts/2026-12-22/AMJ7MY3CMf0_PickDawgz_NCAAB_Alternate_Line_Prediction_12_22_26_The_Extendo_Clip.txt
-CBB/transcripts/2026-12-22/BFFvyLDcwu0_FieldOf68_MW_INSIDER_Brayden_Fagbemi_on_UC_Davis_Mountain_West_Debut_and_Growing.txt
-CBB/transcripts/2026-12-22/BLOOKYGFNjc_FieldOf68_Ross_Dellenger_EXPLAINS_the_Protect_College_Sports_Act_Who_does_this_M.txt
-CBB/transcripts/2026-12-22/Hbi1txvYeDo_FieldOf68_Jordan_Cornette_I_m_OBSESSED_with_this_Illini_team_and_here_s_why_GOOD.txt
-CBB/transcripts/2026-12-22/Hs4olF6U1Os_FieldOf68_Jordan_Cornette_Indiana_is_the_second_best_team_in_the_Big_Ten_GOODMAN.txt
-CBB/transcripts/2026-12-22/JPbYDKFErbE_CBSCollegeBB_How_the_Protect_College_Sports_Act_will_ACTUALLY_change_college_basket.txt
-CBB/transcripts/2026-12-22/MgAxd03cAdI_FieldOf68_Cornette_UConn_or_St_John_s_who_has_a_HIGHER_tourney_ceiling_GOODMAN_F.txt
-CBB/transcripts/2026-12-22/Vv_FdfRatjo_WagerTalk_College_Basketball_Picks_Best_Bets_Today_Full_Court_Press_LIVE_12_22.txt
-CBB/transcripts/2026-12-22/Z2xG1WP0_go_PickDawgz_College_Basketball_Picks_Predictions_Today_12_22_26_Ron_s_Bank_Shot_Br.txt
-CBB/transcripts/2026-12-22/aPb_fEaXKSM_LockedOnCBB_Duke_DOMINATES_Texas_Tech_Is_Alabama_in_trouble_after_fifth_loss_PCSA.txt
-CBB/transcripts/2026-12-22/eVGdget4Igg_FieldOf68_Kentucky_Duke_BYU_Kansas_Battle_for_Elite_Reclass_Candidates_NEXT_GEN.txt
-CBB/transcripts/2026-12-22/igBzkapZexw_PickDawgz_College_Basketball_Picks_for_Today_12_22_26_Tuesday_Best_College_Baske.txt
-CBB/transcripts/2026-12-22/jRk97p3yuq4_FieldOf68_WEEKEND_RECAP_Kentucky_s_BACK_Virginia_rolls_UConn_the_PCSA.txt
-CBB/transcripts/2026-12-22/uIsZn-A2r-c_WagerTalk_BIG_EAST_BATTLE_Creighton_vs_Xavier_Picks_Today_Tuesday_College_Basket.txt
-CBB/transcripts/2026-12-22/wUHc8jyN-p0_TCE_College_Basketball_PICKS_ONLY_Tuesday_December_22nd_TCE_Trims.txt
+# 17 files in CBB/transcripts/2026-12-23:
+CBB/transcripts/2026-12-23/0MqjcHz4ArA_FieldOf68_Malachi_Moreno_ADMITS_Kentucky_wasn_t_taking_Sacred_Heart_seriously_FA.txt
+CBB/transcripts/2026-12-23/1Qurlsfhsl0_PickDawgz_College_Basketball_Picks_Predictions_Today_12_23_26_Ron_s_Bank_Shot_Br.txt
+CBB/transcripts/2026-12-23/7HI0_qC9NAU_FieldOf68_PANIC_METER_Reassessing_North_Carolina_expectations_for_the_new_year_A.txt
+CBB/transcripts/2026-12-23/AZaf9jjq0mY_TCE_College_Basketball_Best_Bets_For_December_23rd_Spread_Moneyline_Bettin.txt
+CBB/transcripts/2026-12-23/BmfpMOFgjek_FieldOf68_The_Class_of_22_are_ELIGIBLE_RJ_Godfrey_is_a_GAME_CHANGER_for_Arizona.txt
+CBB/transcripts/2026-12-23/HYop2T4yOJg_WagerTalk_BEST_College_Basketball_BETS_TODAY_Marquette_vs_Butler_Idaho_vs_Arizon.txt
+CBB/transcripts/2026-12-23/OB8BOxJo0P0_TCE_College_Basketball_PICKS_ONLY_Wednesday_December_23rd_TCE_Trims.txt
+CBB/transcripts/2026-12-23/VSScRnhEB8I_FieldOf68_PANIC_METER_How_does_Seth_Trimble_s_eligibility_impact_Louisville_s_ce.txt
+CBB/transcripts/2026-12-23/a7v3ug5xyGI_WagerTalk_College_Basketball_Picks_Best_Bets_Today_Full_Court_Press_LIVE_12_23.txt
+CBB/transcripts/2026-12-23/jZe8MIV0CVU_FieldOf68_GOODMAN_FRIENDS_Jordan_Cornette_on_college_hoops_Ross_Dellenger_on_the.txt
+CBB/transcripts/2026-12-23/jcecaxylw_M_WagerTalk_Wednesday_College_Basketball_Picks_4_CBB_BEST_Bets_You_CAN_T_Ignore_To.txt
+CBB/transcripts/2026-12-23/miXOwj5nVxM_FieldOf68_Teams_we_are_BUYING_heading_into_the_new_year_Kentucky_stock_is_WAY_up.txt
+CBB/transcripts/2026-12-23/n7sy1GiFH3U_FieldOf68_WCC_INSIDER_Saint_Mary_s_Jeremy_Dent_Smith_on_hitting_SEVEN_threes_aga.txt
+CBB/transcripts/2026-12-23/t4O8JqPVigQ_FieldOf68_Who_will_EMERGE_from_the_middle_of_the_Big_East_Xavier_and_Villanova_g.txt
+CBB/transcripts/2026-12-23/uVVd2APwxRc_LockedOnCBB_College_basketball_s_biggest_grievances_Thoughts_on_PCSA_s_internation.txt
+CBB/transcripts/2026-12-23/wIahGUSD7dE_PickDawgz_College_Basketball_Picks_for_Today_12_23_26_Wednesday_Best_College_Bas.txt
+CBB/transcripts/2026-12-23/zrK_wLSxMJk_FieldOf68_PANIC_METER_What_is_this_Arkansas_team_s_TRUE_ceiling_this_season_AFTE.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-22
 
 # this run:
-NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
-UPCOMING CBSCollegeBB 1s1XG8JdR_U 🎁🎄 Parrish + Norlander's Annual Christmas Holiday Mailbag Sp  (not aired yet - scheduled for 12/23/26 9:30AM)
-NOCAPS  FieldOf68 n7sy1GiFH3U WCC INSIDER: Saint Mary's Jeremy Dent-Smith on hitting SEVEN  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  FieldOf68 jZe8MIV0CVU GOODMAN & FRIENDS! Jordan Cornette on college hoops, Ross De  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-23/uVVd2APwxRc_LockedOnCBB_College_basketball_s_biggest_grievances_Thoughts_on_PCSA_s_internation.txt  (6,324 words)
+NOCAPS  CBSCollegeBB 1s1XG8JdR_U 🎁🎄 Parrish + Norlander's Annual Christmas Holiday Mailbag Sp  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-23/n7sy1GiFH3U_FieldOf68_WCC_INSIDER_Saint_Mary_s_Jeremy_Dent_Smith_on_hitting_SEVEN_threes_aga.txt  (5,531 words)
+NEW     CBB/transcripts/2026-12-23/jZe8MIV0CVU_FieldOf68_GOODMAN_FRIENDS_Jordan_Cornette_on_college_hoops_Ross_Dellenger_on_the.txt  (13,899 words)
+NOCAPS  FieldOf68 _uCCb0wA0fc REACTION TO TUESDAY'S ACTION Providence-Villanova, Creighton  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-23/0MqjcHz4ArA_FieldOf68_Malachi_Moreno_ADMITS_Kentucky_wasn_t_taking_Sacred_Heart_seriously_FA.txt  (2,060 words)
+NEW     CBB/transcripts/2026-12-23/zrK_wLSxMJk_FieldOf68_PANIC_METER_What_is_this_Arkansas_team_s_TRUE_ceiling_this_season_AFTE.txt  (1,131 words)
+NEW     CBB/transcripts/2026-12-23/VSScRnhEB8I_FieldOf68_PANIC_METER_How_does_Seth_Trimble_s_eligibility_impact_Louisville_s_ce.txt  (1,426 words)
+NEW     CBB/transcripts/2026-12-23/7HI0_qC9NAU_FieldOf68_PANIC_METER_Reassessing_North_Carolina_expectations_for_the_new_year_A.txt  (1,097 words)
+NEW     CBB/transcripts/2026-12-23/miXOwj5nVxM_FieldOf68_Teams_we_are_BUYING_heading_into_the_new_year_Kentucky_stock_is_WAY_up.txt  (2,540 words)
+NEW     CBB/transcripts/2026-12-23/t4O8JqPVigQ_FieldOf68_Who_will_EMERGE_from_the_middle_of_the_Big_East_Xavier_and_Villanova_g.txt  (2,504 words)
+NEW     CBB/transcripts/2026-12-23/BmfpMOFgjek_FieldOf68_The_Class_of_22_are_ELIGIBLE_RJ_Godfrey_is_a_GAME_CHANGER_for_Arizona.txt  (1,650 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-22/wUHc8jyN-p0_TCE_College_Basketball_PICKS_ONLY_Tuesday_December_22nd_TCE_Trims.txt  (26,126 words)
-NOCAPS  TCE dOUthAsnjF4 College Basketball Picks For December 22nd - NCAA Basketball  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
+NEW     CBB/transcripts/2026-12-23/AZaf9jjq0mY_TCE_College_Basketball_Best_Bets_For_December_23rd_Spread_Moneyline_Bettin.txt  (1,434 words)
+NEW     CBB/transcripts/2026-12-23/OB8BOxJo0P0_TCE_College_Basketball_PICKS_ONLY_Wednesday_December_23rd_TCE_Trims.txt  (4,297 words)
+NOCAPS  TCE UVgrS4nrMas College Basketball Picks For December 23rd - NCAA Basketball  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-UPCOMING WagerTalk BAarRI3WulE College Basketball Picks & Best Bets Today | Full Court Pres  (not aired yet - scheduled for 12/23/26 10:00AM)
-UPCOMING WagerTalk a7v3ug5xyGI College Basketball Picks & Best Bets Today | Full Court Pres  (not aired yet - scheduled for 12/23/26 10:00AM)
+NEW     CBB/transcripts/2026-12-23/HYop2T4yOJg_WagerTalk_BEST_College_Basketball_BETS_TODAY_Marquette_vs_Butler_Idaho_vs_Arizon.txt  (1,815 words)
+NEW     CBB/transcripts/2026-12-22/n1bV8FSmZWs_WagerTalk_College_Basketball_Picks_Best_Bets_Today_Full_Court_Press_LIVE_12_22.txt  (11,487 words)
+NOCAPS  WagerTalk BAarRI3WulE College Basketball Picks & Best Bets Today | Full Court Pres  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-22/ue_4uJJ_Yqw_WagerTalk_LATE_NIGHT_CBB_Picks_Western_Michigan_vs_USC_Alabama_State_vs_Hawaii_N.txt  (1,667 words)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-23/wIahGUSD7dE_PickDawgz_College_Basketball_Picks_for_Today_12_23_26_Wednesday_Best_College_Bas.txt  (3,043 words)
+NEW     CBB/transcripts/2026-12-23/1Qurlsfhsl0_PickDawgz_College_Basketball_Picks_Predictions_Today_12_23_26_Ron_s_Bank_Shot_Br.txt  (1,572 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -41,3 +54,7 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOCAPS  TCE dOUthAsnjF4 College Basketball Picks For December 22nd - NCAA Basketball  (no captions; Groq: Groq 413: upload too large for the free tier ({"error":{"message":"Request too large for model `whisper-large-v3-turbo` in organization `org_01m4nnq2v4e198fs3ptk26d4v6` service tier `on_demand` on seconds of audio per hour (ASPH): Limit 1800, Req))
+NEW     CBB/transcripts/2026-12-23/a7v3ug5xyGI_WagerTalk_College_Basketball_Picks_Best_Bets_Today_Full_Court_Press_LIVE_12_23.txt  (10,399 words, via Groq)
+NEW     CBB/transcripts/2026-12-23/jcecaxylw_M_WagerTalk_Wednesday_College_Basketball_Picks_4_CBB_BEST_Bets_You_CAN_T_Ignore_To.txt  (1,968 words, via Groq)
+NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
