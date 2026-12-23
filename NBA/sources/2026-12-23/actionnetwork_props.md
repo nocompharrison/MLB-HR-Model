@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-5-bets-for-wednesday-december-23 | fetched: 2026-12-23 18:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-5-bets-for-wednesday-december-23 | fetched: 2026-12-23 18:34 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -81,17 +81,6 @@ _**If you want more picks for this game, read our full[Rockets vs 76ers betting 
 [Joe Dellera](https://www.actionnetwork.com/picks/profile/JoeDellera)
 Last 30d: 46-44-1 (-0.9u)
 Follow
-![DEN](https://assets.actionnetwork.com/725847_nba_den_150x150.png)
-![LAL](https://assets.actionnetwork.com/758536_Lakers.png)
-Nuggets @ Lakers Picks
-Today
-/
-10:00 PM on Amazon Prime Video
-•
-11.2k bets
-W.Kessler Double-Double Yes
--109 (1u)
-Copy Bet
 ![HOU](https://static.sprtactn.co/teamlogos/nba/100/hou.png)
 ![PHI](https://static.sprtactn.co/teamlogos/nba/100/phi.png)
 Rockets @ 76ers Picks
@@ -99,7 +88,7 @@ Today
 /
 7:30 PM on Amazon Prime Video
 •
-11.1k bets
+12.4k bets
 A.Thompson o16.5 Pts
 -120 (1u)
 ![bet365 NJ](https://assets.actionnetwork.com/240081_Bet365ALT.png)
@@ -107,6 +96,17 @@ Bet Now
 Copy Bet
 https://www.actionnetwork.com/nba/nba-best-bets-for-rockets-vs-76ers-lakers-vs-nuggets-more-wednesday-december-23
 More
+![DEN](https://assets.actionnetwork.com/725847_nba_den_150x150.png)
+![LAL](https://assets.actionnetwork.com/758536_Lakers.png)
+Nuggets @ Lakers Picks
+Today
+/
+10:00 PM on Amazon Prime Video
+•
+12.2k bets
+W.Kessler Double-Double Yes
+-109 (1u)
+Copy Bet
 See All
 ## Timberwolves vs Bucks Player Prop Pick
 [![Minnesota Timberwolves Logo](https://images.actionnetwork.com/blog/2023/08/nba-updated-logo-minnesota-timberwolves.png)](https://www.actionnetwork.com/nba/odds/minnesota-timberwolves)
@@ -204,22 +204,22 @@ Keyonte George Over 24.5 Points & Assists (-118)
 NBA
 [NBA Best Bets for Sixers vs Rockets, Nuggets vs Lakers, More (Dec. 23)](https://www.actionnetwork.com/nba/nba-best-bets-for-rockets-vs-76ers-lakers-vs-nuggets-more-wednesday-december-23)
 Action Network Staff
-3 hours ago
+4 hours ago
 [![NBA Prop Ladders & Escalators for Jalen Suggs \(+348\), Kyshawn George \(+213\) on Dec. 23](https://images.actionnetwork.com/blog/2026/12/NBAEscalator-12232026.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-wednesday-december-23)
 NBA
 [NBA Prop Ladders & Escalators for Jalen Suggs (+348), Kyshawn George (+213) on Dec. 23](https://www.actionnetwork.com/nba/nba-prop-ladders-escalator-picks-for-wednesday-december-23)
 Ameer Tyree
-4 hours ago
+5 hours ago
 [![Rockets vs 76ers Prediction, Pick, NBA Odds for Wednesday, December 23](https://images.actionnetwork.com/blog/2026/12/Rockets-76ers-12232026.jpg)](https://www.actionnetwork.com/nba/houston-rockets-vs-philadelphia-76ers-prediction-pick-nba-odds-for-wednesday-december-23)
 NBA
 [Rockets vs 76ers Prediction, Pick, NBA Odds for Wednesday, December 23](https://www.actionnetwork.com/nba/houston-rockets-vs-philadelphia-76ers-prediction-pick-nba-odds-for-wednesday-december-23)
 Doug Kezirian
-8 hours ago
+9 hours ago
 [![Trail Blazers vs Celtics Prediction, Pick, NBA Odds for Wednesday, December 23](https://images.actionnetwork.com/blog/2026/12/Blazers-Celtics-12232026.jpg)](https://www.actionnetwork.com/nba/portland-trail-blazers-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-23)
 NBA
 [Trail Blazers vs Celtics Prediction, Pick, NBA Odds for Wednesday, December 23](https://www.actionnetwork.com/nba/portland-trail-blazers-vs-boston-celtics-prediction-pick-nba-odds-for-wednesday-december-23)
 Joe Dellera
-8 hours ago
+9 hours ago
 [![NBA Moneyline Parlay: +730 Prediction for Wednesday, December 23](https://images.actionnetwork.com/blog/2026/12/NBA-Moneyline-12.23.26.jpg)](https://www.actionnetwork.com/nba/nba-moneyline-parlay-730-prediction-for-wednesday-december-23)
 NBA
 [NBA Moneyline Parlay: +730 Prediction for Wednesday, December 23](https://www.actionnetwork.com/nba/nba-moneyline-parlay-730-prediction-for-wednesday-december-23)
@@ -229,7 +229,7 @@ Ryan Minion
 NBA
 [Hornets vs Magic Predictions, Odds, NBA Picks: Take Advantage of the Injury Report](https://www.actionnetwork.com/nba/charlotte-hornets-vs-orlando-magic-prediction-pick-nba-odds-for-wednesday-december-23)
 Bryan Fonseca
-23 mins ago
+53 mins ago
 [![Spurs vs Nets Prediction, Pick, NBA Odds for Wednesday, December 23](https://images.actionnetwork.com/blog/2026/12/Spurs-vs-Nets-12.23.26.jpg)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-brooklyn-nets-prediction-pick-nba-odds-wednesday-december-23)
 NBA
 [Spurs vs Nets Prediction, Pick, NBA Odds for Wednesday, December 23](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-brooklyn-nets-prediction-pick-nba-odds-wednesday-december-23)
@@ -257,5 +257,5 @@ Doug Kezirian
 8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=27d59068-e193-4f83-a33d-7bb2ce454b49&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b847c907-5e3b-4103-ad59-594024151dcb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-bets-for-wednesday-december-23&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=246&tw_session_id=1798066976146-62951830&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=27d59068-e193-4f83-a33d-7bb2ce454b49&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b847c907-5e3b-4103-ad59-594024151dcb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-bets-for-wednesday-december-23&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=246&tw_session_id=1798066976146-62951830&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=da32dbf5-557f-44f8-b7b2-0c0b85202eab&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b847c907-5e3b-4103-ad59-594024151dcb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-bets-for-wednesday-december-23&tw_engaged_ms=7372&tw_iframe_status=0&tw_pid_src=2&tw_session_count=246&tw_session_id=1798066976146-62951830&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=da32dbf5-557f-44f8-b7b2-0c0b85202eab&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b847c907-5e3b-4103-ad59-594024151dcb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-bets-for-wednesday-december-23&tw_engaged_ms=7372&tw_iframe_status=0&tw_pid_src=2&tw_session_count=246&tw_session_id=1798066976146-62951830&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=8234894b-41b0-4595-ac66-87fed1ddb92d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d509757c-0df7-4d65-b813-3e3b2b109605&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-bets-for-wednesday-december-23&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=246&tw_session_id=1798066976146-62951830&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=8234894b-41b0-4595-ac66-87fed1ddb92d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d509757c-0df7-4d65-b813-3e3b2b109605&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-bets-for-wednesday-december-23&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=246&tw_session_id=1798066976146-62951830&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=89a1b13d-d8a8-48d5-8b7f-62cff6ec91e3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d509757c-0df7-4d65-b813-3e3b2b109605&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-bets-for-wednesday-december-23&tw_engaged_ms=7460&tw_iframe_status=0&tw_pid_src=2&tw_session_count=246&tw_session_id=1798066976146-62951830&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=89a1b13d-d8a8-48d5-8b7f-62cff6ec91e3&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=d509757c-0df7-4d65-b813-3e3b2b109605&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-5-bets-for-wednesday-december-23&tw_engaged_ms=7460&tw_iframe_status=0&tw_pid_src=2&tw_session_count=246&tw_session_id=1798066976146-62951830&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-23 18:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-23 18:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Aday Mara](https://images.fantasypros.com/images/players/nba/6523/headshot/100x100.png)](https://www.fantasypros.com/nba/players/aday-mara.php)
+C - OKC
+[» Rankings](https://www.fantasypros.com/nba/players/aday-mara.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/aday-mara.php)  
+[» More News](https://www.fantasypros.com/nba/news/aday-mara.php)
+[Aday Mara flirts with triple-double off bench Tuesday](https://www.fantasypros.com/nba/news/628847/aday-mara-flirts-with-triple-double-off-bench-tuesday.php)  
+
+Wed, Dec 23rd 6:02pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Aday Mara flirted with a triple-double off of the bench for the Thunder Tuesday night, dishing out six assists, grabbing seven rebounds, and scoring 16 points (8-9 FG) while also recording one steal and blocking two shots in a 127-117 loss to the Pistons.
+**_Fantasy Impact:_** Mara continues a modest stretch on both ends of the floor, finishing with four or more rebounds and six or more points in each of his last five games. The rookie has rewarded head coach Mark Daigneault with another impactful option when on the floor as part of an injury-riddled Oklahoma City lineup, averaging 11.2 points, 7.7 rebounds, and 1.7 blocks per game to go along with a usage rate of 18.3% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Shai Gilgeous-Alexander](https://images.fantasypros.com/images/players/nba/3485/headshot/100x100.png)](https://www.fantasypros.com/nba/players/shai-gilgeous-alexander.php)
+G - OKC
+[» Rankings](https://www.fantasypros.com/nba/players/shai-gilgeous-alexander.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/shai-gilgeous-alexander.php)  
+[» More News](https://www.fantasypros.com/nba/news/shai-gilgeous-alexander.php)
+[Shai Gilgeous-Alexander fills stat sheet Tuesday against Pistons](https://www.fantasypros.com/nba/news/628846/shai-gilgeous-alexander-fills-stat-sheet-tuesday-against-pistons.php)  
+
+Wed, Dec 23rd 5:58pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Shai Gilgeous-Alexander filled the stat sheet for the Thunder Tuesday night, dishing out four assists, recording three steals, blocking three shots, grabbing two rebounds, and scoring 31 points (10-27 FG, 1-3 3PT, 10-10 FT) in a 127-117 loss to the Pistons.
+**_Fantasy Impact:_** Gilgeous-Alexander continues an impactful stretch on the offensive end of the floor, dishing out four or more assists and scoring 20 or more points in each of his last five games. The superstar guard continues to carry a shorthanded Oklahoma City starting five with reliable production on a nightly basis, averaging 30.9 points, 4.1 rebounds, and 5.1 assists per game while carrying a 35.1% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Isaiah Hartenstein](https://images.fantasypros.com/images/players/nba/3333/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-hartenstein.php)
 C - OKC
 [» Rankings](https://www.fantasypros.com/nba/players/isaiah-hartenstein.php)  
@@ -256,34 +284,6 @@ Wed, Dec 23rd 3:05pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Jakob Poeltl is listed as questionable for Wednesday’s game against the Grizzlies. 
 **_Fantasy Impact:_** Poeltl is looking to avoid missing a third straight game. Collin Murray-Boyles has been starting in his place.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Tyler Herro](https://images.fantasypros.com/images/players/nba/4496/headshot/100x100.png)](https://www.fantasypros.com/nba/players/tyler-herro.php)
-G - MIL
-[» Rankings](https://www.fantasypros.com/nba/players/tyler-herro.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/tyler-herro.php)  
-[» More News](https://www.fantasypros.com/nba/news/tyler-herro.php)
-[Tyler Herro (spine) ruled out Wednesday ](https://www.fantasypros.com/nba/news/628776/tyler-herro-spine-ruled-out-wednesday.php)  
-
-Wed, Dec 23rd 3:03pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Tyler Herro has been ruled out for Wednesday’s game against the Timberwolves. 
-**_Fantasy Impact:_** Herro will remain sidelined for a fourth straight game. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kelly Oubre Jr.](https://images.fantasypros.com/images/players/nba/3030/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kelly-oubre.php)
-F - IND
-[» Rankings](https://www.fantasypros.com/nba/players/kelly-oubre.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kelly-oubre.php)  
-[» More News](https://www.fantasypros.com/nba/news/kelly-oubre.php)
-[Kelly Oubre Jr. (illness) now questionable Wednesday ](https://www.fantasypros.com/nba/news/628775/kelly-oubre-jr-illness-now-questionable-wednesday.php)  
-
-Wed, Dec 23rd 3:03pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Kelly Oubre Jr. is now questionable for Wednesday’s game against the Suns. 
-**_Fantasy Impact:_** Oubre is a late addition to the injury report due to an illness. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
