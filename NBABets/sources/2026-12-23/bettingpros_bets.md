@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-23 11:11 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-23 16:12 ET -->
 
 
 ---
@@ -57,7 +57,7 @@ San Antonio ranks sixth in scoring and third in offensive efficiency. Brooklyn h
 ### **Why bet Luka Dončić over 4.5 made 3-pointers?**
 Dončić has made at least five 3-pointers in four of his last five games and averages 15.0 attempts from deep this month. Denver allows 14.0 made 3-pointers per game, the fifth-most in the NBA.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)![](https://sync.smartadserver.com/getuid?url=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fsmart_match%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26sas_uid%3D%5bsas_uid%5d&gdpr=0)![](https://bh.contextweb.com/bh/rtset?pid=562316&ev=1&rurl=https://ids.ad.gt/api/v1/ppnt_match?uid=%%VGUID%%&id=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://sync.1rx.io/usersync/audigent/0?dspret=1&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Funruly%3Fid%3DAU1D-0100-001795108161-4LBAS5XA-X9W4%26unruly_id%3D%5BRX_UUID%5D&gdpr=0)![](https://ssum-sec.casalemedia.com/ium?sourceid=15&uid=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k&gdpr=0)![](https://onetag-sys.com/match/?int_id=180&uid=AU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)![](https://dpm.demdex.net/ibs:dpid=348447&dpuuid=AU1D-0100-001795108161-4LBAS5XA-X9W4&redir=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fadb_match%3Fadb%3D%24%7BDD_UUID%7D%26id%3DAU1D-0100-001795108161-4LBAS5XA-X9W4&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -758,19 +758,19 @@ Loading...
 
 [NBA Picks & Predictions: Wednesday (12/23)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-23/)
 
-[3 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[8 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
 [![Image 21: Article image](https://www.bettingpros.com/img/VJ_Edgecombe_76ers_3-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-rockets-vs-76ers-nba-props-picks-predictions-wednesday-december-23-2026/)
 
 [Best Rockets vs. 76ers NBA Props, Picks & Predictions (Wednesday)](https://www.bettingpros.com/articles/best-rockets-vs-76ers-nba-props-picks-predictions-wednesday-december-23-2026/)
 
-[3 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[8 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 [![Image 22: Article image](https://www.bettingpros.com/img/Matt_Boldy_Wild_4-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-22/)
 
 [NHL Picks & Predictions: Tuesday (12/22)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-22/)
 
-[22 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+[1 day ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
 
 [![Image 23: Article image](https://www.bettingpros.com/img/Connor_Walendzak_toledo_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-tuesday-12-22-2026/)
 
@@ -798,7 +798,7 @@ Loading...
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 Bankroll Management Tips](https://www.bettingpros.com/articles/the-importance-of-bankroll-management-in-sports-betting/)
+*   [Betting 101 10 Mistakes to Avoid](https://www.bettingpros.com/articles/top-10-mistakes-that-sports-bettors-should-avoid/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -855,8 +855,6 @@ BettingPros App Betting Systems![Image 26: Line alert example image](https://www
 
  Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
-
-![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798042274-YPA8L5HO-UUYH)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798042274-YPA8L5HO-UUYH&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798042274-YPA8L5HO-UUYH%26auid%3DAU1D-0100-001798042274-YPA8L5HO-UUYH&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798042274-YPA8L5HO-UUYH&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798042274-YPA8L5HO-UUYH&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798042274-YPA8L5HO-UUYH&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798042274-YPA8L5HO-UUYH&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798042274-YPA8L5HO-UUYH%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODA0MjI3NC1ZUEE4TDVITy1VVVlI&id=AU1D-0100-001798042274-YPA8L5HO-UUYH&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798042274-YPA8L5HO-UUYH)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798042274-YPA8L5HO-UUYH&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798042274-YPA8L5HO-UUYH%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 
@@ -1557,19 +1555,19 @@ Loading...
 
 [NBA Picks & Predictions: Wednesday (12/23)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-23/)
 
-[3 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[8 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
 [![Image 21: Article image](https://www.bettingpros.com/img/nikola_jokic_nuggets-3-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-nuggets-vs-lakers-nba-props-picks-predictions-wednesday-december-23-2026/)
 
 [Best Nuggets vs. Lakers NBA Props, Picks & Predictions (Wednesday)](https://www.bettingpros.com/articles/best-nuggets-vs-lakers-nba-props-picks-predictions-wednesday-december-23-2026/)
 
-[3 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[8 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 [![Image 22: Article image](https://www.bettingpros.com/img/Matt_Boldy_Wild_4-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-22/)
 
 [NHL Picks & Predictions: Tuesday (12/22)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-22/)
 
-[22 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+[1 day ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
 
 [![Image 23: Article image](https://www.bettingpros.com/img/Connor_Walendzak_toledo_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-tuesday-12-22-2026/)
 
@@ -1597,7 +1595,7 @@ Loading...
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 Teasers Strategy Guide](https://www.bettingpros.com/articles/teasers-strategy-guide-for-sports-betting/)
+*   [Betting 101 10 Mistakes to Avoid](https://www.bettingpros.com/articles/top-10-mistakes-that-sports-bettors-should-avoid/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -1655,5 +1653,5 @@ BettingPros App Betting Systems![Image 26: Line alert example image](https://www
  Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
 
-![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798042293-HA6WHFN7-7OVH)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798042293-HA6WHFN7-7OVH&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798042293-HA6WHFN7-7OVH%26auid%3DAU1D-0100-001798042293-HA6WHFN7-7OVH&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798042293-HA6WHFN7-7OVH&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798042293-HA6WHFN7-7OVH&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798042293-HA6WHFN7-7OVH&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798042293-HA6WHFN7-7OVH&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798042293-HA6WHFN7-7OVH%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODA0MjI5My1IQTZXSEZONy03T1ZI&id=AU1D-0100-001798042293-HA6WHFN7-7OVH&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798042293-HA6WHFN7-7OVH)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798042293-HA6WHFN7-7OVH&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798042293-HA6WHFN7-7OVH%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798060336-JGX790VK-RIMV)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798060336-JGX790VK-RIMV&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798060336-JGX790VK-RIMV%26auid%3DAU1D-0100-001798060336-JGX790VK-RIMV&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798060336-JGX790VK-RIMV&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798060336-JGX790VK-RIMV&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798060336-JGX790VK-RIMV&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798060336-JGX790VK-RIMV&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798060336-JGX790VK-RIMV%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODA2MDMzNi1KR1g3OTBWSy1SSU1W&id=AU1D-0100-001798060336-JGX790VK-RIMV&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798060336-JGX790VK-RIMV)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798060336-JGX790VK-RIMV&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798060336-JGX790VK-RIMV%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
