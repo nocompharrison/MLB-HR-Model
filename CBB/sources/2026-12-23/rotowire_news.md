@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-23 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-23 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,84 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Butler](https://assets.rotowire.com/images/teamlogo/cbasketball/Butler.png?v=16)
+[Jalen Jackson](https://www.rotowire.com/cbasketball/player/jalen-jackson-21396)
+Clear concussion protocol, will be available
+**G** Butler
+December 23, 2026
+Jackson (concussion) is [available](https://x.com/ButlerMBB/status/2135850433944154467) for Wednesday's game against Marquette.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Marquette](https://assets.rotowire.com/images/teamlogo/cbasketball/Marquette.png?v=16)
+[Colin Porter](https://www.rotowire.com/cbasketball/player/colin-porter-21121)
+Will play rest of season
+**G** Marquette
+December 23, 2026
+Porter is officially eligible for the rest of the season, [Ben Steele of the Milwaukee Journal Sentinel](https://x.com/BenSteeleMJS/status/2135780681816944665) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Providence](https://assets.rotowire.com/images/teamlogo/cbasketball/Providence.png?v=16)
+[Derek Simpson](https://www.rotowire.com/cbasketball/player/derek-simpson-20395)
+Cleared to play for Providence
+**G** Providence
+December 23, 2026
+Simpson is eligible to play for Providence, [Kevin McNamara of Kevin McSports.com](https://x.com/KevinMcNamara33/status/2135830901296693629) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Marquette](https://assets.rotowire.com/images/teamlogo/cbasketball/Marquette.png?v=16)
+[Nigel James](https://www.rotowire.com/cbasketball/player/nigel-james-25834)
+Out multiple weeks
+**G** Marquette
+Hand
+December 23, 2026
+James [will be sidelined](https://x.com/MarquetteMBB/status/2135828514657984603) for multiple weeks due to a right hand injury.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Fresno State](https://assets.rotowire.com/images/teamlogo/cbasketball/Fresno-State.png?v=16)
+[KJ Perry](https://www.rotowire.com/cbasketball/player/kj-perry-26324)
+Misses Tuesday's contest
+**G** Fresno State
+Undisclosed
+December 23, 2026
+Perry didn't play in Tuesday's 68-56 win over UC Santa Barbara due to an injury suffered Saturday against Sacramento State, [Jackson Moore of 247Sports.com](https://247sports.com/college/fresno-state/article/fresno-state-basketball-ucsb-recap-rebounds-with-best-win-of-season-68-56-uc-santa-barbara-294775038/) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Fresno State](https://assets.rotowire.com/images/teamlogo/cbasketball/Fresno-State.png?v=16)
+[Bradey Henige](https://www.rotowire.com/cbasketball/player/bradey-henige-24686)
+Sidelined with injury
+**F** Fresno State
+Undisclosed
+December 23, 2026
+Henige missed Tuesday's 68-56 win over UC Santa Barbara due to an injury sustained Saturday against Sacramento State, [Jackson Moore of 247Sports.com](https://247sports.com/college/fresno-state/article/fresno-state-basketball-ucsb-recap-rebounds-with-best-win-of-season-68-56-uc-santa-barbara-294775038/) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
+[Anthony Robinson](https://www.rotowire.com/cbasketball/player/anthony-robinson-22600)
+Dealing with undisclosed injury
+**G** Florida State
+Undisclosed
+December 23, 2026
+Robinson didn't play in Tuesday's win over Bethune-Cookman due to an undisclosed injury, according to [Corey Clark of On3.com](https://www.on3.com/teams/florida-state-seminoles/news/kam-taylors-last-second-3-pointer-lifts-fsu-men-to-comeback-win-over-bethune-cookman/).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Villanova](https://assets.rotowire.com/images/teamlogo/cbasketball/Villanova.png?v=16)
+[Devin Royal](https://www.rotowire.com/cbasketball/player/devin-royal-22491)
+Faces felony charges in Ohio
+**F** Villanova
+Not Injury Related
+December 23, 2026
+Royal was arrested early Wednesday in Ohio and is facing felony charges of transportation of marijuana in a motor vehicle, plus reckless operation and failure to comply, according to [Jeff Neiburg of The Philadelphia Inquirer](https://x.com/Jeff_Neiburg/status/2135777652497932664).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![James Madison](https://assets.rotowire.com/images/teamlogo/cbasketball/James-Madison.png?v=16)
+[K.J. Windham](https://www.rotowire.com/cbasketball/player/kj-windham-23541)
+Dealing with concussion
+**G** James Madison
+Concussion
+December 23, 2026
+Windham is dealing with a concussion and doesn't have a clear timetable for his return, [Tommy Gurganous of The Breeze](https://www.breezejmu.org/sports/jmu-men-s-basketball-hits-nine-first-half-3-pointers-beats-georgia-state-71-66/article_b3e50717-8342-4857-b26f-b89caed20e12.html) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
 [Santiago Trouet](https://www.rotowire.com/cbasketball/player/santiago-trouet-22654)
 Misses game against Southern Miss
@@ -140,79 +218,6 @@ Racks up season-high 21
 **G** TCU
 December 22, 2026
 Toolson registered 21 points (7-9 FG, 1-3 3Pt, 6-6 FT), six rebounds, two assists, one block and two steals in 27 minutes during Tuesday's 99-79 victory over Houston Christian.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Auburn](https://assets.rotowire.com/images/teamlogo/cbasketball/Auburn.png?v=16)
-[Kevin Overton](https://www.rotowire.com/cbasketball/player/kevin-overton-22799)
-Suspended indefinitely
-**G** Auburn
-Suspension
-December 22, 2026
-Overton has been suspended indefinitely for behavior detrimental to the team, according to [Nathan King of 247Sports.com](https://x.com/NathanKing247/status/2135582930047262833).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Cincinnati](https://assets.rotowire.com/images/teamlogo/cbasketball/Cincinnati.png?v=16)
-[Riley Allenspach](https://www.rotowire.com/cbasketball/player/riley-allenspach-23196)
-Earning more playing time
-**F** Cincinnati
-December 22, 2026
-Allenspach logged 14 points (6-7 FG, 2-2 3Pt), seven rebounds and two assists in 24 minutes during Tuesday's 73-55 victory over Marist.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
-[Xzayvier Brown](https://www.rotowire.com/cbasketball/player/xzayvier-brown-22765)
-Scores team-high 16 points
-**G** Oklahoma
-December 22, 2026
-Brown (turf toe) notched 16 points (7-13 FG, 1-5 3Pt, 1-1 FT), four rebounds, one assist and one steal across 27 minutes during Tuesday's 73-51 loss to SMU.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
-[Tae Davis](https://www.rotowire.com/cbasketball/player/tae-davis-20532)
-Debuts off Sooner bench
-**F** Oklahoma
-December 22, 2026
-Davis registered four points (2-6 FG, 0-1 3Pt) and one rebound across 17 minutes during Tuesday's 73-51 loss to SMU.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Cincinnati](https://assets.rotowire.com/images/teamlogo/cbasketball/Cincinnati.png?v=16)
-[Elijah Perryman](https://www.rotowire.com/cbasketball/player/elijah-perryman-27618)
-Tallies season-high 15 points
-**G** Cincinnati
-December 22, 2026
-Perryman ended Tuesday's 73-55 victory over Marist with 15 points (5-11 FG, 3-4 3Pt, 2-2 FT), four rebounds, two assists and one steal over 24 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arkansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Arkansas.png?v=16)
-[Abdou Toure](https://www.rotowire.com/cbasketball/player/abdou-toure-28077)
-Puts up 16 points, six boards
-**G** Arkansas
-December 22, 2026
-Toure supplied 16 points (5-8 FG, 0-1 3Pt, 6-8 FT), six rebounds, one block and two steals over 27 minutes during Tuesday's 88-57 win over Central Michigan.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arkansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Arkansas.png?v=16)
-[Davion Thompson](https://www.rotowire.com/cbasketball/player/davion-thompson-28078)
-Scores 15, deals nine assists
-**G** Arkansas
-December 22, 2026
-Thompson accumulated 15 points (5-12 FG, 4-8 3Pt, 1-2 FT), three rebounds and nine assists in 35 minutes during Tuesday's 88-57 win over Central Michigan.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SMU](https://assets.rotowire.com/images/teamlogo/cbasketball/SMU.png?v=16)
-[Oziyah Sellers](https://www.rotowire.com/cbasketball/player/oziyah-sellers-20560)
-Leads SMU in scoring
-**G** SMU
-December 22, 2026
-Sellers posted 16 points (6-12 FG, 4-7 3Pt, 0-1 FT), four rebounds, three assists, one steal and one block across 35 minutes in Tuesday's 73-51 win over Oklahoma.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Arkansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Arkansas.png?v=16)
-[Jeremiah Wilkinson](https://www.rotowire.com/cbasketball/player/jeremiah-wilkinson-23583)
-Starts, scores 10
-**G** Arkansas
-December 22, 2026
-Wilkinson closed Tuesday's 88-57 victory over Central Michigan with 10 points (2-7 FG, 1-4 3Pt, 5-7 FT), four rebounds and two assists over 26 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
