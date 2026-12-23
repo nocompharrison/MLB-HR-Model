@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-23 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-23 18:49 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Wednesday, December 23 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (30) All NBA news Atlanta Hawks (DET @ ATL) Boston Celtics (POR @ BOS) Brooklyn Nets (SAN @ BKN) Charlotte Hornets (CHA @ ORL) Chicago Bulls (CHI @ MIA) Cleveland Cavaliers (CLE @ WSH) Dallas Mavericks (DAL @ SAC) Denver Nuggets (DEN @ LAL) Detroit Pistons (DET @ ATL) Golden State Warriors (GSW @ LAC) Houston Rockets (HOU @ PHI) Indiana Pacers (IND @ PHX) Los Angeles Clippers (GSW @ LAC) Los Angeles Lakers (DEN @ LAL) Memphis Grizzlies (TOR @ MEM) Miami Heat (CHI @ MIA) Milwaukee Bucks (MIN @ MIL) Minnesota Timberwolves (MIN @ MIL) New Orleans Pelicans (OKC @ NOP) New York Knicks (UTA @ NYK) Oklahoma City Thunder (OKC @ NOP) Orlando Magic (CHA @ ORL) Philadelphia 76ers (HOU @ PHI) Phoenix Suns (IND @ PHX) Portland Trail Blazers (POR @ BOS) Sacramento Kings (DAL @ SAC) San Antonio Spurs (SAN @ BKN) Toronto Raptors (TOR @ MEM) Utah Jazz (UTA @ NYK) Washington Wizards (CLE @ WSH)
-Washington WizardsCLE @ WSH - 7:00 PM ET
-**[Bilal Coulibaly](https://www.rotowire.com/basketball/player/bilal-coulibaly-5945)** _F_ 6:28 PM ET
-#### Starting sans Davis
-Coulibaly will start Wednesday's game against Cleveland, Serena Winters of FanDuel Sports Network Ohio reports.
-Analysis
-Coulibaly will earn his seventh start of the season due to the absence of Anthony Davis (back). As a starter, Coulibaly is averaging 7.8 points, 4.3 rebounds, 1.2 steals and 1.0 threes in 26.0 minutes per game.
-Boston CelticsPOR @ BOS - 7:30 PM ET
-**[Neemias Queta](https://www.rotowire.com/basketball/player/neemias-queta-5333)** _C_ _Top_ 6:27 PM ET
-#### Available Wednesday
-Queta (knee) is available for Wednesday's game against the Trail Blazers.
-Analysis
-Queta will return from a one-game absence due to a right knee contusion, and he should immediately rejoin the starting lineup. Mitchell Robinson and Luka Garza will see their minutes take a hit as a result.
-Chicago BullsCHI @ MIA - 7:30 PM ET
-**[Patrick Williams](https://www.rotowire.com/basketball/player/patrick-williams-5122)** _F_ OUT6:20 PM ET
-#### Out Wednesday
-Williams (hamstring) has been ruled out for Wednesday's game at Miami.
-Analysis
-Williams was a late addition to the injury report Wednesday due to right hamstring soreness and has since been ruled out. His next chance to play will come Saturday against the Pistons. With Noa Essengue (hip) also out, more minutes will be available for the likes of Leonard Miller, Dailyn Swain and Buddy Hield.
-Chicago BullsCHI @ MIA - 7:30 PM ET
-**[Noa Essengue](https://www.rotowire.com/basketball/player/noa-essengue-6586)** _F_ OUT6:19 PM ET
+Toronto RaptorsTOR @ MEM - 8:00 PM ET
+**[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)** _F_ OUT6:40 PM ET
 #### Won't play Wednesday
-Essengue (hip) has been ruled out for Wednesday's game at Miami.
+Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.
 Analysis
-Essengue will miss his third game over the past week due to a left hip contusion, and his next opportunity to play will come Saturday against Detroit. Leonard Miller, Dailyn Swain and Buddy Hield are candidates for increased burn in Essengue's absence.
-Cleveland CavaliersCLE @ WSH - 7:00 PM ET
-**[Peyton Watson](https://www.rotowire.com/basketball/player/peyton-watson-5722)** _F_ 6:17 PM ET
-#### Available vs. Washington
-Watson (back) is available for Wednesday's game against the Wizards.
+With Battle unavailable, Allen Graves could see a slight uptick in minutes and Kyle Anderson might be able to get into the rotation. Battle's next chance to play will come Saturday in Orlando.
+Houston RocketsHOU @ PHI - 7:30 PM ET
+**[Marcus Smart](https://www.rotowire.com/basketball/player/marcus-smart-3575)** _G_ 6:40 PM ET
+#### Joining first five Wednesday
+Smart will start Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.
 Analysis
-Watson sat out Monday's win over the Knicks due to lower-back soreness, but he'll shed his questionable status in order to return from the one-game absence. Craig Porter, Thomas Bryant and Norchad Omier are the likely candidates to see their respective roles reduced.
-Show 5 more (74 remaining)
+Smart will earn his fourth start of the season and his third in the month of December due to the absence of Jabari Smith (ankle). Across three previous starts, Smart averaged 14.7 points, 4.0 rebounds, 3.7 assists and 2.7 threes in 32.3 minutes.
+Toronto RaptorsTOR @ MEM - 8:00 PM ET
+**[Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)** _C_ OUT6:39 PM ET
+#### Won't play Wednesday
+Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.
+Analysis
+Poeltl will miss a third consecutive contest due to a right oblique strain, and his next opportunity to play will come Saturday at Orlando. Collin Murray-Boyles figures to remain in the first unit in Poeltl's absence, while Nate Bittle could remain in the rotation.
+Charlotte HornetsCHA @ ORL - 7:00 PM ET
+**[Ryan Kalkbrenner](https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567)** _C_ _Top_ 6:37 PM ET
+#### Starting Wednesday
+Kalkbrenner will start Wednesday against the Magic.
+Analysis
+Kalkbrenner will get the start with Moussa Diabate (concussion) unavailable, and he'll be joined in the first unit by Coby White, Grayson Allen, Brandon Miller and Naz Reid. Across three starts this season, Kalkbrenner is averaging 6.7 points, 8.7 rebounds, 1.3 assists and 1.3 blocks per contest.
+Dallas MavericksDAL @ SAC - 10:00 PM ET
+**[Tobi Lawal](https://www.rotowire.com/basketball/player/tobi-lawal-6981)** _F_ OUT6:36 PM ET
+#### Not playing Wednesday
+Lawal (ankle) has been ruled out for Wednesday's game against the Kings.
+Analysis
+Lawal will miss another outing due to a right ankle impingement, though it shouldn't have any effect on the Mavericks' rotation. His next chance to suit up will arrive Saturday versus the Suns.
+Show 5 more (80 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -62,7 +62,7 @@ Dec 25 - Main Slate - 2 games - 2:30 PM (lineups pending) Main Slate - 11 games 
 Implied total vs. the slate _Lowest_ _Highest_
 **DET @ ATL**
 O/U 219.57:00 PM ET
-PistonsExpectedAway
+PistonsConfirmedAway
 _Implied_**108.5** _Spread_**+2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -71,7 +71,7 @@ _Implied_**108.5** _Spread_**+2.5**
 | PG  | Daniss Jenkins  | $6,000  | 29.9  |  
 | SF  | Duncan Robinson  | $4,800  | 25.9  |  
 | SG  | Isaiah Joe  | $5,600  | 24.6  |  
-HawksExpectedHome
+HawksConfirmedHome
 _Implied_**111.0** _Spread_**-2.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
