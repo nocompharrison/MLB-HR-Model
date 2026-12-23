@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-23 | updated 2026-12-23 18:35 ET
+# NBA transcripts | 2026-12-23 | updated 2026-12-23 18:50 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 23 files in NBA/transcripts/2026-12-23:
 NBA/transcripts/2026-12-23/5TIhIV69ETA_WagerTalk_NBA_Picks_Today_3_Games_FREE_NBA_Best_Bet_Steve_Merril.txt
@@ -50,7 +50,7 @@ UPCOMING SportsLine NxKpP4Y6XS0 Christmas NFL Picks + Christmas NBA Bets | Early
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NOCAPS  FantasyAlarm VcF6upe1C7w NBA DFS Picks Today 12/23 DraftKings Lineup Strategy & Top V  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  FantasyAlarm VcF6upe1C7w NBA DFS Picks Today 12/23 DraftKings Lineup Strategy & Top V  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NOCAPS  KrisFDHelp GqHFjw7nyiA NBA FanDuel Top Plays LIVE! 12/23/26  (no captions; Groq: live stream still processing - audio not final yet)
