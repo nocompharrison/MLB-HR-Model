@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-24 | updated 2026-12-24 18:06 ET
+# NBA transcripts | 2026-12-24 | updated 2026-12-24 18:34 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in NBA/transcripts/2026-12-24:
 NBA/transcripts/2026-12-24/Jl5HPJqvZSQ_LockedOnNBA_ROCKETS_STATEMENT_Houston_HUMILIATE_76ers_Tyrese_Maxey_Jaylen_Brown_SH.txt
