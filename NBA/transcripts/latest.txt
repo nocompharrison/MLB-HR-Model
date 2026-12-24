@@ -1,35 +1,41 @@
-# NBA transcripts | 2026-12-24 | updated 2026-12-24 11:06 ET
+# NBA transcripts | 2026-12-24 | updated 2026-12-24 16:11 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 1 files in NBA/transcripts/2026-12-24:
+# 5 files in NBA/transcripts/2026-12-24:
 NBA/transcripts/2026-12-24/Jl5HPJqvZSQ_LockedOnNBA_ROCKETS_STATEMENT_Houston_HUMILIATE_76ers_Tyrese_Maxey_Jaylen_Brown_SH.txt
-# also filed this run under the slate their titles name: NBA/transcripts/2026-12-23
+NBA/transcripts/2026-12-24/KPq-qUk-UEw_ActionNetwork_Buckets_Christmas_NBA_Betting_Extravaganza_Picks_Player_Props_More.txt
+NBA/transcripts/2026-12-24/dAnsanIj2Ng_LockedOnNBA_REBOOT_These_NBA_Teams_NEED_A_Holiday_Reset.txt
+NBA/transcripts/2026-12-24/s0xBvYz2A2o_WagerTalk_NBA_CHRISTMAS_BEST_Bets_Heat_vs_Celtics_76ers_vs_Lakers_Teddy_Covers.txt
+NBA/transcripts/2026-12-24/vpl0rURZEeE_WagerTalk_CHRISTMAS_DAY_NBA_BEST_Bets_Spurs_vs_Knicks_Heat_vs_Celtics_Nick_Parso.txt
+# also filed this run under the slate their titles name: NBA/transcripts/2026-12-25
 
 # this run:
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-24/KPq-qUk-UEw_ActionNetwork_Buckets_Christmas_NBA_Betting_Extravaganza_Picks_Player_Props_More.txt  (12,699 words)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-23/GaGyByruAk8_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_12_23_26.txt  (15,893 words)
+NEW     NBA/transcripts/2026-12-24/vpl0rURZEeE_WagerTalk_CHRISTMAS_DAY_NBA_BEST_Bets_Spurs_vs_Knicks_Heat_vs_Celtics_Nick_Parso.txt  (1,694 words)
+NEW     NBA/transcripts/2026-12-24/s0xBvYz2A2o_WagerTalk_NBA_CHRISTMAS_BEST_Bets_Heat_vs_Celtics_76ers_vs_Lakers_Teddy_Covers.txt  (2,012 words)
+NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-23/UPD_FApk_Ek_DFSArmy_NBA_Pre_Lock_Show_Top_DFS_Picks_and_Strategy_for_DraftKings_and_FanDue.txt  (10,747 words)
+NOCAPS  DFSArmy s5AL12Fsi6w NBA Christmas Edition Pre-Lock Show: Top DFS Picks and Strat  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-23/N1sQQ--ZXE4_Stokastic_NBA_DFS_Live_Before_Lock_Wednesday_12_23_26_DraftKings_FanDuel_NBA_Lin.txt  (10,479 words)
+NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-24/Jl5HPJqvZSQ_LockedOnNBA_ROCKETS_STATEMENT_Houston_HUMILIATE_76ers_Tyrese_Maxey_Jaylen_Brown_SH.txt  (6,968 words)
+NEW     NBA/transcripts/2026-12-24/dAnsanIj2Ng_LockedOnNBA_REBOOT_These_NBA_Teams_NEED_A_Holiday_Reset.txt  (6,536 words)
+UPCOMING LockedOnNBA a7lg5h5B7yI LUKA VS LEBRON: Lakers Host Showdown, Must-Watch Stars CLASH  (not aired yet - scheduled for 12/25/26 11:00AM)
 UPCOMING LockedOnNBA Zt2amSY801o GAME NIGHT: RANKING EVERY NBA Christmas Game  (not aired yet - scheduled for 12/24/26 9:00PM)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
-NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney fwfVSAjBLYg Christmas Day NBA Talk With Jay Money Is Money  (not aired yet - scheduled for 12/24/26 12:40PM)
+NEW     NBA/transcripts/2026-12-25/JMPtL4GPaYA_CallingOurShot_1_Pick_for_All_5_NBA_Christmas_Day_Games_December_25th.txt  (4,468 words)
+NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 UPCOMING SportsLine NxKpP4Y6XS0 Christmas NFL Picks + Christmas NBA Bets | Early Edge  (not aired yet - scheduled for 12/25/26 8:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-23/bZUG5psMwpI_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_Christmas_Day.txt  (7,275 words)
-NEW     NBA/transcripts/2026-12-23/VcF6upe1C7w_FantasyAlarm_NBA_DFS_Picks_Today_12_23_DraftKings_Lineup_Strategy_Top_Values.txt  (10,877 words)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-23/GqHFjw7nyiA_KrisFDHelp_NBA_FanDuel_Top_Plays_LIVE_12_23_26.txt  (9,427 words)
+NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
