@@ -1,20 +1,20 @@
-# NBABets transcripts | 2026-12-23 | updated 2026-12-23 18:53 ET
+# NBABets transcripts | 2026-12-24 | updated 2026-12-24 11:09 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-12-23:
+# 0 files in NBABets/transcripts/2026-12-24:
 
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney AYvfcYXDkhI Monday NBA Talk With Jay Money & The Shark  (not aired yet - scheduled for 12/28/26 1:00PM)
+UPCOMING JayMoney fwfVSAjBLYg Christmas Day NBA Talk With Jay Money Is Money  (not aired yet - scheduled for 12/24/26 12:40PM)
 NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod _7z2guAkowI NBA Christmas Picks - 12/25/26 | NBA Bets, Player Props and   (not aired yet - scheduled for 12/24/26 9:05PM)
+NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork KPq-qUk-UEw Buckets Christmas NBA Betting Extravaganza | Picks, Player P  (not aired yet - scheduled for 12/23/26 11:15PM)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 UPCOMING SportsLine NxKpP4Y6XS0 Christmas NFL Picks + Christmas NBA Bets | Early Edge  (not aired yet - scheduled for 12/25/26 8:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
