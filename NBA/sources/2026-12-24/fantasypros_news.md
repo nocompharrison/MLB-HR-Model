@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-24 11:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-24 16:08 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,174 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
+[Jaylen Brown fills stat sheet in Wednesday's loss to Rockets](https://www.fantasypros.com/nba/news/628993/jaylen-brown-fills-stat-sheet-wednesdays-loss-to-rockets.php)  
+
+Thu, Dec 24th 1:24pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jaylen Brown filled the stat sheet for the 76ers Wednesday night, dishing out six assists, recording two steals, grabbing five rebounds, blocking one shot, and scoring a team-high 20 points (6-17 FG, 2-6 3PT, 6-8 FT) in a 124-97 loss to the Rockets.
+**_Fantasy Impact:_** Brown continues a solid stretch on the offensive end of the floor since returning from injury, scoring 20 or more points in each of his last two contests. The 30-year-old will look to provide head coach Nick Nurse with another impactful option in the Philadelphia starting five, averaging 20.7 points, 1.2 steals, 3.4 assists, and 5.6 rebounds per game while posting a usage rate of 26.6% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
+G - LAL
+[» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/luka-doncic.php)  
+[» More News](https://www.fantasypros.com/nba/news/luka-doncic.php)
+[Luka Doncic leads offense in Wednesday's loss to Nuggets](https://www.fantasypros.com/nba/news/628989/luka-doncic-leads-offense-wednesdays-loss-to-nuggets.php)  
+
+Thu, Dec 24th 1:20pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Luka Doncic led the Lakers offense Wednesday night, scoring 24 points (7-15 FG, 4-8 3PT, 6-7 FT) while also grabbing two rebounds, dishing out eight assists, and recording two steals prior to exiting with a quad contusion in a 132-110 loss to the Nuggets.
+**_Fantasy Impact:_** Doncic continues a dynamic stretch on both ends of the floor, grabbing two or more rebounds, dishing out four or more assists, and scoring 24 or more points in each of his last five games. The superstar wing has carried the Los Angeles starting five most nights with explosive results, averaging 36.0 points, 1.7 steals, 6.5 rebounds, and 7.8 assists per game while carrying a usage rate of 39.4% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Nikola Jokic](https://images.fantasypros.com/images/players/nba/2918/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nikola-jokic.php)
+C - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/nikola-jokic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/nikola-jokic.php)  
+[» More News](https://www.fantasypros.com/nba/news/nikola-jokic.php)
+[Nikola Jokic fills stat sheet in Wednesday's win over Lakers](https://www.fantasypros.com/nba/news/628985/nikola-jokic-fills-stat-sheet-wednesdays-win-over-lakers.php)  
+
+Thu, Dec 24th 1:16pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Nikola Jokic filled the stat sheet for the Nuggets Wednesday night, dishing out 10 assists, recording one steal, grabbing six rebounds, blocking one shot, and chipping in 14 points (5-10 FG, 2-4 3PT, 2-2 FT) in a 132-110 win over the Lakers.
+**_Fantasy Impact:_** Jokic continues a productive stretch on both ends of the floor, recording one or more steals, grabbing four or more rebounds, dishing out six or more assists, and scoring 13 or more points in each of his last five games. The center remains an elite multiple-category option while leading the Denver starting five most nights for head coach David Adelman, averaging 23.3 points, 1.5 steals, 8.9 assists, and 10.0 rebounds per game while carrying a usage rate of 26.6% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jamal Murray](https://images.fantasypros.com/images/players/nba/3171/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamal-murray.php)
+G - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/jamal-murray.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jamal-murray.php)  
+[» More News](https://www.fantasypros.com/nba/news/jamal-murray.php)
+[Jamal Murray flirts with triple-double in Wednesday's win over Lakers](https://www.fantasypros.com/nba/news/628981/jamal-murray-flirts-with-triple-double-wednesdays-win-over-lakers.php)  
+
+Thu, Dec 24th 1:12pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jamal Murray flirted with a triple-double for the Nuggets Wednesday night, dishing out seven assists, grabbing seven rebounds, and scoring a team-leading 39 points (12-16 FG, 8-12 3PT, 7-7 FT) while also blocking one shot in a 132-110 win over the Lakers.
+**_Fantasy Impact:_** Murray continues an impactful stretch on both ends of the floor, dishing out two or more assists, grabbing two or more rebounds, and scoring 15 or more points in each of his last five games. The guard provides head coach David Adelman with a dynamic option out of the Denver backcourt on a nightly basis, averaging 26.1 points, 1.3 steals, 4.5 rebounds, and 5.6 assists per game while posting a usage rate of 26.6% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Devin Booker](https://images.fantasypros.com/images/players/nba/3024/headshot/100x100.png)](https://www.fantasypros.com/nba/players/devin-booker.php)
+G - PHO
+[» Rankings](https://www.fantasypros.com/nba/players/devin-booker.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/devin-booker.php)  
+[» More News](https://www.fantasypros.com/nba/news/devin-booker.php)
+[Devin Booker leads offense in Wednesday's loss to Pacers](https://www.fantasypros.com/nba/news/628979/devin-booker-leads-offense-wednesdays-loss-to-pacers.php)  
+
+Thu, Dec 24th 1:06pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Devin Booker led the Suns offense Wednesday night, scoring 26 points (7-20 FG, 2-4 3PT, 10-11 FT) while also dishing out one assist, grabbing two rebounds, and recording one steal in a 111-82 loss to the Pacers.
+**_Fantasy Impact:_** Booker continues an impactful stretch on the offensive end of the floor, scoring 26 or more points in each of his last five games. The superstar guard remains one of the few explosive offensive options while leading the Phoenix starting five on a nightly basis, averaging 26.5 points and 5.0 assists per game while carrying a usage rate of 30.5% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Aaron Nesmith](https://images.fantasypros.com/images/players/nba/5140/headshot/100x100.png)](https://www.fantasypros.com/nba/players/aaron-nesmith.php)
+F - IND
+[» Rankings](https://www.fantasypros.com/nba/players/aaron-nesmith.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/aaron-nesmith.php)  
+[» More News](https://www.fantasypros.com/nba/news/aaron-nesmith.php)
+[Aaron Nesmith fills stat sheet in Wednesday's win over Suns](https://www.fantasypros.com/nba/news/628978/aaron-nesmith-fills-stat-sheet-wednesdays-win-over-suns.php)  
+
+Thu, Dec 24th 1:02pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Aaron Nesmith filled the stat sheet for the Pacers Wednesday night, dishing out two assists, grabbing three rebounds, recording two steals, and scoring 24 points (7-8 FG, 3-3 3PT, 7-8 FT) in a 111-82 win over the Suns.
+**_Fantasy Impact:_** Nesmith continues a steady stretch on both ends of the floor, finishing with one or more assists, one or more rebounds, and 13 or more points in each of his last five games. The 27-year-old has offered head coach Rick Carlisle another impactful option in the Indiana starting five, averaging 13.5 points, 2.4 assists, and 3.5 rebounds per game to go along with a usage rate of 18.8% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Pascal Siakam](https://images.fantasypros.com/images/players/nba/3219/headshot/100x100.png)](https://www.fantasypros.com/nba/players/pascal-siakam.php)
+F - IND
+[» Rankings](https://www.fantasypros.com/nba/players/pascal-siakam.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/pascal-siakam.php)  
+[» More News](https://www.fantasypros.com/nba/news/pascal-siakam.php)
+[Pascal Siakam flirts with double-double Wednesday against Suns](https://www.fantasypros.com/nba/news/628977/pascal-siakam-flirts-with-double-double-wednesday-against-suns.php)  
+
+Thu, Dec 24th 12:58pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Pascal Siakam flirted with a double-double for the Pacers Wednesday night, grabbing eight rebounds and scoring 20 points (7-13 FG, 1-4 3PT, 5-6 FT) while also dishing out one assist, recording one steal, and blocking one shot in a 111-82 win over the Suns.
+**_Fantasy Impact:_** Siakam continues a solid stretch on both ends of the floor, dishing out one or more assists, grabbing one or more rebounds, and scoring 14 or more points in each of his last five games. The veteran forward remains one of the more impactful options in the Indiana starting five for head coach Rick Carlisle, averaging 21.9 points, 3.3 assists, and 5.4 rebounds per game while posting a usage rate of 27.0% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Amen Thompson](https://images.fantasypros.com/images/players/nba/5980/headshot/100x100.png)](https://www.fantasypros.com/nba/players/amen-thompson.php)
+G - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/amen-thompson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/amen-thompson.php)  
+[» More News](https://www.fantasypros.com/nba/news/amen-thompson.php)
+[Amen Thompson fills stat sheet Wednesday against 76ers](https://www.fantasypros.com/nba/news/628975/amen-thompson-fills-stat-sheet-wednesday-against-76ers.php)  
+
+Thu, Dec 24th 12:53pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Amen Thompson filled the stat sheet for the Rockets Wednesday night, grabbing four rebounds, blocking one shot, dishing out three assists, and scoring 20 points (8-12 FG, 2-4 3PT, 2-4 FT) in a 124-97 win over the 76ers.
+**_Fantasy Impact:_** Thompson continues a solid stretch on both ends of the floor, finishing with three or more assists, four or more rebounds, and 10 or more points in four of his last five games. The 23-year-old remains another versatile option as part of a deep Houston lineup for head coach Ime Udoka, averaging 16.8 points, 3.2 assists, and 6.9 rebounds per game to go along with a usage rate of 19.4% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Alperen Sengun](https://images.fantasypros.com/images/players/nba/5384/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)
+C - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/alperen-sengun-c.php)  
+[» More News](https://www.fantasypros.com/nba/news/alperen-sengun-c.php)
+[Alperen Sengun flirts with triple-double in Wednesday's win over 76ers](https://www.fantasypros.com/nba/news/628973/alperen-sengun-flirts-with-triple-double-wednesdays-win-over-76ers.php)  
+
+Thu, Dec 24th 12:50pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Alperen Sengun flirted with a triple-double for the Rockets Wednesday night, grabbing 11 rebounds, dishing out seven assists, and scoring a team-high 27 points (10-20 FG, 1-3 3PT, 6-7 FT) in a 124-97 win over the 76ers.
+**_Fantasy Impact:_** Sengun continues a dynamic stretch on both ends of the floor, dishing out five or more assists, grabbing five or more rebounds, and scoring 15 or more points in each of his last five games. The center has rewarded head coach Ime Udoka as an impactful frontcourt option in the Houston lineup, averaging 22.5 points, 7.4 assists, and 8.9 rebounds per game while carrying a usage rate of 26.3% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kevin Durant](https://images.fantasypros.com/images/players/nba/2331/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-durant.php)
+F - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/kevin-durant.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kevin-durant.php)  
+[» More News](https://www.fantasypros.com/nba/news/kevin-durant.php)
+[Kevin Durant posts near double-double in Wednesday's win over 76ers](https://www.fantasypros.com/nba/news/628972/kevin-durant-posts-near-double-double-wednesdays-win-over-76ers.php)  
+
+Thu, Dec 24th 12:46pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Kevin Druant posted a near double-double for the Rockets Wednesday night, grabbing six rebounds and scoring 26 points (8-16 FG, 3-6 3PT, 7-8 FT) while also recording one steal and dishing out three assists in a 124-97 win over the 76ers.
+**_Fantasy Impact:_** Durant continues a solid stretch on the offensive end of the floor, dishing out two or more assists and scoring 16 or more points in each of his last five games. The veteran provides head coach Ime Udoka with another stable offensive option as part of an athletic Houston starting five, averaging 21.6 points, 3.8 assists, and 4.8 rebounds per game while posting a 24.1% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Donte DiVincenzo](https://images.fantasypros.com/images/players/nba/3498/headshot/100x100.png)](https://www.fantasypros.com/nba/players/donte-divincenzo.php)
+G - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/donte-divincenzo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/donte-divincenzo.php)  
+[» More News](https://www.fantasypros.com/nba/news/donte-divincenzo.php)
+[Donte DiVincenzo (Achilles) to make season debut Friday ](https://www.fantasypros.com/nba/news/628959/donte-divincenzo-achilles-to-make-season-debut-friday.php)  
+
+Thu, Dec 24th 11:16am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Donte DiVincenzo will make his season debut on Friday against the Thunder. (Source: [Shams Charania on Twitter](https://x.com/ShamsCharania/status/2136071624348610892?2N=02j-ubhzwSBFVIYdr2M&s=20))
+**_Fantasy Impact:_** DiVincenzo’s return on Christmas will be exactly eight months since he tore his Achilles. He should be expected to be eased back by Minnesota. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![DeMar DeRozan](https://images.fantasypros.com/images/players/nba/2449/headshot/100x100.png)](https://www.fantasypros.com/nba/players/demar-derozan.php)
+F - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/demar-derozan.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/demar-derozan.php)  
+[» More News](https://www.fantasypros.com/nba/news/demar-derozan.php)
+[DeMar DeRozan removed himself from game Wednesday ](https://www.fantasypros.com/nba/news/628958/demar-derozan-removed-himself-from-game-wednesday.php)  
+
+Thu, Dec 24th 11:14am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Chris B. Haynes reports that DeMar DeRozan removed himself from Wednesday’s win over the Lakers. (Source: [Chris B. Haynes on Twitter](https://x.com/ChrisBHaynes/status/2136127895542378794?wN=pG6oFmRGEMcenmBb82c&s=20))
+**_Fantasy Impact:_** DeRozan removed himself after playing only six minutes in the first half. His future in Denver remains uncertain. 
+Category: [Rumors](https://www.fantasypros.com/nba/rumors.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Ayo Dosunmu](https://images.fantasypros.com/images/players/nba/5189/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ayo-dosunmu.php)
 G - MIN
 [» Rankings](https://www.fantasypros.com/nba/players/ayo-dosunmu.php)  
@@ -116,174 +284,6 @@ Thu, Dec 24th 9:41am EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Keyonte George flirted with a triple-double for the Jazz Wednesday night, dishing out 17 assists, grabbing six rebounds, and scoring 17 points (5-16 FG, 1-11 3PT, 6-7 FT) while also recording three steals in a 127-114 win over the Knicks.
 **_Fantasy Impact:_** George continues a modest stretch on both ends of the floor, dishing out two or more assists and scoring nine or more points in each of his last five games. The guard remains one of the more impactful options in an inconsistent Utah lineup for head coach Will Hardy, averaging 20.3 points and 7.0 assists per game while posting a usage rate of 25.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Ace Bailey](https://images.fantasypros.com/images/players/nba/6309/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ace-bailey.php)
-F - UTH
-[» Rankings](https://www.fantasypros.com/nba/players/ace-bailey.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/ace-bailey.php)  
-[» More News](https://www.fantasypros.com/nba/news/ace-bailey.php)
-[Ace Bailey fills stat sheet Wednesday against Knicks](https://www.fantasypros.com/nba/news/628949/ace-bailey-fills-stat-sheet-wednesday-against-knicks.php)  
-
-Thu, Dec 24th 9:37am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Ace Bailey filled the stat sheet for the Jazz Wednesday night, grabbing three rebounds, dishing out one assist, recording two steals, and scoring 22 points (9-13 FG, 2-5 3PT, 2-2 FT) in a 127-114 win over the Knicks.
-**_Fantasy Impact:_** Bailey continues a solid stretch on the offensive end of the floor, finishing with 14 or more points in each of his last five games. The 20-year-old remains another stable option in the Utah starting five to this point for head coach Will Hardy, averaging 14.8 points and 5.3 rebounds per game to go along with a usage rate of 19.6% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kyle Kuzma](https://images.fantasypros.com/images/players/nba/3358/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kyle-kuzma.php)
-F - MIL
-[» Rankings](https://www.fantasypros.com/nba/players/kyle-kuzma.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kyle-kuzma.php)  
-[» More News](https://www.fantasypros.com/nba/news/kyle-kuzma.php)
-[Kyle Kuzma scores 23 points in loss to Wolves](https://www.fantasypros.com/nba/news/628948/kyle-kuzma-scores-23-points-loss-to-wolves.php)  
-
-Thu, Dec 24th 9:33am EST  
-By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
-Kyle Kuzma scored 23 points (10-19 FG, 1-5 3P, 2-3 FT) with six rebounds, four assists, and two steals in the Bucks’ 104-96 loss to the Timberwolves on Wednesday.
-**_Fantasy Impact:_** Kuzma led the Bucks in scoring, with Ryan Rollins coming in a close second with 21. Kuz has been very up and down this year, having good games on a seemingly “every other day” basis. Case in point, in six games played in December, he’s had two games of 23 points, and two where he’s scored seven or fewer.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Lauri Markkanen](https://images.fantasypros.com/images/players/nba/3322/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lauri-markkanen.php)
-F - UTH
-[» Rankings](https://www.fantasypros.com/nba/players/lauri-markkanen.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/lauri-markkanen.php)  
-[» More News](https://www.fantasypros.com/nba/news/lauri-markkanen.php)
-[Lauri Markkanen leads offense in Wednesday's win over Knicks](https://www.fantasypros.com/nba/news/628947/lauri-markkanen-leads-offense-wednesdays-win-over-knicks.php)  
-
-Thu, Dec 24th 9:32am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Lauri Markkanen led the Jazz offense Wednesday night, scoring 30 points (9-15 FG, 7-12 3PT, 5-6 FT) while also grabbing five rebounds, dishing out one assist, recording one steal, and blocking one shot in a 127-114 win over the Knicks.
-**_Fantasy Impact:_** Markkanen continues a solid stretch on both ends of the floor, grabbing four or more rebounds and scoring 11 or more points in each of his last five games. The 29-year-old offers head coach Will Hardy one of the more impactful options in the Utah starting five, averaging 18.0 points and 6.1 rebounds per game while posting a usage rate of 22.5% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Luguentz Dort](https://images.fantasypros.com/images/players/nba/4691/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luguentz-dort.php)
-G - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/luguentz-dort.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/luguentz-dort.php)  
-[» More News](https://www.fantasypros.com/nba/news/luguentz-dort.php)
-[Luguentz Dort leads offense in Wednesday's win over Pistons](https://www.fantasypros.com/nba/news/628946/luguentz-dort-leads-offense-wednesdays-win-over-pistons.php)  
-
-Thu, Dec 24th 9:23am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Luguentz Dort led the Hawks offense Wednesday night, scoring 27 points (7-11 FG, 4-6 3PT, 9-9 FT) while also dishing out four assists, recording one steal, and grabbing nine rebounds in a 129-102 win over the Pistons.
-**_Fantasy Impact:_** Dort continues a modest stretch on both ends of the floor, finishing with three or more rebounds and five or more points in each of his last five games. The 27-year-old offers head coach Quin Snyder another stable option in the Atlanta lineup, averaging 10.4 points, 1.3 steals, and 3.4 rebounds per game to go along with a usage rate of 16.5% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Onyeka Okongwu](https://images.fantasypros.com/images/players/nba/5098/headshot/100x100.png)](https://www.fantasypros.com/nba/players/onyeka-okongwu.php)
-C - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/onyeka-okongwu.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/onyeka-okongwu.php)  
-[» More News](https://www.fantasypros.com/nba/news/onyeka-okongwu.php)
-[Onyeka Okongwu fills stat sheet Wednesday against Pistons](https://www.fantasypros.com/nba/news/628945/onyeka-okongwu-fills-stat-sheet-wednesday-against-pistons.php)  
-
-Thu, Dec 24th 9:17am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Onyeka Okongwu filled the stat sheet for the Hawks Wednesday night, dishing out two assists, recording one steal, grabbing five rebounds, blocking one shot, and scoring 21 points (7-11 FG, 3-5 3PT, 4-6 FT) in a 129-102 win over the Pistons.
-**_Fantasy Impact:_** Okongwu continues a modest stretch on both ends of the floor, finishing with two or more assists, five or more rebounds, and nine or more points in each of his last five games. The 26-year-old has offered fantasy managers one of the more stable options in the Atlanta starting five to this point, averaging 14.9 points and 7.9 rebounds per game to go along with a usage rate of 18.4% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Nickeil Alexander-Walker](https://images.fantasypros.com/images/players/nba/4492/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)
-G - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/nickeil-alexander-walker.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/nickeil-alexander-walker.php)  
-[» More News](https://www.fantasypros.com/nba/news/nickeil-alexander-walker.php)
-[Nickeil Alexander-Walker fills stat sheet in Wednesday's win over Pistons](https://www.fantasypros.com/nba/news/628944/nickeil-alexander-walker-fills-stat-sheet-wednesdays-win-over-pistons.php)  
-
-Thu, Dec 24th 9:13am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Nickeil Alexander-Walker filled the stat sheet for the Hawks Wednesday night, dishing out five assists, recording two steals, grabbing two rebounds, blocking one shot, and scoring 19 points (6-15 FG, 1-6 3PT, 6-7 FT) in a 129-102 win over the Pistons.
-**_Fantasy Impact:_** Alexander-Walker continues a steady stretch on the offensive end of the floor, finishing with two or more assists and 15 or more points in each of his last five games. The 28-year-old has offered head coach Quin Snyder impactful minutes as part of a revamped Atlanta starting five, averaging 20.8 points, 3.0 assists, and 3.4 rebounds per game while posting a usage rate of 26.0% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Paul George](https://images.fantasypros.com/images/players/nba/2169/headshot/100x100.png)](https://www.fantasypros.com/nba/players/paul-george.php)
-F - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/paul-george.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/paul-george.php)  
-[» More News](https://www.fantasypros.com/nba/news/paul-george.php)
-[Paul George scores 21 points Wednesday against Trail Blazers](https://www.fantasypros.com/nba/news/628943/paul-george-scores-21-points-wednesday-against-trail-blazers.php)  
-
-Thu, Dec 24th 9:04am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Paul George scored 21 points (8-22 FG, 3-12 3PT, 2-2 FT) while also grabbing three rebounds, recording two steals, and dishing out one assist in the Celtics' 107-104 win over the Trail Blazers Wednesday night.
-**_Fantasy Impact:_** George continues a solid stretch on the offensive end of the floor, scoring 10 or more points in each of his last five contests. The veteran forward has offered another stable option in the Boston starting five for head coach Joe Mazzulla, averaging 19.0 points, 3.7 assists, and 4.8 rebounds per game while posting a 26.3% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jayson Tatum](https://images.fantasypros.com/images/players/nba/3316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jayson-tatum.php)
-F - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/jayson-tatum.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jayson-tatum.php)  
-[» More News](https://www.fantasypros.com/nba/news/jayson-tatum.php)
-[Jayson Tatum leads offense in Wednesday's win over Trail Blazers](https://www.fantasypros.com/nba/news/628942/jayson-tatum-leads-offense-wednesdays-win-over-trail-blazers.php)  
-
-Thu, Dec 24th 8:59am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jayson Tatum led the Celtics offense Wednesday night, scoring 26 points (9-27 FG, 2-10 3PT, 6-9 FT) while also dishing out four assists, recording one steal, grabbing six rebounds, and blocking one shot in a 107-104 win over the Trail Blazers.
-**_Fantasy Impact:_** Tatum continues an impactful stretch on both ends of the floor, dishing out four or more assists, grabbing six or more rebounds, and scoring 26 or more points in each of his last five games. The superstar forward has offered dynamic results while leading the Boston starting five on a nightly basis for head coach Joe Mazzulla, averaging 27.7 points, 6.8 assists, and 7.1 rebounds per game while carrying a usage rate of 33.1% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Derrick White](https://images.fantasypros.com/images/players/nba/3357/headshot/100x100.png)](https://www.fantasypros.com/nba/players/derrick-white.php)
-G - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/derrick-white.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/derrick-white.php)  
-[» More News](https://www.fantasypros.com/nba/news/derrick-white.php)
-[Derrick White fills stat sheet Wednesday against Trail Blazers](https://www.fantasypros.com/nba/news/628941/derrick-white-fills-stat-sheet-wednesday-against-trail-blazers.php)  
-
-Thu, Dec 24th 8:53am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Derrick White filled the stat sheet for the Celtics Wednesday night, dishing out six assists, recording four steals, grabbing nine rebounds, blocking one shot, and chipping in 15 points (4-15 FG, 1-7 3PT, 6-6 FT) in a 107-104 win over the Trail Blazers.
-**_Fantasy Impact:_** White continues a solid stretch on the offensive end of the floor, finishing with four or more assists and 11 or more points in each of his last five games. The veteran guard provides head coach Joe Mazzulla with another reliable backcourt option in the Boston starting five, averaging 13.6 points and 5.2 assists per game to go along with a usage rate of 19.5% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Neemias Queta](https://images.fantasypros.com/images/players/nba/5349/headshot/100x100.png)](https://www.fantasypros.com/nba/players/neemias-queta.php)
-C - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/neemias-queta.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/neemias-queta.php)  
-[» More News](https://www.fantasypros.com/nba/news/neemias-queta.php)
-[Neemias Queta posts double-double Wednesday against Trail Blazers](https://www.fantasypros.com/nba/news/628940/neemias-queta-posts-double-double-wednesday-against-trail-blazers.php)  
-
-Thu, Dec 24th 8:49am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Neemias Queta posted a double-double for the Celtics Wednesday night, grabbing 16 rebounds and scoring 17 points (7-14 FG, 3-3 3PT) while also dishing out two assists and blocking one shot in a 107-104 win over the Trail Blazers.
-**_Fantasy Impact:_** Queta continues a modest stretch on both ends of the floor, finishing with seven or more points and seven or more rebounds in four of his last five contests. The 27-year-old has offered head coach Joe Mazzulla stable minutes as part of a versatile Boston starting five, averaging 11.0 points, 7.6 rebounds, and 1.1 blocks per game to go along with an 18.6% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Toumani Camara](https://images.fantasypros.com/images/players/nba/6016/headshot/100x100.png)](https://www.fantasypros.com/nba/players/toumani-camara.php)
-F - POR
-[» Rankings](https://www.fantasypros.com/nba/players/toumani-camara.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/toumani-camara.php)  
-[» More News](https://www.fantasypros.com/nba/news/toumani-camara.php)
-[Toumani Camara fills stat sheet Wednesday against Celtics](https://www.fantasypros.com/nba/news/628939/toumani-camara-fills-stat-sheet-wednesday-against-celtics.php)  
-
-Thu, Dec 24th 8:42am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Toumani Camara filled the stat sheet for the Trail Blazers Wednesday night, grabbing seven rebounds, blocking one shot, dishing out two assists, recording two steals, and scoring 25 points (9-18 FG, 6-11 3PT, 1-2 FT) in a 107-104 loss to the Celtics.
-**_Fantasy Impact:_** Camara continues a solid stretch on both ends of the floor, finishing with three or more rebounds and 13 or more points in each of his last five games. The forward has offered head coach Micah Nori another stable option in the Portland starting five, averaging 13.7 points and 4.4 rebounds per game to go along with a 16.5% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Deni Avdija](https://images.fantasypros.com/images/players/nba/5084/headshot/100x100.png)](https://www.fantasypros.com/nba/players/deni-avdija.php)
-F - POR
-[» Rankings](https://www.fantasypros.com/nba/players/deni-avdija.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/deni-avdija.php)  
-[» More News](https://www.fantasypros.com/nba/news/deni-avdija.php)
-[Deni Avdija flirts with triple-double in Wednesday's loss to Celtics](https://www.fantasypros.com/nba/news/628938/deni-avdija-flirts-with-triple-double-wednesdays-loss-to-celtics.php)  
-
-Thu, Dec 24th 8:37am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Deni Avdija flirted with a triple-double for the Trail Blazers Wednesday night, dishing out nine assists, grabbing 12 rebounds, and scoring 27 points (9-21 FG, 1-7 3PT, 8-8 FT) while also blocking one shot and recording two steals in a 107-104 loss to the Trail Blazers.
-**_Fantasy Impact:_** Avdija continues a productive stretch on both ends of the floor, grabbing three or more rebounds, dishing out six or more assists, and scoring 12 or more points in each of his last five games. The 25-year-old continues to reward head coach Micah Nori with impactful results while leading the Portland starting five on a nightly basis, averaging 23.4 points, 6.4 assists, and 7.5 rebounds per game while carrying a usage rate of 28.9% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

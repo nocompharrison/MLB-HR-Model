@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-24 11:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-24 16:08 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 24 - Latest RotoWire player news for tonight's games
 All newsTop stories
 All NBA news
-CHI
-**[Josh Giddey](https://www.rotowire.com/basketball/player/josh-giddey-5366)** _G_ _Top_ 11:00 AM ET
-#### Held to five points in blowout win
-Giddey produced five points (2-8 FG, 1-3 3Pt), seven rebounds and seven assists in 23 minutes during Wednesday's 143-110 victory over Miami.
+BOS
+**[Amari Williams](https://www.rotowire.com/basketball/player/amari-williams-6606)** _C_ OUT3:15 PM ET
+#### Ruled out for Friday
+Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.
 Analysis
-Giddey has been held to single-digit scoring in three of his last five appearances. Despite his recent offensive struggles, the versatile guard has averaged 8.6 points, 8.6 assists and 8.2 rebounds during that stretch.
-LAC
-**[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)** _G_ Q _Top_ 10:59 AM ET
-#### Expected to miss time with ankle injury
-Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.
+Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League.
+PHI
+**[Anfernee Simons](https://www.rotowire.com/basketball/player/anfernee-simons-4373)** _G_ 3:02 PM ET
+#### Breaks out of recent scoring slump
+Simons amassed 12 points (4-6 FG, 2-3 3Pt, 2-2 FT), two rebounds, two assists and one steal over 26 minutes during Wednesday's 124-97 loss to the Rockets.
 Analysis
-Garland played eight minutes prior to exiting and ultimately missed the rest of the contest, finishing with two points, two assists and two steals. Farbod Esnaashari of SI.com postgame that head coach Ty Lue said he's not sure how long Garland will be out for, but that "we'll see going forward". He should be considered questionable at best to for Saturday's home tilt versus Memphis. If Garland is sidelined, Jalen Pickett and Kobe Sanders would likely see a boost in playing time.
-CHI
-**[Tre Jones](https://www.rotowire.com/basketball/player/tre-jones-5111)** _G_ 10:56 AM ET
-#### Delivers 15 points, six assists off bench
-Jones ended Wednesday's 143-110 win over the Heat with 15 points (6-9 FG, 3-3 FT), two rebounds, six assists and one steal over 22 minutes.
+Simons reached double figures for the first time in six appearances. The veteran guard has averaged just 7.2 points on 37.1 percent shooting in 19.2 minutes over his last five games, limiting his fantasy appeal to deeper formats.
+HOU
+**[Kevin Durant](https://www.rotowire.com/basketball/player/kevin-durant-2811)** _F_ _Top_ 2:52 PM ET
+#### Drops 26 points in blowout victory
+Durant notched 26 points (8-16 FG, 3-6 3Pt, 7-8 FT), six rebounds, three assists and one steal across 30 minutes during Wednesday's 124-97 victory over the 76ers.
 Analysis
-Jones continues to produce despite limited playing time off the bench, averaging 15.6 points, 6.0 assists and 2.2 rebounds in 19.8 minutes over his last five appearances. He remains a viable fantasy option for managers seeking assists.
-MIN
-**[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)** _G_ 10:48 AM ET
-#### Set for season debut Christmas Day
-DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report.
+Durant has scored at least 20 points in six of his last seven appearances. Despite shooting just 31.6 percent from beyond the arc over his last five games, the veteran has averaged 22.2 points on 46.3 percent shooting.
+ATL
+**[Zuby Ejiofor](https://www.rotowire.com/basketball/player/zuby-ejiofor-6615)** _C_ 2:49 PM ET
+#### Flirts with double-double off bench
+Ejiofor totaled 13 points (5-6 FG, 2-2 3Pt, 1-2 FT), nine rebounds and two blocks over 21 minutes during Wednesday's 129-102 win over the Pistons.
 Analysis
-DiVincenzo is set to return exactly eight months after tearing his right Achilles tendon. The Timberwolves will likely ease him back into the rotation after he averaged 3.0 three-pointers in 30.4 minutes per game last season.
-BKN
-**[Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)** _F_ _Top_ 10:33 AM ET
-#### Hits three triples in return
-Murphy produced 13 points (4-10 FG, 3-7 3Pt, 2-2 FT), seven rebounds and one assist in 35 minutes during Wednesday's 94-90 loss to the Spurs.
+Ejiofor has capitalized on the absence of Jalen Johnson (ankle), averaging 9.8 points, 5.0 rebounds and 1.2 blocks over his last five appearances. The rookie's growing production warrants attention in deeper fantasy leagues.
+DET
+**[Kevin Huerter](https://www.rotowire.com/basketball/player/kevin-huerter-4449)** _G_ 2:47 PM ET
+#### Dishes out seven assists in defeat
+Huerter posted 12 points (4-11 FG, 2-6 3Pt, 2-2 FT), five rebounds and seven assists across 25 minutes during Wednesday's 129-102 loss to the Hawks.
 Analysis
-Murphy returned from a one-game absence due to rest and has connected on multiple three-pointers in five consecutive appearances. The forward has averaged 15.8 points, 4.2 rebounds and 3.4 three-pointers during that span.
-Show 5 more (27 remaining)
+Huerter has distributed at least six assists in three of his last four appearances. The veteran has averaged 12.4 points, 4.8 assists, 3.0 rebounds, 1.8 three-pointers and 1.2 steals in 27.0 minutes over his last five games.
+Show 5 more (66 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
