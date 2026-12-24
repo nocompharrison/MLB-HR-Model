@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-24 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-24 18:49 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -21,6 +21,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 24 - Latest RotoWire player news for tonight's games
 All newsTop stories
 All NBA news
+DEN
+**[DeMar DeRozan](https://www.rotowire.com/basketball/player/demar-derozan-3019)** _F_ OUT6:30 PM ET
+#### Stepping away from team
+DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports.
+Analysis
+DeRozan exited Wednesday's win over the Lakers early on his own accord, and this development leaves his standing with Denver even murkier. The veteran forward's absence from the team leaves more playing time available on the wing for the likes of Derrick Jones, Spencer Jones and Julian Strawther for the foreseeable future.
 MIN
 **[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)** _G_ Q6:22 PM ET
 #### Listed as questionable for Friday's debut
@@ -45,13 +51,7 @@ MIN
 Beringer (knee) has been ruled out for Friday's game against Oklahoma City.
 Analysis
 Beringer will miss his fifth consecutive contest due to a left knee posterior capsule sprain. Minnesota announced Dec. 16 that the young big man would be re-evaluated in 7-10 days, so an update on his health is likely to come ahead of his next opportunity to suit up Sunday at Golden State. On the year, Beringer is averaging 5.3 points, 6.2 rebounds and 1.4 blocks in 17.5 minutes across 25 appearances (two starts).
-MIN
-**[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)** _F_ Q6:06 PM ET
-#### Listed as questionable for Friday
-Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.
-Analysis
-Kumina has dealt with the issue previously but hasn't sat out since Nov. 17 against Portland. If he's unable to go Friday, Trey Lyles would be worth streaming in most fantasy leagues and Cody Williams in deeper setups.
-Show 5 more (76 remaining)
+Show 5 more (77 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.

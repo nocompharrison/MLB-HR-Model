@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-24 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-24 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,13 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[DeMar DeRozan](https://www.rotowire.com/basketball/player/demar-derozan-3019)[Stepping away from team](https://www.rotowire.com/basketball/headlines/demar-derozan-news-stepping-away-from-team-545471)
+**F** Denver Nuggets
+December 24, 2026
+DeRozan will be away from the Nuggets while both sides work through a potential separation, [Shams Charania of ESPN](https://x.com/ShamsCharania/status/2136240939152937302) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
 [Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)[Listed as questionable for Friday's debut](https://www.rotowire.com/basketball/headlines/donte-divincenzo-injury-listed-as-questionable-for-fridays-debut-545470)
 **G** Minnesota Timberwolves
@@ -188,13 +195,6 @@ Edwards (knee) is aiming for a mid-to-late January return, [Shams Charania of ES
 **F** Sacramento Kings
 December 24, 2026
 LaVine had 25 points (9-19 FG, 3-9 3Pt, 4-5 FT), two rebounds, three assists and two steals in 33 minutes during Wednesday's 117-111 loss to Dallas.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[Precious Achiuwa](https://www.rotowire.com/basketball/player/precious-achiuwa-5249)[Produces 18 points in 42 minutes](https://www.rotowire.com/basketball/headlines/precious-achiuwa-news-produces-18-points-in-42-minutes-545442)
-**F** Sacramento Kings
-December 24, 2026
-Achiuwa racked up 18 points (9-16 FG, 0-2 3Pt), seven rebounds, one assist and two steals across 42 minutes during Wednesday's 117-111 loss to the Mavericks.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
