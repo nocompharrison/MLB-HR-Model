@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-24 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-24 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,46 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)[Listed as questionable for Friday's debut](https://www.rotowire.com/basketball/headlines/donte-divincenzo-injury-listed-as-questionable-for-fridays-debut-545470)
+**G** Minnesota Timberwolves
+Achilles
+December 24, 2026
+DiVincenzo (Achilles) is [listed as questionable](https://x.com/Twolves_PR/status/2136234652230652263?RO=m7626GIdkijHuA9KCQQ&s=20) for Friday's game against Oklahoma City.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Won't play Friday](https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-wont-play-friday-545469)
+**F** Minnesota Timberwolves
+Wrist
+December 24, 2026
+Shannon (wrist) has been [ruled out](https://x.com/Twolves_PR/status/2136234652230652263?RO=m7626GIdkijHuA9KCQQ&s=20) for Friday's game against Oklahoma City.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Bones Hyland](https://www.rotowire.com/basketball/player/bones-hyland-5397)[Ruled out for Friday](https://www.rotowire.com/basketball/headlines/bones-hyland-injury-ruled-out-for-friday-545468)
+**G** Minnesota Timberwolves
+Ankle
+December 24, 2026
+Hyland (right ankle sprain) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_06_00PM.pdf) for Friday's game against the Thunder.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Joan Beringer](https://www.rotowire.com/basketball/player/joan-beringer-6576)[Remaining out Friday](https://www.rotowire.com/basketball/headlines/joan-beringer-injury-remaining-out-friday-545467)
+**C** Minnesota Timberwolves
+Knee
+December 24, 2026
+Beringer (knee) has been [ruled out](https://x.com/Twolves_PR/status/2136234652230652263?RO=m7626GIdkijHuA9KCQQ&s=20) for Friday's game against Oklahoma City.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)[Listed as questionable for Friday](https://www.rotowire.com/basketball/headlines/jonathan-kuminga-injury-listed-as-questionable-for-friday-545466)
+**F** Minnesota Timberwolves
+Foot
+December 24, 2026
+Kuminga (right foot / heel injury management) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_06_00PM.pdf) for Friday's game against the Thunder.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
 [Alex Caruso](https://www.rotowire.com/basketball/player/alex-caruso-3952)[Off injury report for Christmas Day](https://www.rotowire.com/basketball/headlines/alex-caruso-news-off-injury-report-for-christmas-day-545465)
 **F** Oklahoma City Thunder
@@ -155,41 +195,6 @@ LaVine had 25 points (9-19 FG, 3-9 3Pt, 4-5 FT), two rebounds, three assists and
 **F** Sacramento Kings
 December 24, 2026
 Achiuwa racked up 18 points (9-16 FG, 0-2 3Pt), seven rebounds, one assist and two steals across 42 minutes during Wednesday's 117-111 loss to the Mavericks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Cameron Johnson](https://www.rotowire.com/basketball/player/cameron-johnson-4916)[Efficient in limited action](https://www.rotowire.com/basketball/headlines/cameron-johnson-news-efficient-in-limited-action-545441)
-**F** Denver Nuggets
-December 24, 2026
-Johnson racked up 11 points (5-6 FG, 1-2 3Pt), five rebounds, four assists and one steal over 20 minutes during Wednesday's 132-110 victory over the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Kris Dunn](https://www.rotowire.com/basketball/player/kris-dunn-3854)[Racks up five steals in victory](https://www.rotowire.com/basketball/headlines/kris-dunn-news-racks-up-five-steals-in-victory-545440)
-**G** Denver Nuggets
-December 24, 2026
-Dunn registered 11 points (4-6 FG, 3-5 3Pt), two rebounds, five assists and five steals in 20 minutes during Wednesday's 132-110 victory over the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Christian Braun](https://www.rotowire.com/basketball/player/christian-braun-5710)[Another quiet effort](https://www.rotowire.com/basketball/headlines/christian-braun-news-another-quiet-effort-545439)
-**G** Denver Nuggets
-December 24, 2026
-Braun contributed nine points (4-7 FG, 1-3 3Pt), two rebounds and two assists over 18 minutes during Wednesday's 132-110 win over the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Nikola Jokic](https://www.rotowire.com/basketball/player/nikola-jokic-3612)[Posts second straight double-double](https://www.rotowire.com/basketball/headlines/nikola-jokic-news-posts-second-straight-double-double-545438)
-**C** Denver Nuggets
-December 24, 2026
-Jokic provided 14 points (5-10 FG, 2-4 3Pt, 2-2 FT), six rebounds, 10 assists, one block and one steal in 30 minutes during Wednesday's 132-110 victory over the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[DeMar DeRozan](https://www.rotowire.com/basketball/player/demar-derozan-3019)[Leaves future in doubt](https://www.rotowire.com/basketball/headlines/demar-derozan-news-leaves-future-in-doubt-545437)
-**F** Denver Nuggets
-December 24, 2026
-DeRozan accumulated zero points (0-3 FG), one rebound and one assist in six minutes during Wednesday's 132-110 victory over the Lakers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

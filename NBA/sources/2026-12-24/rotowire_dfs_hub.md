@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-24 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-24 18:34 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 24 - Latest RotoWire player news for tonight's games
 All newsTop stories
 All NBA news
-OKC
-**[Alex Caruso](https://www.rotowire.com/basketball/player/alex-caruso-3952)** _F_ _Top_ 5:11 PM ET
-#### Off injury report for Christmas Day
-Caruso (ankle) is not listed on the injury report for Friday's game against Minnesota.
+MIN
+**[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)** _G_ Q6:22 PM ET
+#### Listed as questionable for Friday's debut
+DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.
 Analysis
-Caruso missed four consecutive games due to a sprained left ankle, but his omission from the injury report paves the way for him to return to action Christmas Day. On the year, the veteran is averaging 8.9 points, 3.6 rebounds, 2.8 assists and 1.2 steals in 21.5 minutes across 20 appearances (five starts). Caruso started each of his four games prior to the injury and could reclaim a spot in the starting five at the expense of Bennett Stirtz or Kenrich Williams.
-OKC
-**[Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)** _C_ OUT5:04 PM ET
-#### Remains out for Friday
-Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.
-Analysis
-Williams is set to miss another game, so Oklahoma City will again be without one of its frontcourt options. He was also sidelined for Wednesday's game against the Pelicans due to an illness after overcoming a back problem, but Alex Caruso (ankle) is ready to return from a multi-game absence to help shore up the frontcourt.
-NYK
-**[Miles McBride](https://www.rotowire.com/basketball/player/miles-mcbride-5402)** _G_ OUT4:52 PM ET
+Shams Charania and Dave McMenamin of ESPN reported Thursday that DiVincenzo will make his season debut Friday after recovering from a torn right Achilles tendon, though he's officially listed as questionable ahead of the contest. Across 82 regular-season appearances last season, the veteran averaged 12.2 points, 4.1 rebounds, 3.8 assists and 1.3 steals in 30.4 minutes per contest. However, Minnesota figures to ease DiVincenzo back into action, potentially imposing a minutes restriction.
+MIN
+**[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)** _F_ OUT6:12 PM ET
 #### Won't play Friday
-McBride (groin) won't play in Friday's game against the Spurs.
+Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.
 Analysis
-McBride will miss his seventh straight game due to a groin injury and lacks a timeline for a return. Mikal Bridges has played even heavier minutes amid McBride's absence and should continue to do so going forward.
-NYK
-**[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)** _G_ OUT4:50 PM ET
+Shannon will miss his second consecutive game due to a left wrist contusion. With Bones Hyland (ankle) also sidelined, Zyon Pullin and Jaylen Clark are in line for expanded roles off the bench in Friday's home contest. Shannon's next chance to suit up will come Sunday at Golden State.
+MIN
+**[Bones Hyland](https://www.rotowire.com/basketball/player/bones-hyland-5397)** _G_ OUT6:09 PM ET
 #### Ruled out for Friday
-Shamet (calf) won't play Friday against the Spurs.
+Hyland (right ankle sprain) is out for Friday's game against the Thunder.
 Analysis
-Shamet will miss his fourth consecutive outing due to a right calf strain and carries no timetable for a return. Jose Alvarado should maintain a significant role in the backcourt for as long as Shamet is sidelined.
-NYK
-**[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)** _G_ Q4:48 PM ET
+It's uncertain if Hyland, who just returned after sitting out Monday's loss to Phoenix, has suffered a setback with the injury or if Minnesota is simply managing his reps. Zyon Pullin should serve as the backup point guard behind LaMelo Ball on Friday.
+MIN
+**[Joan Beringer](https://www.rotowire.com/basketball/player/joan-beringer-6576)** _C_ OUT6:06 PM ET
+#### Remaining out Friday
+Beringer (knee) has been ruled out for Friday's game against Oklahoma City.
+Analysis
+Beringer will miss his fifth consecutive contest due to a left knee posterior capsule sprain. Minnesota announced Dec. 16 that the young big man would be re-evaluated in 7-10 days, so an update on his health is likely to come ahead of his next opportunity to suit up Sunday at Golden State. On the year, Beringer is averaging 5.3 points, 6.2 rebounds and 1.4 blocks in 17.5 minutes across 25 appearances (two starts).
+MIN
+**[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)** _F_ Q6:06 PM ET
 #### Listed as questionable for Friday
-Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.
+Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.
 Analysis
-The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, has a chance to return Friday. Clarkson's absence has left Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson.
-Show 5 more (71 remaining)
+Kumina has dealt with the issue previously but hasn't sat out since Nov. 17 against Portland. If he's unable to go Friday, Trey Lyles would be worth streaming in most fantasy leagues and Cody Williams in deeper setups.
+Show 5 more (76 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
