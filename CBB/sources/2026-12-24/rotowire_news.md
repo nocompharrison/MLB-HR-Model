@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-24 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-24 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,23 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Tulsa](https://assets.rotowire.com/images/teamlogo/cbasketball/Tulsa.png?v=16)
+[Brent Moss](https://www.rotowire.com/cbasketball/player/brent-moss-25869)
+Faces off-court issue
+**G** Tulsa
+Not Injury Related
+December 24, 2026
+Moss was detained by ICE at the Tulsa airport Thursday while traveling to spend Christmas with his wife and family, [Matt Norlander of CBSSports.com](https://x.com/MattNorlander/status/2136140647086104640) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![St. John's](https://assets.rotowire.com/images/teamlogo/cbasketball/St-John's.png?v=16)
+[Keyshawn Hall](https://www.rotowire.com/cbasketball/player/keyshawn-hall-20466)
+Monster game in victory
+**F** St. John's
+December 24, 2026
+Hall racked up 39 points (12-19 FG, 4-5 3Pt, 11-15 FT), 10 rebounds, one assist, one block and one steal in 40 minutes during Wednesday's 75-68 win over Seton Hall.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![St. John's](https://assets.rotowire.com/images/teamlogo/cbasketball/St-John's.png?v=16)
 [Ian Jackson](https://www.rotowire.com/cbasketball/player/ian-jackson-23550)
 Will be back in a week
@@ -200,24 +217,6 @@ Sidelined with injury
 Undisclosed
 December 23, 2026
 Henige missed Tuesday's 68-56 win over UC Santa Barbara due to an injury sustained Saturday against Sacramento State, [Jackson Moore of 247Sports.com](https://247sports.com/college/fresno-state/article/fresno-state-basketball-ucsb-recap-rebounds-with-best-win-of-season-68-56-uc-santa-barbara-294775038/) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
-[Anthony Robinson](https://www.rotowire.com/cbasketball/player/anthony-robinson-22600)
-Dealing with undisclosed injury
-**G** Florida State
-Undisclosed
-December 23, 2026
-Robinson didn't play in Tuesday's win over Bethune-Cookman due to an undisclosed injury, according to [Corey Clark of On3.com](https://www.on3.com/teams/florida-state-seminoles/news/kam-taylors-last-second-3-pointer-lifts-fsu-men-to-comeback-win-over-bethune-cookman/).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Villanova](https://assets.rotowire.com/images/teamlogo/cbasketball/Villanova.png?v=16)
-[Devin Royal](https://www.rotowire.com/cbasketball/player/devin-royal-22491)
-Faces felony charges in Ohio
-**F** Villanova
-Not Injury Related
-December 23, 2026
-Royal was arrested early Wednesday in Ohio and is facing felony charges of transportation of marijuana in a motor vehicle, plus reckless operation and failure to comply, according to [Jeff Neiburg of The Philadelphia Inquirer](https://x.com/Jeff_Neiburg/status/2135777652497932664).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
