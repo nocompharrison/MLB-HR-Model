@@ -1,26 +1,26 @@
-# CBB transcripts | 2026-12-24 | updated 2026-12-24 11:19 ET
+# CBB transcripts | 2026-12-24 | updated 2026-12-24 17:04 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 2 files in CBB/transcripts/2026-12-24:
+# 5 files in CBB/transcripts/2026-12-24:
 CBB/transcripts/2026-12-24/Vxl-E-daGrI_WagerTalk_Alan_Boston_s_College_Basketball_Futures_Bets_Conference_Play_Betting.txt
+CBB/transcripts/2026-12-24/fUC0mLpRXFM_FieldOf68_Here_s_what_John_Calipari_and_Arkansas_NEED_this_holiday_season_FIELD.txt
 CBB/transcripts/2026-12-24/j8xRgJg9lGA_LockedOnCBB_INDIANA_IS_BACK_Hoosiers_Make_HISTORY_With_Best_Start_Since_1975_76.txt
+CBB/transcripts/2026-12-24/wm9B4bvZOhc_FieldOf68_Dan_Hurley_and_UConn_need_to_ask_Santa_for_THIS_FIELD_OF_68_HOLIDAY_S.txt
+CBB/transcripts/2026-12-24/zaz7WoZEYZM_FieldOf68_The_ONE_thing_Illinois_basketball_NEEDS_this_holiday_season_FIELD_OF.txt
 # also filed this run under the slate their titles name: CBB/transcripts/2026-12-23
 
 # this run:
-NEW     CBB/transcripts/2026-12-24/j8xRgJg9lGA_LockedOnCBB_INDIANA_IS_BACK_Hoosiers_Make_HISTORY_With_Best_Start_Since_1975_76.txt  (7,139 words)
-NEW     CBB/transcripts/2026-12-23/1s1XG8JdR_U_CBSCollegeBB_Parrish_Norlander_s_Annual_Christmas_Holiday_Mailbag_Special_Eye_on_C.txt  (14,922 words)
-NEW     CBB/transcripts/2026-12-23/Xe-4JjlLzR4_FieldOf68_Who_are_the_GRINCH_and_BUDDY_THE_ELF_of_college_basketball_FIELD_OF_68.txt  (2,021 words)
-NEW     CBB/transcripts/2026-12-23/GdsEwpZN3kQ_FieldOf68_Why_this_year_s_St_John_s_team_is_MUCH_BETTER_than_last_year_s_St_Joh.txt  (1,745 words)
-NEW     CBB/transcripts/2026-12-23/mb_AFrQB4vw_FieldOf68_How_Nigel_James_Jr_s_injury_impacts_Marquette_This_is_the_third_best_B.txt  (2,045 words)
-NEW     CBB/transcripts/2026-12-23/aPfETBq0-Uk_FieldOf68_Will_Ed_Cooley_EVER_get_Georgetown_turned_around_This_has_been_a_DISAS.txt  (1,216 words)
-NEW     CBB/transcripts/2026-12-23/Pd-kmhR9dS8_FieldOf68_No_Silas_Demary_NO_problem_How_long_will_the_Huskies_MOST_important_pl.txt  (2,016 words)
-NOCAPS  FieldOf68 7RtYT79l_2A REACTION TO WEDNESDAY'S BIG EAST SLATE! UConn wins, St. John  (no captions; Groq: live stream still processing - audio not final yet)
+NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
+NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-24/wm9B4bvZOhc_FieldOf68_Dan_Hurley_and_UConn_need_to_ask_Santa_for_THIS_FIELD_OF_68_HOLIDAY_S.txt  (1,032 words)
+NEW     CBB/transcripts/2026-12-24/fUC0mLpRXFM_FieldOf68_Here_s_what_John_Calipari_and_Arkansas_NEED_this_holiday_season_FIELD.txt  (924 words)
+NEW     CBB/transcripts/2026-12-23/7RtYT79l_2A_FieldOf68_REACTION_TO_WEDNESDAY_S_BIG_EAST_SLATE_UConn_wins_St_John_s_Seton_Hall.txt  (15,536 words)
+NEW     CBB/transcripts/2026-12-24/zaz7WoZEYZM_FieldOf68_The_ONE_thing_Illinois_basketball_NEEDS_this_holiday_season_FIELD_OF.txt  (1,242 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
-NONE    channel SGPN: nothing new in the date window (or everything already saved)
+UPCOMING SGPN oKZNcsiDGEM College Basketball Picks: Tue, Dec 29th & Wed, Dec 30th  (not aired yet - scheduled for 12/28/26 1:30PM)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-24/Vxl-E-daGrI_WagerTalk_Alan_Boston_s_College_Basketball_Futures_Bets_Conference_Play_Betting.txt  (13,817 words)
-NEW     CBB/transcripts/2026-12-23/BAarRI3WulE_WagerTalk_College_Basketball_Picks_Best_Bets_Today_Full_Court_Press_LIVE_12_23.txt  (11,432 words)
+NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
@@ -30,3 +30,4 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
