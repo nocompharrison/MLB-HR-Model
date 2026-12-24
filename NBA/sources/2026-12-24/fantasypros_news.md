@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-24 16:08 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-24 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,76 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Alex Caruso](https://images.fantasypros.com/images/players/nba/3389/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alex-caruso.php)
+G - OKC
+[» Rankings](https://www.fantasypros.com/nba/players/alex-caruso.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/alex-caruso.php)  
+[» More News](https://www.fantasypros.com/nba/news/alex-caruso.php)
+[Alex Caruso (ankle) off injury report Friday ](https://www.fantasypros.com/nba/news/629053/alex-caruso-ankle-off-injury-report-friday.php)  
+
+Thu, Dec 24th 5:50pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Alex Caruso is off the injury report for Friday's game against the Timberwolves. 
+**_Fantasy Impact:_** Caruso will return to his role after missing the past few games. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaylin Williams](https://images.fantasypros.com/images/players/nba/5491/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylin-williams.php)
+C - OKC
+[» Rankings](https://www.fantasypros.com/nba/players/jaylin-williams.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylin-williams.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylin-williams.php)
+[Jaylin Williams (illness) ruled out Friday ](https://www.fantasypros.com/nba/news/629052/jaylin-williams-illness-ruled-out-friday.php)  
+
+Thu, Dec 24th 5:49pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jaylin Williams has been ruled out for Friday’s game against the Timberwolves.
+**_Fantasy Impact:_** Williams will remain sidelined due to an illness. Aday Mara will continue to see more run. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Miles McBride](https://images.fantasypros.com/images/players/nba/5351/headshot/100x100.png)](https://www.fantasypros.com/nba/players/miles-mcbride.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/miles-mcbride.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/miles-mcbride.php)  
+[» More News](https://www.fantasypros.com/nba/news/miles-mcbride.php)
+[Miles McBride (groin) ruled out Friday ](https://www.fantasypros.com/nba/news/629051/miles-mcbride-groin-ruled-out-friday.php)  
+
+Thu, Dec 24th 5:48pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Miles McBride has been ruled out for Friday’s game against the Spurs.
+**_Fantasy Impact:_** McBride will miss a sixth straight game with a sports hernia. He remains without a clear timetable to return. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Landry Shamet](https://images.fantasypros.com/images/players/nba/3532/headshot/100x100.png)](https://www.fantasypros.com/nba/players/landry-shamet.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/landry-shamet.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/landry-shamet.php)  
+[» More News](https://www.fantasypros.com/nba/news/landry-shamet.php)
+[Landry Shamet (calf) ruled out Friday ](https://www.fantasypros.com/nba/news/629050/landry-shamet-calf-ruled-out-friday.php)  
+
+Thu, Dec 24th 5:48pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Landry Shamet has been ruled out for Friday’s game against the Spurs.
+**_Fantasy Impact:_** Shamet will miss a fifth straight game due to a strained right calf.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jordan Clarkson](https://images.fantasypros.com/images/players/nba/2837/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-clarkson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jordan-clarkson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jordan-clarkson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jordan-clarkson.php)
+[Jordan Clarkson (foot) listed questionable Friday ](https://www.fantasypros.com/nba/news/629049/jordan-clarkson-foot-listed-questionable-friday.php)  
+
+Thu, Dec 24th 5:47pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jordan Clarkson is listed as questionable for Friday's game against the Spurs. 
+**_Fantasy Impact:_** Clarkson remains off the fantasy radar if he is cleared. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
 G - PHI
 [» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
@@ -214,76 +284,6 @@ Thu, Dec 24th 9:59am EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Mikal Bridges scored 27 points (10-18 FG, 7-14 3PT) while also grabbing one rebound, dishing out four assists, and recording one steal in the Knicks' 127-114 loss to the Jazz Wednesday night.
 **_Fantasy Impact:_** Bridges continues a modest stretch on the offensive end of the floor, finishing with three or more assists and five or more points in each of his last five contests. The 30-year-old has frustrated as one of the more inconsistent options in the New York starting five for head coach Mike Brown to this point, averaging 11.8 points, 1.1 steals, 2.9 assists, and 3.7 rebounds per game to go along with a 17.0% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Karl-Anthony Towns](https://images.fantasypros.com/images/players/nba/3012/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)
-C - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/karl-anthony-towns.php)  
-[» More News](https://www.fantasypros.com/nba/news/karl-anthony-towns.php)
-[Karl-Anthony Towns stuffs stat sheet in Wednesday's loss to Jazz](https://www.fantasypros.com/nba/news/628954/karl-anthony-towns-stuffs-stat-sheet-wednesdays-loss-to-jazz.php)  
-
-Thu, Dec 24th 9:55am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Karl-Anthony Towns stuffed the stat sheet for the Knicks Wednesday night, grabbing 15 rebounds, blocking two shots, dishing out three assists, recording two steals, and scoring 22 points (8-13 FG, 0-4 3PT, 6-6 FT) in a 127-114 loss to the Jazz.
-**_Fantasy Impact:_** Towns continues a dynamic stretch on both ends of the floor, grabbing 11 or more rebounds and scoring 16 or more points in each of his last five games. The center has provided head coach Mike Brown with one of the few reliable options as part of an underperforming New York starting five, averaging 21.4 points and 13.5 rebounds per game while posting a 24.4% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jaden McDaniels](https://images.fantasypros.com/images/players/nba/5081/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaden-mcdaniels.php)
-F - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/jaden-mcdaniels.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jaden-mcdaniels.php)  
-[» More News](https://www.fantasypros.com/nba/news/jaden-mcdaniels.php)
-[Jaden McDaniels struggles in win over Bucks](https://www.fantasypros.com/nba/news/628953/jaden-mcdaniels-struggles-win-over-bucks.php)  
-
-Thu, Dec 24th 9:54am EST  
-By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
-Jaden McDaniels scored 9 points (4-14 FG, 0-6 3P, 1-2 FT) with six rebounds, two assists, and a block in the Wolves’ 104-96 win over the Bucks on Wednesday.
-**_Fantasy Impact:_** McDaniels struggled to find his shot Wednesday, missing all six of his attempts from beyond the arc. He’s a capable shooter, so he should bounce back sooner rather than later.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
-G - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
-[Jalen Brunson flirts with double-double in Wednesday's loss to Jazz](https://www.fantasypros.com/nba/news/628952/jalen-brunson-flirts-with-double-double-wednesdays-loss-to-jazz.php)  
-
-Thu, Dec 24th 9:52am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jalen Brunson flirted with a double-double for the Knicks Wednesday night, dishing out seven assists and scoring a team-high 29 points (9-20 FG, 2-6 3PT, 9-9 FT) while also grabbing two rebounds and recording one steal in a 127-114 loss to the Jazz.
-**_Fantasy Impact:_** Brunson continues a steady stretch on the offensive end of the floor, dishing out three or more assists and scoring 17 or more points in each of his last five games. The guard remains one of the few impactful options as part of an inconsistent New York starting five for head coach Mike Brown, averaging 25.5 points and 6.1 assists per game while posting a 31.2% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Josh Hart](https://images.fantasypros.com/images/players/nba/3345/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-hart.php)
-G - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/josh-hart.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/josh-hart.php)  
-[» More News](https://www.fantasypros.com/nba/news/josh-hart.php)
-[Josh Hart posts near triple-double Wednesday against Jazz](https://www.fantasypros.com/nba/news/628951/josh-hart-posts-near-triple-double-wednesday-against-jazz.php)  
-
-Thu, Dec 24th 9:48am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Josh Hart posted a near triple-double for the Knicks Wednesday night, dishing out nine assists, grabbing seven rebounds, and chipping in 11 points (5-10 FG, 1-5 3PT) while also recording one steal in a 127-114 loss to the Jazz.
-**_Fantasy Impact:_** Hart continues a modest stretch on both ends of the floor, finishing with two or more assists, four or more rebounds, and four or more points in each of his last five games. The 31-year-old has been frustrated by inconsistent stretches as part of an underperforming New York starting five for head coach Mike Brown, averaging 8.2 points, 1.3 steals, 4.8 assists, and 6.5 rebounds per game to go along with a usage rate of 13.4% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Keyonte George](https://images.fantasypros.com/images/players/nba/5986/headshot/100x100.png)](https://www.fantasypros.com/nba/players/keyonte-george.php)
-G - UTH
-[» Rankings](https://www.fantasypros.com/nba/players/keyonte-george.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/keyonte-george.php)  
-[» More News](https://www.fantasypros.com/nba/news/keyonte-george.php)
-[Keyonte George flirts with triple-double in Wednesday's win over Knicks](https://www.fantasypros.com/nba/news/628950/keyonte-george-flirts-with-triple-double-wednesdays-win-over-knicks.php)  
-
-Thu, Dec 24th 9:41am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Keyonte George flirted with a triple-double for the Jazz Wednesday night, dishing out 17 assists, grabbing six rebounds, and scoring 17 points (5-16 FG, 1-11 3PT, 6-7 FT) while also recording three steals in a 127-114 win over the Knicks.
-**_Fantasy Impact:_** George continues a modest stretch on both ends of the floor, dishing out two or more assists and scoring nine or more points in each of his last five games. The guard remains one of the more impactful options in an inconsistent Utah lineup for head coach Will Hardy, averaging 20.3 points and 7.0 assists per game while posting a usage rate of 25.8% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-24 16:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-24 18:05 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 24 - Latest RotoWire player news for tonight's games
 All newsTop stories
 All NBA news
-BOS
-**[Amari Williams](https://www.rotowire.com/basketball/player/amari-williams-6606)** _C_ OUT3:15 PM ET
+OKC
+**[Alex Caruso](https://www.rotowire.com/basketball/player/alex-caruso-3952)** _F_ _Top_ 5:11 PM ET
+#### Off injury report for Christmas Day
+Caruso (ankle) is not listed on the injury report for Friday's game against Minnesota.
+Analysis
+Caruso missed four consecutive games due to a sprained left ankle, but his omission from the injury report paves the way for him to return to action Christmas Day. On the year, the veteran is averaging 8.9 points, 3.6 rebounds, 2.8 assists and 1.2 steals in 21.5 minutes across 20 appearances (five starts). Caruso started each of his four games prior to the injury and could reclaim a spot in the starting five at the expense of Bennett Stirtz or Kenrich Williams.
+OKC
+**[Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)** _C_ OUT5:04 PM ET
+#### Remains out for Friday
+Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today.
+Analysis
+Williams is set to miss another game, so Oklahoma City will again be without one of its frontcourt options. He was also sidelined for Wednesday's game against the Pelicans due to an illness after overcoming a back problem, but Alex Caruso (ankle) is ready to return from a multi-game absence to help shore up the frontcourt.
+NYK
+**[Miles McBride](https://www.rotowire.com/basketball/player/miles-mcbride-5402)** _G_ OUT4:52 PM ET
+#### Won't play Friday
+McBride (groin) won't play in Friday's game against the Spurs.
+Analysis
+McBride will miss his seventh straight game due to a groin injury and lacks a timeline for a return. Mikal Bridges has played even heavier minutes amid McBride's absence and should continue to do so going forward.
+NYK
+**[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)** _G_ OUT4:50 PM ET
 #### Ruled out for Friday
-Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.
+Shamet (calf) won't play Friday against the Spurs.
 Analysis
-Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League.
-PHI
-**[Anfernee Simons](https://www.rotowire.com/basketball/player/anfernee-simons-4373)** _G_ 3:02 PM ET
-#### Breaks out of recent scoring slump
-Simons amassed 12 points (4-6 FG, 2-3 3Pt, 2-2 FT), two rebounds, two assists and one steal over 26 minutes during Wednesday's 124-97 loss to the Rockets.
+Shamet will miss his fourth consecutive outing due to a right calf strain and carries no timetable for a return. Jose Alvarado should maintain a significant role in the backcourt for as long as Shamet is sidelined.
+NYK
+**[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)** _G_ Q4:48 PM ET
+#### Listed as questionable for Friday
+Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.
 Analysis
-Simons reached double figures for the first time in six appearances. The veteran guard has averaged just 7.2 points on 37.1 percent shooting in 19.2 minutes over his last five games, limiting his fantasy appeal to deeper formats.
-HOU
-**[Kevin Durant](https://www.rotowire.com/basketball/player/kevin-durant-2811)** _F_ _Top_ 2:52 PM ET
-#### Drops 26 points in blowout victory
-Durant notched 26 points (8-16 FG, 3-6 3Pt, 7-8 FT), six rebounds, three assists and one steal across 30 minutes during Wednesday's 124-97 victory over the 76ers.
-Analysis
-Durant has scored at least 20 points in six of his last seven appearances. Despite shooting just 31.6 percent from beyond the arc over his last five games, the veteran has averaged 22.2 points on 46.3 percent shooting.
-ATL
-**[Zuby Ejiofor](https://www.rotowire.com/basketball/player/zuby-ejiofor-6615)** _C_ 2:49 PM ET
-#### Flirts with double-double off bench
-Ejiofor totaled 13 points (5-6 FG, 2-2 3Pt, 1-2 FT), nine rebounds and two blocks over 21 minutes during Wednesday's 129-102 win over the Pistons.
-Analysis
-Ejiofor has capitalized on the absence of Jalen Johnson (ankle), averaging 9.8 points, 5.0 rebounds and 1.2 blocks over his last five appearances. The rookie's growing production warrants attention in deeper fantasy leagues.
-DET
-**[Kevin Huerter](https://www.rotowire.com/basketball/player/kevin-huerter-4449)** _G_ 2:47 PM ET
-#### Dishes out seven assists in defeat
-Huerter posted 12 points (4-11 FG, 2-6 3Pt, 2-2 FT), five rebounds and seven assists across 25 minutes during Wednesday's 129-102 loss to the Hawks.
-Analysis
-Huerter has distributed at least six assists in three of his last four appearances. The veteran has averaged 12.4 points, 4.8 assists, 3.0 rebounds, 1.8 three-pointers and 1.2 steals in 27.0 minutes over his last five games.
-Show 5 more (66 remaining)
+The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, has a chance to return Friday. Clarkson's absence has left Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson.
+Show 5 more (71 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.

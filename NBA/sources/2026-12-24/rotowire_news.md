@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-24 16:08 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-24 18:05 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,45 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Alex Caruso](https://www.rotowire.com/basketball/player/alex-caruso-3952)[Off injury report for Christmas Day](https://www.rotowire.com/basketball/headlines/alex-caruso-news-off-injury-report-for-christmas-day-545465)
+**F** Oklahoma City Thunder
+December 24, 2026
+Caruso (ankle) is [not listed on the injury report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_05_00PM.pdf) for Friday's game against Minnesota.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)[Remains out for Friday](https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-remains-out-for-friday-545464)
+**C** Oklahoma City Thunder
+Illness
+December 24, 2026
+Williams (illness) is out for Friday's game against the Timberwolves, per [Clemente Almanza of USA Today](https://x.com/CAlmanza1007/status/2136220452607385893).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Miles McBride](https://www.rotowire.com/basketball/player/miles-mcbride-5402)[Won't play Friday](https://www.rotowire.com/basketball/headlines/miles-mcbride-injury-wont-play-friday-545463)
+**G** New York Knicks
+Groin
+December 24, 2026
+McBride (groin) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_45PM.pdf) in Friday's game against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)[Ruled out for Friday](https://www.rotowire.com/basketball/headlines/landry-shamet-injury-ruled-out-for-friday-545462)
+**G** New York Knicks
+Calf
+December 24, 2026
+Shamet (calf) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_45PM.pdf) Friday against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)[Listed as questionable for Friday](https://www.rotowire.com/basketball/headlines/jordan-clarkson-injury-listed-as-questionable-for-friday-545461)
+**G** New York Knicks
+Foot
+December 24, 2026
+Clarkson (right plantar fasciitis) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_45PM.pdf) for Friday's game against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
 [Anfernee Simons](https://www.rotowire.com/basketball/player/anfernee-simons-4373)[Breaks out of recent scoring slump](https://www.rotowire.com/basketball/headlines/anfernee-simons-news-breaks-out-of-recent-scoring-slump-545457)
 **G** Philadelphia 76ers
@@ -151,41 +190,6 @@ Jokic provided 14 points (5-10 FG, 2-4 3Pt, 2-2 FT), six rebounds, 10 assists, o
 **F** Denver Nuggets
 December 24, 2026
 DeRozan accumulated zero points (0-3 FG), one rebound and one assist in six minutes during Wednesday's 132-110 victory over the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
-[Ziaire Williams](https://www.rotowire.com/basketball/player/ziaire-williams-5400)[Scores 16 points in limited minutes](https://www.rotowire.com/basketball/headlines/ziaire-williams-news-scores-16-points-in-limited-minutes-545436)
-**F** Los Angeles Lakers
-December 24, 2026
-Williams totaled 16 points (6-9 FG, 2-4 3Pt, 2-2 FT), one rebound and one steal over 18 minutes during Wednesday's 132-110 loss to the Nuggets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
-[Austin Reaves](https://www.rotowire.com/basketball/player/austin-reaves-5334)[Shooting struggles continue in loss](https://www.rotowire.com/basketball/headlines/austin-reaves-news-shooting-struggles-continue-in-loss-545434)
-**G** Los Angeles Lakers
-December 24, 2026
-Reaves produced 18 points (7-17 FG, 1-3 3Pt, 3-3 FT), three rebounds and four assists across 27 minutes during Wednesday's 132-110 loss to Denver.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Julian Strawther](https://www.rotowire.com/basketball/player/julian-strawther-5915)[Provides scoring spark off bench](https://www.rotowire.com/basketball/headlines/julian-strawther-news-provides-scoring-spark-off-bench-545433)
-**F** Denver Nuggets
-December 24, 2026
-Strawther produced 15 points (6-12 FG, 3-5 3Pt), six rebounds, two assists and one steal across 21 minutes during Wednesday's 132-110 win over the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Lauri Markkanen](https://www.rotowire.com/basketball/player/lauri-markkanen-4119)[Erupts for 30 points, seven triples](https://www.rotowire.com/basketball/headlines/lauri-markkanen-news-erupts-for-30-points-seven-triples-545432)
-**F** Utah Jazz
-December 24, 2026
-Markkanen chipped in 30 points (9-15 FG, 7-12 3Pt, 5-6 FT), five rebounds, one assist, one block and one steal over 40 minutes during Wednesday's 127-114 win over the Knicks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Jalen Brunson](https://www.rotowire.com/basketball/player/jalen-brunson-4405)[Erupts for 29 points in return](https://www.rotowire.com/basketball/headlines/jalen-brunson-news-erupts-for-29-points-in-return-545431)
-**G** New York Knicks
-December 24, 2026
-Brunson accumulated 29 points (9-20 FG, 2-6 3Pt, 9-9 FT), two rebounds, seven assists and one steal across 38 minutes during Wednesday's 127-114 loss to the Jazz.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
