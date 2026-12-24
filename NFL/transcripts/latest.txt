@@ -1,20 +1,28 @@
-# NFL transcripts | week 16 | updated 2026-12-24 06:49 ET
+# NFL transcripts | week 16 | updated 2026-12-24 16:03 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 31 files in NFL/transcripts/week-16:
+# 42 files in NFL/transcripts/week-16:
 NFL/transcripts/week-16/3CmrgMApqrY_FantasyAlarm_Week_16_Waiver_Wire_Adds_For_Fantasy_Football_Playoffs.txt
 NFL/transcripts/week-16/54Iv5AzIUXw_BettingPros_BEST_BETS_for_Holiday_Football_NFL_Picks_Predictions_for_Christmas_Eve.txt
 NFL/transcripts/week-16/7G-OY-jBX1E_SportsLine_College_Football_Bowl_Bets_NBA_Picks_NFL_Bets_Early_Edge.txt
 NFL/transcripts/week-16/7aqTkAJJxN0_DFSArmy_NFL_DFS_Week_16_DraftKings_First_Look_The_5_700_QB_and_a_Brock_Bowers.txt
 NFL/transcripts/week-16/7w6tPLvKh0o_TheAudible_Can_Bo_Nix_take_down_Josh_Allen_The_biggest_game_of_the_fantasy_playof.txt
+NFL/transcripts/week-16/8gb4PU6-XqE_SGPN_NFL_Week_16_Picks_Best_Bets_Predictions.txt
+NFL/transcripts/week-16/AfvvGoQVt9g_Stokastic_Texans_Eagles_Showdown_Strategy_TNF_Week_16_DFS_Picks_NFL_DFS_Strategy.txt
 NFL/transcripts/week-16/Dt4fUDIFHM8_PlayerProfiler_Week_16_Fantasy_Football_Playoff_Strategy_Christmas_Chaos_Championship.txt
 NFL/transcripts/week-16/HvupvDlflmU_TheAudible_On_the_Hotseat_Naughty_or_Nice_List_Who_Delivers_in_Week_16.txt
+NFL/transcripts/week-16/I4uI2m15_gs_SGPNPropcast_NFL_Week_16_Circa_Million_Spread_Picks_12_23_26.txt
 NFL/transcripts/week-16/IlNgs52bAo0_Stokastic_NFL_DFS_First_Look_Week_16_Picks_NFL_DFS_Strategy.txt
 NFL/transcripts/week-16/JEFVxPx6MIs_Footballers_SANTALADON_Episode_Week_16_Matchups_Reindeer_Games_Fantasy_Football_20.txt
+NFL/transcripts/week-16/NUOXUERoS8c_ActionNetwork_NFL_Week_16_Best_Bets_Player_Props_SGPs_Longshots_Brandon_s_Playground.txt
 NFL/transcripts/week-16/NaiWYlS22ss_FootballersDFS_Christmas_3_Game_DFS_Slate_Battle_Royale_Fantasy_Football_DFS_Bettin.txt
+NFL/transcripts/week-16/NxkfmnH6HzM_FantasyAlarm_NFL_DFS_Week_16_DraftKings_Cheat_Sheet_Must_Play_Picks_Stacks_Values.txt
 NFL/transcripts/week-16/OAXHuEwNNSo_PickDawgz_HOUSTON_TEXANS_VS_PHILADELPHIA_EAGLES_FREE_NFL_PICK_PREDICTION_The_Yan.txt
 NFL/transcripts/week-16/P0CHtHNVXSE_FantasyAlarm_Week_16_NFL_DFS_Picks_Props_and_YOUR_Start_Sit_Questions.txt
 NFL/transcripts/week-16/PcupMEwHvsc_TheAudible_Fantasy_Football_Playoff_Waiver_Wire_Will_Howard_Emanuel_Wilson_the_ne.txt
 NFL/transcripts/week-16/QFFdfI5hDZA_BettingPros_Top_4_Bets_for_Thursday_NFL_Week_16_Picks_Christmas_Football_Betting_P.txt
+NFL/transcripts/week-16/RoT36qc6CN4_CallingOurShot_The_Best_NFL_Christmas_Day_Picks_and_Predictions.txt
+NFL/transcripts/week-16/T5cDc334A9c_PickDawgz_Texans_vs_Eagles_Picks_Predictions_12_24_26_Thursday_Night_Football_Pi.txt
+NFL/transcripts/week-16/TEHsJwr7-7s_SGPNPropcast_NFL_Week_16_Thursday_Christmas_Player_Props_12_23_26.txt
 NFL/transcripts/week-16/V6BH7ZRQafo_TheAudible_NFL_DFS_Week_16_Best_DraftKings_Plays_Stacks_Sleepers_Fades_Main_Slate.txt
 NFL/transcripts/week-16/WsN1h_sUpqI_SportsLine_NFL_Picks_Bets_for_Every_Week_16_Game.txt
 NFL/transcripts/week-16/X0NQCsc33OU_ActionNetwork_Our_Anytime_Touchdown_Picks_for_The_Christmas_Week_16_Slate_of_The_NFL.txt
@@ -22,55 +30,58 @@ NFL/transcripts/week-16/_Xm_dnmnEJQ_BettingPros_NFL_Christmas_Bets_Players_Props
 NFL/transcripts/week-16/a5vZ1IQnSs8_ActionNetwork_NFL_Week_16_Betting_Breakdown_Expert_Picks_for_Every_Game.txt
 NFL/transcripts/week-16/coc2gZYmgmg_ShipItNation_Texans_vs_Eagles_NFL_DFS_Showdown_TNF_Week_16_Showdown_Shippers_Picks.txt
 NFL/transcripts/week-16/dJvViN4u_Kw_DFSArmy_NFL_Christmas_DraftKings_and_FanDuel_DFS_Strategy_and_Picks_Tournament.txt
+NFL/transcripts/week-16/depJxFHfThQ_ActionNetwork_Bears_vs_Packers_Best_Bets_NFL_Christmas_Day_Betting_Preview.txt
 NFL/transcripts/week-16/hr25wlGiETY_PlayerProfiler_Week_16_Fantasy_Football_Waiver_Wire_MUST_ADD_Players_to_Win_Your_Leag.txt
 NFL/transcripts/week-16/iccEuikOTqY_BettingPros_NFL_Week_16_Early_Picks_Line_Movement_Predictions_2026.txt
 NFL/transcripts/week-16/keSLu7LtoIY_PlayerProfiler_Week_16_TOP_Kickers_Defenses_High_Upside_Streamers.txt
 NFL/transcripts/week-16/o85gKjrgG7o_SportsLine_NFL_Week_16_Picks_and_Player_Props_to_Take_Now.txt
 NFL/transcripts/week-16/pbmr96Qe61M_PickDawgz_EAGLES_VS_TEXANS_12_24_26_NFL_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDICT.txt
 NFL/transcripts/week-16/q_1Mcn3FNWA_Footballers_Week_16_Waivers_Streamers_Playoff_Emotions_Fantasy_Football_2026_Ep_20.txt
+NFL/transcripts/week-16/qlskQNkJJwc_PickDawgz_NFL_Alternate_Line_Prediction_12_24_26_The_Extendo_Clip.txt
 NFL/transcripts/week-16/tiwQSc3T1rM_SGPN_NFL_Week_16_Prop_Bets_Best_Bets_Predictions.txt
 NFL/transcripts/week-16/tmKbllyRcL8_RotoGrinders_Christmas_NFL_DFS_Strategy_6_Under_the_Radar_Players_to_Target.txt
 NFL/transcripts/week-16/yWAAUIHPkzA_Stokastic_NFL_DFS_Christmas_Slate_First_Look_Week_16_Picks_NFL_DFS_Strategy.txt
 NFL/transcripts/week-16/ycp0f2hdhPI_ShipItNation_NFL_DFS_Week_16_Christmas_Day_Slate_DraftKings_FanDuel_Picks_Plays_Pro.txt
+NFL/transcripts/week-16/zopzmXCOer0_RotoGrinders_PICK_SIX_The_BEST_3_NFL_Games_to_Target_in_DFS_for_Week_16.txt
 
 # this run:
-NEW     NFL/transcripts/week-16/JEFVxPx6MIs_Footballers_SANTALADON_Episode_Week_16_Matchups_Reindeer_Games_Fantasy_Football_20.txt  (23,175 words)
+NONE    channel Footballers: nothing new in the date window (or everything already saved)
 NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
-UPCOMING RotoGrinders _QJ2vFBb6Sg Christmas Slate Pre-Lock! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/24/26 10:00AM)
+NEW     NFL/transcripts/week-16/zopzmXCOer0_RotoGrinders_PICK_SIX_The_BEST_3_NFL_Games_to_Target_in_DFS_for_Week_16.txt  (20,579 words)
+NOCAPS  RotoGrinders _QJ2vFBb6Sg Christmas Slate Pre-Lock! - NFL DFS Picks & Strategy  (no captions; Groq: live stream still processing - audio not final yet)
 UPCOMING RotoGrinders fIW4soTLg80 Saturday 2-Gamer! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/26/26 3:45PM)
 UPCOMING RotoGrinders RbbSqWP4-W4 Giants vs. Lions MNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/28/26 7:30PM)
 UPCOMING RotoGrinders 4mAfWMBv36c Jaguars vs. Cowboys SNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/27/26 7:30PM)
 UPCOMING RotoGrinders E6tgAK-Erik LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (not aired yet - scheduled for 12/27/26 9:30AM)
-UPCOMING RotoGrinders E_zjeI0yvBE Texans vs. Eagles TNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/24/26 7:30PM)
+UPCOMING RotoGrinders E_zjeI0yvBE Texans vs. Eagles TNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/24/26 6:00PM)
 UPCOMING RotoGrinders eRHVhTehZgU NFL DFS Tournament Strategy for Week 16 on DraftKings & FanD  (not aired yet - scheduled for 12/26/26 2:30PM)
-NOCAPS  RotoGrinders zopzmXCOer0 PICK SIX! The BEST 3 NFL Games to Target in DFS for Week 16!  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     NFL/transcripts/week-16/ycp0f2hdhPI_ShipItNation_NFL_DFS_Week_16_Christmas_Day_Slate_DraftKings_FanDuel_Picks_Plays_Pro.txt  (21,295 words, via Groq)
-NEW     NFL/transcripts/week-16/coc2gZYmgmg_ShipItNation_Texans_vs_Eagles_NFL_DFS_Showdown_TNF_Week_16_Showdown_Shippers_Picks.txt  (8,487 words)
-NOCAPS  SGPN 8gb4PU6-XqE NFL Week 16 Picks, Best Bets & Predictions  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  SGPNPropcast I4uI2m15_gs NFL Week 16 Circa Million Spread Picks - 12/23/26  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  SGPNPropcast TEHsJwr7-7s NFL Week 16 Thursday & Christmas Player Props - 12/23/26  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     NFL/transcripts/week-16/X0NQCsc33OU_ActionNetwork_Our_Anytime_Touchdown_Picks_for_The_Christmas_Week_16_Slate_of_The_NFL.txt  (10,238 words)
-UPCOMING ActionNetwork AYxL7LolNLY FULL NFL Week 16 Betting Preview & Against The Spread Picks!  (not aired yet - scheduled for 12/24/26 12:00PM)
+NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
+NOCAPS  SGPN vnIjnduFLSw NFL Picks Week 16 w/ @DougStanhope @brendonwalsh @SeanTGreen  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 1.3h ago))
+NEW     NFL/transcripts/week-16/8gb4PU6-XqE_SGPN_NFL_Week_16_Picks_Best_Bets_Predictions.txt  (18,810 words)
+UPCOMING SGPN RJXTP26EoP0 Monday Night Football Prop Bets + NFL Week 16 Recap  (not aired yet - scheduled for 12/27/26 11:30PM)
+NEW     NFL/transcripts/week-16/I4uI2m15_gs_SGPNPropcast_NFL_Week_16_Circa_Million_Spread_Picks_12_23_26.txt  (4,283 words)
+NEW     NFL/transcripts/week-16/TEHsJwr7-7s_SGPNPropcast_NFL_Week_16_Thursday_Christmas_Player_Props_12_23_26.txt  (6,312 words)
+NEW     NFL/transcripts/week-16/depJxFHfThQ_ActionNetwork_Bears_vs_Packers_Best_Bets_NFL_Christmas_Day_Betting_Preview.txt  (1,591 words)
+NOCAPS  ActionNetwork AYxL7LolNLY FULL NFL Week 16 Betting Preview & Against The Spread Picks!  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-16/NUOXUERoS8c_ActionNetwork_NFL_Week_16_Best_Bets_Player_Props_SGPs_Longshots_Brandon_s_Playground.txt  (12,704 words)
 UPCOMING DFSArmy 9ptpndNhSW0 Texans vs. Eagles Showdown Breakdown | Thursday Night Footba  (not aired yet - scheduled for 12/24/26 5:00PM)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel TheAudible: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-16/Dt4fUDIFHM8_PlayerProfiler_Week_16_Fantasy_Football_Playoff_Strategy_Christmas_Chaos_Championship.txt  (19,213 words)
+NONE    channel PlayerProfiler: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-16/AfvvGoQVt9g_Stokastic_Texans_Eagles_Showdown_Strategy_TNF_Week_16_DFS_Picks_NFL_DFS_Strategy.txt  (12,744 words)
 UPCOMING Stokastic 9vCdvpW8-Dw NFL DFS Showdown Live Before Lock | Jaguars-Cowboys SNF Week  (not aired yet - scheduled for 12/27/26 7:20PM)
-UPCOMING Stokastic AfvvGoQVt9g Texans-Eagles Showdown Strategy TNF Week 16 DFS Picks | NFL   (not aired yet - scheduled for 12/24/26 10:00AM)
-NEW     NFL/transcripts/week-16/QFFdfI5hDZA_BettingPros_Top_4_Bets_for_Thursday_NFL_Week_16_Picks_Christmas_Football_Betting_P.txt  (2,172 words)
 UPCOMING BettingPros s1u77r322AI Sunday NFL Week 16 Best Bets | Expert Picks, Predictions & P  (not aired yet - scheduled for 12/27/26 12:00PM)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 UPCOMING SportsLine NxKpP4Y6XS0 Christmas NFL Picks + Christmas NBA Bets | Early Edge  (not aired yet - scheduled for 12/25/26 8:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-16/P0CHtHNVXSE_FantasyAlarm_Week_16_NFL_DFS_Picks_Props_and_YOUR_Start_Sit_Questions.txt  (12,944 words)
+NEW     NFL/transcripts/week-16/NxkfmnH6HzM_FantasyAlarm_NFL_DFS_Week_16_DraftKings_Cheat_Sheet_Must_Play_Picks_Stacks_Values.txt  (10,462 words)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-DEFER   PickDawgz T5cDc334A9c Texans vs Eagles Picks & Predictions 12/24/26 - Thursday Nig  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
 DEFER   PickDawgz 9bfOC0EfiJg NFL Picks and Predictions for Today 12/24/26 | Dawg of the D  (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
-NEW     NFL/transcripts/week-16/OAXHuEwNNSo_PickDawgz_HOUSTON_TEXANS_VS_PHILADELPHIA_EAGLES_FREE_NFL_PICK_PREDICTION_The_Yan.txt  (414 words)
-NEW     NFL/transcripts/week-16/pbmr96Qe61M_PickDawgz_EAGLES_VS_TEXANS_12_24_26_NFL_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDICT.txt  (774 words)
+NEW     NFL/transcripts/week-16/qlskQNkJJwc_PickDawgz_NFL_Alternate_Line_Prediction_12_24_26_The_Extendo_Clip.txt  (1,562 words)
+NEW     NFL/transcripts/week-16/T5cDc334A9c_PickDawgz_Texans_vs_Eagles_Picks_Predictions_12_24_26_Thursday_Night_Football_Pi.txt  (692 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-16/RoT36qc6CN4_CallingOurShot_The_Best_NFL_Christmas_Day_Picks_and_Predictions.txt  (6,680 words)
 NOTE    deferred videos are picked up automatically on the next scheduled run
