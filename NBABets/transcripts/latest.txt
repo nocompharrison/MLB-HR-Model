@@ -1,14 +1,13 @@
-# NBABets transcripts | 2026-12-24 | updated 2026-12-24 16:14 ET
+# NBABets transcripts | 2026-12-24 | updated 2026-12-24 18:08 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 0 files in NBABets/transcripts/2026-12-24:
 
-# also filed this run under the slate their titles name: NBABets/transcripts/2026-12-25
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NEW     NBABets/transcripts/2026-12-25/L098Yv9nilU_ChrisBets_Dec_25th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (4,921 words)
+NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
@@ -19,4 +18,3 @@ NONE    channel ActionNetwork: nothing new in the date window (or everything alr
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 UPCOMING SportsLine NxKpP4Y6XS0 Christmas NFL Picks + Christmas NBA Bets | Early Edge  (not aired yet - scheduled for 12/25/26 8:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
