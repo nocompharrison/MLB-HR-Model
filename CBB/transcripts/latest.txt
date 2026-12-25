@@ -1,24 +1,19 @@
-# CBB transcripts | 2026-12-24 | updated 2026-12-24 17:04 ET
+# CBB transcripts | 2026-12-25 | updated 2026-12-25 11:18 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 5 files in CBB/transcripts/2026-12-24:
-CBB/transcripts/2026-12-24/Vxl-E-daGrI_WagerTalk_Alan_Boston_s_College_Basketball_Futures_Bets_Conference_Play_Betting.txt
-CBB/transcripts/2026-12-24/fUC0mLpRXFM_FieldOf68_Here_s_what_John_Calipari_and_Arkansas_NEED_this_holiday_season_FIELD.txt
-CBB/transcripts/2026-12-24/j8xRgJg9lGA_LockedOnCBB_INDIANA_IS_BACK_Hoosiers_Make_HISTORY_With_Best_Start_Since_1975_76.txt
-CBB/transcripts/2026-12-24/wm9B4bvZOhc_FieldOf68_Dan_Hurley_and_UConn_need_to_ask_Santa_for_THIS_FIELD_OF_68_HOLIDAY_S.txt
-CBB/transcripts/2026-12-24/zaz7WoZEYZM_FieldOf68_The_ONE_thing_Illinois_basketball_NEEDS_this_holiday_season_FIELD_OF.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-23
+# 2 files in CBB/transcripts/2026-12-25:
+CBB/transcripts/2026-12-25/Z8iJIOKhltw_LockedOnCBB_NCAA_EMBARRASSMENT_Months_of_Eligibility_Lawsuits_Were_Completely_Avoi.txt
+CBB/transcripts/2026-12-25/d6zVX0zFAUw_FieldOf68_The_ONE_thing_that_Tom_Izzo_is_asking_for_this_Christmas_FIELD_OF_68.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-24
 
 # this run:
-NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-25/Z8iJIOKhltw_LockedOnCBB_NCAA_EMBARRASSMENT_Months_of_Eligibility_Lawsuits_Were_Completely_Avoi.txt  (7,445 words)
 NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-24/wm9B4bvZOhc_FieldOf68_Dan_Hurley_and_UConn_need_to_ask_Santa_for_THIS_FIELD_OF_68_HOLIDAY_S.txt  (1,032 words)
-NEW     CBB/transcripts/2026-12-24/fUC0mLpRXFM_FieldOf68_Here_s_what_John_Calipari_and_Arkansas_NEED_this_holiday_season_FIELD.txt  (924 words)
-NEW     CBB/transcripts/2026-12-23/7RtYT79l_2A_FieldOf68_REACTION_TO_WEDNESDAY_S_BIG_EAST_SLATE_UConn_wins_St_John_s_Seton_Hall.txt  (15,536 words)
-NEW     CBB/transcripts/2026-12-24/zaz7WoZEYZM_FieldOf68_The_ONE_thing_Illinois_basketball_NEEDS_this_holiday_season_FIELD_OF.txt  (1,242 words)
+NEW     CBB/transcripts/2026-12-25/d6zVX0zFAUw_FieldOf68_The_ONE_thing_that_Tom_Izzo_is_asking_for_this_Christmas_FIELD_OF_68.txt  (1,181 words)
+NEW     CBB/transcripts/2026-12-24/AXWH4-7zGUo_FieldOf68_FIELD_OF_68_HOLIDAY_SPECIAL_What_gift_will_YOUR_favorite_team_receive.txt  (12,590 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
-UPCOMING SGPN oKZNcsiDGEM College Basketball Picks: Tue, Dec 29th & Wed, Dec 30th  (not aired yet - scheduled for 12/28/26 1:30PM)
+NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
