@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-25 11:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-25 16:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,20 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jonathan Kuminga](https://images.fantasypros.com/images/players/nba/5267/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jonathan-kuminga.php)
+F - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/jonathan-kuminga.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jonathan-kuminga.php)  
+[» More News](https://www.fantasypros.com/nba/news/jonathan-kuminga.php)
+[Jonathan Kuminga (foot) ruled out Friday](https://www.fantasypros.com/nba/news/629090/jonathan-kuminga-foot-ruled-out-friday.php)  
+
+Fri, Dec 25th 2:33pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jonathan Kuminga (foot) has been ruled out for Friday’s matchup between the Minnesota Timberwolves and Oklahoma City Thunder according to Charlie Walton. (Source: [Charlie Walton on Twitter ](https://x.com/charliewaltonmn/status/2136540783180447906?RO=zBb_fcQs8hQuYRY6kC4&s=46))
+**_Fantasy Impact:_** Kuminga will sit out for the first time this season to manage the foot injury, with Trey Lyles and Jaden McDaniels in line for increased minutes for head coach Chris Finch against the Thunder Friday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![LeBron James](https://images.fantasypros.com/images/players/nba/2239/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lebron-james.php)
 F - PHI
 [» Rankings](https://www.fantasypros.com/nba/players/lebron-james.php)  
@@ -32,20 +46,6 @@ Fri, Dec 25th 9:55am EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Joel Embiid (ankle) has been ruled out for Friday’s contest between the Philadelphia 76ers and Los Angeles Lakers according to Adam Aaronson. (Source: [Adam Aaronson on Twitter ](https://x.com/sixersadam/status/2136265789627859276?I9=I_PmEN8xjPiUeEtPpxM&s=46))
 **_Fantasy Impact:_** Embiid continues to work back from a sprained left ankle for head coach Nick Nurse, with Adem Bona likely to slide into the starting five against the Lakers Friday.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jonathan Kuminga](https://images.fantasypros.com/images/players/nba/5267/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jonathan-kuminga.php)
-F - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/jonathan-kuminga.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jonathan-kuminga.php)  
-[» More News](https://www.fantasypros.com/nba/news/jonathan-kuminga.php)
-[Jonathan Kuminga (foot) listed questionable Friday ](https://www.fantasypros.com/nba/news/629066/jonathan-kuminga-foot-listed-questionable-friday.php)  
-
-Fri, Dec 25th 1:47am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jonathan Kuminga is listed as questionable for Friday's game against the Thunder. 
-**_Fantasy Impact:_** Kuminga is on the injury report with a right foot injury. He'll need to be monitored closer to tip-off. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

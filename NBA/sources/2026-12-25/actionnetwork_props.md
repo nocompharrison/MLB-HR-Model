@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25 | fetched: 2026-12-25 11:05 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25 | fetched: 2026-12-25 16:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -79,7 +79,7 @@ _**If you want more picks for this game, read our full[Heat vs Celtics betting p
 * * *
 ![Matt Moore](https://s3.amazonaws.com/tan-user-assets/profile_images/114568/1661457155328-7708b71024af11edac721f7447fa9dba.png)
 [Matt Moore](https://www.actionnetwork.com/picks/profile/HPBasketball)
-Last 30d: 65-84-5 (-14.6u)
+Last 30d: 66-86-5 (-15.2u)
 Follow
 ![IND](https://static.sprtactn.co/teamlogos/nba/100/ind.png)
 ![OKC](https://static.sprtactn.co/teamlogos/nba/100/okc.png)
@@ -100,17 +100,17 @@ Jun 5th
 8:30 PM on ABC
 •
 115.9k bets
-Jalen Brunson OR Julian Champagnie 6+ 3pm
-+660 (0.25u)
+OG Anunoby OR Julian Champagnie 5+ 3PM
++330 (0.25u)
 Copy Bet
 OG Anunoby OR Julian Champagnie 4+ 3s
 +120 (0.55u)
 Copy Bet
+Jalen Brunson OR Julian Champagnie 6+ 3pm
++660 (0.25u)
+Copy Bet
 Josh Hart MORE assists than Stephon Castle
 +208 (1.1u)
-Copy Bet
-OG Anunoby OR Julian Champagnie 5+ 3PM
-+330 (0.25u)
 Copy Bet
 See All
 ## 76ers vs Lakers Player Prop Pick
@@ -203,46 +203,36 @@ Nuggets vs Warriors Player Prop Prediction
 Right Arrow
 Brandin Podziemski Over 2.5 Three-Pointers Made (+104)
 ### Top Stories
-[![NBA Best Bets for Spurs vs Knicks, Heat vs Celtics, More \(Christmas Day\)](https://images.actionnetwork.com/blog/2026/12/NBABestBetsChristmas2026.jpg)](https://www.actionnetwork.com/nba/nba-christmas-day-best-bets-for-knicks-vs-spurs-celtics-vs-heat-more-december-25)
+[![NBA Christmas Best Bets for Heat vs Celtics, 76ers vs Lakers, More](https://images.actionnetwork.com/blog/2026/12/NBABestBetsChristmas2026.jpg)](https://www.actionnetwork.com/nba/nba-christmas-day-best-bets-for-knicks-vs-spurs-celtics-vs-heat-more-december-25)
 NBA
-[NBA Best Bets for Spurs vs Knicks, Heat vs Celtics, More (Christmas Day)](https://www.actionnetwork.com/nba/nba-christmas-day-best-bets-for-knicks-vs-spurs-celtics-vs-heat-more-december-25)
+[NBA Christmas Best Bets for Heat vs Celtics, 76ers vs Lakers, More](https://www.actionnetwork.com/nba/nba-christmas-day-best-bets-for-knicks-vs-spurs-celtics-vs-heat-more-december-25)
 Action Network Staff
-39 mins ago
-[![NBA Christmas Parlay Picks for Knicks vs Spurs \(+5000\), Wolves vs Thunder \(+1600\)](https://images.actionnetwork.com/blog/2026/12/wembyball.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-spurs-vs-knicks-thunder-vs-timberwolves-friday-december-25)
+3 hours ago
+[![76ers vs Lakers Predictions, Odds, NBA Picks: LeBron Visits L.A. On Christmas Day](https://images.actionnetwork.com/blog/2026/12/SixewrsLakers1225.jpg)](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-los-angeles-lakers-prediction-pick-odds-nba-friday-december-25)
 NBA
-[NBA Christmas Parlay Picks for Knicks vs Spurs (+5000), Wolves vs Thunder (+1600)](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-spurs-vs-knicks-thunder-vs-timberwolves-friday-december-25)
-Alex Hinton
-23 mins ago
-[![Spurs vs Knicks Prediction, Pick, NBA Odds for Christmas Day \(December 25\)](https://images.actionnetwork.com/blog/2026/12/SpursKnicks122426.jpg)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-new-york-knicks-prediction-pick-odds-nba-friday-december-25)
-NBA
-[Spurs vs Knicks Prediction, Pick, NBA Odds for Christmas Day (December 25)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-new-york-knicks-prediction-pick-odds-nba-friday-december-25)
+[76ers vs Lakers Predictions, Odds, NBA Picks: LeBron Visits L.A. On Christmas Day](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-los-angeles-lakers-prediction-pick-odds-nba-friday-december-25)
 Matt Moore
-3 hours ago
-[![Heat vs Celtics Prediction, Pick, NBA Odds for Friday, December 25](https://images.actionnetwork.com/blog/2026/12/HeatCeltics122626.jpg)](https://www.actionnetwork.com/nba/miami-heat-vs-boston-celtics-prediction-pick-odds-nba-friday-december-25)
+4 hours ago
+[![NBA Christmas Parlay Picks: +1600 SGP for Thunder vs Timberwolves Tonight](https://images.actionnetwork.com/blog/2026/12/wembyball.jpg)](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-spurs-vs-knicks-thunder-vs-timberwolves-friday-december-25)
 NBA
-[Heat vs Celtics Prediction, Pick, NBA Odds for Friday, December 25](https://www.actionnetwork.com/nba/miami-heat-vs-boston-celtics-prediction-pick-odds-nba-friday-december-25)
-Doug Kezirian
+[NBA Christmas Parlay Picks: +1600 SGP for Thunder vs Timberwolves Tonight](https://www.actionnetwork.com/nba/nba-parlay-picks-sgp-predictions-spurs-vs-knicks-thunder-vs-timberwolves-friday-december-25)
+Alex Hinton
 3 hours ago
+[![Thunder vs Timberwolves Predictions, Odds, NBA Christmas Picks](https://images.actionnetwork.com/blog/2026/12/ThunderWolves122526.jpg)](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-minnesota-timberwolves-prediction-pick-odds-nba-friday-december-25)
+NBA
+[Thunder vs Timberwolves Predictions, Odds, NBA Christmas Picks](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-minnesota-timberwolves-prediction-pick-odds-nba-friday-december-25)
+Andrew O'Connor-Watts
+4 hours ago
+[![Nuggets vs Warriors Predictions, Odds, NBA Christmas Picks](https://images.actionnetwork.com/blog/2026/12/NuggetsWarriors122526.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-golden-state-warriors-prediction-pick-odds-nba-friday-december-25)
+NBA
+[Nuggets vs Warriors Predictions, Odds, NBA Christmas Picks](https://www.actionnetwork.com/nba/denver-nuggets-vs-golden-state-warriors-prediction-pick-odds-nba-friday-december-25)
+Matt Moore
+4 hours ago
 [![NBA Moneyline Parlay: +1500 Prediction for All 5 Christmas Day Games](https://images.actionnetwork.com/blog/2026/12/NBAMLParlat-12252026.jpg)](https://www.actionnetwork.com/nba/nba-moneyline-parlay-1455-prediction-for-all-5-christmas-day-games)
 NBA
 [NBA Moneyline Parlay: +1500 Prediction for All 5 Christmas Day Games](https://www.actionnetwork.com/nba/nba-moneyline-parlay-1455-prediction-for-all-5-christmas-day-games)
 Ryan Minion
-1 hour ago
-[![76ers vs Lakers Prediction, Pick, NBA Odds for Friday, December 25](https://images.actionnetwork.com/blog/2026/12/SixewrsLakers1225.jpg)](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-los-angeles-lakers-prediction-pick-odds-nba-friday-december-25)
-NBA
-[76ers vs Lakers Prediction, Pick, NBA Odds for Friday, December 25](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-los-angeles-lakers-prediction-pick-odds-nba-friday-december-25)
-Matt Moore
-3 hours ago
-[![Thunder vs Timberwolves Prediction, Pick, NBA Odds for Christmas Day \(December 25\)](https://images.actionnetwork.com/blog/2026/12/ThunderWolves122526.jpg)](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-minnesota-timberwolves-prediction-pick-odds-nba-friday-december-25)
-NBA
-[Thunder vs Timberwolves Prediction, Pick, NBA Odds for Christmas Day (December 25)](https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-minnesota-timberwolves-prediction-pick-odds-nba-friday-december-25)
-Andrew O'Connor-Watts
-2 hours ago
-[![Nuggets vs Warriors Prediction, Pick, NBA Odds for Christmas Day \(December 25\)](https://images.actionnetwork.com/blog/2026/12/NuggetsWarriors122526.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-golden-state-warriors-prediction-pick-odds-nba-friday-december-25)
-NBA
-[Nuggets vs Warriors Prediction, Pick, NBA Odds for Christmas Day (December 25)](https://www.actionnetwork.com/nba/denver-nuggets-vs-golden-state-warriors-prediction-pick-odds-nba-friday-december-25)
-Matt Moore
-1 hour ago
+6 hours ago
 [ PRO ![NBA Betting Data for All 5 Christmas Day Games, Plus a Sharp 3-Leg Parlay \(Dec. 25\)](https://images.actionnetwork.com/blog/2026/12/PRO-NBA-Christmas-Day-Betting-Data-Picks-Parlay-12_25_26.jpg) ](https://www.actionnetwork.com/nba/nba-betting-data-for-all-5-christmas-day-games-plus-a-sharp-3-leg-parlay)
 NBA
 [NBA Betting Data for All 5 Christmas Day Games, Plus a Sharp 3-Leg Parlay (Dec. 25)](https://www.actionnetwork.com/nba/nba-betting-data-for-all-5-christmas-day-games-plus-a-sharp-3-leg-parlay)
@@ -252,7 +242,17 @@ Dec 24, 2026 EST
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 Evan Abrams
-11 hours ago
+Dec 24, 2026 EST
+[![Heat vs Celtics Predictions, Odds, NBA Christmas Picks](https://images.actionnetwork.com/blog/2026/12/HeatCeltics122626.jpg)](https://www.actionnetwork.com/nba/miami-heat-vs-boston-celtics-prediction-pick-odds-nba-friday-december-25)
+NBA
+[Heat vs Celtics Predictions, Odds, NBA Christmas Picks](https://www.actionnetwork.com/nba/miami-heat-vs-boston-celtics-prediction-pick-odds-nba-friday-december-25)
+Doug Kezirian
+4 hours ago
+[![Spurs vs Knicks Predictions, Odds, NBA Christmas Picks](https://images.actionnetwork.com/blog/2026/12/SpursKnicks122426.jpg)](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-new-york-knicks-prediction-pick-odds-nba-friday-december-25)
+NBA
+[Spurs vs Knicks Predictions, Odds, NBA Christmas Picks](https://www.actionnetwork.com/nba/san-antonio-spurs-vs-new-york-knicks-prediction-pick-odds-nba-friday-december-25)
+Matt Moore
+5 hours ago
 [![Cross-Sport MVP Parlay: NFL & NBA Most Valuable Player Predictions](https://images.actionnetwork.com/blog/2026/12/CrossSportMVPParlay.jpg)](https://www.actionnetwork.com/nfl/cross-sport-mvp-parlay-nfl-nba-most-valuable-player-predictions)
 NFL
 [Cross-Sport MVP Parlay: NFL & NBA Most Valuable Player Predictions](https://www.actionnetwork.com/nfl/cross-sport-mvp-parlay-nfl-nba-most-valuable-player-predictions)
@@ -260,5 +260,5 @@ Doug Kezirian
 Dec 15, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f20c5324-b0e2-4417-9ed8-c8e65a481a9e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=befb849f-14da-4486-a7ae-0dc4066bd924&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=252&tw_session_id=1798214580888-104172620&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f20c5324-b0e2-4417-9ed8-c8e65a481a9e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=befb849f-14da-4486-a7ae-0dc4066bd924&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=252&tw_session_id=1798214580888-104172620&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=313d38d5-2962-4627-a52d-e87ebc65d3cf&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=befb849f-14da-4486-a7ae-0dc4066bd924&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25&tw_engaged_ms=7433&tw_iframe_status=0&tw_pid_src=2&tw_session_count=252&tw_session_id=1798214580888-104172620&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=313d38d5-2962-4627-a52d-e87ebc65d3cf&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=befb849f-14da-4486-a7ae-0dc4066bd924&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25&tw_engaged_ms=7433&tw_iframe_status=0&tw_pid_src=2&tw_session_count=252&tw_session_id=1798214580888-104172620&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=831bae6e-1976-4d4f-9a69-d9a1740437ce&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e238af68-a319-4176-b803-ec77779944f2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=253&tw_session_id=1798232589401-53745608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=3&event=%7B%7D&event_id=831bae6e-1976-4d4f-9a69-d9a1740437ce&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e238af68-a319-4176-b803-ec77779944f2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=253&tw_session_id=1798232589401-53745608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=8c7e5f6d-9b31-4ab9-9015-92f0f0c3e092&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e238af68-a319-4176-b803-ec77779944f2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25&tw_engaged_ms=7446&tw_iframe_status=0&tw_pid_src=2&tw_session_count=253&tw_session_id=1798232589401-53745608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%2610%26na%261&eci=2&event_id=8c7e5f6d-9b31-4ab9-9015-92f0f0c3e092&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e238af68-a319-4176-b803-ec77779944f2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-predictions-for-all-5-christmas-day-games-dec-25&tw_engaged_ms=7446&tw_iframe_status=0&tw_pid_src=2&tw_session_count=253&tw_session_id=1798232589401-53745608&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
