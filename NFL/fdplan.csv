@@ -1,198 +1,159 @@
-TITLE	FanDuel NFL lineup plan - 12/20/2026  (built 12:58 PM)			
-READY	14 of 14 entries ready.			
-ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Main)			entry 3789143290
+TITLE	FanDuel NFL lineup plan - 12/25/2026  (built 10:55 AM)			
+READY	11 of 12 entries ready.			
+ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Fri Main)			entry 3791972782
 HEAD	Optimal Lineup - DFF	Pos	Salary	Projection
-WHY	Leagues pool #1: DFF (top-3 33%, wins 17%, +6.0 vs avg over 42 slates; support 43%)			
-ROW	Joe Burrow	QB	8500	25.60
-ROW	Blake Corum	RB	7800	19.00
-ROW	Josh Jacobs	RB	7000	16.10
-ROW	Carnell Tate	WR	7200	15.30
-ROW	Drake London	WR	7300	14.40
-ROW	Tee Higgins	WR	7100	14.00
-ROW	Trey McBride	TE	6500	12.70
-ROW	Sean Tucker	FLEX	4700	12.40
-ROW	Giants	DEF	3900	8.10
-TOTAL	Total		60000	137.60
+WHY	Leagues pool #1: DFF (top-3 33%, wins 16%, +6.4 vs avg over 43 slates; support 49%)			
+ROW	Josh Allen	QB	9300	24.09
+ROW	Josh Jacobs	RB	7300	14.31
+ROW	Emanuel Wilson	RB	5700	11.58
+ROW	Christian Watson	WR	8000	14.74
+ROW	Matthew Golden	WR	7600	14.14
+ROW	Pat Bryant	WR	6700	11.33
+ROW	AJ Barner	TE	5200	6.34
+ROW	RJ Harvey	FLEX	5900	10.04
+ROW	Seahawks	DEF	4300	7.28
+TOTAL	Total		60000	113.85
 END				
-ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Main)			entry 3789143296
+ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Fri Main)			entry 3791972783
 HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	Leagues pool #2: FantasyLabs (top-3 31%, wins 10%, +5.4 vs avg over 42 slates; support 43%)			
-ROW	Joe Burrow	QB	8500	25.23
-ROW	Blake Corum	RB	7800	18.93
-ROW	Josh Jacobs	RB	7000	15.83
-ROW	Ja'Marr Chase	WR	9200	19.64
-ROW	Carnell Tate	WR	7200	15.21
-ROW	Drake London	WR	7300	14.68
-ROW	Tommy Tremble	TE	5000	7.92
-ROW	Sean Tucker	FLEX	4700	12.79
-ROW	Falcons	DEF	3300	6.42
-TOTAL	Total		60000	136.65
+WHY	Leagues pool #2: FantasyLabs (top-3 33%, wins 9%, +6.0 vs avg over 43 slates; support 48%)			
+ROW	Bo Nix	QB	7200	18.13
+ROW	James Cook III	RB	8700	16.97
+ROW	Josh Jacobs	RB	7300	13.43
+ROW	Matthew Golden	WR	7600	14.25
+ROW	DJ Moore	WR	6900	11.82
+ROW	Luther Burden III	WR	6600	11.33
+ROW	Dalton Kincaid	TE	5700	7.88
+ROW	Emanuel Wilson	FLEX	5700	11.50
+ROW	Seahawks	DEF	4300	7.50
+TOTAL	Total		60000	112.81
 END				
-ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Main)			entry 3789143303
+ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Fri Main)			entry 3791972785
 HEAD	Optimal Lineup - Max	Pos	Salary	Projection
-WHY	Leagues pool #3: Max (top-3 40%, wins 20%, +2.6 vs avg over 5 slates; support 54%)			
-ROW	Joe Burrow	QB	8500	26.30
-ROW	Tony Pollard	RB	7600	20.80
-ROW	Chase Brown	RB	7100	19.80
-ROW	Ja'Marr Chase	WR	9200	24.80
-ROW	Stefon Diggs	WR	6200	17.90
-ROW	Laquon Treadwell	WR	5200	15.90
-ROW	Tyler Warren	TE	5300	14.10
-ROW	Josh Jacobs	FLEX	7000	18.30
-ROW	Commanders	DEF	3800	9.60
-TOTAL	Total		59900	167.50
+WHY	Leagues pool #3: Max (top-3 33%, wins 17%, +5.8 vs avg over 6 slates; support 38%)			
+ROW	Josh Allen	QB	9300	26.40
+ROW	Jonah Coleman	RB	7400	17.09
+ROW	Emanuel Wilson	RB	5700	16.40
+ROW	Jaxon Smith-Njigba	WR	9500	23.10
+ROW	Matthew Golden	WR	7600	16.80
+ROW	Savion Williams	WR	5500	10.40
+ROW	Colby Parkinson	TE	5300	9.40
+ROW	RJ Harvey	FLEX	5900	11.50
+ROW	Packers	DEF	3700	8.87
+TOTAL	Total		59900	139.96
 END				
-ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Main)			entry 3789142707
-HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
-WHY	Leagues pool #4: Weighted = AVG (top-3 19%, wins 7%, +2.1 vs avg over 42 slates; support 64%)			
-ROW	Joe Burrow	QB	8500	23.86
-ROW	Tony Pollard	RB	7600	17.12
-ROW	Josh Jacobs	RB	7000	16.23
-ROW	Ja'Marr Chase	WR	9200	19.17
-ROW	Christian Watson	WR	7700	15.66
-ROW	Stefon Diggs	WR	6200	12.11
-ROW	Tyler Warren	TE	5300	10.14
-ROW	Sean Tucker	FLEX	4700	12.14
-ROW	Commanders	DEF	3800	7.87
-TOTAL	Total		60000	134.30
-END				
-ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Main)			entry 3789142712
+ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Fri Main)			entry 3791972740
 HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Leagues pool #5: SportsLine (top-3 41%, wins 20%, +0.8 vs avg over 41 slates; support 49%)			
-ROW	Anthony Richardson Sr.	QB	7500	23.53
-ROW	Josh Jacobs	RB	7000	16.72
-ROW	Tony Pollard	RB	7600	15.76
-ROW	Christian Watson	WR	7700	17.77
-ROW	Matthew Golden	WR	7900	17.52
-ROW	Carnell Tate	WR	7200	15.77
-ROW	Trey McBride	TE	6500	16.16
-ROW	Sean Tucker	FLEX	4700	12.98
-ROW	Commanders	DEF	3800	9.60
-TOTAL	Total		59900	145.81
+WHY	Leagues pool #4: SportsLine (top-3 40%, wins 19%, +0.9 vs avg over 42 slates; support 48%)			
+ROW	Caleb Williams	QB	8200	19.70
+ROW	Jonah Coleman	RB	7400	14.62
+ROW	Josh Jacobs	RB	7300	14.33
+ROW	Christian Watson	WR	8000	14.36
+ROW	Luther Burden III	WR	6600	11.28
+ROW	Rome Odunze	WR	6800	11.07
+ROW	Colston Loveland	TE	5500	8.16
+ROW	Emanuel Wilson	FLEX	5700	10.69
+ROW	Seahawks	DEF	4300	8.80
+TOTAL	Total		59800	113.01
 END				
-ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Main)			entry 3789142718
+ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Fri Main)			entry 3791972742
 HEAD	Optimal Lineup - DraftEdge	Pos	Salary	Projection
-WHY	Leagues pool #6: DraftEdge (top-3 20%, wins 7%, +0.3 vs avg over 41 slates; support 46%)			
-ROW	Joe Burrow	QB	8500	26.30
-ROW	Tony Pollard	RB	7600	20.80
-ROW	Chase Brown	RB	7100	19.80
-ROW	Ja'Marr Chase	WR	9200	24.80
-ROW	Christian Watson	WR	7700	19.60
-ROW	Carnell Tate	WR	7200	17.60
-ROW	Chig Okonkwo	TE	4800	9.70
-ROW	Sean Tucker	FLEX	4700	14.20
-ROW	Titans	DEF	3200	5.70
-TOTAL	Total		60000	158.50
+WHY	Leagues pool #5: DraftEdge (top-3 19%, wins 7%, +0.7 vs avg over 42 slates; support 46%)			
+ROW	Josh Allen	QB	9300	26.40
+ROW	Josh Jacobs	RB	7300	16.20
+ROW	Emanuel Wilson	RB	5700	13.70
+ROW	Jaxon Smith-Njigba	WR	9500	23.10
+ROW	Pat Bryant	WR	6700	14.10
+ROW	Savion Williams	WR	5500	10.40
+ROW	Dalton Kincaid	TE	5700	9.90
+ROW	RJ Harvey	FLEX	5900	11.50
+ROW	Seahawks	DEF	4300	7.90
+TOTAL	Total		59900	133.20
 END				
-ENTRY	Bro 🏈 Code 26-27 (NFL Contest 15) ($25, 15/20 entered, LEAGUE, Main)			entry 3789141686
+ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Fri Main)			entry 3791972744
+HEAD	Optimal Lineup - AVG = Best 5 Projection	Pos	Salary	Projection
+WHY	Leagues pool #6: AVG = Best 5 Projection (top-3 19%, wins 7%, -0.3 vs avg over 43 slates; support 54%)			
+ROW	Bo Nix	QB	7200	17.25
+ROW	Josh Jacobs	RB	7300	14.51
+ROW	D'Andre Swift	RB	6900	12.79
+ROW	Jaxon Smith-Njigba	WR	9500	20.04
+ROW	Matthew Golden	WR	7600	14.75
+ROW	Luther Burden III	WR	6600	11.56
+ROW	Tyler Higbee	TE	4800	6.00
+ROW	Emanuel Wilson	FLEX	5700	12.25
+ROW	Broncos	DEF	4400	6.90
+TOTAL	Total		60000	116.05
+END				
+ENTRY	Bro 🏈 Code: 🎄 Slate ($10, 6/25 entered, LEAGUE, Fri Main)			entry 3792078193
 HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	Bro Code pool #1: FantasyLabs (top-3 31%, wins 10%, +5.4 vs avg over 42 slates; support 43%)			
-ROW	Joe Burrow	QB	8500	25.23
-ROW	Blake Corum	RB	7800	18.93
-ROW	Josh Jacobs	RB	7000	15.83
-ROW	Ja'Marr Chase	WR	9200	19.64
-ROW	Carnell Tate	WR	7200	15.21
-ROW	Drake London	WR	7300	14.68
-ROW	Tommy Tremble	TE	5000	7.92
-ROW	Sean Tucker	FLEX	4700	12.79
-ROW	Falcons	DEF	3300	6.42
-TOTAL	Total		60000	136.65
+WHY	Bro Code pool #1: FantasyLabs (top-3 33%, wins 9%, +6.0 vs avg over 43 slates; support 48%)			
+ROW	Bo Nix	QB	7200	18.13
+ROW	James Cook III	RB	8700	16.97
+ROW	Josh Jacobs	RB	7300	13.43
+ROW	Matthew Golden	WR	7600	14.25
+ROW	DJ Moore	WR	6900	11.82
+ROW	Luther Burden III	WR	6600	11.33
+ROW	Dalton Kincaid	TE	5700	7.88
+ROW	Emanuel Wilson	FLEX	5700	11.50
+ROW	Seahawks	DEF	4300	7.50
+TOTAL	Total		60000	112.81
 END				
-ENTRY	$50K Sun NFL Dive ($5K to 1st) ($1, 59523/59523 entered - full, guaranteed, TOURNAMENT, Main)			entry 3789144798
+ENTRY	$111K Fri NFL Rudolph Rush ($25K to 1st) ($3, 44047/44047 entered - full, guaranteed, TOURNAMENT, Fri Main)			entry 3791973111
 HEAD	Optimal Lineup - DFF	Pos	Salary	Projection
-WHY	Tournaments pool #1: DFF (top-3 33%, wins 17%, +6.0 vs avg over 42 slates; support 43%)			
-ROW	Joe Burrow	QB	8500	25.60
-ROW	Blake Corum	RB	7800	19.00
-ROW	Josh Jacobs	RB	7000	16.10
-ROW	Carnell Tate	WR	7200	15.30
-ROW	Drake London	WR	7300	14.40
-ROW	Tee Higgins	WR	7100	14.00
-ROW	Trey McBride	TE	6500	12.70
-ROW	Sean Tucker	FLEX	4700	12.40
-ROW	Giants	DEF	3900	8.10
-TOTAL	Total		60000	137.60
+WHY	Tournaments pool #1: DFF (top-3 33%, wins 16%, +6.4 vs avg over 43 slates; support 49%)			
+ROW	Josh Allen	QB	9300	24.09
+ROW	Josh Jacobs	RB	7300	14.31
+ROW	Emanuel Wilson	RB	5700	11.58
+ROW	Christian Watson	WR	8000	14.74
+ROW	Matthew Golden	WR	7600	14.14
+ROW	Pat Bryant	WR	6700	11.33
+ROW	AJ Barner	TE	5200	6.34
+ROW	RJ Harvey	FLEX	5900	10.04
+ROW	Seahawks	DEF	4300	7.28
+TOTAL	Total		60000	113.85
 END				
-ENTRY	$50K Sun NFL Dive ($5K to 1st) ($1, 59523/59523 entered - full, guaranteed, TOURNAMENT, Main)			entry 3789144803
+ENTRY	$111K Fri NFL Rudolph Rush ($25K to 1st) ($3, 44047/44047 entered - full, guaranteed, TOURNAMENT, Fri Main)			entry 3791973114
 HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	Tournaments pool #2: FantasyLabs (top-3 31%, wins 10%, +5.4 vs avg over 42 slates; support 43%)			
-ROW	Joe Burrow	QB	8500	25.23
-ROW	Blake Corum	RB	7800	18.93
-ROW	Josh Jacobs	RB	7000	15.83
-ROW	Ja'Marr Chase	WR	9200	19.64
-ROW	Carnell Tate	WR	7200	15.21
-ROW	Drake London	WR	7300	14.68
-ROW	Tommy Tremble	TE	5000	7.92
-ROW	Sean Tucker	FLEX	4700	12.79
-ROW	Falcons	DEF	3300	6.42
-TOTAL	Total		60000	136.65
+WHY	Tournaments pool #2: FantasyLabs (top-3 33%, wins 9%, +6.0 vs avg over 43 slates; support 48%)			
+ROW	Bo Nix	QB	7200	18.13
+ROW	James Cook III	RB	8700	16.97
+ROW	Josh Jacobs	RB	7300	13.43
+ROW	Matthew Golden	WR	7600	14.25
+ROW	DJ Moore	WR	6900	11.82
+ROW	Luther Burden III	WR	6600	11.33
+ROW	Dalton Kincaid	TE	5700	7.88
+ROW	Emanuel Wilson	FLEX	5700	11.50
+ROW	Seahawks	DEF	4300	7.50
+TOTAL	Total		60000	112.81
 END				
-ENTRY	$50K Sun NFL Dive ($5K to 1st) ($1, 59523/59523 entered - full, guaranteed, TOURNAMENT, Main)			entry 3789144807
+ENTRY	$15K Fri NFL Pooch Punt In A Pear Tree (Guaranteed Overlay!) ($0.05, 235439/259740 entered, guaranteed, TOURNAMENT, Fri Main)			entry 3790629266
 HEAD	Optimal Lineup - Max	Pos	Salary	Projection
-WHY	Tournaments pool #3: Max (top-3 40%, wins 20%, +2.6 vs avg over 5 slates; support 54%)			
-ROW	Joe Burrow	QB	8500	26.30
-ROW	Tony Pollard	RB	7600	20.80
-ROW	Chase Brown	RB	7100	19.80
-ROW	Ja'Marr Chase	WR	9200	24.80
-ROW	Stefon Diggs	WR	6200	17.90
-ROW	Laquon Treadwell	WR	5200	15.90
-ROW	Tyler Warren	TE	5300	14.10
-ROW	Josh Jacobs	FLEX	7000	18.30
-ROW	Commanders	DEF	3800	9.60
-TOTAL	Total		59900	167.50
+WHY	Tournaments pool #3: Max (top-3 33%, wins 17%, +5.8 vs avg over 6 slates; support 38%)			
+ROW	Josh Allen	QB	9300	26.40
+ROW	Jonah Coleman	RB	7400	17.09
+ROW	Emanuel Wilson	RB	5700	16.40
+ROW	Jaxon Smith-Njigba	WR	9500	23.10
+ROW	Matthew Golden	WR	7600	16.80
+ROW	Savion Williams	WR	5500	10.40
+ROW	Colby Parkinson	TE	5300	9.40
+ROW	RJ Harvey	FLEX	5900	11.50
+ROW	Packers	DEF	3700	8.87
+TOTAL	Total		59900	139.96
 END				
-ENTRY	$50K Sun NFL Dive ($5K to 1st) ($1, 59523/59523 entered - full, guaranteed, TOURNAMENT, Main)			entry 3789144810
-HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
-WHY	Tournaments pool #4: Weighted = AVG (top-3 19%, wins 7%, +2.1 vs avg over 42 slates; support 64%)			
-ROW	Joe Burrow	QB	8500	23.86
-ROW	Tony Pollard	RB	7600	17.12
-ROW	Josh Jacobs	RB	7000	16.23
-ROW	Ja'Marr Chase	WR	9200	19.17
-ROW	Christian Watson	WR	7700	15.66
-ROW	Stefon Diggs	WR	6200	12.11
-ROW	Tyler Warren	TE	5300	10.14
-ROW	Sean Tucker	FLEX	4700	12.14
-ROW	Commanders	DEF	3800	7.87
-TOTAL	Total		60000	134.30
-END				
-ENTRY	$50K Sun NFL Dive ($5K to 1st) ($1, 59523/59523 entered - full, guaranteed, TOURNAMENT, Main)			entry 3789144814
+ENTRY	$4,000 Pro Monthly FDP Loyalty Free Play ($0, 3355/60000 entered, guaranteed, TOURNAMENT, Fri Main)			entry 3791241952
 HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #5: AI: Tournament (top-3 43%, wins 14%, +1.5 vs avg over 14 slates; support 38%)			
-ROW	Anthony Richardson Sr.	QB	7500	23.53
-ROW	Chuba Hubbard	RB	8600	21.10
-ROW	Chase Brown	RB	7100	19.80
-ROW	Ja'Marr Chase	WR	9200	24.80
-ROW	Stefon Diggs	WR	6200	17.90
-ROW	Laquon Treadwell	WR	5200	15.90
-ROW	Tyler Warren	TE	5300	14.10
-ROW	Josh Jacobs	FLEX	7000	18.30
-ROW	Commanders	DEF	3800	9.60
-TOTAL	Total		59900	165.03
+WHY	Tournaments pool #4: AI: Tournament (top-3 40%, wins 13%, +2.2 vs avg over 15 slates; support 32%)			
+ROW	Josh Allen	QB	9300	26.40
+ROW	Jonah Coleman	RB	7400	17.09
+ROW	D'Andre Swift	RB	6900	14.90
+ROW	Jaxon Smith-Njigba	WR	9500	23.10
+ROW	Khalil Shakir	WR	6500	12.80
+ROW	Savion Williams	WR	5500	10.40
+ROW	Colby Parkinson	TE	5300	9.40
+ROW	Emanuel Wilson	FLEX	5700	16.40
+ROW	Bears	DEF	3900	8.57
+TOTAL	Total		60000	139.06
 END				
-ENTRY	$30K Sun NFL Pooch Punt (Guaranteed Overlay!) ($0.05, 462809/515200 entered, guaranteed, TOURNAMENT, Main)			entry 3789146383
-HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Tournaments pool #6: SportsLine (top-3 41%, wins 20%, +0.8 vs avg over 41 slates; support 49%)			
-ROW	Anthony Richardson Sr.	QB	7500	23.53
-ROW	Josh Jacobs	RB	7000	16.72
-ROW	Tony Pollard	RB	7600	15.76
-ROW	Christian Watson	WR	7700	17.77
-ROW	Matthew Golden	WR	7900	17.52
-ROW	Carnell Tate	WR	7200	15.77
-ROW	Trey McBride	TE	6500	16.16
-ROW	Sean Tucker	FLEX	4700	12.98
-ROW	Commanders	DEF	3800	9.60
-TOTAL	Total		59900	145.81
-END				
-ENTRY	$750 Pro Weekly FDP Loyalty Free Play (3 of 4) ($0, 4048/60000 entered, guaranteed, TOURNAMENT, Main)			entry 3789145491
-HEAD	Optimal Lineup - DraftEdge	Pos	Salary	Projection
-WHY	Tournaments pool #7: DraftEdge (top-3 20%, wins 7%, +0.3 vs avg over 41 slates; support 46%)			
-ROW	Joe Burrow	QB	8500	26.30
-ROW	Tony Pollard	RB	7600	20.80
-ROW	Chase Brown	RB	7100	19.80
-ROW	Ja'Marr Chase	WR	9200	24.80
-ROW	Christian Watson	WR	7700	19.60
-ROW	Carnell Tate	WR	7200	17.60
-ROW	Chig Okonkwo	TE	4800	9.70
-ROW	Sean Tucker	FLEX	4700	14.20
-ROW	Titans	DEF	3200	5.70
-TOTAL	Total		60000	158.50
+ENTRY	$30K Sun NFL Pooch Punt (Guaranteed Overlay!) ($0.05, 96198/515200 entered, guaranteed, TOURNAMENT, Main)			entry 3790629018
+SKIP	SKIP: no usable lineup in the Tournaments pool for this slate			
 END				
