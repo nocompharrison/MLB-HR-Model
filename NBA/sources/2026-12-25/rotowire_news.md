@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-25 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-25 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,44 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Tobi Lawal](https://www.rotowire.com/basketball/player/tobi-lawal-6981)[Iffy for Saturday](https://www.rotowire.com/basketball/headlines/tobi-lawal-injury-iffy-for-saturday-545519)
+**F** Dallas Mavericks
+Ankle
+December 25, 2026
+Lawal (ankle) is [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf)for Saturday's game against the Suns.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Zion Williamson](https://www.rotowire.com/basketball/player/zion-williamson-4777)[Not listed on injury report](https://www.rotowire.com/basketball/headlines/zion-williamson-news-not-listed-on-injury-report-545518)
+**F** New Orleans Pelicans
+December 25, 2026
+Williamson (personal) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_30PM.pdf) on the injury report for Saturday's game versus Brooklyn.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Tarik Biberovic](https://www.rotowire.com/basketball/player/tarik-biberovic-6082)[Questionable to play Saturday](https://www.rotowire.com/basketball/headlines/tarik-biberovic-injury-questionable-to-play-saturday-545517)
+**F** Dallas Mavericks
+Heel
+December 25, 2026
+Biberovic (heel) is [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf)for Saturday's game against Phoenix.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)[Available versus Thunder](https://www.rotowire.com/basketball/headlines/donte-divincenzo-news-available-versus-thunder-545516)
+**G** Minnesota Timberwolves
+December 25, 2026
+DiVincenzo (Achilles) is listed as available for Friday's game versus Oklahoma City, [Sarah Todd of The Deseret News](https://x.com/NBASarah/status/2136602948876587036?2N=cS8uTdRq7JGpRVCVyAY&s=20) report.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Naji Marshall](https://www.rotowire.com/basketball/player/naji-marshall-5204)[Listed as questionable](https://www.rotowire.com/basketball/headlines/naji-marshall-injury-listed-as-questionable-545515)
+**F** Dallas Mavericks
+Shoulder
+December 25, 2026
+Marshall (shoulder) is [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf)for Saturday's game against the Suns.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)[Sitting out Saturday](https://www.rotowire.com/basketball/headlines/kyrie-irving-injury-sitting-out-saturday-545514)
 **G** Dallas Mavericks
@@ -165,43 +203,6 @@ The Bucks and Trent have worked together on the veteran wing's release from the 
 **F** Philadelphia 76ers
 December 25, 2026
 James (back) is available for Friday's game against the Lakers, [Austin Krell of Vertical 76](https://x.com/NBAKrell/status/2136570900195811811) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Rui Hachimura](https://www.rotowire.com/basketball/player/rui-hachimura-4778)[Won't play against Golden State](https://www.rotowire.com/basketball/headlines/rui-hachimura-injury-wont-play-against-golden-state-545494)
-**F** Denver Nuggets
-Illness
-December 25, 2026
-Hachimura (illness) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_30PM.pdf) for Friday's game against the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)[Cleared to play Friday](https://www.rotowire.com/basketball/headlines/adem-bona-news-cleared-to-play-friday-545493)
-**C** Philadelphia 76ers
-December 25, 2026
-Bona (hamstring) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_15PM.pdf) for Friday's game against the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Drops 41 points in Christmas Day win](https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-drops-41-points-in-christmas-day-win-545492)
-**C** San Antonio Spurs
-December 25, 2026
-Wembanyama tallied 41 points (10-24 FG, 2-6 3Pt, 19-22 FT), 13 rebounds, two steals and two blocks across 35 minutes in Friday's 93-91 win over New York.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Jalen Brunson](https://www.rotowire.com/basketball/player/jalen-brunson-4405)[Nets 32 points in loss](https://www.rotowire.com/basketball/headlines/jalen-brunson-news-nets-32-points-in-loss-545491)
-**G** New York Knicks
-December 25, 2026
-Brunson totaled 32 points (10-23 FG, 1-5 3Pt, 11-13 FT), seven rebounds and five assists over 38 minutes in Friday's 93-91 loss to San Antonio.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)[Won't play Christmas Day](https://www.rotowire.com/basketball/headlines/jonathan-kuminga-injury-wont-play-christmas-day-545490)
-**F** Minnesota Timberwolves
-Foot
-December 25, 2026
-Kuminga (foot/heel) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_15PM.pdf) for Friday's game against the Thunder.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-25 18:34 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-25 18:49 ET -->
 
 
 ---
@@ -1057,12 +1057,12 @@ DEF
 [Chuba Hubbard](http://www.rotoballer.com/nfl/player/21691/Chuba+Hubbard) CAR
 3
 4
-![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Kansas_City_Chiefs_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
-[Kenneth Walker III](http://www.rotoballer.com/nfl/player/23214/Kenneth+Walker+III) KC
-6
-5
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
 [Christian McCaffrey](http://www.rotoballer.com/nfl/player/18877/Christian+McCaffrey) SF
+6
+5
+![](https://upload.wikimedia.org/wikipedia/commons/e/e1/Kansas_City_Chiefs_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+[Kenneth Walker III](http://www.rotoballer.com/nfl/player/23214/Kenneth+Walker+III) KC
 7
 6
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Buffalo_Bills_logo_1974-present.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
@@ -1083,9 +1083,9 @@ DEF
 10
 ![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg)
 [Blake Corum](http://www.rotoballer.com/nfl/player/24116/Blake+Corum) LAR
-16
+17
 [View All Players](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/12/RotoBaller-x-Polymarket-dark-small.png)](https://www.rotoballer.com/polymarket)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
 [![](https://cdn.rotoballer.com/2024/08/RotoBaller-fantasy-football-rankings-accuracy-mariano-top-five-small.jpg)](https://www.rotoballer.com/nfl-fantasy-football-cheat-sheet-draft-kit)
 ######  RANKINGS  Roto Points Dynasty
 C
@@ -1145,9 +1145,9 @@ RP
   * [NHL](https://www.rotoballer.com/nba-best-bets-for-novig-12-10-26-expert-player-prop-picks/2017431)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Kyle Monangai43 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Kyle Monangai58 min ago   
 Bears Concerned Kyle Monangai May Have Suffered MCL and Meniscus Injury](https://www.rotoballer.com/player-news/based-on-preliminary-tests-the-belief-is-that-kyle-monangais-acl-is-intact-but-there-is/2030909)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Deebo Samuel Sr.1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Deebo Samuel Sr.2 h ago   
 Won't Suit Up Sunday in Kansas City](https://www.rotoballer.com/player-news/deebo-samuel-sr-wont-suit-up-sunday-in-kansas-city/2030873)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans2 h ago   
 Ruled Out for Week 16 at Kansas City](https://www.rotoballer.com/player-news/mike-evans-deebo-samuel-out-for-week-16-vs-chiefs/2030840)
@@ -1165,7 +1165,7 @@ Available vs. Lakers Friday](https://www.rotoballer.com/player-news/adem-bona-av
 Ruled Out for Week 16 Against Raiders](https://www.rotoballer.com/player-news/carnell-tate-ruled-out-for-week-16/2030784)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Joe Mixon7 h ago   
 Slated to Start Friday Night](https://www.rotoballer.com/player-news/seahawks-plan-to-make-joe-mixon-a-starter-friday-night/2030647)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Terrence Shannon Jr.9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Terrence Shannon Jr.10 h ago   
 Won't Play on Christmas Day](https://www.rotoballer.com/player-news/terrence-shannon-jr-wont-play-on-christmas-day/2030630)
 [![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) De'Anthony Melton10 h ago   
 Sidelined for Christmas Day](https://www.rotoballer.com/player-news/deanthony-melton-sidelined-for-christmas-day/2030627)
@@ -1183,7 +1183,7 @@ Likely to be Eagles' Starting QB in 2027](https://www.rotoballer.com/player-news
 Leads Eagles In Carries In Week 16 Loss](https://www.rotoballer.com/player-news/aj-dillon-leads-eagles-in-carries-in-week-16-loss/2030517)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) DeVonta Smith18 h ago   
 Quiet In Low-Scoring Week 16 Loss](https://www.rotoballer.com/player-news/devonta-smith-quiet-in-low-scoring-week-16-loss/2030507)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Nico Collins18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Nico Collins19 h ago   
 Busts In Week 16, Hardly Involved In Offense In Win](https://www.rotoballer.com/player-news/nico-collins-busts-in-week-16-hardly-involved-in-offense-in-win/2030495)
 [![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.19 h ago   
 Leads Team In Receiving, Scores Touchdown In Win](https://www.rotoballer.com/player-news/marvin-harrison-jr-leads-team-in-receiving-scores-touchdown-in-win/2030489)
@@ -1195,11 +1195,11 @@ Inactive for Texans on Thursday](https://www.rotoballer.com/player-news/tank-del
 Ruled Out for Christmas Day](https://www.rotoballer.com/player-news/bones-hyland-ruled-out-for-christmas-day/2030443)
 [![](https://upload.wikimedia.org/wikipedia/en/2/25/New_York_Knicks_logo.svg) Karl-Anthony Towns23 h ago   
 Agrees to Four-Year Extension with Knicks](https://www.rotoballer.com/player-news/karl-anthony-towns-agrees-to-four-year-extension-with-knicks/2030439)
-[![](https://upload.wikimedia.org/wikipedia/en/7/76/Denver_Nuggets.svg) DeMar DeRozan23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/76/Denver_Nuggets.svg) DeMar DeRozan1 d ago   
 Away From Nuggets Amid Exit Talks](https://www.rotoballer.com/player-news/demar-derozan-away-from-nuggets-amid-exit-talks/2030418)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Quinshon Judkins23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Quinshon Judkins1 d ago   
 Logs Another Full Practice on Thursday](https://www.rotoballer.com/player-news/quinshon-judkins-logs-another-full-practice-thursday/2030301)
-[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Jaylin Williams23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Jaylin Williams1 d ago   
 Out on Christmas Day](https://www.rotoballer.com/player-news/jaylin-williams-out-on-christmas-day/2030411)
 [![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Alex Caruso1 d ago   
 Off the Injury Report for Christmas Day](https://www.rotoballer.com/player-news/alex-caruso-off-the-injury-report-for-christmas-day/2030407)

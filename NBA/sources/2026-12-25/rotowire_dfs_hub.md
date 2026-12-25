@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-25 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-25 18:49 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Friday, December 25 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (10) All NBA news Boston Celtics (MIA @ BOS) Denver Nuggets (DEN @ GSW) Golden State Warriors (DEN @ GSW) Los Angeles Lakers (PHI @ LAL) Miami Heat (MIA @ BOS) Minnesota Timberwolves (OKC @ MIN) New York Knicks (SAN @ NYK) Oklahoma City Thunder (OKC @ MIN) Philadelphia 76ers (PHI @ LAL) San Antonio Spurs (SAN @ NYK)
+Minnesota TimberwolvesOKC @ MIN - 8:00 PM ET
+**[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)** _G_ 6:32 PM ET
+#### Available versus Thunder
+DiVincenzo (Achilles) is listed as available for Friday's game versus Oklahoma City, Sarah Todd of The Deseret News report.
+Analysis
+DiVincenzo suffered a torn Achilles in April during the postseason series with the Nuggets. After undergoing surgery, he's been working his way back ever since. The 28-year-old, who appeared in all 82 games for Minnesota in 2025-26, will come off the bench and be limited to 20-25 minutes.
 Los Angeles LakersPHI @ LAL - 5:00 PM ET
 **[Quentin Grimes](https://www.rotowire.com/basketball/player/quentin-grimes-5391)** _G_ 4:41 PM ET
 #### Back in starting five Friday
@@ -45,13 +51,7 @@ Denver NuggetsDEN @ GSW - 10:30 PM ET
 Hachimura (illness) has been ruled out for Friday's game against the Warriors.
 Analysis
 Hachimura popped up on Friday's injury report due to an illness, which is severe enough for him to not play against Golden State. Derrick Jones figures to enter the Nuggets' starting five in the absence of Hachimura, whose next chance to play is Sunday against the Pacers.
-Philadelphia 76ersPHI @ LAL - 5:00 PM ET
-**[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)** _C_ 3:16 PM ET
-#### Cleared to play Friday
-Bona (hamstring) is available for Friday's game against the Lakers.
-Analysis
-Bona will suit up as expected after previously being listed as probable due to right hamstring soreness. The UCLA product is in line to start at center for the third consecutive game with Joel Embiid (ankle) sidelined. In five starts this season, Bona is averaging 7.2 points, 7.0 rebounds, 1.6 assists and 1.0 blocks in 24.0 minutes per contest.
-Show 5 more (8 remaining)
+Show 5 more (9 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
