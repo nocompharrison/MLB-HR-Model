@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-25 18:05 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-25 18:34 ET -->
 
 
 ---
@@ -1085,7 +1085,7 @@ DEF
 [Blake Corum](http://www.rotoballer.com/nfl/player/24116/Blake+Corum) LAR
 16
 [View All Players](https://www.rotoballer.com/nfl-fantasy-football-rankings-tiered-ppr/265860)
-[![](https://www.rotoballer.com/wp-content/uploads/2026/11/Novig-RotoBaller-2026-small-blue.png)](https://www.rotoballer.com/no)
+[![](https://www.rotoballer.com/wp-content/uploads/2026/12/RotoBaller-x-Polymarket-dark-small.png)](https://www.rotoballer.com/polymarket)
 [![](https://cdn.rotoballer.com/2024/08/RotoBaller-fantasy-football-rankings-accuracy-mariano-top-five-small.jpg)](https://www.rotoballer.com/nfl-fantasy-football-cheat-sheet-draft-kit)
 ######  RANKINGS  Roto Points Dynasty
 C
@@ -1145,11 +1145,11 @@ RP
   * [NHL](https://www.rotoballer.com/nba-best-bets-for-novig-12-10-26-expert-player-prop-picks/2017431)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Kyle Monangai13 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Kyle Monangai43 min ago   
 Bears Concerned Kyle Monangai May Have Suffered MCL and Meniscus Injury](https://www.rotoballer.com/player-news/based-on-preliminary-tests-the-belief-is-that-kyle-monangais-acl-is-intact-but-there-is/2030909)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Deebo Samuel Sr.1 h ago   
 Won't Suit Up Sunday in Kansas City](https://www.rotoballer.com/player-news/deebo-samuel-sr-wont-suit-up-sunday-in-kansas-city/2030873)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans2 h ago   
 Ruled Out for Week 16 at Kansas City](https://www.rotoballer.com/player-news/mike-evans-deebo-samuel-out-for-week-16-vs-chiefs/2030840)
 [![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Kyle Monangai2 h ago   
 Injures Knee, Won't Return on Friday](https://www.rotoballer.com/player-news/kyle-monangai-knee-ruled-out-for-remainder-of-game/2030835)
@@ -1159,7 +1159,7 @@ Injures Knee, Won't Return on Friday](https://www.rotoballer.com/player-news/kyl
 Ruled Out for Week 16 Against Tampa Bay](https://www.rotoballer.com/player-news/drake-london-ruled-out-for-week-16-against-tampa-bay/2030838)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c5/Atlanta_Falcons_logo.svg) Bijan Robinson2 h ago   
 Ruled Out for Week 16 vs. Buccaneers](https://www.rotoballer.com/player-news/bijan-robinson-drake-london-ruled-out-vs-buccaneers/2030808)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Adem Bona2 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) Adem Bona3 h ago   
 Available vs. Lakers Friday](https://www.rotoballer.com/player-news/adem-bona-available-vs-lakers-friday/2030802)
 [![](https://upload.wikimedia.org/wikipedia/en/5/53/Tennessee_Titans_Logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Carnell Tate3 h ago   
 Ruled Out for Week 16 Against Raiders](https://www.rotoballer.com/player-news/carnell-tate-ruled-out-for-week-16/2030784)
@@ -1167,17 +1167,17 @@ Ruled Out for Week 16 Against Raiders](https://www.rotoballer.com/player-news/ca
 Slated to Start Friday Night](https://www.rotoballer.com/player-news/seahawks-plan-to-make-joe-mixon-a-starter-friday-night/2030647)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Terrence Shannon Jr.9 h ago   
 Won't Play on Christmas Day](https://www.rotoballer.com/player-news/terrence-shannon-jr-wont-play-on-christmas-day/2030630)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) De'Anthony Melton9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) De'Anthony Melton10 h ago   
 Sidelined for Christmas Day](https://www.rotoballer.com/player-news/deanthony-melton-sidelined-for-christmas-day/2030627)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Stephen Curry10 h ago   
 Questionable for Christmas Day](https://www.rotoballer.com/player-news/stephen-curry-questionable-for-christmas-day/2030625)
-[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Draymond Green9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/01/Golden_State_Warriors_logo.svg) Draymond Green10 h ago   
 Likely to Play on Christmas Day](https://www.rotoballer.com/player-news/draymond-green-likely-to-play-on-christmas-day/2030623)
-[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) LeBron James9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0e/Philadelphia_76ers_logo.svg) LeBron James10 h ago   
 Expected to Face Lakers on Christmas](https://www.rotoballer.com/player-news/lebron-james-expected-to-face-lakers-on-christmas/2030621)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Luka Dončić10 h ago   
 Out Friday, Day-to-Day with Quad Contusion](https://www.rotoballer.com/player-news/luka-doncic-out-friday-day-to-day-with-quad-contusion/2030619)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) Jalen Hurts17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) Jalen Hurts18 h ago   
 Likely to be Eagles' Starting QB in 2027](https://www.rotoballer.com/player-news/jalen-hurts-likely-to-be-eagles-starting-qb-in-2027/2030528)
 [![](https://upload.wikimedia.org/wikipedia/en/8/8e/Philadelphia_Eagles_logo.svg) AJ Dillon18 h ago   
 Leads Eagles In Carries In Week 16 Loss](https://www.rotoballer.com/player-news/aj-dillon-leads-eagles-in-carries-in-week-16-loss/2030517)
@@ -1185,11 +1185,11 @@ Leads Eagles In Carries In Week 16 Loss](https://www.rotoballer.com/player-news/
 Quiet In Low-Scoring Week 16 Loss](https://www.rotoballer.com/player-news/devonta-smith-quiet-in-low-scoring-week-16-loss/2030507)
 [![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Nico Collins18 h ago   
 Busts In Week 16, Hardly Involved In Offense In Win](https://www.rotoballer.com/player-news/nico-collins-busts-in-week-16-hardly-involved-in-offense-in-win/2030495)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Marvin Harrison Jr.19 h ago   
 Leads Team In Receiving, Scores Touchdown In Win](https://www.rotoballer.com/player-news/marvin-harrison-jr-leads-team-in-receiving-scores-touchdown-in-win/2030489)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Anthony Edwards22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Anthony Edwards23 h ago   
 Targeting Mid-to-Late January Return](https://www.rotoballer.com/player-news/anthony-edwards-targeting-mid-to-late-january-return/2030447)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Tank Dell22 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Texans_logo.svg) Tank Dell23 h ago   
 Inactive for Texans on Thursday](https://www.rotoballer.com/player-news/tank-dell-inactive-for-texans/2030422)
 [![](https://upload.wikimedia.org/wikipedia/en/c/c2/Minnesota_Timberwolves_logo.svg) Bones Hyland23 h ago   
 Ruled Out for Christmas Day](https://www.rotoballer.com/player-news/bones-hyland-ruled-out-for-christmas-day/2030443)
@@ -1201,11 +1201,11 @@ Away From Nuggets Amid Exit Talks](https://www.rotoballer.com/player-news/demar-
 Logs Another Full Practice on Thursday](https://www.rotoballer.com/player-news/quinshon-judkins-logs-another-full-practice-thursday/2030301)
 [![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Jaylin Williams23 h ago   
 Out on Christmas Day](https://www.rotoballer.com/player-news/jaylin-williams-out-on-christmas-day/2030411)
-[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Alex Caruso23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Alex Caruso1 d ago   
 Off the Injury Report for Christmas Day](https://www.rotoballer.com/player-news/alex-caruso-off-the-injury-report-for-christmas-day/2030407)
-[![](https://upload.wikimedia.org/wikipedia/commons/a/a6/Los_Angeles_Chargers_logo.svg) Tre' Harris23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/a/a6/Los_Angeles_Chargers_logo.svg) Tre' Harris1 d ago   
 Out of Practice Again on Thursday](https://www.rotoballer.com/player-news/tre-harris-out-of-practice-again-thursday/2030339)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Deebo Samuel Sr.23 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Deebo Samuel Sr.1 d ago   
 Sits Out of Practice on Thursday](https://www.rotoballer.com/player-news/deebo-samuel-sr-sits-out-of-practice-on-thursday/2030387)
 [![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Mike Evans1 d ago   
 Misses Another Practice on Thursday](https://www.rotoballer.com/player-news/mike-evans-deebo-samuel-sit-out-of-practice-thursday/2030308)

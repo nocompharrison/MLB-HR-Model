@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-25 18:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-25 18:34 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Fri, Dec 25, 2026, 5:25 PM ET
+_Updated At:_ Fri, Dec 25, 2026, 6:27 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 2 GAME SLATE:
 FRI 8:00PM ET · After Hours
@@ -38,8 +38,8 @@ After Hours · 2 Game Slate · 8:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) C. Bassey  C · $5900 FPTS 21.0 VALUE 3.6x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Charles Bassey   |  $5.9k  |   | GSW  | DEN  | 9  |  21.0  | 3.57  |   | 26.1  | 24.5  | 22.2  | 234.5  | 115  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Alex Caruso  SF · $4400 FPTS 20.3 VALUE 4.6x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Alex Caruso   |  $4.4k  | E  | OKC  | MIN  | 10  |  20.3  | 4.62  |   | 19.4  | 22.5  | 21.4  | 223.5  | 109  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Gui Santos  SF · $4000 FPTS 20.1 VALUE 5.0x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Gui Santos   |  $4.0k  | E  | GSW  | DEN  | 26  |  20.1  | 5.02  |   | 19.2  | 20.2  | 17.4  | 234.5  | 115  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Kris Dunn  PG/SG · $4000 FPTS 19.9 VALUE 5.0x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Kris Dunn   |  $4.0k  |   | DEN  | GSW  | 14  |  19.9  | 4.97  |   | 20.3  | 18.3  | 21.8  | 234.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) J. Strawther  SG · $3800 FPTS 19.0 VALUE 5.0x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Julian Strawther   |  $3.8k  |   | DEN  | GSW  | 27  |  19.0  | 5.01  |   | 16.9  | 18.8  | 17.9  | 234.5  | 119.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Kris Dunn  PG/SG · $4000 FPTS 18.0 VALUE 4.5x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Kris Dunn   |  $4.0k  |   | DEN  | GSW  | 14  |  18.0  | 4.49  |   | 20.3  | 18.3  | 21.8  | 234.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) B. Williams  PG · $4100 FPTS 17.8 VALUE 4.3x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Brandon Williams   |  $4.1k  |   | GSW  | DEN  | 17  |  17.8  | 4.35  |   | 19.9  | 18.6  | 18.5  | 234.5  | 115  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)

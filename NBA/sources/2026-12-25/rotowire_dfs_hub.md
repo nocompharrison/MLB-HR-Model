@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-25 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-25 18:34 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -90,15 +90,15 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Dominick BarlowPHI - PF  | @ LAL  | $3,200  | 23  | 19.7  | **6.17**  |  
-| 2  |  Donte DiVincenzoQMIN - PG  | vs OKC  | $3,000  | 21  | 18.3  | **6.11**  |  
-| 3  |  Kris DunnDEN - PG  | @ GSW  | $3,500  | 24  | 21.4  | **6.11**  |  
+| 2  |  Kris DunnDEN - PG  | @ GSW  | $3,500  | 24  | 21.4  | **6.11**  |  
+| 3  |  Donte DiVincenzoMIN - PG  | vs OKC  | $3,000  | 21  | 18.3  | **6.11**  |  
 | 4  |  Aday MaraOKC - PF  | @ MIN  | $6,100  | 31  | 35.7  | **5.85**  |  
 | 5  |  LaMelo BallMIN - PG  | vs OKC  | $8,400  | 36  | 48.9  | **5.82**  |  
-| 6  |  Julian StrawtherDEN - SG  | @ GSW  | $3,800  | 24  | 22.0  | **5.78**  |  
-| 7  |  Kenrich WilliamsOKC - SF  | @ MIN  | $4,500  | 32  | 25.4  | **5.64**  |  
+| 6  |  Julian StrawtherDEN - SG  | @ GSW  | $3,800  | 24  | 22.0  | **5.79**  |  
+| 7  |  Kenrich WilliamsOKC - SF  | @ MIN  | $4,500  | 32  | 25.4  | **5.65**  |  
 | 8  |  Victor WembanyamaSAS - C  | @ NYK  | $12,000  | 37  | 67.1  | **5.59**  |  
 | 9  |  Klay ThompsonMIA - SG  | @ BOS  | $4,400  | 27  | 24.3  | **5.53**  |  
-| 10  |  Nikola JokicDEN - C  | @ GSW  | $10,900  | 36  | 59.5  | **5.46**  |  
+| 10  |  Nikola JokicDEN - C  | @ GSW  | $10,900  | 36  | 59.6  | **5.47**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -116,27 +116,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)LylesJonesWembanyamaHarperLaRaviaMara
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)LylesJonesWembanyamaHarperBallMaraWhite
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** MIA@BOS, DEN@GSW, PHI@LAL, OKC@MIN, SAS@NYK  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Trey LylesMIN · PF/C · OKC@MIN  | $4,200  | 5.1  | 20.5  | **36.4**  |   | +8.9  | +24  | 98  |  
-| 2  |  Derrick JonesDEN · PF · DEN@GSW  | $4,200  | 2.3  | 22.2  | **33.6**  |   | +6.1  | +16  | 91  |  
-| 3  |  Victor WembanyamaSAS · C · SAS@NYK  | $12,000  | 34.7  | 67.1  | **87.5**  |   | +5.6  | +14  | 87  |  
-| 4  |  Sandro MamukelashviliLAL · C · PHI@LAL  | $3,500  | 2.8  | 16.9  | **28.3**  |   | +5.7  | +12  | 87  |  
-| 5  |  Dylan HarperSAS · PG/SG · SAS@NYK  | $7,100  | 13.7  | 31.8  | **51.7**  |   | +4.0  | +14  | 84  |  
-| 6  |  Jaylen BrownPHI · SG/SF · PHI@LAL  | $6,800  | 10.2  | 35.5  | **49.9**  |   | +4.3  | +13  | 84  |  
-| 7  |  Jake LaRaviaLAL · SF/PF · PHI@LAL  | $4,700  | 4.3  | 20.8  | **34.3**  |   | +3.3  | +17  | 83  |  
-| 8  |  Marvin BagleyDEN · C · DEN@GSW  | $3,600  | 2.9  | 18.0  | **29.1**  |   | +5.8  | +10  | 83  |  
-| 9  |  Aday MaraOKC · PF/C · OKC@MIN  | $6,100  | 17.4  | 35.7  | **54.7**  |   | +13.9  | +6  | 83  |  
-| 10  |  Derrick WhiteBOS · PG · MIA@BOS  | $6,100  | 10.4  | 28.9  | **45.7**  |   | +4.9  | +12  | 82  |  
-| 11  |  LaMelo BallMIN · PG · OKC@MIN  | $8,400  | 20.1  | 48.9  | **63.6**  |   | +6.9  | +7  | 82  |  
-| 12  |  Neemias QuetaBOS · C · MIA@BOS  | $5,500  | 8.1  | 26.1  | **41.1**  |   | +4.5  | +11  | 80  |  
-| 13  |  Kris DunnDEN · PG · DEN@GSW  | $3,500  | 7.3  | 21.4  | **35.1**  |   | +12.4  | +4  | 80  |  
-| 14  |  Draymond GreenGSW · PF/C · DEN@GSW  | $4,500  | 6.6  | 23.6  | **36.4**  |   | +6.8  | +5  | 78  |  
-| 15  |  Gui SantosGSW · SF · DEN@GSW  | $4,300  | 3.8  | 20.0  | **31.6**  |   | +3.4  | +9  | 75  |  
+| 1  |  Trey LylesMIN · PF/C · OKC@MIN  | $4,200  | 5.1  | 20.5  | **35.1**  |   | +7.2  | +19  | 95  |  
+| 2  |  Marvin BagleyDEN · C · DEN@GSW  | $3,600  | 2.9  | 18.0  | **30.6**  |   | +6.9  | +20  | 95  |  
+| 3  |  Derrick JonesDEN · PF · DEN@GSW  | $4,200  | 2.3  | 22.3  | **33.6**  |   | +5.7  | +17  | 91  |  
+| 4  |  Victor WembanyamaSAS · C · SAS@NYK  | $12,000  | 34.7  | 67.1  | **87.5**  |   | +6.1  | +13  | 87  |  
+| 5  |  Sandro MamukelashviliLAL · C · PHI@LAL  | $3,500  | 2.8  | 16.9  | **28.3**  |   | +5.2  | +13  | 86  |  
+| 6  |  Dylan HarperSAS · PG/SG · SAS@NYK  | $7,100  | 13.7  | 31.8  | **51.7**  |   | +4.0  | +15  | 84  |  
+| 7  |  LaMelo BallMIN · PG · OKC@MIN  | $8,400  | 20.1  | 48.9  | **64.6**  |   | +8.0  | +9  | 84  |  
+| 8  |  Aday MaraOKC · PF/C · OKC@MIN  | $6,100  | 17.4  | 35.7  | **54.7**  |   | +13.8  | +6  | 83  |  
+| 9  |  Derrick WhiteBOS · PG · MIA@BOS  | $6,100  | 10.4  | 28.9  | **45.7**  |   | +4.8  | +12  | 82  |  
+| 10  |  Jake LaRaviaLAL · SF/PF · PHI@LAL  | $4,700  | 4.3  | 20.8  | **34.3**  |   | +3.0  | +18  | 82  |  
+| 11  |  Jaylen BrownPHI · SG/SF · PHI@LAL  | $6,800  | 10.2  | 35.5  | **49.9**  |   | +4.2  | +13  | 82  |  
+| 12  |  Kris DunnDEN · PG · DEN@GSW  | $3,500  | 7.3  | 21.4  | **35.1**  |   | +12.0  | +5  | 82  |  
+| 13  |  Neemias QuetaBOS · C · MIA@BOS  | $5,500  | 8.1  | 26.1  | **41.1**  |   | +4.3  | +12  | 80  |  
+| 14  |  Gui SantosGSW · SF · DEN@GSW  | $4,300  | 3.8  | 20.0  | **31.6**  |   | +3.0  | +10  | 74  |  
+| 15  |  Collin SextonLAL · PG/SG · PHI@LAL  | $4,000  | 5.0  | 20.4  | **31.8**  |   | +5.3  | +3  | 72  |  
 Show all 88 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 12:00 PM ET · 5 games slate · 2026-12-25.
 ## **NBA Injury Report**

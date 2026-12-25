@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-25 18:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-25 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,38 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Kyrie Irving](https://www.rotowire.com/basketball/player/kyrie-irving-3186)[Sitting out Saturday](https://www.rotowire.com/basketball/headlines/kyrie-irving-injury-sitting-out-saturday-545514)
+**G** Dallas Mavericks
+Knee
+December 25, 2026
+Irving (knee) has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf)for Saturday's game against the Suns.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Patrick Williams](https://www.rotowire.com/basketball/player/patrick-williams-5122)[Marked questionable](https://www.rotowire.com/basketball/headlines/patrick-williams-injury-marked-questionable-545513)
+**F** Chicago Bulls
+Hamstring
+December 25, 2026
+Williams (hamstring) is listed as [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf)for Saturday's game against Detroit.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Jalen Smith](https://www.rotowire.com/basketball/player/jalen-smith-5169)[Absence continuing Saturday](https://www.rotowire.com/basketball/headlines/jalen-smith-injury-absence-continuing-saturday-545512)
+**C** Chicago Bulls
+Calf
+December 25, 2026
+Smith (calf) has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf)for Saturday's game against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Noa Essengue](https://www.rotowire.com/basketball/player/noa-essengue-6586)[Iffy for Saturday](https://www.rotowire.com/basketball/headlines/noa-essengue-injury-iffy-for-saturday-545511)
+**F** Chicago Bulls
+Hip
+December 25, 2026
+Essengue (hip) is [questionable ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_45PM.pdf)for Saturday's game against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
 [Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Won't play against Bulls](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-wont-play-against-bulls-545510)
 **C** Detroit Pistons
@@ -170,34 +202,6 @@ Brunson totaled 32 points (10-23 FG, 1-5 3Pt, 11-13 FT), seven rebounds and five
 Foot
 December 25, 2026
 Kuminga (foot/heel) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_15PM.pdf) for Friday's game against the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Returns after brief exit Friday](https://www.rotowire.com/basketball/headlines/victor-wembanyama-news-returns-after-brief-exit-friday-545489)
-**C** San Antonio Spurs
-December 25, 2026
-Wembanyama (ankle) returned to Friday's game against the Knicks after briefly exiting to the locker room in the third quarter, per the broadcast.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Matas Buzelis](https://www.rotowire.com/basketball/player/matas-buzelis-5938)[Extends double-digit scoring streak](https://www.rotowire.com/basketball/headlines/matas-buzelis-news-extends-double-digit-scoring-streak-545488)
-**F** Chicago Bulls
-December 25, 2026
-Buzelis notched 12 points (4-11 FG, 2-5 3Pt, 2-2 FT), four rebounds, two assists and one block over 22 minutes during Wednesday's 143-110 victory over Miami.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Rui Hachimura](https://www.rotowire.com/basketball/player/rui-hachimura-4778)[Solid production against former team](https://www.rotowire.com/basketball/headlines/rui-hachimura-news-solid-production-against-former-team-545487)
-**F** Denver Nuggets
-December 25, 2026
-Hachimura amassed 12 points (5-13 FG, 2-7 3Pt), six rebounds and two steals in 30 minutes during Wednesday's 132-110 win over the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Donovan Clingan](https://www.rotowire.com/basketball/player/donovan-clingan-6254)[Defensive impact in overtime defeat](https://www.rotowire.com/basketball/headlines/donovan-clingan-news-defensive-impact-in-overtime-defeat-545486)
-**C** Portland Trail Blazers
-December 25, 2026
-Clingan logged nine points (4-7 FG, 1-4 3Pt), six rebounds, one assist, three blocks and two steals across 31 minutes during Wednesday's 107-104 overtime loss to the Celtics.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
