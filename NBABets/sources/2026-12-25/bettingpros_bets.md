@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-25-2026-christmas/ | fetched: 2026-12-25 11:07 ET -->
+<!-- source: https://www.bettingpros.com/articles/nba-picks-predictions-friday-12-25-2026-christmas/ | fetched: 2026-12-25 18:51 ET -->
 
 [![freestar](https://a.pub.network/core/imgs/fslogo-green.svg)](https://ads.freestar.com/?utm_campaign=branding&utm_medium=display&utm_source=bettingpros.com&utm_content=bp_ad_728x90)
 # NBA Picks & Predictions: Friday (Christmas)
@@ -46,5 +46,4 @@ The 76ers are not as good as their record, as highlighted by their mediocre Offe
 Austin Reaves may have to carry the load on offense with Luka Doncic banged up. That makes him worth a look in a matchup where the Lakers should take care of business.
 ### **How many NBA games are on Friday, December 25?**
 There are five NBA games scheduled for Friday, December 25, including the 76ers at the Lakers.
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
