@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-25 | updated 2026-12-25 11:05 ET
+# NBA transcripts | 2026-12-25 | updated 2026-12-25 16:05 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 11 files in NBA/transcripts/2026-12-25:
 NBA/transcripts/2026-12-25/8KVEfdJN_u4_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_Christmas_Slate.txt
@@ -23,9 +23,9 @@ NONE    channel RotoGrinders: nothing new in the date window (or everything alre
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel Stokastic: nothing new in the date window (or everything already saved)
+DEFER   Stokastic fJ7tmRuqgfA NBA DFS Strategy Friday 12/25/26 | DraftKings & FanDuel NBA   (YouTube rate limit - stopping transcript pulls this run)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NOCAPS  LockedOnNBA a7lg5h5B7yI LUKA VS LEBRON: Lakers Host Showdown, Must-Watch Stars CLASH  (no captions; Groq: still live - audio not final yet)
+DEFER   LockedOnNBA a7lg5h5B7yI LUKA VS LEBRON: Lakers Host Showdown, Must-Watch Stars CLASH  (YouTube rate limit hit earlier this run)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -40,3 +40,4 @@ NONE    channel FantasyAlarm: nothing new in the date window (or everything alre
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    deferred videos are picked up automatically on the next scheduled run
