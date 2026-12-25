@@ -1,20 +1,20 @@
 %,PLAYER,SALARY,PROJ,POS,QB,RB,WR,TE,DST,Slate,Total,,,,Totals,,Max,Min,Exclude?,Locks?,Skip Google?,day flags (auto)
 24.09,Josh Allen,9300,21.18,QB,24.09,,,,,Friday,Players,,Salary,Score,QB,99.42999999999999,1,1,Thursday,,,False
-19.11,Caleb Williams,8200,19.7,QB,19.11,,,,,Friday,305.89000000000004,,58800,77.3,RB,93.78999999999999,3,2,Sunday,,,False
+19.11,Caleb Williams,8200,19.7,QB,19.11,,,,,Friday,305.89000000000004,,0,0,RB,93.78999999999999,3,2,Sunday,,,False
 18.98,Jaxon Smith-Njigba,9500,18.24,WR,,,18.98,,,Friday,305.89000000000004,,,,WR,112.66999999999999,4,3,Monday,,,False
 27.25,Jordan Love,8100,17.12,QB,27.25,,,,,Friday,9,,60000,,TE,0,2,1,Friday,,,False
 8.86,Bo Nix,7200,15.91,QB,8.86,,,,,Friday,,,,,DST,0,1,1,,,,
 16.98,James Cook III,8700,15.88,RB,,16.98,,,,Friday,,Optimal Lineup - SportsLine,POS,Salary,Projection,12/24/2026 7:36 PM,Roster %,,Main Only,Single Game,,
-14.91,Sam Darnold,7300,14.39,QB,14.91,,,,,Friday,,C.J. Stroud,MVP,18600,27.08,Slate: Single,-2146826246,,,,,
-21.49,Christian Watson,8000,14.36,WR,,,21.49,,,Friday,,Nico Collins,WR,11800,12.52,,-2146826246,,,,,
-14.31,Josh Jacobs,7300,14.33,RB,,14.31,,,,Friday,,Woody Marks,RB,9600,10.6,,-2146826246,,Tournament,Plays,Stack?,
-2.1,Blake Corum,8100,11.64,RB,,2.1,,,,Friday,,Tank Bigsby,RB,8200,9.95,,-2146826246,,0.05,1,,
-19.34,Matthew Golden,7600,14.02,WR,,,19.34,,,Friday,,Texans,DST,6800,10.04,,-2146826246,,0.1,2,,
-5.21,Matthew Stafford,7400,12.52,QB,5.21,,,,,Friday,,Dallas Goedert,TE,3800,7.11,,-2146826246,,0.15,3,,
+14.91,Sam Darnold,7300,14.39,QB,14.91,,,,,Friday,,,,,,,0,,,,,
+21.49,Christian Watson,8000,14.36,WR,,,21.49,,,Friday,,,,,,,0,,,,,
+14.31,Josh Jacobs,7300,14.33,RB,,14.31,,,,Friday,,,,,,,0,,Tournament,Plays,Stack?,
+2.1,Blake Corum,8100,11.64,RB,,2.1,,,,Friday,,,,,,,0,,0.05,1,,
+19.34,Matthew Golden,7600,14.02,WR,,,19.34,,,Friday,,,,,,,0,,0.1,2,,
+5.21,Matthew Stafford,7400,12.52,QB,5.21,,,,,Friday,,,,,,,0,,0.15,3,,
 11.66,D'Andre Swift,6900,11.66,RB,,11.66,,,,Friday,,,,,,,0,,,,,
 11.58,Emanuel Wilson,5700,10.69,RB,,11.58,,,,Friday,,,,,,,0,,,,,
 0.05,Jonah Coleman,7400,14.62,RB,,0.05,,,,Friday,,,,,,,0,,,,,
-0,Pat Bryant,6700,9.3,WR,,,0,,,Friday,,Total,,58800,77.3,,,,,,,
+0,Pat Bryant,6700,9.3,WR,,,0,,,Friday,,Total,,0,0,,,,,,,
 11.32,DJ Moore,6900,10.31,WR,,,11.32,,,Friday,,,,,,,,,,,,
 11.13,Rome Odunze,6800,11.07,WR,,,11.13,,,Friday,,,,,,,,,,,,
 10.81,Luther Burden III,6600,11.28,WR,,,10.81,,,Friday,,,,,,,,,,,,
