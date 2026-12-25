@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-24 10:03 ET -->
+<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-25 09:57 ET -->
 
 # Fantasy Football News
 ##  Latest Player Updates 
@@ -7,284 +7,284 @@
 All News Breaking News Rumors NFL Draft Game Recaps Injuries Transactions
 Teams Arizona Cardinals Atlanta Falcons Baltimore Ravens Buffalo Bills Carolina Panthers Chicago Bears Cincinnati Bengals Cleveland Browns Dallas Cowboys Denver Broncos Detroit Lions Green Bay Packers Houston Texans Indianapolis Colts Jacksonville Jaguars Kansas City Chiefs Las Vegas Raiders Los Angeles Chargers Los Angeles Rams Miami Dolphins Minnesota Vikings New England Patriots New Orleans Saints New York Giants New York Jets Philadelphia Eagles Pittsburgh Steelers San Francisco 49ers Seattle Seahawks Tampa Bay Buccaneers Tennessee Titans Washington Commanders
 Positions Quarterbacks Running Backs Wide Receivers Tight Ends Kickers Defensive Linemen Linebackers Defensive Backs
-[![Shavon Revel Jr.](https://images.fantasypros.com/images/players/nfl/27024/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/shavon-revel-jr.php)
-CB - DAL
-[» Rankings](https://www.fantasypros.com/nfl/players/shavon-revel-jr.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/shavon-revel-jr.php)  
-[» More News](https://www.fantasypros.com/nfl/news/shavon-revel-jr.php)
-[Shavon Revel Jr. (finger) undergoes surgery](https://www.fantasypros.com/nfl/news/628937/shavon-revel-jr-finger-undergoes-surgery.php)  
+[![Johnny Walker Jr.](https://images.fantasypros.com/images/players/nfl/27578/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/johnny-walker-jr.php)
+DE - DEN
+[» Rankings](https://www.fantasypros.com/nfl/players/johnny-walker-jr.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/johnny-walker-jr.php)  
+[» More News](https://www.fantasypros.com/nfl/news/johnny-walker-jr.php)
+[Johnny Walker Jr. elevated by Broncos for Week 16](https://www.fantasypros.com/nfl/news/629080/johnny-walker-jr-elevated-by-broncos-week-16.php)  
 
-Thu, Dec 24th 3:20am EST  
+Fri, Dec 25th 2:43am EST  
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Shavon Revel had surgery on his finger on Tuesday. (Source: [Calvin Watkins on Twitter](https://x.com/calvinwatkins/status/2135731469721219126))
-**_Fantasy Impact:_** Revel was dealing with a fractured finger that will now sideline him. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Byron Young](https://images.fantasypros.com/images/players/nfl/23786/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/byron-young.php)
-DT - PHI
-[» Rankings](https://www.fantasypros.com/nfl/players/byron-young.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/byron-young.php)  
-[» More News](https://www.fantasypros.com/nfl/news/byron-young.php)
-[Byron Young (pec) placed on IR](https://www.fantasypros.com/nfl/news/628936/byron-young-pec-placed-on-ir.php)  
-
-Thu, Dec 24th 3:19am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Eagles placed DL Byron Young on injured reserve. (Source: [Jeremy Fowler on Twitter](https://x.com/JFowlerESPN/status/2135744186666131613))
-**_Fantasy Impact:_** Young will be out for the season with a pec injury. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Zach Durfee](https://images.fantasypros.com/images/players/nfl/28491/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/zach-durfee.php)
-DE - JAC
-[» Rankings](https://www.fantasypros.com/nfl/players/zach-durfee.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/zach-durfee.php)  
-[» More News](https://www.fantasypros.com/nfl/news/zach-durfee.php)
-[Zach Durfee has practice window opened ](https://www.fantasypros.com/nfl/news/628935/zach-durfee-has-practice-window-opened.php)  
-
-Thu, Dec 24th 3:18am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Jacksonville Jaguars have opened DE Zach Durfee’s practice window. (Source: [Jaguars PR on Twitter](https://x.com/JaguarsPR/status/2135759925590860263))
-**_Fantasy Impact:_** Durfee will have 21 days to be activated. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Cade Mays](https://images.fantasypros.com/images/players/nfl/20138/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/cade-mays.php)
-OT - DET
-[» Rankings](https://www.fantasypros.com/nfl/players/cade-mays.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/cade-mays.php)  
-[» More News](https://www.fantasypros.com/nfl/news/cade-mays.php)
-[Cade Mays (ankle) not expected to return this season](https://www.fantasypros.com/nfl/news/628934/cade-mays-ankle-not-expected-to-return-this-season.php)  
-
-Thu, Dec 24th 3:17am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Lions coach Dan Campbell said Cade Mays is tracking toward not returning for the rest of the season. (Source: [Justin Rogers on Twitter](https://x.com/Justin_Rogers/status/2135793161347694698))
-**_Fantasy Impact:_** Mays has been sidelined with an ankle injury. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jonah Savaiinaea](https://images.fantasypros.com/images/players/nfl/27023/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jonah-savaiinaea.php)
-OT - MIA
-[» Rankings](https://www.fantasypros.com/nfl/players/jonah-savaiinaea.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/jonah-savaiinaea.php)  
-[» More News](https://www.fantasypros.com/nfl/news/jonah-savaiinaea.php)
-[Jonah Savaiinaea (ankle) not expected to play in Week 16](https://www.fantasypros.com/nfl/news/628933/jonah-savaiinaea-ankle-not-expected-to-play-week-16.php)  
-
-Thu, Dec 24th 3:16am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Jonah Savaiinaea is not expected to play in Sunday’s game against the Chargers. (Source: [C. Isaiah Smalls on Twitter](https://x.com/stclaudeii/status/2135773390283956233))
-**_Fantasy Impact:_** Savaiinaea is battling an ankle injury. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kaimon Rucker](https://images.fantasypros.com/images/players/nfl/27926/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/kaimon-rucker.php)
-LB - BAL
-[» Rankings](https://www.fantasypros.com/nfl/players/kaimon-rucker.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/kaimon-rucker.php)  
-[» More News](https://www.fantasypros.com/nfl/news/kaimon-rucker.php)
-[Kaimon Rucker signs with Ravens active roster ](https://www.fantasypros.com/nfl/news/628932/kaimon-rucker-signs-with-ravens-active-roster.php)  
-
-Thu, Dec 24th 3:15am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Ravens signed LB Kaimon Rucker to the 53-man roster. (Source: [Baltimore Ravens on Twitter](https://x.com/Ravens/status/2135805545764270553))
-**_Fantasy Impact:_** Rucker will add depth in the linebacker room for Baltimore. 
+The Broncos elevated LB Johnny Walker Jr. for Friday's game against the Bills. (Source: [Sal Capaccio on Twitter](https://x.com/SalSports/status/2136225826605838382))
+**_Fantasy Impact:_** Walker will add depth in the linebacker room for Denver. 
 Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Greedy Vance Jr.](https://images.fantasypros.com/images/players/nfl/27767/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/greedy-vance-jr.php)
-CB - BAL
-[» Rankings](https://www.fantasypros.com/nfl/players/greedy-vance-jr.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/greedy-vance-jr.php)  
-[» More News](https://www.fantasypros.com/nfl/news/greedy-vance-jr.php)
-[Greedy Vance Jr. signs with Ravens practice squad ](https://www.fantasypros.com/nfl/news/628931/greedy-vance-jr-signs-with-ravens-practice-squad.php)  
+[![Red Murdock](https://images.fantasypros.com/images/players/nfl/28209/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/red-murdock.php)
+LB - DEN
+[» Rankings](https://www.fantasypros.com/nfl/players/red-murdock.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/red-murdock.php)  
+[» More News](https://www.fantasypros.com/nfl/news/red-murdock.php)
+[Red Murdock elevated by Broncos for Week 16](https://www.fantasypros.com/nfl/news/629079/red-murdock-elevated-by-broncos-week-16.php)  
 
-Thu, Dec 24th 3:14am EST  
+Fri, Dec 25th 2:42am EST  
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Ravens signed CB Greedy Vance Jr. to their practice squad. (Source: [Baltimore Ravens on Twitter](https://x.com/Ravens/status/2135805545764270553))
-**_Fantasy Impact:_** Vance will add depth in the secondary for Baltimore. 
+The Broncos elevated LB Red Murdock for Friday's game against the Bills. (Source: [Sal Capaccio on Twitter](https://x.com/SalSports/status/2136225826605838382))
+**_Fantasy Impact:_** Murdock will add depth in the linebacker room for Denver. 
 Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Eric Johnson II](https://images.fantasypros.com/images/players/nfl/24555/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/eric-johnson-dt.php)
-DT - ATL
-[» Rankings](https://www.fantasypros.com/nfl/players/eric-johnson-dt.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/eric-johnson-dt.php)  
-[» More News](https://www.fantasypros.com/nfl/news/eric-johnson-dt.php)
-[Eric Johnson II signs with Falcons practice squad ](https://www.fantasypros.com/nfl/news/628930/eric-johnson-ii-signs-with-falcons-practice-squad.php)  
+[![Tavierre Thomas](https://images.fantasypros.com/images/players/nfl/17898/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tavierre-thomas.php)
+CB - NYG
+[» Rankings](https://www.fantasypros.com/nfl/players/tavierre-thomas.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tavierre-thomas.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tavierre-thomas.php)
+[Tavierre Thomas re-signs with Giants ](https://www.fantasypros.com/nfl/news/629078/tavierre-thomas-re-signs-with-giants.php)  
 
-Thu, Dec 24th 3:13am EST  
+Fri, Dec 25th 2:41am EST  
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Falcons signed DT Eric Johnson II to the practice squad. (Source: [Josh Kendall on Twitter](https://x.com/JoshTheAthletic/status/2135809731965128812))
-**_Fantasy Impact:_** Johnson will add depth on the defensive line for Atlanta. 
+The Giants re-signed S/ST Tavierre Thomas to the practice squad. (Source: [Jordan Raanan on Twitter](https://x.com/JordanRaanan/status/2136169391272145400))
+**_Fantasy Impact:_** Thomas will return to a depth role for the Giants. 
 Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Keeanu Benton](https://images.fantasypros.com/images/players/nfl/25432/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/keeanu-benton.php)
-DT - PIT
-[» Rankings](https://www.fantasypros.com/nfl/players/keeanu-benton.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/keeanu-benton.php)  
-[» More News](https://www.fantasypros.com/nfl/news/keeanu-benton.php)
-[Keeanu Benton placed on IR ](https://www.fantasypros.com/nfl/news/628929/keeanu-benton-placed-on-ir.php)  
+[![Mason Miller](https://images.fantasypros.com/images/players/nfl/27695/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/mason-miller.php)
+IOL - FA
+[» Rankings](https://www.fantasypros.com/nfl/players/mason-miller.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/mason-miller.php)  
+[» More News](https://www.fantasypros.com/nfl/news/mason-miller.php)
+[Mason Miller released by Lions](https://www.fantasypros.com/nfl/news/629077/mason-miller-released-by-lions.php)  
 
-Thu, Dec 24th 3:12am EST  
+Fri, Dec 25th 2:40am EST  
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Steelers placed DL Keeanu Benton on injured reserve. (Source: [Mark Kaboly on Twitter](https://x.com/MarkKaboly/status/2135824008515871062))
-**_Fantasy Impact:_** Benton will miss the rest of the regular season. 
+The Lions released OL Mason Miller from the practice squad/injured with an Injury Settlement.
+**_Fantasy Impact:_** Miller will figure to seek another opportunity. 
+Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jeremiyah Love](https://images.fantasypros.com/images/players/nfl/25403/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jeremiyah-love.php)
+RB - ARI
+[» Rankings](https://www.fantasypros.com/nfl/players/jeremiyah-love.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/jeremiyah-love.php)  
+[» More News](https://www.fantasypros.com/nfl/news/jeremiyah-love.php)
+[Jeremiyah Love (ankle) limited in practice Thursday ](https://www.fantasypros.com/nfl/news/629076/jeremiyah-love-ankle-limited-practice-thursday.php)  
+
+Fri, Dec 25th 2:39am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jeremiyah Love was limited in practice on Thursday. 
+**_Fantasy Impact:_** Love is on track to have a chance to return in Week 16. 
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Jack Westover](https://images.fantasypros.com/images/players/nfl/26436/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jack-westover.php)
-TE - NE
-[» Rankings](https://www.fantasypros.com/nfl/players/jack-westover.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/jack-westover.php)  
-[» More News](https://www.fantasypros.com/nfl/news/jack-westover.php)
-[Jack Westover signed by Patriots ](https://www.fantasypros.com/nfl/news/628928/jack-westover-signed-by-patriots.php)  
+[![Amon-Ra St. Brown](https://images.fantasypros.com/images/players/nfl/19799/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/amonra-stbrown.php)
+WR - DET
+[» Rankings](https://www.fantasypros.com/nfl/players/amonra-stbrown.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/amonra-stbrown.php)  
+[» More News](https://www.fantasypros.com/nfl/news/amonra-stbrown.php)
+[Amon-Ra St. Brown (ribs) misses practice Thursday ](https://www.fantasypros.com/nfl/news/629075/amon-ra-st-brown-ribs-misses-practice-thursday.php)  
 
-Thu, Dec 24th 3:11am EST  
+Fri, Dec 25th 2:38am EST  
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Patriots signed FB Jack Westover from the Commanders' practice squad. (Source: [Doug Kyed on Twitter](https://x.com/DougKyed/status/2135812922882531520))
-**_Fantasy Impact:_** Westover will join the Patriots 53-man roster. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
+Amon-Ra St. Brown did not practice on Thursday. 
+**_Fantasy Impact:_** Brown remains up in the air heading into Monday's game against the Giants. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Josh Oliver](https://images.fantasypros.com/images/players/nfl/18487/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/josh-oliver.php)
+[![Isiah Pacheco](https://images.fantasypros.com/images/players/nfl/24333/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/isiah-pacheco.php)
+RB - DET
+[» Rankings](https://www.fantasypros.com/nfl/players/isiah-pacheco.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/isiah-pacheco.php)  
+[» More News](https://www.fantasypros.com/nfl/news/isiah-pacheco.php)
+[Isiah Pacheco (ankle) limited in practice Thursday ](https://www.fantasypros.com/nfl/news/629074/isiah-pacheco-ankle-limited-practice-thursday.php)  
+
+Fri, Dec 25th 2:37am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Isiah Pacheco was limited in practice on Thursday. 
+**_Fantasy Impact:_** Pacheco remains up in the air heading into Monday's game against the Giants. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Maxx Crosby](https://images.fantasypros.com/images/players/nfl/18702/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/maxx-crosby.php)
+DE - LV
+[» Rankings](https://www.fantasypros.com/nfl/players/maxx-crosby.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/maxx-crosby.php)  
+[» More News](https://www.fantasypros.com/nfl/news/maxx-crosby.php)
+[Maxx Crosby (shoulder) misses practice Thursday ](https://www.fantasypros.com/nfl/news/629073/maxx-crosby-shoulder-misses-practice-thursday.php)  
+
+Fri, Dec 25th 2:36am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Maxx Crosby did not practice on Thursday. 
+**_Fantasy Impact:_** Crosby has now missed back-to-back practices. He will need to be monitored on Friday. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Brock Bowers](https://images.fantasypros.com/images/players/nfl/22955/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/brock-bowers.php)
+TE - LV
+[» Rankings](https://www.fantasypros.com/nfl/players/brock-bowers.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/brock-bowers.php)  
+[» More News](https://www.fantasypros.com/nfl/news/brock-bowers.php)
+[Brock Bowers (ankle) logs full practice Thursday ](https://www.fantasypros.com/nfl/news/629072/brock-bowers-ankle-logs-full-practice-thursday.php)  
+
+Fri, Dec 25th 2:35am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Brock Bowers was a full participant in practice on Thursday. 
+**_Fantasy Impact:_** Bowers will remain a high-end TE1 heading into Sunday's game against the Titans. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Michael Mayer](https://images.fantasypros.com/images/players/nfl/23056/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/michael-mayer.php)
+TE - LV
+[» Rankings](https://www.fantasypros.com/nfl/players/michael-mayer.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/michael-mayer.php)  
+[» More News](https://www.fantasypros.com/nfl/news/michael-mayer.php)
+[Michael Mayer (knee) misses practice Thursday ](https://www.fantasypros.com/nfl/news/629071/michael-mayer-knee-misses-practice-thursday.php)  
+
+Fri, Dec 25th 2:34am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Michael Mayer did not practice on Thursday. 
+**_Fantasy Impact:_** Mayer remains off the fantasy radar when Brock Bowers is healthy. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kimani Vidal](https://images.fantasypros.com/images/players/nfl/26355/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/kimani-vidal.php)
+RB - LAC
+[» Rankings](https://www.fantasypros.com/nfl/players/kimani-vidal.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/kimani-vidal.php)  
+[» More News](https://www.fantasypros.com/nfl/news/kimani-vidal.php)
+[Kimani Vidal (knee) limited in practice Thursday ](https://www.fantasypros.com/nfl/news/629070/kimani-vidal-knee-limited-practice-thursday.php)  
+
+Fri, Dec 25th 2:33am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Kimani Vidal was limited in practice on Thursday. 
+**_Fantasy Impact:_** Vidal is trending towards being good to go in Week 16. He remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tre' Harris](https://images.fantasypros.com/images/players/nfl/26215/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tre-harris.php)
+WR - LAC
+[» Rankings](https://www.fantasypros.com/nfl/players/tre-harris.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tre-harris.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tre-harris.php)
+[Tre' Harris (back) misses practice Thursday ](https://www.fantasypros.com/nfl/news/629069/tre-harris-back-misses-practice-thursday.php)  
+
+Fri, Dec 25th 2:32am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Tre' Harris did not practice on Thursday. 
+**_Fantasy Impact:_** Harris is continuing to work his way back, but he was unable to practice on Thursday. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Anthony Gould](https://images.fantasypros.com/images/players/nfl/26404/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/anthony-gould.php)
+WR - IND
+[» Rankings](https://www.fantasypros.com/nfl/players/anthony-gould.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/anthony-gould.php)  
+[» More News](https://www.fantasypros.com/nfl/news/anthony-gould.php)
+[Anthony Gould (knee) off injury report for Week 16](https://www.fantasypros.com/nfl/news/629068/anthony-gould-knee-off-injury-report-week-16.php)  
+
+Fri, Dec 25th 2:31am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Anthony Gould is off the injury report for Saturday's game against the Bengals. 
+**_Fantasy Impact:_** Gould will remain in the WR4/WR5 range for fantasy managers. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Dillon Thieneman](https://images.fantasypros.com/images/players/nfl/27967/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/dillon-thieneman.php)
+S - CHI
+[» Rankings](https://www.fantasypros.com/nfl/players/dillon-thieneman.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/dillon-thieneman.php)  
+[» More News](https://www.fantasypros.com/nfl/news/dillon-thieneman.php)
+[Dillon Thieneman clears concussion protocol ](https://www.fantasypros.com/nfl/news/629067/dillon-thieneman-clears-concussion-protocol.php)  
+
+Fri, Dec 25th 2:30am EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Dillon Thieneman has cleared the NFL’s concussion protocol and will play in Week 16 against the Packers.
+**_Fantasy Impact:_** Thieneman will be a full-go on Friday. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jonathan Jones](https://images.fantasypros.com/images/players/nfl/15692/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jonathan-jones.php)
+CB - PHI
+[» Rankings](https://www.fantasypros.com/nfl/players/jonathan-jones.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/jonathan-jones.php)  
+[» More News](https://www.fantasypros.com/nfl/news/jonathan-jones.php)
+[Jonathan Jones (ankle) inactive against Texans](https://www.fantasypros.com/nfl/news/629056/jonathan-jones-ankle-inactive-against-texans.php)  
+
+Thu, Dec 24th 6:55pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Jonathan Jones (ankle) is inactive for the Eagles' Week 16 contest against the Texans on Christmas Eve. (Source: [Philadelphia Eagles on X](https://x.com/Eagles/status/2136246820019880379?9W=k9gs7hBnMicq57B_z6E&s=20))
+**_Fantasy Impact:_** Jones managed to get in a practice session on Wednesday, but was not deemed ready to go afterwards, being listed as questionable. He will now miss the contest, and the already struggling Eagles secondary will have to make do.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Tank Dell](https://images.fantasypros.com/images/players/nfl/25361/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/nathaniel-dell.php)
+WR - HOU
+[» Rankings](https://www.fantasypros.com/nfl/players/nathaniel-dell.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/nathaniel-dell.php)  
+[» More News](https://www.fantasypros.com/nfl/news/nathaniel-dell.php)
+[Tank Dell (abdomen) inactive against Eagles on Thursday](https://www.fantasypros.com/nfl/news/629055/tank-dell-abdomen-inactive-against-eagles-on-thursday.php)  
+
+Thu, Dec 24th 6:51pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Tank Dell (abdomen) is inactive for the Texans' Thursday night contest against the Eagles. (Source: [Houston Texans on X](https://x.com/HoustonTexans/status/2136246805155533012?SJ=jpAJvq6gjH6ZZA0OVIQ&s=20))
+**_Fantasy Impact:_** Dell sustained an injury on Sunday that he couldn't shake in time. In his absence, Marvin Harrison Jr. and Xavier Hutchinson will likely take on the majority of his work. However, it's fair to wonder how valuable those additional opportunities will be given the bad weather expected for this game.
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Myles Garrett](https://images.fantasypros.com/images/players/nfl/16370/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/myles-garrett.php)
+DE - LAR
+[» Rankings](https://www.fantasypros.com/nfl/players/myles-garrett.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/myles-garrett.php)  
+[» More News](https://www.fantasypros.com/nfl/news/myles-garrett.php)
+[Myles Garrett (knee) listed questionable for Week 16](https://www.fantasypros.com/nfl/news/629048/myles-garrett-knee-listed-questionable-week-16.php)  
+
+Thu, Dec 24th 5:36pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Myles Garrett is listed as questionable for Friday's game against the Seahawks. 
+**_Fantasy Impact:_** Garrett returned to practice on Thursday. He should be on track to be good to go on Friday. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Aaron Jones Sr.](https://images.fantasypros.com/images/players/nfl/16673/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/aaron-jones.php)
+RB - MIN
+[» Rankings](https://www.fantasypros.com/nfl/players/aaron-jones.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/aaron-jones.php)  
+[» More News](https://www.fantasypros.com/nfl/news/aaron-jones.php)
+[Aaron Jones Sr. (knee) off injury report for Week 16](https://www.fantasypros.com/nfl/news/629047/aaron-jones-sr-knee-off-injury-report-week-16.php)  
+
+Thu, Dec 24th 5:35pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Aaron Jones Sr. is off the injury report for Saturday's game against the Commanders. 
+**_Fantasy Impact:_** Jones will be good to go in his usual committee role alongside Jordan Mason in the Vikings backfield. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![T.J. Hockenson](https://images.fantasypros.com/images/players/nfl/18290/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tj-hockenson.php)
 TE - MIN
-[» Rankings](https://www.fantasypros.com/nfl/players/josh-oliver.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/josh-oliver.php)  
-[» More News](https://www.fantasypros.com/nfl/news/josh-oliver.php)
-[Josh Oliver (biceps) has practice window opened ](https://www.fantasypros.com/nfl/news/628927/josh-oliver-biceps-has-practice-window-opened.php)  
+[» Rankings](https://www.fantasypros.com/nfl/players/tj-hockenson.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tj-hockenson.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tj-hockenson.php)
+[T.J. Hockenson (chest) off injury report for Week 16](https://www.fantasypros.com/nfl/news/629046/tj-hockenson-chest-off-injury-report-week-16.php)  
 
-Thu, Dec 24th 3:10am EST  
+Thu, Dec 24th 5:34pm EST  
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Vikings opened the practice window for TE Josh Oliver. (Source: [Minnesota Vikings on Twitter](https://x.com/Vikings/status/2135827795746172966))
-**_Fantasy Impact:_** Oliver will have 21 days to be activated. 
+T.J. Hockenson is off the injury report for Saturday's game against the Commanders. 
+**_Fantasy Impact:_** Hockenson remains a steady TE1 play for fantasy managers. 
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Xavier Newman-Johnson](https://images.fantasypros.com/images/players/nfl/25210/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/xavier-newman.php)
-IOL - ARI
-[» Rankings](https://www.fantasypros.com/nfl/players/xavier-newman.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/xavier-newman.php)  
-[» More News](https://www.fantasypros.com/nfl/news/xavier-newman.php)
-[Xavier Newman-Johnson signs with Cardinals practice squad ](https://www.fantasypros.com/nfl/news/628926/xavier-newman-johnson-signs-with-cardinals-practice-squad.php)  
+[![Tommy DeVito](https://images.fantasypros.com/images/players/nfl/25746/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tommy-devito.php)
+QB - NE
+[» Rankings](https://www.fantasypros.com/nfl/players/tommy-devito.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tommy-devito.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tommy-devito.php)
+[Tommy DeVito (chest) limited in practice Thursday ](https://www.fantasypros.com/nfl/news/629045/tommy-devito-chest-limited-practice-thursday.php)  
 
-Thu, Dec 24th 3:09am EST  
+Thu, Dec 24th 5:33pm EST  
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Cardinals signed OL. Xavier Newman-Johnson to their practice squad. (Source: [Theo Mackie on Twitter](https://x.com/theo_mackie/status/2135828405174383016))
-**_Fantasy Impact:_** Newman-Johnson will add depth on the offensive line for Arizona. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jayden Williams](https://images.fantasypros.com/images/players/nfl/28488/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/jayden-williams.php)
-IOL - ARI
-[» Rankings](https://www.fantasypros.com/nfl/players/jayden-williams.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/jayden-williams.php)  
-[» More News](https://www.fantasypros.com/nfl/news/jayden-williams.php)
-[Jayden Williams placed on IR](https://www.fantasypros.com/nfl/news/628925/jayden-williams-placed-on-ir.php)  
-
-Thu, Dec 24th 3:08am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Cardinals placed OL Jayden Williams on injured reserve. (Source: [Theo Mackie on Twitter](https://x.com/theo_mackie/status/2135828405174383016))
-**_Fantasy Impact:_** Williams is officially out for the season. 
+Tommy DeVito was limited in practice on Thursday. 
+**_Fantasy Impact:_** DeVito continues to manage a chest injury. He should be good to go for Sunday's game against the Jets. 
 Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Hjalte Froholdt](https://images.fantasypros.com/images/players/nfl/18309/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/hjalte-froholdt.php)
-OG - ARI
-[» Rankings](https://www.fantasypros.com/nfl/players/hjalte-froholdt.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/hjalte-froholdt.php)  
-[» More News](https://www.fantasypros.com/nfl/news/hjalte-froholdt.php)
-[Hjalte Froholdt (knee) placed on IR](https://www.fantasypros.com/nfl/news/628924/hjalte-froholdt-knee-placed-on-ir.php)  
-
-Thu, Dec 24th 3:07am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Cardinals placed OL Hjalte Froholdt on injured reserve. (Source: [Theo Mackie on Twitter](https://x.com/theo_mackie/status/2135828405174383016))
-**_Fantasy Impact:_** Froholdt is officially out for the season. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![L.J. Collier](https://images.fantasypros.com/images/players/nfl/18518/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/lj-collier.php)
-DE - ARI
-[» Rankings](https://www.fantasypros.com/nfl/players/lj-collier.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/lj-collier.php)  
-[» More News](https://www.fantasypros.com/nfl/news/lj-collier.php)
-[L.J. Collier (knee) placed on IR](https://www.fantasypros.com/nfl/news/628923/lj-collier-knee-placed-on-ir.php)  
-
-Thu, Dec 24th 3:06am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Cardinals placed DL L.J. Collier on injured reserve. (Source: [Theo Mackie on Twitter](https://x.com/theo_mackie/status/2135828405174383016))
-**_Fantasy Impact:_** Collier is officially out for the season. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Andrew Wingard](https://images.fantasypros.com/images/players/nfl/18576/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/andrew-wingard.php)
-S - ARI
-[» Rankings](https://www.fantasypros.com/nfl/players/andrew-wingard.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/andrew-wingard.php)  
-[» More News](https://www.fantasypros.com/nfl/news/andrew-wingard.php)
-[Andrew Wingard (hand/wrist) has practice window opened ](https://www.fantasypros.com/nfl/news/628922/andrew-wingard-handwrist-has-practice-window-opened.php)  
-
-Thu, Dec 24th 3:06am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Cardinals opened the practice window of DB Andrew Wingard. (Source: [Theo Mackie on Twitter](https://x.com/theo_mackie/status/2135828405174383016))
-**_Fantasy Impact:_** Wingard will have 21 days to officially be activated. 
-Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kingsley Eguakun](https://images.fantasypros.com/images/players/nfl/25275/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/kingsley-eguakun.php)
-OL - ARI
-[» Rankings](https://www.fantasypros.com/nfl/players/kingsley-eguakun.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/kingsley-eguakun.php)  
-[» More News](https://www.fantasypros.com/nfl/news/kingsley-eguakun.php)
-[Kingsley Eguakun signs with Cardinals active roster](https://www.fantasypros.com/nfl/news/628921/kingsley-eguakun-signs-with-cardinals-active-roster.php)  
-
-Thu, Dec 24th 3:05am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Cardinals signed OL Kingsley Eguakun to their active roster. (Source: [Theo Mackie on Twitter](https://x.com/theo_mackie/status/2135828405174383016))
-**_Fantasy Impact:_** Eguakun will add depth on the offensive line for Arizona. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Lake McRee](https://images.fantasypros.com/images/players/nfl/28164/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/lake-mcree.php)
-TE - ARI
-[» Rankings](https://www.fantasypros.com/nfl/players/lake-mcree.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/lake-mcree.php)  
-[» More News](https://www.fantasypros.com/nfl/news/lake-mcree.php)
-[Lake McRee signs with Cardinals active roster](https://www.fantasypros.com/nfl/news/628920/lake-mcree-signs-with-cardinals-active-roster.php)  
-
-Thu, Dec 24th 3:04am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Cardinals signed TE Lake McRee to their active roster. (Source: [Theo Mackie on Twitter](https://x.com/theo_mackie/status/2135828405174383016))
-**_Fantasy Impact:_** McRee will add depth in the tight end room for Arizona. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Milo Eifler](https://images.fantasypros.com/images/players/nfl/23368/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/milo-eifler.php)
-LB - SF
-[» Rankings](https://www.fantasypros.com/nfl/players/milo-eifler.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/milo-eifler.php)  
-[» More News](https://www.fantasypros.com/nfl/news/milo-eifler.php)
-[Milo Eifler signs with 49ers practice squad ](https://www.fantasypros.com/nfl/news/628919/milo-eifler-signs-with-49ers-practice-squad.php)  
-
-Thu, Dec 24th 3:02am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The 49ers signed LB Milo Eifler to their practice squad. (Source: [Jennifer Lee Chan on Twitter](https://x.com/jenniferleechan/status/2135813982179180824))
-**_Fantasy Impact:_** Eifler will add depth in the linebacker room for San Francisco. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dean Lowry](https://images.fantasypros.com/images/players/nfl/15670/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/deal-lowry.php)
-DE - PIT
-[» Rankings](https://www.fantasypros.com/nfl/players/deal-lowry.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/deal-lowry.php)  
-[» More News](https://www.fantasypros.com/nfl/news/deal-lowry.php)
-[Dean Lowry signed by Steelers ](https://www.fantasypros.com/nfl/news/628918/dean-lowry-signed-by-steelers.php)  
-
-Thu, Dec 24th 3:01am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Steelers signed DL Dean Lowry off the Giants practice squad. (Source: [Pittsburgh Steelers](https://x.com/steelers/status/2135823931185492220))
-**_Fantasy Impact:_** Lowry will join the Steelers active roster. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nfl/player-news.php?page=2)
