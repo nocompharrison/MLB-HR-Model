@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-25 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-25 18:05 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,24 @@ Stay on top of the most important news impacting today's slate with our live new
 Friday, December 25 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (10) All NBA news Boston Celtics (MIA @ BOS) Denver Nuggets (DEN @ GSW) Golden State Warriors (DEN @ GSW) Los Angeles Lakers (PHI @ LAL) Miami Heat (MIA @ BOS) Minnesota Timberwolves (OKC @ MIN) New York Knicks (SAN @ NYK) Oklahoma City Thunder (OKC @ MIN) Philadelphia 76ers (PHI @ LAL) San Antonio Spurs (SAN @ NYK)
+Los Angeles LakersPHI @ LAL - 5:00 PM ET
+**[Quentin Grimes](https://www.rotowire.com/basketball/player/quentin-grimes-5391)** _G_ 4:41 PM ET
+#### Back in starting five Friday
+Grimes is in the Lakers' starting lineup against the 76ers on Friday, Trevor Lane of LakersNation.com reports.
+Analysis
+Grimes has come off the bench for each of the Lakers' last two games, but he's back in the starting lineup for Christmas Day due to the absence of Luka Doncic (quadriceps). Across his 10 starts this season, Grimes has averaged 21.4 points, 4.7 assists, 4.4 rebounds, 1.1 steals and 3.2 threes over 36.6 minutes per game.
+Philadelphia 76ersPHI @ LAL - 5:00 PM ET
+**[Dean Wade](https://www.rotowire.com/basketball/player/dean-wade-4893)** _F_ 4:32 PM ET
+#### Omitted from Friday's starting five
+Wade is not in the starting lineup for Friday's game against the Lakers.
+Analysis
+With LeBron James (back) returning to action, Wade will slide to the second unit. In 11 games as a reserve this season, the 30-year-old is averaging 4.3 points, 3.8 rebounds and 1.4 assists in 23.3 minutes per tilt.
+Philadelphia 76ersPHI @ LAL - 5:00 PM ET
+**[LeBron James](https://www.rotowire.com/basketball/player/lebron-james-2344)** _F_ _Top_ 4:17 PM ET
+#### Will play Friday
+James (back) is available for Friday's game against the Lakers, Austin Krell of Vertical 76 reports.
+Analysis
+James missed Wednesday's loss to the Rockets while managing a back injury, but the veteran forward has been officially cleared to play Friday against the Lakers, whom he played eight seasons for and won an NBA championship with during the 2019-20 season. James has averaged 18.9 points, 5.9 assists, 5.1 rebounds, 1.0 steals and 3.0 threes over 34.3 minutes per game in December.
 Denver NuggetsDEN @ GSW - 10:30 PM ET
 **[Rui Hachimura](https://www.rotowire.com/basketball/player/rui-hachimura-4778)** _F_ OUT _Top_ 3:34 PM ET
 #### Won't play against Golden State
@@ -33,25 +51,7 @@ Philadelphia 76ersPHI @ LAL - 5:00 PM ET
 Bona (hamstring) is available for Friday's game against the Lakers.
 Analysis
 Bona will suit up as expected after previously being listed as probable due to right hamstring soreness. The UCLA product is in line to start at center for the third consecutive game with Joel Embiid (ankle) sidelined. In five starts this season, Bona is averaging 7.2 points, 7.0 rebounds, 1.6 assists and 1.0 blocks in 24.0 minutes per contest.
-San Antonio SpursSAN @ NYK - 12:00 PM ET
-**[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)** _C_ _Top_ 3:07 PM ET
-#### Drops 41 points in Christmas Day win
-Wembanyama tallied 41 points (10-24 FG, 2-6 3Pt, 19-22 FT), 13 rebounds, two steals and two blocks across 35 minutes in Friday's 93-91 win over New York.
-Analysis
-Wembanyama continued to thrive under a heavy offensive workload, reaching the 40-point mark for the ninth time this season while recording his 25th double-double of the campaign. The star big man briefly exited to the locker room after suffering an apparent left ankle injury when Karl-Anthony Towns stepped on him at the 5:10 mark of the third quarter, though Wembanyama returned to action later in the period. On the year, the 22-year-old is averaging 31.9 points, 12.7 rebounds, 3.6 blocks, 2.9 assists and 1.4 steals across 30 contests.
-New York KnicksSAN @ NYK - 12:00 PM ET
-**[Jalen Brunson](https://www.rotowire.com/basketball/player/jalen-brunson-4405)** _G_ _Top_ 2:57 PM ET
-#### Nets 32 points in loss
-Brunson totaled 32 points (10-23 FG, 1-5 3Pt, 11-13 FT), seven rebounds and five assists over 38 minutes in Friday's 93-91 loss to San Antonio.
-Analysis
-Brunson was quiet from beyond the arc but still turned in a strong offensive effort, leading New York in scoring with his eighth 30-point showing of the campaign. The star guard also hauled in seven rebounds, matching his season high set Nov. 21 against Portland. On the year, Brunson is averaging 25.7 points, 6.0 assists and 3.0 rebounds while shooting 42.9 percent from the field and 35.0 percent from beyond the arc across 30 appearances.
-Minnesota TimberwolvesOKC @ MIN - 8:00 PM ET
-**[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)** _F_ OUT2:20 PM ET
-#### Won't play Christmas Day
-Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.
-Analysis
-Kuminga will miss his first game since Nov. 17 as Minnesota manages his right foot and heel injury. Trey Lyles and Jaden McDaniels could see expanded roles. Kuminga's next opportunity to play will come Sunday against Brooklyn.
-Show 5 more (5 remaining)
+Show 5 more (8 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -89,16 +89,16 @@ Main slatesMain - 2 games - 2:30 PMMain - 5 games - 12:00 PMMain - 2 games - 8:0
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Dominick BarlowPHI - PF  | @ LAL  | $3,200  | 23  | 19.8  | **6.18**  |  
+| 1  |  Dominick BarlowPHI - PF  | @ LAL  | $3,200  | 23  | 19.7  | **6.17**  |  
 | 2  |  Donte DiVincenzoQMIN - PG  | vs OKC  | $3,000  | 21  | 18.3  | **6.11**  |  
-| 3  |  Aday MaraOKC - PF  | @ MIN  | $6,100  | 31  | 35.7  | **5.85**  |  
-| 4  |  LaMelo BallMIN - PG  | vs OKC  | $8,400  | 36  | 48.9  | **5.82**  |  
-| 5  |  Kenrich WilliamsOKC - SF  | @ MIN  | $4,500  | 32  | 25.4  | **5.64**  |  
-| 6  |  Victor WembanyamaSAS - C  | @ NYK  | $12,000  | 37  | 67.1  | **5.59**  |  
-| 7  |  Klay ThompsonMIA - SG  | @ BOS  | $4,400  | 27  | 24.3  | **5.53**  |  
-| 8  |  Nikola JokicDEN - C  | @ GSW  | $10,900  | 35  | 57.3  | **5.26**  |  
-| 9  |  Draymond GreenPGSW - PF  | vs DEN  | $4,500  | 27  | 23.7  | **5.26**  |  
-| 10  |  Stephen CurryQGSW - PG  | vs DEN  | $8,300  | 30  | 43.6  | **5.25**  |  
+| 3  |  Kris DunnDEN - PG  | @ GSW  | $3,500  | 24  | 21.4  | **6.11**  |  
+| 4  |  Aday MaraOKC - PF  | @ MIN  | $6,100  | 31  | 35.7  | **5.85**  |  
+| 5  |  LaMelo BallMIN - PG  | vs OKC  | $8,400  | 36  | 48.9  | **5.82**  |  
+| 6  |  Julian StrawtherDEN - SG  | @ GSW  | $3,800  | 24  | 22.0  | **5.78**  |  
+| 7  |  Kenrich WilliamsOKC - SF  | @ MIN  | $4,500  | 32  | 25.4  | **5.64**  |  
+| 8  |  Victor WembanyamaSAS - C  | @ NYK  | $12,000  | 37  | 67.1  | **5.59**  |  
+| 9  |  Klay ThompsonMIA - SG  | @ BOS  | $4,400  | 27  | 24.3  | **5.53**  |  
+| 10  |  Nikola JokicDEN - C  | @ GSW  | $10,900  | 36  | 59.5  | **5.46**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -107,7 +107,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 12:00 PM ET · 5 games — 116 players projected Afternoon · Today · 2:30 PM ET · 2 games — 52 players projected Night · Today · 8:00 PM ET · 2 games — 46 players projected Early · Sat 12/26 · 1:00 PM ET · 2 games — projections not yet available Main · Sat 12/26 · 6:00 PM ET · 4 games — projections not yet available Night · Sat 12/26 · 8:00 PM ET · 3 games — projections not yet available Today · 12:00 PM ET · SAS@NYK single game — 18 players projected Today · 2:30 PM ET · MIA@BOS single game — 28 players projected Today · 5:00 PM ET · PHI@LAL single game — 24 players projected Today · 8:00 PM ET · OKC@MIN single game — 22 players projected Today · 10:30 PM ET · DEN@GSW single game — 24 players projected Sat 12/26 · 3:30 PM ET · CHA@ATL single game — projections not yet available Sat 12/26 · 5:00 PM ET · IND@UTA single game — projections not yet available Sat 12/26 · 6:00 PM ET · NOP@BKN single game — projections not yet available Sat 12/26 · 7:00 PM ET · TOR@ORL single game — projections not yet available Sat 12/26 · 10:30 PM ET · MEM@LAC single game — projections not yet available
+Slate Main · Today · 12:00 PM ET · 5 games — 115 players projected Afternoon · Today · 2:30 PM ET · 2 games — 52 players projected Night · Today · 8:00 PM ET · 2 games — 45 players projected Early · Sat 12/26 · 1:00 PM ET · 2 games — projections not yet available Main · Sat 12/26 · 6:00 PM ET · 4 games — projections not yet available Night · Sat 12/26 · 8:00 PM ET · 3 games — projections not yet available Today · 12:00 PM ET · SAS@NYK single game — 18 players projected Today · 2:30 PM ET · MIA@BOS single game — 28 players projected Today · 5:00 PM ET · PHI@LAL single game — 24 players projected Today · 8:00 PM ET · OKC@MIN single game — 22 players projected Today · 10:30 PM ET · DEN@GSW single game — 23 players projected Sat 12/26 · 3:30 PM ET · CHA@ATL single game — projections not yet available Sat 12/26 · 5:00 PM ET · IND@UTA single game — projections not yet available Sat 12/26 · 6:00 PM ET · NOP@BKN single game — projections not yet available Sat 12/26 · 7:00 PM ET · TOR@ORL single game — projections not yet available Sat 12/26 · 10:30 PM ET · MEM@LAC single game — projections not yet available
 TeamAll BOS DEN GSW LAL MIA MIN NYK OKC PHI SAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -116,28 +116,28 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MamukelashviliWembanyamaGreenHarperWhiteBallMara
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)LylesJonesWembanyamaHarperLaRaviaMara
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** MIA@BOS, DEN@GSW, PHI@LAL, OKC@MIN, SAS@NYK  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Sandro MamukelashviliLAL · C · PHI@LAL  | $3,500  | 0.8  | 16.9  | **28.3**  |   | +5.7  | +24  | 95  |  
-| 2  |  Victor WembanyamaSAS · C · SAS@NYK  | $12,000  | 34.7  | 67.1  | **87.5**  |   | +6.6  | +15  | 94  |  
-| 3  |  Draymond GreenGSW · PF/C · DEN@GSW  | $4,500  | 6.7  | 23.7  | **37.7**  |   | +8.2  | +11  | 90  |  
-| 4  |  Dylan HarperSAS · PG/SG · SAS@NYK  | $7,100  | 13.7  | 31.8  | **51.7**  |   | +4.5  | +15  | 89  |  
-| 5  |  Jaylen BrownPHI · SG/SF · PHI@LAL  | $6,800  | 11.7  | 35.5  | **50.9**  |   | +5.7  | +12  | 89  |  
-| 6  |  Derrick WhiteBOS · PG · MIA@BOS  | $6,100  | 10.4  | 28.9  | **45.7**  |   | +5.2  | +12  | 88  |  
-| 7  |  Neemias QuetaBOS · C · MIA@BOS  | $5,500  | 8.1  | 26.1  | **41.1**  |   | +4.8  | +11  | 85  |  
-| 8  |  LaMelo BallMIN · PG · OKC@MIN  | $8,400  | 20.1  | 48.9  | **63.6**  |   | +7.4  | +8  | 84  |  
-| 9  |  Aday MaraOKC · PF/C · OKC@MIN  | $6,100  | 17.4  | 35.7  | **54.7**  |   | +14.3  | +6  | 82  |  
-| 10  |  Jake LaRaviaLAL · SF/PF · PHI@LAL  | $4,700  | 5.6  | 20.8  | **34.3**  |   | +3.5  | +11  | 79  |  
-| 11  |  Trey LylesMIN · PF/C · OKC@MIN  | $4,200  | 5.1  | 20.5  | **32.9**  |   | +5.5  | +7  | 79  |  
-| 12  |  Derrick JonesDEN · PF · DEN@GSW  | $4,200  | 2.8  | 18.1  | **29.5**  |   | +2.1  | +13  | 78  |  
-| 13  |  Gui SantosGSW · SF · DEN@GSW  | $4,300  | 3.8  | 20.0  | **31.6**  |   | +3.5  | +9  | 77  |  
-| 14  |  Dominick BarlowPHI · PF/C · PHI@LAL  | $3,200  | 5.6  | 19.8  | **31.6**  |   | +11.1  | +1  | 76  |  
-| 15  |  Collin SextonLAL · PG/SG · PHI@LAL  | $4,000  | 5.0  | 20.5  | **31.8**  |   | +5.8  | +2  | 74  |  
-Show all 89 players
+| 1  |  Trey LylesMIN · PF/C · OKC@MIN  | $4,200  | 5.1  | 20.5  | **36.4**  |   | +8.9  | +24  | 98  |  
+| 2  |  Derrick JonesDEN · PF · DEN@GSW  | $4,200  | 2.3  | 22.2  | **33.6**  |   | +6.1  | +16  | 91  |  
+| 3  |  Victor WembanyamaSAS · C · SAS@NYK  | $12,000  | 34.7  | 67.1  | **87.5**  |   | +5.6  | +14  | 87  |  
+| 4  |  Sandro MamukelashviliLAL · C · PHI@LAL  | $3,500  | 2.8  | 16.9  | **28.3**  |   | +5.7  | +12  | 87  |  
+| 5  |  Dylan HarperSAS · PG/SG · SAS@NYK  | $7,100  | 13.7  | 31.8  | **51.7**  |   | +4.0  | +14  | 84  |  
+| 6  |  Jaylen BrownPHI · SG/SF · PHI@LAL  | $6,800  | 10.2  | 35.5  | **49.9**  |   | +4.3  | +13  | 84  |  
+| 7  |  Jake LaRaviaLAL · SF/PF · PHI@LAL  | $4,700  | 4.3  | 20.8  | **34.3**  |   | +3.3  | +17  | 83  |  
+| 8  |  Marvin BagleyDEN · C · DEN@GSW  | $3,600  | 2.9  | 18.0  | **29.1**  |   | +5.8  | +10  | 83  |  
+| 9  |  Aday MaraOKC · PF/C · OKC@MIN  | $6,100  | 17.4  | 35.7  | **54.7**  |   | +13.9  | +6  | 83  |  
+| 10  |  Derrick WhiteBOS · PG · MIA@BOS  | $6,100  | 10.4  | 28.9  | **45.7**  |   | +4.9  | +12  | 82  |  
+| 11  |  LaMelo BallMIN · PG · OKC@MIN  | $8,400  | 20.1  | 48.9  | **63.6**  |   | +6.9  | +7  | 82  |  
+| 12  |  Neemias QuetaBOS · C · MIA@BOS  | $5,500  | 8.1  | 26.1  | **41.1**  |   | +4.5  | +11  | 80  |  
+| 13  |  Kris DunnDEN · PG · DEN@GSW  | $3,500  | 7.3  | 21.4  | **35.1**  |   | +12.4  | +4  | 80  |  
+| 14  |  Draymond GreenGSW · PF/C · DEN@GSW  | $4,500  | 6.6  | 23.6  | **36.4**  |   | +6.8  | +5  | 78  |  
+| 15  |  Gui SantosGSW · SF · DEN@GSW  | $4,300  | 3.8  | 20.0  | **31.6**  |   | +3.4  | +9  | 75  |  
+Show all 88 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 12:00 PM ET · 5 games slate · 2026-12-25.
 ## **NBA Injury Report**
 Stay on top of who may be out on today's NBA slate, and who could be the next man up to earn extra minutes in a player's absence. For the full list of injured players and their estimated return dates, visit our [NBA injury report](https://www.rotowire.com/basketball/injury-report.php).

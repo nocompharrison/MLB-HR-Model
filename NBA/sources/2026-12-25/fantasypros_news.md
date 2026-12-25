@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-25 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-25 18:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![LeBron James](https://images.fantasypros.com/images/players/nba/2239/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lebron-james.php)
+F - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/lebron-james.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/lebron-james.php)  
+[» More News](https://www.fantasypros.com/nba/news/lebron-james.php)
+[LeBron James (back) back in lineup Friday](https://www.fantasypros.com/nba/news/629103/lebron-james-back-back-lineup-friday.php)  
+
+Fri, Dec 25th 4:40pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+LeBron James (back) is back in the lineup for Friday’s matchup between the Philadelphia 76ers and Los Angeles Lakers according to Keith Pompey. (Source: [Keith Pompey on Twitter ](https://x.com/pompeyonsixers/status/2136575424024998289?Yg=OkXl_wc7OQEqi5qCa5g&s=46))
+**_Fantasy Impact:_** James returns after sitting out Wednesday night’s loss to the Houston Rockets while managing a back injury, boosting a Philadelphia starting five that will look to take advantage of a Lakers lineup missing superstar Luka Doncic (calf).
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Adem Bona](https://images.fantasypros.com/images/players/nba/6203/headshot/100x100.png)](https://www.fantasypros.com/nba/players/adem-bona.php)
+C - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/adem-bona.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/adem-bona.php)  
+[» More News](https://www.fantasypros.com/nba/news/adem-bona.php)
+[Adem Bona (hamstring) available Friday](https://www.fantasypros.com/nba/news/629102/adem-bona-hamstring-available-friday.php)  
+
+Fri, Dec 25th 4:27pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Adem Bona (hamstring) is off of the injury report for Friday’s contest between the Philadelphia 76ers and Los Angeles Lakers according to Adam Aaronson. (Source: [Adam Aaronson on Twitter ](https://x.com/sixersadam/status/2136556577234825303?Dk=tqYx3Enre1SHPZPB81k&s=46))
+**_Fantasy Impact:_** Bona is good to go after passing pregame testing on his hamstring, sliding into the starting center role in place of Joel Embiid against the Lakers for head coach Nick Nurse Friday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Rui Hachimura](https://images.fantasypros.com/images/players/nba/4491/headshot/100x100.png)](https://www.fantasypros.com/nba/players/rui-hachimura.php)
+F - DEN
+[» Rankings](https://www.fantasypros.com/nba/players/rui-hachimura.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/rui-hachimura.php)  
+[» More News](https://www.fantasypros.com/nba/news/rui-hachimura.php)
+[Rui Hachimura (illness) ruled out Friday](https://www.fantasypros.com/nba/news/629100/rui-hachimura-illness-ruled-out-friday.php)  
+
+Fri, Dec 25th 4:07pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Rui Hachimura (illness) has been ruled out for Friday’s matchup between the Denver Nuggets and Golden State Warriors the team announced. (Source: [Denver Nuggets on Twitter ](https://x.com/dnvr_nuggets/status/2136567826592985404?2N=a0JcL87xOnF9-vKC6dg&s=46))
+**_Fantasy Impact:_** Hachimura will not suit up for head coach David Adelman, with Derrick Jones in line for increased minutes against the Warriors Friday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jonathan Kuminga](https://images.fantasypros.com/images/players/nba/5267/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jonathan-kuminga.php)
 F - MIN
 [» Rankings](https://www.fantasypros.com/nba/players/jonathan-kuminga.php)  
@@ -18,20 +60,6 @@ Fri, Dec 25th 2:33pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Jonathan Kuminga (foot) has been ruled out for Friday’s matchup between the Minnesota Timberwolves and Oklahoma City Thunder according to Charlie Walton. (Source: [Charlie Walton on Twitter ](https://x.com/charliewaltonmn/status/2136540783180447906?RO=zBb_fcQs8hQuYRY6kC4&s=46))
 **_Fantasy Impact:_** Kuminga will sit out for the first time this season to manage the foot injury, with Trey Lyles and Jaden McDaniels in line for increased minutes for head coach Chris Finch against the Thunder Friday.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![LeBron James](https://images.fantasypros.com/images/players/nba/2239/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lebron-james.php)
-F - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/lebron-james.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/lebron-james.php)  
-[» More News](https://www.fantasypros.com/nba/news/lebron-james.php)
-[LeBron James (back) probable Friday](https://www.fantasypros.com/nba/news/629082/lebron-james-back-probable-friday.php)  
-
-Fri, Dec 25th 9:59am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-LeBron James (back) is listed probable for Friday’s matchup between the Philadelphia 76ers against the Los Angeles Lakers according to Adam Aaronson. (Source: [Adam Aaronson on Twitter](https://x.com/sixersadam/status/2136265789627859276?I9=I_PmEN8xjPiUeEtPpxM&s=46))
-**_Fantasy Impact:_** James continues to trend in a positive direction after missing Wednesday night’s loss to the Houston Rockets, potentially boosting a Philadelphia starting five for head coach Nick Nurse against the Lakers Friday.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -147,20 +175,6 @@ Spencer Jones has been ruled out for Friday’s game against the Warriors.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Adem Bona](https://images.fantasypros.com/images/players/nba/6203/headshot/100x100.png)](https://www.fantasypros.com/nba/players/adem-bona.php)
-C - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/adem-bona.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/adem-bona.php)  
-[» More News](https://www.fantasypros.com/nba/news/adem-bona.php)
-[Adem Bona (hamstring) listed probable Friday ](https://www.fantasypros.com/nba/news/629058/adem-bona-hamstring-listed-probable-friday.php)  
-
-Fri, Dec 25th 1:38am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Adem Bona is listed as probable for Friday’s game against the Lakers.
-**_Fantasy Impact:_** Bona should continue to start in place of the injured Joel Embiid. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
 [![Luka Doncic](https://images.fantasypros.com/images/players/nba/3469/headshot/100x100.png)](https://www.fantasypros.com/nba/players/luka-doncic.php)
 G - LAL
 [» Rankings](https://www.fantasypros.com/nba/players/luka-doncic.php)  
@@ -270,20 +284,6 @@ Thu, Dec 24th 1:24pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Jaylen Brown filled the stat sheet for the 76ers Wednesday night, dishing out six assists, recording two steals, grabbing five rebounds, blocking one shot, and scoring a team-high 20 points (6-17 FG, 2-6 3PT, 6-8 FT) in a 124-97 loss to the Rockets.
 **_Fantasy Impact:_** Brown continues a solid stretch on the offensive end of the floor since returning from injury, scoring 20 or more points in each of his last two contests. The 30-year-old will look to provide head coach Nick Nurse with another impactful option in the Philadelphia starting five, averaging 20.7 points, 1.2 steals, 3.4 assists, and 5.6 rebounds per game while posting a usage rate of 26.6% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Nikola Jokic](https://images.fantasypros.com/images/players/nba/2918/headshot/100x100.png)](https://www.fantasypros.com/nba/players/nikola-jokic.php)
-C - DEN
-[» Rankings](https://www.fantasypros.com/nba/players/nikola-jokic.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/nikola-jokic.php)  
-[» More News](https://www.fantasypros.com/nba/news/nikola-jokic.php)
-[Nikola Jokic fills stat sheet in Wednesday's win over Lakers](https://www.fantasypros.com/nba/news/628985/nikola-jokic-fills-stat-sheet-wednesdays-win-over-lakers.php)  
-
-Thu, Dec 24th 1:16pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Nikola Jokic filled the stat sheet for the Nuggets Wednesday night, dishing out 10 assists, recording one steal, grabbing six rebounds, blocking one shot, and chipping in 14 points (5-10 FG, 2-4 3PT, 2-2 FT) in a 132-110 win over the Lakers.
-**_Fantasy Impact:_** Jokic continues a productive stretch on both ends of the floor, recording one or more steals, grabbing four or more rebounds, dishing out six or more assists, and scoring 13 or more points in each of his last five games. The center remains an elite multiple-category option while leading the Denver starting five most nights for head coach David Adelman, averaging 23.3 points, 1.5 steals, 8.9 assists, and 10.0 rebounds per game while carrying a usage rate of 26.6% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

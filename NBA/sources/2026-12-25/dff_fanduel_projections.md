@@ -1,13 +1,13 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-25 16:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-25 18:05 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Fri, Dec 25, 2026, 4:00 PM ET
+_Updated At:_ Fri, Dec 25, 2026, 5:25 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
-3 GAME SLATE:
-FRI 5:00PM ET · Late
+2 GAME SLATE:
+FRI 8:00PM ET · After Hours
 [ DraftKings ](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [ FanDuel ](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 Friday, Dec 25
-Late · 3 Game Slate · 5:00PM ET
+After Hours · 2 Game Slate · 8:00PM ET
 [ MONDec 21 ](https://www.dailyfantasyfuel.com/nba/projections/fanduel/2026-12-21/)
 [ TUEDec 22 ](https://www.dailyfantasyfuel.com/nba/projections/fanduel/2026-12-22/)
 [ WEDDec 23 ](https://www.dailyfantasyfuel.com/nba/projections/fanduel/2026-12-23/)
@@ -18,29 +18,29 @@ Late · 3 Game Slate · 5:00PM ET
 |  Projections  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) N. Jokic  C · $11200 FPTS 54.9 VALUE 4.9x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Nikola Jokic   |  $11.2k  | E  | DEN  | GSW  | 10  |  54.9  | 4.90  |   | 43.8  | 47.0  | 51.7  | 234.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Shai Gilgeous-Alexander  PG · $10200 FPTS 48.7 VALUE 4.8x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Shai Gilgeous-Alexander   |  $10.2k  | E  | OKC  | MIN  | 21  |  48.7  | 4.77  |   | 44.9  | 46.7  | 46.7  | 223.5  | 109  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) A. Reaves  PG · $9300 FPTS 45.8 VALUE 4.9x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Austin Reaves   |  $9.3k  | E  | LAL  | PHI  | 16  |  45.8  | 4.92  |   | 41.4  | 40.6  | 38.2  | 220.5  | 109.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) J. Murray  PG · $9500 FPTS 44.9 VALUE 4.7x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Jamal Murray   |  $9.5k  | E  | DEN  | GSW  | 14  |  44.9  | 4.73  |   | 45.8  | 43.5  | 44.2  | 234.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) LaMelo Ball  PG · $9100 FPTS 44.7 VALUE 4.9x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) LaMelo Ball   |  $9.1k  | E  | MIN  | OKC  | 9  |  44.7  | 4.92  |   | 43.9  | 38.5  | 35.5  | 223.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) S. Curry  Q PG · $8100 FPTS 40.5 VALUE 5.0x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Stephen Curry  Q  |  $8.1k  | E  | GSW  | DEN  | 17  |  40.5  | 5.01  |   | 43.4  | 39.5  | 41.2  | 234.5  | 115  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) T. Maxey  PG · $8300 FPTS 37.2 VALUE 4.5x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) Tyrese Maxey   |  $8.3k  | E  | PHI  | LAL  | 28  |  37.2  | 4.48  |   | 33.6  | 36.7  | 38.9  | 220.5  | 111  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) L. James  Q PF · $7700 FPTS 37.2 VALUE 4.8x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) LeBron James  Q  |  $7.7k  | E  | PHI  | LAL  | 23  |  37.2  | 4.83  |   | 34.0  | 37.7  | 37.7  | 220.5  | 111  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Y. Lendeborg  PF/SF · $7200 FPTS 37.2 VALUE 5.2x  | PF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Yaxel Lendeborg   |  $7.2k  | E  | GSW  | DEN  | 21  |  37.2  | 5.16  |   | 30.1  | 34.1  | 35.4  | 234.5  | 115  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) W. Kessler  C · $7900 FPTS 36.9 VALUE 4.7x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Walker Kessler   |  $7.9k  | E  | LAL  | PHI  | 1  |  36.9  | 4.68  |   | 34.3  | 36.0  | 36.9  | 220.5  | 109.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) J. McDaniels  SF · $7400 FPTS 36.1 VALUE 4.9x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Jaden McDaniels   |  $7.4k  | E  | MIN  | OKC  | 17  |  36.1  | 4.87  |   | 34.5  | 32.1  | 35.1  | 223.5  | 114.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) J. Brown  SG · $7100 FPTS 35.0 VALUE 4.9x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) Jaylen Brown   |  $7.1k  | E  | PHI  | LAL  | 16  |  35.0  | 4.93  |   | 26.5  | 32.9  | 35.5  | 220.5  | 111  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Rudy Gobert  C · $6100 FPTS 34.6 VALUE 5.7x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Rudy Gobert   |  $6.1k  | E  | MIN  | OKC  | 15  |  34.6  | 5.68  |   | 35.3  | 34.3  | 29.3  | 223.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu  SG/PG · $6700 FPTS 33.9 VALUE 5.1x  | SG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu   |  $6.7k  | E  | MIN  | OKC  | 18  |  33.9  | 5.06  |   | 30.5  | 27.3  | 31.2  | 223.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) I. Hartenstein  C/PF · $6400 FPTS 32.9 VALUE 5.1x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Isaiah Hartenstein   |  $6.4k  | E  | OKC  | MIN  | 21  |  32.9  | 5.13  |   | 33.1  | 30.5  | 29.7  | 223.5  | 109  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Rudy Gobert  C · $6100 FPTS 32.2 VALUE 5.3x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Rudy Gobert   |  $6.1k  | E  | MIN  | OKC  | 15  |  32.2  | 5.29  |   | 35.3  | 34.3  | 29.3  | 223.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Aday Mara  PF · $6200 FPTS 31.2 VALUE 5.0x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Aday Mara   |  $6.2k  |   | OKC  | MIN  | 9  |  31.2  | 5.03  |   | 37.9  | 38.0  | 29.1  | 223.5  | 109  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) B. Podziemski  PG/PG · $6800 FPTS 30.4 VALUE 4.5x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Brandin Podziemski   |  $6.8k  | E  | GSW  | DEN  | 17  |  30.4  | 4.47  |   | 35.5  | 34.0  | 31.2  | 234.5  | 115  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Q. Grimes  SG/SF · $4900 FPTS 29.6 VALUE 6.0x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Quentin Grimes   |  $4.9k  | E  | LAL  | PHI  | 22  |  29.6  | 6.05  |   | 18.9  | 22.0  | 21.6  | 220.5  | 109.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) VJ Edgecombe  PG · $6600 FPTS 29.1 VALUE 4.4x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) VJ Edgecombe   |  $6.6k  | E  | PHI  | LAL  | 28  |  29.1  | 4.41  |   | 26.2  | 28.9  | 31.3  | 220.5  | 111  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) C. Johnson  SG · $4600 FPTS 24.8 VALUE 5.4x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Cameron Johnson   |  $4.6k  | E  | DEN  | GSW  | 27  |  24.8  | 5.39  |   | 22.0  | 23.2  | 23.0  | 234.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) C. Braun  SG/SF · $5000 FPTS 24.7 VALUE 4.9x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Christian Braun   |  $5.0k  | E  | DEN  | GSW  | 27  |  24.7  | 4.94  |   | 16.5  | 18.6  | 25.6  | 234.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) J. McCain  PG/SF · $5200 FPTS 24.5 VALUE 4.7x  | PG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Jared McCain   |  $5.2k  | E  | OKC  | MIN  | 21  |  24.5  | 4.71  |   | 27.1  | 26.6  | 23.4  | 223.5  | 109  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) D. Green  Q PF · $4000 FPTS 23.0 VALUE 5.8x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Draymond Green  Q  |  $4.0k  | E  | GSW  | DEN  | 21  |  23.0  | 5.75  |   | 20.2  | 18.6  | 20.6  | 234.5  | 115  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) K. Williams  SF/PF · $4300 FPTS 22.6 VALUE 5.3x  | SF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Kenrich Williams   |  $4.3k  | E  | OKC  | MIN  | 10  |  22.6  | 5.25  |   | 21.1  | 19.5  | 18.8  | 223.5  | 109  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Trey Lyles  PF/C · $3900 FPTS 22.5 VALUE 5.8x  | PF/C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Trey Lyles   |  $3.9k  |   | MIN  | OKC  | 2  |  22.5  | 5.78  |   | 18.6  | 19.7  | 16.5  | 223.5  | 114.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) D. Jones  PF/PF · $4200 FPTS 21.8 VALUE 5.2x  | PF/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Derrick Jones   |  $4.2k  | E  | DEN  | GSW  | 25  |  21.8  | 5.20  |   | 22.6  | 25.6  | 22.7  | 234.5  | 119.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) C. Bassey  C · $5900 FPTS 21.0 VALUE 3.6x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Charles Bassey   |  $5.9k  |   | GSW  | DEN  | 9  |  21.0  | 3.57  |   | 26.1  | 24.5  | 22.2  | 234.5  | 115  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Alex Caruso  SF · $4400 FPTS 20.3 VALUE 4.6x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Alex Caruso   |  $4.4k  | E  | OKC  | MIN  | 10  |  20.3  | 4.62  |   | 19.4  | 22.5  | 21.4  | 223.5  | 109  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Gui Santos  SF · $4000 FPTS 20.1 VALUE 5.0x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Gui Santos   |  $4.0k  | E  | GSW  | DEN  | 26  |  20.1  | 5.02  |   | 19.2  | 20.2  | 17.4  | 234.5  | 115  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) J. Strawther  SG · $3800 FPTS 19.0 VALUE 5.0x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Julian Strawther   |  $3.8k  |   | DEN  | GSW  | 27  |  19.0  | 5.01  |   | 16.9  | 18.8  | 17.9  | 234.5  | 119.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Kris Dunn  PG/SG · $4000 FPTS 18.0 VALUE 4.5x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DEN.svg) Kris Dunn   |  $4.0k  |   | DEN  | GSW  | 14  |  18.0  | 4.49  |   | 20.3  | 18.3  | 21.8  | 234.5  | 119.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) B. Williams  PG · $4100 FPTS 17.8 VALUE 4.3x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Brandon Williams   |  $4.1k  |   | GSW  | DEN  | 17  |  17.8  | 4.35  |   | 19.9  | 18.6  | 18.5  | 234.5  | 115  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
 ## Industry Leading NBA DFS Projections 
