@@ -1,11 +1,11 @@
-# CBB sources | Fri 12/25/2026 | updated 2026-12-25 11:17 ET
+# CBB sources | Fri 12/25/2026 | updated 2026-12-25 17:01 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-SHORT   CBB/sources/2026-12-25/torvik_schedule.md            80 words of article text - not published, paywalled or blocked? https://barttorvik.com/schedule.php?date=20261225
-OK      CBB/sources/2026-12-25/covers_predictions.md         15,744 chars                       https://www.covers.com/picks/ncaab
-OK      CBB/sources/2026-12-25/rotowire_news.md              14,385 chars                       https://www.rotowire.com/cbasketball/news.php
-SHORT   CBB/sources/2026-12-25/cbs_injuries.md               20 words of article text - not published, paywalled or blocked?; Jina failed: HTTPError https://www.cbssports.com/college-basketball/injuries/
-OK      CBB/sources/2026-12-25/actionnetwork_picks.md        2,994 chars                        https://www.actionnetwork.com/ncaab/picks
+SHORT   CBB/sources/2026-12-25/torvik_schedule.md            no changes since 2026-12-25 11:17  https://barttorvik.com/schedule.php?date=20261225
+OK      CBB/sources/2026-12-25/covers_predictions.md         no changes since 2026-12-25 11:17  https://www.covers.com/picks/ncaab
+OK      CBB/sources/2026-12-25/rotowire_news.md              no changes since 2026-12-25 11:17  https://www.rotowire.com/cbasketball/news.php
+SHORT   CBB/sources/2026-12-25/cbs_injuries.md               UPDATED (changed since 2026-12-25 11:17) 20 words of article text - not published, paywalled or blocked?; Jina failed: HTTPError https://www.cbssports.com/college-basketball/injuries/
+OK      CBB/sources/2026-12-25/actionnetwork_picks.md        UPDATED (changed since 2026-12-25 11:17) 3,036 chars https://www.actionnetwork.com/ncaab/picks
 FAILED  CBB/sources/2026-12-25/actionnetwork_articles.md     no article dated today yet (browser saw 231 links, Jina 0) https://www.actionnetwork.com/ncaab
 FAILED  CBB/sources/2026-12-25/fanduel_research.md           no article dated today yet (browser saw 188 links, Jina 452) https://fanduel.com/research/ncaab
 FAILED  CBB/sources/2026-12-25/rotoballer_betting.md         no article dated today yet (browser saw 1102 links, Jina 1581) https://www.rotoballer.com/tag/cbb-betting-picks-ncaa-college-basketball
