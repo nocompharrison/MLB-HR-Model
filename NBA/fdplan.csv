@@ -1,2 +1,170 @@
-TITLE	FanDuel NBA lineup plan - 12/23/2026  (built 7:00 PM)			
-READY	0 entries ready. No reserved NBA entries to fill - reserve your entries on FanDuel, then press Rebuild plan.			
+TITLE	FanDuel lineup plan - 12/25/2026  (built 11:26 AM)			
+READY	12 of 12 entries ready.   |   PLAYING My Projection: 5 games (4-6) -> base rule My Projection; MY PROJECTION TWO-STAR RULE FIRED: 5 games, My Projection has Jayson Tatum $10500 + Jamal Murray $9500 -> play My Projection (checked ahead of every other rule); star rule: Sims p80 adds Karl-Anthony Towns $9800 ($9000+ and not in Sims Optimal) -> play Sims p80; sim file used: modified 12/25 11:22			
+ENTRY	26-27🏀 Spicy🌶️Friday (NBA Contest 10) ($25, 9/20 entered, LEAGUE)			entry 3791970069
+HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
+WHY	Bro Code -> My Projection (slate rule) | PLAYING My Projection: 5 games (4-6) -> base rule My Projection; MY PROJECTION TWO-STAR RULE FIRED: 5 games, My Projection has Jayson Tatum $10500 + Jamal Murray $9500 -> play My Projection (checked ahead of every other rule); star rule: Sims p80 adds Karl-Anthony Towns $9800 ($9000+ and not in Sims Optimal) -> play Sims p80; sim file used: modified 12/25 11:22			
+ROW	Jamal Murray	PG	9500	
+ROW	Ayo Dosunmu	SG	6700	33.13
+ROW	Jayson Tatum	SF	10500	47.91
+ROW	Yaxel Lendeborg	PF	7200	
+ROW	Rudy Gobert	C	6100	33.55
+ROW	Christian Braun	G/F	5000	
+ROW	Jonathan Kuminga	F/C	5500	29.10
+ROW	Cameron Johnson	UTIL	4600	
+ROW	Quentin Grimes	UTIL	4900	
+TOTAL	Total		60000	143.69
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 99/100 entered, LEAGUE)			entry 3791970220
+HEAD	Optimal Lineup - Weighted	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted (support 46%)			
+ROW	Stephen Curry	PG	8100	
+ROW	Quentin Grimes	SG	4900	
+ROW	Cameron Johnson	SF	4600	
+ROW	Jonathan Kuminga	PF	5500	29.10
+ROW	Nikola Jokic	C	11200	
+ROW	Jalen Brunson	G/F	7800	41.52
+ROW	Walker Kessler	F/C	7900	
+ROW	Rudy Gobert	UTIL	6100	33.55
+ROW	Collin Sexton	UTIL	3900	
+TOTAL	Total		60000	104.17
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 99/100 entered, LEAGUE)			entry 3791970222
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Leagues pool #2: Best 4 Avg (support 45%)			
+ROW	Stephen Curry	PG	8100	
+ROW	Quentin Grimes	SG	4900	
+ROW	Jonathan Kuminga	SF	5500	29.10
+ROW	Kenrich Williams	PF	4300	25.60
+ROW	Nikola Jokic	C	11200	
+ROW	Jalen Brunson	G/F	7800	41.52
+ROW	Walker Kessler	F/C	7900	
+ROW	Rudy Gobert	UTIL	6100	33.55
+ROW	Jake LaRavia	UTIL	4200	
+TOTAL	Total		60000	129.77
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 99/100 entered, LEAGUE)			entry 3791970223
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #3: SportsLine (support 37%)			
+ROW	Shai Gilgeous-Alexander	PG	10200	52.30
+ROW	Quentin Grimes	SG	4900	
+ROW	Yaxel Lendeborg	SF	7200	
+ROW	LeBron James	PF	7700	
+ROW	Rudy Gobert	C	6100	33.55
+ROW	Tyrese Maxey	G/F	8300	42.86
+ROW	Jaylen Brown	F/C	7100	39.28
+ROW	Collin Sexton	UTIL	3900	
+ROW	Cameron Johnson	UTIL	4600	
+TOTAL	Total		60000	167.98
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 99/100 entered, LEAGUE)			entry 3791970291
+HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
+WHY	Leagues pool #4: AVG (support 42%)			
+ROW	Jalen Brunson	PG	7800	41.52
+ROW	Ayo Dosunmu	SG	6700	33.13
+ROW	Yaxel Lendeborg	SF	7200	
+ROW	LeBron James	PF	7700	
+ROW	Walker Kessler	C	7900	
+ROW	Jonathan Kuminga	G/F	5500	29.10
+ROW	Aday Mara	F/C	6200	33.54
+ROW	Rudy Gobert	UTIL	6100	33.55
+ROW	Quentin Grimes	UTIL	4900	
+TOTAL	Total		60000	170.84
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 99/100 entered, LEAGUE)			entry 3791970295
+HEAD	Optimal Lineup - Market	Pos	Salary	Projection
+WHY	Leagues pool #5: Market (support 41%)			
+ROW	Jalen Brunson	PG	7800	41.52
+ROW	Quentin Grimes	SG	4900	
+ROW	Jaylen Brown	SF	7100	39.28
+ROW	LeBron James	PF	7700	
+ROW	Nikola Jokic	C	11200	
+ROW	Josh Hart	G/F	5800	30.13
+ROW	Rudy Gobert	F/C	6100	33.55
+ROW	Collin Sexton	UTIL	3900	
+ROW	Jonathan Kuminga	UTIL	5500	29.10
+TOTAL	Total		60000	173.57
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 99/100 entered, LEAGUE)			entry 3791970299
+HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
+WHY	Leagues pool #6: DailyFantasyFuel (support 40%)			
+ROW	Stephen Curry	PG	8100	
+ROW	Austin Reaves	SG	9300	
+ROW	Yaxel Lendeborg	SF	7200	
+ROW	Jonathan Kuminga	PF	5500	29.10
+ROW	Walker Kessler	C	7900	
+ROW	Ayo Dosunmu	G/F	6700	33.13
+ROW	Rudy Gobert	F/C	6100	33.55
+ROW	Quentin Grimes	UTIL	4900	
+ROW	Jake LaRavia	UTIL	4200	
+TOTAL	Total		59900	95.78
+END				
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 39/100 entered, LEAGUE)			entry 3791970167
+HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
+WHY	Leagues pool #7: Sims Optimal (support 40%)			
+ROW	Stephen Curry	PG	8100	
+ROW	Stephon Castle	SG	7600	37.50
+ROW	Yaxel Lendeborg	SF	7200	
+ROW	Giannis Antetokounmpo	PF	12000	56.51
+ROW	Aday Mara	C	6200	33.54
+ROW	Cameron Johnson	G/F	4600	
+ROW	Rudy Gobert	F/C	6100	33.55
+ROW	Collin Sexton	UTIL	3900	
+ROW	Kenrich Williams	UTIL	4300	25.60
+TOTAL	Total		60000	186.70
+END				
+ENTRY	$175K Fri NBA Santa Slam ($50K to 1st) ($5.25, 33891/39682 entered, guaranteed, $175,000 prizes, TOURNAMENT)			entry 3791970755
+HEAD	Optimal Lineup - Max	Pos	Salary	Projection
+WHY	Tournaments pool #1: Max (support 38%)			
+ROW	LaMelo Ball	PG	9100	44.20
+ROW	Mikal Bridges	SG	5300	28.04
+ROW	Jaylen Brown	SF	7100	39.28
+ROW	Kenrich Williams	PF	4300	25.60
+ROW	Nikola Jokic	C	11200	
+ROW	Jalen Brunson	G/F	7800	41.52
+ROW	Rudy Gobert	F/C	6100	33.55
+ROW	Quentin Grimes	UTIL	4900	
+ROW	Jake LaRavia	UTIL	4200	
+TOTAL	Total		60000	212.18
+END				
+ENTRY	$1.2K Fri NBA Silver Bells Swat (3 Entries Max) ($1, 1263/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3791970917
+HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
+WHY	Tournaments pool #2: AI: Tournament (support 40%)			
+ROW	Payton Pritchard	PG	4900	26.22
+ROW	Quentin Grimes	SG	4900	
+ROW	Kenrich Williams	SF	4300	25.60
+ROW	LeBron James	PF	7700	
+ROW	Rudy Gobert	C	6100	33.55
+ROW	Jonathan Kuminga	G/F	5500	29.10
+ROW	Yaxel Lendeborg	F/C	7200	
+ROW	Stephen Curry	UTIL	8100	
+ROW	Nikola Jokic	UTIL	11200	
+TOTAL	Total		59900	114.47
+END				
+ENTRY	$1.2K Fri NBA Silver Bells Swat (3 Entries Max) ($1, 1263/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3791970918
+HEAD	Optimal Lineup - Sims	Pos	Salary	Projection
+WHY	Tournaments pool #3: Sims (support 40%)			
+ROW	Stephen Curry	PG	8100	
+ROW	Jared McCain	SG	5200	27.54
+ROW	Yaxel Lendeborg	SF	7200	
+ROW	Jonathan Kuminga	PF	5500	29.10
+ROW	Victor Wembanyama	C	13500	59.11
+ROW	Kenrich Williams	G/F	4300	25.60
+ROW	Aday Mara	F/C	6200	33.54
+ROW	Rudy Gobert	UTIL	6100	33.55
+ROW	Collin Sexton	UTIL	3900	
+TOTAL	Total		60000	208.43
+END				
+ENTRY	$1.2K Fri NBA Silver Bells Swat (3 Entries Max) ($1, 1263/1428 entered, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3791970919
+HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
+WHY	Tournaments pool #4: My Projection (support 33%)			
+ROW	Jamal Murray	PG	9500	
+ROW	Ayo Dosunmu	SG	6700	33.13
+ROW	Jayson Tatum	SF	10500	47.91
+ROW	Yaxel Lendeborg	PF	7200	
+ROW	Rudy Gobert	C	6100	33.55
+ROW	Christian Braun	G/F	5000	
+ROW	Jonathan Kuminga	F/C	5500	29.10
+ROW	Cameron Johnson	UTIL	4600	
+ROW	Quentin Grimes	UTIL	4900	
+TOTAL	Total		60000	143.69
+END				
