@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-26 11:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-26 16:05 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,181 +12,184 @@ Positions
 News Display Mode
 Compact 
 Expanded 
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Jordan Clarkson](https://www.rotowire.com/basketball/player/jordan-clarkson-3614)[Scores four points in return](https://www.rotowire.com/basketball/headlines/jordan-clarkson-news-scores-four-points-in-return-545560)
-**G** New York Knicks
+![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
+[Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)[Drops 35 points in return](https://www.rotowire.com/basketball/headlines/ja-morant-news-drops-35-points-in-return-545604)
+**G** Portland Trail Blazers
 December 26, 2026
-Clarkson (foot) ended Friday's 93-91 loss to the Spurs with four points (2-4 FG) and two rebounds over 15 minutes.
+Morant tallied 35 points (12-26 FG, 3-8 3Pt, 8-9 FT), eight rebounds and nine assists over 36 minutes in Saturday's 123-113 loss to the Wizards.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)[Chips in 13 points in season debut](https://www.rotowire.com/basketball/headlines/donte-divincenzo-news-chips-in-13-points-in-season-debut-545558)
-**G** Minnesota Timberwolves
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Alex Sarr](https://www.rotowire.com/basketball/player/alex-sarr-6240)[Stuffs stat sheet in victory](https://www.rotowire.com/basketball/headlines/alex-sarr-news-stuffs-stat-sheet-in-victory-545603)
+**C** Washington Wizards
 December 26, 2026
-DiVincenzo (Achilles) closed with 13 points (4-10 FG, 4-9 3Pt, 1-2 FT), three assists, one block and one steal in 24 minutes during Friday's 114-107 loss to Oklahoma City.
+Sarr supplied 24 points (10-18 FG, 4-7 3Pt, 0-3 FT), 10 rebounds, four blocks and four steals across 32 minutes in Saturday's 123-113 win over Portland.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
-[Quentin Grimes](https://www.rotowire.com/basketball/player/quentin-grimes-5391)[Goes for 18 points in loss](https://www.rotowire.com/basketball/headlines/quentin-grimes-news-goes-for-18-points-in-loss-545556)
-**G** Los Angeles Lakers
-December 25, 2026
-Grimes had 18 points (6-13 FG, 3-8 3Pt, 3-6 FT), two rebounds and five assists over 32 minutes during Friday's 126-104 loss to the 76ers.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Dennis Schroder](https://www.rotowire.com/basketball/player/dennis-schroder-3444)[Starting against Hawks](https://www.rotowire.com/basketball/headlines/dennis-schroder-news-starting-against-hawks-545602)
+**G** Charlotte Hornets
+December 26, 2026
+Schroder is in the starting [lineup ](https://x.com/hornets/status/2136916081751056490?I9=2gamGXgtYt3hE48R0g8&s=20)for Saturday's game against Atlanta.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
-[Jarred Vanderbilt](https://www.rotowire.com/basketball/player/jarred-vanderbilt-4458)[Muted production in loss](https://www.rotowire.com/basketball/headlines/jarred-vanderbilt-news-muted-production-in-loss-545555)
-**F** Los Angeles Lakers
-December 25, 2026
-Vanderbilt had two points (1-3 FG), six rebounds and one steal across 14 minutes during Friday's 126-104 loss to the 76ers.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Christian Anderson](https://www.rotowire.com/basketball/player/christian-anderson-6978)[Drawing first career start](https://www.rotowire.com/basketball/headlines/christian-anderson-news-drawing-first-career-start-545601)
+**G** Charlotte Hornets
+December 26, 2026
+Anderson [will start](https://x.com/hornets/status/2136916081751056490?M5=SDpuCS7yzvo5y95NIzQ&s=20) Saturday's game against the Hawks.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
-[Sandro Mamukelashvili](https://www.rotowire.com/basketball/player/sandro-mamukelashvili-5341)[Disappointing season continues](https://www.rotowire.com/basketball/headlines/sandro-mamukelashvili-news-disappointing-season-continues-545554)
-**C** Los Angeles Lakers
-December 25, 2026
-Mamukelashvili had seven points (3-4 FG, 1-1 3Pt) and one rebound in 13 minutes during Friday's 126-104 loss to the 76ers.
+![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
+[Josh Green](https://www.rotowire.com/basketball/player/josh-green-5192)[Back in practice](https://www.rotowire.com/basketball/headlines/josh-green-injury-back-in-practice-545600)
+**F** Utah Jazz
+Ankle
+December 26, 2026
+Green (ankle) was [cleared ](https://x.com/utahjazz/status/2136915007967555876?AN=Q1KSBGX8kL4WnAfv20c&s=20)to return to practice Saturday.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)[Season-high three steals](https://www.rotowire.com/basketball/headlines/adem-bona-news-season-high-three-steals-545553)
-**C** Philadelphia 76ers
-December 25, 2026
-Bona posted four points (2-4 FG, 0-1 FT), two rebounds, one assist and three steals across 17 minutes during Friday's 126-104 win over the Lakers.
+![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
+[Darryn Peterson](https://www.rotowire.com/basketball/player/darryn-peterson-6924)[Will be re-evaluated in one week](https://www.rotowire.com/basketball/headlines/darryn-peterson-injury-will-be-re-evaluated-in-one-week-545599)
+**G** Utah Jazz
+Groin
+December 26, 2026
+Peterson (adductor) will be [re-evaluated](https://x.com/utahjazz/status/2136915007967555876?AN=Q1KSBGX8kL4WnAfv20c&s=20) in one week.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)[Limited production again in win](https://www.rotowire.com/basketball/headlines/kentavious-caldwell-pope-news-limited-production-again-in-win-545552)
-**G** Philadelphia 76ers
-December 25, 2026
-Caldwell-Pope closed with six points (2-6 FG, 2-6 3Pt), three rebounds and one steal across 17 minutes during Friday's 126-104 victory over the Lakers.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Coby White](https://www.rotowire.com/basketball/player/coby-white-4801)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/coby-white-injury-wont-play-sunday-545598)
+**G** Charlotte Hornets
+Groin
+December 26, 2026
+White (groin) will be re-evaluated after Sunday's game at Miami, [Owen Watterson of Buzz City Breakdown](https://x.com/0wenwatterson/status/2136901988461822011?I9=aGcm-5pJIStlJlurHyo&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[VJ Edgecombe](https://www.rotowire.com/basketball/player/vj-edgecombe-6550)[Strong two-way effort](https://www.rotowire.com/basketball/headlines/vj-edgecombe-news-strong-two-way-effort-545551)
-**G** Philadelphia 76ers
-December 25, 2026
-Edgecombe recorded 21 points (8-12 FG, 1-3 3Pt, 4-5 FT), six rebounds, four assists, one block and two steals over 31 minutes during Friday's 126-104 win over the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Luka Garza](https://www.rotowire.com/basketball/player/luka-garza-5423)[Drops 10 points in seven minutes](https://www.rotowire.com/basketball/headlines/luka-garza-news-drops-10-points-in-seven-minutes-545550)
-**C** Boston Celtics
-December 25, 2026
-Garza logged 10 points (4-5 FG, 1-1 3Pt, 1-2 FT), five rebounds and one assist in seven minutes during Friday's 131-85 win over the Heat.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Sam Hauser](https://www.rotowire.com/basketball/player/sam-hauser-5338)[Barely visible again Friday](https://www.rotowire.com/basketball/headlines/sam-hauser-news-barely-visible-again-friday-545549)
-**F** Boston Celtics
-December 25, 2026
-Hauser recorded three points (1-2 FG, 1-2 3Pt) and one rebound in 15 minutes during Friday's 131-85 victory over the Heat.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BOS](https://assets.rotowire.com/images/teamlogo/basketball/100BOS.png?v=10)
-[Jayson Tatum](https://www.rotowire.com/basketball/player/jayson-tatum-4108)[Dominates in crushing win](https://www.rotowire.com/basketball/headlines/jayson-tatum-news-dominates-in-crushing-win-545548)
-**F** Boston Celtics
-December 25, 2026
-Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Jaden McDaniels](https://www.rotowire.com/basketball/player/jaden-mcdaniels-5221)[Leads Minnesota in scoring Friday](https://www.rotowire.com/basketball/headlines/jaden-mcdaniels-news-leads-minnesota-in-scoring-friday-545547)
-**F** Minnesota Timberwolves
-December 25, 2026
-McDaniels finished with 22 points (10-19 FG, 2-3 3Pt), five rebounds, three assists and one steal over 36 minutes in Friday's 114-107 loss to Oklahoma City.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Klay Thompson](https://www.rotowire.com/basketball/player/klay-thompson-3197)[Season-low two points](https://www.rotowire.com/basketball/headlines/klay-thompson-news-season-low-two-points-545546)
-**F** Miami Heat
-December 25, 2026
-Thompson registered two points (1-7 FG, 0-4 3Pt), two rebounds, two assists and one steal over 19 minutes during Friday's 131-85 loss to the Celtics.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Simone Fontecchio](https://www.rotowire.com/basketball/player/simone-fontecchio-5797)[Scoreless again in loss](https://www.rotowire.com/basketball/headlines/simone-fontecchio-news-scoreless-again-in-loss-545545)
-**F** Miami Heat
-December 25, 2026
-Fontecchio accumulated zero points (0-1 FG, 0-1 3Pt) and one rebound in four minutes during Friday's 131-85 loss to the Celtics.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Shai Gilgeous-Alexander](https://www.rotowire.com/basketball/player/shai-gilgeous-alexander-4387)[Leads Thunder to Christmas win](https://www.rotowire.com/basketball/headlines/shai-gilgeous-alexander-news-leads-thunder-to-christmas-win-545544)
-**G** Oklahoma City Thunder
-December 25, 2026
-Gilgeous-Alexander ended with 38 points (15-23 FG, 2-5 3Pt, 6-6 FT), four rebounds, seven assists, three steals and three blocks across 38 minutes in Friday's 114-107 victory over Minnesota.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Nick Richards](https://www.rotowire.com/basketball/player/nick-richards-5212)[Rare appearance in blowout loss](https://www.rotowire.com/basketball/headlines/nick-richards-news-rare-appearance-in-blowout-loss-545543)
-**C** Miami Heat
-December 25, 2026
-Richards chipped in one rebound over four minutes during Friday's 131-85 loss to Boston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[OG Anunoby](https://www.rotowire.com/basketball/player/og-anunoby-4121)[Another poor performance Friday](https://www.rotowire.com/basketball/headlines/og-anunoby-news-another-poor-performance-friday-545542)
-**F** New York Knicks
-December 25, 2026
-Anunoby amassed eight points (4-12 FG, 0-5 3Pt), six rebounds, three assists, one block and one steal in 36 minutes during Friday's 93-91 loss to the Spurs.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Mikal Bridges](https://www.rotowire.com/basketball/player/mikal-bridges-4386)[Goes scoreless in narrow loss](https://www.rotowire.com/basketball/headlines/mikal-bridges-news-goes-scoreless-in-narrow-loss-545541)
-**F** New York Knicks
-December 25, 2026
-Bridges logged zero points (0-9 FG, 0-5 3Pt), six rebounds, five assists, two blocks and one steal in 38 minutes during Friday's 93-91 loss to San Antonio.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Jose Alvarado](https://www.rotowire.com/basketball/player/jose-alvarado-5424)[Season-high three steals](https://www.rotowire.com/basketball/headlines/jose-alvarado-news-season-high-three-steals-545540)
-**G** New York Knicks
-December 25, 2026
-Alvarado produced nine points (4-9 FG, 1-5 3Pt), three rebounds, one assist and three steals over 24 minutes during Friday's 93-91 loss to San Antonio.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Modest role continues](https://www.rotowire.com/basketball/headlines/luke-kornet-news-modest-role-continues-545539)
-**C** San Antonio Spurs
-December 25, 2026
-Kornet closed Friday's 93-91 win over the Knicks with four points (2-2 FG), three rebounds and one steal over 13 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
-[Devin Vassell](https://www.rotowire.com/basketball/player/devin-vassell-5113)[Drops 15 points in victory](https://www.rotowire.com/basketball/headlines/devin-vassell-news-drops-15-points-in-victory-545538)
-**F** San Antonio Spurs
-December 25, 2026
-Vassell contributed 15 points (5-16 FG, 3-8 3Pt, 2-2 FT), seven rebounds, one assist and one steal in 37 minutes during Friday's 93-91 victory over the Knicks.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Grayson Allen](https://www.rotowire.com/basketball/player/grayson-allen-4454)[Won't play Saturday](https://www.rotowire.com/basketball/headlines/grayson-allen-injury-wont-play-saturday-545597)
+**G** Charlotte Hornets
+Knee
+December 26, 2026
+Allen (knee) has been [ruled out](https://x.com/HornetsPR/status/2136899215036961035?5F=ZjeWLMRTrEjs2BTZhso&s=20) for Saturday's game at Atlanta.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Returns to Friday's contest](https://www.rotowire.com/basketball/headlines/draymond-green-news-returns-to-fridays-contest-545537)
+[Al Horford](https://www.rotowire.com/basketball/player/al-horford-2816)[Provides spark off bench](https://www.rotowire.com/basketball/headlines/al-horford-news-provides-spark-off-bench-545596)
 **C** Golden State Warriors
-December 25, 2026
-Green (undisclosed) returned to Friday's game against Denver, [Kenzo Fukuda of ClutchPoints.com](https://x.com/kenzofuku/status/2136677306332742134?P7=pt-UmfEBMZwZdMiJaJo&s=20) reports.
+December 26, 2026
+Horford finished Friday's 116-108 loss to the Nuggets with 12 points (5-9 FG, 2-6 3Pt), seven rebounds, two assists and one steal across 24 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Heads to locker room Friday](https://www.rotowire.com/basketball/headlines/draymond-green-injury-heads-to-locker-room-friday-545536)
-**C** Golden State Warriors
-Undisclosed
-December 25, 2026
-Green (undisclosed) exited Friday's game against Denver, [Kenzo Fukuda of ClutchPoints.com](https://x.com/kenzofuku/status/2136670659074052390?2N=R_xptQ2Jn75e5x1A5h8&s=20) reports.
+[Yaxel Lendeborg](https://www.rotowire.com/basketball/player/yaxel-lendeborg-6562)[Flashes triple-double potential](https://www.rotowire.com/basketball/headlines/yaxel-lendeborg-news-flashes-triple-double-potential-545595)
+**F** Golden State Warriors
+December 26, 2026
+Lendeborg notched 15 points (6-11 FG, 1-4 3Pt, 2-4 FT), seven rebounds, eight assists and one steal across 36 minutes during Friday's 116-108 loss to the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Gui Santos](https://www.rotowire.com/basketball/player/gui-santos-5738)[Taking advantage of increased minutes](https://www.rotowire.com/basketball/headlines/gui-santos-news-taking-advantage-of-increased-minutes-545594)
+**F** Golden State Warriors
+December 26, 2026
+Santos contributed 17 points (7-12 FG, 1-3 3Pt, 2-4 FT), six rebounds and three assists over 30 minutes during Friday's 116-108 loss to the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Brandin Podziemski](https://www.rotowire.com/basketball/player/brandin-podziemski-5889)[Continues productive scoring stretch](https://www.rotowire.com/basketball/headlines/brandin-podziemski-news-continues-productive-scoring-stretch-545593)
+**G** Golden State Warriors
+December 26, 2026
+Podziemski logged 16 points (5-11 FG, 3-7 3Pt, 3-4 FT), five rebounds, three assists and two steals over 34 minutes during Friday's 116-108 loss to the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Stephen Curry](https://www.rotowire.com/basketball/player/stephen-curry-3014)[Scores 23 despite six turnovers](https://www.rotowire.com/basketball/headlines/stephen-curry-news-scores-23-despite-six-turnovers-545592)
+**G** Golden State Warriors
+December 26, 2026
+Curry ended Friday's 116-108 loss to the Nuggets with 23 points (6-13 FG, 4-10 3Pt, 7-7 FT), three rebounds, two assists and one block in 30 minutes.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Derrick Jones](https://www.rotowire.com/basketball/player/derrick-jones-4083)[Starting versus Golden State](https://www.rotowire.com/basketball/headlines/derrick-jones-news-starting-versus-golden-state-545534)
+[Julian Strawther](https://www.rotowire.com/basketball/player/julian-strawther-5915)[Provides scoring spark off bench](https://www.rotowire.com/basketball/headlines/julian-strawther-news-provides-scoring-spark-off-bench-545591)
 **F** Denver Nuggets
-December 25, 2026
-Jones will [start](https://x.com/nuggets/status/2136658839881777190?Ki=Sf1RaiF_0RTHqVsK9Ao&s=20) Friday's game against the Warriors.
+December 26, 2026
+Strawther amassed 19 points (7-13 FG, 2-6 3Pt, 3-3 FT), three rebounds, two assists and one steal in 24 minutes during Friday's 116-108 victory over Golden State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Nikola Jokic](https://www.rotowire.com/basketball/player/nikola-jokic-3612)[Posts Christmas Day triple-double](https://www.rotowire.com/basketball/headlines/nikola-jokic-news-posts-christmas-day-triple-double-545590)
+**C** Denver Nuggets
+December 26, 2026
+Jokic provided 22 points (8-13 FG, 0-3 3Pt, 6-9 FT), 14 rebounds, 14 assists, one block and three steals across 36 minutes during Friday's 116-108 win over the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Derrick Jones](https://www.rotowire.com/basketball/player/derrick-jones-4083)[Racks up five defensive stats](https://www.rotowire.com/basketball/headlines/derrick-jones-news-racks-up-five-defensive-stats-545589)
+**F** Denver Nuggets
+December 26, 2026
+Jones ended Friday's 116-108 win over the Warriors with 10 points (3-11 FG, 1-3 3Pt, 3-5 FT), eight rebounds, two blocks and three steals in 33 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Cameron Johnson](https://www.rotowire.com/basketball/player/cameron-johnson-4916)[Efficient outing in road win](https://www.rotowire.com/basketball/headlines/cameron-johnson-news-efficient-outing-in-road-win-545588)
+**F** Denver Nuggets
+December 26, 2026
+Johnson contributed 15 points (6-11 FG, 1-5 3Pt, 2-2 FT), five rebounds, two assists, one block and two steals across 32 minutes during Friday's 116-108 victory over the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Christian Braun](https://www.rotowire.com/basketball/player/christian-braun-5710)[Snaps single-digit scoring skid](https://www.rotowire.com/basketball/headlines/christian-braun-news-snaps-single-digit-scoring-skid-545587)
+**G** Denver Nuggets
+December 26, 2026
+Braun accumulated 13 points (6-10 FG, 1-2 3Pt), three rebounds and one steal over 30 minutes during Friday's 116-108 win over the Warriors.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Jabari Smith](https://www.rotowire.com/basketball/player/jabari-smith-5643)[Trending toward playing Sunday](https://www.rotowire.com/basketball/headlines/jabari-smith-injury-trending-toward-playing-sunday-545586)
+**F** Houston Rockets
+Ankle
+December 26, 2026
+Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, [Ben DuBose of USA Today](https://x.com/BenDuBose/status/2136889605819449814?Dk=Hl5aGrfn1BAHNmeJ6As&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Jamal Murray](https://www.rotowire.com/basketball/player/jamal-murray-3882)[Drains five triples in victory](https://www.rotowire.com/basketball/headlines/jamal-murray-news-drains-five-triples-in-victory-545585)
+**G** Denver Nuggets
+December 26, 2026
+Murray contributed 27 points (9-24 FG, 5-14 3Pt, 4-5 FT), three rebounds, seven assists, one block and two steals across 37 minutes during Friday's 116-108 win over the Warriors.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Jaylen Clark](https://www.rotowire.com/basketball/player/jaylen-clark-5972)[Won't return Friday](https://www.rotowire.com/basketball/headlines/jaylen-clark-injury-wont-return-friday-545533)
-**F** Minnesota Timberwolves
-Hamstring
-December 25, 2026
-Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.
+[Rudy Gobert](https://www.rotowire.com/basketball/player/rudy-gobert-3440)[Extends double-double streak to four](https://www.rotowire.com/basketball/headlines/rudy-gobert-news-extends-double-double-streak-to-four-545584)
+**C** Minnesota Timberwolves
+December 26, 2026
+Gobert registered 10 points (3-7 FG, 4-6 FT), 13 rebounds and five assists across 33 minutes during Friday's 114-107 loss to Oklahoma City.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Ayo Dosunmu](https://www.rotowire.com/basketball/player/ayo-dosunmu-5337)[Delivers strong all-around effort](https://www.rotowire.com/basketball/headlines/ayo-dosunmu-news-delivers-strong-all-around-effort-545583)
+**G** Minnesota Timberwolves
+December 26, 2026
+Dosunmu ended Friday's 114-107 loss to the Thunder with 18 points (7-13 FG, 3-4 3Pt, 1-2 FT), seven rebounds, four assists and two blocks across 35 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[LaMelo Ball](https://www.rotowire.com/basketball/player/lamelo-ball-5151)[Scores 21 in Christmas Day loss](https://www.rotowire.com/basketball/headlines/lamelo-ball-news-scores-21-in-christmas-day-loss-545582)
+**G** Minnesota Timberwolves
+December 26, 2026
+Ball chipped in 21 points (7-19 FG, 3-8 3Pt, 4-4 FT), six rebounds, four assists and two steals in 35 minutes during Friday's 114-107 loss to the Thunder.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Aday Mara](https://www.rotowire.com/basketball/player/aday-mara-6932)[Delivers double-double off bench](https://www.rotowire.com/basketball/headlines/aday-mara-news-delivers-double-double-off-bench-545581)
+**C** Oklahoma City Thunder
+December 26, 2026
+Mara finished with 13 points (5-8 FG, 3-4 FT), 10 rebounds, one block and one steal in 25 minutes during Friday's 114-107 win over the Timberwolves.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Isaiah Hartenstein](https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147)[Records four defensive stocks](https://www.rotowire.com/basketball/headlines/isaiah-hartenstein-news-records-four-defensive-stocks-545580)
+**C** Oklahoma City Thunder
+December 26, 2026
+Hartenstein recorded eight points (3-8 FG, 2-4 3Pt), nine rebounds, two assists, one block and three steals in 32 minutes during Friday's 114-107 victory over Minnesota.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
@@ -195,5 +198,5 @@ Clark (hamstring) won't return to Friday's game versus the Thunder. He finished 
 Fantasy Tools
 Don’t miss a beat. Check out our 2026 MLB Fantasy Baseball rankings.
 ![RotoWire Logo](https://assets.rotowire.com/images/assets/logo_title_black.svg)
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26auid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001792524870-TDHUFLEM-FU3N&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MjUyNDg3MC1UREhVRkxFTS1GVTNO&id=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)
+![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)
 
