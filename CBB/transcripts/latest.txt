@@ -1,14 +1,15 @@
-# CBB transcripts | 2026-12-26 | updated 2026-12-26 11:18 ET
+# CBB transcripts | 2026-12-26 | updated 2026-12-26 17:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 1 files in CBB/transcripts/2026-12-26:
+# 3 files in CBB/transcripts/2026-12-26:
+CBB/transcripts/2026-12-26/2g7RdPAft-w_FieldOf68_What_Memphis_and_Penny_Hardaway_NEED_this_holiday_season_FIELD_OF_68.txt
 CBB/transcripts/2026-12-26/6YP4YzfTAzM_FieldOf68_Duke_needs_ONE_thing_for_Christmas_this_season_FIELD_OF_68_HOLIDAY_SP.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-25
+CBB/transcripts/2026-12-26/Ip2_-_yfyBA_FieldOf68_Here_s_what_UCLA_and_Mick_Cronin_NEED_this_holiday_season_FIELD_OF_68.txt
 
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
 NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-26/6YP4YzfTAzM_FieldOf68_Duke_needs_ONE_thing_for_Christmas_this_season_FIELD_OF_68_HOLIDAY_SP.txt  (1,806 words)
-NEW     CBB/transcripts/2026-12-25/Brh8Lz4T1h4_FieldOf68_Grant_McCasland_and_Texas_Tech_need_THIS_for_Christmas_FIELD_OF_68_HO.txt  (1,573 words)
+NEW     CBB/transcripts/2026-12-26/Ip2_-_yfyBA_FieldOf68_Here_s_what_UCLA_and_Mick_Cronin_NEED_this_holiday_season_FIELD_OF_68.txt  (2,221 words)
+NEW     CBB/transcripts/2026-12-26/2g7RdPAft-w_FieldOf68_What_Memphis_and_Penny_Hardaway_NEED_this_holiday_season_FIELD_OF_68.txt  (1,460 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
