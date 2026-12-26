@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-26 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-26 16:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,21 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
+[Lauri Markkanen](https://www.rotowire.com/basketball/player/lauri-markkanen-4119)[Good to go Saturday](https://www.rotowire.com/basketball/headlines/lauri-markkanen-news-good-to-go-saturday-545606)
+**F** Utah Jazz
+December 26, 2026
+Markkanen (calf) is [available](https://x.com/utahjazz/status/2136932281621360751?Dk=-FXJhReiOmyEjLo3nDY&s=20) for Saturday's game against Indiana.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
+[Jusuf Nurkic](https://www.rotowire.com/basketball/player/jusuf-nurkic-3580)[Out Saturday](https://www.rotowire.com/basketball/headlines/jusuf-nurkic-injury-out-saturday-545605)
+**C** Utah Jazz
+Foot
+December 26, 2026
+Nurkic (foot) has been ruled [out ](https://x.com/utahjazz/status/2136932281621360751?Dk=VbsA-kKARRB4ATWpfWo&s=20)for Saturday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
 [Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)[Drops 35 points in return](https://www.rotowire.com/basketball/headlines/ja-morant-news-drops-35-points-in-return-545604)
 **G** Portland Trail Blazers
@@ -176,20 +191,6 @@ Dosunmu ended Friday's 114-107 loss to the Thunder with 18 points (7-13 FG, 3-4 
 **G** Minnesota Timberwolves
 December 26, 2026
 Ball chipped in 21 points (7-19 FG, 3-8 3Pt, 4-4 FT), six rebounds, four assists and two steals in 35 minutes during Friday's 114-107 loss to the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Aday Mara](https://www.rotowire.com/basketball/player/aday-mara-6932)[Delivers double-double off bench](https://www.rotowire.com/basketball/headlines/aday-mara-news-delivers-double-double-off-bench-545581)
-**C** Oklahoma City Thunder
-December 26, 2026
-Mara finished with 13 points (5-8 FG, 3-4 FT), 10 rebounds, one block and one steal in 25 minutes during Friday's 114-107 win over the Timberwolves.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Isaiah Hartenstein](https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147)[Records four defensive stocks](https://www.rotowire.com/basketball/headlines/isaiah-hartenstein-news-records-four-defensive-stocks-545580)
-**C** Oklahoma City Thunder
-December 26, 2026
-Hartenstein recorded eight points (3-8 FG, 2-4 3Pt), nine rebounds, two assists, one block and three steals in 32 minutes during Friday's 114-107 victory over Minnesota.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

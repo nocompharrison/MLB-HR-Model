@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-26 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-26 16:34 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, December 26 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (CHA @ ATL) Brooklyn Nets (NOP @ BKN) Charlotte Hornets (CHA @ ATL) Chicago Bulls (DET @ CHI) Dallas Mavericks (PHX @ DAL) Detroit Pistons (DET @ CHI) Indiana Pacers (IND @ UTA) Los Angeles Clippers (MEM @ LAC) Memphis Grizzlies (MEM @ LAC) New Orleans Pelicans (NOP @ BKN) Orlando Magic (TOR @ ORL) Phoenix Suns (PHX @ DAL) Portland Trail Blazers (POR @ WSH) Toronto Raptors (TOR @ ORL) Utah Jazz (IND @ UTA) Washington Wizards (POR @ WSH)
+Utah JazzIND @ UTA - 5:00 PM ET
+**[Lauri Markkanen](https://www.rotowire.com/basketball/player/lauri-markkanen-4119)** _F_ _Top_ 4:16 PM ET
+#### Good to go Saturday
+Markkanen (calf) is available for Saturday's game against Indiana.
+Analysis
+Markkanen will ditch his questionable tag due to a left calf contusion and suit up for an eighth straight game. The veteran forward has scored at least 19 points in three of his last five outings, averaging 18.6 points, 5.8 rebounds, 1.6 assists, 0.8 steals and 0.8 blocks across 32.6 minutes per contest during that stretch.
+Utah JazzIND @ UTA - 5:00 PM ET
+**[Jusuf Nurkic](https://www.rotowire.com/basketball/player/jusuf-nurkic-3580)** _C_ OUT _Top_ 4:14 PM ET
+#### Out Saturday
+Nurkic (foot) has been ruled out for Saturday's game against the Pacers.
+Analysis
+Nurkic will be held out of action Saturday to manage a right foot injury, opening the door for Jaxson Hayes to serve as Utah's starting center. Nurkic's next opportunity to play will come Sunday against the Kings.
 Portland Trail BlazersPOR @ WSH - 1:00 PM ET
 **[Ja Morant](https://www.rotowire.com/basketball/player/ja-morant-4761)** _G_ _Top_ 3:59 PM ET
 #### Drops 35 points in return
@@ -39,19 +51,7 @@ Charlotte HornetsCHA @ ATL - 3:30 PM ET
 Schroder is in the starting lineup for Saturday's game against Atlanta.
 Analysis
 With Grayson Allen (knee) and Coby White (groin) both out Saturday, Schroder will get a chance to make his ninth start of the season and his second since returning from a hamstring strain earlier this month. The veteran guard has averaged 6.8 points and 3.1 assists over 18.3 minutes in nine games since coming back from his injury.
-Charlotte HornetsCHA @ ATL - 3:30 PM ET
-**[Christian Anderson](https://www.rotowire.com/basketball/player/christian-anderson-6978)** _G_ 3:12 PM ET
-#### Drawing first career start
-Anderson will start Saturday's game against the Hawks.
-Analysis
-Coby White (groin) and Grayson Allen (knee) will join Kon Knueppel (hamstring) on the sideline Saturday, opening the door for Dennis Schroder and Anderson to step into the starting five. The rookie guard is getting the starting nod for the first time in his young career, and he's averaged 8.2 points, 2.8 rebounds and 2.8 assists across 19.8 minutes per showing over his last five appearances off the bench.
-Utah JazzIND @ UTA - 5:00 PM ET
-**[Josh Green](https://www.rotowire.com/basketball/player/josh-green-5192)** _F_ OUT3:08 PM ET
-#### Back in practice
-Green (ankle) was cleared to return to practice Saturday.
-Analysis
-Green had already been seen participating in shooting drills, and his return to practice Saturday marks another step forward in his recovery from a right ankle sprain. It remains unclear how far the 26-year-old is from playing in games, but the Jazz will continue to provide updates as he checks off boxes.
-Show 5 more (21 remaining)
+Show 5 more (23 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -70,15 +70,15 @@ _Implied_**111.0** _Spread_**+1.5**
 | PF  | Zion Williamson  | $7,400  | 35.9  |  
 | PG  | Jeremiah Fears  | $6,900  | 29.7  |  
 | SF  | Michael Porter  | $7,000  | 34.7  |  
-| SG  | Jalen Green  | $5,900  | 15.8  |  
+| SG  | Jalen Green  | $5,900  | 15.9  |  
 NetsExpectedHome
 _Implied_**112.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Day'Ron Sharpe  | $6,200  | 32.0  |  
 | PF  | Julius Randle  | $7,800  | 38.2  |  
-| PG  | Mikel Brown  | $5,600  | 29.1  |  
-| SF  | Danny Wolf  | $4,600  | 23.8  |  
+| PG  | Mikel Brown  | $5,600  | 29.0  |  
+| SF  | Danny Wolf  | $4,600  | 23.7  |  
 | SG  | Trey Murphy  | $6,300  | 31.7  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
@@ -91,15 +91,15 @@ Main slatesMain - 4 games - 6:00 PMMain - 2 games - 1:00 PMMain - 3 games - 8:00
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Kevin PorterORL - PG  | vs TOR  | $4,300  | 25  | 26.6  | **6.19**  |  
-| 2  |  Dejounte MurrayPHX - PG  | @ DAL  | $4,900  | 29  | 29.0  | **5.93**  |  
+| 1  |  Kevin PorterORL - PG  | vs TOR  | $4,300  | 25  | 26.7  | **6.20**  |  
+| 2  |  Dejounte MurrayPHX - PG  | @ DAL  | $4,900  | 29  | 29.1  | **5.93**  |  
 | 3  |  Santi AldamaDAL - PF  | vs PHX  | $4,200  | 25  | 23.6  | **5.61**  |  
 | 4  |  Morez JohnsonDAL - PF  | vs PHX  | $4,700  | 27  | 24.6  | **5.24**  |  
 | 5  |  Duncan RobinsonDET - SG  | @ CHI  | $4,700  | 28  | 24.5  | **5.21**  |  
-| 6  |  Mikel BrownBKN - PG  | vs NOP  | $5,600  | 31  | 29.1  | **5.19**  |  
+| 6  |  Mikel BrownBKN - PG  | vs NOP  | $5,600  | 31  | 29.0  | **5.19**  |  
 | 7  |  John CollinsDET - PF  | @ CHI  | $5,100  | 28  | 26.4  | **5.18**  |  
 | 8  |  Ausar ThompsonDET - SF  | @ CHI  | $7,100  | 31  | 36.7  | **5.17**  |  
-| 9  |  Danny WolfBKN - SF  | vs NOP  | $4,600  | 25  | 23.8  | **5.16**  |  
+| 9  |  Danny WolfBKN - SF  | vs NOP  | $4,600  | 25  | 23.7  | **5.16**  |  
 | 10  |  Day'Ron SharpeBKN - C  | vs NOP  | $6,200  | 28  | 32.0  | **5.16**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
@@ -118,27 +118,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−20−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MurrayQueenSharpeChristieHuerterAldamaBlack
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−20−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MurrayBlackRisacherAldamaOkoro
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** NOP@BKN, DET@CHI, PHX@DAL, TOR@ORL  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Dejounte MurrayPHX · PG · PHX@DAL  | $4,900  | 8.2  | 29.0  | **43.7**  |   | +11.5  | +13  | 93  |  
-| 2  |  Derik QueenNOP · PF/C · NOP@BKN  | $5,500  | 9.1  | 27.2  | **43.8**  |   | +7.7  | +15  | 92  |  
-| 3  |  Day'Ron SharpeBKN · C · NOP@BKN  | $6,200  | 13.3  | 32.0  | **49.8**  |   | +8.9  | +10  | 86  |  
-| 4  |  Max ChristieDAL · SG/SF · PHX@DAL  | $3,400  | 0.3  | 14.7  | **25.5**  |   | +3.4  | +27  | 84  |  
-| 5  |  Jamal SheadTOR · PG/SG · TOR@ORL  | $4,900  | 7.7  | 24.2  | **38.9**  |   | +6.8  | +10  | 84  |  
-| 6  |  Kevin HuerterDET · SG/SF · DET@CHI  | $4,500  | 3.8  | 21.5  | **33.8**  |   | +4.3  | +14  | 84  |  
-| 7  |  Santi AldamaDAL · PF/C · PHX@DAL  | $4,200  | 5.1  | 23.6  | **35.6**  |   | +8.2  | +9  | 84  |  
-| 8  |  Anthony BlackORL · SG/SF · TOR@ORL  | $6,000  | 9.7  | 30.3  | **45.4**  |   | +5.9  | +11  | 83  |  
-| 9  |  Morez JohnsonDAL · PF/C · PHX@DAL  | $4,700  | 9.0  | 24.6  | **39.8**  |   | +8.9  | +7  | 80  |  
-| 10  |  Jeremiah FearsNOP · PG · NOP@BKN  | $6,900  | 7.4  | 29.7  | **46.7**  |   | +1.2  | +24  | 79  |  
-| 11  |  Jordan GoodwinPHX · SG/SF · PHX@DAL  | $4,100  | 0.8  | 17.3  | **28.0**  |   | +1.2  | +21  | 79  |  
-| 12  |  Duncan RobinsonDET · SG · DET@CHI  | $4,700  | 7.0  | 24.5  | **37.8**  |   | +6.9  | +7  | 78  |  
-| 13  |  Mikel BrownBKN · PG · NOP@BKN  | $5,600  | 8.9  | 29.1  | **42.9**  |   | +6.0  | +8  | 76  |  
-| 14  |  Nikola VucevicORL · PF/C · TOR@ORL  | $5,300  | 8.3  | 24.9  | **39.8**  |   | +5.0  | +9  | 76  |  
-| 15  |  Ronald HollandDET · SF/PF · DET@CHI  | $3,500  | 0.0  | 14.2  | **23.5**  |   | +0.7  | +19  | 75  |  
+| 1  |  Dejounte MurrayPHX · PG · PHX@DAL  | $4,900  | 9.7  | 29.1  | **44.7**  |   | +12.4  | +9  | 93  |  
+| 2  |  Anthony BlackORL · SG/SF · TOR@ORL  | $6,000  | 11.2  | 30.4  | **46.9**  |   | +7.4  | +9  | 90  |  
+| 3  |  Day'Ron SharpeBKN · C · NOP@BKN  | $6,200  | 13.3  | 32.0  | **49.8**  |   | +8.9  | +8  | 88  |  
+| 4  |  Zaccharie RisacherDAL · SG/SF · PHX@DAL  | $5,000  | 5.6  | 24.8  | **38.1**  |   | +5.1  | +11  | 86  |  
+| 5  |  Derik QueenNOP · PF/C · NOP@BKN  | $5,500  | 9.0  | 27.2  | **42.5**  |   | +6.3  | +8  | 85  |  
+| 6  |  Kevin HuerterDET · SG/SF · DET@CHI  | $4,500  | 3.8  | 21.5  | **33.8**  |   | +4.1  | +11  | 84  |  
+| 7  |  Santi AldamaDAL · PF/C · PHX@DAL  | $4,200  | 5.1  | 23.6  | **35.6**  |   | +7.9  | +7  | 84  |  
+| 8  |  Jamal SheadTOR · PG/SG · TOR@ORL  | $4,900  | 7.7  | 24.2  | **38.9**  |   | +6.6  | +8  | 84  |  
+| 9  |  Isaac OkoroCHI · SG/SF · DET@CHI  | $4,200  | 2.3  | 16.9  | **29.8**  |   | +2.0  | +21  | 80  |  
+| 10  |  Duncan RobinsonDET · SG · DET@CHI  | $4,700  | 7.0  | 24.5  | **37.8**  |   | +6.7  | +5  | 80  |  
+| 11  |  Nikola VucevicORL · PF/C · TOR@ORL  | $5,300  | 7.8  | 25.0  | **39.8**  |   | +4.8  | +8  | 80  |  
+| 12  |  Jeremiah FearsNOP · PG · NOP@BKN  | $6,900  | 7.4  | 29.7  | **46.7**  |   | +1.3  | +22  | 79  |  
+| 13  |  Max ChristieDAL · SG/SF · PHX@DAL  | $3,400  | 0.3  | 14.7  | **24.0**  |   | +1.5  | +13  | 78  |  
+| 14  |  Miles BridgesPHX · PF · PHX@DAL  | $6,500  | 13.0  | 31.1  | **48.0**  |   | +5.2  | +5  | 76  |  
+| 15  |  Mikel BrownBKN · PG · NOP@BKN  | $5,600  | 9.4  | 29.0  | **42.9**  |   | +6.0  | +4  | 74  |  
 Show all 74 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 6:00 PM ET · 4 games slate · 2026-12-26.
 ## **NBA Injury Report**
