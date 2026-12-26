@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-26 18:07 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-26 18:37 ET -->
 
 
 ---
@@ -34,9 +34,9 @@ _Please note: lines and projections are subject to change throughout the day aft
 Pelicans at Nets — 6 p.m. ET
 Jeremiah Fears - Assists
 Jeremiah Fears Under
-U 5.5
--122
-Dec 26 11:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-brooklyn-nets-36466057)
+U 4.5
++116
+Dec 26 11:11pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-brooklyn-nets-36466057)
 Odds/lines subject to change
 [Jeremiah Fears](https://sportsbook.fanduel.com/teams/nba/roster/jeremiah-fears-3427) has finished with five or fewer assists in eight of his last 10 games for the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster), averaging 4.7 assists during that stretch. That includes a two-assist outing in his previous road matchup with the [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/roster). Fears can have a big night as a facilitator, as evidenced by a 10-assist performance against the [Lakers](https://sportsbook.fanduel.com/teams/nba/los-angeles-lakers/roster) in that sample, but his median of five assists is more representative of his recent production. At plus-money, the under is worth a look.
 ### [Cooper Flagg Under 7.5 Rebounds (-152)](https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-dallas-mavericks-36466051)
@@ -44,7 +44,7 @@ Suns at Mavericks — 8 p.m. ET
 Cooper Flagg - Rebounds
 Cooper Flagg Under
 U 6.5
-+108
++110
 Dec 27 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-dallas-mavericks-36466051)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/roster/cooper-flagg-3408) has been remarkably consistent on the glass for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster), but that consistency has often left him just short of this line. He has recorded exactly seven rebounds in six of his last 10 games, finishing below 7.5 boards in all six. Flagg also grabbed seven rebounds in a November 28 matchup with the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster). The odda are steep, but his recent distribution of rebounding outcomes makes the under an option.
@@ -53,7 +53,7 @@ Grizzlies at Clippers — 10:30 p.m. ET
 Cedric Coward - Pts + Reb
 Cedric Coward Over
 O 26.5
--120
+-122
 Dec 27 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-los-angeles-clippers-36466052)
 Odds/lines subject to change
 [Cedric Coward](https://sportsbook.fanduel.com/teams/nba/roster/cedric-coward-3435) has cleared 26.5 combined points and rebounds in four of his last five outings for the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/roster). His perimeter shooting has been particularly productive of late as he knocked down 16 three-pointers across his last three games, including five against [Toronto](https://sportsbook.fanduel.com/teams/nba/toronto-raptors/roster) in his most recent outing. That shooting surge gives Coward a path to clearing this line even if he has a modest night on the glass against the [LA Clippers](https://sportsbook.fanduel.com/teams/nba/los-angeles-clippers/roster).
@@ -96,25 +96,25 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - December 27](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+17m
+Preview NBA games for Sunday, December 27, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-19h
-Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
-[](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
 
 
@@ -829,7 +829,7 @@ START YOUR OWN WINNING STREAK
 # Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbd40e47701f137d2d381faa93ae0deb429d2d713-5540x3694.jpg%3Frect%3D0%2C477%2C5540%2C2741%26w%3D964%26h%3D477&w=1920&q=100)
 ## Jazz vs. Pacers Game Info
@@ -881,25 +881,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - December 27](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+17m
+Preview NBA games for Sunday, December 27, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-19h
-Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
-[](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
 
 
@@ -917,7 +917,7 @@ START YOUR OWN WINNING STREAK
 # Mavericks vs. Suns Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Mavericks vs. Suns Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9f7ea92d10f0d952883836a32a3e3e7ab7a22951-3600x2400.jpg%3Frect%3D0%2C310%2C3600%2C1781%26w%3D964%26h%3D477&w=1920&q=100)
 ## Mavericks vs. Suns Game Info
@@ -969,25 +969,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - December 27](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+17m
+Preview NBA games for Sunday, December 27, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-19h
-Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
-[](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
 
 
@@ -1005,7 +1005,7 @@ START YOUR OWN WINNING STREAK
 # Hawks vs. Hornets Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Hawks vs. Hornets Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc6a9c37ed8e748bcc61a1c32c7019781e118ac7a-4464x2976.jpg%3Frect%3D0%2C384%2C4464%2C2209%26w%3D964%26h%3D477&w=1920&q=100)
 ## Hawks vs. Hornets Game Info
@@ -1057,25 +1057,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - December 27](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+17m
+Preview NBA games for Sunday, December 27, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-19h
-Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
-[](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
 
 
@@ -1093,7 +1093,7 @@ START YOUR OWN WINNING STREAK
 # Clippers vs. Grizzlies Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Clippers vs. Grizzlies Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8e5253eaa77ed6c6fa22d3cab9007f2e93a6f236-6275x4184.jpg%3Frect%3D0%2C540%2C6275%2C3105%26w%3D964%26h%3D477&w=1920&q=100)
 ## Clippers vs. Grizzlies Game Info
@@ -1145,25 +1145,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - December 27](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+17m
+Preview NBA games for Sunday, December 27, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-19h
-Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
-[](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
 
 
@@ -1181,7 +1181,7 @@ START YOUR OWN WINNING STREAK
 # Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc4a6d6e30b3e3bb047900f4fe403d6204ccaa802-3608x2405.jpg%3Frect%3D0%2C311%2C3608%2C1785%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bulls vs. Pistons Game Info
@@ -1233,23 +1233,23 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Predictions, Odds and Betting Lines - December 27](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+18m
+Preview NBA games for Sunday, December 27, with predictions, odds, betting lines and stats.
+[](https://www.fanduel.com/research/nba-predictions-odds-12-27-2026)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 7h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-15h
+16h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-19h
-Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
-[](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
