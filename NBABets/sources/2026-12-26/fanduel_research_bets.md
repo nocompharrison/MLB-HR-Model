@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-26 16:08 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-26 16:38 ET -->
 
 
 ---
@@ -35,7 +35,7 @@ Pelicans at Nets — 6 p.m. ET
 Jeremiah Fears - Assists
 Jeremiah Fears Under
 U 5.5
--125
+-122
 Dec 26 11:10pm UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-brooklyn-nets-36466057)
 Odds/lines subject to change
 [Jeremiah Fears](https://sportsbook.fanduel.com/teams/nba/roster/jeremiah-fears-3427) has finished with five or fewer assists in eight of his last 10 games for the [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/roster), averaging 4.7 assists during that stretch. That includes a two-assist outing in his previous road matchup with the [Brooklyn Nets](https://sportsbook.fanduel.com/teams/nba/brooklyn-nets/roster). Fears can have a big night as a facilitator, as evidenced by a 10-assist performance against the [Lakers](https://sportsbook.fanduel.com/teams/nba/los-angeles-lakers/roster) in that sample, but his median of five assists is more representative of his recent production. At plus-money, the under is worth a look.
@@ -43,8 +43,8 @@ Odds/lines subject to change
 Suns at Mavericks — 8 p.m. ET
 Cooper Flagg - Rebounds
 Cooper Flagg Under
-U 7.5
--146
+U 6.5
++124
 Dec 27 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-dallas-mavericks-36466051)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/roster/cooper-flagg-3408) has been remarkably consistent on the glass for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster), but that consistency has often left him just short of this line. He has recorded exactly seven rebounds in six of his last 10 games, finishing below 7.5 boards in all six. Flagg also grabbed seven rebounds in a November 28 matchup with the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster). The odda are steep, but his recent distribution of rebounding outcomes makes the under an option.
@@ -53,7 +53,7 @@ Grizzlies at Clippers — 10:30 p.m. ET
 Cedric Coward - Pts + Reb
 Cedric Coward Over
 O 26.5
--120
+-122
 Dec 27 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-los-angeles-clippers-36466052)
 Odds/lines subject to change
 [Cedric Coward](https://sportsbook.fanduel.com/teams/nba/roster/cedric-coward-3435) has cleared 26.5 combined points and rebounds in four of his last five outings for the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/roster). His perimeter shooting has been particularly productive of late as he knocked down 16 three-pointers across his last three games, including five against [Toronto](https://sportsbook.fanduel.com/teams/nba/toronto-raptors/roster) in his most recent outing. That shooting surge gives Coward a path to clearing this line even if he has a modest night on the glass against the [LA Clippers](https://sportsbook.fanduel.com/teams/nba/los-angeles-clippers/roster).
@@ -102,17 +102,17 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-17h
+18h
 Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
@@ -446,7 +446,7 @@ START YOUR OWN WINNING STREAK
 
 ![Image 48: SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
 
-[](https://www.fanduel.com/research/[slug])
+[See Promos](https://sportsbook.fanduel.com/promotions)
 
 ![Image 49: Chevrons Texture](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe0b0a425fa82026919c0e289dd2624c153536b20-485x66.png&w=1080&q=100)
 
@@ -649,6 +649,44 @@ Show more news
 
 [More Info](https://in.sportsbook.fanduel.com/promotions?promoCode=FOGMASST1221)[Play Now](https://sportsbook.fanduel.com/faceoff)
 
+## More Articles You May Like
+
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
+
+5h
+
+NBA player prop bets to target today. What are the best NBA props for Saturday's games?
+
+[![Image 64: NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8371177006f9c1c0fe1af6518d476e17c3dd9ae3-5522x3681.jpg%3Frect%3D699%2C0%2C4341%2C2148%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
+
+[NBA](https://www.fanduel.com/research/nba)
+## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
+
+13h
+
+Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
+
+[![Image 65: Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc4a6d6e30b3e3bb047900f4fe403d6204ccaa802-3608x2405.jpg%3Frect%3D0%2C311%2C3608%2C1785%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
+
+[NBA](https://www.fanduel.com/research/nba)
+## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
+
+13h
+
+Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
+
+[![Image 66: Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbd40e47701f137d2d381faa93ae0deb429d2d713-5540x3694.jpg%3Frect%3D0%2C477%2C5540%2C2741%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
+
+[NBA](https://www.fanduel.com/research/nba)
+## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
+
+17h
+
+Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
+
+[![Image 67: Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fa5259d8833f670c3ee9039adefc1471cc931471e-3100x1838.jpg%3Frect%3D0%2C152%2C3100%2C1534%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
+
 *   ### ABOUT
 
 *   [Support](https://support.fanduel.com/)
@@ -783,33 +821,33 @@ Show more news
 
 © Betfair Interactive US LLC, 2026
 
-Gambling Problem? Call![Image 64: One Eight Hundred G A M B L E R](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/06b870aaf8c5e6b4ea9b3db90527d34e9144ad34-87x10.png?fit=max&w=600&h=600)or![Image 65: One Eight Hundred My Reset](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/c09e98cd9ff32c26d08d935739e6339aef50a4a9-87x8.png). Call![Image 66: Eight Eight Eight Seven Eight Nine Seven Seven Seven Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/a60b10d5292d0694bca33412097898ceb46beaa2-81x10.png?fit=max&w=600&h=600)or visit[ccpg.org/chat](https://ccpg.org/chat)(CT). Hope is here.[GamblingHelpLineMA.org](https://gamblinghelplinema.org/)or call![Image 67: Eight Hundred Three Two Seven Five Zero Five Zero](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/b339733068af2b92ac9fc0a7fc726d0e207b686f-83x12.png?fit=max&w=600&h=600)for 24/7 support (MA). Visit[www.mdgamblinghelp.org](https://www.mdgamblinghelp.org/)(MD). Call![Image 68: Eight Seven Seven Eight H O P E N Y](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/f4f96326463e6e46e182b387887c45136c88111b-89x10.png?fit=max&w=1200&h=1200)or text HOPENY (467369) (NY). 21+ (18+ D.C., WY) and present in select states (for KS, in affiliation with Kansas Star Casino). Call![Image 69: One Eight Seven Seven Seven Seven Zero Seven Eight Six Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/3569e988fe6c9c6016f2025af80305ad425a0afd-81x8.png)(LA).
+Gambling Problem? Call![Image 68: One Eight Hundred G A M B L E R](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/06b870aaf8c5e6b4ea9b3db90527d34e9144ad34-87x10.png?fit=max&w=600&h=600)or![Image 69: One Eight Hundred My Reset](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/c09e98cd9ff32c26d08d935739e6339aef50a4a9-87x8.png). Call![Image 70: Eight Eight Eight Seven Eight Nine Seven Seven Seven Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/a60b10d5292d0694bca33412097898ceb46beaa2-81x10.png?fit=max&w=600&h=600)or visit[ccpg.org/chat](https://ccpg.org/chat)(CT). Hope is here.[GamblingHelpLineMA.org](https://gamblinghelplinema.org/)or call![Image 71: Eight Hundred Three Two Seven Five Zero Five Zero](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/b339733068af2b92ac9fc0a7fc726d0e207b686f-83x12.png?fit=max&w=600&h=600)for 24/7 support (MA). Visit[www.mdgamblinghelp.org](https://www.mdgamblinghelp.org/)(MD). Call![Image 72: Eight Seven Seven Eight H O P E N Y](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/f4f96326463e6e46e182b387887c45136c88111b-89x10.png?fit=max&w=1200&h=1200)or text HOPENY (467369) (NY). 21+ (18+ D.C., WY) and present in select states (for KS, in affiliation with Kansas Star Casino). Call![Image 73: One Eight Seven Seven Seven Seven Zero Seven Eight Six Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/3569e988fe6c9c6016f2025af80305ad425a0afd-81x8.png)(LA).
 
 Persons under 21 are not permitted to engage in sports wagering. For customer support please[contact us](https://sportsbook.fanduel.com/support).
 
-[![Image 70: ROGA](https://cdn.sanity.io/images/pbwem9y5/ch_production/83fa764e05224a943f9e798ecc699768c087927e-200x200.webp)](https://www.responsibleonlinegaming.org/certification/)
+[![Image 74: ROGA](https://cdn.sanity.io/images/pbwem9y5/ch_production/83fa764e05224a943f9e798ecc699768c087927e-200x200.webp)](https://www.responsibleonlinegaming.org/certification/)
 
-![Image 71: 21+](https://cdn.sanity.io/images/pbwem9y5/ch_production/2c809da4a713e60852d48e93967fbe9ffebafa23-48x48.svg)
+![Image 75: 21+](https://cdn.sanity.io/images/pbwem9y5/ch_production/2c809da4a713e60852d48e93967fbe9ffebafa23-48x48.svg)
 
-![Image 72: ACH](https://cdn.sanity.io/images/pbwem9y5/ch_production/90f92c6e9715404acd947b770e6c685300a89246-80x48.svg)
+![Image 76: ACH](https://cdn.sanity.io/images/pbwem9y5/ch_production/90f92c6e9715404acd947b770e6c685300a89246-80x48.svg)
 
-![Image 73: ADG](https://cdn.sanity.io/images/pbwem9y5/ch_production/b371429b167187b22deaa5f6d92a13e588369645-352x46.svg)
+![Image 77: ADG](https://cdn.sanity.io/images/pbwem9y5/ch_production/b371429b167187b22deaa5f6d92a13e588369645-352x46.svg)
 
-![Image 74: GameOn](https://cdn.sanity.io/images/pbwem9y5/ch_production/4af5da9d6f3dc7ed2f2b3983f543fe8d773cba3a-162x40.svg)
+![Image 78: GameOn](https://cdn.sanity.io/images/pbwem9y5/ch_production/4af5da9d6f3dc7ed2f2b3983f543fe8d773cba3a-162x40.svg)
 
-![Image 75: Mastercard](https://cdn.sanity.io/images/pbwem9y5/ch_production/27c49e62deda03c3231c39df036d26f24b454279-80x48.svg)
+![Image 79: Mastercard](https://cdn.sanity.io/images/pbwem9y5/ch_production/27c49e62deda03c3231c39df036d26f24b454279-80x48.svg)
 
-![Image 76: pay-near-me](https://cdn.sanity.io/images/pbwem9y5/ch_production/4b31d5b5788fa070dc45f41aa722da1065c36728-84x46.svg)
+![Image 80: pay-near-me](https://cdn.sanity.io/images/pbwem9y5/ch_production/4b31d5b5788fa070dc45f41aa722da1065c36728-84x46.svg)
 
-![Image 77: Responsible_Gaming](https://cdn.sanity.io/images/pbwem9y5/ch_production/1f916614c98ab832b1843a0853bace4a1403c0cd-46x46.svg)
+![Image 81: Responsible_Gaming](https://cdn.sanity.io/images/pbwem9y5/ch_production/1f916614c98ab832b1843a0853bace4a1403c0cd-46x46.svg)
 
-![Image 78: Paypal](https://cdn.sanity.io/images/pbwem9y5/ch_production/d365026dc4b3329b90ae14b43a97661f3d8fb6b7-80x48.svg)
+![Image 82: Paypal](https://cdn.sanity.io/images/pbwem9y5/ch_production/d365026dc4b3329b90ae14b43a97661f3d8fb6b7-80x48.svg)
 
-![Image 79: sightline](https://cdn.sanity.io/images/pbwem9y5/ch_production/3733c1f0bf99e25c1978e8149c5c992d8eb358c0-156x46.svg)
+![Image 83: sightline](https://cdn.sanity.io/images/pbwem9y5/ch_production/3733c1f0bf99e25c1978e8149c5c992d8eb358c0-156x46.svg)
 
-![Image 80: Venmo](https://cdn.sanity.io/images/pbwem9y5/ch_production/8d0691e76cac389a74ecc8fd9a455428ff91e07c-80x48.svg)
+![Image 84: Venmo](https://cdn.sanity.io/images/pbwem9y5/ch_production/8d0691e76cac389a74ecc8fd9a455428ff91e07c-80x48.svg)
 
-![Image 81: Visa](https://cdn.sanity.io/images/pbwem9y5/ch_production/83e726365ab2a5dd51ef826824feeec24081abd7-74x44.svg)
+![Image 85: Visa](https://cdn.sanity.io/images/pbwem9y5/ch_production/83e726365ab2a5dd51ef826824feeec24081abd7-74x44.svg)
 
 [Back to top](https://www.fanduel.com/research/nba-predictions-odds-12-26-2026#)
 
@@ -829,7 +867,7 @@ START YOUR OWN WINNING STREAK
 # Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+14h
 Link
 ![Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbd40e47701f137d2d381faa93ae0deb429d2d713-5540x3694.jpg%3Frect%3D0%2C477%2C5540%2C2741%26w%3D964%26h%3D477&w=1920&q=100)
 ## Jazz vs. Pacers Game Info
@@ -887,17 +925,17 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-17h
+18h
 Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
@@ -917,7 +955,7 @@ START YOUR OWN WINNING STREAK
 # Mavericks vs. Suns Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-17h
+18h
 Link
 ![Mavericks vs. Suns Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9f7ea92d10f0d952883836a32a3e3e7ab7a22951-3600x2400.jpg%3Frect%3D0%2C310%2C3600%2C1781%26w%3D964%26h%3D477&w=1920&q=100)
 ## Mavericks vs. Suns Game Info
@@ -975,17 +1013,17 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-17h
+18h
 Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
@@ -1005,7 +1043,7 @@ START YOUR OWN WINNING STREAK
 # Hawks vs. Hornets Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-17h
+18h
 Link
 ![Hawks vs. Hornets Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc6a9c37ed8e748bcc61a1c32c7019781e118ac7a-4464x2976.jpg%3Frect%3D0%2C384%2C4464%2C2209%26w%3D964%26h%3D477&w=1920&q=100)
 ## Hawks vs. Hornets Game Info
@@ -1063,17 +1101,17 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-17h
+18h
 Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
@@ -1093,7 +1131,7 @@ START YOUR OWN WINNING STREAK
 # Clippers vs. Grizzlies Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-17h
+18h
 Link
 ![Clippers vs. Grizzlies Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8e5253eaa77ed6c6fa22d3cab9007f2e93a6f236-6275x4184.jpg%3Frect%3D0%2C540%2C6275%2C3105%26w%3D964%26h%3D477&w=1920&q=100)
 ## Clippers vs. Grizzlies Game Info
@@ -1151,17 +1189,17 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-17h
+18h
 Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 
@@ -1181,7 +1219,7 @@ START YOUR OWN WINNING STREAK
 # Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+14h
 Link
 ![Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc4a6d6e30b3e3bb047900f4fe403d6204ccaa802-3608x2405.jpg%3Frect%3D0%2C311%2C3608%2C1785%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bulls vs. Pistons Game Info
@@ -1239,17 +1277,17 @@ NBA player prop bets to target today. What are the best NBA props for Saturday's
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Pistons Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Bulls vs. Pistons predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-pistons-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Jazz vs. Pacers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-13h
+14h
 Find Jazz vs. Pacers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/jazz-vs-pacers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Trail Blazers Prediction, Odds, Picks, Best Bets for Dec. 26](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
-17h
+18h
 Find Wizards vs. Trail Blazers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 26 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-trail-blazers-prediction-nba-odds-spread-best-bets-for-12-26-2026)
 

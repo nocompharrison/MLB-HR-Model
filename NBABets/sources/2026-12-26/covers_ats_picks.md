@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-dec-26-2026 | fetched: 2026-12-26 16:08 ET -->
+<!-- source: https://www.covers.com/nba/against-the-spread-predictions-picks-dec-26-2026 | fetched: 2026-12-26 16:38 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get up to $70 Bonus 
@@ -15,7 +15,7 @@ Jump to section:
 [ATS Best Bets](https://www.covers.com/nba/against-the-spread-predictions-picks-dec-26-2026#ATS_Best_Bets) [Analysis](https://www.covers.com/nba/against-the-spread-predictions-picks-dec-26-2026#Analysis) [Combo](https://www.covers.com/nba/against-the-spread-predictions-picks-dec-26-2026#Combo)
 ![NBA ATS picks. Donovan Clingan, Buddy Hield, Zach Edey, NBA.](https://img.covers.com/cms/covers/6996b2e4-7dbb-4801-8316-5e0d7c0ffbf7.webp?w=64&h=64&ar=1:1&fit=crop)
 Photo By - Reuters Connect. Donovan Clingan, Buddy Hield, Zach Edey, NBA.
-The NBA's holiday action continues with an eight-game Boxing Day slate, and our **NBA against the spread picks** break down every matchup using the latest probabilities at Polymarket.
+The NBA's holiday action continues with today's eight-game slate, and our **NBA against the spread picks** break down every matchup using the latest probabilities at Polymarket.
 From Portland to Memphis, we have every game covered in our [NBA picks](https://www.covers.com/picks/nba) for Saturday, Dec. 26. 
 ## NBA against the spread picks: Dec. 26
 _For help understanding Polymarket probabilities, see our_ _[odds calculator](https://www.covers.com/tools/odds-converter)_ _._  
@@ -110,8 +110,8 @@ Read More
 ![Panthers vs. Steelers Prediction](https://img.covers.com/cms/covers/1856a1fc-5df1-4a96-adff-ccfe3fb49c14.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Panthers vs Steelers Prediction, Picks & Odds: NFL Week 16 ](https://www.covers.com/nfl/panthers-vs-steelers-prediction-picks-odds-dec-27-2026)
 ![Browns vs. Ravens prediction](https://img.covers.com/cms/covers/90c7ea4d-78cf-4b07-851a-26ce0948af41.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Browns vs Ravens Prediction, Picks & Odds: NFL Week 16 ](https://www.covers.com/nfl/browns-vs-ravens-prediction-picks-odds-dec-27-2026)
 ###  Popular Content
-![Best NBA Parlays & Combos](https://img.covers.com/cms/covers/5db10703-b5ce-47c2-817c-bd97acb5e1a4.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Parlays Today: Top Same-Game Parlays & Combos for Saturday, Dec. 26 ](https://www.covers.com/nba/top-parlays-combos-dec-26-2026)
 ![Best NBA Picks for Dec. 26. RJ Barrett, Cooper Flagg, Devin Booker, Toronto Raptors, Dallas Mavericks, Phoenix Suns NBA.](https://img.covers.com/cms/covers/0af1166c-5238-4e99-85b9-61924be45314.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Picks for Dec. 26: Best Bets From Every Game Preview ](https://www.covers.com/nba/top-picks-dec-26-2026)
+![Best NBA Parlays & Combos](https://img.covers.com/cms/covers/5db10703-b5ce-47c2-817c-bd97acb5e1a4.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Parlays Today: Top Same-Game Parlays & Combos for Saturday, Dec. 26 ](https://www.covers.com/nba/top-parlays-combos-dec-26-2026)
 ![Pistons vs. Bulls prediction](https://img.covers.com/cms/covers/51793397-e52a-4144-a935-6b828239a210.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pistons vs Bulls Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/pistons-vs-bulls-prediction-picks-dec-26-2026)
 ![Grizzlies vs. Clippers prediction](https://img.covers.com/cms/covers/3c4a17ad-286f-4e65-adca-b562168172f5.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Grizzlies vs Clippers Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/grizzlies-vs-clippers-prediction-picks-dec-26-2026)
 ![Raptors vs Magic Prediction. Collin Murray-Boyles and Anthony Black, Toronto Raptors, Orlando Magic, NBA.](https://img.covers.com/cms/covers/610266d1-4963-4684-a8dc-83281e37343e.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Raptors vs Magic Prediction, Picks & Best Bet for Tonight’s NBA Game ](https://www.covers.com/nba/raptors-vs-magic-prediction-picks-dec-26-2026)

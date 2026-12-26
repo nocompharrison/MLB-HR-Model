@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/top-picks-dec-26-2026 | fetched: 2026-12-26 16:08 ET -->
+<!-- source: https://www.covers.com/nba/top-picks-dec-26-2026 | fetched: 2026-12-26 16:38 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get up to $70 Bonus 
@@ -9,14 +9,14 @@ CODE:  COVERS70
 # Best NBA Picks for Dec. 26: Best Bets From Every Game Preview
 ![](https://img.covers.com/covers/icons/global-icons/covers-c-new.svg)
 [Sean Tomlinson](https://www.covers.com/writers/sean-tomlinson) • Betting Analyst 16+ years betting experience
-Updated: Dec 26, 2026 , 03:22 PM ET • 4 min read
+Updated: Dec 26, 2026 , 04:31 PM ET • 4 min read
 The holiday season continues with another jam-packed NBA slate today, and our experts are offering their top picks.
 Jump to section:
-[POR/WAS](https://www.covers.com/nba/top-picks-dec-26-2026#POR/WAS) [TOR/ORL](https://www.covers.com/nba/top-picks-dec-26-2026#TOR/ORL) [PHO/DAL](https://www.covers.com/nba/top-picks-dec-26-2026#PHO/DAL) [MEM/LAC](https://www.covers.com/nba/top-picks-dec-26-2026#MEM/LAC)
+[POR/WAS](https://www.covers.com/nba/top-picks-dec-26-2026#POR/WAS) [TOR/ORL](https://www.covers.com/nba/top-picks-dec-26-2026#TOR/ORL) [PHO/DAL](https://www.covers.com/nba/top-picks-dec-26-2026#PHO/DAL) [DET/CHI](https://www.covers.com/nba/top-picks-dec-26-2026#DET/CHI) [MEM/LAC](https://www.covers.com/nba/top-picks-dec-26-2026#MEM/LAC)
 ![Best NBA Picks for Dec. 26. RJ Barrett, Cooper Flagg, Devin Booker, Toronto Raptors, Dallas Mavericks, Phoenix Suns NBA.](https://img.covers.com/cms/covers/0af1166c-5238-4e99-85b9-61924be45314.webp?w=64&h=64&ar=1:1&fit=crop)
 Photo By - Reuters Connect. Custom image of RJ Barrett, Cooper Flagg, and Devin Booker
-Our **NBA predictions** fortonighttarget the Over when the Toronto Raptors visit the Orlando Magic, back the Dallas Mavericks to cover against the Phoenix Suns, and take the points with the Los Angeles Clippers against the Memphis Grizzlies.
-Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Saturday, Dec. 26.
+Our **NBA predictions** for tonight target the Over when the Toronto Raptors visit the Orlando Magic and back the Dallas Mavericks to cover against the Phoenix Suns. We're also taking the points with two home underdogs: The Chicago Bulls against the Detroit Pistons, and the Los Angeles Clippers against the Memphis Grizzlies.
+Detroit is the road favorite with a 61% win probability, but the Pistons will be missing two of their biggest stars. Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Saturday, Dec. 26.
 ## NBA top picks at a glance (Saturday, Dec. 26)  
 | Matchup  | Top pick  |  
 | --- | --- |  
@@ -34,6 +34,11 @@ Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Sat
 ![Mavericks](https://img.covers.com/covers/data/svg_logos/nba/dal.svg?width=25&height=25) Mavericks  
 8 p.m. ET  
 [Suns vs. Mavericks predictions](https://www.covers.com/nba/suns-vs-mavericks-prediction-picks-dec-26-2026)  |  [**Mavericks -3.5**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
+![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
+|  ![Pistons](https://img.covers.com/covers/data/svg_logos/nba/det.svg?width=25&height=25) Pistons  
+![Bulls](https://img.covers.com/covers/data/svg_logos/nba/chi.svg?width=25&height=25) Bulls  
+8 p.m. ET  
+[Pistons vs. Bulls predictions](https://www.covers.com/nba/pistons-vs-bulls-prediction-picks-dec-26-2026)  |  [**Bulls +4.5**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
 ![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
 |  ![Grizzlies](https://img.covers.com/covers/data/svg_logos/nba/mem.svg?width=25&height=25) Grizzlies  
 ![Clippers](https://img.covers.com/covers/data/svg_logos/nba/lac.svg?width=25&height=25) Clippers  
@@ -76,6 +81,16 @@ Toronto's own scoring is a concern with [Scottie Barnes](https://www.covers.com/
 The [Dallas Mavericks](https://www.covers.com/sport/basketball/nba/teams/main/dallas-mavericks/odds) are rolling behind MVP-level play from [Cooper Flagg](https://www.covers.com/sport/basketball/nba/players/368264/cooper-flagg). They're 6-1 in their last seven games, even with [Kyrie Irving](https://www.covers.com/sport/basketball/nba/players/5725/kyrie-irving) and [P.J. Washington](https://www.covers.com/sport/basketball/nba/players/5015/p-j-washington) sidelined. Dallas leads the NBA in Offensive Rating (125.8) over that stretch and ranks second in Net Rating (13.1).
 The [Phoenix Suns](https://www.covers.com/sport/basketball/nba/teams/main/phoenix-suns/odds) haven't handled their own key absence nearly as well. Their scoring average has dropped from 113.1 points to 102 without [Dillon Brooks](https://www.covers.com/sport/basketball/nba/players/448/dillon-brooks), who will miss tonight's game.
 [Devin Booker](https://www.covers.com/sport/basketball/nba/players/384/devin-booker) is red hot, but Hanshew doesn't see enough firepower around him to keep pace. Dallas has already won in Phoenix this season, 113-109. Read Hanshew's full [Suns vs. Mavericks predictions](https://www.covers.com/nba/suns-vs-mavericks-prediction-picks-dec-26-2026) for more.
+## Pistons vs Bulls pick: Bulls +4.5
+  * 🕒 Time: 8 p.m. ET
+  * 📺 TV: Pistons on DAZN, Chicago Sports Network
+  * ✍️ Analyst: [Ed Scimia](https://www.covers.com/writers/ed-scimia) (11-19, -8.78 units)
+
+
+🎯 **Top pick:[Bulls +4.5](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)**
+Injuries have caught up with the [Detroit Pistons](https://www.covers.com/sport/basketball/nba/teams/main/detroit-pistons/odds), who will be without [Cade Cunningham](https://www.covers.com/sport/basketball/nba/players/222424/cade-cunningham) and [Jalen Duren](https://www.covers.com/sport/basketball/nba/players/238854/jalen-duren) tonight. They've dropped five of their last seven games, including three of their last four on the road.
+The [Chicago Bulls](https://www.covers.com/sport/basketball/nba/teams/main/chicago-bulls/odds) are trending the other way. They've won five of their last eight games and gone 7-1 ATS in that span.
+Chicago also has the balance to exploit a weakened opponent. Seven Bulls average at least 10 ppg, and [Josh Giddey](https://www.covers.com/sport/basketball/nba/players/233464/josh-giddey) sets the table with 8.9 assists per game. Read Ed Scimia's full [Pistons vs. Bulls predictions](https://www.covers.com/nba/pistons-vs-bulls-prediction-picks-dec-26-2026) for more.
 ## Grizzlies vs Clippers pick: Clippers +9.5
   * 🕒 Time: 10:30 p.m. ET
   * 📺 TV: Grizzlies on DAZN, ClipperVision
