@@ -1,2 +1,128 @@
-TITLE	FanDuel NBA lineup plan - 12/25/2026  (built 3:45 PM)			
-READY	0 entries ready. No reserved NBA entries to fill - reserve your entries on FanDuel, then press Rebuild plan.			
+TITLE	FanDuel lineup plan - 12/26/2026  (built 1:18 PM)			
+READY	9 of 9 entries ready.   |   PLAYING AI: Tournament: 5 games (4-6) -> base rule Sims Optimal; 4-6 SWITCH FIRED: the sim rates Sims Optimal +44.7 over the sources (sim 344.7 vs sources 300.0) (switch at +40) -> AI: Tournament; star rule: Sims p80 adds no $9000+ player (highest add Jalen Suggs $7300) -> play Sims Optimal; sim file used: modified 12/26 13:12			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 51) ($5, 4/20 entered, LEAGUE)			entry 3792477311
+HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
+WHY	Bro Code -> AI: Tournament (slate rule) | PLAYING AI: Tournament: 5 games (4-6) -> base rule Sims Optimal; 4-6 SWITCH FIRED: the sim rates Sims Optimal +44.7 over the sources (sim 344.7 vs sources 300.0) (switch at +40) -> AI: Tournament; star rule: Sims p80 adds no $9000+ player (highest add Jalen Suggs $7300) -> play Sims Optimal; sim file used: modified 12/26 13:12			
+ROW	Josh Giddey	PG	6800	
+ROW	Desmond Bane	SG	6700	
+ROW	Brandon Ingram	SF	6600	
+ROW	Cooper Flagg	PF	11600	
+ROW	Daniel Gafford	C	6000	
+ROW	Devin Booker	G/F	8400	
+ROW	Aaron Gordon	F/C	4900	
+ROW	Keaton Wagler	UTIL	4500	
+ROW	Baba Miller	UTIL	4000	
+TOTAL	Total		59500	
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 95/100 entered, LEAGUE)			entry 3792477456
+HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
+WHY	Leagues pool #1: Sims Optimal (support 49%)			
+ROW	Josh Giddey	PG	6800	
+ROW	Ausar Thompson	SG	7800	
+ROW	Cooper Flagg	SF	11600	
+ROW	Morez Johnson	PF	4600	
+ROW	Daniel Gafford	C	6000	
+ROW	Cam Spencer	G/F	6600	
+ROW	Baba Miller	F/C	4000	
+ROW	Jeremiah Fears	UTIL	6400	
+ROW	Anthony Black	UTIL	6200	
+TOTAL	Total		60000	
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 95/100 entered, LEAGUE)			entry 3792477457
+HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
+WHY	Leagues pool #2: Weighted = AVG (support 48%)			
+ROW	Devin Booker	PG	8400	
+ROW	Ausar Thompson	SG	7800	
+ROW	Cooper Flagg	SF	11600	
+ROW	Morez Johnson	PF	4600	
+ROW	Daniel Gafford	C	6000	
+ROW	Josh Giddey	G/F	6800	
+ROW	Nikola Vucevic	F/C	4800	
+ROW	Daniss Jenkins	UTIL	5800	
+ROW	Zaccharie Risacher	UTIL	4200	
+TOTAL	Total		60000	
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 95/100 entered, LEAGUE)			entry 3792477458
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #3: SportsLine (support 29%)			
+ROW	Immanuel Quickley	PG	7400	
+ROW	RJ Barrett	SG	7100	
+ROW	Cooper Flagg	SF	11600	
+ROW	Zion Williamson	PF	7800	
+ROW	Nikola Vucevic	C	4800	
+ROW	Desmond Bane	G/F	6700	
+ROW	Brandon Ingram	F/C	6600	
+ROW	Kevin Porter	UTIL	4000	
+ROW	Max Strus	UTIL	3900	
+TOTAL	Total		59900	
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 28/100 entered, LEAGUE)			entry 3792477516
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Leagues pool #4: Best 4 Avg (support 46%)			
+ROW	Devin Booker	PG	8400	
+ROW	Cam Spencer	SG	6600	
+ROW	Cooper Flagg	SF	11600	
+ROW	Julius Randle	PF	7600	
+ROW	Zach Edey	C	4400	
+ROW	Josh Giddey	G/F	6800	
+ROW	Brandon Ingram	F/C	6600	
+ROW	Kevin Porter	UTIL	4000	
+ROW	Baba Miller	UTIL	4000	
+TOTAL	Total		60000	
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 28/100 entered, LEAGUE)			entry 3792477518
+HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
+WHY	Leagues pool #5: DailyFantasyFuel (support 42%)			
+ROW	Devin Booker	PG	8400	
+ROW	Cedric Coward	SG	7600	
+ROW	Brandon Ingram	SF	6600	
+ROW	Cooper Flagg	PF	11600	
+ROW	Daniel Gafford	C	6000	
+ROW	Josh Giddey	G/F	6800	
+ROW	Brook Lopez	F/C	4700	
+ROW	Zach Edey	UTIL	4400	
+ROW	Max Strus	UTIL	3900	
+TOTAL	Total		60000	
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 28/100 entered, LEAGUE)			entry 3792477521
+HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #6: FantasyLabs (support 40%)			
+ROW	Devin Booker	PG	8400	
+ROW	Keaton Wagler	SG	4500	
+ROW	Cooper Flagg	SF	11600	
+ROW	Morez Johnson	PF	4600	
+ROW	Nikola Vucevic	C	4800	
+ROW	Immanuel Quickley	G/F	7400	
+ROW	Tristan da Silva	F/C	4500	
+ROW	Jalen Suggs	UTIL	7300	
+ROW	Josh Giddey	UTIL	6800	
+TOTAL	Total		59900	
+END				
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 24/100 entered, LEAGUE)			entry 3792477439
+HEAD	Optimal Lineup - Market	Pos	Salary	Projection
+WHY	Leagues pool #7: Market (support 39%)			
+ROW	Devin Booker	PG	8400	
+ROW	Cam Spencer	SG	6600	
+ROW	Cooper Flagg	SF	11600	
+ROW	Julius Randle	PF	7600	
+ROW	Zach Edey	C	4400	
+ROW	Jalen Green	G/F	5700	
+ROW	Brandon Ingram	F/C	6600	
+ROW	Morez Johnson	UTIL	4600	
+ROW	Keaton Wagler	UTIL	4500	
+TOTAL	Total		60000	
+END				
+ENTRY	$30K Sat NBA Floater ($10K to 1st) ($3, 11904/11904 entered - full, guaranteed, $30,000 prizes, TOURNAMENT)			entry 3792477891
+HEAD	Optimal Lineup - Max	Pos	Salary	Projection
+WHY	Tournaments pool #1: Max (support 47%)			
+ROW	Devin Booker	PG	8400	
+ROW	Desmond Bane	SG	6700	
+ROW	Cooper Flagg	SF	11600	
+ROW	Matas Buzelis	PF	5800	
+ROW	Daniel Gafford	C	6000	
+ROW	Josh Giddey	G/F	6800	
+ROW	Brandon Ingram	F/C	6600	
+ROW	Kevin Porter	UTIL	4000	
+ROW	Baba Miller	UTIL	4000	
+TOTAL	Total		59900	
+END				
