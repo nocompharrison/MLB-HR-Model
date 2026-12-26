@@ -1,8 +1,9 @@
-# NFL transcripts | week 16 | updated 2026-12-25 10:01 ET
+# NFL transcripts | week 16 | updated 2026-12-25 20:16 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 73 files in NFL/transcripts/week-16:
+# 77 files in NFL/transcripts/week-16:
 NFL/transcripts/week-16/2XgxoU2pIhg_SGPN_Panthers_vs_Steelers_Prediction_Picks_Best_Bets_NFL_Week_16.txt
 NFL/transcripts/week-16/3CmrgMApqrY_FantasyAlarm_Week_16_Waiver_Wire_Adds_For_Fantasy_Football_Playoffs.txt
+NFL/transcripts/week-16/3Qa2iZ5s8Ew_BettingPros_Top_10_NFL_Player_Props_Picks_for_Week_16_Prop_Bets_TD_Scorers_2026.txt
 NFL/transcripts/week-16/54Iv5AzIUXw_BettingPros_BEST_BETS_for_Holiday_Football_NFL_Picks_Predictions_for_Christmas_Eve.txt
 NFL/transcripts/week-16/6puNZEn8kkw_SGPN_Rams_vs_Seahawks_Prediction_Picks_Best_Bets_NFL_Week_16.txt
 NFL/transcripts/week-16/7G-OY-jBX1E_SportsLine_College_Football_Bowl_Bets_NBA_Picks_NFL_Bets_Early_Edge.txt
@@ -30,6 +31,7 @@ NFL/transcripts/week-16/NxkfmnH6HzM_FantasyAlarm_NFL_DFS_Week_16_DraftKings_Chea
 NFL/transcripts/week-16/OAXHuEwNNSo_PickDawgz_HOUSTON_TEXANS_VS_PHILADELPHIA_EAGLES_FREE_NFL_PICK_PREDICTION_The_Yan.txt
 NFL/transcripts/week-16/OwKWD__EzZg_SGPN_Buccaneers_vs_Falcons_Prediction_Picks_Best_Bets_NFL_Week_16.txt
 NFL/transcripts/week-16/P0CHtHNVXSE_FantasyAlarm_Week_16_NFL_DFS_Picks_Props_and_YOUR_Start_Sit_Questions.txt
+NFL/transcripts/week-16/P2EzXaxjn70_RotoGrinders_6_Fantastic_NFL_Week_16_DFS_Picks_for_DraftKings_FanDuel.txt
 NFL/transcripts/week-16/PBRV36hLrew_SGPN_Chargers_vs_Dolphins_Prediction_Picks_Best_Bets_NFL_Week_16.txt
 NFL/transcripts/week-16/PLwYL07huU4_SGPN_Packers_vs_Bears_Prediction_Picks_Best_Bets_NFL_Week_16.txt
 NFL/transcripts/week-16/PcupMEwHvsc_TheAudible_Fantasy_Football_Playoff_Waiver_Wire_Will_Howard_Emanuel_Wilson_the_ne.txt
@@ -62,7 +64,9 @@ NFL/transcripts/week-16/ktCGVzkPATE_PickDawgz_NFL_Week_16_Picks_Today_12_25_26_B
 NFL/transcripts/week-16/lJ1oJGmMAu8_SGPN_Bills_vs_Broncos_Prediction_Picks_Best_Bets_NFL_Week_16.txt
 NFL/transcripts/week-16/mXMoUF0npTA_SGPN_Jaguars_vs_Cowboys_Prediction_Picks_Best_Bets_NFL_Week_16.txt
 NFL/transcripts/week-16/o85gKjrgG7o_SportsLine_NFL_Week_16_Picks_and_Player_Props_to_Take_Now.txt
+NFL/transcripts/week-16/oVAGMAd9IUo_FootballersDFS_Week_16_DFS_Picks_Betz_s_Flu_Game_Fantasy_Football_DFS_Betting.txt
 NFL/transcripts/week-16/pbmr96Qe61M_PickDawgz_EAGLES_VS_TEXANS_12_24_26_NFL_FREE_VALUE_PLAY_OF_THE_DAY_PICKS_PREDICT.txt
+NFL/transcripts/week-16/phoKQNTpqW4_Stokastic_NFL_DFS_Live_Before_Lock_Christmas_Week_16_NFL_DFS_Picks_for_DraftKing.txt
 NFL/transcripts/week-16/q_1Mcn3FNWA_Footballers_Week_16_Waivers_Streamers_Playoff_Emotions_Fantasy_Football_2026_Ep_20.txt
 NFL/transcripts/week-16/qlskQNkJJwc_PickDawgz_NFL_Alternate_Line_Prediction_12_24_26_The_Extendo_Clip.txt
 NFL/transcripts/week-16/slxkbGE87N8_FantasyAces_Best_NFL_Christmas_Picks_Bets_for_Friday_12_25.txt
@@ -77,40 +81,33 @@ NFL/transcripts/week-16/zopzmXCOer0_RotoGrinders_PICK_SIX_The_BEST_3_NFL_Games_t
 
 # this run:
 NONE    channel Footballers: nothing new in the date window (or everything already saved)
-DEFER   FootballersDFS oVAGMAd9IUo Week 16 DFS Picks + Betz’s Flu Game - Fantasy Football DFS &  (still rate-limited after a new IP - will retry next run)
+NEW     NFL/transcripts/week-16/oVAGMAd9IUo_FootballersDFS_Week_16_DFS_Picks_Betz_s_Flu_Game_Fantasy_Football_DFS_Betting.txt  (11,519 words)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-16/P2EzXaxjn70_RotoGrinders_6_Fantastic_NFL_Week_16_DFS_Picks_for_DraftKings_FanDuel.txt  (2,073 words)
 UPCOMING RotoGrinders fIW4soTLg80 Saturday 2-Gamer! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/26/26 3:45PM)
 UPCOMING RotoGrinders RbbSqWP4-W4 Giants vs. Lions MNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/28/26 7:30PM)
 UPCOMING RotoGrinders 4mAfWMBv36c Jaguars vs. Cowboys SNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 12/27/26 7:30PM)
 UPCOMING RotoGrinders E6tgAK-Erik LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (not aired yet - scheduled for 12/27/26 9:30AM)
 UPCOMING RotoGrinders eRHVhTehZgU NFL DFS Tournament Strategy for Week 16 on DraftKings & FanD  (not aired yet - scheduled for 12/26/26 2:30PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-16/dHt5MRvH69w_SGPN_Cardinals_vs_Saints_Prediction_Picks_Best_Bets_NFL_Week_16.txt  (602 words)
-NEW     NFL/transcripts/week-16/2XgxoU2pIhg_SGPN_Panthers_vs_Steelers_Prediction_Picks_Best_Bets_NFL_Week_16.txt  (1,038 words)
-NEW     NFL/transcripts/week-16/ZE8Vq6Po7Qs_SGPN_Commanders_vs_Vikings_Prediction_Picks_Best_Bets_NFL_Week_16.txt  (1,567 words)
-NEW     NFL/transcripts/week-16/vJuegY9aqdo_SGPN_Bengals_vs_Colts_Prediction_Picks_Best_Bets_NFL_Week_16.txt  (1,375 words)
-NEW     NFL/transcripts/week-16/lJ1oJGmMAu8_SGPN_Bills_vs_Broncos_Prediction_Picks_Best_Bets_NFL_Week_16.txt  (762 words)
-NEW     NFL/transcripts/week-16/PLwYL07huU4_SGPN_Packers_vs_Bears_Prediction_Picks_Best_Bets_NFL_Week_16.txt  (903 words)
-NEW     NFL/transcripts/week-16/K7EmMBdpCIs_SGPN_NFL_Week_16_Locks_Dogs_Teasers_Best_Bets.txt  (794 words)
-NEW     NFL/transcripts/week-16/BhEIY7svrP4_SGPN_Texans_vs_Eagles_Prediction_Picks_Best_Bets_NFL_Week_16.txt  (947 words)
-UPCOMING SGPNPropcast tLiSn01aj6A NFL Week 16 Player Props - 12/25/26  (not aired yet - scheduled for 12/25/26 1:00PM)
+NONE    channel SGPN: nothing new in the date window (or everything already saved)
+NOCAPS  SGPNPropcast tLiSn01aj6A NFL Week 16 Player Props - 12/25/26  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel TheAudible: nothing new in the date window (or everything already saved)
+UPCOMING TheAudible Xm3DxXI59n4 Week 16 Ask Me Anything Livestream with Bob Harris  (not aired yet - scheduled for 12/26/26 12:00PM)
 NONE    channel PlayerProfiler: nothing new in the date window (or everything already saved)
-UPCOMING Stokastic phoKQNTpqW4 NFL DFS Live Before Lock | Christmas Week 16 NFL DFS Picks f  (not aired yet - scheduled for 12/25/26 12:00PM)
+NEW     NFL/transcripts/week-16/phoKQNTpqW4_Stokastic_NFL_DFS_Live_Before_Lock_Christmas_Week_16_NFL_DFS_Picks_for_DraftKing.txt  (8,377 words)
 UPCOMING Stokastic 9vCdvpW8-Dw NFL DFS Showdown Live Before Lock | Jaguars-Cowboys SNF Week  (not aired yet - scheduled for 12/27/26 7:20PM)
+NEW     NFL/transcripts/week-16/3Qa2iZ5s8Ew_BettingPros_Top_10_NFL_Player_Props_Picks_for_Week_16_Prop_Bets_TD_Scorers_2026.txt  (10,006 words)
 UPCOMING BettingPros s1u77r322AI Sunday NFL Week 16 Best Bets | Expert Picks, Predictions & P  (not aired yet - scheduled for 12/27/26 12:00PM)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-16/NxKpP4Y6XS0_SportsLine_Christmas_NFL_Picks_Christmas_NBA_Bets_Early_Edge.txt  (4,505 words)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-16/slxkbGE87N8_FantasyAces_Best_NFL_Christmas_Picks_Bets_for_Friday_12_25.txt  (2,737 words)
-NEW     NFL/transcripts/week-16/RIrwnOZXmQA_PickDawgz_NFL_Picks_and_Predictions_for_Today_12_25_2026_Dawg_of_the_Day.txt  (823 words)
+NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
