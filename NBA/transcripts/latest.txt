@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-26 | updated 2026-12-26 16:36 ET
+# NBA transcripts | 2026-12-26 | updated 2026-12-26 17:04 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 6 files in NBA/transcripts/2026-12-26:
 NBA/transcripts/2026-12-26/GOuNjakRDVA_CallingOurShot_Saturday_s_NBA_Best_Picks_and_Predictions_for_December_26th.txt
@@ -15,7 +15,7 @@ NONE    channel SGPNPropcast: nothing new in the date window (or everything alre
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-26/Tou9cp3mfzE_ShipItNation_NBA_DFS_Picks_Today_Saturday_12_26_NBA_DFS_Process_DraftKings_FanDuel.txt  (1,566 words)
+NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
@@ -35,4 +35,3 @@ NONE    channel FantasyAlarm: nothing new in the date window (or everything alre
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
