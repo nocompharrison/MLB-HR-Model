@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-26 16:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-26 17:07 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-5h
+6h
 Link
 ![NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8371177006f9c1c0fe1af6518d476e17c3dd9ae3-5522x3681.jpg%3Frect%3D699%2C0%2C4341%2C2148%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -44,7 +44,7 @@ Suns at Mavericks — 8 p.m. ET
 Cooper Flagg - Rebounds
 Cooper Flagg Under
 U 6.5
-+124
++114
 Dec 27 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/phoenix-suns-@-dallas-mavericks-36466051)
 Odds/lines subject to change
 [Cooper Flagg](https://sportsbook.fanduel.com/teams/nba/roster/cooper-flagg-3408) has been remarkably consistent on the glass for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster), but that consistency has often left him just short of this line. He has recorded exactly seven rebounds in six of his last 10 games, finishing below 7.5 boards in all six. Flagg also grabbed seven rebounds in a November 28 matchup with the [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/roster). The odda are steep, but his recent distribution of rebounding outcomes makes the under an option.
@@ -53,7 +53,7 @@ Grizzlies at Clippers — 10:30 p.m. ET
 Cedric Coward - Pts + Reb
 Cedric Coward Over
 O 26.5
--122
+-120
 Dec 27 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/memphis-grizzlies-@-los-angeles-clippers-36466052)
 Odds/lines subject to change
 [Cedric Coward](https://sportsbook.fanduel.com/teams/nba/roster/cedric-coward-3435) has cleared 26.5 combined points and rebounds in four of his last five outings for the [Memphis Grizzlies](https://sportsbook.fanduel.com/teams/nba/memphis-grizzlies/roster). His perimeter shooting has been particularly productive of late as he knocked down 16 three-pointers across his last three games, including five against [Toronto](https://sportsbook.fanduel.com/teams/nba/toronto-raptors/roster) in his most recent outing. That shooting surge gives Coward a path to clearing this line even if he has a modest night on the glass against the [LA Clippers](https://sportsbook.fanduel.com/teams/nba/los-angeles-clippers/roster).
@@ -97,7 +97,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
-5h
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
@@ -920,7 +920,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
-5h
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1008,7 +1008,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
-5h
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1096,7 +1096,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
-5h
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1184,7 +1184,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
-5h
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1272,7 +1272,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Saturday, Dec. 26](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
-5h
+6h
 NBA player prop bets to target today. What are the best NBA props for Saturday's games?
 [](https://www.fanduel.com/research/nba-props-today-saturday-dec-26)
 [NBA](https://www.fanduel.com/research/nba)
