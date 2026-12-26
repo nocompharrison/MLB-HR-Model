@@ -1,20 +1,20 @@
 %,PLAYER,SALARY,PROJ,POS,QB,RB,WR,TE,DST,Slate,Total,,,,Totals,,Max,Min,Exclude?,Locks?,Skip Google?,day flags (auto)
 38.43,Jahmyr Gibbs,11200,26.79,RB,,38.43,,,,Monday,Players,,Salary,Score,QB,172.09,1,1,Thursday,,,False
-7.97,Joe Burrow,8500,23.52,QB,7.97,,,,,Saturday,1216.9800000000005,,59700,143.73,RB,327.10999999999996,3,2,Sunday,,,False
-9.68,Brock Purdy,8500,18.17,QB,9.68,,,,,Sunday,1153.9200000000014,,,,WR,414.19999999999993,4,3,Monday,,,False
+7.97,Joe Burrow,8500,23.52,QB,7.97,,,,,Saturday,1216.9800000000005,,59600,116.17999999999999,RB,327.10999999999996,3,2,Sunday,,,True
+9.68,Brock Purdy,8500,18.17,QB,9.68,,,,,Sunday,1153.9200000000014,,,,WR,414.19999999999993,4,3,Monday,,,True
 20.2,Dak Prescott,8000,20.24,QB,20.2,,,,,Sunday,9,,60000,,TE,169.7599999999999,2,1,Friday,,,False
 20.1,Trevor Lawrence,7900,24.33,QB,20.1,,,,,Sunday,,,,,DST,133.81999999999996,1,1,,,,
-15.64,Ja'Marr Chase,9300,19.9,WR,,,15.64,,,Saturday,,Optimal Lineup - SportsLine,POS,Salary,Projection,12/26/2026 10:57 AM,Roster %,,Main Only,Single Game,,
-0,Fernando Mendoza,6800,22.26,QB,0,,,,,Sunday,,Fernando Mendoza,QB,6800,22.26,Slate: Sat-Mon,0,,,,,
-19,Spencer Rattler,7200,20.13,QB,19,,,,,Sunday,,Jahmyr Gibbs,RB,11200,26.79,,38.43,,,,,
-7.64,Jared Goff,7700,19.76,QB,7.64,,,,,Monday,,Bhayshul Tuten,RB,6500,16.75,,14.8,,Tournament,Plays,Stack?,
-0,Anthony Richardson Sr.,7300,21.24,QB,0,,,,,Saturday,,Parker Washington,WR,6700,14.15,,13.8,,0.05,1,,
-8.04,Tony Pollard,7800,16.83,RB,,8.04,,,,Sunday,,Jakobi Meyers,WR,6000,11.53,,9.7,,0.1,2,,
-20.01,Christian McCaffrey,9500,18.56,RB,,20.01,,,,Sunday,,Tre Tucker,WR,5300,10.75,,3.37,,0.15,3,,
-18.1,Justin Herbert,7600,22.01,QB,18.1,,,,,Sunday,,Brock Bowers,TE,6900,15.59,,8.56,,,,,
-0.13,Cam Ward,7300,20.37,QB,0.13,,,,,Sunday,,Ashton Jeanty,FLEX,6800,16.37,,8.38,,,,,
-17.8,CeeDee Lamb,8400,16.98,WR,,,17.8,,,Sunday,,Saints,DST,3500,9.54,,8.2,,,,,
-12.43,Chuba Hubbard,9000,15.3,RB,,12.43,,,,Sunday,,Total,,59700,143.73,,,,,,,
+15.64,Ja'Marr Chase,9300,19.9,WR,,,15.64,,,Saturday,,Optimal Lineup - SportsLine,POS,Salary,Projection,12/26/2026 11:16 AM,Roster %,,Main Only,Single Game,,
+0,Fernando Mendoza,6800,22.26,QB,0,,,,,Sunday,,Anthony Richardson Sr.,QB,7300,21.24,Slate: Sat-Mon,0,,,,,
+19,Spencer Rattler,7200,20.13,QB,19,,,,,Sunday,,Jonathan Taylor,RB,8200,14.34,,10.19,,,,,
+7.64,Jared Goff,7700,19.76,QB,7.64,,,,,Monday,,Chase Brown,RB,7400,11.33,,5.8,,Tournament,Plays,Stack?,
+0,Anthony Richardson Sr.,7300,21.24,QB,0,,,,,Saturday,,Ja'Marr Chase,WR,9300,19.9,,15.64,,0.05,1,,
+8.04,Tony Pollard,7800,16.83,RB,,8.04,,,,Sunday,,Tee Higgins,WR,7400,13.88,,13.47,,0.1,2,,
+20.01,Christian McCaffrey,9500,18.56,RB,,20.01,,,,Sunday,,Quez Watkins,WR,4000,5.27,,1.3,,0.15,3,,
+18.1,Justin Herbert,7600,22.01,QB,18.1,,,,,Sunday,,Tyler Warren,TE,5500,10.31,,3.48,,,,,
+0.13,Cam Ward,7300,20.37,QB,0.13,,,,,Sunday,,T.J. Hockenson,FLEX,5600,9.39,,4.82,,,,,
+17.8,CeeDee Lamb,8400,16.98,WR,,,17.8,,,Sunday,,Vikings,DST,4900,10.52,,5.15,,,,,
+12.43,Chuba Hubbard,9000,15.3,RB,,12.43,,,,Sunday,,Total,,59600,116.17999999999999,,,,,,,
 17.6,Kenneth Walker III,9100,16.13,RB,,17.6,,,,Sunday,,,,,,,,,,,,
 1.8,Kirk Cousins,7500,15.62,QB,1.8,,,,,Saturday,,,,,,,,,,,,
 17.1,Patrick Mahomes,8300,16.79,QB,17.1,,,,,Sunday,,,,,,,,,,,,
