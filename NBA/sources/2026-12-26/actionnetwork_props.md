@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-3-predictions-for-saturday-december-26 | fetched: 2026-12-26 17:04 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-3-predictions-for-saturday-december-26 | fetched: 2026-12-26 18:04 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -45,7 +45,7 @@ Between the expanded workload, the pace-up environment, and a Bulls defense that
 * * *
 ![Matt Moore](https://s3.amazonaws.com/tan-user-assets/profile_images/114568/1661457155328-7708b71024af11edac721f7447fa9dba.png)
 [Matt Moore](https://www.actionnetwork.com/picks/profile/HPBasketball)
-Last 30d: 62-84-6 (-16.0u)
+Last 30d: 65-84-6 (-14.5u)
 Follow
 ![IND](https://static.sprtactn.co/teamlogos/nba/100/ind.png)
 ![OKC](https://static.sprtactn.co/teamlogos/nba/100/okc.png)
@@ -66,14 +66,14 @@ Jun 5th
 8:30 PM on ABC
 •
 115.9k bets
-OG Anunoby OR Julian Champagnie 5+ 3PM
-+330 (0.25u)
+Jalen Brunson OR Julian Champagnie 6+ 3pm
++660 (0.25u)
 Copy Bet
 OG Anunoby OR Julian Champagnie 4+ 3s
 +120 (0.55u)
 Copy Bet
-Jalen Brunson OR Julian Champagnie 6+ 3pm
-+660 (0.25u)
+OG Anunoby OR Julian Champagnie 5+ 3PM
++330 (0.25u)
 Copy Bet
 Josh Hart MORE assists than Stephon Castle
 +208 (1.1u)
@@ -117,7 +117,7 @@ About the Author
 Matt Moore has been covering the NBA since 2007, working for AOL FanHouse, NBC Sports and CBS Sports before joining Action Network at its inception.
 Follow on Action App[Follow @MattMooreTAN on X](https://x.com/MattMooreTAN)
 Last 30d:
-62-84-6 (-16.0u), -19.31% ROI
+65-84-6 (-14.5u), -17.14% ROI
 ![Author Profile](https://images.actionnetwork.com/blog/2021/06/joedellera-new-100x100.jpg)
 About the Author
 Joe Dellera is a Contributor for the Action Network and an attorney in the State of New Jersey. He is an avid sports fan and focuses on the NBA. Joe loves a good dad joke; however, he still can’t find any humor in the Knicks. He’s always cutting carbs, but let’s get this bread.
@@ -143,37 +143,37 @@ Yves Missi Under 7.5 Points & Assists (-115)
 NBA
 [NBA Best Bets for Mavericks vs Suns, Bulls vs Pistons, More (Saturday, December 26)](https://www.actionnetwork.com/nba/nba-best-bets-for-mavericks-vs-suns-bulls-vs-pistons-more-saturday-december-26)
 Matt Moore
-6 hours ago
+7 hours ago
 [![Raptors vs Magic Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Raptors-vs-Magic-12_26_26.jpg)](https://www.actionnetwork.com/nba/toronto-raptors-vs-orlando-magic-prediction-pick-odds-nba-saturday-december-26)
 NBA
 [Raptors vs Magic Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/toronto-raptors-vs-orlando-magic-prediction-pick-odds-nba-saturday-december-26)
+Matt Moore
+8 hours ago
+[![Pistons vs Bulls Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Pistons-vs-Bulls-12.26.26.jpg)](https://www.actionnetwork.com/nba/detroit-pistons-vs-chicago-bulls-prediction-pick-nba-odds-saturday-december-26)
+NBA
+[Pistons vs Bulls Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/detroit-pistons-vs-chicago-bulls-prediction-pick-nba-odds-saturday-december-26)
+Matt Moore
+8 hours ago
+[![Suns vs Mavericks Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Suns-vs-Mavericks-12_26_26.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-dallas-mavericks-prediction-pick-odds-nba-saturday-december-26)
+NBA
+[Suns vs Mavericks Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/phoenix-suns-vs-dallas-mavericks-prediction-pick-odds-nba-saturday-december-26)
+Matt Moore
+7 hours ago
+[![Grizzlies vs Clippers Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Grizzlies-vs-Clippers-12.26.26.jpg)](https://www.actionnetwork.com/nba/memphis-grizzlies-vs-los-angeles-clippers-prediction-pick-nba-odds-saturday-december-26)
+NBA
+[Grizzlies vs Clippers Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/memphis-grizzlies-vs-los-angeles-clippers-prediction-pick-nba-odds-saturday-december-26)
 Matt Moore
 7 hours ago
 [![Pelicans vs Nets Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Pelicans-vs-Nets-12.26.26.jpg)](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-brooklyn-nets-prediction-pick-nba-odds-for-saturday-december-26)
 NBA
 [Pelicans vs Nets Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-brooklyn-nets-prediction-pick-nba-odds-for-saturday-december-26)
 Matt Moore
-7 hours ago
-[![Pistons vs Bulls Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Pistons-vs-Bulls-12.26.26.jpg)](https://www.actionnetwork.com/nba/detroit-pistons-vs-chicago-bulls-prediction-pick-nba-odds-saturday-december-26)
-NBA
-[Pistons vs Bulls Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/detroit-pistons-vs-chicago-bulls-prediction-pick-nba-odds-saturday-december-26)
-Matt Moore
-7 hours ago
-[![Suns vs Mavericks Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Suns-vs-Mavericks-12_26_26.jpg)](https://www.actionnetwork.com/nba/phoenix-suns-vs-dallas-mavericks-prediction-pick-odds-nba-saturday-december-26)
-NBA
-[Suns vs Mavericks Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/phoenix-suns-vs-dallas-mavericks-prediction-pick-odds-nba-saturday-december-26)
-Matt Moore
-6 hours ago
-[![Grizzlies vs Clippers Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Grizzlies-vs-Clippers-12.26.26.jpg)](https://www.actionnetwork.com/nba/memphis-grizzlies-vs-los-angeles-clippers-prediction-pick-nba-odds-saturday-december-26)
-NBA
-[Grizzlies vs Clippers Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/memphis-grizzlies-vs-los-angeles-clippers-prediction-pick-nba-odds-saturday-december-26)
-Matt Moore
-6 hours ago
+8 hours ago
 [![Pacers vs Jazz Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Pacers-vs-Jazz-Update-12_26_26.jpg)](https://www.actionnetwork.com/nba/indiana-pacers-vs-utah-jazz-prediction-pick-odds-nba-saturday-december-26)
 NBA
 [Pacers vs Jazz Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/indiana-pacers-vs-utah-jazz-prediction-pick-odds-nba-saturday-december-26)
 Matt Moore
-8 hours ago
+9 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -183,12 +183,12 @@ Dec 25, 2026 EST
 NBA
 [Hornets vs Hawks Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/charlotte-hornets-vs-atlanta-hawks-prediction-pick-nba-odds-saturday-december-26)
 Matt Moore
-8 hours ago
+9 hours ago
 [![Trail Blazers vs Wizards Prediction, Pick, NBA Odds for Saturday, December 26](https://images.actionnetwork.com/blog/2026/12/Trail-Blazers-vs-Wizards-12_26_26_.jpg)](https://www.actionnetwork.com/nba/portland-trail-blazers-vs-washington-wizards-prediction-pick-odds-nba-saturday-december-26)
 NBA
 [Trail Blazers vs Wizards Prediction, Pick, NBA Odds for Saturday, December 26](https://www.actionnetwork.com/nba/portland-trail-blazers-vs-washington-wizards-prediction-pick-odds-nba-saturday-december-26)
 Matt Moore
-8 hours ago
+9 hours ago
 [![Cross-Sport MVP Parlay: NFL & NBA Most Valuable Player Predictions](https://images.actionnetwork.com/blog/2026/12/CrossSportMVPParlay.jpg)](https://www.actionnetwork.com/nfl/cross-sport-mvp-parlay-nfl-nba-most-valuable-player-predictions)
 NFL
 [Cross-Sport MVP Parlay: NFL & NBA Most Valuable Player Predictions](https://www.actionnetwork.com/nfl/cross-sport-mvp-parlay-nfl-nba-most-valuable-player-predictions)
@@ -196,5 +196,5 @@ Doug Kezirian
 Dec 15, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=20257839-9a22-46ee-b834-8efe251ef8a0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bf35894e-27e5-44fc-bcfb-b2c5b8ea9623&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-saturday-december-26&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=257&tw_session_id=1798318977108-315205763&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=20257839-9a22-46ee-b834-8efe251ef8a0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bf35894e-27e5-44fc-bcfb-b2c5b8ea9623&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-saturday-december-26&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=257&tw_session_id=1798318977108-315205763&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b0c0049b-20ff-4a05-a43d-ecd1273e8722&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bf35894e-27e5-44fc-bcfb-b2c5b8ea9623&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-saturday-december-26&tw_engaged_ms=7451&tw_iframe_status=0&tw_pid_src=2&tw_session_count=257&tw_session_id=1798318977108-315205763&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=b0c0049b-20ff-4a05-a43d-ecd1273e8722&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=bf35894e-27e5-44fc-bcfb-b2c5b8ea9623&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-saturday-december-26&tw_engaged_ms=7451&tw_iframe_status=0&tw_pid_src=2&tw_session_count=257&tw_session_id=1798318977108-315205763&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ae197c1f-2a8d-4e72-aef7-5b496807ee28&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=472b2680-c7f0-4f55-a0a3-0811b6ef235a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-saturday-december-26&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=258&tw_session_id=1798326170050-203683663&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ae197c1f-2a8d-4e72-aef7-5b496807ee28&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=472b2680-c7f0-4f55-a0a3-0811b6ef235a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-saturday-december-26&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=258&tw_session_id=1798326170050-203683663&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bd102887-bb4c-401c-b0d2-0f8752ab47a7&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=472b2680-c7f0-4f55-a0a3-0811b6ef235a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-saturday-december-26&tw_engaged_ms=7409&tw_iframe_status=0&tw_pid_src=2&tw_session_count=258&tw_session_id=1798326170050-203683663&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=bd102887-bb4c-401c-b0d2-0f8752ab47a7&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=472b2680-c7f0-4f55-a0a3-0811b6ef235a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-saturday-december-26&tw_engaged_ms=7409&tw_iframe_status=0&tw_pid_src=2&tw_session_count=258&tw_session_id=1798326170050-203683663&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
