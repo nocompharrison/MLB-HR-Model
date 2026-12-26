@@ -1,44 +1,44 @@
 0,PLAYER,SALARY,PROJ,POS,PG,SG,SF,PF,PG/SG,SG/SF,SF/PF,PF/C,C,Team,,,,,Total,,Max,Min,,All (Exclude?),Count,,Locks?,Skip Google,Today's Schedule
-0,Cooper Flagg,11600,53.7,SF/PF,,46165,,,,,0,,,DAL,,Salary,Score,Players,PG,1,2,2,,ATL,0,,,,Portland Trail Blazers vs Washington Wizards 1:00p
-0,Devin Booker,8400,40.3,PG,0,,,,,,,,,PHO,,60000,307.1,24442,SG,46165,2,2,,BKN,1,,,,Charlotte Hornets vs Atlanta Hawks 3:30p
-0,Ausar Thompson,7800,37.1,SF/SG,,,,,,0,,,,DET,,,,,SF,0,2,2,,BOS,0,3,,,Indiana Pacers vs Utah Jazz 5:00p
-0,Cedric Coward,7600,32,SG/SF,,,,,,0,,,,MEM,,60000,,9,PF,1,2,2,,CHA,0,2,,,New Orleans Pelicans vs Brooklyn Nets 6:00p
+1,Cooper Flagg,11600,53.7,SF/PF,,46165,,,,,1,,,DAL,,Salary,Score,Players,PG,2,2,2,,ATL,0,,,,Portland Trail Blazers vs Washington Wizards 1:00p
+0,Devin Booker,8400,40.3,PG,0,,,,,,,,,PHO,,59900,318.9,24442,SG,46166,2,2,,BKN,0,,,,Charlotte Hornets vs Atlanta Hawks 3:30p
+0,Ausar Thompson,7800,37.1,SF/SG,,,,,,0,,,,DET,,,,,SF,1,2,2,,BOS,0,4,,,Indiana Pacers vs Utah Jazz 5:00p
+0,Cedric Coward,7600,32,SG/SF,,,,,,0,,,,MEM,,60000,,9,PF,1,2,2,,CHA,0,3,,,New Orleans Pelicans vs Brooklyn Nets 6:00p
 0,Julius Randle,7600,33.2,PF,,,,0,,,,,,BKN,,,,,C,1,1,1,,CHI,0,46170,,,Toronto Raptors vs Orlando Magic 7:00p
-1,Zion Williamson,7800,37.5,PF,,,,1,,,,,,NO,,,,,PG/SG,3,4,2,,CLE,0,46169,,,Detroit Pistons vs Chicago Bulls 8:00p
-0,Cameron Boozer,7000,34,PF,,,,0,,,,,,MEM,,,,,SG/SF,46167,4,1,,DAL,1,2,,,Phoenix Suns vs Dallas Mavericks 8:00p
-0,Anthony Black,6200,31.1,PG/SG,,,,,0,,,,,ORL,,,,,SF/PF,2,4,1,,DEN,0,3,,,Memphis Grizzlies vs Los Angeles Clippers 10:30p
-0,Josh Giddey,6800,32.5,PG,0,,,,,,p,,,CHI,,,,,PF/C,2,3,1,,DET,1,46169,,,
-1,Michael Porter,6800,31.1,SF/PF,,,,,,,1,,,NO,,,,,Total,46174,46168,,,GSW,0,3,,,
-0,Immanuel Quickley,7400,38.5,PG,0,,,,,,,,,TOR,Optimal Lineup - SportsLine,Pos,Salary,Projection,12/25/26 11:52 AM,,,,,HOU,0,,,,
-0,Daniel Gafford,6000,25.3,C,,,,,,,,,0,DAL,Shai Gilgeous-Alexander,PG,10200,46.7,,,,,,IND,0,,,,
-1,Cam Spencer,6600,32.2,SG/PG,,,,,1,,,,,MEM,Quentin Grimes,SG,4900,26.6,,,,,,LAC,2,,,,
-0,RJ Barrett,7100,37.3,SG/SF,,,,,,0,,,,TOR,Yaxel Lendeborg,SF,7200,36.8,,,,,,LAL,0,,,,
-0,Miles Bridges,6500,27.7,PF,,,,0,,,,,,PHO,LeBron James,PF,7700,40.5,,,,,,MEM,1,,,,
-0,Trey Murphy,6400,32.3,SG/SF,,,,,,0,,,,BKN,Rudy Gobert,C,6100,31.1,,,,,,MIA,0,,,,
-0,Desmond Bane,6700,37.7,SG,,0,,,,,,,,ORL,Tyrese Maxey,G/F,8300,41.8,,,,,,MIL,0,,,,
-0,Jalen Suggs,7300,35.4,PG,0,,,,,,,,,ORL,Jaylen Brown,F/C,7100,35.8,,,,,,MIN,0,,,,
-0,Brandon Ingram,6600,37.6,SF,,,0,,,,,,,LAC,Cameron Johnson,UTIL,4600,24.2,,,,,,NO,3,,,,
-0,Jakob Poeltl,5200,26.1,C,,,,,,,,,0,TOR,Collin Sexton,UTIL,3900,23.6,,,,,,NY,0,,,,
-0,Collin Murray-Boyles,7500,30.5,PF/C,,,,,,,,0,,TOR,Total,,60000,307.1,,,,,,OKC,0,,,,
-0,Norman Powell,6300,26.6,SG,,0,,,,,,,,CHI,,,,,,,,,,ORL,0,,,,
-1,Jeremiah Fears,6400,32.2,PG,1,,,,,,,,,NO,,,,,,,,,,PHI,0,,,,
-1,Day'Ron Sharpe,6100,28.4,C,,,,,,,,,1,BKN,,,,,,,,,,PHO,0,,,,
+1,Zion Williamson,7800,37.5,PF,,,,1,,,,,,NO,,,,,PG/SG,2,4,2,,CLE,0,46168,,,Detroit Pistons vs Chicago Bulls 8:00p
+0,Cameron Boozer,7000,34,PF,,,,0,,,,,,MEM,,,,,SG/SF,46168,4,1,,DAL,1,3,,,Phoenix Suns vs Dallas Mavericks 8:00p
+0,Anthony Black,6200,31.1,PG/SG,,,,,0,,,,,ORL,,,,,SF/PF,3,4,1,,DEN,0,2,,,Memphis Grizzlies vs Los Angeles Clippers 10:30p
+0,Josh Giddey,6800,32.5,PG,0,,,,,,p,,,CHI,,,,,PF/C,1,3,1,,DET,0,46168,,,
+0,Michael Porter,6800,31.1,SF/PF,,,,,,,0,,,NO,,,,,Total,46174,46168,,,GSW,0,2,,,
+1,Immanuel Quickley,7400,38.5,PG,1,,,,,,,,,TOR,Optimal Lineup - SportsLine,Pos,Salary,Projection,12/26/26 1:15 PM,,,,,HOU,0,,,,
+0,Daniel Gafford,6000,25.3,C,,,,,,,,,0,DAL,Immanuel Quickley,PG,7400,38.5,,,,,,IND,0,,,,
+0,Cam Spencer,6600,32.2,SG/PG,,,,,0,,,,,MEM,RJ Barrett,SG,7100,37.3,,,,,,LAC,2,,,,
+1,RJ Barrett,7100,37.3,SG/SF,,,,,,1,,,,TOR,Cooper Flagg,SF,11600,53.7,,,,,,LAL,0,,,,
+0,Miles Bridges,6500,27.7,PF,,,,0,,,,,,PHO,Zion Williamson,PF,7800,37.5,,,,,,MEM,0,,,,
+0,Trey Murphy,6400,32.3,SG/SF,,,,,,0,,,,BKN,Nikola Vucevic,C,4800,27.2,,,,,,MIA,0,,,,
+1,Desmond Bane,6700,37.7,SG,,1,,,,,,,,ORL,Desmond Bane,G/F,6700,37.7,,,,,,MIL,0,,,,
+0,Jalen Suggs,7300,35.4,PG,0,,,,,,,,,ORL,Brandon Ingram,F/C,6600,37.6,,,,,,MIN,0,,,,
+1,Brandon Ingram,6600,37.6,SF,,,1,,,,,,,LAC,Kevin Porter,UTIL,4000,27,,,,,,NO,1,,,,
+0,Jakob Poeltl,5200,26.1,C,,,,,,,,,0,TOR,Max Strus,UTIL,3900,22.4,,,,,,NY,0,,,,
+0,Collin Murray-Boyles,7500,30.5,PF/C,,,,,,,,0,,TOR,Total,,59900,318.9,,,,,,OKC,0,,,,
+0,Norman Powell,6300,26.6,SG,,0,,,,,,,,CHI,,,,,,,,,,ORL,3,,,,
+0,Jeremiah Fears,6400,32.2,PG,0,,,,,,,,,NO,,,,,,,,,,PHI,0,,,,
+0,Day'Ron Sharpe,6100,28.4,C,,,,,,,,,0,BKN,,,,,,,,,,PHO,0,,,,
 0,Daniss Jenkins,5800,29.7,PG/SG,,,,,0,,,,,DET,,,,,,,,,,POR,0,,,,
 0,Aaron Gordon,4900,27.1,PF,,,,0,,,,,,LAC,,,,,,,,,,SAC,0,,,,
 0,Wendell Carter,5600,29.1,C,,,,,,,,,0,ORL,,,,,,,,,,SA,0,,,,
-0,Matas Buzelis,5800,27.2,SF/PF,,,,,,,0,,,CHI,,,,,,,,,,TOR,0,,,,
+0,Matas Buzelis,5800,27.2,SF/PF,,,,,,,0,,,CHI,,,,,,,,,,TOR,2,,,,
 0,Dejounte Murray,5700,27.6,PG,0,,,,,,,,,PHO,,,,,,,,,,UTA,0,,,,
 0,Mikel Brown,5700,27.3,PG,0,,,,,,,,,BKN,,,,,,,,,,WAS,0,,,,
-1,Keaton Wagler,4500,25.2,SG/PG,,,,,1,,,,,LAC,,,,,,,,,,,9,,,,
+0,Keaton Wagler,4500,25.2,SG/PG,,,,,0,,,,,LAC,,,,,,,,,,,9,,,,
 0,Derik Queen,5500,25.3,PF/C,,,,,,,,0,,NO,,,,,,,,,,,,,,,
 0,Duncan Robinson,4900,23,SG/SF,,,,,,0,,,,DET,,,,,,,,,,,,,,,
-0,Nikola Vucevic,4800,27.2,C,,,,,,,,,0,ORL,,,,,,,,,,,,,,,
+1,Nikola Vucevic,4800,27.2,C,,,,,,,,,1,ORL,,,,,,,,,,,,,,,
 1,Max Strus,3900,22.4,SG/SF,,,,,,1,,,,LAC,,,,,,,,,,,,,,,
-1,Zaccharie Risacher,4200,18.9,SF/SG,,,,,,1,,,,DAL,,,,,,,,,,,,,,,
+0,Zaccharie Risacher,4200,18.9,SF/SG,,,,,,0,,,,DAL,,,,,,,,,,,,,,,
 0,Isaiah Joe,5400,25.4,SG/SF,,,,,,0,,,,DET,,,,,,,,,,,,,,,
 0,Paul Reed,5100,21.9,C,,,,,,,,,0,DET,,,,,,,,,,,,,,,
 0,Caleb Martin,4100,19.3,SG,,0,,,,,,,,DAL,,,,,,,,,,,,,,,
-1,John Collins,5300,29,PF/C,,,,,,,,1,,DET,Last Data Scrape: 12/26/2026 1:13:24 PM,,,,,,,,,,,,,,
+0,John Collins,5300,29,PF/C,,,,,,,,0,,DET,Last Data Scrape: 12/26/2026 1:13:24 PM,,,,,,,,,,,,,,
 0,Tristan da Silva,4500,22,SF/PF,,,,,,,0,,,ORL,,,,,,,,,,,,,,,
 0,Jamal Shead,4800,25.6,PG/SG,,,,,0,,,,,TOR,,,,,,,,,,,,,,,
 0,Zach Edey,4400,21.2,C,,,,,,,,,0,MEM,,,,,,,,,,,,,,,
@@ -47,7 +47,7 @@
 0,Brook Lopez,4700,26.8,C,,,,,,,,,0,LAC,,,,,,,,,,,,,,,
 0,Morez Johnson,4600,23.5,PF,,,,0,,,,,,DAL,,,,,,,,,,,,,,,
 0,Nic Claxton,4600,22.94,C,,,,,,,,,0,CHI,,,,,,,,,,,,,,,
-0,Kevin Porter,4000,27,PG,0,,,,,,,,,ORL,,,,,,,,,,,,,,,
+1,Kevin Porter,4000,27,PG,1,,,,,,,,,ORL,,,,,,,,,,,,,,,
 0,Danny Wolf,4700,19.4,PF/C,,,,,,,,0,,BKN,,,,,,,,,,,,,,,
 0,Kevin Huerter,4400,22.3,SG/SF,,,,,,0,,,,DET,,,,,,,,,,,,,,,
 0,Saddiq Bey,5100,19.9,SF,,,0,,,,,,,NO,,,,,,,,,,,,,,,
