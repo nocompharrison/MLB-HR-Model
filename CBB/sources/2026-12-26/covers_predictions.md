@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/picks/ncaab | fetched: 2026-12-26 11:17 ET -->
+<!-- source: https://www.covers.com/picks/ncaab | fetched: 2026-12-26 17:10 ET -->
 
 Filters 
 Reset
@@ -40,7 +40,7 @@ Our experts and prediction models are hard at work analyzing the data. Check bac
 ##  Latest headlines [ Read more ](https://www.covers.com/ncaab)
 ![](https://img.covers.com/cms/covers/789c6aa1-eb5a-4505-be71-319a8fb7e6fb.webp)
 NCAAB
-12/25/2026 09:28 ET
+12/26/2026 03:53 ET
 [March Madness Odds 2027: Illinois Surges to the Top of the Board](https://www.covers.com/ncaab/march-madness/odds)
 [ Read more ![](https://img.covers.com/covers/icons/global-icons/arrow-right-orange.svg) ](https://www.covers.com/ncaab/march-madness/odds)
 ![](https://img.covers.com/cms/covers/7b641e8b-c509-408c-a6ea-9f97c0c5d6af.webp)

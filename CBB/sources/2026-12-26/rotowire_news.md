@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-26 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-26 17:10 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,14 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Oregon State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oregon-State.png?v=16)
+[Chisom Okpara](https://www.rotowire.com/cbasketball/player/chisom-okpara-21035)
+Signs with Oregon State
+**F** Oregon State
+December 26, 2026
+Okpara has signed with Oregon State as a second-semester addition, [Joe Tipton of On3.com](https://x.com/JoeTipton/status/2136941089240273250) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Tulsa](https://assets.rotowire.com/images/teamlogo/cbasketball/Tulsa.png?v=16)
 [Brent Moss](https://www.rotowire.com/cbasketball/player/brent-moss-25869)
 Faces off-court issue
@@ -208,15 +216,6 @@ Misses Tuesday's contest
 Undisclosed
 December 23, 2026
 Perry didn't play in Tuesday's 68-56 win over UC Santa Barbara due to an injury suffered Saturday against Sacramento State, [Jackson Moore of 247Sports.com](https://247sports.com/college/fresno-state/article/fresno-state-basketball-ucsb-recap-rebounds-with-best-win-of-season-68-56-uc-santa-barbara-294775038/) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Fresno State](https://assets.rotowire.com/images/teamlogo/cbasketball/Fresno-State.png?v=16)
-[Bradey Henige](https://www.rotowire.com/cbasketball/player/bradey-henige-24686)
-Sidelined with injury
-**F** Fresno State
-Undisclosed
-December 23, 2026
-Henige missed Tuesday's 68-56 win over UC Santa Barbara due to an injury sustained Saturday against Sacramento State, [Jackson Moore of 247Sports.com](https://247sports.com/college/fresno-state/article/fresno-state-basketball-ucsb-recap-rebounds-with-best-win-of-season-68-56-uc-santa-barbara-294775038/) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
