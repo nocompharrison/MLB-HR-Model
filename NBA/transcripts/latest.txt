@@ -1,9 +1,10 @@
-# NBA transcripts | 2026-12-26 | updated 2026-12-26 11:07 ET
+# NBA transcripts | 2026-12-26 | updated 2026-12-26 16:06 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 4 files in NBA/transcripts/2026-12-26:
+# 5 files in NBA/transcripts/2026-12-26:
 NBA/transcripts/2026-12-26/GOuNjakRDVA_CallingOurShot_Saturday_s_NBA_Best_Picks_and_Predictions_for_December_26th.txt
 NBA/transcripts/2026-12-26/LU1TcVRBgT8_LockedOnNBA_GAME_NIGHT_WEMBY_40_BALL_ON_CHRISTMAS_Celtics_Title_FAVORITES.txt
 NBA/transcripts/2026-12-26/PgIh9M7iYSg_PickDawgz_NBA_Picks_Today_12_26_26_Saturday_NBA_Bets_are_ON_DECK.txt
+NBA/transcripts/2026-12-26/bM4g-1Y4Xt8_PickDawgz_NBA_Picks_Saturday_12_26_26_Jay_s_NBA_Jam_Session.txt
 NBA/transcripts/2026-12-26/oKOnwixccHI_PickDawgz_TORONTO_RAPTORS_VS_ORLANDO_MAGIC_FREE_NBA_PICK_PREDICTION_The_Yang_Ang.txt
 
 # this run:
@@ -18,10 +19,10 @@ NONE    channel DFSArmy: nothing new in the date window (or everything already s
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-26/LU1TcVRBgT8_LockedOnNBA_GAME_NIGHT_WEMBY_40_BALL_ON_CHRISTMAS_Celtics_Title_FAVORITES.txt  (6,620 words)
+NONE    channel LockedOnNBA: nothing new in the date window (or everything already saved)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-26/GOuNjakRDVA_CallingOurShot_Saturday_s_NBA_Best_Picks_and_Predictions_for_December_26th.txt  (2,900 words)
+NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
@@ -31,7 +32,6 @@ NONE    channel SlopRules: nothing new in the date window (or everything already
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-26/oKOnwixccHI_PickDawgz_TORONTO_RAPTORS_VS_ORLANDO_MAGIC_FREE_NBA_PICK_PREDICTION_The_Yang_Ang.txt  (463 words)
-NEW     NBA/transcripts/2026-12-26/PgIh9M7iYSg_PickDawgz_NBA_Picks_Today_12_26_26_Saturday_NBA_Bets_are_ON_DECK.txt  (2,585 words)
+NEW     NBA/transcripts/2026-12-26/bM4g-1Y4Xt8_PickDawgz_NBA_Picks_Saturday_12_26_26_Jay_s_NBA_Jam_Session.txt  (1,224 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
