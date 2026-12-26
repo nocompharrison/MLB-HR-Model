@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-26 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-26 18:34 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -22,36 +22,36 @@ Saturday, December 26 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (CHA @ ATL) Brooklyn Nets (NOP @ BKN) Charlotte Hornets (CHA @ ATL) Chicago Bulls (DET @ CHI) Dallas Mavericks (PHX @ DAL) Detroit Pistons (DET @ CHI) Indiana Pacers (IND @ UTA) Los Angeles Clippers (MEM @ LAC) Memphis Grizzlies (MEM @ LAC) New Orleans Pelicans (NOP @ BKN) Orlando Magic (TOR @ ORL) Phoenix Suns (PHX @ DAL) Portland Trail Blazers (POR @ WSH) Toronto Raptors (TOR @ ORL) Utah Jazz (IND @ UTA) Washington Wizards (POR @ WSH)
 Toronto RaptorsTOR @ ORL - 7:00 PM ET
+**[Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)** _C_ _Top_ 6:27 PM ET
+#### Cleared to play Saturday
+Poeltl (oblique) is available for Saturday's game versus Orlando, Zulfi Sheikh reports.
+Analysis
+Poeltl missed the last three games because of an oblique issue but has been cleared to get back on the floor for Saturday's meeting with Orlando. It's unclear if the veteran will return to the starting lineup. However, regardless of Poeltl's role, his presence could lower the statistical ceiling of the red-hot Collin Murray-Boyles.
+Dallas MavericksPHX @ DAL - 8:00 PM ET
+**[Tarik Biberovic](https://www.rotowire.com/basketball/player/tarik-biberovic-6082)** _F_ 6:18 PM ET
+#### Available vs. Phoenix Saturday
+Biberovic (heel) is available for Saturday's game against the Suns.
+Analysis
+Biberovic is ready and available to make his NBA debut following a 29-game absence due to right heel bursitis. Although he'll suit up for the first time this season, Biberovic could struggle to crack the Mavericks' frontcourt rotation, so it's best to temper expectations until we see him in game action.
+Dallas MavericksPHX @ DAL - 8:00 PM ET
+**[Naji Marshall](https://www.rotowire.com/basketball/player/naji-marshall-5204)** _F_ 6:15 PM ET
+#### Available to face Phoenix
+Marshall (shoulder) is available for Saturday's game against the Suns.
+Analysis
+Marshall didn't play in Wednesday's 117-111 win over Sacramento due to a shoulder stinger. He was back on the injury report for Saturday's meeting with the Suns, though after being upgraded to probable, he now has the green light to suit up. The 28-year-old has appeared in 25 regular-season games for the Mavericks during the 2026-27 campaign, averaging 10.2 points, 2.4 rebounds, 2.8 assists and 1.6 steals over 22.6 minutes per outing.
+Atlanta HawksCHA @ ATL - 3:30 PM ET
+**[Dyson Daniels](https://www.rotowire.com/basketball/player/dyson-daniels-5385)** _G_ _Top_ 6:08 PM ET
+#### Erupts for season-high 22 points in loss
+Daniels tallied 22 points (10-16 FG, 2-4 3Pt), 14 rebounds, four assists and three steals across 35 minutes during Saturday's 111-107 loss to the Hornets.
+Analysis
+Daniels' 22 points are a new season high, marking just his second outing with 20 or more through 30 games, and he scored more Saturday than his last three contests combined. He recorded his eighth double-double on the year and swiped at least three steals for the fifth consecutive game. Daniels will continue to provide solid contributions across the board, and he'll be tasked with more offensive responsibilities while Jalen Johnson (ankle) remains sidelined.
+Toronto RaptorsTOR @ ORL - 7:00 PM ET
 **[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)** _F_ OUT5:59 PM ET
 #### Out Saturday
 Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.
 Analysis
 Battle will miss a second consecutive contest due to a left ankle injury, and his next opportunity to play will come Monday against the Pelicans. With the 25-year-old forward sidelined, Collin Murray-Boyles and Allen Graves are candidates for an uptick in minutes.
-New Orleans PelicansNOP @ BKN - 6:00 PM ET
-**[Yves Missi](https://www.rotowire.com/basketball/player/yves-missi-6268)** _C_ 5:53 PM ET
-#### Coming off bench Saturday
-Missi will come off the bench for Saturday's game against the Nets.
-Analysis
-Missi will come off the bench for the first time this season, as veteran DeAndre Jordan will replace the former in the starting unit. Missi hasn't offered much in terms of fantasy production as a starter, so maybe a shift to a reserve role can breathe some life into his underwhelming campaign through 20 outings.
-New Orleans PelicansNOP @ BKN - 6:00 PM ET
-**[Bryce McGowens](https://www.rotowire.com/basketball/player/bryce-mcgowens-5719)** _G_ 5:48 PM ET
-#### Moving back to bench
-McGowens is not in the starting lineup for Saturday's game against the Nets.
-Analysis
-McGowens finished with nine points (4-8 FG, 0-2 3Pt, 1-2 FT), one rebound and one assist over 23 minutes during Wednesday's 108-98 loss to Oklahoma City. He's started just three games this season, and when he comes off the bench, he averages 4.7 points and 1.3 boards in 12.7 minutes per game while shooting 38.9 percent from three-point range.
-New Orleans PelicansNOP @ BKN - 6:00 PM ET
-**[DeAndre Jordan](https://www.rotowire.com/basketball/player/deandre-jordan-2929)** _C_ 5:48 PM ET
-#### Starting vs. Brooklyn
-Jordan will start Saturday's game against the Nets.
-Analysis
-Jordan will rejoin the first unit for the first time since Nov. 30. As a starter this season (four games), the veteran center has averaged 5.3 points, 8.0 rebounds and 1.0 assists across 19.0 minutes per tilt.
-Detroit PistonsDET @ CHI - 8:00 PM ET
-**[Cade Cunningham](https://www.rotowire.com/basketball/player/cade-cunningham-5336)** _G_ OUT _Top_ 5:11 PM ET
-#### Progressing to on-court activity
-Cunningham (knee) has progressed to on-court basketball activity and will be re-evaluated in two weeks.
-Analysis
-Cunningham hasn't played since Nov. 22 due to right knee tendinopathy. He'll miss at least the next couple of weeks while he continues the recovery process, and Detroit will provide another update in two weeks. Daniss Jenkins and Ausar Thompson will likely keep operating as the primary playmakers until Cunningham returns to game action.
-Show 5 more (30 remaining)
+Show 5 more (34 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -89,7 +89,7 @@ Main slatesMain - 4 games - 6:00 PMMain - 2 games - 1:00 PMMain - 3 games - 8:00
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Kevin PorterORL - PG  | vs TOR  | $4,300  | 25  | 26.6  | **6.19**  |  
+| 1  |  Kevin PorterORL - PG  | vs TOR  | $4,300  | 25  | 26.7  | **6.20**  |  
 | 2  |  Dejounte MurrayPHX - PG  | @ DAL  | $4,900  | 29  | 29.0  | **5.93**  |  
 | 3  |  Santi AldamaDAL - PF  | vs PHX  | $4,200  | 25  | 23.6  | **5.61**  |  
 | 4  |  Morez JohnsonDAL - PF  | vs PHX  | $4,700  | 27  | 24.6  | **5.24**  |  
@@ -107,7 +107,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Early · Today · 1:00 PM ET · 2 games — 39 players projected Main · Today · 6:00 PM ET · 4 games — 88 players projected Night · Today · 8:00 PM ET · 3 games — 68 players projected Early · Sun 12/27 · 6:00 PM ET · 5 games — 51 players projected Main · Sun 12/27 · 7:00 PM ET · 6 games — 68 players projected Turbo · Sun 12/27 · 8:00 PM ET · 2 games — 13 players projected Night · Sun 12/27 · 9:00 PM ET · 2 games — 24 players projected Today · 3:30 PM ET · CHA@ATL single game — 19 players projected Today · 5:00 PM ET · IND@UTA single game — 23 players projected Today · 6:00 PM ET · NOP@BKN single game — 24 players projected Today · 7:00 PM ET · TOR@ORL single game — 20 players projected Today · 10:30 PM ET · MEM@LAC single game — 24 players projected Sun 12/27 · 3:30 PM ET · OKC@HOU single game — projections not yet available Sun 12/27 · 7:00 PM ET · ATL@SAS single game — 10 players projected Sun 12/27 · 9:00 PM ET · MEM@LAL single game — 11 players projected
+Slate Early · Today · 1:00 PM ET · 2 games — 39 players projected Main · Today · 6:00 PM ET · 4 games — 89 players projected Night · Today · 8:00 PM ET · 3 games — 68 players projected Early · Sun 12/27 · 6:00 PM ET · 5 games — 51 players projected Main · Sun 12/27 · 7:00 PM ET · 6 games — 68 players projected Turbo · Sun 12/27 · 8:00 PM ET · 2 games — 13 players projected Night · Sun 12/27 · 9:00 PM ET · 2 games — 24 players projected Today · 3:30 PM ET · CHA@ATL single game — 19 players projected Today · 5:00 PM ET · IND@UTA single game — 23 players projected Today · 6:00 PM ET · NOP@BKN single game — 24 players projected Today · 7:00 PM ET · TOR@ORL single game — 21 players projected Today · 10:30 PM ET · MEM@LAC single game — 24 players projected Sun 12/27 · 3:30 PM ET · OKC@HOU single game — projections not yet available Sun 12/27 · 7:00 PM ET · ATL@SAS single game — 10 players projected Sun 12/27 · 9:00 PM ET · MEM@LAL single game — 11 players projected
 TeamAll BKN CHI DAL DET NOP ORL PHX TOR
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -116,28 +116,28 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−20−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MurrayRisacherBlackHuerterCollinsAldama
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)RisacherBlackSharpeAldamaMurrayFears
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** NOP@BKN, DET@CHI, PHX@DAL, TOR@ORL  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Dejounte MurrayPHX · PG · PHX@DAL  | $4,900  | 8.2  | 29.0  | **43.7**  |   | +11.6  | +10  | 94  |  
-| 2  |  Zaccharie RisacherDAL · SG/SF · PHX@DAL  | $5,000  | 5.6  | 24.8  | **38.8**  |   | +6.1  | +13  | 90  |  
-| 3  |  Anthony BlackORL · SG/SF · TOR@ORL  | $6,000  | 11.2  | 30.3  | **46.9**  |   | +7.5  | +8  | 87  |  
-| 4  |  Day'Ron SharpeBKN · C · NOP@BKN  | $6,200  | 13.3  | 32.0  | **49.8**  |   | +9.0  | +7  | 86  |  
-| 5  |  Kevin HuerterDET · SG/SF · DET@CHI  | $4,500  | 3.8  | 21.5  | **33.8**  |   | +4.3  | +11  | 85  |  
-| 6  |  John CollinsDET · PF/C · DET@CHI  | $5,100  | 10.2  | 26.4  | **42.7**  |   | +9.2  | +6  | 84  |  
-| 7  |  Derik QueenNOP · PF/C · NOP@BKN  | $5,500  | 9.0  | 27.2  | **42.5**  |   | +6.4  | +7  | 83  |  
-| 8  |  Santi AldamaDAL · PF/C · PHX@DAL  | $4,200  | 5.1  | 23.6  | **35.6**  |   | +8.2  | +6  | 83  |  
-| 9  |  Jamal SheadTOR · PG/SG · TOR@ORL  | $4,900  | 7.7  | 24.2  | **38.9**  |   | +6.8  | +7  | 83  |  
-| 10  |  Nikola VucevicORL · PF/C · TOR@ORL  | $5,300  | 7.8  | 25.0  | **39.8**  |   | +5.0  | +8  | 81  |  
-| 11  |  Ronald HollandDET · SF/PF · DET@CHI  | $3,500  | 0.0  | 14.2  | **23.5**  |   | +0.7  | +16  | 79  |  
-| 12  |  Jeremiah FearsNOP · PG · NOP@BKN  | $6,900  | 10.2  | 29.7  | **46.7**  |   | +1.2  | +11  | 78  |  
-| 13  |  Duncan RobinsonDET · SG · DET@CHI  | $4,700  | 7.0  | 24.5  | **37.8**  |   | +7.0  | +4  | 77  |  
-| 14  |  Jordan GoodwinPHX · SG/SF · PHX@DAL  | $4,100  | 2.3  | 17.3  | **28.0**  |   | +1.3  | +10  | 77  |  
-| 15  |  Kevin PorterORL · PG/SG · TOR@ORL  | $4,300  | 8.4  | 26.6  | **39.9**  |   | +11.8  | +1  | 77  |  
-Show all 74 players
+| 1  |  Zaccharie RisacherDAL · SG/SF · PHX@DAL  | $5,000  | 5.6  | 24.8  | **38.9**  |   | +5.9  | +14  | 90  |  
+| 2  |  Anthony BlackORL · SG/SF · TOR@ORL  | $6,000  | 11.2  | 30.4  | **47.0**  |   | +8.0  | +8  | 89  |  
+| 3  |  Day'Ron SharpeBKN · C · NOP@BKN  | $6,200  | 13.3  | 32.0  | **49.8**  |   | +9.6  | +8  | 88  |  
+| 4  |  Derik QueenNOP · PF/C · NOP@BKN  | $5,500  | 9.0  | 27.2  | **42.5**  |   | +6.6  | +8  | 85  |  
+| 5  |  Santi AldamaDAL · PF/C · PHX@DAL  | $4,200  | 5.1  | 23.6  | **35.6**  |   | +7.5  | +7  | 85  |  
+| 6  |  Dejounte MurrayPHX · PG · PHX@DAL  | $4,900  | 10.2  | 29.0  | **43.7**  |   | +11.3  | +4  | 82  |  
+| 7  |  Nikola VucevicORL · PF/C · TOR@ORL  | $5,300  | 7.8  | 25.0  | **39.8**  |   | +5.0  | +9  | 82  |  
+| 8  |  Morez JohnsonDAL · PF/C · PHX@DAL  | $4,700  | 9.0  | 24.6  | **39.8**  |   | +8.6  | +5  | 81  |  
+| 9  |  Jeremiah FearsNOP · PG · NOP@BKN  | $6,900  | 10.2  | 29.7  | **46.7**  |   | +2.3  | +12  | 79  |  
+| 10  |  Mikel BrownBKN · PG · NOP@BKN  | $5,600  | 8.9  | 29.0  | **42.9**  |   | +6.3  | +5  | 78  |  
+| 11  |  Duncan RobinsonDET · SG · DET@CHI  | $4,700  | 7.0  | 24.5  | **37.8**  |   | +6.6  | +5  | 78  |  
+| 12  |  Kevin PorterORL · PG/SG · TOR@ORL  | $4,300  | 8.4  | 26.7  | **39.9**  |   | +11.1  | +2  | 78  |  
+| 13  |  John CollinsDET · PF/C · DET@CHI  | $5,100  | 9.2  | 26.4  | **40.7**  |   | +7.1  | +3  | 75  |  
+| 14  |  Walter ClaytonDAL · PG · PHX@DAL  | $3,800  | 0.0  | 15.9  | **25.8**  |   | 0.0  | +19  | 75  |  
+| 15  |  Miles BridgesPHX · PF · PHX@DAL  | $6,500  | 13.0  | 31.1  | **48.0**  |   | +6.1  | +4  | 75  |  
+Show all 73 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 6:00 PM ET · 4 games slate · 2026-12-26.
 ## **NBA Injury Report**
 Stay on top of who may be out on today's NBA slate, and who could be the next man up to earn extra minutes in a player's absence. For the full list of injured players and their estimated return dates, visit our [NBA injury report](https://www.rotowire.com/basketball/injury-report.php).
