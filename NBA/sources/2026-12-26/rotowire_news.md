@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-26 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-26 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,28 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)[Starting versus Orlando](https://www.rotowire.com/basketball/headlines/jakob-poeltl-news-starting-versus-orlando-545636)
+**C** Toronto Raptors
+December 26, 2026
+Poeltl will start Saturday's game against the Magic, [Zulfi Sheikh of Sportsnet](https://x.com/zulfi_sheikh/status/2136968757209661592?AN=aOJ4UKgFt-TTWoInh_E&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Caleb Wilson](https://www.rotowire.com/basketball/player/caleb-wilson-6926)[Officially returning Saturday](https://www.rotowire.com/basketball/headlines/caleb-wilson-news-officially-returning-saturday-545635)
+**F** Chicago Bulls
+December 26, 2026
+Wilson (hand) is available for Saturday's game versus the Pistons, [K.C. Johnson of Chicago Sports Network](https://x.com/KCJHoop/status/2136964441975427565?2A=9X79XDo09B7j1yifPPc&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Isaiah Hartenstein](https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/isaiah-hartenstein-injury-wont-play-sunday-545634)
+**C** Oklahoma City Thunder
+Back
+December 26, 2026
+Hartenstein (back) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_15PM.pdf) for Sunday's game against the Rockets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
 [Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)[Ruled out for Sunday](https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-ruled-out-for-sunday-545633)
 **C** Oklahoma City Thunder
@@ -24,7 +46,7 @@ Williams (illness) [won't play](https://ak-static.cms.nba.com/referee/injury/Inj
 [Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)[Cleared to play Saturday](https://www.rotowire.com/basketball/headlines/jakob-poeltl-news-cleared-to-play-saturday-545632)
 **C** Toronto Raptors
 December 26, 2026
-Poeltl (oblique) is available for Saturday's game versus Orlando, [Zulfi Sheikh](https://x.com/zulfi_sheikh/status/2136965387723972962?R5=rgrODCkiMJ40EPSY6_c&s=20) reports.
+Poeltl (oblique) is available for Saturday's game versus Orlando, [Zulfi Sheikh of Sportsnet](https://x.com/zulfi_sheikh/status/2136965387723972962?Ki=B6CrRtpawK6tMc_SSHE&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
@@ -177,28 +199,6 @@ Cunningham (knee) has progressed to on-court basketball activity and will be [re
 Ankle
 December 26, 2026
 Black (ankle) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_05_00PM.pdf) in Sunday's game against the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Jalen Slawson](https://www.rotowire.com/basketball/player/jalen-slawson-6034)[Back on bench Saturday](https://www.rotowire.com/basketball/headlines/jalen-slawson-news-back-on-bench-saturday-545611)
-**F** Indiana Pacers
-December 26, 2026
-Slawson isn't [starting ](https://www.nba.com/players/todays-lineups)Saturday against the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Kelly Oubre](https://www.rotowire.com/basketball/player/kelly-oubre-3721)[Starting Saturday](https://www.rotowire.com/basketball/headlines/kelly-oubre-news-starting-saturday-545610)
-**F** Indiana Pacers
-December 26, 2026
-Oubre [will start](https://www.nba.com/players/todays-lineups) Saturday's game at Utah.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
-[Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)[Ruled out for Sunday](https://www.rotowire.com/basketball/headlines/mohamed-diawara-injury-ruled-out-for-sunday-545609)
-**F** New York Knicks
-Calf
-December 26, 2026
-Diawara (calf) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_30PM.pdf) for Sunday's game against the Nets.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-26 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-26 18:49 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -22,9 +22,21 @@ Saturday, December 26 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (CHA @ ATL) Brooklyn Nets (NOP @ BKN) Charlotte Hornets (CHA @ ATL) Chicago Bulls (DET @ CHI) Dallas Mavericks (PHX @ DAL) Detroit Pistons (DET @ CHI) Indiana Pacers (IND @ UTA) Los Angeles Clippers (MEM @ LAC) Memphis Grizzlies (MEM @ LAC) New Orleans Pelicans (NOP @ BKN) Orlando Magic (TOR @ ORL) Phoenix Suns (PHX @ DAL) Portland Trail Blazers (POR @ WSH) Toronto Raptors (TOR @ ORL) Utah Jazz (IND @ UTA) Washington Wizards (POR @ WSH)
 Toronto RaptorsTOR @ ORL - 7:00 PM ET
+**[Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)** _C_ _Top_ 6:40 PM ET
+#### Starting versus Orlando
+Poeltl will start Saturday's game against the Magic, Zulfi Sheikh of Sportsnet reports.
+Analysis
+After missing the last three games due to an oblique issue, Poeltl is cleared to suit up and will return to the starting lineup. However, Collin Murray-Boyles, who has played well of late, will remain with the first unit at the four spot, meaning Allen Graves will revert to a reserve role.
+Chicago BullsDET @ CHI - 8:00 PM ET
+**[Caleb Wilson](https://www.rotowire.com/basketball/player/caleb-wilson-6926)** _F_ _Top_ 6:33 PM ET
+#### Officially returning Saturday
+Wilson (hand) is available for Saturday's game versus the Pistons, K.C. Johnson of Chicago Sports Network reports.
+Analysis
+Wilson hasn't played in over a month after suffering a fractured right metacarpal during the 124-119 loss to the Spurs on Nov. 11. It's unknown if the rookie will start or come off the bench, and while he isn't subject to a strict minutes cap, his time on the floor will be limited to "4-5-minute stretches."
+Toronto RaptorsTOR @ ORL - 7:00 PM ET
 **[Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)** _C_ _Top_ 6:27 PM ET
 #### Cleared to play Saturday
-Poeltl (oblique) is available for Saturday's game versus Orlando, Zulfi Sheikh reports.
+Poeltl (oblique) is available for Saturday's game versus Orlando, Zulfi Sheikh of Sportsnet reports.
 Analysis
 Poeltl missed the last three games because of an oblique issue but has been cleared to get back on the floor for Saturday's meeting with Orlando. It's unclear if the veteran will return to the starting lineup. However, regardless of Poeltl's role, his presence could lower the statistical ceiling of the red-hot Collin Murray-Boyles.
 Dallas MavericksPHX @ DAL - 8:00 PM ET
@@ -39,19 +51,7 @@ Dallas MavericksPHX @ DAL - 8:00 PM ET
 Marshall (shoulder) is available for Saturday's game against the Suns.
 Analysis
 Marshall didn't play in Wednesday's 117-111 win over Sacramento due to a shoulder stinger. He was back on the injury report for Saturday's meeting with the Suns, though after being upgraded to probable, he now has the green light to suit up. The 28-year-old has appeared in 25 regular-season games for the Mavericks during the 2026-27 campaign, averaging 10.2 points, 2.4 rebounds, 2.8 assists and 1.6 steals over 22.6 minutes per outing.
-Atlanta HawksCHA @ ATL - 3:30 PM ET
-**[Dyson Daniels](https://www.rotowire.com/basketball/player/dyson-daniels-5385)** _G_ _Top_ 6:08 PM ET
-#### Erupts for season-high 22 points in loss
-Daniels tallied 22 points (10-16 FG, 2-4 3Pt), 14 rebounds, four assists and three steals across 35 minutes during Saturday's 111-107 loss to the Hornets.
-Analysis
-Daniels' 22 points are a new season high, marking just his second outing with 20 or more through 30 games, and he scored more Saturday than his last three contests combined. He recorded his eighth double-double on the year and swiped at least three steals for the fifth consecutive game. Daniels will continue to provide solid contributions across the board, and he'll be tasked with more offensive responsibilities while Jalen Johnson (ankle) remains sidelined.
-Toronto RaptorsTOR @ ORL - 7:00 PM ET
-**[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)** _F_ OUT5:59 PM ET
-#### Out Saturday
-Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.
-Analysis
-Battle will miss a second consecutive contest due to a left ankle injury, and his next opportunity to play will come Monday against the Pelicans. With the 25-year-old forward sidelined, Collin Murray-Boyles and Allen Graves are candidates for an uptick in minutes.
-Show 5 more (34 remaining)
+Show 5 more (36 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
