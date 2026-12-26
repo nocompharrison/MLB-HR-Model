@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-26 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-26 17:04 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Saturday, December 26 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (16) All NBA news Atlanta Hawks (CHA @ ATL) Brooklyn Nets (NOP @ BKN) Charlotte Hornets (CHA @ ATL) Chicago Bulls (DET @ CHI) Dallas Mavericks (PHX @ DAL) Detroit Pistons (DET @ CHI) Indiana Pacers (IND @ UTA) Los Angeles Clippers (MEM @ LAC) Memphis Grizzlies (MEM @ LAC) New Orleans Pelicans (NOP @ BKN) Orlando Magic (TOR @ ORL) Phoenix Suns (PHX @ DAL) Portland Trail Blazers (POR @ WSH) Toronto Raptors (TOR @ ORL) Utah Jazz (IND @ UTA) Washington Wizards (POR @ WSH)
+Indiana PacersIND @ UTA - 5:00 PM ET
+**[Jalen Slawson](https://www.rotowire.com/basketball/player/jalen-slawson-6034)** _F_ 4:50 PM ET
+#### Back on bench Saturday
+Slawson isn't starting Saturday against the Jazz.
+Analysis
+Slawson started each of the Pacers' last three games, but after scoring just six total points in that span, he'll move back to the bench in favor of Kelly Oubre.
+Indiana PacersIND @ UTA - 5:00 PM ET
+**[Kelly Oubre](https://www.rotowire.com/basketball/player/kelly-oubre-3721)** _F_ 4:48 PM ET
+#### Starting Saturday
+Oubre will start Saturday's game at Utah.
+Analysis
+Oubre is drawing his first start since Nov. 28, sending Jalen Slawson to the second unit. Oubre has averaged 13.6 points, 3.9 rebounds, 1.1 blocks, 0.9 steals and 0.9 assists across 14 starts so far this season.
 Utah JazzIND @ UTA - 5:00 PM ET
 **[Lauri Markkanen](https://www.rotowire.com/basketball/player/lauri-markkanen-4119)** _F_ _Top_ 4:16 PM ET
 #### Good to go Saturday
@@ -39,19 +51,7 @@ Portland Trail BlazersPOR @ WSH - 1:00 PM ET
 Morant tallied 35 points (12-26 FG, 3-8 3Pt, 8-9 FT), eight rebounds and nine assists over 36 minutes in Saturday's 123-113 loss to the Wizards.
 Analysis
 Morant fell two boards and an assist shy of collecting his first triple-double of the season, but he set a new season high in points during his first game back from a nasal fracture, surpassing the 31-point performance he delivered last Saturday against the Hornets. The 27-year-old guard is now averaging 20.3 points, 5.3 assists and 3.6 rebounds across 32.2 minutes since the beginning of December.
-Washington WizardsPOR @ WSH - 1:00 PM ET
-**[Alex Sarr](https://www.rotowire.com/basketball/player/alex-sarr-6240)** _C_ _Top_ 3:46 PM ET
-#### Stuffs stat sheet in victory
-Sarr supplied 24 points (10-18 FG, 4-7 3Pt, 0-3 FT), 10 rebounds, four blocks and four steals across 32 minutes in Saturday's 123-113 win over Portland.
-Analysis
-With Anthony Davis (back) and Kyshawn George (groin) sidelined, Sarr put up a season-high 18 field-goal attempts en route to his first 20-plus-point effort since Nov. 15. The third-year big man also secured just his second double-double on the campaign, with his first coming Nov. 7. Additionally, Sarr made a significant impact on the defensive end against the Trail Blazers, tying his season highs in steals and blocks while swatting multiple shots for a fifth straight game.
-Charlotte HornetsCHA @ ATL - 3:30 PM ET
-**[Dennis Schroder](https://www.rotowire.com/basketball/player/dennis-schroder-3444)** _G_ 3:14 PM ET
-#### Starting against Hawks
-Schroder is in the starting lineup for Saturday's game against Atlanta.
-Analysis
-With Grayson Allen (knee) and Coby White (groin) both out Saturday, Schroder will get a chance to make his ninth start of the season and his second since returning from a hamstring strain earlier this month. The veteran guard has averaged 6.8 points and 3.1 assists over 18.3 minutes in nine games since coming back from his injury.
-Show 5 more (23 remaining)
+Show 5 more (25 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -61,9 +61,9 @@ DraftKings FanDuel
 Dec 27 - Main Slate - 6 games - 7:00 PM (lineups pending) Main Slate - 4 games - 6:00 PM Main Slate - 2 games - 1:00 PM Dec 27 - Main Slate - 5 games - 6:00 PM (lineups pending) Main Slate - 3 games - 8:00 PM Dec 27 - Main Slate - 2 games - 9:00 PM (lineups pending) Dec 27 - Main Slate - 2 games - 8:00 PM (lineups pending) Showdown - MEM @ LAC - 11:30 PM Dec 27 - Showdown - MEM @ LAL - 10:00 PM (lineups pending) Dec 27 - Showdown - ATL @ SAS - 7:00 PM (lineups pending) Showdown - CHA @ ATL - 3:30 PM Showdown - IND @ UTA - 5:00 PM Showdown - MEM @ LAC - 10:30 PM Dec 27 - Showdown - MEM @ LAL - 9:00 PM (lineups pending) Showdown - NOP @ BKN - 6:00 PM Dec 27 - Showdown - OKC @ HOU - 3:30 PM (lineups pending) Showdown - TOR @ ORL - 7:00 PM Dec 27 - Main Slate - 6 games - 7:00 PM (lineups pending) Main Slate - 4 games - 6:00 PM All games (4) NOP @ BKN - 6:00 PM ET TOR @ ORL - 7:00 PM ET DET @ CHI - 8:00 PM ET PHX @ DAL - 8:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **NOP @ BKN**
-O/U 223.56:00 PM ET
+O/U 222.56:00 PM ET
 PelicansExpectedAway
-_Implied_**111.0** _Spread_**+1.5**  
+_Implied_**110.5** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Yves Missi  | $4,200  | 18.1  |  
@@ -72,7 +72,7 @@ _Implied_**111.0** _Spread_**+1.5**
 | SF  | Michael Porter  | $7,000  | 34.7  |  
 | SG  | Jalen Green  | $5,900  | 15.9  |  
 NetsExpectedHome
-_Implied_**112.5** _Spread_**-1.5**  
+_Implied_**112.0** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Day'Ron Sharpe  | $6,200  | 32.0  |  

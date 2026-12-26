@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-26 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-26 17:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,44 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Jalen Slawson](https://www.rotowire.com/basketball/player/jalen-slawson-6034)[Back on bench Saturday](https://www.rotowire.com/basketball/headlines/jalen-slawson-news-back-on-bench-saturday-545611)
+**F** Indiana Pacers
+December 26, 2026
+Slawson isn't [starting ](https://www.nba.com/players/todays-lineups)Saturday against the Jazz.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Kelly Oubre](https://www.rotowire.com/basketball/player/kelly-oubre-3721)[Starting Saturday](https://www.rotowire.com/basketball/headlines/kelly-oubre-news-starting-saturday-545610)
+**F** Indiana Pacers
+December 26, 2026
+Oubre [will start](https://www.nba.com/players/todays-lineups) Saturday's game at Utah.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)[Ruled out for Sunday](https://www.rotowire.com/basketball/headlines/mohamed-diawara-injury-ruled-out-for-sunday-545609)
+**F** New York Knicks
+Calf
+December 26, 2026
+Diawara (calf) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_30PM.pdf) for Sunday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)[Iffy for Sunday](https://www.rotowire.com/basketball/headlines/landry-shamet-injury-iffy-for-sunday-545608)
+**G** New York Knicks
+Calf
+December 26, 2026
+Shamet (calf) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_30PM.pdf) for Sunday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Miles McBride](https://www.rotowire.com/basketball/player/miles-mcbride-5402)[Remaining out Sunday](https://www.rotowire.com/basketball/headlines/miles-mcbride-injury-remaining-out-sunday-545607)
+**G** New York Knicks
+Groin
+December 26, 2026
+McBride (groin) has been ruled [out ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_30PM.pdf)for Sunday's game against Brooklyn.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
 [Lauri Markkanen](https://www.rotowire.com/basketball/player/lauri-markkanen-4119)[Good to go Saturday](https://www.rotowire.com/basketball/headlines/lauri-markkanen-news-good-to-go-saturday-545606)
 **F** Utah Jazz
@@ -155,42 +193,6 @@ Johnson contributed 15 points (6-11 FG, 1-5 3Pt, 2-2 FT), five rebounds, two ass
 **G** Denver Nuggets
 December 26, 2026
 Braun accumulated 13 points (6-10 FG, 1-2 3Pt), three rebounds and one steal over 30 minutes during Friday's 116-108 win over the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Jabari Smith](https://www.rotowire.com/basketball/player/jabari-smith-5643)[Trending toward playing Sunday](https://www.rotowire.com/basketball/headlines/jabari-smith-injury-trending-toward-playing-sunday-545586)
-**F** Houston Rockets
-Ankle
-December 26, 2026
-Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, [Ben DuBose of USA Today](https://x.com/BenDuBose/status/2136889605819449814?Dk=Hl5aGrfn1BAHNmeJ6As&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Jamal Murray](https://www.rotowire.com/basketball/player/jamal-murray-3882)[Drains five triples in victory](https://www.rotowire.com/basketball/headlines/jamal-murray-news-drains-five-triples-in-victory-545585)
-**G** Denver Nuggets
-December 26, 2026
-Murray contributed 27 points (9-24 FG, 5-14 3Pt, 4-5 FT), three rebounds, seven assists, one block and two steals across 37 minutes during Friday's 116-108 win over the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Rudy Gobert](https://www.rotowire.com/basketball/player/rudy-gobert-3440)[Extends double-double streak to four](https://www.rotowire.com/basketball/headlines/rudy-gobert-news-extends-double-double-streak-to-four-545584)
-**C** Minnesota Timberwolves
-December 26, 2026
-Gobert registered 10 points (3-7 FG, 4-6 FT), 13 rebounds and five assists across 33 minutes during Friday's 114-107 loss to Oklahoma City.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Ayo Dosunmu](https://www.rotowire.com/basketball/player/ayo-dosunmu-5337)[Delivers strong all-around effort](https://www.rotowire.com/basketball/headlines/ayo-dosunmu-news-delivers-strong-all-around-effort-545583)
-**G** Minnesota Timberwolves
-December 26, 2026
-Dosunmu ended Friday's 114-107 loss to the Thunder with 18 points (7-13 FG, 3-4 3Pt, 1-2 FT), seven rebounds, four assists and two blocks across 35 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[LaMelo Ball](https://www.rotowire.com/basketball/player/lamelo-ball-5151)[Scores 21 in Christmas Day loss](https://www.rotowire.com/basketball/headlines/lamelo-ball-news-scores-21-in-christmas-day-loss-545582)
-**G** Minnesota Timberwolves
-December 26, 2026
-Ball chipped in 21 points (7-19 FG, 3-8 3Pt, 4-4 FT), six rebounds, four assists and two steals in 35 minutes during Friday's 114-107 loss to the Thunder.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-26 16:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-26 17:04 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sat, Dec 26, 2026, 4:00 PM ET
+_Updated At:_ Sat, Dec 26, 2026, 4:59 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 5 GAME SLATE:
 SAT 6:00PM ET · Main
@@ -39,8 +39,8 @@ Main · 5 Game Slate · 6:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DAL.svg) D. Gafford  C · $6000 FPTS 30.3 VALUE 5.0x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DAL.svg) Daniel Gafford   |  $6.0k  | E  | DAL  | PHO  | 17  |  30.3  | 5.05  |   | 26.6  | 32.3  | 27.1  | 222.5  | 113  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) N. Powell  SG · $6300 FPTS 29.8 VALUE 4.7x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CHI.svg) Norman Powell   |  $6.3k  | E  | CHI  | DET  | 6  |  29.8  | 4.73  |   | 28.0  | 28.6  | 29.3  | 226.5  | 111.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ORL.svg) A. Black  SG/SG · $6200 FPTS 29.6 VALUE 4.8x  | SG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ORL.svg) Anthony Black   |  $6.2k  |   | ORL  | TOR  | 1  |  29.6  | 4.78  |   | 27.3  | 29.3  | 31.2  | 215.5  | 109.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) J. Green  PG · $5700 FPTS 29.0 VALUE 5.1x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Jalen Green   |  $5.7k  | E  | NO  | BKN  | 19  |  29.0  | 5.08  |   | 31.1  | 28.5  | 25.2  | 225.5  | 111.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) C. Boozer  PF · $7000 FPTS 28.9 VALUE 4.1x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cameron Boozer   |  $7.0k  |   | MEM  | LAC  | 10  |  28.9  | 4.12  |   | 33.4  | 34.5  | 35.5  |   |   |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/DET.svg) D. Jenkins  PG/SG · $5800 FPTS 28.7 VALUE 5.0x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DET.svg) Daniss Jenkins   |  $5.8k  | E  | DET  | CHI  | 10  |  28.7  | 4.95  |   | 28.0  | 29.7  | 27.2  | 226.5  | 115  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
 ## Industry Leading NBA DFS Projections 

@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-26 16:05 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-26 17:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jusuf Nurkic](https://images.fantasypros.com/images/players/nba/2899/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jusuf-nurkic.php)
+C - UTH
+[» Rankings](https://www.fantasypros.com/nba/players/jusuf-nurkic.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jusuf-nurkic.php)  
+[» More News](https://www.fantasypros.com/nba/news/jusuf-nurkic.php)
+[Jusuf Nurkic (foot) ruled out Saturday ](https://www.fantasypros.com/nba/news/629269/jusuf-nurkic-foot-ruled-out-saturday.php)  
+
+Sat, Dec 26th 4:45pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jusuf Nurkic (foot) has been ruled out for Saturday’s contest between the Utah Jazz and Indiana Pacers the team announced. (Source: [Utah Jazz on Twitter ](https://x.com/utahjazz/status/2136937589248782652?Ow=SGSZuNxFxCKSh089Of8&s=46))
+**_Fantasy Impact:_** Nurkic will sit out the first leg of a back-to-back to manage his foot injury, with Jaxson Hayes to slide into the starting center position against the Pacers for head coach Will Hardy Saturday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Lauri Markkanen](https://images.fantasypros.com/images/players/nba/3322/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lauri-markkanen.php)
+F - UTH
+[» Rankings](https://www.fantasypros.com/nba/players/lauri-markkanen.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/lauri-markkanen.php)  
+[» More News](https://www.fantasypros.com/nba/news/lauri-markkanen.php)
+[Lauri Markkanen (calf) available Saturday](https://www.fantasypros.com/nba/news/629268/lauri-markkanen-calf-available-saturday.php)  
+
+Sat, Dec 26th 4:43pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Lauri Markkanen (calf) is off of the injury report for Saturday’s matchup between the Utah Jazz and Indiana Pacers the team announced. (Source: [Utah Jazz on Twitter](https://x.com/utahjazz/status/2136937589248782652?Ow=SGSZuNxFxCKSh089Of8&s=46))
+**_Fantasy Impact:_** Markkanen is good to go after passing through pregame testing on his injured calf without any issues, setting the forward up for sizeable usage for head coach Will Hardy against the Pacers Saturday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Josh Green](https://images.fantasypros.com/images/players/nba/5149/headshot/100x100.png)](https://www.fantasypros.com/nba/players/josh-green.php)
 G - UTH
 [» Rankings](https://www.fantasypros.com/nba/players/josh-green.php)  
@@ -255,34 +283,6 @@ Sat, Dec 26th 2:10am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Jamison Battle is listed as questionable for Saturday's game against the Magic. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf))
 **_Fantasy Impact:_** Battle did not play in Wednesday’s game. His status will need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Damian Lillard](https://images.fantasypros.com/images/players/nba/2761/headshot/100x100.png)](https://www.fantasypros.com/nba/players/damian-lillard.php)
-G - POR
-[» Rankings](https://www.fantasypros.com/nba/players/damian-lillard.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/damian-lillard.php)  
-[» More News](https://www.fantasypros.com/nba/news/damian-lillard.php)
-[Damian Lillard (calf) ruled out Saturday ](https://www.fantasypros.com/nba/news/629177/damian-lillard-calf-ruled-out-saturday.php)  
-
-Sat, Dec 26th 2:07am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Damian Lillard has been ruled out for Saturday’s game against the Wizards. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf))
-**_Fantasy Impact:_** Lillard hasn’t played since November 25 and remains without a clear timetable to return. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Moussa Diabate](https://images.fantasypros.com/images/players/nba/5517/headshot/100x100.png)](https://www.fantasypros.com/nba/players/moussa-diabate.php)
-F - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/moussa-diabate.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/moussa-diabate.php)  
-[» More News](https://www.fantasypros.com/nba/news/moussa-diabate.php)
-[Moussa Diabate (concussion) ruled out Saturday ](https://www.fantasypros.com/nba/news/629175/moussa-diabate-concussion-ruled-out-saturday.php)  
-
-Sat, Dec 26th 2:05am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Moussa Diabate has been ruled out for Saturday’s game against the Hawks. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf))
-**_Fantasy Impact:_** Diabate remains in concussion protocol. Ryan Kalkbrenner should get another start in his place. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

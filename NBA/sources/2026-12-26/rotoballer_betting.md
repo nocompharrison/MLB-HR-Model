@@ -1,4 +1,4 @@
-<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-26 16:34 ET -->
+<!-- source: https://www.rotoballer.com/category/sports-betting-picks | fetched: 2026-12-26 17:04 ET -->
 
 
 ---
@@ -1145,49 +1145,49 @@ RP
   * [NHL](https://www.rotoballer.com/nba-best-bets-for-novig-12-10-26-expert-player-prop-picks/2017431)
 
 
-[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Bennedict Mathurinjust now   
+[![](https://upload.wikimedia.org/wikipedia/en/0/0d/New_Orleans_Pelicans_logo.svg) Bennedict Mathurin29 min ago   
 To Return To Court Saturday Vs. Nets](https://www.rotoballer.com/player-news/bennedict-mathurin-to-return-to-court-saturday-vs-nets/2031792)
-[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Amon-Ra St. Brown8 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Amon-Ra St. Brown37 min ago   
 Questionable to Play Against the Giants on Monday](https://www.rotoballer.com/player-news/amon-ra-st-brown-isiah-pacheco-questionable-vs-giants/2031761)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) P.J. Washington12 min ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) P.J. Washington42 min ago   
 Out Again Vs. Suns On Saturday](https://www.rotoballer.com/player-news/p-j-washington-out-again-vs-suns-on-saturday/2031784)
 [![](https://upload.wikimedia.org/wikipedia/commons/8/81/Cincinnati_Bengals_logo.svg) Chase Brown1 h ago   
 Inactive for the Bengals on Saturday](https://www.rotoballer.com/player-news/chase-brown-inactive-for-bengals-saturday/2031722)
 [![](https://upload.wikimedia.org/wikipedia/en/2/24/Atlanta_Hawks_logo.svg) Jalen Johnson1 h ago   
 Hawks Rule Out Jalen Johnson, Aaron Wiggins, CJ McCollum vs. Hornets](https://www.rotoballer.com/player-news/hawks-rule-out-jalen-johnson-aaron-wiggins-cj-mccollum-vs-hornets/2031725)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Josh Green1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Josh Green2 h ago   
 Back at Practice](https://www.rotoballer.com/player-news/josh-green-back-at-practice/2031719)
-[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Darryn Peterson1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/77/Utah_Jazz_logo_2025.svg) Darryn Peterson2 h ago   
 Progressing, Will Be Reevaluated in One Week](https://www.rotoballer.com/player-news/darryn-peterson-progressing-will-be-reevaluated-in-one-week/2031716)
-[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Chet Holmgren1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/5/5d/Oklahoma_City_Thunder.svg) Chet Holmgren2 h ago   
 Receives Injury Update on Knee from Thunder HC Mark Daigneault](https://www.rotoballer.com/player-news/chet-holmgren-receives-injury-update-on-knee-from-thunder-hc-mark-daigneault/2031703)
-[![](https://upload.wikimedia.org/wikipedia/en/c/c4/Charlotte_Hornets_%282014%29.svg) Grayson Allen1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/c/c4/Charlotte_Hornets_%282014%29.svg) Grayson Allen2 h ago   
 Ruled Out for Saturday’s Game vs. ATL](https://www.rotoballer.com/player-news/grayson-allen-ruled-out-for-saturdays-game-vs-atl/2031699)
-[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Jabari Smith Jr.1 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/28/Houston_Rockets.svg) Jabari Smith Jr.2 h ago   
 Expected to Play vs OKC](https://www.rotoballer.com/player-news/jabari-smith-jr-expected-to-play-vs-okc/2031696)
-[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Tarik Biberovic3 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/9/97/Dallas_Mavericks_logo.svg) Tarik Biberovic4 h ago   
 Upgraded to Probable vs. Suns](https://www.rotoballer.com/player-news/tarik-biberovic-upgraded-to-probable-vs-suns/2031604)
-[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Amon-Ra St. Brown3 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/71/Detroit_Lions_logo.svg) Amon-Ra St. Brown4 h ago   
 to Practice Saturday, Still TBD for Monday](https://www.rotoballer.com/player-news/amon-ra-st-brown-has-gotten-better-every-day-and-will-go-through-walkthrough-saturday/2031597)
-[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Deandre Ayton3 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Deandre Ayton4 h ago   
 Available for Saturday’s Matchup vs. Portland](https://www.rotoballer.com/player-news/deandre-ayton-available-for-saturdays-matchup-vs-portland/2031593)
-[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Noa Essengue3 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Noa Essengue4 h ago   
 Probable for Saturday vs. Pistons](https://www.rotoballer.com/player-news/noa-essengue-probable-for-saturday-vs-pistons/2031590)
 [![](https://upload.wikimedia.org/wikipedia/commons/0/00/Logo_of_Chicago_Bulls.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Caleb Wilson4 h ago   
 Upgraded to Probable vs. Detroit on Saturday](https://www.rotoballer.com/player-news/caleb-wilson-upgraded-to-probable-vs-detroit-on-saturday/2031587)
 [![](https://upload.wikimedia.org/wikipedia/commons/d/de/Pittsburgh_Steelers_logo.svg) Pat Freiermuth4 h ago   
 Downgraded to Out vs. Carolina](https://www.rotoballer.com/player-news/pat-freiermuth-knee-hamstring-downgraded-to-out-vs-carolina/2031565)
-[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Anthony Davis4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Anthony Davis5 h ago   
 Kyshawn George Both Ruled Out vs. Trail Blazers](https://www.rotoballer.com/player-news/anthony-davis-kyshawn-george-both-ruled-out-vs-trail-blazers/2031552)
-[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Paolo Banchero4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/10/Orlando_Magic_logo.svg) Paolo Banchero5 h ago   
 Ramping Up, Participates in Magic's Workout](https://www.rotoballer.com/player-news/paolo-banchero-ramping-up-participates-in-magic-workout/2031544)
-[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Gary Trent Jr.4 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Gary Trent Jr.5 h ago   
 Will Be Active vs. the Wizards on Saturday](https://www.rotoballer.com/player-news/gary-trent-jr-will-be-active-vs-the-wizards-on-saturday/2031541)
 [![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Tristan Vukcevic5 h ago   
 “Getting Close” to Returning](https://www.rotoballer.com/player-news/tristan-vukcevic-getting-close-to-returning/2031490)
 [![](https://upload.wikimedia.org/wikipedia/en/2/21/Portland_Trail_Blazers_logo.svg) Ja Morant5 h ago   
 Will Be Available for Saturday’s Game vs. Wizards](https://www.rotoballer.com/player-news/ja-morant-will-be-available-for-saturdays-game-vs-wizards/2031466)
-[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Quinshon Judkins7 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/d/d9/Cleveland_Browns_logo.svg) Quinshon Judkins8 h ago   
 Back In Action In Tough Matchup In Week 16](https://www.rotoballer.com/player-news/quinshon-judkins-back-in-action-in-tough-matchup-in-week-16/2031266)
 [![](https://upload.wikimedia.org/wikipedia/en/0/02/Washington_Wizards_logo.svg) Kyshawn George8 h ago   
 Uncertain to Face Portland](https://www.rotoballer.com/player-news/kyshawn-george-uncertain-to-face-portland/2031256)
@@ -1199,33 +1199,33 @@ Questionable Against Portland](https://www.rotoballer.com/player-news/anthony-da
 Listed as Questionable for Saturday](https://www.rotoballer.com/player-news/caleb-wilson-listed-as-questionable-for-saturday/2031234)
 [![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Reggie Virgil9 h ago   
 Gaining Ground As Fantasy Difference-Maker](https://www.rotoballer.com/player-news/reggie-virgil-gaining-ground-as-fantasy-difference-maker/2031172)
-[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Jeremiyah Love9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/7/72/Arizona_Cardinals_logo.svg) Jeremiyah Love10 h ago   
 Potential in Return Capped by Threat of Pitch Count](https://www.rotoballer.com/player-news/jeremiyah-loves-potential-in-return-capped-by-threat-of-pitch-count/2031164)
-[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Keenan Allen9 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/3/3a/San_Francisco_49ers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) Keenan Allen10 h ago   
 Should See Extra Work With Teammates Ruled Out](https://www.rotoballer.com/player-news/keenan-allen-should-see-extra-work-with-teammates-ruled-out/2031148)
 [![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Kyren Williams16 h ago   
 Occupies an Enormous Role in the Passing Game](https://www.rotoballer.com/player-news/kyren-williams-occupies-an-enormous-role-in-the-passing-game/2031117)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Emanuel Wilson16 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Emanuel Wilson17 h ago   
 Enjoys a Career Night in the Fantasy Playoffs](https://www.rotoballer.com/player-news/emanuel-wilson-enjoys-a-career-night-in-the-fantasy-playoffs/2031113)
-[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Jaxon Smith-Njigba16 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/8/8e/Seattle_Seahawks_logo.svg) Jaxon Smith-Njigba17 h ago   
 Continues to Carry the Seahawks' Offense on His Back](https://www.rotoballer.com/player-news/jaxon-smith-njigba-continues-to-carry-the-seahawks-offense-on-his-back/2031110)
-[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Konata Mumpfield16 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Konata Mumpfield17 h ago   
 Continues to Produce as a Top Target](https://www.rotoballer.com/player-news/konata-mumpfield-continues-to-produce-as-a-top-target/2031104)
-[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Blake Corum16 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/14/LA_Rams_logo.svg) Blake Corum17 h ago   
 Continues to Lead Rams' Backfield](https://www.rotoballer.com/player-news/blake-corum-continues-to-lead-backfield-boosts-fantasy-output-with-touchdown/2031102)
 [![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Savion Williams17 h ago   
 Explodes as the Leading Receiver for Green Bay](https://www.rotoballer.com/player-news/savion-williams-explodes-as-the-leading-receiver-for-green-bay/2031098)
 [![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Rome Odunze17 h ago   
 Touchdown Takes the Sting Off a Quiet Performance](https://www.rotoballer.com/player-news/rome-odunzes-touchdown-takes-the-sting-off-a-quiet-performance/2031094)
-[![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Luther Burden III17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Luther Burden III18 h ago   
 an Afterthought in Low-Volume Passing Effort](https://www.rotoballer.com/player-news/luther-burden-iii-an-afterthought-in-low-volume-passing-effort/2031092)
-[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Pat Bryant17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Pat Bryant18 h ago   
 Breakout Continues with Enormous Volume on Friday](https://www.rotoballer.com/player-news/pat-bryants-breakout-continues-with-enormous-volume-on-friday/2031090)
-[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Jonah Coleman17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/4/44/Denver_Broncos_logo.svg) Jonah Coleman18 h ago   
 Bottled Up in a Highly Anticipated Matchup](https://www.rotoballer.com/player-news/jonah-coleman-bottled-up-in-a-highly-anticipated-matchup/2031087)
-[![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Colston Loveland17 h ago   
+[![](https://upload.wikimedia.org/wikipedia/en/1/15/Chicago_Bears_logo_primary.svg) Colston Loveland18 h ago   
 Struggles to Produce in First Game Back](https://www.rotoballer.com/player-news/colston-loveland-struggles-to-produce-in-first-game-back/2031085)
-[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Josh Jacobs18 h ago   
+[![](https://upload.wikimedia.org/wikipedia/commons/5/50/Green_Bay_Packers_logo.svg) Josh Jacobs19 h ago   
 Lets Down His Managers in Fantasy Playoffs](https://www.rotoballer.com/player-news/josh-jacobs-lets-down-his-managers-in-fantasy-playoffs/2031066)
 [![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Buffalo_Bills_logo_1974-present.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original) James Cook III19 h ago   
 Cools Off as Touchdown Drought Lingers](https://www.rotoballer.com/player-news/james-cook-iii-cools-off-as-touchdown-drought-lingers/2031057)
