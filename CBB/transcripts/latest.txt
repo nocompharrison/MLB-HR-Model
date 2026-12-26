@@ -1,14 +1,14 @@
-# CBB transcripts | 2026-12-25 | updated 2026-12-25 17:02 ET
+# CBB transcripts | 2026-12-26 | updated 2026-12-26 11:18 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 3 files in CBB/transcripts/2026-12-25:
-CBB/transcripts/2026-12-25/O4KoteDkbOQ_FieldOf68_Louisville_needs_a_LOT_of_presents_this_Christmas_FIELD_OF_68_HOLIDAY.txt
-CBB/transcripts/2026-12-25/Z8iJIOKhltw_LockedOnCBB_NCAA_EMBARRASSMENT_Months_of_Eligibility_Lawsuits_Were_Completely_Avoi.txt
-CBB/transcripts/2026-12-25/d6zVX0zFAUw_FieldOf68_The_ONE_thing_that_Tom_Izzo_is_asking_for_this_Christmas_FIELD_OF_68.txt
+# 1 files in CBB/transcripts/2026-12-26:
+CBB/transcripts/2026-12-26/6YP4YzfTAzM_FieldOf68_Duke_needs_ONE_thing_for_Christmas_this_season_FIELD_OF_68_HOLIDAY_SP.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-25
 
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
 NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-25/O4KoteDkbOQ_FieldOf68_Louisville_needs_a_LOT_of_presents_this_Christmas_FIELD_OF_68_HOLIDAY.txt  (1,074 words)
+NEW     CBB/transcripts/2026-12-26/6YP4YzfTAzM_FieldOf68_Duke_needs_ONE_thing_for_Christmas_this_season_FIELD_OF_68_HOLIDAY_SP.txt  (1,806 words)
+NEW     CBB/transcripts/2026-12-25/Brh8Lz4T1h4_FieldOf68_Grant_McCasland_and_Texas_Tech_need_THIS_for_Christmas_FIELD_OF_68_HO.txt  (1,573 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
@@ -24,3 +24,4 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
