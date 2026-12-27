@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-27 18:04 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-27 18:34 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sun, Dec 27, 2026, 5:53 PM ET
+_Updated At:_ Sun, Dec 27, 2026, 6:25 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 3 GAME SLATE:
 SUN 8:30PM ET · After Hours
@@ -21,7 +21,7 @@ After Hours · 3 Game Slate · 8:30PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) LaMelo Ball  PG · $9000 FPTS 41.2 VALUE 4.6x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) LaMelo Ball   |  $9.0k  | E  | MIN  | GSW  | 14  |  41.2  | 4.57  |   | 42.7  | 39.2  | 35.5  | 229.5  | 115.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) W. Kessler  C · $7900 FPTS 39.6 VALUE 5.0x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Walker Kessler   |  $7.9k  | E  | LAL  | MEM  | 23  |  39.6  | 5.02  |   | 34.5  | 36.5  | 36.8  | 223.5  | 112.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) S. Curry  Q PG · $8300 FPTS 39.6 VALUE 4.8x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Stephen Curry  Q  |  $8.3k  | E  | GSW  | MIN  | 25  |  39.6  | 4.77  |   | 42.7  | 36.8  | 40.4  | 229.5  | 114  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) J. Brown  SG · $7200 FPTS 37.6 VALUE 5.2x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) Jaylen Brown   |  $7.2k  | E  | PHI  | LAC  | 20  |  37.6  | 5.22  |   | 23.8  | 30.5  | 34.8  | 219.5  | 114.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) J. Brown  SG · $7200 FPTS 39.1 VALUE 5.4x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) Jaylen Brown   |  $7.2k  | E  | PHI  | LAC  | 20  |  39.1  | 5.43  |   | 23.8  | 30.5  | 34.8  | 219.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) C. Coward  SG/SF · $7700 FPTS 36.5 VALUE 4.7x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cedric Coward   |  $7.7k  | E  | MEM  | LAL  | 15  |  36.5  | 4.74  |   | 31.5  | 36.8  | 34.9  | 223.5  | 111  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Y. Lendeborg  PF/SF · $7400 FPTS 36.1 VALUE 4.9x  | PF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Yaxel Lendeborg   |  $7.4k  | E  | GSW  | MIN  | 9  |  36.1  | 4.88  |   | 33.0  | 34.1  | 35.5  | 229.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) J. McDaniels  SF · $7400 FPTS 36.0 VALUE 4.9x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Jaden McDaniels   |  $7.4k  | E  | MIN  | GSW  | 27  |  36.0  | 4.86  |   | 32.8  | 33.8  | 35.1  | 229.5  | 115.5  |  

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-27 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-27 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,41 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Starting vs. Atlanta](https://www.rotowire.com/basketball/headlines/luke-kornet-news-starting-vs-atlanta-545790)
+**C** San Antonio Spurs
+December 27, 2026
+Kornet [will start](https://x.com/spurs/status/2137328078980276543?AN=ENy-HHenhP5SoOlKlL0&s=20) Sunday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Rui Hachimura](https://www.rotowire.com/basketball/player/rui-hachimura-4778)[Out Sunday](https://www.rotowire.com/basketball/headlines/rui-hachimura-news-out-sunday-545789)
+**F** Denver Nuggets
+December 27, 2026
+Hachimura (illness) is out for Sunday's game against the Pacers, [Vic Lombardi of Altitude Sports](https://twitter.com/VicLombardi/status/2137328138938208484) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)[Records monster double-double in loss](https://www.rotowire.com/basketball/headlines/alperen-sengun-news-records-monster-double-double-in-loss-545788)
+**C** Houston Rockets
+December 27, 2026
+Sengun tallied 36 points (13-27 FG, 1-5 3Pt, 9-10 FT), 18 rebounds, four assists, two steals and two blocks across 40 minutes during Sunday's 119-102 loss to Oklahoma City.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Jared McCain](https://www.rotowire.com/basketball/player/jared-mccain-6266)[Paces OKC in victory](https://www.rotowire.com/basketball/headlines/jared-mccain-news-paces-okc-in-victory-545787)
+**G** Oklahoma City Thunder
+December 27, 2026
+McCain supplied 29 points (10-16 FG, 5-9 3Pt, 4-7 FT), five rebounds and five assists across 31 minutes in Sunday's 119-102 win over the Rockets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Stephon Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250)[Good to go Sunday](https://www.rotowire.com/basketball/headlines/stephon-castle-news-good-to-go-sunday-545786)
+**G** San Antonio Spurs
+December 27, 2026
+Castle (biceps) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_06_00PM.pdf) for Sunday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
 [Brice Sensabaugh](https://www.rotowire.com/basketball/player/brice-sensabaugh-5937)[Coming off bench Sunday](https://www.rotowire.com/basketball/headlines/brice-sensabaugh-news-coming-off-bench-sunday-545785)
 **F** Utah Jazz
@@ -154,46 +189,6 @@ Jackson (illness) has been [ruled out](https://ak-static.cms.nba.com/referee/inj
 Ankle
 December 27, 2026
 Battle (ankle) is listed as questionable for Monday's game against the Pelicans, [Vivek Jacob of the Raptors' official site](https://x.com/vivekmjacob/status/2137294346617553159?2N=FA8Wpx8lo6d7GIRjHPw&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Brandon Ingram](https://www.rotowire.com/basketball/player/brandon-ingram-3861)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/brandon-ingram-injury-wont-play-sunday-545765)
-**G** Los Angeles Clippers
-Heel
-December 27, 2026
-Ingram (heel injury management) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_15PM.pdf) for Sunday's game against the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Trayce Jackson-Davis](https://www.rotowire.com/basketball/player/trayce-jackson-davis-5944)[Ruled out for Monday](https://www.rotowire.com/basketball/headlines/trayce-jackson-davis-injury-ruled-out-for-monday-545764)
-**C** Toronto Raptors
-Ankle
-December 27, 2026
-Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, [Vivek Jacob of the Raptors' official site](https://x.com/vivekmjacob/status/2137294346617553159?2N=FA8Wpx8lo6d7GIRjHPw&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)[Out Sunday](https://www.rotowire.com/basketball/headlines/darius-garland-injury-out-sunday-545763)
-**G** Los Angeles Clippers
-Ankle
-December 27, 2026
-Garland (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_15PM.pdf) for Sunday's game against Philadelphia.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Scottie Barnes](https://www.rotowire.com/basketball/player/scottie-barnes-5390)[Remains out for Monday](https://www.rotowire.com/basketball/headlines/scottie-barnes-injury-remains-out-for-monday-545762)
-**F** Toronto Raptors
-Knee
-December 27, 2026
-Barnes (knee) has been ruled out for Monday's game against the Pelicans, [Vivek Jacob of the Raptors' official site](https://x.com/vivekmjacob/status/2137294346617553159?2N=FA8Wpx8lo6d7GIRjHPw&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Scotty Pippen](https://www.rotowire.com/basketball/player/scotty-pippen-5685)[Questionable Sunday](https://www.rotowire.com/basketball/headlines/scotty-pippen-injury-questionable-sunday-545761)
-**G** Memphis Grizzlies
-Back
-December 27, 2026
-Pippen (back) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_00PM.pdf) for Sunday's game against the Lakers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

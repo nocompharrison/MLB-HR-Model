@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-27 18:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-27 18:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,20 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
+G - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/stephon-castle.php)  
+[» More News](https://www.fantasypros.com/nba/news/stephon-castle.php)
+[Stephon Castle (biceps) off injury report Sunday ](https://www.fantasypros.com/nba/news/629514/stephon-castle-biceps-off-injury-report-sunday.php)  
+
+Sun, Dec 27th 6:23pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Stephon Castle (biceps) is off of the injury report for Sunday’s matchup between the San Antonio Spurs and Atlanta Hawks according to Matt Guzman. (Source: [Matt Guzman on Twitter ](https://x.com/mattgzman/status/2137323506954031306?2A=Q-2Z-s59H8ku0w4JJ7Q&s=46))
+**_Fantasy Impact:_** Castle is good to go after passing through pregame testing without any issues, boosting a San Antonio starting five without superstar center Victor Wembanyama (ankle) against the Hawks Sunday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jamison Battle](https://images.fantasypros.com/images/players/nba/6264/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamison-battle.php)
 F - TOR
 [» Rankings](https://www.fantasypros.com/nba/players/jamison-battle.php)  
@@ -46,20 +60,6 @@ Sun, Dec 27th 4:34pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Jordan McLaughlin has been ruled out for Sunday’s game against the Hawks.
 **_Fantasy Impact:_** McLaughlin remains off the fantasy radar. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
-G - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/stephon-castle.php)  
-[» More News](https://www.fantasypros.com/nba/news/stephon-castle.php)
-[Stephon Castle (biceps) listed questionable Sunday ](https://www.fantasypros.com/nba/news/629473/stephon-castle-biceps-listed-questionable-sunday.php)  
-
-Sun, Dec 27th 4:33pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Stephon Castle is listed as questionable for Sunday’s game against the Hawks.
-**_Fantasy Impact:_** Castle will need to be monitored closer to tip-off. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
