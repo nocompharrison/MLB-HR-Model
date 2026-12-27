@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-27 11:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-27 16:05 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,180 +12,194 @@ Positions
 News Display Mode
 Compact 
 Expanded 
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Spencer Jones](https://www.rotowire.com/basketball/player/spencer-jones-6315)[Won't suit up Sunday](https://www.rotowire.com/basketball/headlines/spencer-jones-injury-wont-suit-up-sunday-545717)
-**F** Denver Nuggets
-Thumb
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Jordan McLaughlin](https://www.rotowire.com/basketball/player/jordan-mclaughlin-4533)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/jordan-mclaughlin-injury-wont-play-sunday-545757)
+**G** San Antonio Spurs
+Illness
 December 27, 2026
-Jones (thumb) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_10_00AM.pdf) for Sunday's game against Indiana.
+McLaughlin (illness) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_45PM.pdf) for Sunday's game against Atlanta.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Stephon Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250)[Deemed questionable Sunday](https://www.rotowire.com/basketball/headlines/stephon-castle-injury-deemed-questionable-sunday-545756)
+**G** San Antonio Spurs
+Biceps
+December 27, 2026
+Castle (biceps) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_45PM.pdf) for Sunday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[T.J. McConnell](https://www.rotowire.com/basketball/player/tj-mcconnell-3760)[Questionable vs. Denver](https://www.rotowire.com/basketball/headlines/tj-mcconnell-injury-questionable-vs-denver-545755)
+**G** Indiana Pacers
+Hamstring
+December 27, 2026
+McConnell (hamstring) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_00PM.pdf) for Sunday's game against the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Johnny Furphy](https://www.rotowire.com/basketball/player/johnny-furphy-6272)[Questionable to play Sunday](https://www.rotowire.com/basketball/headlines/johnny-furphy-injury-questionable-to-play-sunday-545754)
+**G** Indiana Pacers
+Knee
+December 27, 2026
+Furphy (knee) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_00PM.pdf) for Sunday's game against the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Aaron Nesmith](https://www.rotowire.com/basketball/player/aaron-nesmith-5120)[Out Sunday](https://www.rotowire.com/basketball/headlines/aaron-nesmith-injury-out-sunday-545753)
+**F** Indiana Pacers
+Ankle
+December 27, 2026
+Nesmith (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_00PM.pdf) for Sunday's game against the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Marcus Smart](https://www.rotowire.com/basketball/player/marcus-smart-3575)[Sliding to second unit](https://www.rotowire.com/basketball/headlines/marcus-smart-news-sliding-to-second-unit-545752)
+**G** Houston Rockets
+December 27, 2026
+Smart won't start Sunday's game against the Thunder, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137278500113383874?M5=e8wZlqSZdvhxYOoIOeM&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Micah Peavy](https://www.rotowire.com/basketball/player/micah-peavy-6607)[Gets starting nod Sunday](https://www.rotowire.com/basketball/headlines/micah-peavy-news-gets-starting-nod-sunday-545751)
+**F** Oklahoma City Thunder
+December 27, 2026
+Peavy will start Sunday's game against the Rockets, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137278500113383874?M5=e8wZlqSZdvhxYOoIOeM&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Kenrich Williams](https://www.rotowire.com/basketball/player/kenrich-williams-4462)[Not starting Sunday](https://www.rotowire.com/basketball/headlines/kenrich-williams-news-not-starting-sunday-545750)
+**F** Oklahoma City Thunder
+December 27, 2026
+Williams won't start Sunday's game at Houston, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137278500113383874?M5=e8wZlqSZdvhxYOoIOeM&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Nique Clifford](https://www.rotowire.com/basketball/player/nique-clifford-6547)[Entering starting lineup Sunday](https://www.rotowire.com/basketball/headlines/nique-clifford-news-entering-starting-lineup-sunday-545749)
+**G** Oklahoma City Thunder
+December 27, 2026
+Clifford will start Sunday's game against the Rockets, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137278500113383874?M5=e8wZlqSZdvhxYOoIOeM&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Aday Mara](https://www.rotowire.com/basketball/player/aday-mara-6932)[Starting sans Hartenstein](https://www.rotowire.com/basketball/headlines/aday-mara-news-starting-sans-hartenstein-545748)
+**C** Oklahoma City Thunder
+December 27, 2026
+Mara will start Sunday's game at Houston, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137278500113383874?M5=e8wZlqSZdvhxYOoIOeM&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Bennett Stirtz](https://www.rotowire.com/basketball/player/bennett-stirtz-6982)[Starting Sunday](https://www.rotowire.com/basketball/headlines/bennett-stirtz-news-starting-sunday-545747)
+**G** Oklahoma City Thunder
+December 27, 2026
+Stirtz will start Sunday's game against the Rockets, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137278500113383874?M5=e8wZlqSZdvhxYOoIOeM&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Pascal Siakam](https://www.rotowire.com/basketball/player/pascal-siakam-3922)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/pascal-siakam-injury-wont-play-sunday-545746)
+**F** Indiana Pacers
+Personal
+December 27, 2026
+Siakam (personal) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_00PM.pdf) for Sunday's game at Denver.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Luguentz Dort](https://www.rotowire.com/basketball/player/luguentz-dort-4808)[Drains four treys in Saturday's loss](https://www.rotowire.com/basketball/headlines/luguentz-dort-news-drains-four-treys-in-saturdays-loss-545716)
+[Corey Kispert](https://www.rotowire.com/basketball/player/corey-kispert-5387)[Out Sunday](https://www.rotowire.com/basketball/headlines/corey-kispert-injury-out-sunday-545745)
 **F** Atlanta Hawks
+Personal
 December 27, 2026
-Dort provided 19 points (7-12 FG, 4-7 3Pt, 1-1 FT), two rebounds and one steal in 33 minutes during Saturday's 111-107 loss to Charlotte.
+Kispert (personal) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_02_00PM.pdf) for Sunday's game against the Spurs.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Onyeka Okongwu](https://www.rotowire.com/basketball/player/onyeka-okongwu-5118)[Team-high 29 not enough Saturday](https://www.rotowire.com/basketball/headlines/onyeka-okongwu-news-team-high-29-not-enough-saturday-545715)
-**C** Atlanta Hawks
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Sergio de Larrea](https://www.rotowire.com/basketball/player/sergio-de-larrea-6593)[Heading to G League for practice](https://www.rotowire.com/basketball/headlines/sergio-de-larrea-news-heading-to-g-league-for-practice-545744)
+**G** Dallas Mavericks
 December 27, 2026
-Okongwu logged 29 points (11-16 FG, 3-5 3Pt, 4-4 FT), eight rebounds, three assists and one block in 33 minutes during Saturday's 111-107 loss to Charlotte.
+De Larrea was [assigned](https://x.com/MavsPR/status/2137260173064314926?I9=hG4jT9T2STtmJ11y09Y&s=20) to the G League's Texas Legends on Sunday.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Sion James](https://www.rotowire.com/basketball/player/sion-james-6582)[Chips in 15 off bench](https://www.rotowire.com/basketball/headlines/sion-james-news-chips-in-15-off-bench-545714)
-**F** Charlotte Hornets
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Moussa Cisse](https://www.rotowire.com/basketball/player/moussa-cisse-6688)[Assigned to G League for practice](https://www.rotowire.com/basketball/headlines/moussa-cisse-news-assigned-to-g-league-for-practice-545743)
+**C** Dallas Mavericks
 December 27, 2026
-James closed with 15 points (5-6 FG, 3-4 3Pt, 2-2 FT), two rebounds, one assist and two steals in 20 minutes off the bench during Saturday's 111-107 win over Atlanta.
+Cisse was [assigned](https://x.com/MavsPR/status/2137260173064314926?I9=hG4jT9T2STtmJ11y09Y&s=20) to the G League's Texas Legends on Sunday.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Brandon Miller](https://www.rotowire.com/basketball/player/brandon-miller-5896)[Contributes 19 points in Saturday's win](https://www.rotowire.com/basketball/headlines/brandon-miller-news-contributes-19-points-in-saturdays-win-545713)
-**F** Charlotte Hornets
+![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
+[Dereck Lively](https://www.rotowire.com/basketball/player/dereck-lively-5904)[Practicing in G League](https://www.rotowire.com/basketball/headlines/dereck-lively-injury-practicing-in-g-league-545742)
+**C** Dallas Mavericks
+Foot
 December 27, 2026
-Miller ended with 19 points (7-15 FG, 2-4 3Pt, 3-3 FT), five rebounds and seven assists over 36 minutes during Saturday's 111-107 win over the Hawks.
+Lively (foot) was [assigned](https://x.com/MavsPR/status/2137260173064314926?I9=hG4jT9T2STtmJ11y09Y&s=20) to the G League's Texas Legends on Sunday.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Dennis Schroder](https://www.rotowire.com/basketball/player/dennis-schroder-3444)[Pops for 20 in Saturday's start](https://www.rotowire.com/basketball/headlines/dennis-schroder-news-pops-for-20-in-saturdays-start-545712)
-**G** Charlotte Hornets
+![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
+[Jabari Smith](https://www.rotowire.com/basketball/player/jabari-smith-5643)[Good to go Sunday](https://www.rotowire.com/basketball/headlines/jabari-smith-news-good-to-go-sunday-545741)
+**F** Houston Rockets
 December 27, 2026
-Schroder chipped in 20 points (7-12 FG, 3-6 3Pt, 3-3 FT), two rebounds and five assists across 33 minutes during Saturday's 111-107 victory over the Hawks.
+Smith (ankle) is available for Sunday's game against the Thunder, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137259220172947773?5F=1m0Vydr9sWZSNFpvwKU&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Trae Young](https://www.rotowire.com/basketball/player/trae-young-4369)[Double-double in win over Blazers](https://www.rotowire.com/basketball/headlines/trae-young-news-double-double-in-win-over-blazers-545711)
-**G** Washington Wizards
-December 26, 2026
-Young racked up 13 points (3-8 FG, 1-2 3Pt, 6-6 FT), five rebounds, 10 assists and four steals across 34 minutes during Saturday's 123-113 win over Portland.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Taurean Prince](https://www.rotowire.com/basketball/player/taurean-prince-3858)[Remains out indefinitely](https://www.rotowire.com/basketball/headlines/taurean-prince-injury-remains-out-indefinitely-545740)
+**F** Detroit Pistons
+Knee
+December 27, 2026
+Prince (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_15PM.pdf) for Sunday's game against the Trail Blazers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Will Riley](https://www.rotowire.com/basketball/player/will-riley-6588)[Hits for 24 in win over Portland](https://www.rotowire.com/basketball/headlines/will-riley-news-hits-for-24-in-win-over-portland-545710)
-**F** Washington Wizards
-December 26, 2026
-Riley notched 24 points (9-16 FG, 4-5 3Pt, 2-2 FT), nine rebounds, two assists, two blocks and two steals in 42 minutes during Saturday's 123-113 victory over the Trail Blazers.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Tolu Smith](https://www.rotowire.com/basketball/player/tolu-smith-6354)[Questionable Sunday](https://www.rotowire.com/basketball/headlines/tolu-smith-injury-questionable-sunday-545739)
+**C** Detroit Pistons
+Knee
+December 27, 2026
+Smith is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_15PM.pdf) for Sunday's game against Portland due to a left knee sprain.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[AJ Dybantsa](https://www.rotowire.com/basketball/player/aj-dybantsa-6925)[Drops team-high 25 in Saturday's win](https://www.rotowire.com/basketball/headlines/aj-dybantsa-news-drops-team-high-25-in-saturdays-win-545709)
-**F** Washington Wizards
-December 26, 2026
-Dybantsa recorded 25 points (5-9 FG, 0-3 3Pt, 15-16 FT), three rebounds, five assists, two blocks and two steals in 34 minutes during Saturday's 123-113 victory over Portland.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[John Collins](https://www.rotowire.com/basketball/player/john-collins-4159)[Ruled out Sunday](https://www.rotowire.com/basketball/headlines/john-collins-injury-ruled-out-sunday-545738)
+**F** Detroit Pistons
+Ankle
+December 27, 2026
+Collins (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_15PM.pdf) for Sunday's game against the Trail Blazers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Ruled out Sunday](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-ruled-out-sunday-545737)
+**C** Detroit Pistons
+Hamstring
+December 27, 2026
+Duren (hamstring) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_15PM.pdf) for Sunday's game against Portland.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Toumani Camara](https://www.rotowire.com/basketball/player/toumani-camara-5987)[Productive in Saturday's loss](https://www.rotowire.com/basketball/headlines/toumani-camara-news-productive-in-saturdays-loss-545708)
-**F** Portland Trail Blazers
-December 26, 2026
-Camara provided 16 points (7-17 FG, 2-9 3Pt, 0-1 FT), seven rebounds, two assists and two steals across 35 minutes during Saturday's 123-113 loss to Washington.
+[Robert Williams](https://www.rotowire.com/basketball/player/robert-williams-4382)[Out Sunday](https://www.rotowire.com/basketball/headlines/robert-williams-injury-out-sunday-545736)
+**C** Portland Trail Blazers
+Rest
+December 27, 2026
+Williams (rest) has been [ruled out](https://x.com/TrailBlazersPR/status/2137249901277004274?2N=Kb9WL0ngsidijwpPZAY&s=20) for Sunday's game against Detroit.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Zaccharie Risacher](https://www.rotowire.com/basketball/player/zaccharie-risacher-6249)[Productive run comes to an end](https://www.rotowire.com/basketball/headlines/zaccharie-risacher-news-productive-run-comes-to-an-end-545707)
-**F** Dallas Mavericks
-December 26, 2026
-Risacher provided three points (1-5 FG, 1-2 3Pt), two rebounds and one assist across 20 minutes during Saturday's 117-109 victory over the Suns.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Jordan McLaughlin](https://www.rotowire.com/basketball/player/jordan-mclaughlin-4533)[Downgraded to doubtful](https://www.rotowire.com/basketball/headlines/jordan-mclaughlin-injury-downgraded-to-doubtful-545735)
+**G** San Antonio Spurs
+Illness
+December 27, 2026
+McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, [Matt Guzman of SI.com](https://x.com/mattgzman/status/2137248932103413795?M5=QTzrXuQvaVtWnZJwWqc&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Santi Aldama](https://www.rotowire.com/basketball/player/santi-aldama-5428)[Goes for 18 points off bench](https://www.rotowire.com/basketball/headlines/santi-aldama-news-goes-for-18-points-off-bench-545706)
-**F** Dallas Mavericks
-December 26, 2026
-Aldama supplied 18 points (6-8 FG, 3-4 3Pt, 3-3 FT), three rebounds and two assists in 26 minutes during Saturday's 117-109 win over the Suns.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Ruled out Sunday](https://www.rotowire.com/basketball/headlines/victor-wembanyama-injury-ruled-out-sunday-545734)
+**C** San Antonio Spurs
+Ankle
+December 27, 2026
+Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, [Matt Guzman of SI.com](https://x.com/mattgzman/status/2137248932103413795?M5=QTzrXuQvaVtWnZJwWqc&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Khaman Maluach](https://www.rotowire.com/basketball/player/khaman-maluach-6542)[Limited minutes again in loss](https://www.rotowire.com/basketball/headlines/khaman-maluach-news-limited-minutes-again-in-loss-545704)
-**C** Phoenix Suns
-December 26, 2026
-Maluach accumulated 10 points (3-7 FG, 4-4 FT), six rebounds and one block across 18 minutes during Saturday's 117-109 loss to the Mavericks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Collin Gillespie](https://www.rotowire.com/basketball/player/collin-gillespie-5732)[Strong showing in return](https://www.rotowire.com/basketball/headlines/collin-gillespie-news-strong-showing-in-return-545703)
-**G** Phoenix Suns
-December 26, 2026
-Gillespie totaled 14 points (5-12 FG, 4-10 3Pt), three rebounds, five assists, one block and one steal over 27 minutes during Saturday's 117-109 loss to the Mavericks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Dejounte Murray](https://www.rotowire.com/basketball/player/dejounte-murray-3856)[Backwards step Saturday](https://www.rotowire.com/basketball/headlines/dejounte-murray-news-backwards-step-saturday-545702)
-**G** Phoenix Suns
-December 26, 2026
-Murray posted nine points (4-11 FG, 1-4 3Pt), one assist and two steals over 22 minutes during Saturday's 117-109 loss to Dallas.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Mo Bamba](https://www.rotowire.com/basketball/player/mo-bamba-4371)[Another garbage time special](https://www.rotowire.com/basketball/headlines/mo-bamba-news-another-garbage-time-special-545701)
-**C** Utah Jazz
-December 26, 2026
-Bamba totaled no counting stats across zero minutes during Saturday's 118-114 loss to the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Cam Thomas](https://www.rotowire.com/basketball/player/cam-thomas-5360)[Pops for 18 points off bench](https://www.rotowire.com/basketball/headlines/cam-thomas-news-pops-for-18-points-off-bench-545700)
-**G** Utah Jazz
-December 26, 2026
-Thomas accumulated 18 points (7-14 FG, 2-5 3Pt, 2-4 FT), two rebounds and five assists over 24 minutes during Saturday's 118-114 loss to Indiana.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Jaren Jackson](https://www.rotowire.com/basketball/player/jaren-jackson-4384)[Slow ramp-up continues](https://www.rotowire.com/basketball/headlines/jaren-jackson-news-slow-ramp-up-continues-545699)
-**F** Utah Jazz
-December 26, 2026
-Jackson posted 15 points (5-10 FG, 2-3 3Pt, 3-5 FT), four rebounds and one assist in 22 minutes during Saturday's 118-114 loss to Indiana.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Larry Nance](https://www.rotowire.com/basketball/player/larry-nance-3723)[Muted role continues](https://www.rotowire.com/basketball/headlines/larry-nance-news-muted-role-continues-545698)
-**C** Indiana Pacers
-December 26, 2026
-Nance supplied five points (2-3 FG, 1-2 3Pt), three rebounds and one block in 12 minutes during Saturday's 118-114 win over the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Blake Wesley](https://www.rotowire.com/basketball/player/blake-wesley-5652)[Sticks in rotation Saturday](https://www.rotowire.com/basketball/headlines/blake-wesley-news-sticks-in-rotation-saturday-545697)
-**G** Indiana Pacers
-December 26, 2026
-Wesley posted five points (1-2 FG, 1-1 3Pt, 2-2 FT) and one block across 14 minutes during Saturday's 118-114 victory over the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Kelly Oubre](https://www.rotowire.com/basketball/player/kelly-oubre-3721)[Returns to starting unit](https://www.rotowire.com/basketball/headlines/kelly-oubre-news-returns-to-starting-unit-545696)
-**F** Indiana Pacers
-December 26, 2026
-Oubre provided 18 points (5-8 FG, 2-3 3Pt, 6-6 FT), eight rebounds and one steal over 30 minutes during Saturday's 118-114 victory over Utah.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Brook Lopez](https://www.rotowire.com/basketball/player/brook-lopez-2918)[Contributes 14 points off bench](https://www.rotowire.com/basketball/headlines/brook-lopez-news-contributes-14-points-off-bench-545695)
-**C** Los Angeles Clippers
-December 26, 2026
-Lopez registered 14 points (3-10 FG, 1-6 3Pt, 7-8 FT), two rebounds, two steals and two blocks in 22 minutes off the bench during Saturday's 122-100 loss to Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)[Records first career double-double](https://www.rotowire.com/basketball/headlines/baba-miller-news-records-first-career-double-double-545694)
-**F** Los Angeles Clippers
-December 26, 2026
-Miller notched 10 points (4-8 FG, 1-2 3Pt, 1-2 FT), 10 rebounds and one block in 30 minutes during Saturday's 122-100 loss to the Grizzlies.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Brandon Ingram](https://www.rotowire.com/basketball/player/brandon-ingram-3861)[Leads Clippers with 19 points](https://www.rotowire.com/basketball/headlines/brandon-ingram-news-leads-clippers-with-19-points-545693)
-**G** Los Angeles Clippers
-December 26, 2026
-Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Taylor Hendricks](https://www.rotowire.com/basketball/player/taylor-hendricks-5903)[Drops season-high 23 points](https://www.rotowire.com/basketball/headlines/taylor-hendricks-news-drops-season-high-23-points-545692)
-**F** Memphis Grizzlies
-December 26, 2026
-Hendricks delivered 23 points (10-15 FG, 0-2 3Pt, 3-4 FT), four rebounds and one assist in 19 minutes off the bench during Saturday's 122-100 win over the Clippers.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Grayson Allen](https://www.rotowire.com/basketball/player/grayson-allen-4454)[Not listed on injury report](https://www.rotowire.com/basketball/headlines/grayson-allen-news-not-listed-on-injury-report-545733)
+**G** Charlotte Hornets
+December 27, 2026
+Allen (knee) isn't listed on the [injury report](https://x.com/HornetsPR/status/2137246838780567885?RO=Q5eK2AYkB3LvF-hhiiM&s=20) for Sunday's game against the Heat.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
@@ -194,5 +208,5 @@ Hendricks delivered 23 points (10-15 FG, 0-2 3Pt, 3-4 FT), four rebounds and one
 Fantasy Tools
 Don’t miss a beat. Check out our 2026 MLB Fantasy Baseball rankings.
 ![RotoWire Logo](https://assets.rotowire.com/images/assets/logo_title_black.svg)
-![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26auid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001792524870-TDHUFLEM-FU3N&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MjUyNDg3MC1UREhVRkxFTS1GVTNO&id=AU1D-0100-001792524870-TDHUFLEM-FU3N&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001792524870-TDHUFLEM-FU3N%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)
+![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N)![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001792524870-TDHUFLEM-FU3N&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)
 

@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-27 11:05 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-27 16:05 ET -->
 
 
 ---
@@ -2129,20 +2129,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)3
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
-[![Image 23: Ven-Allen Lubin](https://www.lineups.com/wp-content/uploads/2026/12/Ven-Allen-Lubin-150x150.jpg)12 days ago Tobacco Road Classic Check out the Tobacco Road Classic game preview for UNC vs. NC State!![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/articles/unc-nc-state-picks-predictions-odds-college-basketball/)
+ Loading notifications... 
 
-[![Image 25: san antonio spurs](https://www.lineups.com/wp-content/uploads/2019/05/san-antonio-spurs-300x167.png)15 days ago Can Anyone Stop Wemby? 🎥 Spurs and Celtics play for the NBA Cup tonight. Watch our picks and predictions now.![Image 26: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/?id=265002&action=redirect&redirect=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqk057RHcEKE)
-
-[![Image 27: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)25 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 28: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
-
-![Image 29](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2150,23 +2146,23 @@ Your command centre for offers
 
  Our best NBA player prop picks for today’s action with plays on Day’Ron Sharpe, Bam Adebayo and Isaiah Hartenstein. 
 
-![Image 30: Bam Adebayo](https://www.lineups.com/wp-content/uploads/2026/12/Bam-Adebayo-760x400.jpg)
+![Image 24: Bam Adebayo](https://www.lineups.com/wp-content/uploads/2026/12/Bam-Adebayo-760x400.jpg)
 
-![Image 31: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
 4 mins read Published: Dec. 20, 2026 Updated: Dec. 20, 2026
 
-![Image 32: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 33: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 34: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 35: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 36: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/&title=NBA%20Player%20Props%20Today:%20Day%27Ron%20Sharpe,%20Bam%20Adebayo%20and%20Isaiah%20Hartenstein%20Best%20Bets)[![Image 37: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Day'Ron%20Sharpe,%20Bam%20Adebayo%20and%20Isaiah%20Hartenstein%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)
+[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/&title=NBA%20Player%20Props%20Today:%20Day%27Ron%20Sharpe,%20Bam%20Adebayo%20and%20Isaiah%20Hartenstein%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Day'Ron%20Sharpe,%20Bam%20Adebayo%20and%20Isaiah%20Hartenstein%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)
 
-[![Image 38: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 39: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
 
 We have a full day of hardwood action Sunday with 10 games on tap, much more than usual for that day of the week. There are several big men in particularly advantageous spots, which helps inform our selections for today.
 
-[![Image 40: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -2254,27 +2250,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 41: Christian Watson](https://www.lineups.com/wp-content/uploads/2026/12/Christian-Watson-150x150.jpg)](https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/)
+[![Image 35: Christian Watson](https://www.lineups.com/wp-content/uploads/2026/12/Christian-Watson-150x150.jpg)](https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/)
 
 [](https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/)
 #### [](https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/)[NFL Christmas Games Injury Report: Christian Watson Probable for Packers, Saquon Barkley Doubtful for Eagles](https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/)
 
-[![Image 42: Luka Doncic](https://www.lineups.com/wp-content/uploads/2026/12/Luka-Doncic-150x150.jpg)](https://www.lineups.com/articles/nuggets-lakers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
+[![Image 36: Luka Doncic](https://www.lineups.com/wp-content/uploads/2026/12/Luka-Doncic-150x150.jpg)](https://www.lineups.com/articles/nuggets-lakers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
 
 [](https://www.lineups.com/articles/nuggets-lakers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
 #### [](https://www.lineups.com/articles/nuggets-lakers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)[Nuggets-Lakers NBA Picks, Predictions & Odds for Wednesday, December 23, 2026](https://www.lineups.com/articles/nuggets-lakers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
 
-[![Image 43: Durant-Smart](https://www.lineups.com/wp-content/uploads/2026/12/Durant-Smart-150x150.jpg)](https://www.lineups.com/articles/rockets-76ers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
+[![Image 37: Durant-Smart](https://www.lineups.com/wp-content/uploads/2026/12/Durant-Smart-150x150.jpg)](https://www.lineups.com/articles/rockets-76ers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
 
 [](https://www.lineups.com/articles/rockets-76ers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
 #### [](https://www.lineups.com/articles/rockets-76ers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)[Rockets-76ers NBA Picks, Predictions & Odds for Wednesday, December 23, 2026](https://www.lineups.com/articles/rockets-76ers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
 
-[![Image 44: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-2-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-josh-giddey-and-shai-gilgeous-alexander-best-bets/)
+[![Image 38: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-2-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-josh-giddey-and-shai-gilgeous-alexander-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-josh-giddey-and-shai-gilgeous-alexander-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-josh-giddey-and-shai-gilgeous-alexander-best-bets/)[NBA Player Props Today: Desmond Bane, Josh Giddey and Shai Gilgeous-Alexander Best Bets](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-josh-giddey-and-shai-gilgeous-alexander-best-bets/)
 
-[![Image 45: Keyshawn Hall](https://www.lineups.com/wp-content/uploads/2026/12/Keyshawn-Hall-1-150x150.jpg)](https://www.lineups.com/articles/st-johns-seton-hall-picks-predictions-odds-college-basketball/)
+[![Image 39: Keyshawn Hall](https://www.lineups.com/wp-content/uploads/2026/12/Keyshawn-Hall-1-150x150.jpg)](https://www.lineups.com/articles/st-johns-seton-hall-picks-predictions-odds-college-basketball/)
 
 [](https://www.lineups.com/articles/st-johns-seton-hall-picks-predictions-odds-college-basketball/)
 #### [](https://www.lineups.com/articles/st-johns-seton-hall-picks-predictions-odds-college-basketball/)[St. John’s-Seton Hall Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/st-johns-seton-hall-picks-predictions-odds-college-basketball/)
@@ -2285,7 +2281,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 46: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 47: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -2300,7 +2296,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 48: Christian Watson](https://www.lineups.com/wp-content/uploads/2026/12/Christian-Watson-390x230.jpg)](https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/)
+[![Image 42: Christian Watson](https://www.lineups.com/wp-content/uploads/2026/12/Christian-Watson-390x230.jpg)](https://www.lineups.com/articles/nfl-christmas-games-injury-report-christian-watson-probable-for-packers-saquon-barkley-doubtful-for-eagles/)
 
 [NFL Articles](https://www.lineups.com/nfl-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2310,7 +2306,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thomas Valentine](https://www.lineups.com/author/thomasvalentine/)December 23, 2026
 
-[![Image 49: Luka Doncic](https://www.lineups.com/wp-content/uploads/2026/12/Luka-Doncic-390x230.jpg)](https://www.lineups.com/articles/nuggets-lakers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
+[![Image 43: Luka Doncic](https://www.lineups.com/wp-content/uploads/2026/12/Luka-Doncic-390x230.jpg)](https://www.lineups.com/articles/nuggets-lakers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2320,7 +2316,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 23, 2026
 
-[![Image 50: Durant-Smart](https://www.lineups.com/wp-content/uploads/2026/12/Durant-Smart-390x230.jpg)](https://www.lineups.com/articles/rockets-76ers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
+[![Image 44: Durant-Smart](https://www.lineups.com/wp-content/uploads/2026/12/Durant-Smart-390x230.jpg)](https://www.lineups.com/articles/rockets-76ers-nba-picks-predictions-odds-for-wednesday-december-23-2026/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2330,7 +2326,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 23, 2026
 
-[![Image 51: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-2-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-josh-giddey-and-shai-gilgeous-alexander-best-bets/)
+[![Image 45: Shai Gilgeous-Alexander](https://www.lineups.com/wp-content/uploads/2026/12/Shai-Gilgeous-Alexander-2-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-josh-giddey-and-shai-gilgeous-alexander-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2340,7 +2336,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 23, 2026
 
-[![Image 52: Keyshawn Hall](https://www.lineups.com/wp-content/uploads/2026/12/Keyshawn-Hall-1-390x230.jpg)](https://www.lineups.com/articles/st-johns-seton-hall-picks-predictions-odds-college-basketball/)
+[![Image 46: Keyshawn Hall](https://www.lineups.com/wp-content/uploads/2026/12/Keyshawn-Hall-1-390x230.jpg)](https://www.lineups.com/articles/st-johns-seton-hall-picks-predictions-odds-college-basketball/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2350,7 +2346,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 22, 2026
 
-[![Image 53: Adrien Stevens](https://www.lineups.com/wp-content/uploads/2026/12/Adrien-Stevens-390x230.jpg)](https://www.lineups.com/articles/marquette-butler-picks-predictions-odds-college-basketball/)
+[![Image 47: Adrien Stevens](https://www.lineups.com/wp-content/uploads/2026/12/Adrien-Stevens-390x230.jpg)](https://www.lineups.com/articles/marquette-butler-picks-predictions-odds-college-basketball/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
