@@ -1,128 +1,128 @@
-TITLE	FanDuel lineup plan - 12/27/2026  (built 5:11 PM)			
-READY	9 of 9 entries ready.   |   PLAYING AI: Tournament: 6 games (4-6) -> base rule Sims p80; 4-6 SWITCH FIRED: the sim rates Sims p80 +34.8 over the sources (sim 337.4 vs sources 302.6) (switch at +32) -> AI: Tournament; star rule: Sims p80 adds Jamal Murray $9500 ($9000+ and not in Sims Optimal) -> play Sims p80; sim file used: modified 12/27 17:09			
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 52) ($5, 5/20 entered, LEAGUE)			entry 3793420105
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Bro Code -> AI: Tournament (slate rule) | PLAYING AI: Tournament: 6 games (4-6) -> base rule Sims p80; 4-6 SWITCH FIRED: the sim rates Sims p80 +34.8 over the sources (sim 337.4 vs sources 302.6) (switch at +32) -> AI: Tournament; star rule: Sims p80 adds Jamal Murray $9500 ($9000+ and not in Sims Optimal) -> play Sims p80; sim file used: modified 12/27 17:09			
-ROW	Andrew Nembhard	PG	6200	33.32
-ROW	Stephon Castle	SG	7500	42.78
+TITLE	FanDuel lineup plan - 12/27/2026  (built 5:57 PM)			
+READY	9 of 9 entries ready.   |   PLAYING Best 4 Avg: 11 games (7+) -> overlap switch not fired (Best 4 Avg shares 3.8 of 9, switch under 3.3) -> plays Best 4 Avg			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 52) ($5, 6/20 entered, LEAGUE)			entry 3793420105
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Bro Code -> Best 4 Avg (slate rule) | PLAYING Best 4 Avg: 11 games (7+) -> overlap switch not fired (Best 4 Avg shares 3.8 of 9, switch under 3.3) -> plays Best 4 Avg			
+ROW	Stephon Castle	PG	7500	42.78
+ROW	Desmond Bane	SG	6800	
 ROW	Dylan Harper	SF	7100	41.16
 ROW	Julian Champagnie	PF	4700	28.55
 ROW	Nikola Jokic	C	11600	57.09
-ROW	Aaron Gordon	G/F	5000	27.24
-ROW	Ivica Zubac	F/C	6400	33.05
-ROW	Jaylen Brown	UTIL	7200	37.91
-ROW	Baba Miller	UTIL	4300	27.86
-TOTAL	Total		60000	328.97
+ROW	VJ Edgecombe	G/F	6400	34.28
+ROW	Paul Reed	F/C	5300	33.09
+ROW	Ryan Kalkbrenner	UTIL	4400	
+ROW	Andrew Nembhard	UTIL	6200	33.32
+TOTAL	Total		60000	270.28
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3793423629
-HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
-WHY	Leagues pool #1: Weighted = AVG (support 53%)			
-ROW	Stephen Curry	PG	8300	41.31
+HEAD	Optimal Lineup - Weighted	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted (support 48%)			
+ROW	Stephon Castle	PG	7500	42.78
 ROW	Dyson Daniels	SG	7800	39.57
-ROW	Jaylen Brown	SF	7200	37.91
-ROW	Julian Champagnie	PF	4700	28.55
-ROW	Rudy Gobert	C	6400	34.44
-ROW	Stephon Castle	G/F	7500	42.78
-ROW	Dylan Harper	F/C	7100	41.16
-ROW	Cam Spencer	UTIL	6700	34.67
+ROW	Dylan Harper	SF	7100	41.16
+ROW	Precious Achiuwa	PF	4900	
+ROW	Nikola Jokic	C	11600	57.09
+ROW	Desmond Bane	G/F	6800	
+ROW	Paul Reed	F/C	5300	33.09
 ROW	Baba Miller	UTIL	4300	27.86
-TOTAL	Total		60000	328.25
+ROW	Julian Champagnie	UTIL	4700	28.55
+TOTAL	Total		60000	270.11
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3793423630
-HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
-WHY	Leagues pool #2: DailyFantasyFuel (support 48%)			
-ROW	Stephon Castle	PG	7500	42.78
-ROW	Dylan Harper	SG	7100	41.16
-ROW	Jaylen Brown	SF	7200	37.91
-ROW	Julian Champagnie	PF	4700	28.55
+HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
+WHY	Leagues pool #2: AVG (support 45%)			
+ROW	Stephen Curry	PG	8300	41.31
+ROW	Stephon Castle	SG	7500	42.78
+ROW	Dylan Harper	SF	7100	41.16
+ROW	Lauri Markkanen	PF	6600	
 ROW	Nikola Jokic	C	11600	57.09
-ROW	Cam Spencer	G/F	6700	34.67
-ROW	Quentin Grimes	F/C	5600	30.75
-ROW	Kelly Oubre	UTIL	5200	27.73
+ROW	Precious Achiuwa	G/F	4900	
+ROW	Paul Reed	F/C	5300	33.09
+ROW	Ryan Kalkbrenner	UTIL	4400	
 ROW	Baba Miller	UTIL	4300	27.86
-TOTAL	Total		59900	328.50
+TOTAL	Total		60000	243.30
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3793423631
-HEAD	Optimal Lineup - Best 4 Avg = AI: League	Pos	Salary	Projection
-WHY	Leagues pool #3: Best 4 Avg = AI: League (support 46%)			
+HEAD	Optimal Lineup - Market	Pos	Salary	Projection
+WHY	Leagues pool #3: Market (support 42%)			
+ROW	Tyrese Maxey	PG	8600	41.96
+ROW	Stephon Castle	SG	7500	42.78
+ROW	Jaylen Brown	SF	7200	37.91
+ROW	Precious Achiuwa	PF	4900	
+ROW	Paul Reed	C	5300	33.09
+ROW	Desmond Bane	G/F	6800	
+ROW	Dylan Harper	F/C	7100	41.16
+ROW	VJ Edgecombe	UTIL	6400	34.28
+ROW	Andrew Nembhard	UTIL	6200	33.32
+TOTAL	Total		60000	264.50
+END				
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 48/100 entered, LEAGUE)			entry 3793423932
+HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #4: FantasyLabs (support 41%)			
 ROW	Stephon Castle	PG	7500	42.78
 ROW	Dylan Harper	SG	7100	41.16
 ROW	Jaylen Brown	SF	7200	37.91
-ROW	Julian Champagnie	PF	4700	28.55
-ROW	Nikola Jokic	C	11600	57.09
-ROW	VJ Edgecombe	G/F	6400	34.28
-ROW	Quentin Grimes	F/C	5600	30.75
+ROW	Precious Achiuwa	PF	4900	
+ROW	Domantas Sabonis	C	7100	
+ROW	Trae Young	G/F	6900	
+ROW	Brandon Miller	F/C	7200	
+ROW	Desmond Bane	UTIL	6800	
 ROW	Paul Reed	UTIL	5300	33.09
-ROW	Baba Miller	UTIL	4300	27.86
-TOTAL	Total		59700	333.48
-END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 45/100 entered, LEAGUE)			entry 3793423932
-HEAD	Optimal Lineup - Market	Pos	Salary	Projection
-WHY	Leagues pool #4: Market (support 41%)			
-ROW	Stephon Castle	PG	7500	42.78
-ROW	Dylan Harper	SG	7100	41.16
-ROW	Kelly Oubre	SF	5200	27.73
-ROW	Baba Miller	PF	4300	27.86
-ROW	Nikola Jokic	C	11600	57.09
-ROW	VJ Edgecombe	G/F	6400	34.28
-ROW	Rudy Gobert	F/C	6400	34.44
-ROW	Paul Reed	UTIL	5300	33.09
-ROW	Andrew Nembhard	UTIL	6200	33.32
-TOTAL	Total		60000	331.76
+TOTAL	Total		60000	154.94
 END				
 ENTRY	$30K Sun NBA Floater ($10K to 1st) ($3, 11904/11904 entered - full, guaranteed, $30,000 prizes, TOURNAMENT)			entry 3793424823
 HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	Tournaments pool #1: FantasyLabs (support 39%)			
+WHY	Tournaments pool #1: FantasyLabs (support 41%)			
 ROW	Stephon Castle	PG	7500	42.78
-ROW	Austin Reaves	SG	9200	45.40
+ROW	Dylan Harper	SG	7100	41.16
 ROW	Jaylen Brown	SF	7200	37.91
-ROW	Baba Miller	PF	4300	27.86
-ROW	Rudy Gobert	C	6400	34.44
-ROW	VJ Edgecombe	G/F	6400	34.28
-ROW	Dylan Harper	F/C	7100	41.16
-ROW	Andrew Nembhard	UTIL	6200	33.32
-ROW	Quentin Grimes	UTIL	5600	30.75
-TOTAL	Total		59900	327.90
+ROW	Precious Achiuwa	PF	4900	
+ROW	Domantas Sabonis	C	7100	
+ROW	Trae Young	G/F	6900	
+ROW	Brandon Miller	F/C	7200	
+ROW	Desmond Bane	UTIL	6800	
+ROW	Paul Reed	UTIL	5300	33.09
+TOTAL	Total		60000	154.94
 END				
 ENTRY	$400 Sun NBA Swat (3 Entries Max) ($1, 476/476 entered - full, guaranteed, $400 prizes, TOURNAMENT)			entry 3793425175
 HEAD	Optimal Lineup - Max	Pos	Salary	Projection
-WHY	Tournaments pool #2: Max (support 42%)			
+WHY	Tournaments pool #2: Max (support 35%)			
 ROW	Stephon Castle	PG	7500	42.78
 ROW	Dyson Daniels	SG	7800	39.57
 ROW	Dylan Harper	SF	7100	41.16
 ROW	Julian Champagnie	PF	4700	28.55
 ROW	Nikola Jokic	C	11600	57.09
-ROW	Keaton Wagler	G/F	4500	27.89
+ROW	Quentin Grimes	G/F	5600	30.75
 ROW	Onyeka Okongwu	F/C	7200	36.20
-ROW	Paul Reed	UTIL	5300	33.09
-ROW	Baba Miller	UTIL	4300	27.86
-TOTAL	Total		60000	334.20
+ROW	Ryan Kalkbrenner	UTIL	4400	
+ROW	Kevin Porter	UTIL	4100	
+TOTAL	Total		60000	276.12
 END				
 ENTRY	$400 Sun NBA Swat (3 Entries Max) ($1, 476/476 entered - full, guaranteed, $400 prizes, TOURNAMENT)			entry 3793425178
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Tournaments pool #3: AI: League (support 46%)			
+HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
+WHY	Tournaments pool #3: AI: Leverage (support 40%)			
 ROW	Stephon Castle	PG	7500	42.78
-ROW	Dylan Harper	SG	7100	41.16
-ROW	Julian Champagnie	SF	4700	28.55
-ROW	Baba Miller	PF	4300	27.86
+ROW	Desmond Bane	SG	6800	
+ROW	Brandon Miller	SF	7200	
+ROW	Julian Champagnie	PF	4700	28.55
 ROW	Paul Reed	C	5300	33.09
-ROW	VJ Edgecombe	G/F	6400	34.28
-ROW	Nikola Jokic	F/C	11600	57.09
+ROW	Dylan Harper	G/F	7100	41.16
+ROW	Dyson Daniels	F/C	7800	39.57
+ROW	VJ Edgecombe	UTIL	6400	34.28
 ROW	Jaylen Brown	UTIL	7200	37.91
-ROW	Quentin Grimes	UTIL	5600	30.75
-TOTAL	Total		59700	333.48
+TOTAL	Total		60000	257.34
 END				
 ENTRY	$400 Sun NBA Swat (3 Entries Max) ($1, 476/476 entered - full, guaranteed, $400 prizes, TOURNAMENT)			entry 3793425181
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #4: AI: Tournament (support 41%)			
-ROW	Andrew Nembhard	PG	6200	33.32
-ROW	Stephon Castle	SG	7500	42.78
-ROW	Dylan Harper	SF	7100	41.16
+HEAD	Optimal Lineup - AI: Tournament = AI: League	Pos	Salary	Projection
+WHY	Tournaments pool #4: AI: Tournament = AI: League (support 39%)			
+ROW	Stephon Castle	PG	7500	42.78
+ROW	Dylan Harper	SG	7100	41.16
+ROW	Brandon Miller	SF	7200	
 ROW	Julian Champagnie	PF	4700	28.55
-ROW	Nikola Jokic	C	11600	57.09
+ROW	Ryan Kalkbrenner	C	4400	
 ROW	Aaron Gordon	G/F	5000	27.24
-ROW	Ivica Zubac	F/C	6400	33.05
+ROW	Paul Reed	F/C	5300	33.09
+ROW	Nikola Jokic	UTIL	11600	57.09
 ROW	Jaylen Brown	UTIL	7200	37.91
-ROW	Baba Miller	UTIL	4300	27.86
-TOTAL	Total		60000	328.97
+TOTAL	Total		60000	267.83
 END				
