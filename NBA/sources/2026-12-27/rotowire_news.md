@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-27 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-27 18:49 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,13 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124)[Entering starting five Sunday](https://www.rotowire.com/basketball/headlines/paul-reed-news-entering-starting-five-sunday-545791)
+**C** Detroit Pistons
+December 27, 2026
+Reed [will start](https://www.nba.com/players/todays-lineups) Sunday's game against the Trail Blazers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
 [Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)[Starting vs. Atlanta](https://www.rotowire.com/basketball/headlines/luke-kornet-news-starting-vs-atlanta-545790)
 **C** San Antonio Spurs
@@ -181,14 +188,6 @@ Shamet (calf) is available for Sunday's game against the Nets, [Ian Begley of Sp
 Illness
 December 27, 2026
 Jackson (illness) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_15PM.pdf) for Sunday's game against Philadelphia.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)[Questionable for Monday](https://www.rotowire.com/basketball/headlines/jamison-battle-injury-questionable-for-monday-545766)
-**F** Toronto Raptors
-Ankle
-December 27, 2026
-Battle (ankle) is listed as questionable for Monday's game against the Pelicans, [Vivek Jacob of the Raptors' official site](https://x.com/vivekmjacob/status/2137294346617553159?2N=FA8Wpx8lo6d7GIRjHPw&s=20) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

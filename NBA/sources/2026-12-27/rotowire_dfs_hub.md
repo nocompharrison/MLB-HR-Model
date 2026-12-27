@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-27 18:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-27 18:49 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, December 27 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (24) All NBA news Atlanta Hawks (ATL @ SAN) Brooklyn Nets (BKN @ NYK) Charlotte Hornets (CHA @ MIA) Cleveland Cavaliers (WSH @ CLE) Denver Nuggets (IND @ DEN) Detroit Pistons (POR @ DET) Golden State Warriors (MIN @ GSW) Houston Rockets (OKC @ HOU) Indiana Pacers (IND @ DEN) Los Angeles Clippers (PHI @ LAC) Los Angeles Lakers (MEM @ LAL) Memphis Grizzlies (MEM @ LAL) Miami Heat (CHA @ MIA) Milwaukee Bucks (MIL @ ORL) Minnesota Timberwolves (MIN @ GSW) New York Knicks (BKN @ NYK) Oklahoma City Thunder (OKC @ HOU) Orlando Magic (MIL @ ORL) Philadelphia 76ers (PHI @ LAC) Portland Trail Blazers (POR @ DET) Sacramento Kings (UTA @ SAC) San Antonio Spurs (ATL @ SAN) Utah Jazz (UTA @ SAC) Washington Wizards (WSH @ CLE)
+Detroit PistonsPOR @ DET - 7:00 PM ET
+**[Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124)** _C_ 6:42 PM ET
+#### Entering starting five Sunday
+Reed will start Sunday's game against the Trail Blazers.
+Analysis
+As expected, Reed will start at the five due to the absences of Jalen Duren (hamstring), John Collins (ankle) and Tolu Smith (knee). Reed earns his eighth start of the season and his first since Nov. 8, and he should see a ton of minutes with the Pistons' frontcourt ravaged by injuries.
 San Antonio SpursATL @ SAN - 7:00 PM ET
 **[Luke Kornet](https://www.rotowire.com/basketball/player/luke-kornet-4151)** _C_ 6:25 PM ET
 #### Starting vs. Atlanta
@@ -45,13 +51,7 @@ Oklahoma City ThunderOKC @ HOU - 3:30 PM ET
 McCain supplied 29 points (10-16 FG, 5-9 3Pt, 4-7 FT), five rebounds and five assists across 31 minutes in Sunday's 119-102 win over the Rockets.
 Analysis
 McCain led the shorthanded Thunder to a win Sunday, racking up 13 points in the fourth quarter and finishing with a team-best scoring total. The sharpshooter also tied for the game high in triples and was second on the Thunder in assists. The 22-year-old has reached the 20-point threshold in five of his last six appearances and has knocked down at least four triples five times during that stretch.
-San Antonio SpursATL @ SAN - 7:00 PM ET
-**[Stephon Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250)** _G_ _Top_ 6:03 PM ET
-#### Good to go Sunday
-Castle (biceps) is available for Sunday's game against the Hawks.
-Analysis
-Castle was a late addition to the injury report Sunday due to a right bicep contusion, but he will be able to play through it. Over his last five games, Castle holds averages of 14.8 points, 7.8 assists, 3.0 rebounds and 2.0 steals in 33.4 minutes per contest.
-Show 5 more (64 remaining)
+Show 5 more (65 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -62,7 +62,7 @@ Main Slate - 6 games - 7:00 PM Dec 28 - Main Slate - 4 games - 7:30 PM (lineups 
 Implied total vs. the slate _Lowest_ _Highest_
 **POR @ DET**
 O/U 219.57:00 PM ET
-Trail BlazersExpectedAway
+Trail BlazersConfirmedAway
 _Implied_**109.0** _Spread_**+1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -71,7 +71,7 @@ _Implied_**109.0** _Spread_**+1.5**
 | PG  | Ja Morant  | $7,500  | 31.6  |  
 | SF  | Toumani Camara  | $5,700  | 25.3  |  
 | SG  | Jayson Kent  | $3,100  | 10.1  |  
-PistonsExpectedHome
+PistonsConfirmedHome
 _Implied_**110.5** _Spread_**-1.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
