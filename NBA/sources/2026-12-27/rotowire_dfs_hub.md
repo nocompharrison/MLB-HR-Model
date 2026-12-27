@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-27 16:05 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-27 16:34 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Sunday, December 27 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (24) All NBA news Atlanta Hawks (ATL @ SAN) Brooklyn Nets (BKN @ NYK) Charlotte Hornets (CHA @ MIA) Cleveland Cavaliers (WSH @ CLE) Denver Nuggets (IND @ DEN) Detroit Pistons (POR @ DET) Golden State Warriors (MIN @ GSW) Houston Rockets (OKC @ HOU) Indiana Pacers (IND @ DEN) Los Angeles Clippers (PHI @ LAC) Los Angeles Lakers (MEM @ LAL) Memphis Grizzlies (MEM @ LAL) Miami Heat (CHA @ MIA) Milwaukee Bucks (MIL @ ORL) Minnesota Timberwolves (MIN @ GSW) New York Knicks (BKN @ NYK) Oklahoma City Thunder (OKC @ HOU) Orlando Magic (MIL @ ORL) Philadelphia 76ers (PHI @ LAC) Portland Trail Blazers (POR @ DET) Sacramento Kings (UTA @ SAC) San Antonio Spurs (ATL @ SAN) Utah Jazz (UTA @ SAC) Washington Wizards (WSH @ CLE)
-San Antonio SpursATL @ SAN - 7:00 PM ET
-**[Jordan McLaughlin](https://www.rotowire.com/basketball/player/jordan-mclaughlin-4533)** _G_ OUT3:52 PM ET
+Los Angeles ClippersPHI @ LAC - 9:00 PM ET
+**[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)** _F_ Q4:26 PM ET
+#### Iffy vs. 76ers
+Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.
+Analysis
+Miller has started three of the last four games, and he's coming off his first career double-double in Saturday's loss to Memphis. If he's unable to play, his next chance to do so will arrive Tuesday against the Pacers, while Brook Lopez, Kobe Sanders and Zeke Nnaji would all be candidates for extra minutes.
+New York KnicksBKN @ NYK - 6:00 PM ET
+**[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)** _G_ 4:25 PM ET
+#### Gets green light Sunday
+Shamet (calf) is available for Sunday's game against the Nets, Ian Begley of SportsNet New York reports.
+Analysis
+Shamet will shake off his questionable tag and return from a four-game absence due to a right calf strain. The 29-year-old has averaged 12.4 points, 3.9 rebounds, 2.1 assists and 1.0 steals in 30.6 minutes per game across seven appearances in December (two starts). His return will leave fewer minutes available for guys like Jordan Clarkson and Tyler Kolek.
+Los Angeles ClippersPHI @ LAC - 9:00 PM ET
+**[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)** _C_ OUT4:23 PM ET
+#### Ruled out Sunday
+Jackson (illness) has been ruled out for Sunday's game against Philadelphia.
+Analysis
+Jackson will miss a fourth consecutive contest due to an illness. The big man's next opportunity to suit up will come at Indiana on Tuesday.
+Los Angeles ClippersPHI @ LAC - 9:00 PM ET
+**[Brandon Ingram](https://www.rotowire.com/basketball/player/brandon-ingram-3861)** _G_ OUT _Top_ 4:20 PM ET
 #### Won't play Sunday
-McLaughlin (illness) has been ruled out for Sunday's game against Atlanta.
+Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers.
 Analysis
-McLaughlin will miss his second consecutive game due to an illness, and his next opportunity to suit up will arrive Tuesday in Memphis. Stephon Castle (biceps) is listed as questionable, so if he's ultimately ruled out, Dylan Harper and rookie Ja'Kobi Gillespie would be the primary options in the Spurs' backcourt.
-San Antonio SpursATL @ SAN - 7:00 PM ET
-**[Stephon Castle](https://www.rotowire.com/basketball/player/stephon-castle-6250)** _G_ Q _Top_ 3:50 PM ET
-#### Deemed questionable Sunday
-Castle (biceps) is listed as questionable for Sunday's game against the Hawks.
-Analysis
-Castle is a late addition to the injury report due to a right bicep contusion. If he's unable to play, Dylan Harper would be in line for additional playmaking responsibilities, and rookie Ja'Kobi Gillespie could see an uptick in minutes off the bench.
-Indiana PacersIND @ DEN - 8:00 PM ET
-**[T.J. McConnell](https://www.rotowire.com/basketball/player/tj-mcconnell-3760)** _G_ Q3:24 PM ET
-#### Questionable vs. Denver
-McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.
-Analysis
-McConnell played 17 minutes during Saturday's 118-114 win over Utah, and with Sunday's road tilt representing the second leg of a back-to-back set for Indiana, the 34-year-old veteran could get the night off due to left hamstring injury management.
-Indiana PacersIND @ DEN - 8:00 PM ET
-**[Johnny Furphy](https://www.rotowire.com/basketball/player/johnny-furphy-6272)** _G_ Q3:21 PM ET
-#### Questionable to play Sunday
-Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.
-Analysis
-Furphy has appeared in all four games since his season debut on Dec. 20, which included a back-to-back set on Dec. 21. Sunday's road tilt in Denver is also the second leg of a current back-to-back for Indiana, so there's a decent chance Furphy could be available again due to the absences of Pascal Siakam (personal), Aaron Nesmith (ankle) and Tyrese Haliburton (hamstring).
-Indiana PacersIND @ DEN - 8:00 PM ET
-**[Aaron Nesmith](https://www.rotowire.com/basketball/player/aaron-nesmith-5120)** _F_ OUT _Top_ 3:17 PM ET
+Ingram will sit out the second leg of this back-to-back set after posting 19 points and a rebound across 29 minutes in Saturday's loss to Memphis. Kobe Sanders and Max Strus will likely see increased burn in Ingram's stead. His next chance to play will come at Indiana on Tuesday.
+Los Angeles ClippersPHI @ LAC - 9:00 PM ET
+**[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)** _G_ OUT _Top_ 4:18 PM ET
 #### Out Sunday
-Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets.
+Garland (ankle) has been ruled out for Sunday's game against Philadelphia.
 Analysis
-Nesmith is dealing with soreness in his right ankle and won't play in the second leg of this back-to-back set. With Pascal Siakam (personal) also sidelined, Jarace Walker, Jalen Slawson and Johnny Furphy (knee injury management), who is listed as questionable, could all see increased playing time. Nesmith's next opportunity to return will come Tuesday against the Clippers.
-Show 5 more (35 remaining)
+Garland will miss both halves of this back-to-back set due to a sprained left ankle, and his next opportunity to play will come Tuesday at Indiana. The Clippers will be shorthanded Sunday, so Keaton Wagler, Kobe Sanders and Jalen Pickett could all see increased playing time.
+Show 5 more (44 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -91,16 +91,16 @@ Main slatesMain - 6 games - 7:00 PMMain - 5 games - 6:00 PMMain - 2 games - 9:00
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Tolu SmithQDET - C  | vs POR  | $3,000  | 21  | 20.0  | **6.66**  |  
-| 2  |  Paul ReedDET - C  | vs POR  | $4,500  | 25  | 28.7  | **6.38**  |  
-| 3  |  Dominick BarlowPHI - PF  | @ LAC  | $3,400  | 23  | 21.0  | **6.17**  |  
-| 4  |  Luke KornetSAS - C  | vs ATL  | $3,400  | 24  | 20.8  | **6.12**  |  
-| 5  |  Nikola JokicDEN - C  | vs IND  | $10,100  | 36  | 59.8  | **5.92**  |  
-| 6  |  Derrick JonesDEN - PF  | vs IND  | $4,400  | 31  | 25.9  | **5.88**  |  
-| 7  |  RayJ DennisATL - PG  | @ SAS  | $3,300  | 19  | 19.1  | **5.79**  |  
-| 8  |  Ronald HollandDET - SF  | vs POR  | $3,300  | 19  | 19.1  | **5.78**  |  
-| 9  |  Jamal MurrayDEN - PG  | vs IND  | $8,400  | 37  | 48.5  | **5.77**  |  
-| 10  |  Julian StrawtherDEN - SG  | vs IND  | $3,900  | 24  | 22.4  | **5.74**  |  
+| 1  |  Blake WesleyIND - PG  | @ DEN  | $3,000  | 25  | 21.3  | **7.11**  |  
+| 2  |  T.J. McConnellQIND - PG  | @ DEN  | $4,000  | 21  | 27.5  | **6.88**  |  
+| 3  |  Obi ToppinIND - PF  | @ DEN  | $4,200  | 26  | 28.6  | **6.82**  |  
+| 4  |  Tolu SmithQDET - C  | vs POR  | $3,000  | 21  | 20.0  | **6.66**  |  
+| 5  |  Jalen SlawsonIND - SF  | @ DEN  | $3,700  | 26  | 24.4  | **6.60**  |  
+| 6  |  Paul ReedDET - C  | vs POR  | $4,500  | 25  | 28.7  | **6.38**  |  
+| 7  |  Dominick BarlowPHI - PF  | @ LAC  | $3,400  | 23  | 21.0  | **6.18**  |  
+| 8  |  Luke KornetSAS - C  | vs ATL  | $3,400  | 24  | 20.7  | **6.08**  |  
+| 9  |  Nikola JokicDEN - C  | vs IND  | $10,100  | 36  | 59.5  | **5.89**  |  
+| 10  |  Derrick JonesDEN - PF  | vs IND  | $4,400  | 31  | 25.8  | **5.87**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -109,7 +109,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Early · Today · 6:00 PM ET · 5 games — 106 players projected Main · Today · 7:00 PM ET · 6 games — 131 players projected Turbo · Today · 8:00 PM ET · 2 games — 46 players projected Night · Today · 9:00 PM ET · 2 games — 46 players projected Main · Mon 12/28 · 7:30 PM ET · 4 games — 44 players projected Night · Mon 12/28 · 9:00 PM ET · 2 games — 33 players projected Today · 3:30 PM ET · OKC@HOU single game — 19 players projected Today · 7:00 PM ET · ATL@SAS single game — 19 players projected Today · 9:00 PM ET · MEM@LAL single game — 23 players projected Mon 12/28 · 7:30 PM ET · NOP@TOR single game — projections not yet available Mon 12/28 · 8:00 PM ET · CLE@BOS single game — 11 players projected Mon 12/28 · 10:30 PM ET · MIN@DEN single game — 21 players projected
+Slate Early · Today · 6:00 PM ET · 5 games — 106 players projected Main · Today · 7:00 PM ET · 6 games — 129 players projected Turbo · Today · 8:00 PM ET · 2 games — 44 players projected Night · Today · 9:00 PM ET · 2 games — 46 players projected Main · Mon 12/28 · 7:30 PM ET · 4 games — 44 players projected Night · Mon 12/28 · 9:00 PM ET · 2 games — 33 players projected Today · 3:30 PM ET · OKC@HOU single game — 19 players projected Today · 7:00 PM ET · ATL@SAS single game — 19 players projected Today · 9:00 PM ET · MEM@LAL single game — 23 players projected Mon 12/28 · 7:30 PM ET · NOP@TOR single game — projections not yet available Mon 12/28 · 8:00 PM ET · CLE@BOS single game — 11 players projected Mon 12/28 · 10:30 PM ET · MIN@DEN single game — 21 players projected
 TeamAll ATL DEN DET GSW IND LAC LAL MEM MIN PHI POR SAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -118,27 +118,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)HarrisJokicJonesReedMaxeyDennisMurrayJohnson
+$3K$4K$5K$6K$7K$8K$9K$10K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)SlawsonJokicBryantWesleyReedCoward
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** ATL@SAS, IND@DEN, POR@DET, MIN@GSW, PHI@LAC, MEM@LAL  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Tobias HarrisSAS · PF · ATL@SAS  | $4,500  | 5.7  | 22.8  | **38.6**  |   | +6.7  | +21  | 96  |  
-| 2  |  Nikola JokicDEN · C · IND@DEN  | $10,100  | 26.5  | 59.8  | **75.2**  |   | +9.5  | +13  | 94  |  
-| 3  |  Derrick JonesDEN · PF · IND@DEN  | $4,400  | 7.1  | 25.9  | **39.6**  |   | +8.3  | +9  | 88  |  
-| 4  |  Paul ReedDET · C · POR@DET  | $4,500  | 10.8  | 28.7  | **45.1**  |   | +13.1  | +9  | 88  |  
-| 5  |  Tyrese MaxeyPHI · PG · PHI@LAC  | $7,900  | 15.9  | 39.3  | **57.4**  |   | +4.9  | +13  | 87  |  
-| 6  |  Cedric CowardMEM · SG · MEM@LAL  | $7,400  | 13.7  | 35.4  | **53.9**  |   | +4.5  | +15  | 87  |  
-| 7  |  RayJ DennisATL · PG · ATL@SAS  | $3,300  | 3.8  | 19.1  | **30.3**  |   | +5.6  | +5  | 79  |  
-| 8  |  Kris MurrayMEM · PF · MEM@LAL  | $3,400  | 0.3  | 16.3  | **26.5**  |   | +1.2  | +18  | 79  |  
-| 9  |  Cameron JohnsonDEN · SG/SF · IND@DEN  | $4,900  | 7.3  | 25.9  | **39.1**  |   | +4.7  | +6  | 78  |  
-| 10  |  Stephen CurryGSW · PG · MIN@GSW  | $8,500  | 16.9  | 45.2  | **59.1**  |   | +3.0  | +9  | 77  |  
-| 11  |  Julian ChampagnieSAS · SG/SF · ATL@SAS  | $5,100  | 6.4  | 28.4  | **39.9**  |   | +4.3  | +7  | 76  |  
-| 12  |  Jake LaRaviaLAL · SF/PF · MEM@LAL  | $4,600  | 2.8  | 20.8  | **33.1**  |   | +0.5  | +16  | 75  |  
-| 13  |  Nickeil Alexander-WalkerATL · PG/SG · ATL@SAS  | $7,700  | 12.8  | 37.2  | **52.6**  |   | +1.3  | +11  | 74  |  
-| 14  |  Stephon CastleSAS · SG · ATL@SAS  | $8,200  | 19.7  | 46.1  | **59.2**  |   | +5.0  | +2  | 73  |  
-| 15  |  Javon SmallMEM · PG/SG · MEM@LAL  | $3,800  | 0.5  | 16.5  | **27.5**  |   | −0.2  | +21  | 73  |  
+| 1  |  Jalen SlawsonIND · SF · IND@DEN  | $3,700  | 5.1  | 24.4  | **40.4**  |   | +12.6  | +24  | 100  |  
+| 2  |  Nikola JokicDEN · C · IND@DEN  | $10,100  | 25.0  | 59.5  | **75.7**  |   | +9.3  | +17  | 94  |  
+| 3  |  Carter BryantSAS · SF/PF · ATL@SAS  | $3,900  | 5.1  | 20.6  | **36.1**  |   | +7.1  | +20  | 93  |  
+| 4  |  Blake WesleyIND · PG/SG · IND@DEN  | $3,000  | 2.8  | 21.3  | **33.1**  |   | +9.6  | +14  | 93  |  
+| 5  |  Paul ReedDET · C · POR@DET  | $4,500  | 10.8  | 28.7  | **45.1**  |   | +12.5  | +9  | 88  |  
+| 6  |  Tobias HarrisSAS · PF · ATL@SAS  | $4,500  | 7.2  | 22.9  | **38.7**  |   | +6.1  | +14  | 88  |  
+| 7  |  Derrick JonesDEN · PF · IND@DEN  | $4,400  | 7.1  | 25.8  | **39.6**  |   | +7.6  | +9  | 87  |  
+| 8  |  Cedric CowardMEM · SG · MEM@LAL  | $7,400  | 13.7  | 35.5  | **53.9**  |   | +3.8  | +15  | 84  |  
+| 9  |  Tyrese MaxeyPHI · PG · PHI@LAC  | $7,900  | 15.9  | 39.3  | **57.4**  |   | +4.2  | +13  | 83  |  
+| 10  |  Dominick BarlowPHI · PF/C · PHI@LAC  | $3,400  | 5.6  | 21.0  | **33.9**  |   | +7.9  | +6  | 82  |  
+| 11  |  Stephon CastleSAS · SG · ATL@SAS  | $8,200  | 19.7  | 45.9  | **61.2**  |   | +6.2  | +7  | 81  |  
+| 12  |  Sandro MamukelashviliLAL · C · MEM@LAL  | $3,700  | 0.8  | 16.6  | **28.3**  |   | +0.5  | +23  | 76  |  
+| 13  |  Kris MurrayMEM · PF · MEM@LAL  | $3,400  | 0.3  | 16.3  | **26.5**  |   | +0.6  | +18  | 75  |  
+| 14  |  RayJ DennisATL · PG · ATL@SAS  | $3,300  | 3.8  | 19.1  | **30.3**  |   | +5.0  | +5  | 75  |  
+| 15  |  Jaylen BrownPHI · SG/SF · PHI@LAC  | $7,100  | 12.7  | 37.1  | **51.0**  |   | +2.6  | +7  | 73  |  
 Show all 105 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 6 games slate · 2026-12-27.
 ## **NBA Injury Report**

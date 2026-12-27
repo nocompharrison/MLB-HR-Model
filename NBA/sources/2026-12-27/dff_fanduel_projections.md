@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-27 16:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-27 16:34 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Sun, Dec 27, 2026, 3:58 PM ET
+_Updated At:_ Sun, Dec 27, 2026, 4:31 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 11 GAME SLATE:
 SUN 6:00PM ET · Main
@@ -23,9 +23,8 @@ Main · 11 Game Slate · 6:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) LaMelo Ball  PG · $9000 FPTS 42.5 VALUE 4.7x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) LaMelo Ball   |  $9.0k  | E  | MIN  | GSW  | 14  |  42.5  | 4.72  |   | 42.7  | 39.2  | 35.5  | 226.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Deni Avdija  SF/SF · $9100 FPTS 41.8 VALUE 4.6x  | SF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Deni Avdija   |  $9.1k  | E  | POR  | DET  | 23  |  41.8  | 4.59  |   | 39.5  | 43.1  | 42.6  | 217.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) S. Curry  PG · $8300 FPTS 41.0 VALUE 4.9x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Stephen Curry   |  $8.3k  | E  | GSW  | MIN  | 26  |  41.0  | 4.94  |   | 42.7  | 36.8  | 40.4  | 226.5  | 112.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) T. Maxey  PG · $8600 FPTS 39.5 VALUE 4.6x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) Tyrese Maxey   |  $8.6k  | E  | PHI  | LAC  | 11  |  39.5  | 4.59  |   | 34.3  | 38.8  | 39.2  | 220.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SA.svg) D. Harper  PG/SF · $7100 FPTS 39.4 VALUE 5.5x  | PG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/SA.svg) Dylan Harper   |  $7.1k  | E  | SA  | ATL  | 2  |  39.4  | 5.55  |   | 33.1  | 30.7  | 32.1  | 219.5  | 113  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) L. James  PF · $8000 FPTS 39.3 VALUE 4.9x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) LeBron James   |  $8.0k  | E  | PHI  | LAC  | 10  |  39.3  | 4.92  |   | 39.0  | 39.1  | 38.1  | 220.5  | 114.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) T. Maxey  PG · $8600 FPTS 38.5 VALUE 4.5x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) Tyrese Maxey   |  $8.6k  | E  | PHI  | LAC  | 11  |  38.5  | 4.48  |   | 34.3  | 38.8  | 39.2  | 220.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) W. Kessler  C · $7900 FPTS 37.2 VALUE 4.7x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Walker Kessler   |  $7.9k  | E  | LAL  | MEM  | 22  |  37.2  | 4.71  |   | 34.5  | 36.5  | 36.8  | 221.5  | 112  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) D. Daniels  SG/SG · $7800 FPTS 37.1 VALUE 4.8x  | SG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/ATL.svg) Dyson Daniels   |  $7.8k  | E  | ATL  | SA  | 4  |  37.1  | 4.76  |   | 30.8  | 32.7  | 34.9  | 219.5  | 106.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DET.svg) A. Thompson  SF/SG · $7900 FPTS 36.7 VALUE 4.6x  | SF/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DET.svg) Ausar Thompson   |  $7.9k  | E  | DET  | POR  | 14  |  36.7  | 4.64  |   | 37.1  | 38.6  | 35.8  | 217.5  | 110.5  |  
@@ -37,9 +36,10 @@ Main · 11 Game Slate · 6:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cam Spencer  PG/PG · $6700 FPTS 34.4 VALUE 5.1x  | PG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MEM.svg) Cam Spencer   |  $6.7k  | E  | MEM  | LAL  | 30  |  34.4  | 5.14  |   | 38.9  | 36.7  | 29.0  | 221.5  | 109.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) J. Brown  SG · $7200 FPTS 34.3 VALUE 4.8x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) Jaylen Brown   |  $7.2k  | E  | PHI  | LAC  | 20  |  34.3  | 4.77  |   | 23.8  | 30.5  | 34.8  | 220.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) D. Clingan  C · $7000 FPTS 34.2 VALUE 4.9x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Donovan Clingan   |  $7.0k  | E  | POR  | DET  | 27  |  34.2  | 4.89  |   | 34.5  | 31.4  | 34.2  | 217.5  | 107  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu  SG/PG · $6600 FPTS 33.3 VALUE 5.0x  | SG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu   |  $6.6k  | E  | MIN  | GSW  | 28  |  33.3  | 5.04  |   | 31.6  | 29.4  | 31.3  | 226.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Ja Morant  PG/SG · $7400 FPTS 33.3 VALUE 4.5x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/POR.svg) Ja Morant   |  $7.4k  | E  | POR  | DET  | 4  |  33.3  | 4.50  |   | 40.0  | 32.3  | 31.8  | 217.5  | 107  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu  SG/PG · $6600 FPTS 33.3 VALUE 5.0x  | SG/PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Ayo Dosunmu   |  $6.6k  | E  | MIN  | GSW  | 28  |  33.3  | 5.04  |   | 31.6  | 29.4  | 31.3  | 226.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Rudy Gobert  C · $6400 FPTS 33.0 VALUE 5.2x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Rudy Gobert   |  $6.4k  | E  | MIN  | GSW  | 14  |  33.0  | 5.16  |   | 33.8  | 33.4  | 29.2  | 226.5  | 114  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) VJ Edgecombe  PG · $6400 FPTS 33.0 VALUE 5.2x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHI.svg) VJ Edgecombe   |  $6.4k  | E  | PHI  | LAC  | 11  |  33.0  | 5.16  |   | 28.1  | 30.3  | 31.7  | 220.5  | 114.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DET.svg) Paul Reed  C · $5300 FPTS 32.4 VALUE 6.1x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/DET.svg) Paul Reed   |  $5.3k  | E  | DET  | POR  | 29  |  32.4  | 6.11  |   | 22.7  | 25.5  | 27.2  | 217.5  | 110.5  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
