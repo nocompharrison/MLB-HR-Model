@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-27 11:16 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-27 17:09 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,15 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Tennessee](https://assets.rotowire.com/images/teamlogo/cbasketball/Tennessee.png?v=16)
+[Christian Fermin](https://www.rotowire.com/cbasketball/player/christian-fermin-20721)
+No longer with Volunteers
+**F** Tennessee
+Personal
+December 27, 2026
+Fermin is no longer with Tennessee, [Mike Wilson of On3 ](https://x.com/ByMikeWilson/status/2137259807723671702) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Missouri](https://assets.rotowire.com/images/teamlogo/cbasketball/Missouri.png?v=16)
 [Jaylen Carey](https://www.rotowire.com/cbasketball/player/jaylen-carey-23003)
 Arrested for speeding, remains suspended
@@ -207,15 +216,6 @@ Cleared to play for Providence
 **G** Providence
 December 23, 2026
 Simpson is eligible to play for Providence, [Kevin McNamara of Kevin McSports.com](https://x.com/KevinMcNamara33/status/2135830901296693629) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Marquette](https://assets.rotowire.com/images/teamlogo/cbasketball/Marquette.png?v=16)
-[Nigel James](https://www.rotowire.com/cbasketball/player/nigel-james-25834)
-Out multiple weeks
-**G** Marquette
-Hand
-December 23, 2026
-James [will be sidelined](https://x.com/MarquetteMBB/status/2135828514657984603) for multiple weeks due to a right hand injury.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

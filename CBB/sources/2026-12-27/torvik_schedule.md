@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261227 | fetched: 2026-12-27 11:16 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261227 | fetched: 2026-12-27 17:09 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -15,7 +15,7 @@ at 84 [George Mason](https://barttorvik.com/team.php?team=George+Mason&year=2027
 |  03:30 PM  |  0 [Our Lady of the Lake](https://barttorvik.com/team.php?team=Our+Lady+of+the+Lake&year=2027)   
 at 123 [Sam Houston St.](https://barttorvik.com/team.php?team=Sam+Houston+St.&year=2027)  | [Sam Houston St. (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Our+Lady+of+the+Lake&t2l=Sam+Houston+St.&)  | 1  | [](https://barttorvik.com/box.php?muid=Our+Lady+of+the+LakeSam+Houston+St.12-27&year=2027)  |  
 |  02:00 PM  |  0 [Cleary](https://barttorvik.com/team.php?team=Cleary&year=2027)   
-at 155 [Duquesne](https://barttorvik.com/team.php?team=Duquesne&year=2027) ESPN+  | [Duquesne (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Cleary&t2l=Duquesne&)  | -6  | [](https://barttorvik.com/box.php?muid=ClearyDuquesne12-27&year=2027)  |  
+at 155 [Duquesne](https://barttorvik.com/team.php?team=Duquesne&year=2027) ESPN+  | [Duquesne (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Cleary&t2l=Duquesne&)  | -6  | [Duquesne, 100-77](https://barttorvik.com/box.php?muid=ClearyDuquesne12-27&year=2027)  |  
 Compiled by [Bart Torvik](https://twitter.com/totally_t_bomb) from sacred data and [ secret](https://barttorvik.com/schedule.php?sort=line&date=20261227) formulas.   
   
   
