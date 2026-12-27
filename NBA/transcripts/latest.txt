@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-27 | updated 2026-12-27 17:04 ET
+# NBA transcripts | 2026-12-27 | updated 2026-12-27 18:05 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in NBA/transcripts/2026-12-27:
 NBA/transcripts/2026-12-27/JA5elIn6J2o_LockedOnNBA_ASCENT_Dallas_Mavericks_Cooper_Flagg_SHINES_Why_His_NBA_Stardom_Can_t.txt
