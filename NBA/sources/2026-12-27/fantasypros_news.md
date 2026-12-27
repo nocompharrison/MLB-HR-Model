@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-27 17:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-27 18:04 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jamison Battle](https://images.fantasypros.com/images/players/nba/6264/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamison-battle.php)
+F - TOR
+[» Rankings](https://www.fantasypros.com/nba/players/jamison-battle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jamison-battle.php)  
+[» More News](https://www.fantasypros.com/nba/news/jamison-battle.php)
+[Jamison Battle (ankle) listed questionable Monday ](https://www.fantasypros.com/nba/news/629490/jamison-battle-ankle-listed-questionable-monday.php)  
+
+Sun, Dec 27th 5:21pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jamison Battle is listed as questionable for Monday's game against the Pelicans. 
+**_Fantasy Impact:_** Battle will look to avoid missing a third straight game for the Raptors. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kevin Porter Jr.](https://images.fantasypros.com/images/players/nba/4484/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)
+G - ORL
+[» Rankings](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kevin-porter-jr.php)  
+[» More News](https://www.fantasypros.com/nba/news/kevin-porter-jr.php)
+[Kevin Porter Jr. (hip) available Sunday ](https://www.fantasypros.com/nba/news/629489/kevin-porter-jr-hip-available-sunday.php)  
+
+Sun, Dec 27th 5:20pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Kevin Porter Jr. is available for Sunday’s game against the Bucks.
+**_Fantasy Impact:_** Porter is good to go after leaving Saturday's game early. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Jordan McLaughlin](https://images.fantasypros.com/images/players/nba/3593/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-mclaughlin.php)
 G - SAS
 [» Rankings](https://www.fantasypros.com/nba/players/jordan-mclaughlin.php)  
@@ -254,34 +282,6 @@ Sun, Dec 27th 2:12pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Caris LeVert is available for Sunday’s game against the Magic.
 **_Fantasy Impact:_** LeVert is good to go as expected after being listed as probable. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kevin Porter Jr.](https://images.fantasypros.com/images/players/nba/4484/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)
-G - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kevin-porter-jr.php)  
-[» More News](https://www.fantasypros.com/nba/news/kevin-porter-jr.php)
-[Kevin Porter Jr. (hip) listed questionable Sunday ](https://www.fantasypros.com/nba/news/629452/kevin-porter-jr-hip-listed-questionable-sunday.php)  
-
-Sun, Dec 27th 2:11pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Kevin Porter Jr. is listed as questionable for Sunday’s game against the Bucks.
-**_Fantasy Impact:_** Porter left Saturday’s game against the Raptors with a hip injury. His status will need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kyshawn George](https://images.fantasypros.com/images/players/nba/6146/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kyshawn-george.php)
-F - WAS
-[» Rankings](https://www.fantasypros.com/nba/players/kyshawn-george.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kyshawn-george.php)  
-[» More News](https://www.fantasypros.com/nba/news/kyshawn-george.php)
-[Kyshawn George (groin) ruled out Sunday ](https://www.fantasypros.com/nba/news/629451/kyshawn-george-groin-ruled-out-sunday.php)  
-
-Sun, Dec 27th 2:10pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Kyshawn George has been ruled out for Sunday’s game against the Cavaliers.
-**_Fantasy Impact:_** George will remain sidelined. Will Riley should continue to see more run in his place if he is cleared. 
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
