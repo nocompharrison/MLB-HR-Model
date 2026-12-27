@@ -1,4 +1,4 @@
-# CBB transcripts | 2026-12-27 | updated 2026-12-27 11:18 ET
+# CBB transcripts | 2026-12-27 | updated 2026-12-27 17:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 5 files in CBB/transcripts/2026-12-27:
 CBB/transcripts/2026-12-27/9-EIIE7ABLg_FieldOf68_Who_is_the_National_Coach_of_the_Year_SO_FAR_FIELD_OF_68_HOLIDAY_SPECI.txt
@@ -10,17 +10,14 @@ CBB/transcripts/2026-12-27/qUtemwef0K4_FieldOf68_The_BIGGEST_disappointments_in_
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
 NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-27/pyDyTQJhFVs_FieldOf68_Our_midseason_college_basketball_All_Americans_FIELD_OF_68_HOLIDAY_SPE.txt  (1,964 words)
-NEW     CBB/transcripts/2026-12-27/9-EIIE7ABLg_FieldOf68_Who_is_the_National_Coach_of_the_Year_SO_FAR_FIELD_OF_68_HOLIDAY_SPECI.txt  (1,308 words)
-NEW     CBB/transcripts/2026-12-27/9qGpbo36b0E_FieldOf68_Who_is_the_National_Player_of_the_Year_SO_FAR_FIELD_OF_68_HOLIDAY_SPEC.txt  (1,793 words)
-NEW     CBB/transcripts/2026-12-27/K-kKrDzXbSk_FieldOf68_The_BIGGEST_surprises_in_college_basketball_this_season_FIELD_OF_68_HO.txt  (1,432 words)
-NEW     CBB/transcripts/2026-12-27/qUtemwef0K4_FieldOf68_The_BIGGEST_disappointments_in_college_basketball_this_season_FIELD_OF.txt  (1,202 words)
+NONE    channel FieldOf68: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
+UPCOMING WagerTalk eLIZ_g-r_j0 College Basketball Picks Today: Monday Best Bets | Full Cour  (not aired yet - scheduled for 12/28/26 10:00AM)
+UPCOMING WagerTalk uadkfZMUS-E College Basketball Picks Today: Monday Best Bets | Full Cour  (not aired yet - scheduled for 12/28/26 10:00AM)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
