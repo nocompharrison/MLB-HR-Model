@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-27 09:33 ET -->
+<!-- source: https://www.fantasypros.com/nfl/player-news.php | fetched: 2026-12-27 11:48 ET -->
 
 # Fantasy Football News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NFL Draft Game Recaps Injuries Transactions
 Teams Arizona Cardinals Atlanta Falcons Baltimore Ravens Buffalo Bills Carolina Panthers Chicago Bears Cincinnati Bengals Cleveland Browns Dallas Cowboys Denver Broncos Detroit Lions Green Bay Packers Houston Texans Indianapolis Colts Jacksonville Jaguars Kansas City Chiefs Las Vegas Raiders Los Angeles Chargers Los Angeles Rams Miami Dolphins Minnesota Vikings New England Patriots New Orleans Saints New York Giants New York Jets Philadelphia Eagles Pittsburgh Steelers San Francisco 49ers Seattle Seahawks Tampa Bay Buccaneers Tennessee Titans Washington Commanders
 Positions Quarterbacks Running Backs Wide Receivers Tight Ends Kickers Defensive Linemen Linebackers Defensive Backs
+[![Tommy DeVito](https://images.fantasypros.com/images/players/nfl/25746/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/tommy-devito.php)
+QB - NE
+[» Rankings](https://www.fantasypros.com/nfl/players/tommy-devito.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/tommy-devito.php)  
+[» More News](https://www.fantasypros.com/nfl/news/tommy-devito.php)
+[Tommy DeVito (chest) active for Week 16](https://www.fantasypros.com/nfl/news/629438/tommy-devito-chest-active-week-16.php)  
+
+Sun, Dec 27th 11:41am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Tommy DeVito (chest) is officially active for Week 16 for the New England Patriots against the New York Jets according to Evan Lazar. (Source: [Evan Lazar on Twitter](https://x.com/ezlazar/status/2137225146893250580?SJ=0l-GdLGT3BefqcM35uU&s=46))
+**_Fantasy Impact:_**
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Rhamondre Stevenson](https://images.fantasypros.com/images/players/nfl/22726/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/rhamondre-stevenson.php)
+RB - NE
+[» Rankings](https://www.fantasypros.com/nfl/players/rhamondre-stevenson.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/rhamondre-stevenson.php)  
+[» More News](https://www.fantasypros.com/nfl/news/rhamondre-stevenson.php)
+[Rhamondre Stevenson (knee) active for Week 16](https://www.fantasypros.com/nfl/news/629437/rhamondre-stevenson-knee-active-week-16.php)  
+
+Sun, Dec 27th 11:39am EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Rhamondre Stevenson (knee) is officially active for Week 16 for the New England Patriots against the New York Jets according to Evan Lazar. (Source: [Evan Lazar on Twitter](https://x.com/ezlazar/status/2137225146893250580?SJ=0l-GdLGT3BefqcM35uU&s=46))
+**_Fantasy Impact:_**
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kyle Monangai](https://images.fantasypros.com/images/players/nfl/27131/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/kyle-monangai.php)
+RB - CHI
+[» Rankings](https://www.fantasypros.com/nfl/players/kyle-monangai.php)  
+[» Stats](https://www.fantasypros.com/nfl/stats/kyle-monangai.php)  
+[» More News](https://www.fantasypros.com/nfl/news/kyle-monangai.php)
+[Kyle Monangai (knee) may return for playoffs](https://www.fantasypros.com/nfl/news/629435/kyle-monangai-knee-may-return-from-playoffs.php)  
+
+Sun, Dec 27th 10:31am EST  
+By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
+Kyle Monangai is dealing with an MCL sprain and may be able to return for the playoffs. (Source: [Ian Rapoport on Twitter](https://x.com/RapSheet/status/2137192583315206317))
+**_Fantasy Impact:_** Monagai sustained what was feared to be a major injury in Friday's win over the Packers. Further testing revealed no ligament tears for the second-year RB, which is great news for Monangai and the Bears. The team is cautiously optimistic about his chances to return for the playoffs. 
+Category: [Injury Updates](https://www.fantasypros.com/nfl/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [MIN](https://www.fantasypros.com/nfl/players/minnesota-defense.php)
 DST - MIN
 [» Rankings](https://www.fantasypros.com/nfl/players/minnesota-defense.php)  
@@ -242,48 +284,6 @@ Sun, Dec 27th 1:07am EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 The Raiders elevated DT Brandon Cleveland for Sunday's game against the Titans. (Source: [Ryan McFadden on Twitter](https://x.com/ryanmcfadden_/status/2136930690423832590))
 **_Fantasy Impact:_** Cleveland will add depth on the defensive line for Las Vegas. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Azeez Ojulari](https://images.fantasypros.com/images/players/nfl/22730/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/azeez-ojulari.php)
-LB - LV
-[» Rankings](https://www.fantasypros.com/nfl/players/azeez-ojulari.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/azeez-ojulari.php)  
-[» More News](https://www.fantasypros.com/nfl/news/azeez-ojulari.php)
-[Azeez Ojulari elevated by Raiders for Week 16](https://www.fantasypros.com/nfl/news/629394/azeez-ojulari-elevated-by-raiders-week-16.php)  
-
-Sun, Dec 27th 1:06am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Raiders elevated DE Azeez Ojulari for Sunday's game against the Titans. (Source: [Ryan McFadden on Twitter](https://x.com/ryanmcfadden_/status/2136930690423832590))
-**_Fantasy Impact:_** Ojulari will add depth on the defensive line for Las Vegas. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![D'Arco Perkins-McAllister](https://images.fantasypros.com/images/players/nfl/28761/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/darco-perkins-mcallister.php)
-CB - KC
-[» Rankings](https://www.fantasypros.com/nfl/players/darco-perkins-mcallister.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/darco-perkins-mcallister.php)  
-[» More News](https://www.fantasypros.com/nfl/news/darco-perkins-mcallister.php)
-[D'Arco Perkins-McAllister elevated by Chiefs for Week 16](https://www.fantasypros.com/nfl/news/629393/darco-perkins-mcallister-elevated-by-chiefs-week-16.php)  
-
-Sun, Dec 27th 1:05am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Chiefs elevated CB D'Arco Perkins-McAllister for Sunday's game against the 49ers. (Source: [Matt Derrick on Twitter](https://x.com/mattderrick/status/2136940142845677833))
-**_Fantasy Impact:_** Perkins-McAllister will add depth in the secondary for Kansas City. 
-Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Emmanuel Ogbah](https://images.fantasypros.com/images/players/nfl/15492/headshot/100x100.png)](https://www.fantasypros.com/nfl/players/emmanuel-ogbah.php)
-DE - KC
-[» Rankings](https://www.fantasypros.com/nfl/players/emmanuel-ogbah.php)  
-[» Stats](https://www.fantasypros.com/nfl/stats/emmanuel-ogbah.php)  
-[» More News](https://www.fantasypros.com/nfl/news/emmanuel-ogbah.php)
-[Emmanuel Ogbah elevated by Chiefs for Week 16](https://www.fantasypros.com/nfl/news/629392/emmanuel-ogbah-elevated-by-chiefs-week-16.php)  
-
-Sun, Dec 27th 1:05am EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-The Chiefs elevated DE Emmanuel Ogbah for Sunday's game against the 49ers. (Source: [Matt Derrick on Twitter](https://x.com/mattderrick/status/2136940142845677833))
-**_Fantasy Impact:_** Ogbah will add depth on the defensive line for Kansas City. 
 Category: [Transactions](https://www.fantasypros.com/nfl/transactions.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
