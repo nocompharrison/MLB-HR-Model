@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-27 16:34 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-27 17:04 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,27 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
+[Kevin Porter](https://www.rotowire.com/basketball/player/kevin-porter-4773)[Available vs. Bucks](https://www.rotowire.com/basketball/headlines/kevin-porter-news-available-vs-bucks-545772)
+**G** Orlando Magic
+December 27, 2026
+Porter (hip) is [available](https://x.com/Magic_PR/status/2137302717404250284?Ob=6aDTZIsf6T5AdtWYteM&s=20) for Sunday's game against Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Trey Murphy](https://www.rotowire.com/basketball/player/trey-murphy-5401)[Under minutes restriction Sunday](https://www.rotowire.com/basketball/headlines/trey-murphy-news-under-minutes-restriction-sunday-545771)
+**F** Brooklyn Nets
+December 27, 2026
+Murphy is available but will be under a minutes restriction during Sunday's game against the Knicks, [C.J. Holmes of the New York Daily News](https://x.com/HolmesScribe/status/2137300851144437971?I9=OnZtQuNHm8GM9NfAtAc&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
+[Mikel Brown](https://www.rotowire.com/basketball/player/mikel-brown-6929)[Operating on minutes restriction Sunday](https://www.rotowire.com/basketball/headlines/mikel-brown-news-operating-on-minutes-restriction-sunday-545770)
+**G** Brooklyn Nets
+December 27, 2026
+Brown will operate under a minutes restriction in Sunday's game against the Knicks, [C.J. Holmes of the New York Daily News](https://x.com/HolmesScribe/status/2137300851144437971?I9=OnZtQuNHm8GM9NfAtAc&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
 [Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)[Iffy vs. 76ers](https://www.rotowire.com/basketball/headlines/baba-miller-injury-iffy-vs-76ers-545769)
 **F** Los Angeles Clippers
@@ -180,29 +201,6 @@ Clifford will start Sunday's game against the Rockets, [Varun Shankar of the Hou
 **C** Oklahoma City Thunder
 December 27, 2026
 Mara will start Sunday's game at Houston, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137278500113383874?M5=e8wZlqSZdvhxYOoIOeM&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Bennett Stirtz](https://www.rotowire.com/basketball/player/bennett-stirtz-6982)[Starting Sunday](https://www.rotowire.com/basketball/headlines/bennett-stirtz-news-starting-sunday-545747)
-**G** Oklahoma City Thunder
-December 27, 2026
-Stirtz will start Sunday's game against the Rockets, [Varun Shankar of the Houston Chronicle](https://x.com/ByVarunShankar/status/2137278500113383874?M5=e8wZlqSZdvhxYOoIOeM&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Pascal Siakam](https://www.rotowire.com/basketball/player/pascal-siakam-3922)[Won't play Sunday](https://www.rotowire.com/basketball/headlines/pascal-siakam-injury-wont-play-sunday-545746)
-**F** Indiana Pacers
-Personal
-December 27, 2026
-Siakam (personal) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_00PM.pdf) for Sunday's game at Denver.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[Corey Kispert](https://www.rotowire.com/basketball/player/corey-kispert-5387)[Out Sunday](https://www.rotowire.com/basketball/headlines/corey-kispert-injury-out-sunday-545745)
-**F** Atlanta Hawks
-Personal
-December 27, 2026
-Kispert (personal) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_02_00PM.pdf) for Sunday's game against the Spurs.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
