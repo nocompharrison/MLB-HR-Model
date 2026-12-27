@@ -1,20 +1,20 @@
 %,PLAYER,SALARY,PROJ,POS,QB,RB,WR,TE,DST,Slate,Total,,,,Totals,,Max,Min,Exclude?,Locks?,Skip Google?,day flags (auto)
 9.68,Brock Purdy,8500,18.17,QB,9.68,,,,,Sunday,Players,,Salary,Score,QB,98.71000000000001,1,1,Thursday,,,False
-0,Fernando Mendoza,6800,22.26,QB,0,,,,,Sunday,768.1099999999998,,59700,116.12999999999998,RB,202.00000000000003,3,2,Sunday,,,True
-12.43,Chuba Hubbard,9000,15.3,RB,,12.43,,,,Sunday,767.9699999999998,,,,WR,243.23999999999998,4,3,Monday,,,True
+0,Fernando Mendoza,6800,22.26,QB,0,,,,,Sunday,768.1099999999998,,60000,135,RB,202.00000000000003,3,2,Sunday,,,False
+12.43,Chuba Hubbard,9000,15.3,RB,,12.43,,,,Sunday,767.9699999999998,,,,WR,243.23999999999998,4,3,Monday,,,False
 0.13,Cam Ward,7300,20.37,QB,0.13,,,,,Sunday,9,,60000,,TE,113.85000000000005,2,1,Friday,,,False
 20.01,Christian McCaffrey,9500,18.56,RB,,20.01,,,,Sunday,,,,,DST,110.31,1,1,,,,
-18.3,Justin Herbert,7600,22.01,QB,18.3,,,,,Sunday,,Optimal Lineup - SportsLine,POS,Salary,Projection,12/26/2026 4:29 PM,Roster %,,Main Only,Single Game,,
-8.04,Tony Pollard,7800,16.83,RB,,8.04,,,,Sunday,,Joe Burrow,QB,8500,23.52,Slate: Sat-Mon,-2146826246,,,,,
-18.2,Spencer Rattler,7200,20.13,QB,18.2,,,,,Sunday,,Jonathan Taylor,RB,8200,14.34,,-2146826246,,,,,
-17.6,Kenneth Walker III,9100,16.13,RB,,17.6,,,,Sunday,,Aaron Jones Sr.,RB,6300,9,,-2146826246,,Tournament,Plays,Stack?,
-17.4,Patrick Mahomes,8300,16.79,QB,17.4,,,,,Sunday,,Ja'Marr Chase,WR,9300,19.9,,-2146826246,,0.05,1,,
-0,Shedeur Sanders,6900,15.45,QB,0,,,,,Sunday,,Tee Higgins,WR,7400,13.88,,-2146826246,,0.1,2,,
-0.4,Baker Mayfield,7400,15.48,QB,0.4,,,,,Sunday,,Quez Watkins,WR,4000,5.27,,-2146826246,,0.15,3,,
-4.4,Bryce Young,7900,16.29,QB,4.4,,,,,Sunday,,Tyler Warren,TE,5500,10.31,,-2146826246,,,,,
-0.54,Jacoby Brissett,6800,14.69,QB,0.54,,,,,Sunday,,T.J. Hockenson,FLEX,5600,9.39,,-2146826246,,,,,
-8.56,Brock Bowers,6900,15.59,TE,,,,8.56,,Sunday,,Vikings,DST,4900,10.52,,-2146826246,,,,,
-8.38,Ashton Jeanty,6800,16.37,RB,,8.38,,,,Sunday,,Total,,59700,116.12999999999998,,,,,,,
+18.3,Justin Herbert,7600,22.01,QB,18.3,,,,,Sunday,,Optimal Lineup - SportsLine,POS,Salary,Projection,12/27/2026 10:57 AM,Roster %,,Main Only,Single Game,,
+8.04,Tony Pollard,7800,16.83,RB,,8.04,,,,Sunday,,Fernando Mendoza,QB,6800,22.26,Slate: Main,0,,,,,
+18.2,Spencer Rattler,7200,20.13,QB,18.2,,,,,Sunday,,Christian McCaffrey,RB,9500,18.56,,20.01,,,,,
+17.6,Kenneth Walker III,9100,16.13,RB,,17.6,,,,Sunday,,Ashton Jeanty,RB,6800,16.37,,8.38,,Tournament,Plays,Stack?,
+17.4,Patrick Mahomes,8300,16.79,QB,17.4,,,,,Sunday,,Chris Olave,WR,8200,14.68,,13.5,,0.05,1,,
+0,Shedeur Sanders,6900,15.45,QB,0,,,,,Sunday,,Ladd McConkey,WR,6700,13,,12.1,,0.1,2,,
+0.4,Baker Mayfield,7400,15.48,QB,0.4,,,,,Sunday,,Tre Tucker,WR,5300,10.75,,3.37,,0.15,3,,
+4.4,Bryce Young,7900,16.29,QB,4.4,,,,,Sunday,,Brock Bowers,TE,6900,15.59,,8.56,,,,,
+0.54,Jacoby Brissett,6800,14.69,QB,0.54,,,,,Sunday,,Omarion Hampton,FLEX,6300,14.25,,13.9,,,,,
+8.56,Brock Bowers,6900,15.59,TE,,,,8.56,,Sunday,,Saints,DST,3500,9.54,,7.6,,,,,
+8.38,Ashton Jeanty,6800,16.37,RB,,8.38,,,,Sunday,,Total,,60000,135,,,,,,,
 0.63,Malik Willis,6700,15.8,QB,0.63,,,,,Sunday,,,,,,,,,,,,
 0,Sean Tucker,6600,13.64,RB,,0,,,,Sunday,,,,,,,,,,,,
 14.5,Rhamondre Stevenson,7300,14.18,RB,,14.5,,,,Sunday,,,,,,,,,,,,
