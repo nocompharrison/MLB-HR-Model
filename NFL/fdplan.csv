@@ -1,75 +1,128 @@
-TITLE	FanDuel NFL lineup plan - 12/26/2026  (built 4:29 PM)			
-READY	5 of 6 entries ready.			
-ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Sat Main)			entry 3792478191
-HEAD	Optimal Lineup - Best 5 Projection	Pos	Salary	Projection
-WHY	Leagues pool #1: Best 5 Projection (top-3 33%, wins 22%, +4.6 vs avg over 27 slates; support 64%)			
-ROW	Joe Burrow	QB	8500	23.33
-ROW	Jonathan Taylor	RB	8200	15.24
-ROW	Samaje Perine	RB	5300	7.37
-ROW	Ja'Marr Chase	WR	9300	18.39
-ROW	Tee Higgins	WR	7400	11.64
-ROW	Stefon Diggs	WR	6400	10.75
-ROW	Tyler Warren	TE	5500	9.68
-ROW	Chig Okonkwo	FLEX	4900	6.65
-ROW	Commanders	DEF	3900	6.99
-TOTAL	Total		59400	110.04
+TITLE	FanDuel NFL lineup plan - 12/27/2026  (built 11:23 AM)			
+READY	9 of 9 entries ready.			
+ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Main)			entry 3793422066
+HEAD	Optimal Lineup - DFF	Pos	Salary	Projection
+WHY	Leagues pool #1: DFF (pctile 53%, wins 18%, top-3 31%, +6.8 vs avg over 39 slates; support 60%)			
+ROW	Fernando Mendoza	QB	6800	19.80
+ROW	Tony Pollard	RB	7800	18.20
+ROW	Ashton Jeanty	RB	6800	15.30
+ROW	Zay Flowers	WR	7800	13.70
+ROW	Tetairoa McMillan	WR	7700	13.70
+ROW	Ladd McConkey	WR	6700	12.10
+ROW	Brock Bowers	TE	6900	15.40
+ROW	Omarion Hampton	FLEX	6300	13.90
+ROW	Falcons	DEF	3200	6.40
+TOTAL	Total		60000	128.50
 END				
-ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Sat Main)			entry 3792478192
-HEAD	Optimal Lineup - AVG = Max	Pos	Salary	Projection
-WHY	Leagues pool #2: AVG = Max (top-3 33%, wins 17%, +4.5 vs avg over 6 slates; support 72%)			
-ROW	Joe Burrow	QB	8500	24.30
-ROW	Jonathan Taylor	RB	8200	15.60
-ROW	Samaje Perine	RB	5300	8.62
-ROW	Ja'Marr Chase	WR	9300	19.09
-ROW	Justin Jefferson	WR	8700	16.83
-ROW	Quez Watkins	WR	4000	2.47
-ROW	Tyler Warren	TE	5500	10.24
-ROW	T.J. Hockenson	FLEX	5600	10.05
-ROW	Vikings	DEF	4900	8.66
-TOTAL	Total		60000	115.86
+ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Main)			entry 3793422070
+HEAD	Optimal Lineup - Weighted = AVG = FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #2: Weighted = AVG = FantasyLabs (pctile 51%, wins 8%, top-3 31%, +5.4 vs avg over 39 slates; support 73%)			
+ROW	Fernando Mendoza	QB	6800	19.98
+ROW	Tony Pollard	RB	7800	18.34
+ROW	Ashton Jeanty	RB	6800	15.14
+ROW	Tetairoa McMillan	WR	7700	13.55
+ROW	Chris Olave	WR	8200	13.44
+ROW	Elic Ayomanor	WR	5800	9.91
+ROW	Brock Bowers	TE	6900	15.42
+ROW	Omarion Hampton	FLEX	6300	13.86
+ROW	Saints	DEF	3500	7.87
+TOTAL	Total		59800	127.51
 END				
-ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Sat Main)			entry 3792478193
-HEAD	Optimal Lineup - Weighted = DFF = FantasyPros = FantasyLabs	Pos	Salary	Projection
-WHY	Leagues pool #3: Weighted = DFF = FantasyPros = FantasyLabs (top-3 17%, wins 14%, +1.9 vs avg over 35 slates; support 78%)			
-ROW	Joe Burrow	QB	8500	24.41
-ROW	Jonathan Taylor	RB	8200	15.39
-ROW	Samaje Perine	RB	5300	8.30
-ROW	Ja'Marr Chase	WR	9300	19.09
-ROW	Tee Higgins	WR	7400	13.26
-ROW	Laquon Treadwell	WR	5200	5.92
-ROW	Tyler Warren	TE	5500	9.76
-ROW	T.J. Hockenson	FLEX	5600	9.65
-ROW	Vikings	DEF	4900	8.30
-TOTAL	Total		59900	114.08
+ENTRY	100-Player League ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE, Main)			entry 3793422073
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #3: SportsLine (pctile 49%, wins 18%, top-3 37%, +1.3 vs avg over 38 slates; support 59%)			
+ROW	Fernando Mendoza	QB	6800	22.26
+ROW	Christian McCaffrey	RB	9500	18.56
+ROW	Ashton Jeanty	RB	6800	16.37
+ROW	Chris Olave	WR	8200	14.68
+ROW	Ladd McConkey	WR	6700	13.00
+ROW	Tre Tucker	WR	5300	10.75
+ROW	Brock Bowers	TE	6900	15.59
+ROW	Omarion Hampton	FLEX	6300	14.25
+ROW	Saints	DEF	3500	9.54
+TOTAL	Total		60000	135.00
 END				
-ENTRY	Bro 🏈 Code: Post-Xmas Slate ($10, 11/20 entered, LEAGUE, Sat Main)			entry 3792478098
-HEAD	Optimal Lineup - Best 5 Projection	Pos	Salary	Projection
-WHY	Bro Code pool #1: Best 5 Projection (top-3 33%, wins 22%, +4.6 vs avg over 27 slates; support 64%)			
-ROW	Joe Burrow	QB	8500	23.33
-ROW	Jonathan Taylor	RB	8200	15.24
-ROW	Samaje Perine	RB	5300	7.37
-ROW	Ja'Marr Chase	WR	9300	18.39
-ROW	Tee Higgins	WR	7400	11.64
-ROW	Stefon Diggs	WR	6400	10.75
-ROW	Tyler Warren	TE	5500	9.68
-ROW	Chig Okonkwo	FLEX	4900	6.65
-ROW	Commanders	DEF	3900	6.99
-TOTAL	Total		59400	110.04
+ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Main)			entry 3793421653
+HEAD	Optimal Lineup - Max = DraftEdge	Pos	Salary	Projection
+WHY	Leagues pool #4: Max = DraftEdge (pctile 47%, wins 17%, top-3 33%, +5.8 vs avg over 6 slates; support 64%)			
+ROW	Fernando Mendoza	QB	6800	22.26
+ROW	Chuba Hubbard	RB	9000	21.10
+ROW	Tony Pollard	RB	7800	20.00
+ROW	Tetairoa McMillan	WR	7700	17.30
+ROW	Ladd McConkey	WR	6700	15.20
+ROW	Elic Ayomanor	WR	5800	12.40
+ROW	Brock Bowers	TE	6900	19.80
+ROW	Travis Etienne Jr.	FLEX	5800	14.10
+ROW	Saints	DEF	3500	9.54
+TOTAL	Total		60000	151.70
 END				
-ENTRY	$80K Sat NFL Rush ($20K to 1st) ($3, 31746/31746 entered - full, guaranteed, TOURNAMENT, Sat Main)			entry 3792478313
-HEAD	Optimal Lineup - Best 5 Projection	Pos	Salary	Projection
-WHY	Tournaments pool #1: Best 5 Projection (top-3 33%, wins 22%, +4.6 vs avg over 27 slates; support 64%)			
-ROW	Joe Burrow	QB	8500	23.33
-ROW	Jonathan Taylor	RB	8200	15.24
-ROW	Samaje Perine	RB	5300	7.37
-ROW	Ja'Marr Chase	WR	9300	18.39
-ROW	Tee Higgins	WR	7400	11.64
-ROW	Stefon Diggs	WR	6400	10.75
-ROW	Tyler Warren	TE	5500	9.68
-ROW	Chig Okonkwo	FLEX	4900	6.65
-ROW	Commanders	DEF	3900	6.99
-TOTAL	Total		59400	110.04
+ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Main)			entry 3793421658
+HEAD	Optimal Lineup - FootballGuys	Pos	Salary	Projection
+WHY	Leagues pool #5: FootballGuys (pctile 45%, wins 16%, top-3 30%, +0.5 vs avg over 37 slates; support 49%)			
+ROW	Fernando Mendoza	QB	6800	19.80
+ROW	Tony Pollard	RB	7800	16.15
+ROW	Ashton Jeanty	RB	6800	15.30
+ROW	Zay Flowers	WR	7800	13.70
+ROW	Chris Olave	WR	8200	13.10
+ROW	Caleb Douglas	WR	5600	8.85
+ROW	Brock Bowers	TE	6900	15.40
+ROW	Ollie Gordon II	FLEX	5500	12.73
+ROW	49ers	DEF	4300	8.74
+TOTAL	Total		59700	123.77
 END				
-ENTRY	$30K Sun NFL Pooch Punt (Guaranteed Overlay!) ($0.05, 145593/515200 entered, guaranteed, TOURNAMENT, Main)			entry 3790629018
-SKIP	SKIP: no usable lineup in the Tournaments pool for this slate			
+ENTRY	100-Player League ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE, Main)			entry 3793421663
+HEAD	Optimal Lineup - NumberFire	Pos	Salary	Projection
+WHY	Leagues pool #6: NumberFire (pctile 44%, wins 11%, top-3 24%, -0.8 vs avg over 38 slates; support 47%)			
+ROW	Fernando Mendoza	QB	6800	18.60
+ROW	Tony Pollard	RB	7800	19.80
+ROW	Christian McCaffrey	RB	9500	18.60
+ROW	Tetairoa McMillan	WR	7700	14.20
+ROW	Jalen Coker	WR	5900	11.80
+ROW	Calvin Ridley	WR	4400	8.80
+ROW	George Kittle	TE	6700	16.70
+ROW	Rhamondre Stevenson	FLEX	7300	15.10
+ROW	Saints	DEF	3500	7.60
+TOTAL	Total		59600	131.20
+END				
+ENTRY	Bro 🏈 Code 26-27 (NFL Contest 16) ($25, 11/20 entered, LEAGUE, Main)			entry 3793419746
+HEAD	Optimal Lineup - Weighted = AVG = FantasyLabs	Pos	Salary	Projection
+WHY	Bro Code pool #1: Weighted = AVG = FantasyLabs (pctile 51%, wins 8%, top-3 31%, +5.4 vs avg over 39 slates; support 73%)			
+ROW	Fernando Mendoza	QB	6800	19.98
+ROW	Tony Pollard	RB	7800	18.34
+ROW	Ashton Jeanty	RB	6800	15.14
+ROW	Tetairoa McMillan	WR	7700	13.55
+ROW	Chris Olave	WR	8200	13.44
+ROW	Elic Ayomanor	WR	5800	9.91
+ROW	Brock Bowers	TE	6900	15.42
+ROW	Omarion Hampton	FLEX	6300	13.86
+ROW	Saints	DEF	3500	7.87
+TOTAL	Total		59800	127.51
+END				
+ENTRY	$175K Sun NFL Kickoff ($40K to 1st) ($3, 64670/69444 entered, guaranteed, TOURNAMENT, Main)			entry 3793421339
+HEAD	Optimal Lineup - DFF	Pos	Salary	Projection
+WHY	Tournaments pool #1: DFF (pctile 53%, wins 18%, top-3 31%, +6.8 vs avg over 39 slates; support 60%)			
+ROW	Fernando Mendoza	QB	6800	19.80
+ROW	Tony Pollard	RB	7800	18.20
+ROW	Ashton Jeanty	RB	6800	15.30
+ROW	Zay Flowers	WR	7800	13.70
+ROW	Tetairoa McMillan	WR	7700	13.70
+ROW	Ladd McConkey	WR	6700	12.10
+ROW	Brock Bowers	TE	6900	15.40
+ROW	Omarion Hampton	FLEX	6300	13.90
+ROW	Falcons	DEF	3200	6.40
+TOTAL	Total		60000	128.50
+END				
+ENTRY	$30K Sun NFL Pooch Punt (Guaranteed Overlay!) ($0.05, 337720/515200 entered, guaranteed, TOURNAMENT, Main)			entry 3790629018
+HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
+WHY	Tournaments pool #2: AI: Tournament (pctile 53%, wins 13%, top-3 40%, +2.2 vs avg over 15 slates; support 58%)			
+ROW	Patrick Mahomes	QB	8300	19.00
+ROW	Tony Pollard	RB	7800	20.00
+ROW	Ashton Jeanty	RB	6800	16.37
+ROW	Tetairoa McMillan	WR	7700	17.30
+ROW	Ladd McConkey	WR	6700	15.20
+ROW	Elic Ayomanor	WR	5800	12.40
+ROW	Brock Bowers	TE	6900	19.80
+ROW	Travis Etienne Jr.	FLEX	5800	14.10
+ROW	Saints	DEF	3500	9.54
+TOTAL	Total		59300	143.71
 END				
