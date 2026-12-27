@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/4/ | fetched: 2026-12-25 09:57 ET -->
+<!-- source: https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/4/ | fetched: 2026-12-27 09:33 ET -->
 
 ![The Primer: Week 16 Edition \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/fantasy_football_primer_week_16_2026/716x316.jpg)
 [
@@ -19,8 +19,8 @@
 | [Cam Ward](https://www.fantasypros.com/nfl/players/cam-ward.php)  | QB  | QB1  |  
 | [Tony Pollard](https://www.fantasypros.com/nfl/players/tony-pollard.php)  | RB  | RB1  |  
 | [Julius Chestnut](https://www.fantasypros.com/nfl/players/julius-chestnut.php)  | RB  | RB5  |  
-| [Carnell Tate](https://www.fantasypros.com/nfl/players/carnell-tate.php)  | WR  | TBD  |  
-| [Xavier Restrepo](https://www.fantasypros.com/nfl/players/xavier-restrepo.php)  | WR  | WR5  |  
+| [Carnell Tate](https://www.fantasypros.com/nfl/players/carnell-tate.php)  | WR  | Out  |  
+| [Xavier Restrepo](https://www.fantasypros.com/nfl/players/xavier-restrepo.php)  | WR  | WR3/4  |  
 | [Elic Ayomanor](https://www.fantasypros.com/nfl/players/elic-ayomanor.php)  | WR  | WR2/3  |  
 | [Calvin Ridley](https://www.fantasypros.com/nfl/players/calvin-ridley.php)  | WR  | WR6  |  
 | [Gunnar Helm](https://www.fantasypros.com/nfl/players/gunnar-helm.php)  | TE  | TE1/2  |  
@@ -34,7 +34,7 @@
 | [Jalen Nailor](https://www.fantasypros.com/nfl/players/jalen-nailor.php)  | WR  | WR5  |  
 | [Jack Bech](https://www.fantasypros.com/nfl/players/jack-bech.php)  | WR  | WR6  |  
 | [Brock Bowers](https://www.fantasypros.com/nfl/players/brock-bowers.php)  | TE  | TE1  |  
-| [Michael Mayer](https://www.fantasypros.com/nfl/players/michael-mayer.php)  | TE  | TE2/3  |  
+| [Michael Mayer](https://www.fantasypros.com/nfl/players/michael-mayer.php)  | TE  | Out  |  
 **Must-Start**
 _These are no-brainer MUST starts._
   * [Brock Bowers](https://www.fantasypros.com/nfl/players/brock-bowers.php)
@@ -54,13 +54,14 @@ _Let’s fill out those flex spots._
 **[Mike Washington Jr. (RB)](https://www.fantasypros.com/nfl/players/mike-washington-jr.php)**
 [Mike Washington](https://www.fantasypros.com/nfl/players/mike-washington-jr.php) is a viable flex play this week. He has had at least eight touches in each of his last five games. In his last four games, he has averaged 9.5 rushing attempts and 45.8 rushing yards. During those four games, he has also had five red zone rushing attempts, so he does have some touchdown equity in this offense. Washington has churned out a respectable 12% explosive run rate and 2.41 yards after contact per attempt this season. If he gets in the end zone this week, he’ll be a strong flex with RB2 upside. Across their last five games, Tennessee has allowed the second-highest rushing success rate, the sixth-most rushing yards over expectation per attempt, and the third-highest yards after contact per attempt.
 **[Elic Ayomanor (WR)](https://www.fantasypros.com/nfl/players/elic-ayomanor.php)**
-I’m expecting [Carnell Tate](https://www.fantasypros.com/nfl/players/carnell-tate.php) to miss this week’s game, which will leave [Elic Ayomanor](https://www.fantasypros.com/nfl/players/elic-ayomanor.php) operating as [Cam Ward](https://www.fantasypros.com/nfl/players/cam-ward.php)’s WR1. Ayomanor has had at least 10.4 PPR points in three of his last four games. Last week, with Tate banged up, Ayomanor was the WR13 for the week with an 18.9% target share, 1.94 YPRR (70 receiving yards), one red zone target, one deep target, and a 13% first-read share. Ayomanor is a nice flex play this week with WR2 upside. Over their last five games, the Raiders have allowed the tenth-most yards per target and the 11th-most fantasy points per opportunity to perimeter wide receivers.
+[Elic Ayomanor](https://www.fantasypros.com/nfl/players/elic-ayomanor.php) should operate as [Cam Ward](https://www.fantasypros.com/nfl/players/cam-ward.php)’s WR1 this week. Ayomanor has had at least 10.4 PPR points in three of his last four games. Last week, with Tate banged up, Ayomanor was the WR13 for the week with an 18.9% target share, 1.94 YPRR (70 receiving yards), one red zone target, one deep target, and a 13% first-read share. Ayomanor is a nice flex play this week with WR2 upside. Over their last five games, the Raiders have allowed the tenth-most yards per target and the 11th-most fantasy points per opportunity to perimeter wide receivers.
 **[Tre Tucker (WR)](https://www.fantasypros.com/nfl/players/tre-tucker.php)**
 With [Fernando Mendoza](https://www.fantasypros.com/nfl/players/fernando-mendoza.php) under center, [Tre Tucker](https://www.fantasypros.com/nfl/players/tre-tucker.php) has two top-36 weekly finishes (WR13, WR27). In those five games, he has had a 13.9% target share with 1.24 YPRR, 36 receiving yards per game, one red zone target, six deep targets, and a 20% first-read share. Tucker is a flex option this week against a secondary that, over their last five games, has allowed the eighth-most receiving fantasy points per game to perimeter wide receivers and ranked 16th in fantasy points per opportunity against the position.
+**[Xavier Restrepo (WR)](https://www.fantasypros.com/nfl/players/xavier-restrepo.php)**
+Xavier Restrepo is a strong flex play this week. Last week, he had his highest snap rate of the season (84.3%) while logging his second top-36 finish of the season in weekly scoring (WR27). Restrepo had a 90.7% route share with a 27% target share, 1.69 YPRR, eight receptions, 66 receiving yards, and a 39.1% first-read share. Restrepo is a WR3 in PPR formats with WR2 upside. Over their last six games, the Raiders have been gashed by slot receivers, allowing the third-most yards per target, second-most receiving fantasy points per game, and the most fantasy points per opportunity to the position.
 **Concerning Starts & Players to Fade**
 _Players in consideration for lineups, but temper your expectations this week._
-**[Carnell Tate (WR)](https://www.fantasypros.com/nfl/players/carnell-tate.php)**
-[Carnell Tate](https://www.fantasypros.com/nfl/players/carnell-tate.php) is dealing with an ankle injury. He opened this week with a DNP. I’m expecting him to miss this week, but I’ll update his outlook on Friday.
+N/A
 [HOU vs. PHI](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/#hou-phi) | [GB vs. CHI](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/#gb-chi) | [BUF vs. DEN](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/#buf-den) | [LAR vs. SEA](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/#lar-sea) | [CIN vs. IND](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/2/#cin-ind) | [WAS vs. MIN](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/2/#was-min) | [TB vs. ATL](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/2/#tb-atl) | [CAR vs. PIT](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/2/#car-pit) | [CLE vs. BAL](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/3/) | [LAC vs. MIA](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/3/#lac-mia) | [ARI vs. NO](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/3/#ari-no) | [NE vs. NYJ](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/3/#ne-nyj) | [TEN vs. LV](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/4/) | [SF vs. KC](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/4/#sf-kc) | [JAC vs. DAL](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/4/#jac-dal) | [NYG vs. DET](https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/4/#nyg-det)  
 
 ### **San Francisco 49ers vs. Kansas City Chiefs**
@@ -74,9 +75,10 @@ _Players in consideration for lineups, but temper your expectations this week._
 | [Brock Purdy](https://www.fantasypros.com/nfl/players/brock-purdy.php)  | QB  | QB1  |  
 | [Christian McCaffrey](https://www.fantasypros.com/nfl/players/christian-mccaffrey.php)  | RB  | RB1  |  
 | [Kaelon Black](https://www.fantasypros.com/nfl/players/kaelon-black.php)  | RB  | RB3  |  
-| [Mike Evans](https://www.fantasypros.com/nfl/players/mike-evans.php)  | WR  | TBD  |  
-| [Deebo Samuel Sr.](https://www.fantasypros.com/nfl/players/deebo-samuel.php)  | WR  | TBD  |  
-| [Keenan Allen](https://www.fantasypros.com/nfl/players/keenan-allen.php)  | WR  | TBD  |  
+| [Mike Evans](https://www.fantasypros.com/nfl/players/mike-evans.php)  | WR  | Out  |  
+| [Deebo Samuel Sr.](https://www.fantasypros.com/nfl/players/deebo-samuel.php)  | WR  | Out  |  
+| [Keenan Allen](https://www.fantasypros.com/nfl/players/keenan-allen.php)  | WR  | WR2/3  |  
+| [Jordan Watkins](https://www.fantasypros.com/nfl/players/jordan-watkins.php)  | WR  | WR4/5  |  
 | [George Kittle](https://www.fantasypros.com/nfl/players/george-kittle.php)  | TE  | TE1  |  
 #### **Chiefs Players & Weekly Rankings**  
 | Player  | Position  | Weekly Rank  |  
@@ -105,16 +107,12 @@ N/A
 _Let’s fill out those flex spots._
 **[Kaelon Black (RB)](https://www.fantasypros.com/nfl/players/kaelon-black.php)**
 [Kaelon Black](https://www.fantasypros.com/nfl/players/kaelon-black.php) has three games this season with at least six carries, 53 rushing yards, and a score. He could add a fourth game to that ledger this week. Black’s per-touch efficiency has improved as we have moved through the season. Across his last eight games, Black has posted a ridiculous 2.91 yards after contact per attempt and a 27% missed tackle rate. Black is a viable flex option again this week. Over their last five games, Kansas City has allowed the ninth-highest rushing success rate, the 13th-highest yards after contact per attempt, and the 11th-highest missed tackle rate.
+**[Keenan Allen (WR)](https://www.fantasypros.com/nfl/players/keenan-allen.php)**
+Keenan Allen should operate as Brock Purdy’s WR1 this week with Mike Evans and Deebo Samuel out. In Week 10 Mike Evans was out and Deebo Samuel was out in Week 13. In each game, Allen saw a big bump in his workload. In those games, Allen was the WR35 and WR8 in weekly scoring with a 22.6% target share, 3.46 YPRR, 80 receiving yards per game, one red zone target, three deep targets, and a 24.3% first-read share. Allen is a volume-driven flex option this week with a horrible matchup. Allen has WR2 upside if he can get loose against the Chiefs’ talented defense. Over their last six games, they have allowed the second-fewest yards per target and the fewest fantasy points per opportunity to perimeter wide receivers.
 **Concerning Starts & Players to Fade**
 _Players in consideration for lineups, but temper your expectations this week._
 **[Patrick Mahomes (QB)](https://www.fantasypros.com/nfl/players/patrick-mahomes.php)**
 After a hot streak during the middle of the season, [Patrick Mahomes](https://www.fantasypros.com/nfl/players/patrick-mahomes.php) has cooled off considerably over the last four games with only two passing touchdowns, four interceptions, and only one game with more than 250 passing yards. Since Week 12, he has been the QB33 in fantasy points per game. During this four-game stretch, among 31 qualifying passers, he is 27th in yards per attempt, 26th in passing success rate, 17th in highly accurate throw rate, 21st in passing yards per game, and he has had zero hero throws. It has been a tough run for Mahomes. I don’t think it will improve this week. Over their last five games, the 49ers have allowed the ninth-fewest yards per attempt, the sixth-lowest passing touchdown rate, the tenth-lowest CPOE, and the second-lowest EPA per dropback. Mahomes is just a middling QB2 this week.
-**[Mike Evans (WR)](https://www.fantasypros.com/nfl/players/mike-evans.php)**
-[Mike Evans](https://www.fantasypros.com/nfl/players/mike-evans.php) opened this week with a DNP (Achilles). I’m expecting him to miss Week 16, but I’ll update his outlook on Friday.
-**[Deebo Samuel (WR)](https://www.fantasypros.com/nfl/players/deebo-samuel.php)**
-[Deebo Samuel](https://www.fantasypros.com/nfl/players/deebo-samuel.php) is dealing with a shoulder injury. He opened this week with a DNP. I’m expecting him to miss this week, but I’ll update his outlook on Friday.
-**[Keenan Allen (WR)](https://www.fantasypros.com/nfl/players/keenan-allen.php)**
-[Keenan Allen](https://www.fantasypros.com/nfl/players/keenan-allen.php) could be [Brock Purdy](https://www.fantasypros.com/nfl/players/brock-purdy.php)’s defacto WR1 this week if [Mike Evans](https://www.fantasypros.com/nfl/players/mike-evans.php) and [Deebo Samuel](https://www.fantasypros.com/nfl/players/deebo-samuel.php) miss Week 16. I’ll update his outlook on Friday.
 **[Rashee Rice (WR)](https://www.fantasypros.com/nfl/players/rashee-rice.php)**
 [Rashee Rice](https://www.fantasypros.com/nfl/players/rashee-rice.php) hasn’t had at least 60 receiving yards in a game since Week 10. Since Week 11, he has been the WR78 in fantasy points per game with a 62.6% route share, a 15% target share, 1.33 YPRR, 31.2 receiving yards per game, five red zone targets, and a 17.8% first-read share. Sit Rice again this week. Over their last five games, the 49ers have held wide receivers to the 11th-fewest yards per target and the eighth-fewest fantasy points per opportunity.
 **[Josh Downs (WR)](https://www.fantasypros.com/nfl/players/josh-downs.php)**
@@ -150,7 +148,7 @@ Damn it. So much for [Josh Downs](https://www.fantasypros.com/nfl/players/josh-d
 | [Brevyn Spann-Ford](https://www.fantasypros.com/nfl/players/brevyn-spann-ford.php)  | TE  | TE2/3  |  
 **Must-Start**
 _These are no-brainer MUST starts._
-  * [Trevor Lawrence](https://www.fantasypros.com/nfl/players/trevor-lawrence.php)*
+  * [Trevor Lawrence](https://www.fantasypros.com/nfl/players/trevor-lawrence.php)
   * [Bhayshul Tuten](https://www.fantasypros.com/nfl/players/bhayshul-tuten.php)
   * [Parker Washington](https://www.fantasypros.com/nfl/players/parker-washington.php)
   * [Dak Prescott](https://www.fantasypros.com/nfl/players/dak-prescott.php)
@@ -159,7 +157,6 @@ _These are no-brainer MUST starts._
   * [Javonte Williams](https://www.fantasypros.com/nfl/players/javonte-williams.php)
 
 
-_*[Trevor Lawrence](https://www.fantasypros.com/nfl/players/trevor-lawrence.php) is expected to play this week (concussion). He opened this week with a full practice.*_
 **Strong Starts**
 _Here are players that should be in starting consideration for most fantasy teams._
 **[Jakobi Meyers (WR)](https://www.fantasypros.com/nfl/players/jakobi-meyers.php)**
@@ -196,8 +193,8 @@ _Players in consideration for lineups, but temper your expectations this week._
 | --- | --- | --- |  
 | [Jared Goff](https://www.fantasypros.com/nfl/players/jared-goff.php)  | QB  | QB1  |  
 | [Jahmyr Gibbs](https://www.fantasypros.com/nfl/players/jahmyr-gibbs.php)  | RB  | RB1  |  
-| [Sione Vaki](https://www.fantasypros.com/nfl/players/sione-vaki.php)  | RB  | TBD  |  
-| [Amon-Ra St. Brown](https://www.fantasypros.com/nfl/players/amonra-stbrown.php)  | WR  | WR1  |  
+| [Sione Vaki](https://www.fantasypros.com/nfl/players/sione-vaki.php)  | RB  | RB4  |  
+| [Amon-Ra St. Brown](https://www.fantasypros.com/nfl/players/amonra-stbrown.php)  | WR  | WR1*  |  
 | [Jameson Williams](https://www.fantasypros.com/nfl/players/jameson-williams.php)  | WR  | WR2  |  
 | [Isaac TeSlaa](https://www.fantasypros.com/nfl/players/isaac-teslaa.php)  | WR  | WR4/5  |  
 | [Sam LaPorta](https://www.fantasypros.com/nfl/players/sam-laporta.php)  | TE  | TE2  |  
@@ -210,7 +207,7 @@ _These are no-brainer MUST starts._
   * [Amon-Ra St. Brown](https://www.fantasypros.com/nfl/players/amonra-stbrown.php)*
 
 
-_*[Amon-Ra St. Brown](https://www.fantasypros.com/nfl/players/amonra-stbrown.php) is dealing with a rib injury. The most recent reports are optimistic that he’ll play this week, but I’ll update his outlook on Saturday when we have more info.*_
+_*Amon-Ra St. Brown is dealing with a rib injury/fracture. He is a true game-time decision. If he is active, he should be in your lineup.*_
 **Strong Starts**
 _Here are players that should be in starting consideration for most fantasy teams._
 **[Jameson Williams (WR)](https://www.fantasypros.com/nfl/players/jameson-williams.php)**
@@ -244,7 +241,7 @@ Rate this article
 BoomBust
 [ ![](https://www.fantasypros.com/assets/images/google-icon-mono.svg) Add FantasyPros on Google ](https://www.google.com/preferences/source?q=fantasypros.com)
 ## More Articles
-[ ![Fantasy Football Week 16 Start/Sit Advice: 16 Sleepers & Duds](https://cdn.fantasypros.com/wp-content/images/full_578902/265x117.jpg) Fantasy Football Week 16 Start/Sit Advice: 16 Sleepers & Duds ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 8 min read ](https://www.fantasypros.com/2026/12/fantasy-football-week-16-start-sit-advice-16-sleepers-duds/) [ ![Fantasy Football IDP Start/Sit Lineup Advice: Week 16 \(2026\)](https://cdn.fantasypros.com/wp-content/images/Travis_Hunter_Jaguars/265x117.jpg) Fantasy Football IDP Start/Sit Lineup Advice: Week 16 (2026) ![fp-headshot](https://wordpress.fantasypros.com/wp-content/uploads/IMG_0970-1.jpg) by **Raju Byfield** | 3 min read ](https://www.fantasypros.com/2026/12/fantasy-football-idp-start-sit-lineup-advice-week-16-2026/) [ ![19 Injuries to Know for Week 16 \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/CHASE_BROWN_BENGALS_11-1/265x117.jpg) 19 Injuries to Know for Week 16 (2026 Fantasy Football) ![fp-headshot](https://images.fantasypros.com/images/experts/michael-moore-20200305.jpg) by **Michael Moore** | 2 min read ](https://www.fantasypros.com/2026/12/19-injuries-to-know-for-week-16-2026-fantasy-football/) [ ![3 Bold Predictions for Week 16 \(2026 Fantasy Football\)](https://cdn.fantasypros.com/wp-content/images/rj_harvey_broncos_3-1/265x117.jpg) 3 Bold Predictions for Week 16 (2026 Fantasy Football) ![fp-headshot](https://images.fantasypros.com/images/experts/josh-shepardson-20170426.jpg) by **Josh Shepardson** | 3 min read ](https://www.fantasypros.com/2026/12/3-bold-predictions-for-week-16-2026-fantasy-football/)
+[ ![Fantasy Football: Last-Minute Advice for Week 16 \(2026\)](https://cdn.fantasypros.com/wp-content/images/BHAYSHUL_TUTEN_JAGUARS_12-1/265x117.jpg) Fantasy Football: Last-Minute Advice for Week 16 (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 2 min read ](https://www.fantasypros.com/2026/12/fantasy-football-last-minute-advice-for-week-16-2026/) [ ![Week 16 Fantasy Football Expert Rankings & Start/Sit Advice \(2026\)](https://cdn.fantasypros.com/wp-content/images/Jahmyr_Gibbs_Lions-1-1/265x117.jpg) Week 16 Fantasy Football Expert Rankings & Start/Sit Advice (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 2 min read ](https://www.fantasypros.com/2026/12/week-16-fantasy-football-expert-rankings-start-sit-advice-2026/) [ ![Fantasy Football Week 16 Player Grades & Start/Sit Advice \(2026\)](https://cdn.fantasypros.com/wp-content/images/Fernando_Mendoza_Raiders_4/265x117.jpg) Fantasy Football Week 16 Player Grades & Start/Sit Advice (2026) ![fp-headshot](https://images.fantasypros.com/images/experts/fantasypros-staff-20230724.jpg) by **FantasyPros Staff** | 5 min read ](https://www.fantasypros.com/2026/12/fantasy-football-week-16-player-grades-start-sit-advice-2026/) [ ![5 Fantasy Football Waiver Wire Stashes: Week 16 \(2026\)](https://cdn.fantasypros.com/wp-content/images/jordan_watkins_49ers_1-1/265x117.jpg) 5 Fantasy Football Waiver Wire Stashes: Week 16 (2026) ![fp-headshot](https://pbs.twimg.com/profile_images/1590203434426310661/sFkRSYrI.jpg) by **Frank Ammirante** | 2 min read ](https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-16-2026/)
 ## About Author
 ![fp-headshot](https://wordpress.fantasypros.com/wp-content/uploads/dbro_avatar.png)
 [Derek Brown ](https://www.fantasypros.com/news/correspondents/derek-brown.php)
