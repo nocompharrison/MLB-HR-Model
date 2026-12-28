@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-28 14:54 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-28 16:05 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,115 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Ousmane Dieng](https://www.rotowire.com/basketball/player/ousmane-dieng-5695)[Cleared from injury report](https://www.rotowire.com/basketball/headlines/ousmane-dieng-news-cleared-from-injury-report-545970)
+**F** Milwaukee Bucks
+December 28, 2026
+Dieng (finger) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_45PM.pdf) for Tuesday's game against the Thunder.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Jaime Jaquez](https://www.rotowire.com/basketball/player/jaime-jaquez-5960)[Remains without timetable](https://www.rotowire.com/basketball/headlines/jaime-jaquez-injury-remains-without-timetable-545969)
+**F** Milwaukee Bucks
+Ankle
+December 28, 2026
+Jaquez (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_45PM.pdf) for Tuesday's game against the Thunder.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Kyle Kuzma](https://www.rotowire.com/basketball/player/kyle-kuzma-4167)[Ruled out for Tuesday](https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-ruled-out-for-tuesday-545968)
+**F** Milwaukee Bucks
+Abdomen
+December 28, 2026
+Kuzma (right external oblique muscle strain) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_45PM.pdf) for Tuesday's game against the Thunder.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Patrick Williams](https://www.rotowire.com/basketball/player/patrick-williams-5122)[Absent from injury report](https://www.rotowire.com/basketball/headlines/patrick-williams-news-absent-from-injury-report-545965)
+**F** Chicago Bulls
+December 28, 2026
+Williams (hamstring) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Tuesday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Trevon Brazile](https://www.rotowire.com/basketball/player/trevon-brazile-6999)[Remains without timetable](https://www.rotowire.com/basketball/headlines/trevon-brazile-injury-remains-without-timetable-545963)
+**F** Denver Nuggets
+Thumb
+December 28, 2026
+Brazile (thumb) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Monday's game against Minnesota.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Joan Beringer](https://www.rotowire.com/basketball/player/joan-beringer-6576)[Remaining out Monday](https://www.rotowire.com/basketball/headlines/joan-beringer-injury-remaining-out-monday-545962)
+**C** Minnesota Timberwolves
+Knee
+December 28, 2026
+Beringer (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Monday's game at Denver.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Nic Claxton](https://www.rotowire.com/basketball/player/nic-claxton-4827)[Listed as questionable for Tuesday](https://www.rotowire.com/basketball/headlines/nic-claxton-injury-listed-as-questionable-for-tuesday-545961)
+**C** Chicago Bulls
+Foot
+December 28, 2026
+Claxton (left midfoot sprain) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Tuesday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Spencer Jones](https://www.rotowire.com/basketball/player/spencer-jones-6315)[Will remain out Monday](https://www.rotowire.com/basketball/headlines/spencer-jones-injury-will-remain-out-monday-545960)
+**F** Denver Nuggets
+Thumb
+December 28, 2026
+Jones (thumb) has been ruled [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Monday's game against the Timberwolves.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Jaylen Clark](https://www.rotowire.com/basketball/player/jaylen-clark-5972)[Out Monday](https://www.rotowire.com/basketball/headlines/jaylen-clark-injury-out-monday-545959)
+**F** Minnesota Timberwolves
+Hamstring
+December 28, 2026
+Clark (hamstring) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Monday's game at Denver.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Terrence Shannon](https://www.rotowire.com/basketball/player/terrence-shannon-6278)[Ruled out Monday](https://www.rotowire.com/basketball/headlines/terrence-shannon-injury-ruled-out-monday-545958)
+**F** Minnesota Timberwolves
+Wrist
+December 28, 2026
+Shannon (wrist) remains out for Monday's game against Minnesota, per [Vinny Benedetto of The Denver Gazette](https://x.com/VBenedetto/status/2137640699160076601).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)[Out Monday](https://www.rotowire.com/basketball/headlines/jonathan-kuminga-injury-out-monday-545956)
+**F** Minnesota Timberwolves
+Shoulder
+December 28, 2026
+Kuminga (shoulder) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Monday's game at Denver.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Donte DiVincenzo](https://www.rotowire.com/basketball/player/donte-divincenzo-4439)[Not listed on injury report](https://www.rotowire.com/basketball/headlines/donte-divincenzo-news-not-listed-on-injury-report-545955)
+**G** Minnesota Timberwolves
+December 28, 2026
+DiVincenzo (Achilles) isn't [listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) on the injury report for Monday's game against the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
+[Rui Hachimura](https://www.rotowire.com/basketball/player/rui-hachimura-4778)[Doubtful Monday](https://www.rotowire.com/basketball/headlines/rui-hachimura-injury-doubtful-monday-545954)
+**F** Denver Nuggets
+Illness
+December 28, 2026
+Hachimura (illness) is doubtful for Monday's game against Minnesota, per [Vinny Benedetto of The Denver Gazette](https://x.com/VBenedetto/status/2137640699160076601).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
+[Bones Hyland](https://www.rotowire.com/basketball/player/bones-hyland-5397)[Won't play Monday](https://www.rotowire.com/basketball/headlines/bones-hyland-injury-wont-play-monday-545953)
+**G** Minnesota Timberwolves
+Ankle
+December 28, 2026
+Hyland (ankle) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Monday's game against the Nuggets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
 [Jonathan Isaac](https://www.rotowire.com/basketball/player/jonathan-isaac-4103)[Still sidelined](https://www.rotowire.com/basketball/headlines/jonathan-isaac-injury-still-sidelined-545947)
 **F** Orlando Magic
@@ -49,7 +158,7 @@ The Nuggets are waiving DeRozan, [Sam Amick of The Athletic](https://x.com/sam_a
 **F** Toronto Raptors
 Knee
 December 28, 2026
-Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per [Marc J. Spears of ESPN.com](https://x.com/MarcJSpears/status/2137626280808051029).
+Barnes (knee) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per [Marc J. Spears of ESPN.com](https://x.com/MarcJSpears/status/2137626280808051029).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
@@ -93,105 +202,6 @@ Head coach Dusty May said Monday that Irving (knee) is moving well and can be co
 **G** New York Knicks
 December 28, 2026
 Shamet (calf) had six points (2-7 FG, 2-6 3Pt), three rebounds, two assists and one steal in 23 minutes during Sunday's 115-106 win over the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Tari Eason](https://www.rotowire.com/basketball/player/tari-eason-5704)[Solid all-around effort in loss](https://www.rotowire.com/basketball/headlines/tari-eason-news-solid-all-around-effort-in-loss-545920)
-**F** Houston Rockets
-December 28, 2026
-Eason amassed 11 points (4-5 FG, 3-3 FT), seven rebounds, three steals and one assist across 25 minutes during Sunday's 119-102 loss to the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Amen Thompson](https://www.rotowire.com/basketball/player/amen-thompson-5931)[Double-doubles in loss](https://www.rotowire.com/basketball/headlines/amen-thompson-news-double-doubles-in-loss-545919)
-**G** Houston Rockets
-December 28, 2026
-Thompson amassed 11 points (3-6 FG, 0-1 3Pt, 5-6 FT), 10 rebounds, two assists and one steal across 32 minutes before fouling out of Sunday's 119-102 loss to the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Kevin Durant](https://www.rotowire.com/basketball/player/kevin-durant-2811)[Adds 18 points in loss](https://www.rotowire.com/basketball/headlines/kevin-durant-news-adds-18-points-in-loss-545917)
-**F** Houston Rockets
-December 28, 2026
-Durant registered 18 points (6-14 FG, 0-2 3Pt, 6-6 FT), four rebounds, three assists and one block in 36 minutes during Sunday's 119-102 loss to the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Nikola Topic](https://www.rotowire.com/basketball/player/nikola-topic-6256)[Career-high 20 points in win](https://www.rotowire.com/basketball/headlines/nikola-topic-news-career-high-20-points-in-win-545916)
-**G** Oklahoma City Thunder
-December 28, 2026
-Topic registered 20 points (7-11 FG, 5-5 3Pt, 1-2 FT), three rebounds, one assist and one steal in 22 minutes during Sunday's 119-102 victory over Houston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Josh Dix](https://www.rotowire.com/basketball/player/josh-dix-6937)[Grabs six boards Sunday](https://www.rotowire.com/basketball/headlines/josh-dix-news-grabs-six-boards-sunday-545914)
-**G** Oklahoma City Thunder
-December 28, 2026
-Dix closed with eight points (3-6 FG, 2-3 3Pt), six rebounds, one assist and one steal across 26 minutes during Sunday's 119-102 win over the Rockets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Bennett Stirtz](https://www.rotowire.com/basketball/player/bennett-stirtz-6982)[Sniffs double-double in win](https://www.rotowire.com/basketball/headlines/bennett-stirtz-news-sniffs-double-double-in-win-545913)
-**G** Oklahoma City Thunder
-December 28, 2026
-Stirtz registered 19 points (6-13 FG, 3-8 3Pt, 4-4 FT), eight assists and five rebounds in 36 minutes during Sunday's 119-102 victory over the Rockets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Cam Thomas](https://www.rotowire.com/basketball/player/cam-thomas-5360)[Provides spark in victory](https://www.rotowire.com/basketball/headlines/cam-thomas-news-provides-spark-in-victory-545912)
-**G** Utah Jazz
-December 28, 2026
-Thomas closed Sunday's 122-117 victory over Sacramento with 18 points (6-14 FG, 0-5 3Pt, 6-6 FT), four assists and two rebounds in 24 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Lauri Markkanen](https://www.rotowire.com/basketball/player/lauri-markkanen-4119)[Paces Utah in win](https://www.rotowire.com/basketball/headlines/lauri-markkanen-news-paces-utah-in-win-545910)
-**F** Utah Jazz
-December 28, 2026
-Markkanen supplied 25 points (7-13 FG, 6-11 3Pt, 5-5 FT), four rebounds, three assists, two blocks and one steal in 38 minutes during Sunday's 122-117 victory over Sacramento.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10)
-[Keyonte George](https://www.rotowire.com/basketball/player/keyonte-george-5899)[Double-doubles in victory](https://www.rotowire.com/basketball/headlines/keyonte-george-news-double-doubles-in-victory-545909)
-**G** Utah Jazz
-December 28, 2026
-George produced 21 points (9-23 FG, 1-10 3Pt, 2-2 FT), 14 assists, one rebound and one steal over 38 minutes during Sunday's 122-117 win over Sacramento.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[Zach LaVine](https://www.rotowire.com/basketball/player/zach-lavine-3597)[Scores 19 in loss](https://www.rotowire.com/basketball/headlines/zach-lavine-news-scores-19-in-loss-545908)
-**F** Sacramento Kings
-December 28, 2026
-LaVine racked up 19 points (4-13 FG, 1-7 3Pt, 10-11 FT), five rebounds, four assists and two steals across 36 minutes during Sunday's 122-117 loss to the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Dereck Lively](https://www.rotowire.com/basketball/player/dereck-lively-5904)[Recalled by Mavericks](https://www.rotowire.com/basketball/headlines/dereck-lively-injury-recalled-by-mavericks-545907)
-**C** Dallas Mavericks
-Foot
-December 28, 2026
-Dallas [recalled](https://gleague.nba.com/transactions) Lively (foot) from the G League's Texas Legends on Sunday.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[Maxime Raynaud](https://www.rotowire.com/basketball/player/maxime-raynaud-6552)[Chips in five boards Sunday](https://www.rotowire.com/basketball/headlines/maxime-raynaud-news-chips-in-five-boards-sunday-545906)
-**C** Sacramento Kings
-December 28, 2026
-Raynaud closed with six points (3-5 FG), five rebounds and three assists in 18 minutes during Sunday's 122-117 loss to the Jazz.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SAC](https://assets.rotowire.com/images/teamlogo/basketball/100SAC.png?v=10)
-[Domantas Sabonis](https://www.rotowire.com/basketball/player/domantas-sabonis-3865)[Stuffs stat sheet in loss](https://www.rotowire.com/basketball/headlines/domantas-sabonis-news-stuffs-stat-sheet-in-loss-545905)
-**C** Sacramento Kings
-December 28, 2026
-Sabonis provided 25 points (10-10 FG, 2-2 3Pt, 3-4 FT), 12 rebounds, seven assists and two steals in 29 minutes during Sunday's 122-117 loss to Utah.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
-[Sergio de Larrea](https://www.rotowire.com/basketball/player/sergio-de-larrea-6593)[Recalled to NBA](https://www.rotowire.com/basketball/headlines/sergio-de-larrea-news-recalled-to-nba-545904)
-**G** Dallas Mavericks
-December 28, 2026
-Dallas [recalled](https://gleague.nba.com/transactions) de Larrea from the G League's Texas Legends on Sunday.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

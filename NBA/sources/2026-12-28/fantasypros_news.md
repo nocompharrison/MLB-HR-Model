@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-28 14:54 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-28 16:05 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,146 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Mikal Bridges](https://images.fantasypros.com/images/players/nba/3474/headshot/100x100.png)](https://www.fantasypros.com/nba/players/mikal-bridges.php)
+F - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/mikal-bridges.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/mikal-bridges.php)  
+[» More News](https://www.fantasypros.com/nba/news/mikal-bridges.php)
+[Mikal Bridges leads offense Sunday against Nets](https://www.fantasypros.com/nba/news/629749/mikal-bridges-leads-offense-sunday-against-nets.php)  
+
+Mon, Dec 28th 3:36pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Mikal Bridges led the Knicks offense Sunday night, scoring 27 points (11-24 FG, 3-13 3PT, 2-2 FT) while also dishing out two assists, blocking one shot, and recording two steals in a 115-106 win over the Nets.
+**_Fantasy Impact:_** Bridges continues a steady stretch on both ends of the floor, finishing with one or more steals, two or more assists, and 14 or more points in four of his last five games. The 30-year-old has frustrated for much of the season as another inconsistent option in the New York starting five for head coach Mike Brown, averaging 11.9 points, 1.1 steals, 3.0 assists, and 3.6 rebounds per game to go along with a usage rate of 17.4% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
+[Jalen Brunson flirts with double-double in Sunday's win over Nets](https://www.fantasypros.com/nba/news/629748/jalen-brunson-flirts-with-double-double-sundays-win-over-nets.php)  
+
+Mon, Dec 28th 3:32pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jalen Brunson flirted with a double-double for the Knicks Sunday night, dishing out seven assists and scoring 27 points (9-20 FG, 1-5 3PT, 8-9 FT) while also recording two steals and grabbing three rebounds in a 115-106 win over the Nets.
+**_Fantasy Impact:_** Brunson continues a dynamic stretch on the offensive end of the floor, dishing out four or more assists and scoring 25 or more points in each of his last five games. The guard remains an explosive catalyst in the New York starting five on a nightly basis, averaging 25.7 points and 6.1 assists per game while posting a 31.5% usage rate so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Karl-Anthony Towns](https://images.fantasypros.com/images/players/nba/3012/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)
+C - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/karl-anthony-towns.php)  
+[» More News](https://www.fantasypros.com/nba/news/karl-anthony-towns.php)
+[Karl-Anthony Towns posts double-double in Sunday's win over Nets](https://www.fantasypros.com/nba/news/629745/karl-anthony-towns-posts-double-double-sundays-win-over-nets.php)  
+
+Mon, Dec 28th 3:12pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Karl-Anthony Towns posted a double-double for the Knicks Sunday night, grabbing 13 rebounds and scoring 24 points (7-10 FG, 2-3 3PT, 8-8 FT) while also dishing out four assists in a 115-106 win over the Nets.
+**_Fantasy Impact:_** Towns continues a steady stretch on both ends of the floor, dishing out two or more assists, grabbing 11 or more rebounds, and scoring 15 or more points in each of his last five games. The center remains one of the more impactful options as part of an inconsistent New York lineup to this point for head coach Mike Brown, averaging 21.2 points, 13.4 rebounds, and 4.0 assists per game while posting a usage rate of 24.1% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Julius Randle](https://images.fantasypros.com/images/players/nba/2852/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julius-randle.php)
+F - BKN
+[» Rankings](https://www.fantasypros.com/nba/players/julius-randle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/julius-randle.php)  
+[» More News](https://www.fantasypros.com/nba/news/julius-randle.php)
+[Julius Randle leads offense in Sunday's loss to Knicks](https://www.fantasypros.com/nba/news/629744/julius-randle-leads-offense-sundays-loss-to-knicks.php)  
+
+Mon, Dec 28th 3:07pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Julius Randle led the Nets offense Sunday night, scoring 23 points (9-21 FG, 3-3 3PT, 2-4 FT) while also dishing out two assists and grabbing seven rebounds in a 115-106 loss to the Knicks.
+**_Fantasy Impact:_** Randle continues a solid stretch on both ends of the floor, grabbing five or more rebounds and scoring 10 or more points in each of his last five games. The veteran forward remains one of the few reliable options in the Brooklyn starting five to this point, averaging 22.5 points, 4.2 assists, and 6.7 rebounds per game while carrying a usage rate of 27.8% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
+F - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
+[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
+[Giannis Antetokounmpo posts near triple-double Sunday against Hornets](https://www.fantasypros.com/nba/news/629743/giannis-antetokounmpo-posts-near-triple-double-sunday-against-hornets.php)  
+
+Mon, Dec 28th 3:01pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Giannis Antetokounmpo posted a near triple-double for the Heat Sunday night, grabbing 10 rebounds, dishing out five assists, and scoring a team-high 27 points (10-17 FG, 3-5 3PT, 4-10 FT) while also blocking one shot in a 129-123 loss to the Hornets.
+**_Fantasy Impact:_** Antetokounmpo continues a dynamic stretch on both ends of the floor, grabbing seven or more rebounds and scoring 21 or more points in each of his last five games. The superstar forward remains an explosive option while leading the Miami starting five on a nightly basis, averaging 27.2 points, 5.1 assists, and 12.3 rebounds per game while carrying a usage rate of 30.7% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Bam Adebayo](https://images.fantasypros.com/images/players/nba/3332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/bam-adebayo.php)
+C - MIA
+[» Rankings](https://www.fantasypros.com/nba/players/bam-adebayo.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/bam-adebayo.php)  
+[» More News](https://www.fantasypros.com/nba/news/bam-adebayo.php)
+[Bam Adebayo flirts with triple-double in Sunday's loss to Hornets](https://www.fantasypros.com/nba/news/629742/bam-adebayo-flirts-with-triple-double-sundays-loss-to-hornets.php)  
+
+Mon, Dec 28th 2:58pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Bam Adebayo flirted with a triple-double for the Heat Sunday night, grabbing 10 rebounds, dishing out six assists, and scoring 26 points (9-14 FG, 1-4 3PT, 7-8 FT) while also blocking one shot in a 129-123 loss to the Hornets.
+**_Fantasy Impact:_** Adebayo continues a solid stretch on both ends of the floor, finishing with seven or more rebounds and 10 or more points in four of his last five games. The 29-year-old remains one of the more impactful options in the Miami starting five to this point for head coach Erik Spoelstra, averaging 19.4 points and 8.6 rebounds per game while posting a usage rate of 21.8% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Brandon Miller](https://images.fantasypros.com/images/players/nba/5982/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-miller.php)
+F - CHA
+[» Rankings](https://www.fantasypros.com/nba/players/brandon-miller.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/brandon-miller.php)  
+[» More News](https://www.fantasypros.com/nba/news/brandon-miller.php)
+[Brandon Miller leads offense in Sunday's win over Heat](https://www.fantasypros.com/nba/news/629741/brandon-miller-leads-offense-sundays-win-over-heat.php)  
+
+Mon, Dec 28th 2:52pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Brandon Miller led the Hornets offense Sunday night, scoring 33 points (10-20 FG, 4-10 3PT, 9-9 FT) while also dishing out four assists and grabbing five rebounds in a 129-123 win over the Heat.
+**_Fantasy Impact:_** Miller continues a solid stretch on both ends of the floor, grabbing two or more rebounds, dishing out three or more assists, and scoring 14 or more points in each of his last five games. The 24-year-old has offered head coach Charles Lee with one of the few reliable options as part of an injury-riddled Charlotte lineup, averaging 20.0 points, 3.2 assists, and 4.7 rebounds per game while posting a usage rate of 29.5% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Caleb Wilson](https://images.fantasypros.com/images/players/nba/6505/headshot/100x100.png)](https://www.fantasypros.com/nba/players/caleb-wilson.php)
+F - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/caleb-wilson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/caleb-wilson.php)  
+[» More News](https://www.fantasypros.com/nba/news/caleb-wilson.php)
+[Caleb Wilson (hand) cleared to play in both games of back-to-back ](https://www.fantasypros.com/nba/news/629740/caleb-wilson-hand-cleared-to-play-both-games-back-to-back.php)  
+
+Mon, Dec 28th 2:51pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Caleb Wilson will play both games of Chicago’s back-to-back set. (Source: [K.C. Johnson on Twitter](https://x.com/KCJHoop/status/2137606445055312181?Dk=4sNn4kixxU_AXPjo0Zo&s=20))
+**_Fantasy Impact:_** Wilson will remain on a minutes restriction. He played 22 minutes in his return from a long absence. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Patrick Williams](https://images.fantasypros.com/images/players/nba/5132/headshot/100x100.png)](https://www.fantasypros.com/nba/players/patrick-williams.php)
+F - CHI
+[» Rankings](https://www.fantasypros.com/nba/players/patrick-williams.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/patrick-williams.php)  
+[» More News](https://www.fantasypros.com/nba/news/patrick-williams.php)
+[Patrick Williams (hamstring) logs full practice Monday ](https://www.fantasypros.com/nba/news/629739/patrick-williams-hamstring-logs-full-practice-monday.php)  
+
+Mon, Dec 28th 2:50pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Patrick Williams was a full participant in practice on Monday. (Source: [Elias Schuster on Twitter](https://x.com/Schuster_Elias/status/2137611048374923315))
+**_Fantasy Impact:_** Williams is working his way back from a hamstring injury. He remains off the fantasy radar in his current role. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Darius Acuff Jr.](https://images.fantasypros.com/images/players/nba/6614/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darius-acuff.php)
+G - SAC
+[» Rankings](https://www.fantasypros.com/nba/players/darius-acuff.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/darius-acuff.php)  
+[» More News](https://www.fantasypros.com/nba/news/darius-acuff.php)
+[Darius Acuff Jr. leads offense in Sunday's loss to Jazz](https://www.fantasypros.com/nba/news/629738/darius-acuff-jr-leads-offense-sundays-loss-to-jazz.php)  
+
+Mon, Dec 28th 2:47pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Darius Acuff Jr. led the Kings offense Sunday night, scoring 37 points (13-24 FG, 4-7 3PT, 7-8 FT) while also dishing out five assists and recording one steal in a 122-117 loss to the Jazz.
+**_Fantasy Impact:_** Acuff Jr. continues an impactful stretch on the offensive end of the floor, dishing out five or more assists and scoring 17 or more points in each of his last five games. The rookie has rewarded head coach Mike Woodson as the lone explosive option in an underperforming Sacramento lineup, averaging 25.0 points and 7.2 assists per game while carrying a usage rate of 31.3% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Zach LaVine](https://images.fantasypros.com/images/players/nba/2912/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zach-lavine.php)
 G - SAC
 [» Rankings](https://www.fantasypros.com/nba/players/zach-lavine.php)  
@@ -144,146 +284,6 @@ Mon, Dec 28th 2:14pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Alperen Sengun stuffed the stat sheet for the Rockets Sunday, dishing out four assists, recording two steals, grabbing 18 rebounds, blocking two shots, and scoring 36 points (13-27 FG, 1-5 3PT, 9-10 FT) in a 119-102 loss to the Thunder.
 **_Fantasy Impact:_** Sengun continues a dynamic stretch on both ends of the floor, dishing out four or more assists, grabbing five or more rebounds, and scoring 15 or more points in each of his last five games. The center remains another impactful option as part of a talented Houston starting five for head coach Ime Udoka, averaging 23.0 points, 7.3 assists, and 9.2 rebounds per game while carrying a 26.8% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jared McCain](https://images.fantasypros.com/images/players/nba/6147/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jared-mccain.php)
-G - OKC
-[» Rankings](https://www.fantasypros.com/nba/players/jared-mccain.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jared-mccain.php)  
-[» More News](https://www.fantasypros.com/nba/news/jared-mccain.php)
-[Jared McCain leads offense in Sunday's win over Rockets](https://www.fantasypros.com/nba/news/629725/jared-mccain-leads-offense-sundays-win-over-rockets.php)  
-
-Mon, Dec 28th 2:10pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jared McCain led the Thunder offense Sunday, scoring 29 points (10-16 FG, 5-9 3PT, 4-7 FT) while also dishing out five assists and grabbing five rebounds in a 119-102 win over the Rockets.
-**_Fantasy Impact:_** McCain continues a solid stretch on both ends of the floor, finishing with one or more assists, two or more rebounds, and 15 or more points in each of his last five games. The guard continues to capitalize on increased minutes in an injury-riddled Oklahoma City lineup for head coach Mark Daigneault, averaging 16.4 points and 3.1 rebounds per game to go along with a usage rate of 21.9% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Koa Peat](https://images.fantasypros.com/images/players/nba/6514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/koa-peat.php)
-F - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/koa-peat.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/koa-peat.php)  
-[» More News](https://www.fantasypros.com/nba/news/koa-peat.php)
-[Koa Peat (ankle) out against Warriors on Monday](https://www.fantasypros.com/nba/news/629714/koa-peat-ankle-out-against-warriors-on-monday.php)  
-
-Mon, Dec 28th 1:20pm EST  
-By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
-Koa Peat (ankle) is out for the Suns contest against the Warriors on Monday. (Source: [Duane Rankin on X](https://x.com/duanerankin/status/2137611963379437937?AN=F273fQpswPOuBiQFpsE&s=46))
-**_Fantasy Impact:_** Peat has been recovering from an ankle injury for the last several weeks and remains out. The last time we saw the rookie, he played 14 minutes against the Wolves and scored 8 points with 3 Reb+Ast in the process, flashing potential of what he could be given more development.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Rudy Gobert](https://images.fantasypros.com/images/players/nba/2809/headshot/100x100.png)](https://www.fantasypros.com/nba/players/rudy-gobert.php)
-C - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/rudy-gobert.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/rudy-gobert.php)  
-[» More News](https://www.fantasypros.com/nba/news/rudy-gobert.php)
-[Rudy Gobert grabs 14 rebounds in Sunday's close loss](https://www.fantasypros.com/nba/news/629671/rudy-gobert-grabs-14-rebounds-sundays-close-loss.php)  
-
-Mon, Dec 28th 9:50am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Rudy Gobert put up 17 points (6-8 FG, 5-9 FT) and pulled down 14 rebounds in Sunday's 105-104 loss to the Warriors. 
-**_Fantasy Impact:_** Gobert has really stepped up recently. The veteran big has now registered five straight double-doubles, averaging 15.2 points, 13.8 rebounds, and 3.0 assists while shooting 62.2% from the field in that span. Gobert resembles a younger version of himself right now. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jaden McDaniels](https://images.fantasypros.com/images/players/nba/5081/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaden-mcdaniels.php)
-F - MIN
-[» Rankings](https://www.fantasypros.com/nba/players/jaden-mcdaniels.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jaden-mcdaniels.php)  
-[» More News](https://www.fantasypros.com/nba/news/jaden-mcdaniels.php)
-[Jaden McDaniels scores 22 in Sunday's loss](https://www.fantasypros.com/nba/news/629670/jaden-mcdaniels-scores-22-sundays-loss.php)  
-
-Mon, Dec 28th 9:45am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Jaden McDaniels finished with 22 points (10-18 FG, 2-5 3PT), five rebounds, and four assists in Sunday's 105-104 loss to the Warriors. 
-**_Fantasy Impact:_** McDaniels has put up nearly identical, strong stat lines in each of the last two games. Unfortunately, they were both close losses for the Timberwolves. McDaniels has eclipsed 20 points four times over his last seven games, averaging 18.0 per game overall in that span. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Gui Santos](https://images.fantasypros.com/images/players/nba/5476/headshot/100x100.png)](https://www.fantasypros.com/nba/players/gui-santos.php)
-F - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/gui-santos.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/gui-santos.php)  
-[» More News](https://www.fantasypros.com/nba/news/gui-santos.php)
-[Gui Santos registers double-double in Sunday's win](https://www.fantasypros.com/nba/news/629669/gui-santos-registers-double-double-sundays-win.php)  
-
-Mon, Dec 28th 9:42am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Gui Santos finished with 14 points (5-12 FG, 4-7 3PT), 10 rebounds, and two blocks in Sunday's 105-104 win over the Timberwolves. 
-**_Fantasy Impact:_** Santos turned in his first double-double of the season Sunday. He also scored at least a dozen points for the fifth time in his last seven games. Over that stretch, Santos has averaged 11.6 points, 4.4 rebounds, and 2.4 assists while shooting 49.2% from the field. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Yaxel Lendeborg](https://images.fantasypros.com/images/players/nba/6515/headshot/100x100.png)](https://www.fantasypros.com/nba/players/yaxel-lendeborg.php)
-F - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/yaxel-lendeborg.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/yaxel-lendeborg.php)  
-[» More News](https://www.fantasypros.com/nba/news/yaxel-lendeborg.php)
-[Yaxel Lendeborg delivers big double-double in Sunday's win](https://www.fantasypros.com/nba/news/629666/yaxel-lendeborg-delivers-big-double-double-sundays-win.php)  
-
-Mon, Dec 28th 9:35am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Yaxel Lendeborg put up 28 points (9-16 FG, 4-7 3PT, 6-6 FT) to go with 11 rebounds, four assists, one steal, and one block in Sunday's 105-104 win over the Timberwolves. 
-**_Fantasy Impact:_** Lendeberg was instrumental in the Warriors snapping a losing skid Sunday. The rookie out of Michigan was the game's top scorer, and he made some clutch free throws as well as a huge defensive play in the waning seconds. Lendeborg also grabbed double-digit rebounds for the fifth time this season and the second time over his last three games. He's already showing elite-level fantasy upside. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Paul Reed](https://images.fantasypros.com/images/players/nba/5129/headshot/100x100.png)](https://www.fantasypros.com/nba/players/paul-reed.php)
-C - DET
-[» Rankings](https://www.fantasypros.com/nba/players/paul-reed.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/paul-reed.php)  
-[» More News](https://www.fantasypros.com/nba/news/paul-reed.php)
-[Paul Reed turns in double-double Sunday](https://www.fantasypros.com/nba/news/629662/paul-reed-turns-double-double-sunday.php)  
-
-Mon, Dec 28th 9:23am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Paul Reed scored 15 points (7-11 FG, 1-2 3PT) to go with 11 rebounds, three blocks, and two steals in Sunday's 104-97 win over the Trail Blazers. 
-**_Fantasy Impact:_** Reed matched his season high in rebounds Sunday, grabbing 11 for the third time. The veteran forward also reached double-digit points for the third time in his last four games. He's been getting it done on the defensive end as well, coming up with six steals and five blocks in the same span. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Ausar Thompson](https://images.fantasypros.com/images/players/nba/5979/headshot/100x100.png)](https://www.fantasypros.com/nba/players/ausar-thompson.php)
-F - DET
-[» Rankings](https://www.fantasypros.com/nba/players/ausar-thompson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/ausar-thompson.php)  
-[» More News](https://www.fantasypros.com/nba/news/ausar-thompson.php)
-[Ausar Thompson comes up just shy of triple-double Sunday](https://www.fantasypros.com/nba/news/629660/ausar-thompson-comes-up-just-shy-triple-double-sunday.php)  
-
-Mon, Dec 28th 9:20am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Ausar Thompson finished with 10 points (3-13 FG, 4-6 FT), 15 rebounds, nine assists, two blocks, and one steal in Sunday's 104-97 win over the Trail Blazers. 
-**_Fantasy Impact:_** Thompson didn't have his shot going Sunday, but he still made a huge impact on the outcome for the Pistons. Thompson recorded his second-highest rebound total of the campaign and came up just one assist shy of his third triple-double. The do-it-all wing has now scored at least a dozen points eight times over his last 11 games, averaging 12.2 points, 9.5 rebounds, 6.4 assists, 1.5 steals, and 1.2 blocks in that stretch. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kevin Huerter](https://images.fantasypros.com/images/players/nba/3502/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-huerter.php)
-G - DET
-[» Rankings](https://www.fantasypros.com/nba/players/kevin-huerter.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kevin-huerter.php)  
-[» More News](https://www.fantasypros.com/nba/news/kevin-huerter.php)
-[Kevin Huerter turns in nice performance off the bench Sunday](https://www.fantasypros.com/nba/news/629657/kevin-huerter-turns-nice-performance-off-bench-sunday.php)  
-
-Mon, Dec 28th 9:10am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Kevin Huerter scored 19 points (7-11 FG, 4-6 3PT, 1-2 FT) to go with six rebounds, four assists, two blocks, and one steal in Sunday's 104-97 win over the Trail Blazers. 
-**_Fantasy Impact:_** Huerter came off the bench to lead the Pistons in scoring Sunday and has stepped up in a significant role for his beaten-up team of late. The veteran wing has now reached double-digit points in six of his last nine games, averaging 11.8 points, 4.0 assists, and 1.8 threes (39.0%) overall in that span. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Toumani Camara](https://images.fantasypros.com/images/players/nba/6016/headshot/100x100.png)](https://www.fantasypros.com/nba/players/toumani-camara.php)
-F - POR
-[» Rankings](https://www.fantasypros.com/nba/players/toumani-camara.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/toumani-camara.php)  
-[» More News](https://www.fantasypros.com/nba/news/toumani-camara.php)
-[Toumani Camara posts big double-double in Sunday's loss](https://www.fantasypros.com/nba/news/629654/toumani-camara-posts-big-double-double-sundays-loss.php)  
-
-Mon, Dec 28th 9:02am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Toumani Camara scored 24 points (8-20 FG, 6-14 3PT, 2-2 FT) and grabbed 11 rebounds in Sunday's 104-97 loss to the Pistons. 
-**_Fantasy Impact:_** Camara set a new season high in rebounds Sunday, and he has really been rolling for the Blazers of late, particularly from beyond the arc. The fourth-year forward has hit at least six threes in four of his last six games, making a total of 30 while averaging 19.8 points per contest during that span. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

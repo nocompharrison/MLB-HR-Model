@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-4-predictions-for-monday-december-28 | fetched: 2026-12-28 14:54 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-4-predictions-for-monday-december-28 | fetched: 2026-12-28 16:05 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -80,7 +80,7 @@ Today
 /
 7:30 PM on Sportsnet
 •
-7.8k bets
+9.0k bets
 S.Bey o10.5 Pts
 -114 (1u)
 ![Fanatics MI](https://assets.actionnetwork.com/426794_Fanatics.png)
@@ -94,7 +94,7 @@ Today
 /
 8:00 PM on NBC/Peacock
 •
-7.5k bets
+8.9k bets
 E.Mobley o23.5 Pts+Rebs
 -105 (1u)
 ![Fanatics MI](https://assets.actionnetwork.com/426794_Fanatics.png)
@@ -175,32 +175,32 @@ Nikola Jokic Over 19.5 Rebounds & Assists (-110) + Sprinkle Triple-Double (+250)
 NBA
 [NBA Best Bets for Celtics vs Cavaliers, Nuggets vs T-Wolves, More (Monday, Dec. 28)](https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-cavaliers-nuggets-vs-t-wolves-more-monday-dec-28)
 Action Network Staff
-3 hours ago
+4 hours ago
 [![NBA Prop Ladders & Escalators for Monday, December 28](https://images.actionnetwork.com/blog/2026/12/NBA-Props-Escalators-12_28_26.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-monday-december-28)
 NBA
 [NBA Prop Ladders & Escalators for Monday, December 28](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-monday-december-28)
 Ameer Tyree
-23 mins ago
+1 hour ago
 [![Cavaliers vs Celtics Prediction, Pick, NBA Odds for Monday, December 28](https://images.actionnetwork.com/blog/2026/12/Cavaliers-Celtics-12282026.jpg)](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-boston-celtics-prediction-pick-odds-nba-monday-december-28)
 NBA
 [Cavaliers vs Celtics Prediction, Pick, NBA Odds for Monday, December 28](https://www.actionnetwork.com/nba/cleveland-cavaliers-vs-boston-celtics-prediction-pick-odds-nba-monday-december-28)
 Doug Kezirian
-5 hours ago
+6 hours ago
 [![Pelicans vs Raptors Prediction, Pick, NBA Odds for Monday, December 28](https://images.actionnetwork.com/blog/2026/12/Pelicans-Raptors-12282026.jpg)](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-toronto-raptors-prediction-pick-odds-nba-monday-december-28)
 NBA
 [Pelicans vs Raptors Prediction, Pick, NBA Odds for Monday, December 28](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-toronto-raptors-prediction-pick-odds-nba-monday-december-28)
 Bryan Fonseca
-5 hours ago
+6 hours ago
 [![Warriors vs Suns Prediction, Pick, NBA Odds for Monday, December 28](https://images.actionnetwork.com/blog/2026/12/Warriors-vs-Suns-12_28_26.jpg)](https://www.actionnetwork.com/nba/golden-state-warriors-vs-phoenix-suns-prediction-pick-odds-nba-monday-december-28)
 NBA
 [Warriors vs Suns Prediction, Pick, NBA Odds for Monday, December 28](https://www.actionnetwork.com/nba/golden-state-warriors-vs-phoenix-suns-prediction-pick-odds-nba-monday-december-28)
 Doug Kezirian
-5 hours ago
+6 hours ago
 [![Timberwolves vs Nuggets Prediction, Pick, NBA Odds for Monday, December 28](https://images.actionnetwork.com/blog/2026/12/NuggetsWolves122826.jpg)](https://www.actionnetwork.com/nba/minnesota-timberwolves-vs-denver-nuggets-prediction-pick-odds-nba-monday-december-28)
 NBA
 [Timberwolves vs Nuggets Prediction, Pick, NBA Odds for Monday, December 28](https://www.actionnetwork.com/nba/minnesota-timberwolves-vs-denver-nuggets-prediction-pick-odds-nba-monday-december-28)
 Joe Dellera
-4 hours ago
+6 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -218,5 +218,5 @@ Matt Moore
 Dec 9, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a11e9816-a06a-44f4-9332-f3a43c1f0d85&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=960a842d-5b0f-4119-a0d5-530a9a2ec716&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=263&tw_session_id=1798487534403-585392763&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a11e9816-a06a-44f4-9332-f3a43c1f0d85&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=960a842d-5b0f-4119-a0d5-530a9a2ec716&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=263&tw_session_id=1798487534403-585392763&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=066a85c1-b278-48b4-acf0-6ef67fdd43fd&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=960a842d-5b0f-4119-a0d5-530a9a2ec716&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-monday-december-28&tw_engaged_ms=7351&tw_iframe_status=0&tw_pid_src=2&tw_session_count=263&tw_session_id=1798487534403-585392763&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=066a85c1-b278-48b4-acf0-6ef67fdd43fd&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=960a842d-5b0f-4119-a0d5-530a9a2ec716&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-monday-december-28&tw_engaged_ms=7351&tw_iframe_status=0&tw_pid_src=2&tw_session_count=263&tw_session_id=1798487534403-585392763&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=08929d31-cad6-47d7-a6c5-22573b7a4e0a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=102ce5d9-5f0f-4e35-9a44-de46d4ece9bd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=264&tw_session_id=1798491777038-961906039&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=08929d31-cad6-47d7-a6c5-22573b7a4e0a&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=102ce5d9-5f0f-4e35-9a44-de46d4ece9bd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=264&tw_session_id=1798491777038-961906039&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0acebe5b-c485-4b6a-b179-167846d711e2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=102ce5d9-5f0f-4e35-9a44-de46d4ece9bd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-monday-december-28&tw_engaged_ms=7457&tw_iframe_status=0&tw_pid_src=2&tw_session_count=264&tw_session_id=1798491777038-961906039&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0acebe5b-c485-4b6a-b179-167846d711e2&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=102ce5d9-5f0f-4e35-9a44-de46d4ece9bd&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-monday-december-28&tw_engaged_ms=7457&tw_iframe_status=0&tw_pid_src=2&tw_session_count=264&tw_session_id=1798491777038-961906039&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
