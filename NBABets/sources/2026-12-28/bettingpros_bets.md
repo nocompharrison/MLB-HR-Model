@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-28 18:38 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-28 18:53 ET -->
 
 
 ---
@@ -51,6 +51,7 @@ As bad as the Raptors have been lately without Scottie Barnes, the Pelicans are 
 RJ Barrett dropped 28 points last game. With Scottie Barnes sidelined, the Raptors have to lean on him offensively. Facing a weak Pelicans’ defense, Barrett should get to 23+ points.
 ### **How Many NBA Games Are on Monday, December 28?**
 There are four NBA games scheduled for Monday, December 28, including the Pelicans at the Raptors.
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
