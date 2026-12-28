@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-28 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-28 17:02 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,48 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Tyran Stokes](https://www.rotowire.com/cbasketball/player/tyran-stokes-28068)
+Will play Tuesday
+**G** Kansas
+December 28, 2026
+Stokes (knee) is available for Tuesday night's game, [Michael Swain](https://x.com/MSwain247/status/2137631849304461821) of [247Sports.com](https://247Sports.com) reports after Kansas head coach Bill Self said Stokes is good to go.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Mississippi](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi.png?v=16)
+[Santiago Trouet](https://www.rotowire.com/cbasketball/player/santiago-trouet-22654)
+Good to go vs. Jackson State
+**F** Mississippi
+December 28, 2026
+Trouet (undisclosed) is available for Ole Miss' tilt with Jackson State on Monday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2137629770531623145?Ki=3OkiUw87bmngqBcufzk&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Kansas](https://assets.rotowire.com/images/teamlogo/cbasketball/Kansas.png?v=16)
+[Melvin Council](https://www.rotowire.com/cbasketball/player/melvin-council-22939)
+Won't play Tuesday night
+**G** Kansas
+Foot
+December 28, 2026
+Council (foot) won't play Tuesday night, [Michael Swain](https://x.com/MSwain247/status/2137626018781315301) of [247Sports.com](https://247Sports.com) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![St. John's](https://assets.rotowire.com/images/teamlogo/cbasketball/St-John's.png?v=16)
+[Ian Jackson](https://www.rotowire.com/cbasketball/player/ian-jackson-23550)
+Will face Friars Wednesday
+**G** St. John's
+December 28, 2026
+Jackson (bruise) will play against Providence on Wednesday, per [Zach Braziller of the New York Post](https://x.com/NYPost_Brazille/status/2137599676006248873?I9=1wG-T981X29kAV72R3w&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Villanova](https://assets.rotowire.com/images/teamlogo/cbasketball/Villanova.png?v=16)
+[Devin Royal](https://www.rotowire.com/cbasketball/player/devin-royal-22491)
+Suspended indefinitely
+**F** Villanova
+Suspension
+December 28, 2026
+Royal (not injury related) has been suspended indefinitely after his Dec. 23 arrest in Ohio, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2137595097663361358?Ki=dySgyWUWW02HgBNhJxM&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Iowa State](https://assets.rotowire.com/images/teamlogo/cbasketball/Iowa-State.png?v=16)
 [Killyan Toure](https://www.rotowire.com/cbasketball/player/killyan-toure-25768)
 Expected to debut Tuesday
@@ -175,50 +217,6 @@ Starts, grabs six boards
 **G** Boise State
 December 23, 2026
 Washington closed with two points (0-6 FG, 0-3 3Pt, 2-2 FT), six rebounds and two assists in 28 minutes during Wednesday's 73-61 loss to New Mexico.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SE Louisiana](https://assets.rotowire.com/images/teamlogo/cbasketball/SE-Louisiana.png?v=16)
-[Tyler Rolison](https://www.rotowire.com/cbasketball/player/tyler-rolison-22570)
-Out against Dayton
-**G** SE Louisiana
-Undisclosed
-December 23, 2026
-Rolison (undisclosed) is out for Wednesday's tilt against Dayton, per [David Jablonski of the Dayton Daily News](https://x.com/DavidPJablonski/status/2135897208893427728).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Seton Hall](https://assets.rotowire.com/images/teamlogo/cbasketball/Seton-Hall.png?v=16)
-[Devin Williams](https://www.rotowire.com/cbasketball/player/devin-williams-22368)
-Active in warmups
-**F** Seton Hall
-Undisclosed
-December 23, 2026
-Williams (leg) was spotted going through warmups ahead of Wednesday's contest versus St. John's, per [Adam Zagoria of NJ.com](https://x.com/AdamZagoria/status/2135885590927397078).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Dayton](https://assets.rotowire.com/images/teamlogo/cbasketball/Dayton.png?v=16)
-[Zaide Lowery](https://www.rotowire.com/cbasketball/player/zaide-lowery-22529)
-Out Wednesday with illness
-**G** Dayton
-Illness
-December 23, 2026
-Lowery (illness) is out for Wednesday's contest against Southeastern Louisiana, [David Jablonski of the Dayton Daily News](https://x.com/DavidPJablonski/status/2135885957521932556) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Dayton](https://assets.rotowire.com/images/teamlogo/cbasketball/Dayton.png?v=16)
-[Landen Joseph](https://www.rotowire.com/cbasketball/player/landen-joseph-26997)
-Not playing Wednesday
-**G** Dayton
-Undisclosed
-December 23, 2026
-Joseph is out for Wednesday's game against SE Louisiana due to an undisclosed injury, [David Jablonski of the Dayton Daily News](https://x.com/DavidPJablonski/status/2135880896045863171) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Dayton](https://assets.rotowire.com/images/teamlogo/cbasketball/Dayton.png?v=16)
-[Malcolm Thomas](https://www.rotowire.com/cbasketball/player/malcolm-thomas-25811)
-Available Wednesday
-**F** Dayton
-December 23, 2026
-Thomas (ankle) is available for Wednesday's matchup against Southeastern Louisiana, per [David Jablonski of the Dayton Daily News](https://x.com/DavidPJablonski/status/2135880896045863171).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

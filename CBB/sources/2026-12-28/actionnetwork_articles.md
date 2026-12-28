@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-28 11:17 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-28 17:02 ET -->
 
 
 ---
@@ -98,16 +98,16 @@ Jackson State vs. Ole Miss
 Right Arrow
 Cornell vs. Washington
 ### Top Stories
-[![Charleston Southern vs Old Dominion Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://images.actionnetwork.com/blog/2026/12/CharlestonSo-ODU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
+[![Charleston Southern vs Old Dominion Predictions, Start Time, Odds: NCAAB Picks for Monday](https://images.actionnetwork.com/blog/2026/12/CharlestonSo-ODU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
 NCAAB
-[Charleston Southern vs Old Dominion Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
+[Charleston Southern vs Old Dominion Predictions, Start Time, Odds: NCAAB Picks for Monday](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
 Sean Paul
-6 hours ago
+3 hours ago
 [![Washington State vs LSU Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://images.actionnetwork.com/blog/2026/12/WashSt-LSU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28)
 NCAAB
 [Washington State vs LSU Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28)
 Colby Marchio
-3 hours ago
+9 hours ago
 [![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
 NCAAB
 [McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
@@ -117,20 +117,20 @@ Dec 7, 2026 EST
 NCAAB
 [College Basketball Odds: Top-Graded Projections and Parlay for 3 Monday Games](https://www.actionnetwork.com/ncaab/college-basketball-odds-top-graded-projections-and-parlay-for-3-monday-games)
 Carlos Avilan
-1 hour ago
+7 hours ago
 [![Action Network Year-End Recap: Most Bet Teams, Players in 2026](https://images.actionnetwork.com/blog/2026/12/Action-Year-Recap-1200x627-1.png)](https://www.actionnetwork.com/nfl/action-network-year-end-recap-most-bet-teams-players-in-2026)
 NFL
 [Action Network Year-End Recap: Most Bet Teams, Players in 2026](https://www.actionnetwork.com/nfl/action-network-year-end-recap-most-bet-teams-players-in-2026)
 Charles White
-2 hours ago
+7 hours ago
 [![3 College Basketball Picks, Combo for Monday’s Most-Random Games](https://images.actionnetwork.com/blog/2026/12/Central-Arkansas-Bears-guard-R.J.-Young.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-monday-december-28)
 NCAAB
 [3 College Basketball Picks, Combo for Monday’s Most-Random Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-monday-december-28)
 Pablo Planovsky
-2 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=019345ad-4a23-4fe3-95ff-1138088385d3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=50551ca2-64b4-4ef9-bf45-dc73fc45a62d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=019345ad-4a23-4fe3-95ff-1138088385d3&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=50551ca2-64b4-4ef9-bf45-dc73fc45a62d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e43b09d5-46bb-4d2f-89e3-232590fd9c9c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=50551ca2-64b4-4ef9-bf45-dc73fc45a62d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-monday-december-28&tw_engaged_ms=7641&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e43b09d5-46bb-4d2f-89e3-232590fd9c9c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=50551ca2-64b4-4ef9-bf45-dc73fc45a62d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-monday-december-28&tw_engaged_ms=7641&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9ed601ec-bb14-4dbe-87f4-ba23a9d97ff4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=14e529f8-d65c-44d2-b003-3bccc3037fc1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9ed601ec-bb14-4dbe-87f4-ba23a9d97ff4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=14e529f8-d65c-44d2-b003-3bccc3037fc1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6e6796d3-98cb-4bac-a3d9-f9e9d950a986&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=14e529f8-d65c-44d2-b003-3bccc3037fc1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-monday-december-28&tw_engaged_ms=7485&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6e6796d3-98cb-4bac-a3d9-f9e9d950a986&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=14e529f8-d65c-44d2-b003-3bccc3037fc1&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-monday-december-28&tw_engaged_ms=7485&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -139,20 +139,20 @@ Pablo Planovsky
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Charleston Southern vs Old Dominion Prediction, Pick, College Basketball Odds for Monday, Dec. 28
+# Charleston Southern vs Old Dominion Predictions, Start Time, Odds: NCAAB Picks for Monday
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 [Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
 Staff Writer
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 28, 2026, 05:05 AM EST
+Dec 28, 2026, 01:31 PM EST
 Updated:
-Dec 28, 2026, 05:05 AM EST
+Dec 28, 2026, 01:31 PM EST
 Credit:
 Peter Casey-USA TODAY Sports.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
 The Charleston Southern Buccaneers take on the Old Dominion Monarchs in Norfolk, VA. Tip-off is set for 5 p.m. ET on ESPN+.
-Old Dominion is favored by 12.5 points on the spread with a moneyline of -960. The total is set at 144.5 points.
+Old Dominion is favored by 11.5 points on the spread with a moneyline of -800. The total is set at 144.5 points.
 Here’s my **Charleston Southern vs. Old Dominion prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 28, 2026.
 * * *
 ## Charleston Southern vs Old Dominion Prediction
@@ -160,24 +160,24 @@ Here’s my **Charleston Southern vs. Old Dominion prediction** and [college bas
 My**Charleston So vs Old Dominion best bet** is on the Monarchs to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
 ## Charleston Southern vs Old Dominion Odds
-[![Charleston Southern Logo](https://assets.actionnetwork.com/782587_csu4.png)](https://www.actionnetwork.com/ncaab/odds/charleston-southern-buccaneers)
+[![Charleston So Logo](https://assets.actionnetwork.com/782587_csu4.png)](https://www.actionnetwork.com/ncaab/odds/charleston-southern-buccaneers)
 Monday, Dec 28
 5 p.m. ET
 ESPN+
 [![Old Dominion Logo](https://static.sprtactn.co/teamlogos/ncaab/100/odu.png)](https://www.actionnetwork.com/ncaab/odds/old-dominion-monarchs)  
-| Charleston Southern Odds |  
+| Charleston So Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +12.5 -102  |  144.5 -113o / -107u  | +690  |  
+|  +11.5 -102  |  144.5 -115o / -105u  | +570  |  
 | Old Dominion Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -12.5 -118  |  144.5 -113o / -107u  | -980  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Charleston Southern vs Old Dominion spread:** Charleston Southern +12.5 (-102), Old Dominion -12.5 (-118)
-  * **Charleston Southern vs Old Dominion over/under:** 144.5 (-113 / -107)
-  * **Charleston Southern vs Old Dominion moneyline:** Charleston Southern +690, Old Dominion -980
+|  -11.5 -120  |  144.5 -115o / -105u  | -800  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **Charleston Southern vs Old Dominion spread:** Charleston Southern +11.5 (-102), Old Dominion -12.5 (-120)
+  * **Charleston Southern vs Old Dominion over/under:** 144.5 (-115o / -105u)
+  * **Charleston Southern vs Old Dominion moneyline:** Charleston Southern +570, Old Dominion -800
 
 
 * * *
@@ -224,7 +224,7 @@ Tipoff Time:
 TV/Streaming:
 ESPN+
 Charleston So vs Old Dominion is scheduled for 5:00 PM EST on Monday. The game will be broadcast on ESPN+.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)[](https://twitter.com/intent/tweet?text=Charleston%20Southern%20vs%20Old%20Dominion%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Monday%2C%20Dec.%2028&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)[](https://twitter.com/intent/tweet?text=Charleston%20Southern%20vs%20Old%20Dominion%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Monday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
 ![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
 About the Author
 Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
@@ -250,12 +250,12 @@ How To Watch Charleston So vs Old Dominion
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Monday, December 28](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-monday-december-28)
 Carter Elliott
-1 hour ago
+7 hours ago
 [![Washington State vs LSU Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://images.actionnetwork.com/blog/2026/12/WashSt-LSU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28)
 NCAAB
 [Washington State vs LSU Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28)
 Colby Marchio
-3 hours ago
+9 hours ago
 [![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
 NCAAB
 [McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
@@ -265,20 +265,20 @@ Dec 7, 2026 EST
 NCAAB
 [College Basketball Odds: Top-Graded Projections and Parlay for 3 Monday Games](https://www.actionnetwork.com/ncaab/college-basketball-odds-top-graded-projections-and-parlay-for-3-monday-games)
 Carlos Avilan
-1 hour ago
+7 hours ago
 [![Action Network Year-End Recap: Most Bet Teams, Players in 2026](https://images.actionnetwork.com/blog/2026/12/Action-Year-Recap-1200x627-1.png)](https://www.actionnetwork.com/nfl/action-network-year-end-recap-most-bet-teams-players-in-2026)
 NFL
 [Action Network Year-End Recap: Most Bet Teams, Players in 2026](https://www.actionnetwork.com/nfl/action-network-year-end-recap-most-bet-teams-players-in-2026)
 Charles White
-2 hours ago
+7 hours ago
 [![3 College Basketball Picks, Combo for Monday’s Most-Random Games](https://images.actionnetwork.com/blog/2026/12/Central-Arkansas-Bears-guard-R.J.-Young.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-monday-december-28)
 NCAAB
 [3 College Basketball Picks, Combo for Monday’s Most-Random Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-monday-december-28)
 Pablo Planovsky
-2 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=21252e92-4199-4470-938a-88b93f5fafac&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=af8f8daa-e955-4520-900b-f45eb1969940&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=21252e92-4199-4470-938a-88b93f5fafac&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=af8f8daa-e955-4520-900b-f45eb1969940&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=23f80bc6-d6df-44ff-b723-9b193811f086&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=af8f8daa-e955-4520-900b-f45eb1969940&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=7628&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=23f80bc6-d6df-44ff-b723-9b193811f086&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=af8f8daa-e955-4520-900b-f45eb1969940&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=7628&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=297c1c7e-1547-43c0-9a52-9e49f1ca5d62&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=040a1837-70b7-4097-93ca-4ae836d4fbe0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=297c1c7e-1547-43c0-9a52-9e49f1ca5d62&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=040a1837-70b7-4097-93ca-4ae836d4fbe0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=40fc65de-9d79-49a7-9307-58a348a5130e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=040a1837-70b7-4097-93ca-4ae836d4fbe0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=7524&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=40fc65de-9d79-49a7-9307-58a348a5130e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=040a1837-70b7-4097-93ca-4ae836d4fbe0&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcharleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=7524&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -389,12 +389,12 @@ How To Watch Washington St vs LSU
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Monday, December 28](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-monday-december-28)
 Carter Elliott
-1 hour ago
-[![Charleston Southern vs Old Dominion Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://images.actionnetwork.com/blog/2026/12/CharlestonSo-ODU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
+7 hours ago
+[![Charleston Southern vs Old Dominion Predictions, Start Time, Odds: NCAAB Picks for Monday](https://images.actionnetwork.com/blog/2026/12/CharlestonSo-ODU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
 NCAAB
-[Charleston Southern vs Old Dominion Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
+[Charleston Southern vs Old Dominion Predictions, Start Time, Odds: NCAAB Picks for Monday](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
 Sean Paul
-6 hours ago
+3 hours ago
 [![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
 NCAAB
 [McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
@@ -404,20 +404,20 @@ Dec 7, 2026 EST
 NCAAB
 [College Basketball Odds: Top-Graded Projections and Parlay for 3 Monday Games](https://www.actionnetwork.com/ncaab/college-basketball-odds-top-graded-projections-and-parlay-for-3-monday-games)
 Carlos Avilan
-1 hour ago
+7 hours ago
 [![Action Network Year-End Recap: Most Bet Teams, Players in 2026](https://images.actionnetwork.com/blog/2026/12/Action-Year-Recap-1200x627-1.png)](https://www.actionnetwork.com/nfl/action-network-year-end-recap-most-bet-teams-players-in-2026)
 NFL
 [Action Network Year-End Recap: Most Bet Teams, Players in 2026](https://www.actionnetwork.com/nfl/action-network-year-end-recap-most-bet-teams-players-in-2026)
 Charles White
-2 hours ago
+7 hours ago
 [![3 College Basketball Picks, Combo for Monday’s Most-Random Games](https://images.actionnetwork.com/blog/2026/12/Central-Arkansas-Bears-guard-R.J.-Young.jpg)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-monday-december-28)
 NCAAB
 [3 College Basketball Picks, Combo for Monday’s Most-Random Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-monday-december-28)
 Pablo Planovsky
-2 hours ago
+8 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f638ec22-2efa-435b-ac9a-317c72a010e4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=31fe8354-0bfe-4046-a396-ccf010a4bc7f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f638ec22-2efa-435b-ac9a-317c72a010e4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=31fe8354-0bfe-4046-a396-ccf010a4bc7f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ab40f0f4-42e1-4882-984c-2faf426f7e8c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=31fe8354-0bfe-4046-a396-ccf010a4bc7f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=7673&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=ab40f0f4-42e1-4882-984c-2faf426f7e8c&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=31fe8354-0bfe-4046-a396-ccf010a4bc7f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=7673&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=788cfc70-0858-4c06-92d8-0a77b9087bee&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9e7f4db1-10dd-41a5-a185-430592e95270&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=788cfc70-0858-4c06-92d8-0a77b9087bee&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9e7f4db1-10dd-41a5-a185-430592e95270&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=96965e69-6144-4777-aea4-5e5a93a1ca29&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9e7f4db1-10dd-41a5-a185-430592e95270&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=7691&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=96965e69-6144-4777-aea4-5e5a93a1ca29&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=9e7f4db1-10dd-41a5-a185-430592e95270&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fwashington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28&tw_engaged_ms=7691&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -491,17 +491,17 @@ Monday College Basketball Picks: Times and How To Watch
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Monday, December 28](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-monday-december-28)
 Carter Elliott
-1 hour ago
-[![Charleston Southern vs Old Dominion Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://images.actionnetwork.com/blog/2026/12/CharlestonSo-ODU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
+7 hours ago
+[![Charleston Southern vs Old Dominion Predictions, Start Time, Odds: NCAAB Picks for Monday](https://images.actionnetwork.com/blog/2026/12/CharlestonSo-ODU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
 NCAAB
-[Charleston Southern vs Old Dominion Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
+[Charleston Southern vs Old Dominion Predictions, Start Time, Odds: NCAAB Picks for Monday](https://www.actionnetwork.com/ncaab/charleston-southern-buccaneers-vs-old-dominion-monarchs-prediction-pick-odds-college-basketball-monday-december-28)
 Sean Paul
-6 hours ago
+3 hours ago
 [![Washington State vs LSU Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://images.actionnetwork.com/blog/2026/12/WashSt-LSU-NCAAB-12_28.jpg)](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28)
 NCAAB
 [Washington State vs LSU Prediction, Pick, College Basketball Odds for Monday, Dec. 28](https://www.actionnetwork.com/ncaab/washington-state-cougars-vs-lsu-tigers-prediction-pick-odds-college-basketball-monday-december-28)
 Colby Marchio
-3 hours ago
+9 hours ago
 [![McGrath: Early Returns on the Action PRO College Basketball Projections](https://images.actionnetwork.com/blog/2026/12/actioncbbmodel.jpg)](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
 NCAAB
 [McGrath: Early Returns on the Action PRO College Basketball Projections](https://www.actionnetwork.com/ncaab/mcgrath-early-returns-action-pro-college-basketball-projections)
@@ -511,13 +511,13 @@ Dec 7, 2026 EST
 NCAAB
 [College Basketball Odds: Top-Graded Projections and Parlay for 3 Monday Games](https://www.actionnetwork.com/ncaab/college-basketball-odds-top-graded-projections-and-parlay-for-3-monday-games)
 Carlos Avilan
-1 hour ago
+7 hours ago
 [![Action Network Year-End Recap: Most Bet Teams, Players in 2026](https://images.actionnetwork.com/blog/2026/12/Action-Year-Recap-1200x627-1.png)](https://www.actionnetwork.com/nfl/action-network-year-end-recap-most-bet-teams-players-in-2026)
 NFL
 [Action Network Year-End Recap: Most Bet Teams, Players in 2026](https://www.actionnetwork.com/nfl/action-network-year-end-recap-most-bet-teams-players-in-2026)
 Charles White
-2 hours ago
+7 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a1372a84-3fd5-4d63-b837-d37ceb2a3fa6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4d3e5601-133b-43a6-8d0f-bf16bd2c9189&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a1372a84-3fd5-4d63-b837-d37ceb2a3fa6&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4d3e5601-133b-43a6-8d0f-bf16bd2c9189&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-monday-december-28&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f32eb1e4-1544-4341-9e78-e9f7c24c4639&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4d3e5601-133b-43a6-8d0f-bf16bd2c9189&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-monday-december-28&tw_engaged_ms=7556&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f32eb1e4-1544-4341-9e78-e9f7c24c4639&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4d3e5601-133b-43a6-8d0f-bf16bd2c9189&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-monday-december-28&tw_engaged_ms=7556&tw_iframe_status=0&tw_pid_src=2&tw_session_count=262&tw_session_id=1798473781153-134824875&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=567d314d-bb0f-4e94-aad9-c8dfd3af528e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=21aa7eae-4923-4427-8ce1-70f1126c89ad&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-monday-december-28&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=567d314d-bb0f-4e94-aad9-c8dfd3af528e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=21aa7eae-4923-4427-8ce1-70f1126c89ad&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-monday-december-28&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=10b3b51c-86c2-430c-a61b-0a72b4e19e94&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=21aa7eae-4923-4427-8ce1-70f1126c89ad&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-monday-december-28&tw_engaged_ms=7471&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=10b3b51c-86c2-430c-a61b-0a72b4e19e94&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=21aa7eae-4923-4427-8ce1-70f1126c89ad&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-picks-parlay-monday-december-28&tw_engaged_ms=7471&tw_iframe_status=0&tw_pid_src=2&tw_session_count=265&tw_session_id=1798495251251-227608366&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 

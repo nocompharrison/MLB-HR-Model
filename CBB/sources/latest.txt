@@ -1,11 +1,11 @@
-# CBB sources | Mon 12/28/2026 | updated 2026-12-28 11:17 ET
+# CBB sources | Mon 12/28/2026 | updated 2026-12-28 17:02 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      CBB/sources/2026-12-28/torvik_schedule.md            15,028 chars                       https://barttorvik.com/schedule.php?date=20261228
-OK      CBB/sources/2026-12-28/covers_predictions.md         42,719 chars                       https://www.covers.com/picks/ncaab
-OK      CBB/sources/2026-12-28/rotowire_news.md              14,317 chars                       https://www.rotowire.com/cbasketball/news.php
-SHORT   CBB/sources/2026-12-28/cbs_injuries.md               20 words of article text - not published, paywalled or blocked?; Jina failed: HTTPError https://www.cbssports.com/college-basketball/injuries/
-OK      CBB/sources/2026-12-28/actionnetwork_picks.md        8,813 chars                        https://www.actionnetwork.com/ncaab/picks
-OK      CBB/sources/2026-12-28/actionnetwork_articles.md     64,418 chars [4 of 4 articles combined] https://www.actionnetwork.com/ncaab
-FAILED  CBB/sources/2026-12-28/fanduel_research.md           no article dated today yet (browser saw 188 links, Jina 452) https://fanduel.com/research/ncaab
-FAILED  CBB/sources/2026-12-28/rotoballer_betting.md         no article dated today yet (browser saw 1102 links, Jina 1576) https://www.rotoballer.com/tag/cbb-betting-picks-ncaa-college-basketball
+OK      CBB/sources/2026-12-28/torvik_schedule.md            UPDATED (changed since 2026-12-28 11:17) 15,188 chars https://barttorvik.com/schedule.php?date=20261228
+OK      CBB/sources/2026-12-28/covers_predictions.md         UPDATED (changed since 2026-12-28 11:17) 42,756 chars https://www.covers.com/picks/ncaab
+OK      CBB/sources/2026-12-28/rotowire_news.md              UPDATED (changed since 2026-12-28 11:17) 14,368 chars https://www.rotowire.com/cbasketball/news.php
+SHORT   CBB/sources/2026-12-28/cbs_injuries.md               UPDATED (changed since 2026-12-28 11:17) 20 words of article text - not published, paywalled or blocked?; Jina failed: HTTPError https://www.cbssports.com/college-basketball/injuries/
+OK      CBB/sources/2026-12-28/actionnetwork_picks.md        UPDATED (changed since 2026-12-28 11:17) 14,753 chars https://www.actionnetwork.com/ncaab/picks
+OK      CBB/sources/2026-12-28/actionnetwork_articles.md     UPDATED (changed since 2026-12-28 11:17) 64,337 chars [4 of 4 articles combined] https://www.actionnetwork.com/ncaab
+OK      CBB/sources/2026-12-28/fanduel_research.md           11,486 chars [today's 1 article(s)] https://fanduel.com/research/college-basketball-picks-predictions-monday-dec-28
+FAILED  CBB/sources/2026-12-28/rotoballer_betting.md         no article dated today yet (browser saw 1087 links, Jina 1558) https://www.rotoballer.com/tag/cbb-betting-picks-ncaa-college-basketball

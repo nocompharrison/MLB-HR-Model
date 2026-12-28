@@ -1,4 +1,4 @@
-<!-- source: https://barttorvik.com/schedule.php?date=20261228 | fetched: 2026-12-28 11:17 ET -->
+<!-- source: https://barttorvik.com/schedule.php?date=20261228 | fetched: 2026-12-28 17:02 ET -->
 
 2027 2027; 2026; 2025; 2024; 2023; 2022; 2021; 2020; 2019; 2018; 2017; 2016; 2015; 2014; 2013; 2012; 2011; 2010; 2009; 2008;
 Click Here or Go Landscape for Full Site Layout
@@ -50,9 +50,9 @@ at 105 [UNC Wilmington](https://barttorvik.com/team.php?team=UNC+Wilmington&year
 |  07:00 PM  |  0 [Notre Dame (MD)](https://barttorvik.com/team.php?team=Notre+Dame+%28MD%29&year=2027)   
 at 116 [James Madison](https://barttorvik.com/team.php?team=James+Madison&year=2027) ESPN+  | [James Madison (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Notre+Dame+%28MD%29&t2l=James+Madison&)  | -2  | [](https://barttorvik.com/box.php?muid=Notre+Dame+%28MD%29James+Madison12-28&year=2027)  |  
 |  02:00 PM  |  0 [Roberts Wesleyan](https://barttorvik.com/team.php?team=Roberts+Wesleyan&year=2027)   
-at 113 [St. Bonaventure](https://barttorvik.com/team.php?team=St.+Bonaventure&year=2027) ESPN+  | [St. Bonaventure (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Roberts+Wesleyan&t2l=St.+Bonaventure&)  | -2  | [](https://barttorvik.com/box.php?muid=Roberts+WesleyanSt.+Bonaventure12-28&year=2027)  |  
+at 113 [St. Bonaventure](https://barttorvik.com/team.php?team=St.+Bonaventure&year=2027) ESPN+  | [St. Bonaventure (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Roberts+Wesleyan&t2l=St.+Bonaventure&)  | -2  | [St. Bonaventure, 88-41](https://barttorvik.com/box.php?muid=Roberts+WesleyanSt.+Bonaventure12-28&year=2027)  |  
 |  01:00 PM  |  0 [St. Thomas (FL)](https://barttorvik.com/team.php?team=St.+Thomas+%28FL%29&year=2027)   
-at 164 [Florida Atlantic](https://barttorvik.com/team.php?team=Florida+Atlantic&year=2027) ESPN+  | [Florida Atlantic (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=St.+Thomas+%28FL%29&t2l=Florida+Atlantic&)  | -4  | [](https://barttorvik.com/box.php?muid=St.+Thomas+%28FL%29Florida+Atlantic12-28&year=2027)  |  
+at 164 [Florida Atlantic](https://barttorvik.com/team.php?team=Florida+Atlantic&year=2027) ESPN+  | [Florida Atlantic (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=St.+Thomas+%28FL%29&t2l=Florida+Atlantic&)  | -4  | [Florida Atlantic, 109-61](https://barttorvik.com/box.php?muid=St.+Thomas+%28FL%29Florida+Atlantic12-28&year=2027)  |  
 |  06:00 PM  |  0 [Johns Hopkins](https://barttorvik.com/team.php?team=Johns+Hopkins&year=2027)   
 at 154 [Towson](https://barttorvik.com/team.php?team=Towson&year=2027) FloSports  | [Towson (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Johns+Hopkins&t2l=Towson&)  | -5  | [](https://barttorvik.com/box.php?muid=Johns+HopkinsTowson12-28&year=2027)  |  
 |  05:00 PM  |  0 [Evergreen St.](https://barttorvik.com/team.php?team=Evergreen+St.&year=2027)   
@@ -66,21 +66,21 @@ at 240 [Longwood](https://barttorvik.com/team.php?team=Longwood&year=2027) ESPN+
 |  03:00 PM  |  0 [Morris](https://barttorvik.com/team.php?team=Morris&year=2027)   
 at 278 [Winthrop](https://barttorvik.com/team.php?team=Winthrop&year=2027) ESPN+  | [Winthrop (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Morris&t2l=Winthrop&)  | -7  | [](https://barttorvik.com/box.php?muid=MorrisWinthrop12-28&year=2027)  |  
 |  02:00 PM  |  0 [Florida Tech](https://barttorvik.com/team.php?team=Florida+Tech&year=2027)   
-at 221 [Florida Gulf Coast](https://barttorvik.com/team.php?team=Florida+Gulf+Coast&year=2027) ESPN+  | [Florida Gulf Coast (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Florida+Tech&t2l=Florida+Gulf+Coast&)  | -7  | [](https://barttorvik.com/box.php?muid=Florida+TechFlorida+Gulf+Coast12-28&year=2027)  |  
+at 221 [Florida Gulf Coast](https://barttorvik.com/team.php?team=Florida+Gulf+Coast&year=2027) ESPN+  | [Florida Gulf Coast (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Florida+Tech&t2l=Florida+Gulf+Coast&)  | -7  | [Florida Gulf Coast, 78-55](https://barttorvik.com/box.php?muid=Florida+TechFlorida+Gulf+Coast12-28&year=2027)  |  
 |  07:00 PM  |  0 [Columbia Int'l](https://barttorvik.com/team.php?team=Columbia+Int%27l&year=2027)   
 at 232 [Presbyterian](https://barttorvik.com/team.php?team=Presbyterian&year=2027) ESPN+  | [Presbyterian (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Columbia+Int%27l&t2l=Presbyterian&)  | -8  | [](https://barttorvik.com/box.php?muid=Columbia+Int%27lPresbyterian12-28&year=2027)  |  
 |  03:00 PM  |  0 [Southern-N.O.](https://barttorvik.com/team.php?team=Southern-N.O.&year=2027)   
 at 305 [Southern](https://barttorvik.com/team.php?team=Southern&year=2027) SWAC TV  | [Southern (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Southern-N.O.&t2l=Southern&)  | -9  | [](https://barttorvik.com/box.php?muid=Southern-N.O.Southern12-28&year=2027)  |  
 |  12:00 PM  |  0 [Cairn](https://barttorvik.com/team.php?team=Cairn&year=2027)   
-at 243 [Drexel](https://barttorvik.com/team.php?team=Drexel&year=2027) FloSports  | [Drexel (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Cairn&t2l=Drexel&)  | -10  | [](https://barttorvik.com/box.php?muid=CairnDrexel12-28&year=2027)  |  
+at 243 [Drexel](https://barttorvik.com/team.php?team=Drexel&year=2027) FloSports  | [Drexel (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Cairn&t2l=Drexel&)  | -10  | [Drexel, 121-48](https://barttorvik.com/box.php?muid=CairnDrexel12-28&year=2027)  |  
 |  02:00 PM  |  0 [Fort Lauderdale](https://barttorvik.com/team.php?team=Fort+Lauderdale&year=2027)   
-at 241 [Jacksonville](https://barttorvik.com/team.php?team=Jacksonville&year=2027) ESPN+  | [Jacksonville (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Fort+Lauderdale&t2l=Jacksonville&)  | -10  | [](https://barttorvik.com/box.php?muid=Fort+LauderdaleJacksonville12-28&year=2027)  |  
+at 241 [Jacksonville](https://barttorvik.com/team.php?team=Jacksonville&year=2027) ESPN+  | [Jacksonville (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Fort+Lauderdale&t2l=Jacksonville&)  | -10  | [Jacksonville, 102-60](https://barttorvik.com/box.php?muid=Fort+LauderdaleJacksonville12-28&year=2027)  |  
 |  03:00 PM  |  0 [Biblical Stud. (TX)](https://barttorvik.com/team.php?team=Biblical+Stud.+%28TX%29&year=2027)   
 at 277 [Grambling St.](https://barttorvik.com/team.php?team=Grambling+St.&year=2027)  | [Grambling St. (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Biblical+Stud.+%28TX%29&t2l=Grambling+St.&)  | -10  | [](https://barttorvik.com/box.php?muid=Biblical+Stud.+%28TX%29Grambling+St.12-28&year=2027)  |  
 |  08:00 PM  |  0 [Benedictine Mesa](https://barttorvik.com/team.php?team=Benedictine+Mesa&year=2027)   
 at 230 [Northern Arizona](https://barttorvik.com/team.php?team=Northern+Arizona&year=2027) ESPN+  | [Northern Arizona (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Benedictine+Mesa&t2l=Northern+Arizona&)  | -11  | [](https://barttorvik.com/box.php?muid=Benedictine+MesaNorthern+Arizona12-28&year=2027)  |  
 |  12:00 PM  |  0 [Manhattanville](https://barttorvik.com/team.php?team=Manhattanville&year=2027)   
-at 289 [Fairleigh Dickinson](https://barttorvik.com/team.php?team=Fairleigh+Dickinson&year=2027) NEC Front Row  | [Fairleigh Dickinson (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Manhattanville&t2l=Fairleigh+Dickinson&)  | -12  | [](https://barttorvik.com/box.php?muid=ManhattanvilleFairleigh+Dickinson12-28&year=2027)  |  
+at 289 [Fairleigh Dickinson](https://barttorvik.com/team.php?team=Fairleigh+Dickinson&year=2027) NEC Front Row  | [Fairleigh Dickinson (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Manhattanville&t2l=Fairleigh+Dickinson&)  | -12  | [Fairleigh Dickinson, 89-46](https://barttorvik.com/box.php?muid=ManhattanvilleFairleigh+Dickinson12-28&year=2027)  |  
 |  07:00 PM  |  0 [Mobile](https://barttorvik.com/team.php?team=Mobile&year=2027)   
 at 249 [South Alabama](https://barttorvik.com/team.php?team=South+Alabama&year=2027) ESPN+  | [South Alabama (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Mobile&t2l=South+Alabama&)  | -12  | [](https://barttorvik.com/box.php?muid=MobileSouth+Alabama12-28&year=2027)  |  
 |  09:00 PM  |  0 [Northwest Indian](https://barttorvik.com/team.php?team=Northwest+Indian&year=2027)   
@@ -88,7 +88,7 @@ at 310 [Idaho St.](https://barttorvik.com/team.php?team=Idaho+St.&year=2027) ESP
 |  08:00 PM  |  0 [Brescia](https://barttorvik.com/team.php?team=Brescia&year=2027)   
 at 327 [Southern Indiana](https://barttorvik.com/team.php?team=Southern+Indiana&year=2027) ESPN+  | [Southern Indiana (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Brescia&t2l=Southern+Indiana&)  | -13  | [](https://barttorvik.com/box.php?muid=BresciaSouthern+Indiana12-28&year=2027)  |  
 |  02:00 PM  |  0 [Truett-McConnell](https://barttorvik.com/team.php?team=Truett-McConnell&year=2027)   
-at 358 [North Carolina Central](https://barttorvik.com/team.php?team=North+Carolina+Central&year=2027)  | [North Carolina Central (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Truett-McConnell&t2l=North+Carolina+Central&)  | -17  | [](https://barttorvik.com/box.php?muid=Truett-McConnellNorth+Carolina+Central12-28&year=2027)  |  
+at 358 [North Carolina Central](https://barttorvik.com/team.php?team=North+Carolina+Central&year=2027)  | [North Carolina Central (100%)](https://barttorvik.com/matchup.php?year=2027&t1l=Truett-McConnell&t2l=North+Carolina+Central&)  | -17  | [North Carolina Central, 98-65](https://barttorvik.com/box.php?muid=Truett-McConnellNorth+Carolina+Central12-28&year=2027)  |  
 Compiled by [Bart Torvik](https://twitter.com/totally_t_bomb) from sacred data and [ secret](https://barttorvik.com/schedule.php?sort=line&date=20261228) formulas.   
   
   
