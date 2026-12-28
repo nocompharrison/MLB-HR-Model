@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-28 16:05 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-28 18:04 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Mon, Dec 28, 2026, 3:58 PM ET
+_Updated At:_ Mon, Dec 28, 2026, 5:59 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 4 GAME SLATE:
 MON 7:30PM ET · Main
@@ -24,7 +24,7 @@ Main · 4 Game Slate · 7:30PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) RJ Barrett  SG/SF · $7300 FPTS 38.4 VALUE 5.3x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) RJ Barrett   |  $7.3k  | E  | TOR  | NO  | 9  |  38.4  | 5.26  |   | 32.5  | 29.6  | 33.4  | 223.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) I. Quickley  PG · $7400 FPTS 38.2 VALUE 5.2x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) Immanuel Quickley   |  $7.4k  | E  | TOR  | NO  | 24  |  38.2  | 5.16  |   | 37.7  | 33.7  | 34.0  | 223.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Y. Lendeborg  PF/SF · $7400 FPTS 38.1 VALUE 5.2x  | PF/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/GSW.svg) Yaxel Lendeborg   |  $7.4k  | E  | GSW  | PHO  | 5  |  38.1  | 5.15  |   | 39.1  | 36.9  | 35.9  | 218.5  | 104  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) D. Mitchell  SG · $8300 FPTS 37.2 VALUE 4.5x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) Donovan Mitchell   |  $8.3k  | E  | CLE  | BOS  | 13  |  37.2  | 4.48  |   | 39.1  | 40.6  | 41.2  | 222.5  | 106  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) D. Mitchell  SG · $8300 FPTS 37.9 VALUE 4.6x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) Donovan Mitchell   |  $8.3k  | E  | CLE  | BOS  | 13  |  37.9  | 4.57  |   | 39.1  | 40.6  | 41.2  | 222.5  | 106  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) J. McDaniels  SF · $7200 FPTS 35.8 VALUE 5.0x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIN.svg) Jaden McDaniels   |  $7.2k  | E  | MIN  | DEN  | 26  |  35.8  | 4.97  |   | 32.2  | 33.4  | 35.0  | 229.5  | 112.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) C. Murray-Boyles  PF/C · $7600 FPTS 35.3 VALUE 4.7x  | PF/C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) Collin Murray-Boyles   |  $7.6k  | E  | TOR  | NO  | 18  |  35.3  | 4.65  |   | 49.8  | 39.3  | 29.2  | 223.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Zion Williamson  PF · $8000 FPTS 34.9 VALUE 4.4x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Zion Williamson   |  $8.0k  | E  | NO  | TOR  | 19  |  34.9  | 4.36  |   | 33.5  | 39.6  | 38.9  | 223.5  | 109.5  |  
@@ -40,7 +40,7 @@ Main · 4 Game Slate · 7:30PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) J. Fears  PG · $6300 FPTS 30.1 VALUE 4.8x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Jeremiah Fears   |  $6.3k  | E  | NO  | TOR  | 13  |  30.1  | 4.78  |   | 30.3  | 26.7  | 31.1  | 223.5  | 109.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) D. White  PG/SG · $6400 FPTS 30.0 VALUE 4.7x  | PG/SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Derrick White   |  $6.4k  | E  | BOS  | CLE  | 5  |  30.0  | 4.69  |   | 38.7  | 35.4  | 29.9  | 222.5  | 116.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) J. Allen  C/PF · $6200 FPTS 26.9 VALUE 4.3x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/CLE.svg) Jarrett Allen   |  $6.2k  | E  | CLE  | BOS  | 3  |  26.9  | 4.34  |   | 33.9  | 29.5  | 30.6  | 222.5  | 106  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) J. Poeltl  C · $4900 FPTS 26.6 VALUE 5.4x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/TOR.svg) Jakob Poeltl   |  $4.9k  | E  | TOR  | NO  | 30  |  26.6  | 5.43  |   | 24.7  | 27.7  | 26.0  | 223.5  | 114  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) N. Queta  C · $5600 FPTS 26.3 VALUE 4.7x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/BOS.svg) Neemias Queta   |  $5.6k  | E  | BOS  | CLE  | 21  |  26.3  | 4.69  |   | 35.3  | 26.6  | 26.0  | 222.5  | 116.5  |  
 Log In or create a free account to see all players
 [ LOG IN TO SEE ALL ](https://www.dailyfantasyfuel.com/auth)
 ## Industry Leading NBA DFS Projections 
