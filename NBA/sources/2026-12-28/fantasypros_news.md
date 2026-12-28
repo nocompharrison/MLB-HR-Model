@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-28 18:34 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-28 18:49 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jamison Battle](https://images.fantasypros.com/images/players/nba/6264/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jamison-battle.php)
+F - TOR
+[» Rankings](https://www.fantasypros.com/nba/players/jamison-battle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jamison-battle.php)  
+[» More News](https://www.fantasypros.com/nba/news/jamison-battle.php)
+[Jamison Battle (ankle) available Monday ](https://www.fantasypros.com/nba/news/629776/jamison-battle-ankle-available-monday.php)  
+
+Mon, Dec 28th 6:42pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jamison Battle is available for Monday's game against the Pelicans.
+**_Fantasy Impact:_** Battle is good to go after being listed as questionable. He will return from a two-game absence. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Victor Wembanyama](https://images.fantasypros.com/images/players/nba/5971/headshot/100x100.png)](https://www.fantasypros.com/nba/players/victor-wembanyama.php)
+C - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/victor-wembanyama.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/victor-wembanyama.php)  
+[» More News](https://www.fantasypros.com/nba/news/victor-wembanyama.php)
+[Victor Wembanyama (ankle) listed questionable Tuesday ](https://www.fantasypros.com/nba/news/629775/victor-wembanyama-ankle-listed-questionable-tuesday.php)  
+
+Mon, Dec 28th 6:40pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Victor Wembanyama is listed as questionable for Tuesday’s game against the Grizzlies. 
+**_Fantasy Impact:_** Wembanyama missed Sunday’s game against Atlanta. If he is cleared, Luke Kornet would return to his reserve role. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jordan McLaughlin](https://images.fantasypros.com/images/players/nba/3593/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jordan-mclaughlin.php)
+G - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/jordan-mclaughlin.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jordan-mclaughlin.php)  
+[» More News](https://www.fantasypros.com/nba/news/jordan-mclaughlin.php)
+[Jordan McLaughlin (illness) listed questionable Tuesday ](https://www.fantasypros.com/nba/news/629774/jordan-mclaughlin-illness-listed-questionable-tuesday.php)  
+
+Mon, Dec 28th 6:39pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Jordan McLaughlin is listed as questionable for Tuesday’s game against the Grizzlies. 
+**_Fantasy Impact:_** McLaughlin remains off the fantasy radar. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Brandon Ingram](https://images.fantasypros.com/images/players/nba/3167/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-ingram.php)
 F - LAC
 [» Rankings](https://www.fantasypros.com/nba/players/brandon-ingram.php)  
@@ -242,48 +284,6 @@ Mon, Dec 28th 3:07pm EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Julius Randle led the Nets offense Sunday night, scoring 23 points (9-21 FG, 3-3 3PT, 2-4 FT) while also dishing out two assists and grabbing seven rebounds in a 115-106 loss to the Knicks.
 **_Fantasy Impact:_** Randle continues a solid stretch on both ends of the floor, grabbing five or more rebounds and scoring 10 or more points in each of his last five games. The veteran forward remains one of the few reliable options in the Brooklyn starting five to this point, averaging 22.5 points, 4.2 assists, and 6.7 rebounds per game while carrying a usage rate of 27.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Giannis Antetokounmpo](https://images.fantasypros.com/images/players/nba/2803/headshot/100x100.png)](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)
-F - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/giannis-antetokounmpo.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/giannis-antetokounmpo.php)  
-[» More News](https://www.fantasypros.com/nba/news/giannis-antetokounmpo.php)
-[Giannis Antetokounmpo posts near triple-double Sunday against Hornets](https://www.fantasypros.com/nba/news/629743/giannis-antetokounmpo-posts-near-triple-double-sunday-against-hornets.php)  
-
-Mon, Dec 28th 3:01pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Giannis Antetokounmpo posted a near triple-double for the Heat Sunday night, grabbing 10 rebounds, dishing out five assists, and scoring a team-high 27 points (10-17 FG, 3-5 3PT, 4-10 FT) while also blocking one shot in a 129-123 loss to the Hornets.
-**_Fantasy Impact:_** Antetokounmpo continues a dynamic stretch on both ends of the floor, grabbing seven or more rebounds and scoring 21 or more points in each of his last five games. The superstar forward remains an explosive option while leading the Miami starting five on a nightly basis, averaging 27.2 points, 5.1 assists, and 12.3 rebounds per game while carrying a usage rate of 30.7% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Bam Adebayo](https://images.fantasypros.com/images/players/nba/3332/headshot/100x100.png)](https://www.fantasypros.com/nba/players/bam-adebayo.php)
-C - MIA
-[» Rankings](https://www.fantasypros.com/nba/players/bam-adebayo.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/bam-adebayo.php)  
-[» More News](https://www.fantasypros.com/nba/news/bam-adebayo.php)
-[Bam Adebayo flirts with triple-double in Sunday's loss to Hornets](https://www.fantasypros.com/nba/news/629742/bam-adebayo-flirts-with-triple-double-sundays-loss-to-hornets.php)  
-
-Mon, Dec 28th 2:58pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Bam Adebayo flirted with a triple-double for the Heat Sunday night, grabbing 10 rebounds, dishing out six assists, and scoring 26 points (9-14 FG, 1-4 3PT, 7-8 FT) while also blocking one shot in a 129-123 loss to the Hornets.
-**_Fantasy Impact:_** Adebayo continues a solid stretch on both ends of the floor, finishing with seven or more rebounds and 10 or more points in four of his last five games. The 29-year-old remains one of the more impactful options in the Miami starting five to this point for head coach Erik Spoelstra, averaging 19.4 points and 8.6 rebounds per game while posting a usage rate of 21.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Brandon Miller](https://images.fantasypros.com/images/players/nba/5982/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-miller.php)
-F - CHA
-[» Rankings](https://www.fantasypros.com/nba/players/brandon-miller.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/brandon-miller.php)  
-[» More News](https://www.fantasypros.com/nba/news/brandon-miller.php)
-[Brandon Miller leads offense in Sunday's win over Heat](https://www.fantasypros.com/nba/news/629741/brandon-miller-leads-offense-sundays-win-over-heat.php)  
-
-Mon, Dec 28th 2:52pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Brandon Miller led the Hornets offense Sunday night, scoring 33 points (10-20 FG, 4-10 3PT, 9-9 FT) while also dishing out four assists and grabbing five rebounds in a 129-123 win over the Heat.
-**_Fantasy Impact:_** Miller continues a solid stretch on both ends of the floor, grabbing two or more rebounds, dishing out three or more assists, and scoring 14 or more points in each of his last five games. The 24-year-old has offered head coach Charles Lee with one of the few reliable options as part of an injury-riddled Charlotte lineup, averaging 20.0 points, 3.2 assists, and 4.7 rebounds per game while posting a usage rate of 29.5% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
