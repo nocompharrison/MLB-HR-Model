@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/top-picks-dec-28-2026 | fetched: 2026-12-28 15:00 ET -->
+<!-- source: https://www.covers.com/nba/top-picks-dec-28-2026 | fetched: 2026-12-28 16:08 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get up to $70 Bonus 
@@ -9,14 +9,14 @@ CODE:  COVERS70
 # NBA Best Bets Today: Top Picks From Every Game Preview
 ![](https://img.covers.com/covers/icons/global-icons/covers-c-new.svg)
 [Esten McLaren](https://www.covers.com/writers/esten-mclaren) • Content Manager 17+ years betting experience
-Updated: Dec 28, 2026 , 01:23 PM ET • 4 min read
+Updated: Dec 28, 2026 , 03:34 PM ET • 4 min read
 Jamal Murray's hot shooting and a big number in Boston headline our top NBA picks for all four games on Monday, Dec. 28.
 Jump to section:
 [Pelicans Raptors](https://www.covers.com/nba/top-picks-dec-28-2026#Pelicans_Raptors) [Cavaliers Celtics](https://www.covers.com/nba/top-picks-dec-28-2026#Cavaliers_Celtics) [Warriors Suns](https://www.covers.com/nba/top-picks-dec-28-2026#Warriors_Suns) [Timberwolves Nuggets](https://www.covers.com/nba/top-picks-dec-28-2026#Timberwolves_Nuggets)
 ![NBA Best Bets today. James Harde, Devin Booker, Jamal Murray, NBA.](https://img.covers.com/cms/covers/7e17a059-76e0-4a7d-9180-c47120df9527.webp?w=64&h=64&ar=1:1&fit=crop)
 Photo By - Reuters Connect. James Harde, Devin Booker, Jamal Murray, NBA.
-Tonight, Monday, Dec. 28, brings four NBA games. The Boston Celtics host the Cleveland Cavaliers, and the Minnesota Timberwolves visit the Denver Nuggets in an NBC and Peacock doubleheader. Earlier, the Toronto Raptors are moneyline favorites over the New Orleans Pelicans.
-Today's **NBA predictions** slate features four top picks from our analysts, including Cavaliers +10.5, Jamal Murray 3+ threes, and the Phoenix Suns at a 72% win probability on Polymarket.
+Tonight, Monday, Dec. 28, brings four NBA games. The Boston Celtics host the Cleveland Cavaliers, and the Minnesota Timberwolves visit the Denver Nuggets in an NBC and Peacock doubleheader. Earlier, the Toronto Raptors are -170 moneyline favorites over the New Orleans Pelicans.
+Today's **NBA predictions** slate features four top picks from our analysts, including Cavaliers +10.5, Jamal Murray 3+ threes, and Yaxel Lendeborg Under 19.5 points.
 Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Dec. 28.
 ## NBA top picks at a glance (Monday, Dec. 28)  
 | Matchup  | Top pick  |  
@@ -34,7 +34,7 @@ Let's dive into our latest [NBA picks](https://www.covers.com/picks/nba) for Dec
 |  ![Warriors](https://img.covers.com/covers/data/svg_logos/nba/gs.svg?width=25&height=25) Warriors  
 ![Suns](https://img.covers.com/covers/data/svg_logos/nba/pho.svg?width=25&height=25) Suns  
 9 p.m. ET  
-[Warriors vs. Suns picks](https://www.covers.com/sport/basketball/nba/matchup/388946/picks)  |  [**Suns moneyline**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
+[Warriors vs. Suns picks](https://www.covers.com/sport/basketball/nba/matchup/388946/picks)  |  [**Yaxel Lendeborg Under 19.5 points**](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)  
 ![Polymarket](https://img.covers.com/editorial/2026/polymarketlogo.png)  |  
 |  ![Timberwolves](https://img.covers.com/covers/data/svg_logos/nba/min.svg?width=25&height=25) Timberwolves  
 ![Nuggets](https://img.covers.com/covers/data/svg_logos/nba/den.svg?width=25&height=25) Nuggets  
@@ -50,7 +50,7 @@ _*Eligible locations only_
 ## Pelicans vs Raptors pick: Pelicans +4.5
   * 🕒 Time: 7:30 p.m. ET
   * 📺 TV: Sportsnet, Gulf Coast Sports
-  * ✍️ Analyst: Chris Walder
+  * ✍️ Analyst: Chris Walder (record [TBC])
 
 
 🎯 **Top pick:[Pelicans +4.5](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to the moneyline)
@@ -63,18 +63,18 @@ The Toronto [Raptors](https://www.covers.com/sport/basketball/nba/teams/main/tor
 
 🎯 **Top pick:[Cavaliers +10.5](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to +7.5)
 The [Cavaliers](https://www.covers.com/sport/basketball/nba/teams/main/cleveland-cavaliers) have won four straight and allowed about 107.8 points per game in that run, well below their season average of 116.4. The [Celtics](https://www.covers.com/sport/basketball/nba/teams/main/boston-celtics) are 6-9 against the spread at TD Garden, so Quinn Allen sees a single-digit game. Read our [Cavaliers vs. Celtics predictions](https://www.covers.com/nba/cavaliers-vs-celtics-prediction-picks-dec-28-2026).
-## Warriors vs Suns pick: Suns moneyline
+## Warriors vs Suns pick: Yaxel Lendeborg Under 19.5 points
   * 🕒 Time: 9 p.m. ET
-  * 📺 TV: NBC Sports Bay Area, Arizona's Family Sports
-  * ✍️ Analyst: [Jon Metler](https://www.covers.com/writers/jon-metler)
+  * 📺 TV: NBC Sports Bay Area, Arizona's Family, NBA League Pass
+  * ✍️ Analyst: [Geoff Clark](https://www.covers.com/writers/geoff-clark) (26-29, -4.89 units)
 
 
-🎯 **Top pick:[Suns moneyline](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (72% on Polymarket)
-The Golden State [Warriors](https://www.covers.com/sport/basketball/nba/teams/main/golden-state-warriors) are on the second night of a back-to-back without Stephen Curry (knee) and Draymond Green. That makes the [Suns](https://www.covers.com/sport/basketball/nba/teams/main/phoenix-suns) attractive to Jon Metler, who doubted either would play. See his [NBA moneyline picks](https://www.covers.com/nba/moneyline-predictions-picks-dec-28-2026) for the full case.
+🎯 **Top pick:[Yaxel Lendeborg Under 19.5 points](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)**
+[Yaxel Lendeborg](https://www.covers.com/sport/basketball/nba/players/403613/yaxel-lendeborg) has scored 20 or more points in only five of the 13 games Stephen Curry has missed. Geoff Clark sees 19.5 as a big number for a rookie who isn't a natural scorer and thinks the line should be 17.5. Curry (knee) is out as the Golden State [Warriors](https://www.covers.com/sport/basketball/nba/teams/main/golden-state-warriors) visit the [Suns](https://www.covers.com/sport/basketball/nba/teams/main/phoenix-suns). See more [Warriors vs. Suns picks](https://www.covers.com/sport/basketball/nba/matchup/388946/picks).
 ## Timberwolves vs Nuggets pick: Jamal Murray 3+ threes
   * 🕒 Time: 10:30 p.m. ET
   * 📺 TV: NBC, Peacock
-  * ✍️ Analyst: Todd Cordell
+  * ✍️ Analyst: Todd Cordell (record [TBC])
 
 
 🎯 **Top pick:[Jamal Murray 3+ threes](https://www.covers.com/betting/sportsbookredirect?sportsbookId=403&slug=polymarket&location=editorial)** (play to 61%)
@@ -111,22 +111,22 @@ Esten views sports betting much like golf and advises beginner bettors to compet
 Read More
 ### Upcoming Picks
 ![Timberwolves vs Nuggets prediction. ](https://img.covers.com/cms/covers/16742ccd-54a9-49d3-b7f9-9e1f6ec68893.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Timberwolves vs Nuggets Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/timberwolves-vs-nuggets-prediction-picks-dec-28-2026)
+![Warriors vs Suns prediction. ](https://img.covers.com/cms/covers/f8627554-31f6-41e1-b304-8cb0efb0fd3c.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Warriors vs Suns Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/warriors-vs-suns-prediction-picks-dec-28-2026)
 ![Cavaliers vs Celtics prediction. Jarrett Allen \(Cavaliers\) & Jayson Tatum \(Celtics\)](https://img.covers.com/cms/covers/d46956c9-a370-4527-a4e7-b2516d6b76ed.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Cavaliers vs Celtics Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/cavaliers-vs-celtics-prediction-picks-dec-28-2026)
 ![Pelicans vs Raptors prediction. Jeremiah Fears \(Pelicans\) Collin Murray-Boyles \(Raptors\)](https://img.covers.com/cms/covers/54623a12-638c-4f72-b2df-e9445ef28c42.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pelicans vs Raptors Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/pelicans-vs-raptors-prediction-picks-dec-28-2026)
-![Houston vs Oregon prediction. Conner Weigman \(Houston\) & Dylan Raiola \(Oregon\)](https://img.covers.com/cms/covers/074e9c35-55f9-44ff-8493-1d03ae07f285.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Houston vs Oregon Prediction, Picks & Odds: College Football Alamo Bowl ](https://www.covers.com/ncaaf/houston-vs-oregon-prediction-picks-odds-dec-29-2026)
+![Houston vs Oregon prediction. Amare Thomas \(Houston\) & Dylan Raiola \(Oregon\)](https://img.covers.com/cms/covers/6693bab7-8d9d-427e-b4e5-38c939ad444d.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Houston vs Oregon Prediction, Picks & Odds: College Football Alamo Bowl ](https://www.covers.com/ncaaf/houston-vs-oregon-prediction-picks-odds-dec-29-2026)
 ![Oklahoma State vs Clemson prediction. Caleb Hawkins, Trent Pearman, NCAAF.](https://img.covers.com/cms/covers/e143700e-1fe0-421e-90ca-55764a78dc18.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Oklahoma State vs Clemson Prediction, Picks & Odds: College Football Pop-Tarts Bowl ](https://www.covers.com/ncaaf/oklahoma-state-vs-clemson-prediction-picks-odds-dec-29-2026)
 ![East Carolina vs South Carolina prediction. TJ Engleman Jr., LaNorris Sellers](https://img.covers.com/cms/covers/857b6f7e-26e4-4306-a148-79c4fdaa2ca8.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ East Carolina vs South Carolina Prediction, Picks & Odds: College Football Birmingham Bowl ](https://www.covers.com/ncaaf/east-carolina-vs-south-carolina-prediction-picks-odds-dec-29-2026)
 ![Kings vs Canucks prediction. ](https://img.covers.com/cms/covers/174d6c40-0802-4828-81ae-860093f95e6b.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Kings vs Canucks Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/kings-vs-canucks-prediction-picks-dec-28-2026)
 ![Giants vs. Lions prediction. ](https://img.covers.com/cms/covers/ec7a864a-7036-402d-97ce-227f3979f441.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Giants vs Lions Prediction, Picks & Odds: Monday Night Football Week 16 ](https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-dec-28-2026)
 ![Oilers vs Capitals prediction, Connor McDavid, Alex Ovechkin, NHL](https://img.covers.com/cms/covers/77ba40ee-e0ce-4927-974b-f2bca5551a56.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Oilers vs Capitals Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/oilers-vs-capitals-prediction-picks-dec-28-2026)
-![Lightning vs Hurricanes prediction. Andrei Vasilevskiy \(Lightning\) & Andrei Svechnikov \(Hurricanes\)](https://img.covers.com/cms/covers/cf89e1c2-b016-46cb-9c65-36e3b1ce6353.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Lightning vs Hurricanes Prediction, Picks & Odds for Tonight’s NHL Game ](https://www.covers.com/nhl/lightning-vs-hurricanes-prediction-picks-dec-28-2026)
 ###  Popular Content
 ![Best NBA Parlays today. Zion Wiliamson, Jayson Tatum, Jamal Murray.](https://img.covers.com/cms/covers/9271f1e7-627b-47cb-ac77-335c6fa95ac0.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Parlays Today: Top Same-Game Parlays & Combos for Monday, Dec. 28 ](https://www.covers.com/nba/top-parlays-combos-dec-28-2026)
+![Best NBA player props today. Jaden McDaniels, Jayson Tatum, Jamal Murray](https://img.covers.com/cms/covers/a026edb8-20ba-4b19-9f74-e1470d5b3292.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Player Props Today: Picks & Predictions for Monday, Dec. 28 ](https://www.covers.com/nba/player-props-monday-dec-28-2026)
+![NBA Moneyline Picks. Custom image, Jamal Murray, Immanuel Quickley, and Devin Booker](https://img.covers.com/cms/covers/8ac63ab8-560c-4a98-90b1-6d6a25081d44.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ NBA Predictions and Moneyline Picks: Monday, Dec. 28 ](https://www.covers.com/nba/moneyline-predictions-picks-dec-28-2026)
+![Warriors vs Suns prediction. ](https://img.covers.com/cms/covers/f8627554-31f6-41e1-b304-8cb0efb0fd3c.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Warriors vs Suns Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/warriors-vs-suns-prediction-picks-dec-28-2026)
 ![NBA ATS picks today. Zion Williamson \(Pelicans\), Donovan Mitchell \(Cavaliers\), & Jamal Murray \(Nuggets\)](https://img.covers.com/cms/covers/16bd060a-da1e-4f63-8f7b-dcbfa6d8250a.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ NBA Against the Spread Picks: Monday, Dec. 28 ](https://www.covers.com/nba/against-the-spread-predictions-picks-dec-28-2026)
 ![Cavaliers vs Celtics computer picks. James Harden and Paul George.](https://img.covers.com/cms/covers/e3499e90-b0dc-4d79-9978-85e627874226.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Cavaliers vs Celtics Computer Picks: Our Best NBA Player Prop Projections ](https://www.covers.com/nba/cavaliers-vs-celtics-player-props-computer-projections-dec-28-2026)
-![Best NBA player props today. Jaden McDaniels, Jayson Tatum, Jamal Murray](https://img.covers.com/cms/covers/a026edb8-20ba-4b19-9f74-e1470d5b3292.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Player Props Today: Picks & Predictions for Monday, Dec. 28 ](https://www.covers.com/nba/player-props-monday-dec-28-2026)
-![Pelicans vs Raptors prediction. Jeremiah Fears \(Pelicans\) Collin Murray-Boyles \(Raptors\)](https://img.covers.com/cms/covers/54623a12-638c-4f72-b2df-e9445ef28c42.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Pelicans vs Raptors Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/pelicans-vs-raptors-prediction-picks-dec-28-2026)
-![Timberwolves vs Nuggets prediction. ](https://img.covers.com/cms/covers/16742ccd-54a9-49d3-b7f9-9e1f6ec68893.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Timberwolves vs Nuggets Prediction, Picks & Best Bet for Tonight's NBA Game ](https://www.covers.com/nba/timberwolves-vs-nuggets-prediction-picks-dec-28-2026)
 ### Prediction Apps
 [Prediction Market Apps](https://www.covers.com/betting/prediction-sites) [Prediction Market Promos](https://www.covers.com/betting/best-prediction-market-promos) [Kalshi Promo Code](https://www.covers.com/betting/bonuses/kalshi-promo-code) [Kalshi Referral Code](https://www.covers.com/betting/bonuses/kalshi-referral-code) [Polymarket Promo Code](https://www.covers.com/betting/bonuses/polymarket-promo-code) [Novig Promo Code](https://www.covers.com/betting/bonuses/novig-promo-code) [ProphetX Promo Code](https://www.covers.com/betting/bonuses/prophetx-promo-code) [Underdog Promo Code](https://www.covers.com/betting/bonuses/underdog-fantasy-promo-code) [Betr Promo Code](https://www.covers.com/betting/bonuses/betr-promo-code) [OG Promo Code](https://www.covers.com/betting/bonuses/og-promo-code) [Plus500 Promo Code](https://www.covers.com/betting/bonuses/plus500-promo-code) [Gemini Predictions Promo Code](https://www.covers.com/betting/bonuses/gemini-predictions-promo-code) [DraftKings Predictions Promo Code](https://www.covers.com/betting/bonuses/draftkings-predictions-promo-code)
 [About Us](https://www.covers.com/about)

@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-28 15:00 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-28 16:08 ET -->
 
 
 ---
@@ -51,6 +51,7 @@ As bad as the Raptors have been lately without Scottie Barnes, the Pelicans are 
 RJ Barrett dropped 28 points last game. With Scottie Barnes sidelined, the Raptors have to lean on him offensively. Facing a weak Pelicans’ defense, Barrett should get to 23+ points.
 ### **How Many NBA Games Are on Monday, December 28?**
 There are four NBA games scheduled for Monday, December 28, including the Pelicans at the Raptors.
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -745,37 +746,37 @@ Loading...
 
 [NHL Picks & Predictions: Monday (12/28)](https://www.bettingpros.com/articles/nhl-picks-predictions-monday-12-28/)
 
-[2 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+[3 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
 
 [![Image 21: Article image](https://www.bettingpros.com/img/jameson_williams_lions_7-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-player-props-predictions/)
 
 [Giants vs. Lions: NFL Monday Night Football Player Props & Predictions](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-player-props-predictions/)
 
-[3 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
 [![Image 22: Article image](https://www.bettingpros.com/img/noah_fifita_arizona_2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-monday-12-28-december-2026/)
 
 [College Football Bowl Picks & Predictions: Monday (12/28)](https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-monday-12-28-december-2026/)
 
-[5 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[6 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
 [![Image 23: Article image](https://www.bettingpros.com/img/cam_skattebo_giants_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-picks-predictions-2026-week-16/)
 
 [Giants vs. Lions: NFL Monday Night Football Picks & Predictions](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-picks-predictions-2026-week-16/)
 
-[8 hours ago](https://www.bettingpros.com/articles/author/richard-janvrin/)
+[9 hours ago](https://www.bettingpros.com/articles/author/richard-janvrin/)
 
 [![Image 24: Article image](https://www.bettingpros.com/img/malik_nabers_giants_8-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-anytime-first-td-scorers-2026-week-16/)
 
 [NFL Monday Night Football Anytime & First TD Scorers: Giants vs. Lions](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-anytime-first-td-scorers-2026-week-16/)
 
-[8 hours ago](https://www.bettingpros.com/articles/author/mike-fanelli/)
+[9 hours ago](https://www.bettingpros.com/articles/author/mike-fanelli/)
 
 [![Image 25: Article image](https://www.bettingpros.com/img/isaiah_likely_giants_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-same-game-parlay/)
 
 [Giants vs. Lions: NFL Monday Night Football Same Game Parlay](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-same-game-parlay/)
 
-[8 hours ago](https://www.bettingpros.com/articles/author/dan-servodidio/)
+[9 hours ago](https://www.bettingpros.com/articles/author/dan-servodidio/)
 
 * * *
 
@@ -785,7 +786,7 @@ Loading...
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 How to Predict Line Movements](https://www.bettingpros.com/articles/how-to-predict-line-movements-in-sports-betting/)
+*   [Betting 101 Bankroll Management Tips](https://www.bettingpros.com/articles/the-importance-of-bankroll-management-in-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -842,6 +843,8 @@ BettingPros App Betting Systems![Image 26: Line alert example image](https://www
 
  Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
+
+![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798492103-AIBAMCDJ-B3KU)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798492103-AIBAMCDJ-B3KU&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798492103-AIBAMCDJ-B3KU%26auid%3DAU1D-0100-001798492103-AIBAMCDJ-B3KU&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798492103-AIBAMCDJ-B3KU&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798492103-AIBAMCDJ-B3KU&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798492103-AIBAMCDJ-B3KU&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798492103-AIBAMCDJ-B3KU&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798492103-AIBAMCDJ-B3KU%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODQ5MjEwMy1BSUJBTUNESi1CM0tV&id=AU1D-0100-001798492103-AIBAMCDJ-B3KU&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798492103-AIBAMCDJ-B3KU)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798492103-AIBAMCDJ-B3KU&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798492103-AIBAMCDJ-B3KU%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 
@@ -1536,37 +1539,37 @@ Loading...
 
 [NHL Picks & Predictions: Monday (12/28)](https://www.bettingpros.com/articles/nhl-picks-predictions-monday-12-28/)
 
-[2 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+[3 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
 
 [![Image 21: Article image](https://www.bettingpros.com/img/jameson_williams_lions_7-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-player-props-predictions/)
 
 [Giants vs. Lions: NFL Monday Night Football Player Props & Predictions](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-player-props-predictions/)
 
-[3 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[4 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
 [![Image 22: Article image](https://www.bettingpros.com/img/noah_fifita_arizona_2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-monday-12-28-december-2026/)
 
 [College Football Bowl Picks & Predictions: Monday (12/28)](https://www.bettingpros.com/articles/college-football-bowl-picks-predictions-monday-12-28-december-2026/)
 
-[5 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
+[6 hours ago](https://www.bettingpros.com/articles/author/matthew-mackay/)
 
 [![Image 23: Article image](https://www.bettingpros.com/img/cam_skattebo_giants_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-picks-predictions-2026-week-16/)
 
 [Giants vs. Lions: NFL Monday Night Football Picks & Predictions](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-picks-predictions-2026-week-16/)
 
-[8 hours ago](https://www.bettingpros.com/articles/author/richard-janvrin/)
+[9 hours ago](https://www.bettingpros.com/articles/author/richard-janvrin/)
 
 [![Image 24: Article image](https://www.bettingpros.com/img/malik_nabers_giants_8-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-anytime-first-td-scorers-2026-week-16/)
 
 [NFL Monday Night Football Anytime & First TD Scorers: Giants vs. Lions](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-anytime-first-td-scorers-2026-week-16/)
 
-[8 hours ago](https://www.bettingpros.com/articles/author/mike-fanelli/)
+[9 hours ago](https://www.bettingpros.com/articles/author/mike-fanelli/)
 
 [![Image 25: Article image](https://www.bettingpros.com/img/isaiah_likely_giants_1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-same-game-parlay/)
 
 [Giants vs. Lions: NFL Monday Night Football Same Game Parlay](https://www.bettingpros.com/articles/giants-vs-lions-nfl-monday-night-football-same-game-parlay/)
 
-[8 hours ago](https://www.bettingpros.com/articles/author/dan-servodidio/)
+[9 hours ago](https://www.bettingpros.com/articles/author/dan-servodidio/)
 
 * * *
 
@@ -1576,7 +1579,7 @@ Loading...
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 How to Predict Line Movements](https://www.bettingpros.com/articles/how-to-predict-line-movements-in-sports-betting/)
+*   [Betting 101 Fading the Public](https://www.bettingpros.com/articles/fading-the-public-in-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -1634,5 +1637,5 @@ BettingPros App Betting Systems![Image 26: Line alert example image](https://www
  Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
 
-![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798488053-AZD258Y3-EFND)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798488053-AZD258Y3-EFND&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798488053-AZD258Y3-EFND%26auid%3DAU1D-0100-001798488053-AZD258Y3-EFND&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798488053-AZD258Y3-EFND&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798488053-AZD258Y3-EFND&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798488053-AZD258Y3-EFND&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798488053-AZD258Y3-EFND&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798488053-AZD258Y3-EFND%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODQ4ODA1My1BWkQyNThZMy1FRk5E&id=AU1D-0100-001798488053-AZD258Y3-EFND&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798488053-AZD258Y3-EFND)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798488053-AZD258Y3-EFND&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798488053-AZD258Y3-EFND%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798492119-ATKLXEXJ-U2QG)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798492119-ATKLXEXJ-U2QG&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798492119-ATKLXEXJ-U2QG%26auid%3DAU1D-0100-001798492119-ATKLXEXJ-U2QG&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798492119-ATKLXEXJ-U2QG&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798492119-ATKLXEXJ-U2QG&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798492119-ATKLXEXJ-U2QG&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798492119-ATKLXEXJ-U2QG&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798492119-ATKLXEXJ-U2QG%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODQ5MjExOS1BVEtMWEVYSi1VMlFH&id=AU1D-0100-001798492119-ATKLXEXJ-U2QG&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798492119-ATKLXEXJ-U2QG)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798492119-ATKLXEXJ-U2QG&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798492119-ATKLXEXJ-U2QG%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
