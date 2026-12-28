@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-28 | updated 2026-12-28 18:05 ET
+# NBA transcripts | 2026-12-28 | updated 2026-12-28 18:35 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 16 files in NBA/transcripts/2026-12-28:
 NBA/transcripts/2026-12-28/40szRfX7UYQ_LockedOnNBA_REACTION_Austin_Reaves_Drops_40_Concern_for_the_Miami_Heat_Is_Denver_F.txt
@@ -25,7 +25,7 @@ NONE    channel SGPNPropcast: nothing new in the date window (or everything alre
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 UPCOMING RotoGrinders ARPjJBvJTVk NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/29/2  (not aired yet - scheduled for 12/29/26 5:40PM)
-UPCOMING RotoGrinders EGDYS6L66mU NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/28/2  (not aired yet - scheduled for 12/28/26 6:30PM)
+NOCAPS  RotoGrinders EGDYS6L66mU NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/28/2  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NOCAPS  DFSArmy 8KENwsavdjw NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
