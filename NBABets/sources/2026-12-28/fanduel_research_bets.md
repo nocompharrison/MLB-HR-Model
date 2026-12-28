@@ -1,8 +1,8 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-28 16:08 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-28 18:08 ET -->
 
 
 ---
-## SOURCE: https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28
+## SOURCE: https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
@@ -12,12 +12,12 @@ START YOUR OWN WINNING STREAK
 ![SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
 [ See Promos ChevronRight ](https://sportsbook.fanduel.com/promotions)
 [NBA](https://www.fanduel.com/research/nba)
-# NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)
+# NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game (Dec. 28)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-6h
+6m
 Link
-![NBA Picks and Predictions for Today: Best Bet for Every Game \(Monday, Dec. 28\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdd40bd79d5c880626b38fd6bba76f133c8a385fa-5400x3600.jpg%3Frect%3D0%2C464%2C5400%2C2672%26w%3D964%26h%3D477&w=1920&q=100)
+![NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game \(Dec. 28\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F827233e2508affaa9ba5383a14e4aabdcb9f349e-3936x2632.jpg%3Frect%3D0%2C112%2C3936%2C1948%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Picks at a Glance**
   * Pelicans Moneyline (+150)
   * Cavaliers +10.5 (-114)
@@ -35,7 +35,7 @@ _All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel 
 Pelicans at Raptors — 7:30 PM ET
 Moneyline
 New Orleans Pelicans
-+152
++158
 Dec 29 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-toronto-raptors-36472951)
 Odds/lines subject to change
 The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds) have struggled this season, but the [Toronto Raptors](https://www.fanduel.com/research/raptors-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-28-2026) are hardly an imposing opponent with a 51.5% effective field goal percentage, the second-lowest mark in the NBA. New Orleans leads the league in free throws made per field goal attempt (27.2 per 100), giving the Pelicans a way to generate efficient offense even when their jump shots are not falling. Toronto enters on a three-game skid and scored just 84 points against Orlando on Saturday. Toronto’s shooting struggles give New Orleans a plausible path to an upset despite its seven-game losing streak.
@@ -43,8 +43,8 @@ The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-
 Cavaliers at Celtics — 8:00 PM ET
 Spread
 Cleveland Cavaliers
-+10.5
--115
++9.5
+-105
 Dec 29 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-boston-celtics-36472952)
 Odds/lines subject to change
 The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds) have been outstanding, but the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/odds) possess enough offensive firepower to keep this matchup competitive. Cleveland ranks eighth in offensive efficiency (114.5 points per 100 possessions) and fifth in effective field goal percentage (55.3%) while Boston plays at the fifth-slowest pace in the NBA (98.2 possessions per 48 minutes). A lower possession count can help a double-digit underdog stay within striking distance. Cleveland has won four straight, and although Boston holds the rest advantage, the Cavaliers’ scoring efficiency makes the 10.5-point cushion enticing.
@@ -86,30 +86,30 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game (Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+6m
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+1h
+NBA player props to target on Monday. What are the best NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-6h
+8h
 Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-6h
+8h
 Monday's best NBA player props. What are the top NBA prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Suns vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Nuggets vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
 
 
 
 ---
-## SOURCE: https://www.fanduel.com/research/nba-props-today-monday-dec-28
+## SOURCE: https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
@@ -119,12 +119,12 @@ START YOUR OWN WINNING STREAK
 ![SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
 [ See Promos ChevronRight ](https://sportsbook.fanduel.com/promotions)
 [NBA](https://www.fanduel.com/research/nba)
-# NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28
+# Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-6h
+1h
 Link
-![NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F42938174dd4863dcaa567f52df26137f60cea12b-5608x3738.jpg%3Frect%3D431%2C0%2C4869%2C2409%26w%3D964%26h%3D477&w=1920&q=100)
+![Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbf8db3ef3e0e407124cccef20e8e7d221d032eca-4431x2954.jpg%3Frect%3D0%2C197%2C4186%2C2071%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
   * **Derrick White 3+ Made Threes (+106)** — Boston's three-point attempt rate, Cleveland's perimeter defense and the Celtics' rest advantage.
   * **Yaxel Lendeborg 6+ Assists (+116)** — His increased playmaking production, Golden State's assisted field-goal rate and Phoenix's perimeter defense.
@@ -153,7 +153,7 @@ A potential lopsided score is a concern for White’s minutes — spread is 10.5
 Warriors at Suns — 9:00 p.m. ET
 6+ Assists
 [Yaxel Lendeborg](https://sportsbook.fanduel.com/teams/nba/roster/yaxel-lendeborg-3504)
-+116
++128
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-phoenix-suns-36472953)
 Odds/lines subject to change
@@ -208,25 +208,254 @@ _The above author is a FanDuel employee and is not eligible to compete in public
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game (Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+6m
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+1h
+NBA player props to target on Monday. What are the best NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-6h
+8h
 Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-6h
+8h
 Monday's best NBA player props. What are the top NBA prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
+
+
+
+---
+## SOURCE: https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28
+
+![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
+[Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
+
+START YOUR OWN WINNING STREAK
+![Player Image](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9ea2cf5a2cf74c2d84114cfa340079163402773b-4006x2048.png%3Fw%3D200&w=330&q=100)
+![SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
+[ See Promos ChevronRight ](https://sportsbook.fanduel.com/promotions)
 [NBA](https://www.fanduel.com/research/nba)
-## [Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Suns vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
+# NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)
+![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
+[Austan Kas](https://www.fanduel.com/research/author/austan-kas)
+8h
+Link
+![NBA Picks and Predictions for Today: Best Bet for Every Game \(Monday, Dec. 28\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdd40bd79d5c880626b38fd6bba76f133c8a385fa-5400x3600.jpg%3Frect%3D0%2C464%2C5400%2C2672%26w%3D964%26h%3D477&w=1920&q=100)
+**Today’s Best NBA Picks at a Glance**
+  * Pelicans Moneyline (+150)
+  * Cavaliers +10.5 (-114)
+  * Warriors Moneyline (+295)
+  * Nuggets-Timberwolves Under 230.5 (-114)
+
+
+_If you want more FanDuel Research content, be sure to[add FanDuel as a preferred source on Google](https://www.google.com/preferences/source?q=fanduel)._
+* * *
+Monday brings a four-game NBA slate, highlighted by a pair of nationally televised matchups featuring Cleveland and Boston as well as Minnesota and Denver. From two plus-money underdogs to a double-digit spread and a late-night total, there are several intriguing ways to attack tonight’s NBA odds at FanDuel Sportsbook.
+Which [NBA odds](https://servedby.flashtalking.com/click/8/270261;9559653;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://sportsbook.fanduel.com/navigation/nba) from FanDuel Sportsbook look like the best bets today? 
+_All[NBA odds](https://sportsbook.fanduel.com/navigation/nba) come from FanDuel Sportsbook and are subject to change after this article is published. You can also check out our [player news](https://www.fanduel.com/research/nba/player-news) page to stay up to date with injury news._
+## Today's Best NBA Predictions and Picks
+### [Pelicans Moneyline (+150)](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-toronto-raptors-36472951)
+Pelicans at Raptors — 7:30 PM ET
+Moneyline
+New Orleans Pelicans
++158
+Dec 29 12:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-orleans-pelicans-@-toronto-raptors-36472951)
+Odds/lines subject to change
+The [New Orleans Pelicans](https://sportsbook.fanduel.com/teams/nba/new-orleans-pelicans/odds) have struggled this season, but the [Toronto Raptors](https://www.fanduel.com/research/raptors-vs-pelicans-prediction-nba-odds-spread-best-bets-for-12-28-2026) are hardly an imposing opponent with a 51.5% effective field goal percentage, the second-lowest mark in the NBA. New Orleans leads the league in free throws made per field goal attempt (27.2 per 100), giving the Pelicans a way to generate efficient offense even when their jump shots are not falling. Toronto enters on a three-game skid and scored just 84 points against Orlando on Saturday. Toronto’s shooting struggles give New Orleans a plausible path to an upset despite its seven-game losing streak.
+### [Cavaliers +10.5 (-114)](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-boston-celtics-36472952)
+Cavaliers at Celtics — 8:00 PM ET
+Spread
+Cleveland Cavaliers
++9.5
+-105
+Dec 29 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-boston-celtics-36472952)
+Odds/lines subject to change
+The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds) have been outstanding, but the [Cleveland Cavaliers](https://sportsbook.fanduel.com/teams/nba/cleveland-cavaliers/odds) possess enough offensive firepower to keep this matchup competitive. Cleveland ranks eighth in offensive efficiency (114.5 points per 100 possessions) and fifth in effective field goal percentage (55.3%) while Boston plays at the fifth-slowest pace in the NBA (98.2 possessions per 48 minutes). A lower possession count can help a double-digit underdog stay within striking distance. Cleveland has won four straight, and although Boston holds the rest advantage, the Cavaliers’ scoring efficiency makes the 10.5-point cushion enticing.
+### [Warriors Moneyline (+295)](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-phoenix-suns-36472953)
+Warriors at Suns — 9:00 PM ET
+Moneyline
+Golden State Warriors
++300
+Dec 29 2:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-phoenix-suns-36472953)
+Odds/lines subject to change
+The [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/odds) and [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/odds) are separated by just one point per 100 possessions in net rating, with Golden State at -0.8 and Phoenix at -1.8. The Warriors also rank fifth in offensive rebounding rate (30.2%), which could help them generate extra scoring chances against a Phoenix defense that ranks 22nd in efficiency. Golden State is on the second night of a back-to-back after beating Minnesota. That’s a significant drawback — especially with Steph Curry sitting — but the Suns lost to Dallas on Saturday and just aren’t that good. I think the market is overreacting a bit to Steph being out.
+### [Nuggets-Timberwolves Under 230.5 (-114)](https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-denver-nuggets-36472954)
+Timberwolves at Nuggets — 10:30 PM ET
+Total Points
+Under
+U 229.5
+-105
+Dec 29 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-denver-nuggets-36472954)
+Odds/lines subject to change
+The [Minnesota Timberwolves](https://sportsbook.fanduel.com/teams/nba/minnesota-timberwolves/odds) rank third in defensive efficiency (106.9 points allowed per 100 possessions) and fourth in opponent effective field goal percentage (51.0%), giving them the defensive profile to slow the [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds). Denver ranks 27th in offensive rebounding rate (23.7%), limiting its opportunities for second-chance points against a strong Minnesota defense. Both teams are on the second night of a back-to-back, and Minnesota must travel from San Francisco to Denver. The Timberwolves have played to combined totals of 200, 221 and 209 points in their last three games, making the under an interesting option despite the scoring potential of both offenses.
+* * *
+**What are the top[NBA player props](https://www.fanduel.com/research/nba-props-today-monday-dec-28) for today?**
+* * *
+### NBA Betting -- Frequently Asked Questions
+**What does the point spread mean in NBA betting?**
+The point spread is a margin set by oddsmakers to level the playing field between two unevenly matched teams. For example, if the Golden State Warriors are listed at -7.5, they need to win by 8 or more points for a bet on them to cash. Conversely, a bet on their opponent at +7.5 wins if that team loses by 7 or fewer points — or wins outright.
+**What is the moneyline?**
+The moneyline is a straight-up bet on which team wins the game, with no spread involved. Favorites carry a negative number (e.g., -200, meaning you must risk $200 to win $100), while underdogs carry a positive number (e.g., +170, meaning a $100 bet returns $170 profit). 
+**How does the over/under (game total) work?**
+Oddsmakers set a projected combined score for the game, and bettors wager on whether the actual total will go over or under that number. For instance, if the total is set at 224.5 points, an over bet wins if both teams combine for 225 or more points. NBA totals can swing based on pace of play, rest situations, and injuries, so it's worth tracking those factors before placing a total bet.
+**What are NBA player props?**
+Player props are bets tied to an individual player's statistical performance rather than the game's outcome. Common prop bet markets include points scored, assists, rebounds, three-pointers made, and combinations of those stats.
+* * *
+New customers can get [$150 in Bonus Bets](https://sportsbook.fanduel.com/promotions/ACQB5G10DL121826). Bet $5 once and earn $15 in Bonus Bets for 10 days! [See here](https://sportsbook.fanduel.com/promotions/ACQB5G10DL121826) for full terms and conditions. **Learn about today's other offers at[FanDuel Sportsbook Promos](https://sportsbook.fanduel.com/promotions).**
+Looking for the latest [NBA odds](https://servedby.flashtalking.com/click/8/270261;9559653;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://sportsbook.fanduel.com/navigation/nba)? Head over to FanDuel Sportsbook and check out all of the [NBA betting](https://servedby.flashtalking.com/click/8/270261;9559653;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://sportsbook.fanduel.com/navigation/nba) options.
+Sign up for [FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://www.fanduel.com/contests) today!
+* * *
+_The above author is a FanDuel employee and is not eligible to compete in public daily fantasy contests or place sports betting wagers on FanDuel. The advice provided by the author does not necessarily represent the views of FanDuel. Taking the author's advice will not guarantee a successful outcome. You should use your own judgment when participating in daily fantasy contests or placing sports wagers._
+Link
+## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
-## [Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Nuggets vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
+## [NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game (Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+6m
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+1h
+NBA player props to target on Monday. What are the best NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
+8h
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
+8h
+Monday's best NBA player props. What are the top NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
+
+
+
+---
+## SOURCE: https://www.fanduel.com/research/nba-props-today-monday-dec-28
+
+![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
+[Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
+
+START YOUR OWN WINNING STREAK
+![Player Image](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9ea2cf5a2cf74c2d84114cfa340079163402773b-4006x2048.png%3Fw%3D200&w=330&q=100)
+![SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
+[ See Promos ChevronRight ](https://sportsbook.fanduel.com/promotions)
+[NBA](https://www.fanduel.com/research/nba)
+# NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28
+![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
+[Austan Kas](https://www.fanduel.com/research/author/austan-kas)
+8h
+Link
+![NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F42938174dd4863dcaa567f52df26137f60cea12b-5608x3738.jpg%3Frect%3D431%2C0%2C4869%2C2409%26w%3D964%26h%3D477&w=1920&q=100)
+**Today’s Best NBA Prop Bets at a Glance**
+  * **Derrick White 3+ Made Threes (+106)** — Boston's three-point attempt rate, Cleveland's perimeter defense and the Celtics' rest advantage.
+  * **Yaxel Lendeborg 6+ Assists (+116)** — His increased playmaking production, Golden State's assisted field-goal rate and Phoenix's perimeter defense.
+  * **Nikola Jokic 10+ Assists (+116)** — Four consecutive double-digit assist performances, Minnesota's defensive efficiency and pace.
+
+
+_If you want more FanDuel Research content, be sure to[add FanDuel as a preferred source on Google](https://www.google.com/preferences/source?q=fanduel)._
+* * *
+A four-game NBA slate is on tap for Monday night, and there are plenty of intriguing [NBA player props](https://sportsbook.fanduel.com/navigation/nba?tab=player-props) to consider on FanDuel Sportsbook. 
+From a favorable three-point matchup in Boston to a pair of playmakers out West, here are three [NBA prop bets](https://sportsbook.fanduel.com/navigation/nba?tab=player-props) to target today.
+_Please note: lines and projections are subject to change throughout the day after this article is published. All[NBA odds](https://servedby.flashtalking.com/click/8/270261;9559653;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://sportsbook.fanduel.com/navigation/nba) come from FanDuel Sportsbook. You can check out our [player news](https://www.fanduel.com/research/nba/player-news) page and [NBA projections](https://fanduel.com/research/nba/fantasy/dfs-projections). _
+## NBA Prop Bets for Today: Best NBA Props
+### [Derrick White 3+ Made Threes (+106)](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-boston-celtics-36472952)
+Cavaliers at Celtics — 8:00 p.m. ET
+3+ Threes
+[Derrick White](https://sportsbook.fanduel.com/teams/nba/roster/derrick-white-2540)
++106
+* * *
+[View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/cleveland-cavaliers-@-boston-celtics-36472952)
+Odds/lines subject to change
+[Derrick White](https://sportsbook.fanduel.com/teams/nba/roster/derrick-white-2540/player-props) draws a favorable perimeter matchup against the [Cleveland Cavaliers](https://basketball.realgm.com/nba/preview/2026-12-28/Cleveland-at-Boston/530970), who are surrendering 39.4 three-point attempts per game and a 37.5% clip from beyond the arc. 
+The [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds) are taking 49.6% of their field-goal attempts from three-point range, and White has averaged 2.5 made triples across his last 10 games. 
+Boston has been off since Christmas Day while Cleveland played Sunday, giving the Celtics a rest advantage. 
+A potential lopsided score is a concern for White’s minutes — spread is 10.5 — but the combination of Boston’s shot profile and Cleveland’s perimeter defense makes three triples an attainable prop tonight.
+### [Yaxel Lendeborg 6+ Assists (+116)](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-phoenix-suns-36472953)
+Warriors at Suns — 9:00 p.m. ET
+6+ Assists
+[Yaxel Lendeborg](https://sportsbook.fanduel.com/teams/nba/roster/yaxel-lendeborg-3504)
++128
+* * *
+[View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/golden-state-warriors-@-phoenix-suns-36472953)
+Odds/lines subject to change
+[Yaxel Lendeborg](https://sportsbook.fanduel.com/teams/nba/roster/yaxel-lendeborg-3504) has become a more productive facilitator for the [Golden State Warriors](https://sportsbook.fanduel.com/teams/nba/golden-state-warriors/odds), averaging 6.0 assists over his last 10 games, compared to 4.3 for the season. He has dished out at least six dimes in three of his last five outings, including back-to-back eight-assist efforts against the Clippers and Denver. 
+The [Phoenix Suns](https://sportsbook.fanduel.com/teams/nba/phoenix-suns/odds) are allowing opponents to shoot 37.5% from three, so Yaxel’s teammates may be able to convert more of his passes into assists in this matchup. 
+While the second leg of a back-to-back is a drawback, it also means the Dubs will be without Steph Curry — which should result in Lendeborg having the ball in his hands a lot tonight. 
+### [Nikola Jokic 10+ Assists (+116)](https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-denver-nuggets-36472954)
+Timberwolves at Nuggets — 10:30 p.m. ET
+10+ Assists
+[Nikola Jokic](https://sportsbook.fanduel.com/teams/nba/roster/nikola-jokic-2388)
++102
+* * *
+[View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-denver-nuggets-36472954)
+Odds/lines subject to change
+[Nikola Jokic](https://sportsbook.fanduel.com/teams/nba/roster/nikola-jokic-2388)’s assist output has spiked since the [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds)‘ big trade.
+Jokic has handed out double-digit assists in four consecutive games, averaging 11.0 dimes across his last five contests. Jokic needed only 30 minutes to rack up 12 assists against Indiana on Sunday. 
+The [Minnesota Timberwolves](https://basketball.realgm.com/nba/preview/2026-12-28/Minnesota-at-Denver/530972) present a difficult matchup with a 106.8 defensive rating. But Minny’s top-seven pace can help create additional possessions, and their interior defense may encourage Jokic to lean on his passing rather than his scoring. 
+Both teams are on the second leg of a back-to-back, but Jokic’s recent assist production makes this plus-money alternate line worth a look.
+* * *
+### NBA Player Prop Bets FAQ
+**What are NBA player prop bets?**
+NBA player prop bets are wagers on specific statistical outcomes for individual players during a game — independent of which team wins or loses. You might bet on how many points a star guard scores, whether a big man grabs 10 or more rebounds, or how many assists a point guard dishes out.
+**What types of NBA player props are available?**
+FanDuel offers an extensive menu of NBA props. The most common categories include:
+  * Points — over/under on a player's scoring total
+  * Rebounds — over/under on total boards (offensive + defensive)
+  * Assists — over/under on dimes dished
+  * Three-pointers made — over/under on made threes
+  * Points + rebounds + assists (PRA) — combined stat total for those three stats
+  * Double-double or triple-double — yes/no prop on achieving the milestone
+
+
+**How do NBA player prop odds work?**
+NBA props use the standard American (moneyline) odds format. A negative number indicates how much you must wager to profit $100, while a positive number shows the profit on a $100 bet.
+  * -115 odds — bet $115 to win $100
+  * +115 odds — bet $100 to win $115
+  * -200 odds — bet $200 to win $100
+
+
+**What is a points prop bet in the NBA?**
+A points prop is a bet on whether a specific player will score over or under a set total. For example, a line might read: LeBron James — Points — Over 24.5 (-110).
+Key factors to research before betting points props include the player's recent scoring form, the opposing team's defensive rating and points allowed to their position, pace of play, and how many minutes the player is likely to play.
+**What is a PRA prop bet for NBA?**
+PRA stands for Points + Rebounds + Assists — a combined stat prop that totals all three categories into one number. For example, a Nikola Jokic PRA line might be set at 49.5.
+PRA props are popular for versatile players because their contributions span multiple statistical categories. They're less volatile than single-stat props since a slow scoring night can be offset by a strong rebounding or passing game.
+* * *
+New customers can get [$150 in Bonus Bets](https://sportsbook.fanduel.com/promotions/ACQB5G10DL121826). Bet $5 once and earn $15 in Bonus Bets for 10 days! [See here](https://sportsbook.fanduel.com/promotions/ACQB5G10DL121826) for full terms and conditions. **Learn about today's other offers at[FanDuel Sportsbook Promos](https://sportsbook.fanduel.com/promotions).**
+Looking for the latest [NBA odds](https://servedby.flashtalking.com/click/8/270261;9559653;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://sportsbook.fanduel.com/navigation/nba)? Head over to FanDuel Sportsbook and check out all of the [NBA betting](https://servedby.flashtalking.com/click/8/270261;9559653;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://sportsbook.fanduel.com/navigation/nba) options.
+Sign up for [FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&force_transparent=true&url=https://www.fanduel.com/contests) today!
+* * *
+_The above author is a FanDuel employee and is not eligible to compete in public daily fantasy contests or place sports betting wagers on FanDuel. The advice provided by the author does not necessarily represent the views of FanDuel. Taking the author's advice will not guarantee a successful outcome. You should use your own judgment when participating in daily fantasy contests or placing sports wagers._
+Link
+## More Articles You May Like
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game (Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+6m
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+1h
+NBA player props to target on Monday. What are the best NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
+8h
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
+8h
+Monday's best NBA player props. What are the top NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
 
 
 
@@ -244,7 +473,7 @@ START YOUR OWN WINNING STREAK
 # NBA Predictions, Odds and Betting Lines - December 28
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+21h
 Link
 ![NBA Predictions, Odds and Betting Lines - December 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff21bfab663096761c73df0bcaf200315a7ecc4f9-6143x4095.jpg%3Frect%3D0%2C528%2C6143%2C3040%26w%3D964%26h%3D477&w=1920&q=100)
 The outings in a Monday NBA schedule that shouldn't be missed include the New Orleans Pelicans taking on the Toronto Raptors at Scotiabank Arena.
@@ -296,25 +525,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game (Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+6m
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+1h
+NBA player props to target on Monday. What are the best NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-6h
+8h
 Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-6h
+8h
 Monday's best NBA player props. What are the top NBA prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Suns vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Nuggets vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
 
 
 
@@ -332,7 +561,7 @@ START YOUR OWN WINNING STREAK
 # Raptors vs. Pelicans Prediction, Odds, Picks, Best Bets for Dec. 28
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-17h
+19h
 Link
 ![Raptors vs. Pelicans Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F93a2a6be445e39be3b973bc2232c31ef872aa5be-4560x3040.jpg%3Frect%3D0%2C392%2C4560%2C2256%26w%3D964%26h%3D477&w=1920&q=100)
 ## Raptors vs. Pelicans Game Info
@@ -384,25 +613,25 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game (Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+7m
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+1h
+NBA player props to target on Monday. What are the best NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-6h
+8h
 Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-6h
+8h
 Monday's best NBA player props. What are the top NBA prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Suns vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Nuggets vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
 
 
 
@@ -420,7 +649,7 @@ START YOUR OWN WINNING STREAK
 # Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+15h
 Link
 ![Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbac871ccd2752d73ce9be97a263d0dc6d72921e4-3001x2001.jpg%3Frect%3D0%2C259%2C3001%2C1485%26w%3D964%26h%3D477&w=1920&q=100)
 ## Suns vs. Warriors Game Info
@@ -472,199 +701,23 @@ Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, De
 Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
+## [NBA Picks and Predictions for Tonight: Best Bet for Every Monday Game (Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+7m
+Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
+[](https://www.fanduel.com/research/nba-picks-predictions-tonight-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
+## [Best NBA Props Today: 3 NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+1h
+NBA player props to target on Monday. What are the best NBA prop bets for today?
+[](https://www.fanduel.com/research/nba-prop-bets-today-monday-dec-28)
+[NBA](https://www.fanduel.com/research/nba)
 ## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-6h
+8h
 Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
 [](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-6h
+8h
 Monday's best NBA player props. What are the top NBA prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Suns vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Nuggets vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-
-
-
----
-## SOURCE: https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026
-
-![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
-[Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
-
-START YOUR OWN WINNING STREAK
-![Player Image](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9ea2cf5a2cf74c2d84114cfa340079163402773b-4006x2048.png%3Fw%3D200&w=330&q=100)
-![SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
-[ See Promos ChevronRight ](https://sportsbook.fanduel.com/promotions)
-[NBA](https://www.fanduel.com/research/nba)
-# Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28
-![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
-[Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
-Link
-![Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fcb841861df82aafb86e657ddf42e34f4831c5f48-4416x2944.jpg%3Frect%3D0%2C380%2C4416%2C2185%26w%3D964%26h%3D477&w=1920&q=100)
-## Nuggets vs. Timberwolves Game Info
-  * **Date:** Monday, December 28, 2026
-  * **Time:** 10:30 p.m. ET
-  * **Venue:** Ball Arena -- Denver, Colorado
-  * **Coverage:** NBC/Peacock and DAZN-MIN
-
-
-The Denver Nuggets (18-12) are favored (-5.5) to build on a four-game win streak when they host the Minnesota Timberwolves (21-12) at 10:30 p.m. ET on Monday, December 28, 2026 at Ball Arena. The matchup airs on NBC/Peacock and DAZN-MIN. The over/under is 230.5 in the matchup.
-## Nuggets vs. Timberwolves Odds & Spread
-All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
- |  
-|  |  
- |  
-## Nuggets vs. Timberwolves Prediction & Pick
-_All NBA win probability predictions and picks are according to numberFire._  
-**Prediction:** Nuggets win (57.8%)
-## Nuggets vs. Timberwolves Betting Trends
-  * The Nuggets have covered the spread in a game 14 times this season (14-16-0).
-  * In the Timberwolves' 33 games this season, they have 19 wins against the spread.
-  * Nuggets games have finished with a final combined score above the over/under 11 times out of 33 chances this season.
-  * Timberwolves games this year have hit the over on 14 of 33 set point totals (42.4%).
-  * Denver has covered the spread in a lower percentage of its home games than away games. It has covered four times in 12 games at home, and it has covered 10 times in 18 games when playing on the road.
-  * When it comes to over/unders, the Nuggets hit the over more consistently when playing at home, as they've gone over the total five times in 12 opportunities this season (41.7%). In road games, they have hit the over six times in 18 opportunities (33.3%).
-  * In 2026-27 against the spread, Minnesota has a lower winning percentage at home (.444, 8-10-0 record) than on the road (.733, 11-4-0).
-  * Timberwolves games have gone above the over/under more frequently at home (eight times out of 18) than on the road (six of 15) this season.
-
-
-## Nuggets Leaders
-  * Nikola Jokic is averaging 23.3 points, 10 boards and 9.2 assists. At the other end, he averages 1.5 steals and 0.8 blocked shots.
-  * Jamal Murray is averaging 26.6 points, 5.5 assists and 4.4 rebounds.
-  * Christian Braun averages 12.2 points, 4.3 rebounds and 2.4 assists, shooting 50.9% from the field and 36.4% from beyond the arc, with 1.5 made 3-pointers per game.
-  * Rui Hachimura averages 14.1 points, 6.1 boards and 1.5 assists, shooting 44.8% from the floor and 41.3% from downtown, with 2.3 made treys per contest.
-  * Derrick Jones Jr. is averaging 10.7 points, 1 assists and 4.7 boards.
-
-
-## Timberwolves Leaders
-  * Jaden McDaniels averages 17.3 points, 6.5 boards and 3.8 assists. He is also draining 52.4% of his shots from the floor and 36.6% from 3-point range, with 1.5 triples per game.
-  * The Timberwolves get 17.7 points per game from Ayo Dosunmu, plus 4.2 boards and 3.7 assists.
-  * LaMelo Ball averages 19 points, 4.4 rebounds and 6.4 assists. He is sinking 41.9% of his shots from the floor and 37.1% from beyond the arc, with 3.4 treys per game (fourth in NBA).
-  * The Timberwolves are getting 9.7 points, 10.6 boards and 2.2 assists per game from Rudy Gobert.
-  * The Timberwolves are getting 14.3 points, 5.5 rebounds and 2.6 assists per game from Jonathan Kuminga.
-
-
-For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
-_Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
-Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, DeMarcus "Boogie" Cousins and Chandler Parsons weekdays at 10am ET on [FanDuel TV](https://www.fanduel.com/watch), the [Run It Back YouTube page](https://www.youtube.com/@RunItBackFDTV), or download the podcast here: [fanduel.com/research/tv-and-podcast](https://fanduel.com/research/tv-and-podcast).
-Link
-## More Articles You May Like
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-6h
-Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
-[](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-6h
-Monday's best NBA player props. What are the top NBA prop bets for today?
-[](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Suns vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Nuggets vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-
-
-
----
-## SOURCE: https://www.fanduel.com/research/celtics-vs-cavaliers-prediction-nba-odds-spread-best-bets-for-12-28-2026
-
-![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
-[Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
-
-START YOUR OWN WINNING STREAK
-![Player Image](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9ea2cf5a2cf74c2d84114cfa340079163402773b-4006x2048.png%3Fw%3D200&w=330&q=100)
-![SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
-[ See Promos ChevronRight ](https://sportsbook.fanduel.com/promotions)
-[NBA](https://www.fanduel.com/research/nba)
-# Celtics vs. Cavaliers Prediction, Odds, Picks, Best Bets for Dec. 28
-![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
-[Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
-Link
-![Celtics vs. Cavaliers Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F2b090359d7efa9ed2f5997aaa041e7428c9d8f62-4884x3256.jpg%3Frect%3D0%2C420%2C4884%2C2417%26w%3D964%26h%3D477&w=1920&q=100)
-## Celtics vs. Cavaliers Game Info
-  * **Date:** Monday, December 28, 2026
-  * **Time:** 8 p.m. ET
-  * **Venue:** TD Garden -- Boston, Massachusetts
-  * **Coverage:** NBC/Peacock, NBCS-BOS, and PCK-BOS
-
-
-The Boston Celtics (23-8) bring a 12-game win streak into a home matchup with the Cleveland Cavaliers (15-17), winners of four straight. The Celtics are heavy favorites (-10.5) in the contest, which starts at 8 p.m. ET (on NBC/Peacock, NBCS-BOS, and PCK-BOS) on Monday, December 28, 2026. The over/under for the matchup is 222.5.
-## Celtics vs. Cavaliers Odds & Spread
-All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
- |  
-|  |  
- |  
-## Celtics vs. Cavaliers Prediction & Pick
-_All NBA win probability predictions and picks are according to numberFire._  
-**Prediction:** Celtics win (78.2%)
-## Celtics vs. Cavaliers Betting Trends
-  * The Celtics have gone 15-16-0 against the spread this season.
-  * Against the spread, the Cavaliers are 13-19-0 this year.
-  * This season, Celtics games have hit the over 15 times out of 32 chances.
-  * Cavaliers games this season have hit the over on 17 of 32 set point totals (53.1%).
-  * When playing at home, Boston sports a worse record against the spread (6-9-0) compared to its ATS record on the road (9-7-0).
-  * When playing at home, the Celtics go over the over/under 53.3% of the time (eight of 15 games). They've hit the over in 43.8% of away games (seven of 16 contests).
-  * Cleveland has performed better against the spread at home (8-10-0) than on the road (5-9-0) this year.
-  * In terms of the over/under, Cavaliers games have finished over less frequently at home (eight of 18, 44.4%) than on the road (nine of 14, 64.3%).
-
-
-## Celtics Leaders
-  * Jayson Tatum averages 27.8 points, 7 rebounds and 6.9 assists, shooting 43.3% from the floor and 35.7% from downtown, with 3.2 made 3-pointers per contest (eighth in NBA).
-  * Derrick White is averaging 13.9 points, 3.6 boards and 5.1 assists. At the other end, he averages 1.2 steals and 0.7 blocked shots.
-  * Paul George is averaging 18.5 points, 4.8 rebounds and 3.6 assists. Defensively, he averages 1.9 steals (fourth in NBA) and 0.2 blocked shots.
-  * Neemias Queta averages 11.1 points, 7.7 boards and 2.2 assists, shooting 61.5% from the field (fifth in league).
-  * Payton Pritchard averages 13.8 points, 2.8 boards and 4.3 assists, shooting 42.1% from the floor and 34.8% from beyond the arc, with 2.3 made treys per game.
-
-
-## Cavaliers Leaders
-  * Donovan Mitchell averages 25.3 points for the Cavaliers, plus 4.2 rebounds and 5.2 assists.
-  * Per game, James Harden provides the Cavaliers 19.6 points, 4.5 rebounds and 6.7 assists. He also averages 0.9 steals and 0.5 blocks.
-  * The Cavaliers are getting 13 points, 8.4 rebounds and 1.9 assists per game from Jarrett Allen.
-  * Per game, Evan Mobley gives the Cavaliers 16.4 points, 8 boards and 3.3 assists, plus 0.5 steals and 0.9 blocks.
-  * Peyton Watson's numbers on the season are 11 points, 4.2 boards and 2 assists per game. He is sinking 43.1% of his shots from the floor and 29.5% from 3-point range, with an average of 1.1 treys.
-
-
-For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
-_Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
-Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, DeMarcus "Boogie" Cousins and Chandler Parsons weekdays at 10am ET on [FanDuel TV](https://www.fanduel.com/watch), the [Run It Back YouTube page](https://www.youtube.com/@RunItBackFDTV), or download the podcast here: [fanduel.com/research/tv-and-podcast](https://fanduel.com/research/tv-and-podcast).
-Link
-## More Articles You May Like
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Picks and Predictions for Today: Best Bet for Every Game (Monday, Dec. 28)](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-6h
-Get today's best NBA picks and predictions for Monday, December 28, including spread bets, totals and expert analysis for all of tonight's NBA games.
-[](https://www.fanduel.com/research/nba-picks-predictions-today-monday-dec-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [NBA Props Today: 3 Best NBA Player Prop Bets for Monday, Dec. 28](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-6h
-Monday's best NBA player props. What are the top NBA prop bets for today?
-[](https://www.fanduel.com/research/nba-props-today-monday-dec-28)
-[NBA](https://www.fanduel.com/research/nba)
-## [Suns vs. Warriors Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Suns vs. Warriors predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/suns-vs-warriors-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-[NBA](https://www.fanduel.com/research/nba)
-## [Nuggets vs. Timberwolves Prediction, Odds, Picks, Best Bets for Dec. 28](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
-13h
-Find Nuggets vs. Timberwolves predictions, betting odds, moneyline, spread, over/under and more for the Dec. 28 NBA matchup.
-[](https://www.fanduel.com/research/nuggets-vs-timberwolves-prediction-nba-odds-spread-best-bets-for-12-28-2026)
 
