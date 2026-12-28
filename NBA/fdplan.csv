@@ -1,142 +1,142 @@
-TITLE	FanDuel lineup plan - 12/28/2026  (built 11:53 AM)			
-READY	10 of 10 entries ready.   |   STACKS: none fired   |   PLAYING AI: Tournament: 4 games (4-6) -> base rule Sims Optimal; 4-6 SWITCH FIRED: the sim rates Sims Optimal +56.0 over the sources (sim 340.3 vs sources 284.3) (switch at +32) -> AI: Tournament; star rule: Sims p80 adds no $9000+ player (highest add James Harden $7300) -> play Sims Optimal; sim file used: modified 12/28 11:38			
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 53) ($5, 2/20 entered, LEAGUE)			entry 3794289026
+TITLE	FanDuel lineup plan - 12/28/2026  (built 12:28 PM)			
+READY	10 of 10 entries ready.   |   STACKS: none fired   |   PLAYING AI: Tournament in Bro Code (4 games). WHY: the 4-6 game switch fired - the sim projects Sims Optimal 43.7 points higher than the sources do (339.2 vs 295.5), and 32+ means play AI: Tournament instead. Without it: Sims Optimal. Sim run: 12/28 11:38.			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 53) ($5, 3/20 entered, LEAGUE)			entry 3794289026
 HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Bro Code -> AI: Tournament (slate rule) | PLAYING AI: Tournament: 4 games (4-6) -> base rule Sims Optimal; 4-6 SWITCH FIRED: the sim rates Sims Optimal +56.0 over the sources (sim 340.3 vs sources 284.3) (switch at +32) -> AI: Tournament; star rule: Sims p80 adds no $9000+ player (highest add James Harden $7300) -> play Sims Optimal; sim file used: modified 12/28 11:38			
-ROW	Collin Gillespie	PG	4600	
-ROW	Ayo Dosunmu	SG	6800	33.80
-ROW	Gui Santos	SF	4100	20.89
-ROW	Yaxel Lendeborg	PF	7400	36.82
-ROW	Charles Bassey	C	5200	17.01
-ROW	Devin Booker	G/F	8700	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	LaMelo Ball	UTIL	9100	43.49
-ROW	Jaden McDaniels	UTIL	7200	35.62
-TOTAL	Total		59600	222.07
+WHY	PLAYING AI: Tournament in Bro Code (4 games). WHY: the 4-6 game switch fired - the sim projects Sims Optimal 43.7 points higher than the sources do (339.2 vs 295.5), and 32+ means play AI: Tournament instead. Without it: Sims Optimal. Sim run: 12/28 11:38.			
+ROW	Collin Gillespie	PG	4600	25.60
+ROW	Ayo Dosunmu	SG	6800	33.17
+ROW	Gui Santos	SF	4100	25.68
+ROW	Yaxel Lendeborg	PF	7400	39.45
+ROW	Charles Bassey	C	5200	30.84
+ROW	Devin Booker	G/F	8700	43.73
+ROW	Rudy Gobert	F/C	6500	32.71
+ROW	LaMelo Ball	UTIL	9100	41.37
+ROW	Jaden McDaniels	UTIL	7200	35.61
+TOTAL	Total		59600	308.16
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 72/100 entered, LEAGUE)			entry 3794289060
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #1: AI: League (support 22%)			
-ROW	Devin Booker	PG	8700	
-ROW	RJ Barrett	SG	7300	
-ROW	Gui Santos	SF	4100	20.89
-ROW	Jaden McDaniels	PF	7200	35.62
-ROW	Charles Bassey	C	5200	17.01
-ROW	Collin Gillespie	G/F	4600	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	Jamal Murray	UTIL	9200	45.59
-ROW	Ayo Dosunmu	UTIL	6800	33.80
-TOTAL	Total		59600	187.34
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 75/100 entered, LEAGUE)			entry 3794289060
+HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = AVG (support 56%)			
+ROW	Devin Booker	PG	8700	43.73
+ROW	RJ Barrett	SG	7300	38.85
+ROW	Yaxel Lendeborg	SF	7400	39.45
+ROW	Miles Bridges	PF	6300	31.95
+ROW	Charles Bassey	C	5200	30.84
+ROW	Immanuel Quickley	G/F	7400	38.81
+ROW	Gui Santos	F/C	4100	25.68
+ROW	James Harden	UTIL	7300	34.25
+ROW	Jeremiah Fears	UTIL	6300	30.71
+TOTAL	Total		60000	314.28
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 72/100 entered, LEAGUE)			entry 3794289061
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	AI: Tournament (Bro Code lineup) - replaced duplicate AI: League, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3794289060)			
-ROW	Collin Gillespie	PG	4600	
-ROW	Ayo Dosunmu	SG	6800	33.80
-ROW	Gui Santos	SF	4100	20.89
-ROW	Yaxel Lendeborg	PF	7400	36.82
-ROW	Charles Bassey	C	5200	17.01
-ROW	Devin Booker	G/F	8700	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	LaMelo Ball	UTIL	9100	43.49
-ROW	Jaden McDaniels	UTIL	7200	35.62
-TOTAL	Total		59600	222.07
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 75/100 entered, LEAGUE)			entry 3794289061
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Leagues pool #2: Best 4 Avg (support 55%)			
+ROW	Devin Booker	PG	8700	43.73
+ROW	RJ Barrett	SG	7300	38.85
+ROW	Jayson Tatum	SF	10400	49.07
+ROW	Yaxel Lendeborg	PF	7400	39.45
+ROW	Charles Bassey	C	5200	30.84
+ROW	Immanuel Quickley	G/F	7400	38.81
+ROW	Ja'Kobe Walter	F/C	4500	23.34
+ROW	Dejounte Murray	UTIL	5000	27.52
+ROW	Gui Santos	UTIL	4100	25.68
+TOTAL	Total		60000	317.30
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 72/100 entered, LEAGUE)			entry 3794289062
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #1: AI: League (support 22%) - REUSED, more entries than usable pool lineups			
-ROW	Devin Booker	PG	8700	
-ROW	RJ Barrett	SG	7300	
-ROW	Gui Santos	SF	4100	20.89
-ROW	Jaden McDaniels	PF	7200	35.62
-ROW	Charles Bassey	C	5200	17.01
-ROW	Collin Gillespie	G/F	4600	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	Jamal Murray	UTIL	9200	45.59
-ROW	Ayo Dosunmu	UTIL	6800	33.80
-TOTAL	Total		59600	187.34
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 75/100 entered, LEAGUE)			entry 3794289062
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #3: SportsLine (support 47%)			
+ROW	Devin Booker	PG	8700	43.73
+ROW	Jordan Goodwin	SG	4100	21.71
+ROW	RJ Barrett	SF	7300	38.85
+ROW	Yaxel Lendeborg	PF	7400	39.45
+ROW	Nikola Jokic	C	11800	55.06
+ROW	Immanuel Quickley	G/F	7400	38.81
+ROW	Gui Santos	F/C	4100	25.68
+ROW	Dejounte Murray	UTIL	5000	27.52
+ROW	Brandon Williams	UTIL	4200	22.02
+TOTAL	Total		60000	312.83
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 20/100 entered, LEAGUE)			entry 3794289046
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	AI: Tournament (Bro Code lineup) - replaced duplicate AI: League, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3794289060)			
-ROW	Collin Gillespie	PG	4600	
-ROW	Ayo Dosunmu	SG	6800	33.80
-ROW	Gui Santos	SF	4100	20.89
-ROW	Yaxel Lendeborg	PF	7400	36.82
-ROW	Charles Bassey	C	5200	17.01
-ROW	Devin Booker	G/F	8700	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	LaMelo Ball	UTIL	9100	43.49
-ROW	Jaden McDaniels	UTIL	7200	35.62
-TOTAL	Total		59600	222.07
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 21/100 entered, LEAGUE)			entry 3794289046
+HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
+WHY	Leagues pool #4: DailyFantasyFuel (support 54%)			
+ROW	Devin Booker	PG	8700	43.73
+ROW	Donovan Mitchell	SG	8300	38.31
+ROW	Yaxel Lendeborg	SF	7400	39.45
+ROW	Jaden McDaniels	PF	7200	35.61
+ROW	Charles Bassey	C	5200	30.84
+ROW	Ayo Dosunmu	G/F	6800	33.17
+ROW	RJ Barrett	F/C	7300	38.85
+ROW	Dejounte Murray	UTIL	5000	27.52
+ROW	Gui Santos	UTIL	4100	25.68
+TOTAL	Total		60000	313.16
 END				
 ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 6/100 entered, LEAGUE)			entry 3794289055
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	AI: Tournament (Bro Code lineup) - replaced duplicate AI: League, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3794289060)			
-ROW	Collin Gillespie	PG	4600	
-ROW	Ayo Dosunmu	SG	6800	33.80
-ROW	Gui Santos	SF	4100	20.89
-ROW	Yaxel Lendeborg	PF	7400	36.82
-ROW	Charles Bassey	C	5200	17.01
-ROW	Devin Booker	G/F	8700	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	LaMelo Ball	UTIL	9100	43.49
-ROW	Jaden McDaniels	UTIL	7200	35.62
-TOTAL	Total		59600	222.07
+HEAD	Optimal Lineup - Market	Pos	Salary	Projection
+WHY	Leagues pool #5: Market (support 52%)			
+ROW	Devin Booker	PG	8700	43.73
+ROW	Donovan Mitchell	SG	8300	38.31
+ROW	Yaxel Lendeborg	SF	7400	39.45
+ROW	Miles Bridges	PF	6300	31.95
+ROW	Rudy Gobert	C	6500	32.71
+ROW	Immanuel Quickley	G/F	7400	38.81
+ROW	RJ Barrett	F/C	7300	38.85
+ROW	Khaman Maluach	UTIL	4000	22.03
+ROW	Gui Santos	UTIL	4100	25.68
+TOTAL	Total		60000	311.52
 END				
-ENTRY	$40K Mon NBA Floater ($10K to 1st) ($3, 8542/15873 entered, guaranteed, $40,000 prizes, TOURNAMENT)			entry 3794289072
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #1: AI: Tournament (support 33%)			
-ROW	Collin Gillespie	PG	4600	
-ROW	Ayo Dosunmu	SG	6800	33.80
-ROW	Gui Santos	SF	4100	20.89
-ROW	Yaxel Lendeborg	PF	7400	36.82
-ROW	Charles Bassey	C	5200	17.01
-ROW	Devin Booker	G/F	8700	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	LaMelo Ball	UTIL	9100	43.49
-ROW	Jaden McDaniels	UTIL	7200	35.62
-TOTAL	Total		59600	222.07
+ENTRY	$40K Mon NBA Floater ($10K to 1st) ($3, 9451/15873 entered, guaranteed, $40,000 prizes, TOURNAMENT)			entry 3794289072
+HEAD	Optimal Lineup - Max	Pos	Salary	Projection
+WHY	Tournaments pool #1: Max (support 51%)			
+ROW	Jamal Murray	PG	9200	44.03
+ROW	RJ Barrett	SG	7300	38.85
+ROW	Jayson Tatum	SF	10400	49.07
+ROW	Yaxel Lendeborg	PF	7400	39.45
+ROW	Charles Bassey	C	5200	30.84
+ROW	Immanuel Quickley	G/F	7400	38.81
+ROW	Gui Santos	F/C	4100	25.68
+ROW	Dejounte Murray	UTIL	5000	27.52
+ROW	Khaman Maluach	UTIL	4000	22.03
+TOTAL	Total		60000	316.28
 END				
-ENTRY	$1K Mon NBA Swat (3 Entries Max) ($1, 500/1190 entered, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794289066
+ENTRY	$1K Mon NBA Swat (3 Entries Max) ($1, 551/1190 entered, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794289066
 HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Tournaments pool #2: AI: League (support 22%)			
-ROW	Devin Booker	PG	8700	
-ROW	RJ Barrett	SG	7300	
-ROW	Gui Santos	SF	4100	20.89
-ROW	Jaden McDaniels	PF	7200	35.62
-ROW	Charles Bassey	C	5200	17.01
-ROW	Collin Gillespie	G/F	4600	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	Jamal Murray	UTIL	9200	45.59
-ROW	Ayo Dosunmu	UTIL	6800	33.80
-TOTAL	Total		59600	187.34
+WHY	Tournaments pool #2: AI: League (support 45%)			
+ROW	Devin Booker	PG	8700	43.73
+ROW	Jalen Green	SG	5000	26.37
+ROW	RJ Barrett	SF	7300	38.85
+ROW	Jaden McDaniels	PF	7200	35.61
+ROW	Charles Bassey	C	5200	30.84
+ROW	Ayo Dosunmu	G/F	6800	33.17
+ROW	Gui Santos	F/C	4100	25.68
+ROW	Rudy Gobert	UTIL	6500	32.71
+ROW	Jamal Murray	UTIL	9200	44.03
+TOTAL	Total		60000	311.00
 END				
-ENTRY	$1K Mon NBA Swat (3 Entries Max) ($1, 500/1190 entered, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794289067
+ENTRY	$1K Mon NBA Swat (3 Entries Max) ($1, 551/1190 entered, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794289067
 HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #1: AI: Tournament (support 33%) - REUSED, more entries than usable pool lineups			
-ROW	Collin Gillespie	PG	4600	
-ROW	Ayo Dosunmu	SG	6800	33.80
-ROW	Gui Santos	SF	4100	20.89
-ROW	Yaxel Lendeborg	PF	7400	36.82
-ROW	Charles Bassey	C	5200	17.01
-ROW	Devin Booker	G/F	8700	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	LaMelo Ball	UTIL	9100	43.49
-ROW	Jaden McDaniels	UTIL	7200	35.62
-TOTAL	Total		59600	222.07
+WHY	Tournaments pool #3: AI: Tournament (support 45%)			
+ROW	Collin Gillespie	PG	4600	25.60
+ROW	Ayo Dosunmu	SG	6800	33.17
+ROW	Gui Santos	SF	4100	25.68
+ROW	Yaxel Lendeborg	PF	7400	39.45
+ROW	Charles Bassey	C	5200	30.84
+ROW	Devin Booker	G/F	8700	43.73
+ROW	Rudy Gobert	F/C	6500	32.71
+ROW	LaMelo Ball	UTIL	9100	41.37
+ROW	Jaden McDaniels	UTIL	7200	35.61
+TOTAL	Total		59600	308.16
 END				
-ENTRY	$1K Mon NBA Swat (3 Entries Max) ($1, 500/1190 entered, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794289068
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #1: AI: Tournament (support 33%) - REUSED, more entries than usable pool lineups			
-ROW	Collin Gillespie	PG	4600	
-ROW	Ayo Dosunmu	SG	6800	33.80
-ROW	Gui Santos	SF	4100	20.89
-ROW	Yaxel Lendeborg	PF	7400	36.82
-ROW	Charles Bassey	C	5200	17.01
-ROW	Devin Booker	G/F	8700	
-ROW	Rudy Gobert	F/C	6500	34.43
-ROW	LaMelo Ball	UTIL	9100	43.49
-ROW	Jaden McDaniels	UTIL	7200	35.62
-TOTAL	Total		59600	222.07
+ENTRY	$1K Mon NBA Swat (3 Entries Max) ($1, 551/1190 entered, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794289068
+HEAD	Optimal Lineup - Sims	Pos	Salary	Projection
+WHY	Tournaments pool #4: Sims (support 44%)			
+ROW	LaMelo Ball	PG	9100	41.37
+ROW	Donovan Mitchell	SG	8300	38.31
+ROW	Yaxel Lendeborg	SF	7400	39.45
+ROW	Zion Williamson	PF	8000	35.74
+ROW	Rudy Gobert	C	6500	32.71
+ROW	Brandon Williams	G/F	4200	22.02
+ROW	Jaden McDaniels	F/C	7200	35.61
+ROW	Charles Bassey	UTIL	5200	30.84
+ROW	Gui Santos	UTIL	4100	25.68
+TOTAL	Total		60000	301.73
 END				
