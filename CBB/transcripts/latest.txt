@@ -1,25 +1,30 @@
-# CBB transcripts | 2026-12-27 | updated 2026-12-27 17:10 ET
+# CBB transcripts | 2026-12-28 | updated 2026-12-28 11:20 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 5 files in CBB/transcripts/2026-12-27:
-CBB/transcripts/2026-12-27/9-EIIE7ABLg_FieldOf68_Who_is_the_National_Coach_of_the_Year_SO_FAR_FIELD_OF_68_HOLIDAY_SPECI.txt
-CBB/transcripts/2026-12-27/9qGpbo36b0E_FieldOf68_Who_is_the_National_Player_of_the_Year_SO_FAR_FIELD_OF_68_HOLIDAY_SPEC.txt
-CBB/transcripts/2026-12-27/K-kKrDzXbSk_FieldOf68_The_BIGGEST_surprises_in_college_basketball_this_season_FIELD_OF_68_HO.txt
-CBB/transcripts/2026-12-27/pyDyTQJhFVs_FieldOf68_Our_midseason_college_basketball_All_Americans_FIELD_OF_68_HOLIDAY_SPE.txt
-CBB/transcripts/2026-12-27/qUtemwef0K4_FieldOf68_The_BIGGEST_disappointments_in_college_basketball_this_season_FIELD_OF.txt
+# 8 files in CBB/transcripts/2026-12-28:
+CBB/transcripts/2026-12-28/1N-ReNCTbIY_TCE_College_Basketball_Picks_For_December_28th_NCAA_Basketball_Banter_Best.txt
+CBB/transcripts/2026-12-28/2IY2IB5fEao_ActionNetwork_College_Basketball_Picks_Predictions_Best_Bets_For_Monday_Tuesday_Wedn.txt
+CBB/transcripts/2026-12-28/3xfL1MWcHd4_TCE_College_Basketball_Best_Bets_For_December_28th_Spread_Moneyline_Bettin.txt
+CBB/transcripts/2026-12-28/7ip4dChP1v0_WagerTalk_BEST_College_Basketball_BETS_TODAY_Washington_State_vs_LSU_Cornell_vs.txt
+CBB/transcripts/2026-12-28/eLIZ_g-r_j0_WagerTalk_College_Basketball_Picks_Today_Monday_Best_Bets_Full_Court_Press_12_28.txt
+CBB/transcripts/2026-12-28/fDMnVuu7fds_PickDawgz_College_Basketball_Picks_for_Today_12_28_26_Monday_Best_College_Basket.txt
+CBB/transcripts/2026-12-28/peCB0GuxkHg_PickDawgz_NCAAB_Alternate_Line_Prediction_12_28_26_The_Extendo_Clip.txt
+CBB/transcripts/2026-12-28/y7RFovlllu8_BBOC_College_Basketball_Picks_Best_Bets_for_Monday_Tuesday_Wednesday.txt
 
 # this run:
 NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
 NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
 NONE    channel FieldOf68: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel TCE: nothing new in the date window (or everything already saved)
-NONE    channel BBOC: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-28/1N-ReNCTbIY_TCE_College_Basketball_Picks_For_December_28th_NCAA_Basketball_Banter_Best.txt  (7,165 words)
+NEW     CBB/transcripts/2026-12-28/3xfL1MWcHd4_TCE_College_Basketball_Best_Bets_For_December_28th_Spread_Moneyline_Bettin.txt  (1,570 words)
+NEW     CBB/transcripts/2026-12-28/y7RFovlllu8_BBOC_College_Basketball_Picks_Best_Bets_for_Monday_Tuesday_Wednesday.txt  (10,127 words)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-UPCOMING WagerTalk eLIZ_g-r_j0 College Basketball Picks Today: Monday Best Bets | Full Cour  (not aired yet - scheduled for 12/28/26 10:00AM)
-UPCOMING WagerTalk uadkfZMUS-E College Basketball Picks Today: Monday Best Bets | Full Cour  (not aired yet - scheduled for 12/28/26 10:00AM)
+NEW     CBB/transcripts/2026-12-28/2IY2IB5fEao_ActionNetwork_College_Basketball_Picks_Predictions_Best_Bets_For_Monday_Tuesday_Wedn.txt  (10,127 words)
+NEW     CBB/transcripts/2026-12-28/7ip4dChP1v0_WagerTalk_BEST_College_Basketball_BETS_TODAY_Washington_State_vs_LSU_Cornell_vs.txt  (1,851 words)
+NOCAPS  WagerTalk uadkfZMUS-E College Basketball Picks Today: Monday Best Bets | Full Cour  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-28/peCB0GuxkHg_PickDawgz_NCAAB_Alternate_Line_Prediction_12_28_26_The_Extendo_Clip.txt  (1,807 words)
+NEW     CBB/transcripts/2026-12-28/fDMnVuu7fds_PickDawgz_College_Basketball_Picks_for_Today_12_28_26_Monday_Best_College_Basket.txt  (1,601 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -27,3 +32,5 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-28/eLIZ_g-r_j0_WagerTalk_College_Basketball_Picks_Today_Monday_Best_Bets_Full_Court_Press_12_28.txt  (10,285 words, via Groq)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
