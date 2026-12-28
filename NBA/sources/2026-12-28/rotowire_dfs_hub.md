@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-28 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-28 18:34 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -25,6 +25,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Monday, December 28 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (8) All NBA news Boston Celtics (CLE @ BOS) Cleveland Cavaliers (CLE @ BOS) Denver Nuggets (MIN @ DEN) Golden State Warriors (GSW @ PHX) Minnesota Timberwolves (MIN @ DEN) New Orleans Pelicans (NOP @ TOR) Phoenix Suns (GSW @ PHX) Toronto Raptors (NOP @ TOR)
+Toronto RaptorsNOP @ TOR - 7:30 PM ET
+**[Nate Bittle](https://www.rotowire.com/basketball/player/nate-bittle-6608)** _C_ 6:26 PM ET
+#### Available Monday
+Bittle (shin) is available for Monday's game against the Pelicans.
+Analysis
+After carrying a probable tag into Monday, Bittle will be cleared to suit up. Although he's unlikely to play a meaningful role, Bittle fortifies Toronto's center depth behind Jakob Poeltl.
+Toronto RaptorsNOP @ TOR - 7:30 PM ET
+**[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)** _F_ 6:23 PM ET
+#### Available Monday
+Battle (ankle) is available for Monday's game against the Pelicans.
+Analysis
+After carrying a questionable tag into Monday, Battle will be cleared to play following a recent absence due to his ankle issue. His availability gives Toronto an extra frontcourt option amid Scottie Barnes' (knee) absence.
 Minnesota TimberwolvesMIN @ DEN - 10:30 PM ET
 **[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)** _F_ OUT _Top_ 4:23 PM ET
 #### Expected to miss time
@@ -43,19 +55,7 @@ Minnesota TimberwolvesMIN @ DEN - 10:30 PM ET
 Beringer (knee) has been ruled out for Monday's game at Denver.
 Analysis
 Beringer hasn't played since Dec. 14 due to a left knee sprain and remains without a clear timetable to return. The big man can be considered week-to-week until more information comes to light.
-Denver NuggetsMIN @ DEN - 10:30 PM ET
-**[Spencer Jones](https://www.rotowire.com/basketball/player/spencer-jones-6315)** _F_ OUT3:11 PM ET
-#### Will remain out Monday
-Jones (thumb) has been ruled out for Monday's game against the Timberwolves.
-Analysis
-Jones missed eight straight games due to a left thumb sprain but returned to action Dec. 21, making two appearances before finding himself on the sidelines again. It's unclear whether he aggravated the issue or came back too soon, but either way, it looks like Jones will be sidelined until further notice.
-Minnesota TimberwolvesMIN @ DEN - 10:30 PM ET
-**[Jaylen Clark](https://www.rotowire.com/basketball/player/jaylen-clark-5972)** _F_ OUT3:11 PM ET
-#### Out Monday
-Clark (hamstring) has been ruled out for Monday's game at Denver.
-Analysis
-Clark will miss a second consecutive contest due to a right hamstring strain, and his next chance to play will come Thursday versus the Nuggets. The Timberwolves will be shorthanded on the wings Monday, so Cody Williams and Zyon Pullin could see increased burn.
-Show 5 more (18 remaining)
+Show 5 more (20 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -65,21 +65,21 @@ DraftKings FanDuel
 Dec 29 - Main Slate - 9 games - 7:00 PM (lineups pending) Main Slate - 4 games - 7:30 PM Dec 29 - Main Slate - 3 games - 10:00 PM (lineups pending) Main Slate - 2 games - 9:00 PM Dec 29 - Main Slate - 3 games - 8:00 PM (lineups pending) Dec 29 - Showdown - HOU @ LAL - 11:30 PM (lineups pending) Showdown - MIN @ DEN - 11:30 PM Dec 29 - Showdown - CHI @ ATL - 7:00 PM (lineups pending) Showdown - CLE @ BOS - 8:00 PM Dec 29 - Showdown - HOU @ LAL - 10:30 PM (lineups pending) Dec 29 - Showdown - MIA @ DAL - 8:00 PM (lineups pending) Showdown - MIN @ DEN - 10:30 PM Showdown - NOP @ TOR - 7:30 PM Dec 29 - Main Slate - 9 games - 7:00 PM (lineups pending) Main Slate - 4 games - 7:30 PM All games (4) NOP @ TOR - 7:30 PM ET CLE @ BOS - 8:00 PM ET GSW @ PHX - 9:00 PM ET MIN @ DEN - 10:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **NOP @ TOR**
-O/U 222.57:30 PM ET
+O/U 223.57:30 PM ET
 PelicansExpectedAway
-_Implied_**109.0** _Spread_**+4.5**  
+_Implied_**109.5** _Spread_**+4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | DeAndre Jordan  | $3,200  | 8.6  |  
 | PF  | Zion Williamson  | $7,600  | 37.5  |  
 | PG  | Jeremiah Fears  | $6,700  | 33.0  |  
 | SF  | Michael Porter  | $6,800  | 31.3  |  
-| SG  | Jalen Green  | $5,800  | 21.4  |  
+| SG  | Jalen Green  | $5,800  | 21.3  |  
 RaptorsExpectedHome
-_Implied_**113.5** _Spread_**-4.5**  
+_Implied_**114.0** _Spread_**-4.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Jakob Poeltl  | $5,500  | 25.4  |  
+| C  | Jakob Poeltl  | $5,500  | 25.3  |  
 | PF  | Collin Murray-Boyles  | $7,000  | 31.7  |  
 | PG  | Immanuel Quickley  | $7,800  | 36.6  |  
 | SF  | RJ Barrett  | $8,200  | 38.8  |  
@@ -96,15 +96,15 @@ AllGuardsForwardsCenters
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Kris DunnDEN - PG  | vs MIN  | $3,700  | 25  | 21.6  | **5.83**  |  
-| 2  |  Julian StrawtherDEN - SG  | vs MIN  | $3,900  | 24  | 22.2  | **5.69**  |  
+| 2  |  Julian StrawtherDEN - SG  | vs MIN  | $3,900  | 24  | 22.2  | **5.70**  |  
 | 3  |  Donte DiVincenzoMIN - SG  | @ DEN  | $4,000  | 25  | 22.4  | **5.60**  |  
 | 4  |  Gui SantosGSW - SF  | @ PHX  | $4,600  | 30  | 25.4  | **5.52**  |  
 | 5  |  Charles BasseyGSW - C  | @ PHX  | $5,100  | 24  | 27.8  | **5.46**  |  
 | 6  |  LaMelo BallMIN - PG  | @ DEN  | $8,600  | 34  | 46.9  | **5.45**  |  
 | 7  |  Miles BridgesPHX - PF  | vs GSW  | $6,400  | 34  | 34.7  | **5.42**  |  
 | 8  |  Brandon WilliamsGSW - PG  | @ PHX  | $4,100  | 20  | 22.2  | **5.41**  |  
-| 9  |  Neemias QuetaBOS - C  | vs CLE  | $5,400  | 26  | 29.2  | **5.40**  |  
-| 10  |  Jamal MurrayDEN - PG  | vs MIN  | $8,400  | 36  | 45.1  | **5.36**  |  
+| 9  |  Neemias QuetaBOS - C  | vs CLE  | $5,400  | 26  | 29.1  | **5.40**  |  
+| 10  |  Jamal MurrayDEN - PG  | vs MIN  | $8,400  | 36  | 45.1  | **5.37**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -122,27 +122,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)DiVincenzoWatsonSantosPorterFearsQueta
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−15−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)DiVincenzoSantosWatsonPorterPorterQueta
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** CLE@BOS, MIN@DEN, GSW@PHX, NOP@TOR  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Donte DiVincenzoMIN · SG/SF · MIN@DEN  | $4,000  | 5.3  | 22.4  | **38.8**  |   | +10.4  | +23  | 98  |  
-| 2  |  Peyton WatsonCLE · SF/PF · CLE@BOS  | $4,500  | 2.3  | 20.6  | **35.0**  |   | +3.4  | +28  | 92  |  
-| 3  |  Gui SantosGSW · SF · GSW@PHX  | $4,600  | 5.7  | 25.4  | **39.2**  |   | +6.9  | +12  | 89  |  
-| 4  |  Allen GravesTOR · SF/PF · NOP@TOR  | $4,300  | 4.1  | 20.5  | **34.1**  |   | +3.8  | +15  | 87  |  
-| 5  |  Craig PorterCLE · PG · CLE@BOS  | $3,400  | 1.8  | 15.6  | **27.5**  |   | +3.0  | +19  | 85  |  
-| 6  |  Derrick JonesDEN · PF · MIN@DEN  | $4,500  | 2.3  | 23.3  | **34.8**  |   | +3.2  | +15  | 83  |  
-| 7  |  Jeremiah FearsNOP · PG · NOP@TOR  | $6,700  | 8.7  | 33.0  | **48.9**  |   | +3.0  | +16  | 82  |  
-| 8  |  Meleek ThomasCLE · SG/SF · CLE@BOS  | $3,600  | 2.5  | 16.0  | **28.3**  |   | +2.5  | +17  | 79  |  
-| 9  |  Neemias QuetaBOS · C · CLE@BOS  | $5,400  | 10.4  | 29.2  | **44.2**  |   | +6.7  | +3  | 79  |  
-| 10  |  Jamal SheadTOR · PG/SG · NOP@TOR  | $4,700  | 5.2  | 22.1  | **35.9**  |   | +3.0  | +12  | 78  |  
-| 11  |  Michael PorterNOP · SF · NOP@TOR  | $6,800  | 13.5  | 31.3  | **49.8**  |   | +3.2  | +7  | 77  |  
-| 12  |  Thomas BryantCLE · C · CLE@BOS  | $3,300  | 0.8  | 12.8  | **24.0**  |   | +0.2  | +26  | 77  |  
-| 13  |  Cameron JohnsonDEN · SG/SF · MIN@DEN  | $4,900  | 7.3  | 24.1  | **37.8**  |   | +3.6  | +4  | 76  |  
-| 14  |  Julian StrawtherDEN · SG/SF · MIN@DEN  | $3,900  | 5.8  | 22.2  | **34.3**  |   | +6.5  | +2  | 76  |  
-| 15  |  Derrick WhiteBOS · PG · CLE@BOS  | $6,200  | 11.4  | 29.7  | **45.7**  |   | +3.0  | +4  | 69  |  
+| 1  |  Donte DiVincenzoMIN · SG/SF · MIN@DEN  | $4,000  | 5.3  | 22.4  | **38.8**  |   | +10.3  | +23  | 99  |  
+| 2  |  Gui SantosGSW · SF · GSW@PHX  | $4,600  | 5.6  | 25.4  | **39.1**  |   | +6.8  | +13  | 92  |  
+| 3  |  Peyton WatsonCLE · SF/PF · CLE@BOS  | $4,500  | 2.3  | 20.6  | **35.0**  |   | +3.4  | +28  | 91  |  
+| 4  |  Allen GravesTOR · SF/PF · NOP@TOR  | $4,300  | 4.1  | 20.5  | **34.1**  |   | +3.7  | +15  | 87  |  
+| 5  |  Michael PorterNOP · SF · NOP@TOR  | $6,800  | 13.5  | 31.3  | **50.5**  |   | +4.1  | +10  | 85  |  
+| 6  |  Craig PorterCLE · PG · CLE@BOS  | $3,400  | 1.8  | 15.6  | **27.5**  |   | +2.9  | +19  | 85  |  
+| 7  |  Derrick JonesDEN · PF · MIN@DEN  | $4,500  | 2.3  | 23.3  | **34.8**  |   | +3.1  | +16  | 84  |  
+| 8  |  Jeremiah FearsNOP · PG · NOP@TOR  | $6,700  | 8.7  | 33.0  | **48.9**  |   | +3.1  | +17  | 84  |  
+| 9  |  Neemias QuetaBOS · C · CLE@BOS  | $5,400  | 10.4  | 29.1  | **44.2**  |   | +6.7  | +4  | 82  |  
+| 10  |  Meleek ThomasCLE · SG/SF · CLE@BOS  | $3,600  | 2.5  | 16.0  | **28.3**  |   | +2.4  | +17  | 80  |  
+| 11  |  Julian StrawtherDEN · SG/SF · MIN@DEN  | $3,900  | 5.8  | 22.2  | **34.3**  |   | +6.5  | +2  | 75  |  
+| 12  |  Derrick WhiteBOS · PG · CLE@BOS  | $6,200  | 11.4  | 29.7  | **45.7**  |   | +3.1  | +4  | 73  |  
+| 13  |  Jarrett AllenCLE · C · CLE@BOS  | $6,000  | 12.8  | 28.9  | **45.3**  |   | +3.9  | 0  | 69  |  
+| 14  |  Jordan WalshBOS · SG · CLE@BOS  | $3,700  | 0.8  | 14.1  | **25.0**  |   | −1.5  | +21  | 66  |  
+| 15  |  Collin GillespiePHX · PG/SG · GSW@PHX  | $5,000  | 6.8  | 24.3  | **37.1**  |   | +2.2  | +3  | 65  |  
 Show all 72 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:30 PM ET · 4 games slate · 2026-12-28.
 ## **NBA Injury Report**

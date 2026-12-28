@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-28 18:04 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-28 18:34 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,98 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Quinten Post](https://www.rotowire.com/basketball/player/quinten-post-6299)[Remains out for Tuesday](https://www.rotowire.com/basketball/headlines/quinten-post-injury-remains-out-for-tuesday-546001)
+**C** Memphis Grizzlies
+Ankle
+December 28, 2026
+Post (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf) for Tuesday's game against the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Isaiah Hartenstein](https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147)[Off injury report for Tuesday](https://www.rotowire.com/basketball/headlines/isaiah-hartenstein-news-off-injury-report-for-tuesday-546000)
+**C** Oklahoma City Thunder
+December 28, 2026
+Hartenstein (back) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf) on the injury report for Tuesday's game against Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Shai Gilgeous-Alexander](https://www.rotowire.com/basketball/player/shai-gilgeous-alexander-4387)[Off injury report for Tuesday](https://www.rotowire.com/basketball/headlines/shai-gilgeous-alexander-news-off-injury-report-for-tuesday-545998)
+**G** Oklahoma City Thunder
+December 28, 2026
+Gilgeous-Alexander (ankle) is [not listed](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf) on the injury report for Tuesday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Jamison Battle](https://www.rotowire.com/basketball/player/jamison-battle-6323)[Available Monday](https://www.rotowire.com/basketball/headlines/jamison-battle-news-available-monday-545997)
+**F** Toronto Raptors
+December 28, 2026
+Battle (ankle) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf) for Monday's game against the Pelicans.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
+[Kris Murray](https://www.rotowire.com/basketball/player/kris-murray-5943)[Questionable for Tuesday](https://www.rotowire.com/basketball/headlines/kris-murray-injury-questionable-for-tuesday-545996)
+**F** Memphis Grizzlies
+Back
+December 28, 2026
+Murray (back) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf) for Tuesday's game versus the Spurs.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Alex Caruso](https://www.rotowire.com/basketball/player/alex-caruso-3952)[Will return Tuesday](https://www.rotowire.com/basketball/headlines/alex-caruso-news-will-return-tuesday-545995)
+**F** Oklahoma City Thunder
+December 28, 2026
+Caruso (left ankle soreness) is available for Tuesday's game against Milwaukee, per [Justin Martinez of The Oklahoman](https://x.com/Justintohoops/status/2137689323151515797).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)[Won't play Tuesday](https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-wont-play-tuesday-545994)
+**C** Oklahoma City Thunder
+Illness
+December 28, 2026
+Williams (illness) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf) for Tuesday's game against the Bucks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[Mouhamed Gueye](https://www.rotowire.com/basketball/player/mouhamed-gueye-5968)[To be re-evaluated in two weeks](https://www.rotowire.com/basketball/headlines/mouhamed-gueye-injury-to-be-re-evaluated-in-two-weeks-545993)
+**F** Atlanta Hawks
+Foot
+December 28, 2026
+Gueye (foot) will be re-evaluated in approximately two weeks, [Brad Rowland of the Locked On Podcast Network](https://x.com/BTRowland/status/2137685752741871786?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[Aaron Wiggins](https://www.rotowire.com/basketball/player/aaron-wiggins-5412)[Progressing in rehab](https://www.rotowire.com/basketball/headlines/aaron-wiggins-injury-progressing-in-rehab-545992)
+**F** Atlanta Hawks
+Achilles
+December 28, 2026
+Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per [Brad Rowland of the Locked On Podcast Network](https://x.com/BTRowland/status/2137685752741871786).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[Jalen Johnson](https://www.rotowire.com/basketball/player/jalen-johnson-5329)[Will be re-evaluated in 7-10 days](https://www.rotowire.com/basketball/headlines/jalen-johnson-injury-will-be-re-evaluated-in-7-10-days-545991)
+**F** Atlanta Hawks
+Ankle
+December 28, 2026
+Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, [Brad Rowland of the Locked On Podcast Network](https://x.com/BTRowland/status/2137685752741871786?s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Jordan McLaughlin](https://www.rotowire.com/basketball/player/jordan-mclaughlin-4533)[Iffy for Tuesday](https://www.rotowire.com/basketball/headlines/jordan-mclaughlin-injury-iffy-for-tuesday-545990)
+**G** San Antonio Spurs
+Illness
+December 28, 2026
+McLaughlin (illness) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_00PM.pdf) for Tuesday's game against the Grizzlies.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)[Listed as questionable for Tuesday](https://www.rotowire.com/basketball/headlines/victor-wembanyama-injury-listed-as-questionable-for-tuesday-545989)
+**C** San Antonio Spurs
+Ankle
+December 28, 2026
+Wembanyama (left ankle sprain) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_00PM.pdf) for Tuesday's game against the Grizzlies.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DAL](https://assets.rotowire.com/images/teamlogo/basketball/100DAL.png?v=10)
 [Tobi Lawal](https://www.rotowire.com/basketball/player/tobi-lawal-6981)[Ruled out for Tuesday](https://www.rotowire.com/basketball/headlines/tobi-lawal-injury-ruled-out-for-tuesday-545988)
 **F** Dallas Mavericks
@@ -112,99 +204,6 @@ McCollum (calf) is [listed as questionable](https://ak-static.cms.nba.com/refere
 Knee
 December 28, 2026
 Reid (right patellar tendinopathy) is [probable](https://x.com/HornetsPR/status/2137671088003788962) for Tuesday's game against Orlando.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Brandon Ingram](https://www.rotowire.com/basketball/player/brandon-ingram-3861)[Not listed on injury report](https://www.rotowire.com/basketball/headlines/brandon-ingram-news-not-listed-on-injury-report-545975)
-**G** Los Angeles Clippers
-December 28, 2026
-Ingram (heel) has been removed from the [injury report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_05_00PM.pdf) ahead of Tuesday's meeting with the Pacers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)[Listed questionable for Tuesday](https://www.rotowire.com/basketball/headlines/isaiah-jackson-injury-listed-questionable-for-tuesday-545974)
-**C** Los Angeles Clippers
-Illness
-December 28, 2026
-Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per [Tomer Azarly of ClutchPoints.com](https://x.com/TomerAzarly/status/2137670704531394890).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)[Iffy for Tuesday](https://www.rotowire.com/basketball/headlines/baba-miller-injury-iffy-for-tuesday-545973)
-**F** Los Angeles Clippers
-Foot
-December 28, 2026
-Miller (foot) is questionable for Tuesday's game against Indiana, per [Tomer Azarly of ClutchPoints.com](https://x.com/TomerAzarly/status/2137670704531394890).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)[Questionable for Tuesday](https://www.rotowire.com/basketball/headlines/darius-garland-injury-questionable-for-tuesday-545972)
-**G** Los Angeles Clippers
-Ankle
-December 28, 2026
-Garland (ankle) is questionable for Tuesday's game against Indiana, per [Tomer Azarly of ClutchPoints.com](https://x.com/TomerAzarly/status/2137670704531394890).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Jonathan Kuminga](https://www.rotowire.com/basketball/player/jonathan-kuminga-5287)[Expected to miss time](https://www.rotowire.com/basketball/headlines/jonathan-kuminga-injury-expected-to-miss-time-545971)
-**F** Minnesota Timberwolves
-Shoulder
-December 28, 2026
-Kuminga (shoulder) is expected to miss three to four weeks, per [Shams Charania of ESPN](https://x.com/ShamsCharania/status/2137657744400286059).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Ousmane Dieng](https://www.rotowire.com/basketball/player/ousmane-dieng-5695)[Cleared from injury report](https://www.rotowire.com/basketball/headlines/ousmane-dieng-news-cleared-from-injury-report-545970)
-**F** Milwaukee Bucks
-December 28, 2026
-Dieng (finger) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_45PM.pdf) for Tuesday's game against the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Jaime Jaquez](https://www.rotowire.com/basketball/player/jaime-jaquez-5960)[Remains without timetable](https://www.rotowire.com/basketball/headlines/jaime-jaquez-injury-remains-without-timetable-545969)
-**F** Milwaukee Bucks
-Ankle
-December 28, 2026
-Jaquez (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_45PM.pdf) for Tuesday's game against the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Kyle Kuzma](https://www.rotowire.com/basketball/player/kyle-kuzma-4167)[Ruled out for Tuesday](https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-ruled-out-for-tuesday-545968)
-**F** Milwaukee Bucks
-Abdomen
-December 28, 2026
-Kuzma (oblique) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_45PM.pdf) for Tuesday's game against the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Patrick Williams](https://www.rotowire.com/basketball/player/patrick-williams-5122)[Absent from injury report](https://www.rotowire.com/basketball/headlines/patrick-williams-news-absent-from-injury-report-545965)
-**F** Chicago Bulls
-December 28, 2026
-Williams (hamstring) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Tuesday's game against the Hawks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Trevon Brazile](https://www.rotowire.com/basketball/player/trevon-brazile-6999)[Remains without timetable](https://www.rotowire.com/basketball/headlines/trevon-brazile-injury-remains-without-timetable-545963)
-**F** Denver Nuggets
-Thumb
-December 28, 2026
-Brazile (thumb) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Monday's game against Minnesota.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIN](https://assets.rotowire.com/images/teamlogo/basketball/100MIN.png?v=10)
-[Joan Beringer](https://www.rotowire.com/basketball/player/joan-beringer-6576)[Remaining out Monday](https://www.rotowire.com/basketball/headlines/joan-beringer-injury-remaining-out-monday-545962)
-**C** Minnesota Timberwolves
-Knee
-December 28, 2026
-Beringer (knee) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Monday's game at Denver.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Nic Claxton](https://www.rotowire.com/basketball/player/nic-claxton-4827)[Listed as questionable for Tuesday](https://www.rotowire.com/basketball/headlines/nic-claxton-injury-listed-as-questionable-for-tuesday-545961)
-**C** Chicago Bulls
-Foot
-December 28, 2026
-Claxton (left midfoot sprain) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_03_00PM.pdf) for Tuesday's game against the Hawks.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

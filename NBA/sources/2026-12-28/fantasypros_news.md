@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-28 18:04 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-28 18:34 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,20 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Brandon Ingram](https://images.fantasypros.com/images/players/nba/3167/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandon-ingram.php)
+F - LAC
+[» Rankings](https://www.fantasypros.com/nba/players/brandon-ingram.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/brandon-ingram.php)  
+[» More News](https://www.fantasypros.com/nba/news/brandon-ingram.php)
+[Brandon Ingram (heel) off injury report Tuesday](https://www.fantasypros.com/nba/news/629773/brandon-ingram-heel-off-injury-report-tuesday.php)  
+
+Mon, Dec 28th 6:04pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Brandon Ingram (heel) is off of the injury report for Tuesday’s matchup between the Los Angeles Clippers and Indiana Pacers according to Ohm Youngmisuk. (Source: [Ohm Youngmisuk on Twitter](https://x.com/notoriousohm/status/2137673162783604996?WB=kxO2PY9-qGwO2ZtvjyU&s=46))
+**_Fantasy Impact:_** Ingram is good to go after sitting out Sunday night due to the heel injury, boosting an underwhelming Clippers starting five against the Pacers Tuesday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Patrick Williams](https://images.fantasypros.com/images/players/nba/5132/headshot/100x100.png)](https://www.fantasypros.com/nba/players/patrick-williams.php)
 F - CHI
 [» Rankings](https://www.fantasypros.com/nba/players/patrick-williams.php)  
@@ -271,20 +285,6 @@ By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schomm
 Brandon Miller led the Hornets offense Sunday night, scoring 33 points (10-20 FG, 4-10 3PT, 9-9 FT) while also dishing out four assists and grabbing five rebounds in a 129-123 win over the Heat.
 **_Fantasy Impact:_** Miller continues a solid stretch on both ends of the floor, grabbing two or more rebounds, dishing out three or more assists, and scoring 14 or more points in each of his last five games. The 24-year-old has offered head coach Charles Lee with one of the few reliable options as part of an injury-riddled Charlotte lineup, averaging 20.0 points, 3.2 assists, and 4.7 rebounds per game while posting a usage rate of 29.5% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Caleb Wilson](https://images.fantasypros.com/images/players/nba/6505/headshot/100x100.png)](https://www.fantasypros.com/nba/players/caleb-wilson.php)
-F - CHI
-[» Rankings](https://www.fantasypros.com/nba/players/caleb-wilson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/caleb-wilson.php)  
-[» More News](https://www.fantasypros.com/nba/news/caleb-wilson.php)
-[Caleb Wilson (hand) cleared to play in both games of back-to-back ](https://www.fantasypros.com/nba/news/629740/caleb-wilson-hand-cleared-to-play-both-games-back-to-back.php)  
-
-Mon, Dec 28th 2:51pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Caleb Wilson will play both games of Chicago’s back-to-back set. (Source: [K.C. Johnson on Twitter](https://x.com/KCJHoop/status/2137606445055312181?Dk=4sNn4kixxU_AXPjo0Zo&s=20))
-**_Fantasy Impact:_** Wilson will remain on a minutes restriction. He played 22 minutes in his return from a long absence. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
