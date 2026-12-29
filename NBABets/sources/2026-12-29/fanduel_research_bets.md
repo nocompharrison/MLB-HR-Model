@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-29 18:10 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-29 18:39 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-1h
+2h
 Link
 ![Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F94597d3315c7b6ffce4fb960073342ea935230af-7185x4790.jpg%3Frect%3D439%2C277%2C6746%2C3338%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -46,7 +46,7 @@ Heat at Mavericks — 8:00 p.m. ET
 Davion Mitchell - Points
 Davion Mitchell Under
 U 12.5
--120
+-122
 Dec 30 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-dallas-mavericks-36475668)
 Odds/lines subject to change
 [Davion Mitchell](https://www.nba.com/player/1630558) has averaged 10.9 points over his last 10 games, staying below 13 points in seven of those contests. Despite averaging 34.7 minutes per game this season, Mitchell carries a relatively modest 18.2% usage rate and dishes out 8.6 assists per contest. His role as a facilitator makes the scoring under appealing, particularly if his touches continue to translate into opportunities for teammates rather than shots of his own.
@@ -73,7 +73,7 @@ Rockets at Lakers — 10:30 p.m. ET
 Alperen Sengun - Assists
 Alperen Sengun Over
 O 6.5
--120
+-118
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
 [Alperen Sengun](https://sportsbook.fanduel.com/teams/nba/roster/alperen-engn-2977) is a focal point of the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) offense, posting a 26.8% usage rate while averaging 7.3 assists per game. The big man has dished out at least seven assists in eight of his last 10 games and 20 of 28 appearances this season. While the [Los Angeles Lakers](https://www.fanduel.com/research/lakers-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-29-2026) represent a challenging matchup for centers as passers, Sengun operates as an atypical offensive hub at the position, and the narrow 1.5-point spread should help keep his minutes intact.
@@ -118,7 +118,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
-1h
+2h
 NBA prop bets to target today. What are the best player props for Tuesday?
 [](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -128,7 +128,7 @@ Get today's best NBA picks and predictions for Tuesday, December 29, including s
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Heat vs. Mavericks Prediction, Picks and Prop Bets (Dec. 29)](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
-2h
+3h
 Heat vs. Mavs best bets and picks for today.
 [](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -184,7 +184,7 @@ The [Indiana Pacers](https://sportsbook.fanduel.com/teams/nba/indiana-pacers/odd
 Heat at Mavericks — 8:00 p.m. ET
 Moneyline
 Miami Heat
--126
+-132
 Dec 30 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-dallas-mavericks-36475668)
 Odds/lines subject to change
 The [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/odds) have a better luck-adjusted net rating (+2.9) than the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/odds) (+1.7), despite Dallas holding the edge in unadjusted net rating. Miami's opponents have shot 38.3% from three, well above the league average of 35.5%, suggesting its defensive results may improve with more neutral shooting variance. The Heat also rank sixth in effective field goal percentage (55.1%) and first in pace (102.6), and Dallas will be without [Kyrie Irving](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster), [Dereck Lively II](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster) and [P.J. Washington](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster). With Miami's rotation in much better shape, there is a case for taking the Heat at plus money even on the road.
@@ -201,8 +201,8 @@ Despite a 21-11 record, the [Philadelphia 76ers](https://sportsbook.fanduel.com/
 Rockets at Lakers — 10:30 p.m. ET
 Spread
 Houston Rockets
--1.5
--114
+-2.5
+-106
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
 The [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/odds) own a +6.2 luck-adjusted net rating, compared to +3.9 for the [Los Angeles Lakers](https://sportsbook.fanduel.com/teams/nba/los-angeles-lakers/odds), and Houston leads the league in effective field goal percentage (56.1%). The Rockets also rank second in offensive rebound percentage (31.6%), which is especially relevant against a Lakers team allowing opponents to collect 30.5% of available offensive boards (29th). [Luka Doncic](https://sportsbook.fanduel.com/teams/nba/los-angeles-lakers/roster) is questionable with a quad contusion after missing the last two games. Houston's ability to generate extra possessions and the uncertainty surrounding Doncic make the Rockets appealing against the spread.
@@ -229,7 +229,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
-1h
+2h
 NBA prop bets to target today. What are the best player props for Tuesday?
 [](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -239,7 +239,7 @@ Get today's best NBA picks and predictions for Tuesday, December 29, including s
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Heat vs. Mavericks Prediction, Picks and Prop Bets (Dec. 29)](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
-2h
+3h
 Heat vs. Mavs best bets and picks for today.
 [](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -264,7 +264,7 @@ START YOUR OWN WINNING STREAK
 # Heat vs. Mavericks Prediction, Picks and Prop Bets (Dec. 29)
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-2h
+3h
 Link
 ![Heat vs. Mavericks Prediction, Picks and Prop Bets \(Dec. 29\)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7cca41c88cbfa15b2efc75fee55c0936dc8b3cbd-4157x2771.jpg%3Frect%3D0%2C358%2C4157%2C2057%26w%3D964%26h%3D477&w=1920&q=100)
 **Heat vs. Mavericks Top Bets at a Glance**
@@ -320,7 +320,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
-1h
+2h
 NBA prop bets to target today. What are the best player props for Tuesday?
 [](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -330,7 +330,7 @@ Get today's best NBA picks and predictions for Tuesday, December 29, including s
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Heat vs. Mavericks Prediction, Picks and Prop Bets (Dec. 29)](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
-2h
+3h
 Heat vs. Mavs best bets and picks for today.
 [](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -403,8 +403,8 @@ Despite a 21-11 record, the [Philadelphia 76ers](https://sportsbook.fanduel.com/
 Rockets at Lakers — 10:30 p.m. ET
 Spread
 Houston Rockets
--1.5
--114
+-2.5
+-106
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
 The [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/odds) own a +6.2 luck-adjusted net rating, compared to +3.9 for the [Los Angeles Lakers](https://sportsbook.fanduel.com/teams/nba/los-angeles-lakers/odds), and Houston leads the league in effective field goal percentage (56.1%). The Rockets also rank second in offensive rebound percentage (31.6%), which is especially relevant against a Lakers team allowing opponents to collect 30.5% of available offensive boards (29th). [Luka Doncic](https://sportsbook.fanduel.com/teams/nba/los-angeles-lakers/roster) is questionable with a quad contusion after missing the last two games. Houston's ability to generate extra possessions and the uncertainty surrounding Doncic make the Rockets appealing against the spread.
@@ -431,7 +431,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
-1h
+2h
 NBA prop bets to target today. What are the best player props for Tuesday?
 [](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -441,7 +441,7 @@ Get today's best NBA picks and predictions for Tuesday, December 29, including s
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Heat vs. Mavericks Prediction, Picks and Prop Bets (Dec. 29)](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
-2h
+3h
 Heat vs. Mavs best bets and picks for today.
 [](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -466,7 +466,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 5 Best NBA Player Prop Bets for Tuesday, Dec. 29
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-9h
+10h
 Link
 ![NBA Props Today: 5 Best NBA Player Prop Bets for Tuesday, Dec. 29](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fce5b80bae90273b54d916951b75587fac539b6e7-8304x5536.jpg%3Frect%3D0%2C322%2C8304%2C4109%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -497,7 +497,7 @@ Heat at Mavericks — 8:00 p.m. ET
 Davion Mitchell - Points
 Davion Mitchell Under
 U 12.5
--120
+-122
 Dec 30 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-dallas-mavericks-36475668)
 Odds/lines subject to change
 [Davion Mitchell](https://www.nba.com/player/1630558) has averaged 10.9 points over his last 10 games, staying below 13 points in seven of those contests. Despite averaging 34.7 minutes per game this season, Mitchell carries a relatively modest 18.2% usage rate and dishes out 8.6 assists per contest. His role as a facilitator makes the scoring under appealing, particularly if his touches continue to translate into opportunities for teammates rather than shots of his own.
@@ -524,7 +524,7 @@ Rockets at Lakers — 10:30 p.m. ET
 Alperen Sengun - Assists
 Alperen Sengun Over
 O 6.5
--120
+-118
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
 [Alperen Sengun](https://sportsbook.fanduel.com/teams/nba/roster/alperen-engn-2977) is a focal point of the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) offense, posting a 26.8% usage rate while averaging 7.3 assists per game. The big man has dished out at least seven assists in eight of his last 10 games and 20 of 28 appearances this season. While the [Los Angeles Lakers](https://www.fanduel.com/research/lakers-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-29-2026) represent a challenging matchup for centers as passers, Sengun operates as an atypical offensive hub at the position, and the narrow 1.5-point spread should help keep his minutes intact.
@@ -569,7 +569,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
-1h
+2h
 NBA prop bets to target today. What are the best player props for Tuesday?
 [](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -579,7 +579,7 @@ Get today's best NBA picks and predictions for Tuesday, December 29, including s
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Heat vs. Mavericks Prediction, Picks and Prop Bets (Dec. 29)](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
-2h
+3h
 Heat vs. Mavs best bets and picks for today.
 [](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -604,16 +604,16 @@ START YOUR OWN WINNING STREAK
 # NBA Predictions, Odds and Betting Lines - December 29
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-24h
+1d
 Link
 ![NBA Predictions, Odds and Betting Lines - December 29](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc021d29dfc1a1b260e592ef7ee8bd2c32e7c3079-7447x4965.jpg%3Frect%3D0%2C641%2C7447%2C3685%26w%3D964%26h%3D477&w=1920&q=100)
-The Orlando Magic versus the Charlotte Hornets is one of many strong options on today's NBA slate.
-Ahead of today's NBA action, get a sneak peek at the odds right here.
+The NBA schedule today should provide some fireworks. The outings include the Orlando Magic playing the Charlotte Hornets at Spectrum Center.
+Ahead of today's NBA action, get a sneak peek at the betting odds right here.
 ### Indiana Pacers vs. Los Angeles Clippers
   * **Projected Favorite:** Pacers (60.32% win probability)
   * **Spread:** Pacers (-9.5)
-  * **Total:** 221.5
-  * **Moneyline:** Pacers -405, Clippers +320
+  * **Total:** 220.5
+  * **Moneyline:** Pacers -370, Clippers +295
   * **Time:** 7:00 PM ET
   * **TV Channel:** DAZN-IND, ClipperVision
 
@@ -622,8 +622,8 @@ Ahead of today's NBA action, get a sneak peek at the odds right here.
 ### Charlotte Hornets vs. Orlando Magic
   * **Projected Favorite:** Hornets (54.79% win probability)
   * **Spread:** Hornets (-1.5)
-  * **Total:** 202.5
-  * **Moneyline:** Hornets -116, Magic -102
+  * **Total:** 203.5
+  * **Moneyline:** Hornets -118, Magic +100
   * **Time:** 7:00 PM ET
   * **TV Channel:** WAXN, DAZN-CHA, WRDQ, DAZN-ORL
 
@@ -633,7 +633,7 @@ Ahead of today's NBA action, get a sneak peek at the odds right here.
   * **Projected Favorite:** Hawks (76.49% win probability)
   * **Spread:** Hawks (-5.5)
   * **Total:** 233.5
-  * **Moneyline:** Hawks -210, Bulls +176
+  * **Moneyline:** Hawks -215, Bulls +180
   * **Time:** 7:00 PM ET
   * **TV Channel:** WANF, Peachtree Sports Network, CHSN, CHSN App, Prime-ATL
 
@@ -653,7 +653,7 @@ Ahead of today's NBA action, get a sneak peek at the odds right here.
   * **Projected Favorite:** Spurs (63.25% win probability)
   * **Spread:** Spurs (-4.5)
   * **Total:** 218.5
-  * **Moneyline:** Spurs -188, Grizzlies +156
+  * **Moneyline:** Spurs -178, Grizzlies +150
   * **Time:** 8:00 PM ET
   * **TV Channel:** DAZN-MEM, DAZN-SAS
 
@@ -661,9 +661,9 @@ Ahead of today's NBA action, get a sneak peek at the odds right here.
 [Bet on Memphis Grizzlies vs. San Antonio Spurs with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
 ### Dallas Mavericks vs. Miami Heat
   * **Projected Favorite:** Mavericks (57.36% win probability)
-  * **Spread:** Heat (-1.5)
+  * **Spread:** Heat (-2.5)
   * **Total:** 230.5
-  * **Moneyline:** Heat -126, Mavericks +108
+  * **Moneyline:** Heat -130, Mavericks +110
   * **Time:** 8:00 PM ET
   * **TV Channel:** NBC/Peacock
 
@@ -671,9 +671,9 @@ Ahead of today's NBA action, get a sneak peek at the odds right here.
 [Bet on Dallas Mavericks vs. Miami Heat with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
 ### Portland Trail Blazers vs. Brooklyn Nets
   * **Projected Favorite:** Trail Blazers (76.75% win probability)
-  * **Spread:** Trail Blazers (-8.5)
-  * **Total:** 222.5
-  * **Moneyline:** Trail Blazers -370, Nets +295
+  * **Spread:** Trail Blazers (-9.5)
+  * **Total:** 223.5
+  * **Moneyline:** Trail Blazers -390, Nets +310
   * **Time:** 10:00 PM ET
   * **TV Channel:** KUNP, BlazerVision, YES, DAZN-YES
 
@@ -682,8 +682,8 @@ Ahead of today's NBA action, get a sneak peek at the odds right here.
 ### Sacramento Kings vs. Philadelphia 76ers
   * **Projected Favorite:** 76ers (71.16% win probability)
   * **Spread:** 76ers (-8.5)
-  * **Total:** 229.5
-  * **Moneyline:** 76ers -350, Kings +280
+  * **Total:** 227.5
+  * **Moneyline:** 76ers -375, Kings +300
   * **Time:** 10:00 PM ET
   * **TV Channel:** NBCS-CA, PCK-SAC, NBCS-PH+, PCK-PHI
 
@@ -692,8 +692,8 @@ Ahead of today's NBA action, get a sneak peek at the odds right here.
 ### Los Angeles Lakers vs. Houston Rockets
   * **Projected Favorite:** Lakers (54.29% win probability)
   * **Spread:** Rockets (-1.5)
-  * **Total:** 225.5
-  * **Moneyline:** Rockets -120, Lakers +102
+  * **Total:** 224.5
+  * **Moneyline:** Rockets -126, Lakers +108
   * **Time:** 10:30 PM ET
   * **TV Channel:** NBC/Peacock, Spectrum SportsNet, Spectrum SportsNet+, SCHN, SCHN+
 
@@ -707,7 +707,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
-1h
+2h
 NBA prop bets to target today. What are the best player props for Tuesday?
 [](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
@@ -717,7 +717,7 @@ Get today's best NBA picks and predictions for Tuesday, December 29, including s
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Heat vs. Mavericks Prediction, Picks and Prop Bets (Dec. 29)](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
-2h
+3h
 Heat vs. Mavs best bets and picks for today.
 [](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
 [NBA](https://www.fanduel.com/research/nba)

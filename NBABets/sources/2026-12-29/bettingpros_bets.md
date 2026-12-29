@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-29 18:10 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-29 18:39 ET -->
 
 
 ---
@@ -52,7 +52,6 @@ Phil Wood's picks are Cooper Flagg 31+ points (-104), Thunder team total over 11
 ### **How does Luka Dončić's status affect the Rockets vs. Lakers under?**
 Dončić is questionable. Wood expects the Lakers to struggle to reach 100 if he sits and to finish below 110 even if he plays.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
