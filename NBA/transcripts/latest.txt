@@ -1,6 +1,6 @@
-# NBA transcripts | 2026-12-29 | updated 2026-12-29 18:08 ET
+# NBA transcripts | 2026-12-29 | updated 2026-12-29 18:37 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 18 files in NBA/transcripts/2026-12-29:
+# 19 files in NBA/transcripts/2026-12-29:
 NBA/transcripts/2026-12-29/0J2YR8-pK3U_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Tuesday_12_29_Buckets_Podcast.txt
 NBA/transcripts/2026-12-29/0J6EamPblnY_LockedOnNBA_Why_Boston_Celtics_Stunning_Run_Is_More_Than_Just_Jayson_Tatum_s_Brill.txt
 NBA/transcripts/2026-12-29/0veOtHeJCQk_PickDawgz_NBA_Picks_Predictions_For_Today_Tuesday_12_29_26_FREE_NBA_Best_Bets_an.txt
@@ -17,6 +17,7 @@ NBA/transcripts/2026-12-29/fsh30hulV-s_FantasyAlarm_NBA_DFS_DraftKings_Preview_T
 NBA/transcripts/2026-12-29/h2By57RDhQ0_SportsLine_NBA_Picks_Today_BEST_BETS_for_Tuesday_s_Games.txt
 NBA/transcripts/2026-12-29/i-mzgM5VIxg_LockedOnNBA_CAVS_POSTCAST_The_Cleveland_Cavaliers_Win_Streak_ENDS_At_the_Hands_of.txt
 NBA/transcripts/2026-12-29/juJaKFlzy7A_KrisFDHelp_NBA_FanDuel_Top_Plays_12_29_26.txt
+NBA/transcripts/2026-12-29/phkhFlONJ6k_SportsLine_NBA_Picks_College_Basketball_Bets_NHL_Early_Edge.txt
 NBA/transcripts/2026-12-29/wJlPFeWn4BI_WagerTalk_TUESDAY_NBA_Picks_76ers_vs_Kings_Rockets_vs_Lakers_Steve_Merril.txt
 NBA/transcripts/2026-12-29/yxtymsIn3fY_CallingOurShot_Tuesday_s_NBA_Best_Picks_and_Predictions_for_December_29th.txt
 
@@ -27,13 +28,13 @@ NONE    channel SGPNPropcast: nothing new in the date window (or everything alre
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
 UPCOMING WagerTalk or_cETfNE6Y NBA Picks Today: 6 Wednesday Games & Best Bets | Profit Pick  (not aired yet - scheduled for 12/30/26 1:30PM)
 UPCOMING WagerTalk yFDqOiZWpuI NBA Picks Today: 6 Wednesday Games & Best Bets | Profit Pick  (not aired yet - scheduled for 12/30/26 1:30PM)
-NOCAPS  WagerTalk SjOCQUqNuwA NBA Picks Today: 9 Tuesday Games & Best Bets | Profit Picks   (no captions; Groq: live stream still processing - audio not final yet)
 UPCOMING RotoGrinders w-kOMnCWPLU NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/30/2  (not aired yet - scheduled for 12/30/26 5:45PM)
 NOCAPS  RotoGrinders ARPjJBvJTVk NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/29/2  (no captions; Groq: still live - audio not final yet)
 NOCAPS  ShipItNation q9TOaIFENIo NBA DFS Picks Today Tuesday 12/29 | NBA DFS Process | DraftK  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
 NOCAPS  DFSArmy Sv7rYGELluE NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 DEFER   Stokastic Io0Qu1tZxJc NBA DFS Strategy Monday 1/4/27 | DraftKings & FanDuel NBA Li  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
+DEFER   Stokastic jis8DN1ODUA NBA DFS Live Before Lock (Tuesday 12/29/26) | DraftKings & F  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
 DEFER   Stokastic umJYXC4g8m0 NBA DFS Live Before Lock (Monday 12/28/26) | DraftKings & Fa  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
 UPCOMING Stokastic EIkt6sz0wnE NBA DFS Strategy Friday 1/1/27 | DraftKings & FanDuel NBA Li  (not aired yet - scheduled for 01/01/27 9:00AM)
 UPCOMING Stokastic ElwR61p5zzI NBA DFS Live Before Lock (Friday 1/1/27) | DraftKings & FanD  (not aired yet - scheduled for 01/01/27 6:30PM)
@@ -48,7 +49,7 @@ UPCOMING JayMoney 6xphVM6iXNU Late Night Members Show Wednesday Early NBA Picks 
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 UPCOMING SportsLine U71_CF7qEvE College Football Playoff Picks + NBA Bets + NHL | Early Edge  (not aired yet - scheduled for 12/30/26 10:00AM)
-NOCAPS  SportsLine phkhFlONJ6k NBA Picks + College Basketball Bets + NHL | Early Edge  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
+NEW     NBA/transcripts/2026-12-29/phkhFlONJ6k_SportsLine_NBA_Picks_College_Basketball_Bets_NHL_Early_Edge.txt  (8,017 words)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
@@ -56,4 +57,5 @@ NOCAPS  FantasyAlarm 7AOnCKucIPc NBA DFS Picks Today 12/29 DraftKings Lineup Str
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
