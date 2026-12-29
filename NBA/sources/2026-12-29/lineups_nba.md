@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-29 16:06 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-29 18:06 ET -->
 
 
 ---
@@ -2142,16 +2142,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
- Loading notifications... 
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)27 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2159,23 +2159,23 @@ Your command centre for offers
 
  Our best NBA player prop picks for tonight’s games with plays on Zion Williamson, Jalen Suggs and Daniel Gafford. 
 
-![Image 24: Zion Williamson](https://www.lineups.com/wp-content/uploads/2026/12/Zion-Williamson-760x400.jpg)
+![Image 26: Zion Williamson](https://www.lineups.com/wp-content/uploads/2026/12/Zion-Williamson-760x400.jpg)
 
-![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+![Image 27: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
 4 mins read Published: Dec. 26, 2026 Updated: Dec. 26, 2026
 
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/&title=NBA%20Player%20Props%20Today:%20Zion%20Williamson,%20Jalen%20Suggs%20and%20Daniel%20Gafford%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Zion%20Williamson,%20Jalen%20Suggs%20and%20Daniel%20Gafford%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/)
+[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/&title=NBA%20Player%20Props%20Today:%20Zion%20Williamson,%20Jalen%20Suggs%20and%20Daniel%20Gafford%20Best%20Bets)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Zion%20Williamson,%20Jalen%20Suggs%20and%20Daniel%20Gafford%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/)
 
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 35: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
 
 After an exciting Christmas Day slate, we’re set for an eight-game Saturday encore. There are plenty of big names taking the floor, including some that are benefitting from key injuries on their squads.
 
-[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
+[![Image 36: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -2263,27 +2263,27 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 37: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
 
 [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
 #### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 38: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 39: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 40: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 41: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
@@ -2294,7 +2294,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 42: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 43: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -2309,7 +2309,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 44: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2319,7 +2319,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 45: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2329,7 +2329,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 46: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2339,7 +2339,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 47: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2349,7 +2349,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 48: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2359,7 +2359,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 49: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 

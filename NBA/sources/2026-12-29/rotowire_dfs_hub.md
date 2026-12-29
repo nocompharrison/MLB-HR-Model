@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-29 16:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-29 18:06 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Tuesday, December 29 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (18) All NBA news Atlanta Hawks (CHI @ ATL) Brooklyn Nets (BKN @ POR) Charlotte Hornets (ORL @ CHA) Chicago Bulls (CHI @ ATL) Dallas Mavericks (MIA @ DAL) Houston Rockets (HOU @ LAL) Indiana Pacers (LAC @ IND) Los Angeles Clippers (LAC @ IND) Los Angeles Lakers (HOU @ LAL) Memphis Grizzlies (SAN @ MEM) Miami Heat (MIA @ DAL) Milwaukee Bucks (MIL @ OKC) Oklahoma City Thunder (MIL @ OKC) Orlando Magic (ORL @ CHA) Philadelphia 76ers (PHI @ SAC) Portland Trail Blazers (BKN @ POR) Sacramento Kings (PHI @ SAC) San Antonio Spurs (SAN @ MEM)
-Houston RocketsHOU @ LAL - 10:30 PM ET
-**[Tari Eason](https://www.rotowire.com/basketball/player/tari-eason-5704)** _F_ Q3:34 PM ET
-#### Listed as questionable
-Eason (thigh) is questionable for Tuesday's game against the Lakers.
-Analysis
-Eason is a late addition to the injury report for the first part of this back-to-back set. If he misses his first contest of the season, Marcus Smart and Reed Sheppard would both be asked to step up for the Rockets on Tuesday.
 Charlotte HornetsORL @ CHA - 7:00 PM ET
-**[Kon Knueppel](https://www.rotowire.com/basketball/player/kon-knueppel-6540)** _F_ OUT2:33 PM ET
-#### Returns to team practice
-Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte.
+**[Naz Reid](https://www.rotowire.com/basketball/player/naz-reid-4806)** _C_ _Top_ 5:54 PM ET
+#### Good to go Tuesday
+Reid (knee) is available for Tuesday's game against the Magic.
 Analysis
-Knueppel was previously limited to individual work while recovering from a left hamstring strain, so this marks another step forward in his recovery. The sharpshooter is moving closer to game action, though no timeline for his return is being provided by Charlotte. Until Knueppel is finally cleared to play, Grayson Allen should be rostered in most fantasy leagues.
-Charlotte HornetsORL @ CHA - 7:00 PM ET
-**[Coby White](https://www.rotowire.com/basketball/player/coby-white-4801)** _G_ OUT _Top_ 2:29 PM ET
-#### Will be re-evaluated in two weeks
-White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte.
-Analysis
-With White already sidelined by the groin issue, this update provides a firmer recovery checkpoint and suggests his absence will continue into January. His continued time away would keep Charlotte short a backcourt scorer and leave additional minutes available, particularly for Dennis Schroder and Christian Anderson.
-Orlando MagicORL @ CHA - 7:00 PM ET
-**[Jase Richardson](https://www.rotowire.com/basketball/player/jase-richardson-6545)** _G_ 2:12 PM ET
+Reid sat out Sunday's win over Miami due to right patellar tendinopathy in his knee, but he'll make his return from the short stint on the sidelines. Over his last five games, Reid is averaging 22.6 points, 10.2 rebounds, 3.8 assists, 1.2 steals, 1.2 blocks and 3.2 threes in 37.2 minutes.
+Los Angeles ClippersLAC @ IND - 7:00 PM ET
+**[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)** _F_ 5:53 PM ET
 #### Available Tuesday
-Richardson (concussion) will be available for Tuesday's game at Charlotte, per Jason Beede of the Orlando Sentinel.
+Miller (foot) is available for Tuesday's game at Indiana.
 Analysis
-With Richardson now cleared, he can return after missing time in the league's concussion protocol. His availability should have only a limited effect on Orlando's backcourt rotation based on his recent role.
-Milwaukee BucksMIL @ OKC - 8:00 PM ET
-**[Ryan Rollins](https://www.rotowire.com/basketball/player/ryan-rollins-5668)** _G_ OUT1:08 PM ET
+Miller will return from a one-game absence due to right foot soreness. Through nine appearances in December (three starts), the rookie second-rounder has averaged 8.2 points, 5.2 rebounds, 1.9 assists and 1.0 blocks across 21.9 minutes per contest.
+Charlotte HornetsORL @ CHA - 7:00 PM ET
+**[Moussa Diabate](https://www.rotowire.com/basketball/player/moussa-diabate-5708)** _C_ 5:51 PM ET
+#### Will play Tuesday
+Diabate (concussion-like symptoms) is available for Tuesday's game against the Magic.
+Analysis
+Diabate missed Charlotte's last three games due to concussion-like symptoms, but he's ready to roll at home versus Orlando. Naz Reid (knee) is also available, which likely means less playing time for both Ryan Kalkbrenner and Hannes Steinbach.
+Los Angeles ClippersLAC @ IND - 7:00 PM ET
+**[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)** _C_ 5:50 PM ET
+#### Available Tuesday
+Jackson (illness) is available for Tuesday's game against the Pacers.
+Analysis
+Jackson is set to return Tuesday following a four-game absence with an illness. His presence complicates matters for Yanic Konan Niederhauser, who's been trying to carve out a permanent place in the Clippers' center rotation behind Brook Lopez.
+Los Angeles ClippersLAC @ IND - 7:00 PM ET
+**[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)** _G_ OUT _Top_ 5:50 PM ET
 #### Ruled out Tuesday
-Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.
+Garland (ankle) has been ruled out for Tuesday's game at Indiana.
 Analysis
-Rollins' next chance to play comes Thursday in Atlanta. Kasparas Jakucionis should play a much larger role in the Bucks' backcourt Tuesday.
-Show 5 more (16 remaining)
+Garland will remain on the inactive list for a third consecutive contest due to a left ankle sprain, and his next opportunity to play will come Thursday at Cleveland. With the veteran floor general sidelined, Keaton Wagler and Jalen Pickett will likely see increased playing time.
+Show 5 more (29 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -66,7 +66,7 @@ BullsExpectedAway
 _Implied_**114.0** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Nic ClaxtonP  | -  | 22.2  |  
+| C  | Nic Claxton  | -  | 22.2  |  
 | PF  | Matas Buzelis  | $6,200  | 27.8  |  
 | PG  | Josh Giddey  | $7,500  | 35.2  |  
 | SF  | Isaac Okoro  | $4,000  | 17.3  |  
@@ -91,16 +91,16 @@ Main slatesMain - 9 games - 7:00 PMMain - 3 games - 10:00 PMMain - 3 games - 8:0
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Kasparas JakucionisMIL - PG  | @ OKC  | $3,700  | 24  | 23.4  | **6.32**  |  
-| 2  |  Joel EmbiidQPHI - C  | @ SAC  | $7,900  | 35  | 47.3  | **5.99**  |  
+| 1  |  Dominick BarlowPHI - PF  | @ SAC  | $3,500  | 25  | 22.5  | **6.44**  |  
+| 2  |  Kasparas JakucionisMIL - PG  | @ OKC  | $3,700  | 24  | 23.4  | **6.31**  |  
 | 3  |  Santi AldamaDAL - PF  | vs MIA  | $4,200  | 25  | 25.0  | **5.96**  |  
-| 4  |  Morez JohnsonDAL - PF  | vs MIA  | $5,000  | 30  | 29.0  | **5.80**  |  
-| 5  |  Tyrese MaxeyPHI - PG  | @ SAC  | $8,100  | 39  | 47.0  | **5.80**  |  
-| 6  |  LeBron JamesQPHI - PF  | @ SAC  | $7,800  | 37  | 45.2  | **5.79**  |  
-| 7  |  VJ EdgecombePHI - PG  | @ SAC  | $6,400  | 39  | 35.7  | **5.57**  |  
-| 8  |  Brayden BurriesMIL - PG  | @ OKC  | $6,200  | 32  | 33.6  | **5.42**  |  
-| 9  |  Kel'el WareMIL - PF  | @ OKC  | $7,000  | 31  | 37.0  | **5.29**  |  
-| 10  |  Pascal SiakamQIND - PF  | vs LAC  | $7,600  | 34  | 40.1  | **5.28**  |  
+| 4  |  Morez JohnsonDAL - PF  | vs MIA  | $5,000  | 30  | 29.0  | **5.81**  |  
+| 5  |  Joel EmbiidQPHI - C  | @ SAC  | $7,900  | 31  | 42.9  | **5.43**  |  
+| 6  |  Brayden BurriesMIL - PG  | @ OKC  | $6,200  | 32  | 33.5  | **5.40**  |  
+| 7  |  Kel'el WareMIL - PF  | @ OKC  | $7,000  | 30  | 37.0  | **5.28**  |  
+| 8  |  Pascal SiakamIND - PF  | vs LAC  | $7,600  | 34  | 40.1  | **5.27**  |  
+| 9  |  Isaiah HartensteinOKC - C  | vs MIL  | $6,600  | 30  | 34.7  | **5.26**  |  
+| 10  |  Victor WembanyamaSAS - C  | @ MEM  | $12,000  | 33  | 62.8  | **5.24**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -118,27 +118,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)OkoroWembanyamaChampagnieAldamaSmallEmbiid
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)BarlowLaRaviaWareSmallWembanyamaAldamaEmbiid
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** CHI@ATL, BKN@POR, ORL@CHA, MIA@DAL, HOU@LAL, LAC@IND, SAS@MEM, MIL@OKC, PHI@SAC  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Isaac OkoroCHI · SG/SF · CHI@ATL  | $4,000  | 2.3  | 17.3  | **31.3**  |   | +5.4  | +29  | 94  |  
-| 2  |  Victor WembanyamaSAS · C · SAS@MEM  | $12,000  | 30.0  | 62.8  | **82.7**  |   | +6.0  | +16  | 91  |  
-| 3  |  Julian ChampagnieSAS · SG/SF · SAS@MEM  | $5,300  | 5.6  | 23.5  | **38.6**  |   | +4.5  | +19  | 90  |  
-| 4  |  Santi AldamaDAL · PF/C · MIA@DAL  | $4,200  | 5.2  | 25.0  | **37.2**  |   | +10.1  | +10  | 90  |  
-| 5  |  Javon SmallMEM · PG/SG · SAS@MEM  | $3,700  | 0.5  | 15.7  | **27.5**  |   | +3.6  | +28  | 89  |  
-| 6  |  Joel EmbiidPHI · C · PHI@SAC  | $7,900  | 19.8  | 47.3  | **63.6**  |   | +13.0  | +9  | 89  |  
-| 7  |  Dennis SchroderCHA · PG/SG · ORL@CHA  | $4,700  | 5.8  | 21.8  | **35.8**  |   | +5.5  | +12  | 87  |  
-| 8  |  Tari EasonHOU · SF/PF · HOU@LAL  | $5,300  | 3.7  | 24.9  | **37.7**  |   | +3.5  | +18  | 87  |  
-| 9  |  LeBron JamesPHI · PF · PHI@SAC  | $7,800  | 21.8  | 45.2  | **63.3**  |   | +13.3  | +6  | 86  |  
-| 10  |  Mikel BrownBKN · PG · BKN@POR  | $5,700  | 8.8  | 28.1  | **42.8**  |   | +6.2  | +9  | 85  |  
-| 11  |  Kel'el WareMIL · PF/C · MIL@OKC  | $7,000  | 14.2  | 37.0  | **52.5**  |   | +7.6  | +7  | 85  |  
-| 12  |  Klay ThompsonMIA · SG/SF · MIA@DAL  | $4,600  | 6.5  | 22.0  | **35.8**  |   | +6.1  | +8  | 83  |  
-| 13  |  Kentavious Caldwell-PopePHI · SG/SF · PHI@SAC  | $3,100  | 0.0  | 12.2  | **22.0**  |   | +1.9  | +22  | 82  |  
-| 14  |  Nikola VucevicORL · PF/C · ORL@CHA  | $5,500  | 7.0  | 23.4  | **38.5**  |   | +3.1  | +13  | 82  |  
-| 15  |  Zaccharie RisacherDAL · SG/SF · MIA@DAL  | $5,100  | 4.3  | 23.3  | **35.8**  |   | +3.0  | +13  | 82  |  
+| 1  |  Dominick BarlowPHI · PF/C · PHI@SAC  | $3,500  | 5.7  | 22.5  | **37.9**  |   | +15.1  | +19  | 99  |  
+| 2  |  Jake LaRaviaLAL · SF/PF · HOU@LAL  | $4,500  | 2.8  | 18.9  | **33.0**  |   | +3.9  | +27  | 92  |  
+| 3  |  Kel'el WareMIL · PF/C · MIL@OKC  | $7,000  | 14.3  | 37.0  | **54.5**  |   | +9.4  | +13  | 91  |  
+| 4  |  Javon SmallMEM · PG/SG · SAS@MEM  | $3,700  | 0.5  | 15.8  | **27.5**  |   | +3.5  | +28  | 91  |  
+| 5  |  Victor WembanyamaSAS · C · SAS@MEM  | $12,000  | 30.0  | 62.8  | **81.5**  |   | +4.4  | +15  | 90  |  
+| 6  |  Santi AldamaDAL · PF/C · MIA@DAL  | $4,200  | 5.2  | 25.0  | **37.2**  |   | +9.9  | +10  | 89  |  
+| 7  |  Egor DeminBKN · PG/SG · BKN@POR  | $4,100  | 3.5  | 17.8  | **30.5**  |   | +3.9  | +15  | 88  |  
+| 8  |  Tari EasonHOU · SF/PF · HOU@LAL  | $5,300  | 3.7  | 24.9  | **37.7**  |   | +3.4  | +18  | 88  |  
+| 9  |  Joel EmbiidPHI · C · PHI@SAC  | $7,900  | 22.3  | 42.9  | **64.1**  |   | +13.2  | +9  | 88  |  
+| 10  |  Dennis SchroderCHA · PG/SG · ORL@CHA  | $4,700  | 5.8  | 21.8  | **35.8**  |   | +5.4  | +12  | 88  |  
+| 11  |  Mikel BrownBKN · PG · BKN@POR  | $5,700  | 8.8  | 28.1  | **42.8**  |   | +6.0  | +9  | 85  |  
+| 12  |  Cedric CowardMEM · SG · SAS@MEM  | $7,600  | 13.4  | 34.4  | **52.4**  |   | +3.5  | +13  | 84  |  
+| 13  |  Dean WadePHI · SF/PF · PHI@SAC  | $3,600  | 3.5  | 17.9  | **29.3**  |   | +5.9  | +8  | 84  |  
+| 14  |  Julian ChampagnieSAS · SG/SF · SAS@MEM  | $5,300  | 5.6  | 23.5  | **37.3**  |   | +3.1  | +14  | 83  |  
+| 15  |  Marcus SmartHOU · PG/SG · HOU@LAL  | $3,700  | 0.5  | 15.6  | **26.0**  |   | +2.0  | +19  | 83  |  
 Show all 163 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 9 games slate · 2026-12-29.
 ## **NBA Injury Report**

@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-29 16:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-29 18:06 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,147 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Naz Reid](https://www.rotowire.com/basketball/player/naz-reid-4806)[Good to go Tuesday](https://www.rotowire.com/basketball/headlines/naz-reid-news-good-to-go-tuesday-546146)
+**C** Charlotte Hornets
+December 29, 2026
+Reid (knee) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf) for Tuesday's game against the Magic.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
+[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)[Available Tuesday](https://www.rotowire.com/basketball/headlines/baba-miller-news-available-tuesday-546145)
+**F** Los Angeles Clippers
+December 29, 2026
+Miller (foot) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf) for Tuesday's game at Indiana.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Moussa Diabate](https://www.rotowire.com/basketball/player/moussa-diabate-5708)[Will play Tuesday](https://www.rotowire.com/basketball/headlines/moussa-diabate-news-will-play-tuesday-546144)
+**C** Charlotte Hornets
+December 29, 2026
+Diabate (concussion-like symptoms) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf) for Tuesday's game against the Magic.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
+[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)[Available Tuesday](https://www.rotowire.com/basketball/headlines/isaiah-jackson-news-available-tuesday-546143)
+**C** Los Angeles Clippers
+December 29, 2026
+Jackson (illness) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf) for Tuesday's game against the Pacers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
+[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)[Ruled out Tuesday](https://www.rotowire.com/basketball/headlines/darius-garland-injury-ruled-out-tuesday-546142)
+**G** Los Angeles Clippers
+Ankle
+December 29, 2026
+Garland (ankle) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf) for Tuesday's game at Indiana.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)[Probable for Wednesday](https://www.rotowire.com/basketball/headlines/landry-shamet-injury-probable-for-wednesday-546141)
+**G** New York Knicks
+Calf
+December 29, 2026
+Shamet (calf) is [listed as probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_30PM.pdf) for Wednesday's game against the Jazz.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Miles McBride](https://www.rotowire.com/basketball/player/miles-mcbride-5402)[Still sidelined](https://www.rotowire.com/basketball/headlines/miles-mcbride-injury-still-sidelined-546140)
+**G** New York Knicks
+Groin
+December 29, 2026
+McBride (groin) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_30PM.pdf) for Wednesday's game against the Jazz.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Jarace Walker](https://www.rotowire.com/basketball/player/jarace-walker-5933)[Suiting up Tuesday](https://www.rotowire.com/basketball/headlines/jarace-walker-news-suiting-up-tuesday-546139)
+**F** Indiana Pacers
+December 29, 2026
+Walker (illness) is available for Tuesday's game against the Clippers, [Alex Golden of SI.com](https://x.com/AlexGoldenNBA/status/2138037631816782001?WB=Snq22A3UZ09bTp3HcNA&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Pascal Siakam](https://www.rotowire.com/basketball/player/pascal-siakam-3922)[Good to go Tuesday](https://www.rotowire.com/basketball/headlines/pascal-siakam-news-good-to-go-tuesday-546138)
+**F** Indiana Pacers
+December 29, 2026
+Siakam (personal) will play in Tuesday's game against the Clippers, [Alex Golden of SI.com](https://x.com/AlexGoldenNBA/status/2138037631816782001?WB=Snq22A3UZ09bTp3HcNA&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Nic Claxton](https://www.rotowire.com/basketball/player/nic-claxton-4827)[Available Tuesday](https://www.rotowire.com/basketball/headlines/nic-claxton-news-available-tuesday-546137)
+**C** Chicago Bulls
+December 29, 2026
+Claxton (foot) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_15PM.pdf) for Tuesday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Zach Collins](https://www.rotowire.com/basketball/player/zach-collins-4162)[Upgraded to available](https://www.rotowire.com/basketball/headlines/zach-collins-news-upgraded-to-available-546136)
+**C** Chicago Bulls
+December 29, 2026
+Collins (illness) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_15PM.pdf) for Tuesday's game against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[CJ McCollum](https://www.rotowire.com/basketball/player/cj-mccollum-3437)[Returning to action Tuesday](https://www.rotowire.com/basketball/headlines/cj-mccollum-news-returning-to-action-tuesday-546135)
+**G** Atlanta Hawks
+December 29, 2026
+McCollum (calf) is available for Tuesday's game against the Bulls, [Brad Rowland of the Locked On Podcast Network](https://x.com/BTRowland/status/2138033875247141295?2A=USp_QLJiLD5qCbC63b4&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
+[Corey Kispert](https://www.rotowire.com/basketball/player/corey-kispert-5387)[Good to go Tuesday](https://www.rotowire.com/basketball/headlines/corey-kispert-news-good-to-go-tuesday-546134)
+**F** Atlanta Hawks
+December 29, 2026
+Kispert (personal) is available for Tuesday's game against the Bulls, [Brad Rowland of the Locked On Podcast Network](https://x.com/BTRowland/status/2138033875247141295?2A=USp_QLJiLD5qCbC63b4&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Kyshawn George](https://www.rotowire.com/basketball/player/kyshawn-george-6269)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/kyshawn-george-injury-iffy-for-wednesday-546133)
+**G** Washington Wizards
+Groin
+December 29, 2026
+George (groin) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_00PM.pdf) for Wednesday's game against Toronto.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
+[Will Riley](https://www.rotowire.com/basketball/player/will-riley-6588)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/will-riley-injury-iffy-for-wednesday-546131)
+**F** Washington Wizards
+Head
+December 29, 2026
+Riley (migraine) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_00PM.pdf) for Wednesday's game at Toronto.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Saddiq Bey](https://www.rotowire.com/basketball/player/saddiq-bey-5182)[Listed as questionable for Wednesday](https://www.rotowire.com/basketball/headlines/saddiq-bey-injury-listed-as-questionable-for-wednesday-546129)
+**F** New Orleans Pelicans
+Illness
+December 29, 2026
+Bey (illness) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_04_30PM.pdf) for Wednesday's game against the Pistons.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Immanuel Quickley](https://www.rotowire.com/basketball/player/immanuel-quickley-5201)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/immanuel-quickley-injury-iffy-for-wednesday-546128)
+**G** Toronto Raptors
+Finger
+December 29, 2026
+Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per [Blake Murphy of Sportsnet.ca](https://x.com/BlakeMurphyODC/status/2138023637898662315).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
+[Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304)[Will play Tuesday](https://www.rotowire.com/basketball/headlines/damian-lillard-news-will-play-tuesday-546127)
+**G** Portland Trail Blazers
+December 29, 2026
+Lillard (calf) is [available](https://x.com/TrailBlazersPR/status/2138018364614402152) for Tuesday's game against the Nets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)[Won't play Tuesday](https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-wont-play-tuesday-546126)
+**F** Philadelphia 76ers
+Hamstring
+December 29, 2026
+Brown (hamstring) is out for Tuesday's game against Sacramento, per [Kris Rhim of ESPN.com](https://x.com/krisrhim1/status/2138016213997584839).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
 [Tolu Smith](https://www.rotowire.com/basketball/player/tolu-smith-6354)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/tolu-smith-injury-iffy-for-wednesday-546125)
 **C** Detroit Pistons
@@ -57,150 +198,6 @@ White (groin strain) will be re-evaluated in two weeks, per [Nick Carboni of WCN
 **G** Orlando Magic
 December 29, 2026
 Richardson (concussion) will be available for Tuesday's game at Charlotte, per [Jason Beede of the Orlando Sentinel](https://x.com/therealBeede/status/2137988836546195649).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Kristaps Porzingis](https://www.rotowire.com/basketball/player/kristaps-porzingis-3669)[Traded to Wizards](https://www.rotowire.com/basketball/headlines/kristaps-porzingis-injury-traded-to-wizards-546119)
-**C** Washington Wizards
-Illness
-December 29, 2026
-The Warriors traded Porzingis (illness/personal), [Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299), [Moses Moody](https://www.rotowire.com/basketball/player/moses-moody-5384) (knee) and a 2032 unprotected first-round pick to the Wizards on Tuesday in exchange for [Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297), per [Josh Robbins of The Athletic](https://x.com/JoshuaBRobbins/status/2137983477505310874).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Moses Moody](https://www.rotowire.com/basketball/player/moses-moody-5384)[Shipped to Wizards](https://www.rotowire.com/basketball/headlines/moses-moody-injury-shipped-to-wizards-546118)
-**F** Washington Wizards
-Knee
-December 29, 2026
-The Warriors traded Moody (knee), [Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299), [Kristaps Porzingis](https://www.rotowire.com/basketball/player/kristaps-porzingis-3669) (illness/personal) and a 2032 unprotected first-round pick to the Wizards on Tuesday in exchange for [Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297), per [Brett Siegel of ClutchPoints.com](https://x.com/BrettSiegelNBA/status/2137978584744497193).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Traded to Washington](https://www.rotowire.com/basketball/headlines/draymond-green-injury-traded-to-washington-546117)
-**C** Washington Wizards
-Rest
-December 29, 2026
-The Warriors traded Green, [Moses Moody](https://www.rotowire.com/basketball/player/moses-moody-5384) (knee), [Kristaps Porzingis](https://www.rotowire.com/basketball/player/kristaps-porzingis-3669) (illness/personal) and a 2032 unprotected first-round pick to the Wizards on Tuesday in exchange for [Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297), per [Shams Charania of ESPN](https://x.com/ShamsCharania/status/2137977775864627425).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)[Headed to Golden State](https://www.rotowire.com/basketball/headlines/anthony-davis-news-headed-to-golden-state-546116)
-**C** Golden State Warriors
-December 29, 2026
-The Wizards are trading Davis to the Warriors on Tuesday in exchange for [Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299), [Kristaps Porzingis](https://www.rotowire.com/basketball/player/kristaps-porzingis-3669) (illness/personal), [Moses Moody](https://www.rotowire.com/basketball/player/moses-moody-5384) (knee) and an unprotected 2032 first-round pick, [Shams Charania of ESPN reports.](https://x.com/ShamsCharania/status/2137977775864627425?RO=9ETQKCdK7eJ5VpB-C04&s=20)
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[John Collins](https://www.rotowire.com/basketball/player/john-collins-4159)[Not nearing return](https://www.rotowire.com/basketball/headlines/john-collins-injury-not-nearing-return-546115)
-**F** Detroit Pistons
-Ankle
-December 29, 2026
-Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, [Hunter Patterson of The Athletic reports](https://x.com/HunterPatterson/status/2137969564663083225?I9=X0V7GkCXSAJQ4FdPBv0&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
-[Ryan Rollins](https://www.rotowire.com/basketball/player/ryan-rollins-5668)[Ruled out Tuesday](https://www.rotowire.com/basketball/headlines/ryan-rollins-injury-ruled-out-tuesday-546113)
-**G** Milwaukee Bucks
-Back
-December 29, 2026
-Rollins (lumbar spine spasm) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_01_00PM.pdf) for Tuesday's game against the Thunder.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)[Questionable for Tuesday](https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-questionable-for-tuesday-546112)
-**F** Philadelphia 76ers
-Hamstring
-December 29, 2026
-Brown (hamstring) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_01_00PM.pdf) for Tuesday's game against Sacramento due to left hamstring injury management.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)[Upgraded to probable](https://www.rotowire.com/basketball/headlines/baba-miller-injury-upgraded-to-probable-546109)
-**F** Los Angeles Clippers
-Foot
-December 29, 2026
-Miller (foot) has been [upgraded to probable](https://x.com/ClippersPR/status/2137965516803469678?9W=rKb1lT1lEiWRfoYTsU0&s=20) for Tuesday's game at Indiana.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)[Upgraded to probable](https://www.rotowire.com/basketball/headlines/isaiah-jackson-injury-upgraded-to-probable-546107)
-**C** Los Angeles Clippers
-Illness
-December 29, 2026
-Jackson (illness) has been upgraded to [probable](https://x.com/ClippersPR/status/2137965516803469678?9W=rKb1lT1lEiWRfoYTsU0&s=20) for Tuesday's game against Indiana.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Damian Lillard](https://www.rotowire.com/basketball/player/damian-lillard-3304)[Cleared to return Tuesday](https://www.rotowire.com/basketball/headlines/damian-lillard-injury-cleared-to-return-tuesday-546106)
-**G** Portland Trail Blazers
-Calf
-December 29, 2026
-Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, [Chris Haynes of NBA TV](https://x.com/ChrisBHaynes/status/2137963762607133030?AN=1U8HnSjU2jGpOD8dJWA&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)[Downgraded to doubtful](https://www.rotowire.com/basketball/headlines/darius-garland-injury-downgraded-to-doubtful-546105)
-**G** Los Angeles Clippers
-Ankle
-December 29, 2026
-Garland (ankle) has been downgraded to [doubtful ](https://x.com/ClippersPR/status/2137965516803469678?9W=rKb1lT1lEiWRfoYTsU0&s=20)for Tuesday's game against Indiana, per the Clippers' official injury report.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[Bennedict Mathurin](https://www.rotowire.com/basketball/player/bennedict-mathurin-5698)[Logs 10 minutes Monday](https://www.rotowire.com/basketball/headlines/bennedict-mathurin-news-logs-10-minutes-monday-546103)
-**F** New Orleans Pelicans
-December 29, 2026
-Mathurin (foot) supplied six points (2-5 FG, 1-4 3Pt, 1-2 FT), one rebound, one assist and one block over 10 minutes during Monday's 108-95 loss to the Raptors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
-[Karlo Matkovic](https://www.rotowire.com/basketball/player/karlo-matkovic-5737)[Returns to action Monday](https://www.rotowire.com/basketball/headlines/karlo-matkovic-news-returns-to-action-monday-546101)
-**C** New Orleans Pelicans
-December 29, 2026
-Matkovic supplied two points (1-2 FG, 0-1 3Pt) and one rebound in three minutes during Monday's 108-95 loss to the Raptors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Bobby Portis](https://www.rotowire.com/basketball/player/bobby-portis-3705)[Efficient in limited action](https://www.rotowire.com/basketball/headlines/bobby-portis-news-efficient-in-limited-action-546100)
-**F** Miami Heat
-December 29, 2026
-Portis posted 11 points (3-5 FG, 3-5 3Pt, 2-2 FT), four rebounds and one assist in 12 minutes during Sunday's 129-123 loss to Charlotte.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
-[Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)[Reaches double figures in points](https://www.rotowire.com/basketball/headlines/pelle-larsson-news-reaches-double-figures-in-points-546097)
-**F** Miami Heat
-December 29, 2026
-Larsson supplied 13 points (4-10 FG, 1-5 3Pt, 4-4 FT), four rebounds and two assists over 25 minutes during Sunday's 129-123 loss to the Hornets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![BKN](https://assets.rotowire.com/images/teamlogo/basketball/100BKN.png?v=10)
-[Noah Clowney](https://www.rotowire.com/basketball/player/noah-clowney-5901)[Increased workload in loss](https://www.rotowire.com/basketball/headlines/noah-clowney-news-increased-workload-in-loss-546096)
-**F** Brooklyn Nets
-December 29, 2026
-Clowney finished with 10 points (4-11 FG, 2-8 3Pt), six rebounds and one block across 22 minutes during Sunday's 115-106 loss to the Knicks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Gradey Dick](https://www.rotowire.com/basketball/player/gradey-dick-5927)[Tallies 14 points off bench](https://www.rotowire.com/basketball/headlines/gradey-dick-news-tallies-14-points-off-bench-546094)
-**F** Los Angeles Clippers
-December 29, 2026
-Dick ended with 14 points (5-8 FG, 2-2 3Pt, 2-4 FT), four rebounds and two steals across 21 minutes during Sunday's 119-117 loss to the 76ers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ATL](https://assets.rotowire.com/images/teamlogo/basketball/100ATL.png?v=10)
-[CJ McCollum](https://www.rotowire.com/basketball/player/cj-mccollum-3437)[Now probable Tuesday](https://www.rotowire.com/basketball/headlines/cj-mccollum-injury-now-probable-tuesday-546091)
-**G** Atlanta Hawks
-Calf
-December 29, 2026
-McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, [Kevin Chouinard of the Hawks' official site](https://x.com/KLChouinard/status/2137957006073803019?Yg=PbqopKPL4zUtj5gsqSs&s=20) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
-[Aaron Gordon](https://www.rotowire.com/basketball/player/aaron-gordon-3577)[Flirts with triple-double](https://www.rotowire.com/basketball/headlines/aaron-gordon-news-flirts-with-triple-double-546090)
-**F** Los Angeles Clippers
-December 29, 2026
-Gordon recorded 13 points (4-15 FG, 1-7 3Pt, 4-4 FT), seven rebounds and seven assists across 30 minutes during Sunday's 119-117 loss to the 76ers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
