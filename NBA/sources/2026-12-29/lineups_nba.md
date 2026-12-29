@@ -1,4 +1,4 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-29 11:06 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-29 16:06 ET -->
 
 
 ---
@@ -418,30 +418,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 36: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
-[![Image 37: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 #### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
-[![Image 38: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 #### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[![Image 39: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-150x150.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-#### [](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
 
 About the Author
 
@@ -1033,30 +1033,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -1079,7 +1079,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1089,7 +1099,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1099,7 +1109,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1109,7 +1119,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1119,23 +1129,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -1648,30 +1648,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -1694,7 +1694,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1704,7 +1714,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1714,7 +1724,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1724,7 +1734,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -1734,23 +1744,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -2263,30 +2263,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -2309,7 +2309,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2319,7 +2329,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2329,7 +2339,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2339,7 +2349,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2349,23 +2359,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -2882,30 +2882,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -2928,7 +2928,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2938,7 +2948,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2948,7 +2958,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2958,7 +2968,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -2968,23 +2978,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -3497,30 +3497,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -3543,7 +3543,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3553,7 +3563,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3563,7 +3573,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3573,7 +3583,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -3583,23 +3593,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -4105,30 +4105,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -4151,7 +4151,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4161,7 +4171,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4171,7 +4181,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4181,7 +4191,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4191,23 +4201,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -4720,30 +4720,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -4766,7 +4766,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4776,7 +4786,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4786,7 +4796,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4796,7 +4806,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -4806,23 +4816,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -5335,30 +5335,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -5381,7 +5381,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -5391,7 +5401,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -5401,7 +5411,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -5411,7 +5421,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -5421,23 +5431,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -5950,30 +5950,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -5996,7 +5996,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6006,7 +6016,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6016,7 +6026,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6026,7 +6036,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6036,23 +6046,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -6565,30 +6565,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -6611,7 +6611,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6621,7 +6631,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6631,7 +6641,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6641,7 +6651,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6651,23 +6661,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
@@ -7180,30 +7180,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 #### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
-[![Image 36: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 #### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 #### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 About the Author
 
@@ -7226,7 +7226,17 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -7236,7 +7246,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
 
-[![Image 43: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -7246,7 +7256,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
 
-[![Image 44: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -7256,7 +7266,7 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 45: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -7266,23 +7276,13 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
-[![Image 46: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
 [ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
 
  Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
-
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
 
 [Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
 
