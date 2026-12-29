@@ -1,170 +1,170 @@
-TITLE	FanDuel lineup plan - 12/29/2026  (built 6:25 PM)			
-READY	12 of 12 entries ready.   |   STACKS: FantasyLabs: league: already in 100-Player Contest ($2 - Top 12 Win) (entry 3794974747) + tournament: FORCED INTO $150K Tue NBA Shot ($30K to 1st) (entry 3794975000); AI: Tournament left out; Max moved to entry 3794974946 / Best 4 Avg: league: already in 100-Player Contest ($2 - Top 12 Win) (entry 3794975095) + tournament: FORCED INTO $1K Tue NBA Swat (3 Entries Max) (entry 3794974946); DraftEdge left out; Max moved to entry 3794974947 / AVG: league: already in 100-Player Contest ($1 - Top 12 Win) (entry 3794974675) + tournament: FORCED INTO $1K Tue NBA Swat (3 Entries Max) (entry 3794974947); Ceiling left out; Max moved to entry 3794974945 / AI: Leverage: league: FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3794974749); AI: League left out; SportsLine moved to entry 3794975099 + tournament: FORCED INTO $1K Tue NBA Swat (3 Entries Max) (entry 3794974945); Max left out   |   SWITCH HEDGE: Sims Optimal: FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3794974748); DailyFantasyFuel left out; Weighted moved to entry 3794975097   |   PLAYING AI: Tournament in Bro Code (6 games). WHY: the 4-6 game switch fired - the sim projects Sims Optimal 39.8 points higher than the sources do (338.9 vs 299.1), and 32+ means play AI: Tournament instead. Without it: Sims Optimal. Sim run: 12/29 18:22.			
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 54) ($5, 6/20 entered, LEAGUE)			entry 3794974610
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	PLAYING AI: Tournament in Bro Code (6 games). WHY: the 4-6 game switch fired - the sim projects Sims Optimal 39.8 points higher than the sources do (338.9 vs 299.1), and 32+ means play AI: Tournament instead. Without it: Sims Optimal. Sim run: 12/29 18:22.			
+TITLE	FanDuel lineup plan - 12/29/2026  (built 6:52 PM)			
+READY	12 of 12 entries ready.   |   STACKS: Best 4 Avg: league: already in 100-Player Contest ($1 - Top 12 Win) (entry 3794974675) + tournament: FORCED INTO $150K Tue NBA Shot ($30K to 1st) (entry 3794975000); Sims left out; Max moved to entry 3794974947 / AVG: league: already in 100-Player Contest ($2 - Top 12 Win) (entry 3794974747) + tournament: FORCED INTO $1K Tue NBA Swat (3 Entries Max) (entry 3794974947); Ceiling left out; Max moved to entry 3794974946 / AI: Leverage: league: FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3794974749); FantasyLabs left out; SportsLine moved to entry 3794975099 + tournament: FORCED INTO $1K Tue NBA Swat (3 Entries Max) (entry 3794974946); DraftEdge left out; Max moved to entry 3794974945   |   PLAYING Sims p80 in Bro Code (6 games). WHY: no switch fired, so the sim lineup plays. AI: Tournament switch did not fire (sim gap 27.7, needs 32; source edge 20.2, needs 25). Between the two sim lineups: Sims p80 adds Victor Wembanyama $13300 ($9000+ and not in Sims Optimal), so Sims p80 plays. Sim run: 12/29 18:50.			
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 54) ($5, 8/20 entered, LEAGUE)			entry 3794974610
+HEAD	Optimal Lineup - Sims p80	Pos	Salary	Projection
+WHY	PLAYING Sims p80 in Bro Code (6 games). WHY: no switch fired, so the sim lineup plays. AI: Tournament switch did not fire (sim gap 27.7, needs 32; source edge 20.2, needs 25). Between the two sim lineups: Sims p80 adds Victor Wembanyama $13300 ($9000+ and not in Sims Optimal), so Sims p80 plays. Sim run: 12/29 18:50.			
 ROW	Josh Giddey	PG	6600	36.55
-ROW	Keaton Wagler	SG	4500	26.89
-ROW	Cooper Flagg	SF	12100	56.92
-ROW	Baba Miller	PF	4300	24.46
-ROW	Ivica Zubac	C	6200	32.17
-ROW	Nickeil Alexander-Walker	G/F	7200	36.57
-ROW	Kel'el Ware	F/C	6800	37.00
-ROW	Brayden Burries	UTIL	5900	31.55
-ROW	Tyler Herro	UTIL	6400	34.42
-TOTAL	Total		60000	316.55
+ROW	Keaton Wagler	SG	4500	26.62
+ROW	Cedric Coward	SF	7300	34.63
+ROW	Santi Aldama	PF	3900	22.64
+ROW	Aday Mara	C	6900	31.70
+ROW	Cam Spencer	G/F	6800	33.06
+ROW	Victor Wembanyama	F/C	13300	59.47
+ROW	Zach Edey	UTIL	4600	23.16
+ROW	Daniel Gafford	UTIL	6000	30.98
+TOTAL	Total		59900	298.81
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3794974747
-HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	STACK FIRED: FantasyLabs (Low-owned consensus build) | Leagues pool #1: FantasyLabs (support 54%)			
+HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
+WHY	STACK FIRED: AVG (Star plus mid-priced, projection low) | Leagues pool #1: AVG (support 52%)			
 ROW	Shai Gilgeous-Alexander	PG	10500	50.95
-ROW	Dyson Daniels	SG	7800	39.90
-ROW	Zaccharie Risacher	SF	4300	23.50
+ROW	Cam Spencer	SG	6800	33.06
+ROW	Dyson Daniels	SF	7800	39.38
 ROW	Morez Johnson	PF	4900	26.72
-ROW	Onyeka Okongwu	C	7100	36.81
-ROW	Nickeil Alexander-Walker	G/F	7200	36.57
-ROW	Kel'el Ware	F/C	6800	37.00
-ROW	Josh Giddey	UTIL	6600	36.55
-ROW	Nic Claxton	UTIL	4700	25.98
-TOTAL	Total		59900	313.99
+ROW	Kel'el Ware	C	6800	36.98
+ROW	Josh Giddey	G/F	6600	36.55
+ROW	Daniel Gafford	F/C	6000	30.98
+ROW	Nic Claxton	UTIL	4700	26.23
+ROW	Brayden Burries	UTIL	5900	31.58
+TOTAL	Total		60000	312.42
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3794974748
-HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
-WHY	SWITCH HEDGE: 32+ switch played AI: Tournament, Sims Optimal kept in a league -> forced in; DailyFantasyFuel left out; Weighted moved to entry 3794975097			
-ROW	Josh Giddey	PG	6600	36.55
-ROW	Cam Spencer	SG	6800	33.26
-ROW	Cedric Coward	SF	7300	35.27
-ROW	Baba Miller	PF	4300	24.46
-ROW	Victor Wembanyama	C	13300	59.32
-ROW	Davion Mitchell	G/F	6400	30.85
-ROW	Daniel Gafford	F/C	6000	30.98
-ROW	Nic Claxton	UTIL	4700	25.98
-ROW	Zach Edey	UTIL	4600	23.17
-TOTAL	Total		60000	299.86
+HEAD	Optimal Lineup - Weighted	Pos	Salary	Projection
+WHY	Leagues pool #2: Weighted (support 51%)			
+ROW	Shai Gilgeous-Alexander	PG	10500	50.95
+ROW	Nickeil Alexander-Walker	SG	7200	35.78
+ROW	Dyson Daniels	SF	7800	39.38
+ROW	Morez Johnson	PF	4900	26.72
+ROW	Onyeka Okongwu	C	7100	36.55
+ROW	Josh Giddey	G/F	6600	36.55
+ROW	Kel'el Ware	F/C	6800	36.98
+ROW	Nic Claxton	UTIL	4700	26.23
+ROW	Caleb Martin	UTIL	4400	23.07
+TOTAL	Total		60000	312.20
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3794974749
 HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
-WHY	STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced in; AI: League left out; SportsLine moved to entry 3794975099			
-ROW	Josh Giddey	PG	6600	36.55
-ROW	Keaton Wagler	SG	4500	26.89
-ROW	Dyson Daniels	SF	7800	39.90
-ROW	Baba Miller	PF	4300	24.46
-ROW	Onyeka Okongwu	C	7100	36.81
-ROW	Shai Gilgeous-Alexander	G/F	10500	50.95
-ROW	Kel'el Ware	F/C	6800	37.00
-ROW	Brayden Burries	UTIL	5900	31.55
-ROW	Tyler Herro	UTIL	6400	34.42
-TOTAL	Total		59900	318.54
-END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 89/100 entered, LEAGUE)			entry 3794974675
-HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
-WHY	STACK FIRED: AVG (Star plus mid-priced, projection low) | Leagues pool #4: AVG (support 50%)			
-ROW	Shai Gilgeous-Alexander	PG	10500	50.95
-ROW	Cam Spencer	SG	6800	33.26
-ROW	Dyson Daniels	SF	7800	39.90
-ROW	Morez Johnson	PF	4900	26.72
-ROW	Kel'el Ware	C	6800	37.00
+WHY	STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced in; FantasyLabs left out; SportsLine moved to entry 3794975099			
+ROW	Andrew Nembhard	PG	6100	31.98
+ROW	Keaton Wagler	SG	4500	26.62
+ROW	Cooper Flagg	SF	12100	57.80
+ROW	Santi Aldama	PF	3900	22.64
+ROW	Onyeka Okongwu	C	7100	36.55
 ROW	Josh Giddey	G/F	6600	36.55
-ROW	Daniel Gafford	F/C	6000	30.98
-ROW	Nic Claxton	UTIL	4700	25.98
-ROW	Brayden Burries	UTIL	5900	31.55
-TOTAL	Total		60000	312.90
+ROW	Kel'el Ware	F/C	6800	36.98
+ROW	Tyler Herro	UTIL	6400	34.48
+ROW	Isaiah Hartenstein	UTIL	6500	33.24
+TOTAL	Total		60000	316.83
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 29/100 entered, LEAGUE)			entry 3794975095
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE)			entry 3794974675
 HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	STACK FIRED: Best 4 Avg (Star plus punt, normal slate) | Leagues pool #5: Best 4 Avg (support 49%)			
+WHY	STACK FIRED: Best 4 Avg (Star plus punt, normal slate) | Leagues pool #4: Best 4 Avg (support 50%)			
 ROW	Shai Gilgeous-Alexander	PG	10500	50.95
-ROW	Dyson Daniels	SG	7800	39.90
+ROW	Dyson Daniels	SG	7800	39.38
 ROW	Zaccharie Risacher	SF	4300	23.50
 ROW	Morez Johnson	PF	4900	26.72
-ROW	Onyeka Okongwu	C	7100	36.81
+ROW	Onyeka Okongwu	C	7100	36.55
 ROW	Josh Giddey	G/F	6600	36.55
-ROW	Kel'el Ware	F/C	6800	37.00
-ROW	Andrew Nembhard	UTIL	6100	31.85
-ROW	Brayden Burries	UTIL	5900	31.55
-TOTAL	Total		60000	314.84
+ROW	Kel'el Ware	F/C	6800	36.98
+ROW	Andrew Nembhard	UTIL	6100	31.98
+ROW	Brayden Burries	UTIL	5900	31.58
+TOTAL	Total		60000	314.18
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 29/100 entered, LEAGUE)			entry 3794975097
-HEAD	Optimal Lineup - Weighted	Pos	Salary	Projection
-WHY	Leagues pool #2: Weighted (support 51%) - moved here from entry 3794974748 to make room for the Sims Optimal hedge			
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 30/100 entered, LEAGUE)			entry 3794975095
+HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
+WHY	Leagues pool #5: DailyFantasyFuel (support 46%)			
+ROW	Nickeil Alexander-Walker	PG	7200	35.78
+ROW	Brayden Burries	SG	5900	31.58
+ROW	Cooper Flagg	SF	12100	57.80
+ROW	Pascal Siakam	PF	7500	37.69
+ROW	Kel'el Ware	C	6800	36.98
+ROW	Josh Giddey	G/F	6600	36.55
+ROW	Morez Johnson	F/C	4900	26.72
+ROW	Nic Claxton	UTIL	4700	26.23
+ROW	Zaccharie Risacher	UTIL	4300	23.50
+TOTAL	Total		60000	312.83
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 30/100 entered, LEAGUE)			entry 3794975097
+HEAD	Optimal Lineup - Market	Pos	Salary	Projection
+WHY	Leagues pool #6: Market (support 45%)			
 ROW	Shai Gilgeous-Alexander	PG	10500	50.95
-ROW	Nickeil Alexander-Walker	SG	7200	36.57
-ROW	Dyson Daniels	SF	7800	39.90
-ROW	Morez Johnson	PF	4900	26.72
-ROW	Onyeka Okongwu	C	7100	36.81
+ROW	Dylan Harper	SG	7400	34.94
+ROW	Zaccharie Risacher	SF	4300	23.50
+ROW	Pascal Siakam	PF	7500	37.69
+ROW	Kel'el Ware	C	6800	36.98
 ROW	Josh Giddey	G/F	6600	36.55
-ROW	Kel'el Ware	F/C	6800	37.00
-ROW	Nic Claxton	UTIL	4700	25.98
-ROW	Caleb Martin	UTIL	4400	22.96
-TOTAL	Total		60000	313.44
+ROW	Morez Johnson	F/C	4900	26.72
+ROW	Andrew Nembhard	UTIL	6100	31.98
+ROW	Brayden Burries	UTIL	5900	31.58
+TOTAL	Total		60000	310.89
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 29/100 entered, LEAGUE)			entry 3794975099
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 30/100 entered, LEAGUE)			entry 3794975099
 HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
 WHY	Leagues pool #3: SportsLine (support 31%) - moved here from entry 3794974749 to make room for the AI: Leverage stack			
 ROW	Shai Gilgeous-Alexander	PG	10500	50.95
-ROW	Dyson Daniels	SG	7800	39.90
-ROW	Luguentz Dort	SF	4600	23.27
+ROW	Dyson Daniels	SG	7800	39.38
+ROW	Luguentz Dort	SF	4600	23.42
 ROW	Morez Johnson	PF	4900	26.72
-ROW	Onyeka Okongwu	C	7100	36.81
-ROW	Nickeil Alexander-Walker	G/F	7200	36.57
+ROW	Onyeka Okongwu	C	7100	36.55
+ROW	Nickeil Alexander-Walker	G/F	7200	35.78
 ROW	Aday Mara	F/C	6900	31.70
-ROW	Desmond Bane	UTIL	6800	33.41
+ROW	Desmond Bane	UTIL	6800	33.34
 ROW	Kevin Porter	UTIL	4200	21.14
-TOTAL	Total		60000	300.47
+TOTAL	Total		60000	298.96
 END				
-ENTRY	$150K Tue NBA Shot ($30K to 1st) ($7, 24769/25510 entered, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3794975000
-HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	STACK FIRED: FantasyLabs (Low-owned consensus build) -> forced into the highest-paying tournament; AI: Tournament left out; Max moved to entry 3794974946			
+ENTRY	$150K Tue NBA Shot ($30K to 1st) ($7, 25510/25510 entered - full, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3794975000
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	STACK FIRED: Best 4 Avg (Star plus punt, normal slate) -> forced into the highest-paying tournament; Sims left out; Max moved to entry 3794974947			
 ROW	Shai Gilgeous-Alexander	PG	10500	50.95
-ROW	Dyson Daniels	SG	7800	39.90
+ROW	Dyson Daniels	SG	7800	39.38
 ROW	Zaccharie Risacher	SF	4300	23.50
 ROW	Morez Johnson	PF	4900	26.72
-ROW	Onyeka Okongwu	C	7100	36.81
-ROW	Nickeil Alexander-Walker	G/F	7200	36.57
-ROW	Kel'el Ware	F/C	6800	37.00
-ROW	Josh Giddey	UTIL	6600	36.55
-ROW	Nic Claxton	UTIL	4700	25.98
-TOTAL	Total		59900	313.99
+ROW	Onyeka Okongwu	C	7100	36.55
+ROW	Josh Giddey	G/F	6600	36.55
+ROW	Kel'el Ware	F/C	6800	36.98
+ROW	Andrew Nembhard	UTIL	6100	31.98
+ROW	Brayden Burries	UTIL	5900	31.58
+TOTAL	Total		60000	314.18
 END				
 ENTRY	$1K Tue NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794974945
-HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
-WHY	STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced into the highest-paying tournament; Max left out			
-ROW	Josh Giddey	PG	6600	36.55
-ROW	Keaton Wagler	SG	4500	26.89
-ROW	Dyson Daniels	SF	7800	39.90
-ROW	Baba Miller	PF	4300	24.46
-ROW	Onyeka Okongwu	C	7100	36.81
-ROW	Shai Gilgeous-Alexander	G/F	10500	50.95
-ROW	Kel'el Ware	F/C	6800	37.00
-ROW	Brayden Burries	UTIL	5900	31.55
-ROW	Tyler Herro	UTIL	6400	34.42
-TOTAL	Total		59900	318.54
+HEAD	Optimal Lineup - Max	Pos	Salary	Projection
+WHY	Tournaments pool #1: Max (support 47%) - moved here from entry 3794975000 to make room for the Best 4 Avg stack - moved here from entry 3794974947 to make room for the AVG stack - moved here from entry 3794974946 to make room for the AI: Leverage stack			
+ROW	Shai Gilgeous-Alexander	PG	10500	50.95
+ROW	Andrew Nembhard	SG	6100	31.98
+ROW	Dyson Daniels	SF	7800	39.38
+ROW	Baba Miller	PF	4300	22.91
+ROW	Onyeka Okongwu	C	7100	36.55
+ROW	Josh Giddey	G/F	6600	36.55
+ROW	Kel'el Ware	F/C	6800	36.98
+ROW	Daniel Gafford	UTIL	6000	30.98
+ROW	Nic Claxton	UTIL	4700	26.23
+TOTAL	Total		59900	312.50
 END				
 ENTRY	$1K Tue NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794974946
-HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
-WHY	STACK FIRED: Best 4 Avg (Star plus punt, normal slate) -> forced into the highest-paying tournament; DraftEdge left out; Max moved to entry 3794974947			
-ROW	Shai Gilgeous-Alexander	PG	10500	50.95
-ROW	Dyson Daniels	SG	7800	39.90
-ROW	Zaccharie Risacher	SF	4300	23.50
-ROW	Morez Johnson	PF	4900	26.72
-ROW	Onyeka Okongwu	C	7100	36.81
+HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
+WHY	STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced into the highest-paying tournament; DraftEdge left out; Max moved to entry 3794974945			
+ROW	Andrew Nembhard	PG	6100	31.98
+ROW	Keaton Wagler	SG	4500	26.62
+ROW	Cooper Flagg	SF	12100	57.80
+ROW	Santi Aldama	PF	3900	22.64
+ROW	Onyeka Okongwu	C	7100	36.55
 ROW	Josh Giddey	G/F	6600	36.55
-ROW	Kel'el Ware	F/C	6800	37.00
-ROW	Andrew Nembhard	UTIL	6100	31.85
-ROW	Brayden Burries	UTIL	5900	31.55
-TOTAL	Total		60000	314.84
+ROW	Kel'el Ware	F/C	6800	36.98
+ROW	Tyler Herro	UTIL	6400	34.48
+ROW	Isaiah Hartenstein	UTIL	6500	33.24
+TOTAL	Total		60000	316.83
 END				
 ENTRY	$1K Tue NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3794974947
 HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
-WHY	STACK FIRED: AVG (Star plus mid-priced, projection low) -> forced into the highest-paying tournament; Ceiling left out; Max moved to entry 3794974945			
+WHY	STACK FIRED: AVG (Star plus mid-priced, projection low) -> forced into the highest-paying tournament; Ceiling left out; Max moved to entry 3794974946			
 ROW	Shai Gilgeous-Alexander	PG	10500	50.95
-ROW	Cam Spencer	SG	6800	33.26
-ROW	Dyson Daniels	SF	7800	39.90
+ROW	Cam Spencer	SG	6800	33.06
+ROW	Dyson Daniels	SF	7800	39.38
 ROW	Morez Johnson	PF	4900	26.72
-ROW	Kel'el Ware	C	6800	37.00
+ROW	Kel'el Ware	C	6800	36.98
 ROW	Josh Giddey	G/F	6600	36.55
 ROW	Daniel Gafford	F/C	6000	30.98
-ROW	Nic Claxton	UTIL	4700	25.98
-ROW	Brayden Burries	UTIL	5900	31.55
-TOTAL	Total		60000	312.90
+ROW	Nic Claxton	UTIL	4700	26.23
+ROW	Brayden Burries	UTIL	5900	31.58
+TOTAL	Total		60000	312.42
 END				
