@@ -1,30 +1,48 @@
-# CBB transcripts | 2026-12-28 | updated 2026-12-28 17:03 ET
+# CBB transcripts | 2026-12-29 | updated 2026-12-29 11:23 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 10 files in CBB/transcripts/2026-12-28:
-CBB/transcripts/2026-12-28/1N-ReNCTbIY_TCE_College_Basketball_Picks_For_December_28th_NCAA_Basketball_Banter_Best.txt
-CBB/transcripts/2026-12-28/2IY2IB5fEao_ActionNetwork_College_Basketball_Picks_Predictions_Best_Bets_For_Monday_Tuesday_Wedn.txt
-CBB/transcripts/2026-12-28/3xfL1MWcHd4_TCE_College_Basketball_Best_Bets_For_December_28th_Spread_Moneyline_Bettin.txt
-CBB/transcripts/2026-12-28/7ip4dChP1v0_WagerTalk_BEST_College_Basketball_BETS_TODAY_Washington_State_vs_LSU_Cornell_vs.txt
-CBB/transcripts/2026-12-28/N4yVyxVCn54_LockedOnCBB_Illinois_is_our_NATIONAL_TITLE_pick_Indiana_surprises_Michigan_disappo.txt
-CBB/transcripts/2026-12-28/eLIZ_g-r_j0_WagerTalk_College_Basketball_Picks_Today_Monday_Best_Bets_Full_Court_Press_12_28.txt
-CBB/transcripts/2026-12-28/fDMnVuu7fds_PickDawgz_College_Basketball_Picks_for_Today_12_28_26_Monday_Best_College_Basket.txt
-CBB/transcripts/2026-12-28/gFwPEh_KiZw_CBSCollegeBB_NCAA_Tournament_Locks_Bubble_Teams_Conference_Title_Favorites.txt
-CBB/transcripts/2026-12-28/peCB0GuxkHg_PickDawgz_NCAAB_Alternate_Line_Prediction_12_28_26_The_Extendo_Clip.txt
-CBB/transcripts/2026-12-28/y7RFovlllu8_BBOC_College_Basketball_Picks_Best_Bets_for_Monday_Tuesday_Wednesday.txt
+# 12 files in CBB/transcripts/2026-12-29:
+CBB/transcripts/2026-12-29/3kkoY2G3c9U_FieldOf68_What_grade_does_North_Carolina_get_this_non_conference_NON_CONFERENCE.txt
+CBB/transcripts/2026-12-29/3t-NGJt1Q_U_FieldOf68_Grading_UConn_s_non_conference_season_NON_CONFERENCE_GRADES_FIELD_OF_6.txt
+CBB/transcripts/2026-12-29/GlLE9zqfKfE_LockedOnCBB_DEBATE_Texas_or_Florida_Houston_or_Arizona_Duke_or_Virginia_Updated_Co.txt
+CBB/transcripts/2026-12-29/HwRCXeOrVdg_PickDawgz_NCAAB_Alternate_Line_Prediction_12_29_26_The_Extendo_Clip.txt
+CBB/transcripts/2026-12-29/IMaT5XfVz-A_PickDawgz_College_Basketball_Picks_Predictions_Today_12_29_26_Ron_s_Bank_Shot_Br.txt
+CBB/transcripts/2026-12-29/ObkM4351JdA_TCE_College_Basketball_PICKS_ONLY_Tuesday_December_29th_TCE_Trims.txt
+CBB/transcripts/2026-12-29/THxYOryVbxM_TCE_College_Basketball_Best_Bets_For_December_29th_Spread_Moneyline_Bettin.txt
+CBB/transcripts/2026-12-29/V9kZ7axm9R0_PickDawgz_College_Basketball_Picks_for_Today_12_29_26_Tuesday_Best_College_Baske.txt
+CBB/transcripts/2026-12-29/gngTPhF4tAQ_WagerTalk_BEST_College_Basketball_BETS_TODAY_San_Diego_State_vs_UCLA_Air_Force_v.txt
+CBB/transcripts/2026-12-29/j3-DsfUQLYc_FieldOf68_Louisville_s_ROLLERCOASTER_non_conference_season_NON_CONFERENCE_GRADES.txt
+CBB/transcripts/2026-12-29/r6QjAVNKY2I_FieldOf68_Michigan_still_has_a_LOT_of_work_to_do_NON_CONFERENCE_GRADES_FIELD_OF.txt
+CBB/transcripts/2026-12-29/uO7jiYbWqNM_FieldOf68_What_grade_does_John_Calipari_get_for_Arkansas_non_con_NON_CONFERENCE.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2026-12-28
 
 # this run:
-NEW     CBB/transcripts/2026-12-28/N4yVyxVCn54_LockedOnCBB_Illinois_is_our_NATIONAL_TITLE_pick_Indiana_surprises_Michigan_disappo.txt  (6,989 words)
-UPCOMING LockedOnCBB GlLE9zqfKfE DEBATE: Texas or Florida? Houston or Arizona? Duke or Virgin  (not aired yet - scheduled for 12/29/26 9:00AM)
-NEW     CBB/transcripts/2026-12-28/gFwPEh_KiZw_CBSCollegeBB_NCAA_Tournament_Locks_Bubble_Teams_Conference_Title_Favorites.txt  (7,328 words)
+NEW     CBB/transcripts/2026-12-29/GlLE9zqfKfE_LockedOnCBB_DEBATE_Texas_or_Florida_Houston_or_Arizona_Duke_or_Virginia_Updated_Co.txt  (7,382 words)
+NONE    channel CBSCollegeBB: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-29/3t-NGJt1Q_U_FieldOf68_Grading_UConn_s_non_conference_season_NON_CONFERENCE_GRADES_FIELD_OF_6.txt  (1,109 words)
+NEW     CBB/transcripts/2026-12-29/j3-DsfUQLYc_FieldOf68_Louisville_s_ROLLERCOASTER_non_conference_season_NON_CONFERENCE_GRADES.txt  (773 words)
+NEW     CBB/transcripts/2026-12-29/uO7jiYbWqNM_FieldOf68_What_grade_does_John_Calipari_get_for_Arkansas_non_con_NON_CONFERENCE.txt  (939 words)
+NEW     CBB/transcripts/2026-12-29/r6QjAVNKY2I_FieldOf68_Michigan_still_has_a_LOT_of_work_to_do_NON_CONFERENCE_GRADES_FIELD_OF.txt  (1,043 words)
+NEW     CBB/transcripts/2026-12-29/3kkoY2G3c9U_FieldOf68_What_grade_does_North_Carolina_get_this_non_conference_NON_CONFERENCE.txt  (930 words)
+NEW     CBB/transcripts/2026-12-28/IAb2mEx2kGM_FieldOf68_NON_CONFERENCE_GRADES_Plus_a_deep_dive_into_the_SEC_and_a_look_at_the.txt  (15,858 words)
+NEW     CBB/transcripts/2026-12-28/zg8HMH5nLLU_FieldOf68_EXPLAINING_the_changes_to_the_NCAA_tournament_Who_s_on_the_NEW_bubble.txt  (3,135 words)
+NEW     CBB/transcripts/2026-12-28/KlxltYh2oZo_FieldOf68_Kentucky_has_a_REAL_chance_to_compete_for_an_SEC_title_SEC_deep_dive.txt  (2,681 words)
 UPCOMING FieldOf68 RtmzZ2SM8zU FIELD OF 68 NEW YEAR'S SPECIAL! What resolution will your te  (not aired yet - scheduled for 12/31/26 10:00AM)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel TCE: nothing new in the date window (or everything already saved)
+NEW     CBB/transcripts/2026-12-29/ObkM4351JdA_TCE_College_Basketball_PICKS_ONLY_Tuesday_December_29th_TCE_Trims.txt  (17,785 words)
+NEW     CBB/transcripts/2026-12-29/THxYOryVbxM_TCE_College_Basketball_Best_Bets_For_December_29th_Spread_Moneyline_Bettin.txt  (744 words)
+NOCAPS  TCE 1q2uom5HRJw College Basketball Picks For December 29th - NCAA Basketball  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine phkhFlONJ6k NBA Picks + College Basketball Bets + NHL | Early Edge  (not aired yet - scheduled for 12/29/26 10:00AM)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+NOCAPS  WagerTalk a8vOtS-8VDc College Basketball Picks Today: Tuesday Best Bets | Full Cou  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
+NEW     CBB/transcripts/2026-12-29/gngTPhF4tAQ_WagerTalk_BEST_College_Basketball_BETS_TODAY_San_Diego_State_vs_UCLA_Air_Force_v.txt  (1,771 words)
+DEFER   WagerTalk uadkfZMUS-E College Basketball Picks Today: Monday Best Bets | Full Cour  (still rate-limited after a new IP - will retry next run)
+NOCAPS  WagerTalk XuZKqYRjJ80 College Basketball Picks Today: Tuesday Best Bets | Full Cou  (no captions; Groq audio prep failed: DownloadError: ERROR: [youtube] XuZKqYRjJ80: Sign in to confirm you’re not a bot. Use --cookies)
+NEW     CBB/transcripts/2026-12-28/iiv_uh5kGJA_WagerTalk_College_Basketball_Picks_TODAY_Jackson_State_vs_Ole_Miss_Incarnate_Wor.txt  (1,631 words)
+NOCAPS  SportsLine phkhFlONJ6k NBA Picks + College Basketball Bets + NHL | Early Edge  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-29/HwRCXeOrVdg_PickDawgz_NCAAB_Alternate_Line_Prediction_12_29_26_The_Extendo_Clip.txt  (1,480 words)
+NEW     CBB/transcripts/2026-12-29/V9kZ7axm9R0_PickDawgz_College_Basketball_Picks_for_Today_12_29_26_Tuesday_Best_College_Baske.txt  (2,571 words)
+NEW     CBB/transcripts/2026-12-29/IMaT5XfVz-A_PickDawgz_College_Basketball_Picks_Predictions_Today_12_29_26_Ron_s_Bank_Shot_Br.txt  (1,908 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -32,4 +50,5 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
+NOTE    changed VPN IP 3 time(s) this run after YouTube rate limits
+NOTE    deferred videos are picked up automatically on the next scheduled run
