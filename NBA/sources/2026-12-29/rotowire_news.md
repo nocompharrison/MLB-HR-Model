@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-29 18:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-29 18:35 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
+[Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)[Ruled out for Wednesday](https://www.rotowire.com/basketball/headlines/anthony-davis-injury-ruled-out-for-wednesday-546147)
+**C** Golden State Warriors
+Not Injury Related
+December 29, 2026
+Davis (trade pending) will not play in Wednesday's game against the Rockets, [Anthony Slater of ESPN.com](https://x.com/anthonyVslater/status/2138052137724879300?SJ=j0zoMIIH7s1ytDDxNbY&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
 [Naz Reid](https://www.rotowire.com/basketball/player/naz-reid-4806)[Good to go Tuesday](https://www.rotowire.com/basketball/headlines/naz-reid-news-good-to-go-tuesday-546146)
 **C** Charlotte Hornets
@@ -191,13 +199,6 @@ Knueppel (hamstring) is now practicing with the Hornets after progressing from i
 Groin
 December 29, 2026
 White (groin strain) will be re-evaluated in two weeks, per [Nick Carboni of WCNC Charlotte](https://x.com/NickCarboniWCNC/status/2137993173922095225).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Jase Richardson](https://www.rotowire.com/basketball/player/jase-richardson-6545)[Available Tuesday](https://www.rotowire.com/basketball/headlines/jase-richardson-news-available-tuesday-546120)
-**G** Orlando Magic
-December 29, 2026
-Richardson (concussion) will be available for Tuesday's game at Charlotte, per [Jason Beede of the Orlando Sentinel](https://x.com/therealBeede/status/2137988836546195649).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

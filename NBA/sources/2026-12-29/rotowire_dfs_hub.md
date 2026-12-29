@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-29 18:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-29 18:35 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -61,9 +61,9 @@ DraftKings FanDuel
 Main Slate - 9 games - 7:00 PM Dec 30 - Main Slate - 5 games - 7:00 PM (lineups pending) Main Slate - 3 games - 10:00 PM Dec 30 - Main Slate - 3 games - 9:00 PM (lineups pending) Dec 30 - Main Slate - 2 games - 7:30 PM (lineups pending) Main Slate - 3 games - 8:00 PM Dec 30 - Showdown - HOU @ GSW - 11:00 PM (lineups pending) Showdown - HOU @ LAL - 11:30 PM Dec 30 - Showdown - BOS @ CHI - 8:00 PM (lineups pending) Showdown - CHI @ ATL - 7:00 PM Dec 30 - Showdown - HOU @ GSW - 10:00 PM (lineups pending) Showdown - HOU @ LAL - 10:30 PM Showdown - MIA @ DAL - 8:00 PM Dec 30 - Showdown - NOP @ DET - 7:00 PM (lineups pending) Main Slate - 9 games - 7:00 PM Dec 30 - Main Slate - 5 games - 7:00 PM (lineups pending) All games (9) CHI @ ATL - 7:00 PM ET ORL @ CHA - 7:00 PM ET LAC @ IND - 7:00 PM ET MIA @ DAL - 8:00 PM ET SAS @ MEM - 8:00 PM ET MIL @ OKC - 8:00 PM ET PHI @ SAC - 10:00 PM ET BKN @ POR - 10:00 PM ET HOU @ LAL - 10:30 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **CHI @ ATL**
-O/U 233.57:00 PM ET
+O/U 234.57:00 PM ET
 BullsExpectedAway
-_Implied_**114.0** _Spread_**+5.5**  
+_Implied_**114.5** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Nic Claxton  | -  | 22.2  |  
@@ -72,7 +72,7 @@ _Implied_**114.0** _Spread_**+5.5**
 | SF  | Isaac Okoro  | $4,000  | 17.3  |  
 | SG  | Norman Powell  | $6,600  | 28.5  |  
 HawksExpectedHome
-_Implied_**119.5** _Spread_**-5.5**  
+_Implied_**120.0** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $6,800  | 34.2  |  
@@ -94,13 +94,13 @@ AllGuardsForwardsCenters
 | 1  |  Dominick BarlowPHI - PF  | @ SAC  | $3,500  | 25  | 22.5  | **6.44**  |  
 | 2  |  Kasparas JakucionisMIL - PG  | @ OKC  | $3,700  | 24  | 23.4  | **6.31**  |  
 | 3  |  Santi AldamaDAL - PF  | vs MIA  | $4,200  | 25  | 25.0  | **5.96**  |  
-| 4  |  Morez JohnsonDAL - PF  | vs MIA  | $5,000  | 30  | 29.0  | **5.81**  |  
+| 4  |  Morez JohnsonDAL - PF  | vs MIA  | $5,000  | 30  | 29.0  | **5.80**  |  
 | 5  |  Joel EmbiidQPHI - C  | @ SAC  | $7,900  | 31  | 42.9  | **5.43**  |  
 | 6  |  Brayden BurriesMIL - PG  | @ OKC  | $6,200  | 32  | 33.5  | **5.40**  |  
 | 7  |  Kel'el WareMIL - PF  | @ OKC  | $7,000  | 30  | 37.0  | **5.28**  |  
-| 8  |  Pascal SiakamIND - PF  | vs LAC  | $7,600  | 34  | 40.1  | **5.27**  |  
+| 8  |  Pascal SiakamIND - PF  | vs LAC  | $7,600  | 34  | 40.0  | **5.27**  |  
 | 9  |  Isaiah HartensteinOKC - C  | vs MIL  | $6,600  | 30  | 34.7  | **5.26**  |  
-| 10  |  Victor WembanyamaSAS - C  | @ MEM  | $12,000  | 33  | 62.8  | **5.24**  |  
+| 10  |  Victor WembanyamaSAS - C  | @ MEM  | $12,000  | 33  | 62.9  | **5.24**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -118,27 +118,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)BarlowLaRaviaWareSmallWembanyamaAldamaEmbiid
+$3K$4K$5K$6K$7K$8K$9K$10K$11K$12K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)BarlowChampagnieOkoroAldamaSharpeEmbiid
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** CHI@ATL, BKN@POR, ORL@CHA, MIA@DAL, HOU@LAL, LAC@IND, SAS@MEM, MIL@OKC, PHI@SAC  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Dominick BarlowPHI · PF/C · PHI@SAC  | $3,500  | 5.7  | 22.5  | **37.9**  |   | +15.1  | +19  | 99  |  
-| 2  |  Jake LaRaviaLAL · SF/PF · HOU@LAL  | $4,500  | 2.8  | 18.9  | **33.0**  |   | +3.9  | +27  | 92  |  
-| 3  |  Kel'el WareMIL · PF/C · MIL@OKC  | $7,000  | 14.3  | 37.0  | **54.5**  |   | +9.4  | +13  | 91  |  
-| 4  |  Javon SmallMEM · PG/SG · SAS@MEM  | $3,700  | 0.5  | 15.8  | **27.5**  |   | +3.5  | +28  | 91  |  
-| 5  |  Victor WembanyamaSAS · C · SAS@MEM  | $12,000  | 30.0  | 62.8  | **81.5**  |   | +4.4  | +15  | 90  |  
-| 6  |  Santi AldamaDAL · PF/C · MIA@DAL  | $4,200  | 5.2  | 25.0  | **37.2**  |   | +9.9  | +10  | 89  |  
-| 7  |  Egor DeminBKN · PG/SG · BKN@POR  | $4,100  | 3.5  | 17.8  | **30.5**  |   | +3.9  | +15  | 88  |  
-| 8  |  Tari EasonHOU · SF/PF · HOU@LAL  | $5,300  | 3.7  | 24.9  | **37.7**  |   | +3.4  | +18  | 88  |  
-| 9  |  Joel EmbiidPHI · C · PHI@SAC  | $7,900  | 22.3  | 42.9  | **64.1**  |   | +13.2  | +9  | 88  |  
-| 10  |  Dennis SchroderCHA · PG/SG · ORL@CHA  | $4,700  | 5.8  | 21.8  | **35.8**  |   | +5.4  | +12  | 88  |  
-| 11  |  Mikel BrownBKN · PG · BKN@POR  | $5,700  | 8.8  | 28.1  | **42.8**  |   | +6.0  | +9  | 85  |  
-| 12  |  Cedric CowardMEM · SG · SAS@MEM  | $7,600  | 13.4  | 34.4  | **52.4**  |   | +3.5  | +13  | 84  |  
-| 13  |  Dean WadePHI · SF/PF · PHI@SAC  | $3,600  | 3.5  | 17.9  | **29.3**  |   | +5.9  | +8  | 84  |  
-| 14  |  Julian ChampagnieSAS · SG/SF · SAS@MEM  | $5,300  | 5.6  | 23.5  | **37.3**  |   | +3.1  | +14  | 83  |  
-| 15  |  Marcus SmartHOU · PG/SG · HOU@LAL  | $3,700  | 0.5  | 15.6  | **26.0**  |   | +2.0  | +19  | 83  |  
+| 1  |  Dominick BarlowPHI · PF/C · PHI@SAC  | $3,500  | 5.7  | 22.5  | **37.9**  |   | +15.1  | +19  | 98  |  
+| 2  |  Julian ChampagnieSAS · SG/SF · SAS@MEM  | $5,300  | 5.6  | 23.5  | **38.6**  |   | +4.3  | +18  | 92  |  
+| 3  |  Isaac OkoroCHI · SG/SF · CHI@ATL  | $4,000  | 2.3  | 17.3  | **30.0**  |   | +4.0  | +22  | 91  |  
+| 4  |  Jake LaRaviaLAL · SF/PF · HOU@LAL  | $4,500  | 2.8  | 18.9  | **33.0**  |   | +3.9  | +26  | 91  |  
+| 5  |  Javon SmallMEM · PG/SG · SAS@MEM  | $3,700  | 0.5  | 15.7  | **27.5**  |   | +3.5  | +28  | 90  |  
+| 6  |  Nikola VucevicORL · PF/C · ORL@CHA  | $5,500  | 7.0  | 23.4  | **39.7**  |   | +4.1  | +18  | 90  |  
+| 7  |  Santi AldamaDAL · PF/C · MIA@DAL  | $4,200  | 5.2  | 25.0  | **37.2**  |   | +9.9  | +9  | 89  |  
+| 8  |  Day'Ron SharpeBKN · C · BKN@POR  | $6,100  | 11.9  | 29.7  | **47.4**  |   | +8.0  | +10  | 88  |  
+| 9  |  Joel EmbiidPHI · C · PHI@SAC  | $7,900  | 22.3  | 42.9  | **64.1**  |   | +13.1  | +8  | 88  |  
+| 10  |  Tari EasonHOU · SF/PF · HOU@LAL  | $5,300  | 3.7  | 24.9  | **37.7**  |   | +3.4  | +18  | 87  |  
+| 11  |  Dennis SchroderCHA · PG/SG · ORL@CHA  | $4,700  | 5.8  | 21.8  | **35.8**  |   | +5.4  | +12  | 87  |  
+| 12  |  Victor WembanyamaSAS · C · SAS@MEM  | $12,000  | 30.0  | 62.9  | **81.5**  |   | +4.3  | +13  | 87  |  
+| 13  |  Egor DeminBKN · PG/SG · BKN@POR  | $4,100  | 3.5  | 17.8  | **30.5**  |   | +3.9  | +15  | 86  |  
+| 14  |  Mikel BrownBKN · PG · BKN@POR  | $5,700  | 8.8  | 28.1  | **42.8**  |   | +6.0  | +9  | 85  |  
+| 15  |  Kel'el WareMIL · PF/C · MIL@OKC  | $7,000  | 13.7  | 37.0  | **52.5**  |   | +7.3  | +7  | 85  |  
 Show all 163 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 9 games slate · 2026-12-29.
 ## **NBA Injury Report**

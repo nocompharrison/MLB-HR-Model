@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29 | fetched: 2026-12-29 18:06 ET -->
+<!-- source: https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29 | fetched: 2026-12-29 18:35 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
@@ -11,7 +11,7 @@ START YOUR OWN WINNING STREAK
 # Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-1h
+2h
 Link
 ![Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F94597d3315c7b6ffce4fb960073342ea935230af-7185x4790.jpg%3Frect%3D439%2C277%2C6746%2C3338%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -32,8 +32,8 @@ _Please note: lines and projections are subject to change throughout the day aft
 Heat at Mavericks — 8:00 p.m. ET
 Cooper Flagg - Points
 Cooper Flagg Over
-O 30.5
--104
+O 29.5
+-128
 Dec 30 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-dallas-mavericks-36475668)
 Odds/lines subject to change
 [Cooper Flagg](https://www.nba.com/mavs/player/1642843/cooper_flagg.com) has taken on a massive offensive workload for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster), sporting a 31.7% usage rate and a 61.5% true shooting percentage this season. The second-year forward has averaged 33.7 points over his last 10 games, eclipsing 30.5 points six times. He has also attempted 39 free throws across his last two outings, giving him another avenue to pile up points against the [Miami Heat](https://www.fanduel.com/research/mavericks-vs-heat-prediction-nba-odds-spread-best-bets-for-12-29-2026). With Miami favored by just 1.5 points and a 230.5-point total, the game environment offers plenty of upside.
@@ -69,7 +69,7 @@ Rockets at Lakers — 10:30 p.m. ET
 Alperen Sengun - Assists
 Alperen Sengun Over
 O 6.5
--120
+-118
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
 [Alperen Sengun](https://sportsbook.fanduel.com/teams/nba/roster/alperen-engn-2977) is a focal point of the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) offense, posting a 26.8% usage rate while averaging 7.3 assists per game. The big man has dished out at least seven assists in eight of his last 10 games and 20 of 28 appearances this season. While the [Los Angeles Lakers](https://www.fanduel.com/research/lakers-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-29-2026) represent a challenging matchup for centers as passers, Sengun operates as an atypical offensive hub at the position, and the narrow 1.5-point spread should help keep his minutes intact.
@@ -114,7 +114,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [Best NBA Prop Bets Today: 5 NBA Player Props for Tuesday, Dec. 29](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
-1h
+2h
 NBA prop bets to target today. What are the best player props for Tuesday?
 [](https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
