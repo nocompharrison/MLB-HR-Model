@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-29 11:18 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2026-12-29 17:03 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,137 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Oklahoma State](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma-State.png?v=16)
+[Luka Bogavac](https://www.rotowire.com/cbasketball/player/luka-bogavac-26032)
+All-around effort off bench
+**G** Oklahoma State
+December 29, 2026
+Bogavac provided 13 points (4-12 FG, 1-7 3Pt, 4-5 FT), six rebounds, five assists and two steals across 23 minutes during Tuesday's 87-52 victory over Houston Christian.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Cincinnati](https://assets.rotowire.com/images/teamlogo/cbasketball/Cincinnati.png?v=16)
+[Javontae Campbell](https://www.rotowire.com/cbasketball/player/javontae-campbell-25799)
+Good to go vs. Bethune-Cookman
+**G** Cincinnati
+December 29, 2026
+Campbell (foot) is available against Bethune-Cookman, per [Chad Brendel of 247Sports](https://x.com/ChadBrendel/status/2138022808428871996?M5=t_BeRrM9jNHqnwfKndI&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
+[Chase McCarty](https://www.rotowire.com/cbasketball/player/chase-mccarty-23488)
+Getting hot from deep
+**F** Houston
+December 29, 2026
+McCarty posted 28 points (8-9 FG, 7-8 3Pt, 5-5 FT), one rebound and one block in 23 minutes during Tuesday's 95-58 win over Texas A&M-Corpus Christi.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Cincinnati](https://assets.rotowire.com/images/teamlogo/cbasketball/Cincinnati.png?v=16)
+[Akai Fleming](https://www.rotowire.com/cbasketball/player/akai-fleming-26276)
+Cleared to return to action
+**G** Cincinnati
+December 29, 2026
+Fleming (knee) is cleared to return for Cincinnati against Bethune-Cookman, per [Chad Brendel of 247Sports](https://x.com/ChadBrendel/status/2138022808428871996?M5=t_BeRrM9jNHqnwfKndI&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Aiden Tobiason](https://www.rotowire.com/cbasketball/player/aiden-tobiason-23776)
+Good to go vs. FSU
+**G** Syracuse
+December 29, 2026
+Tobiason (undisclosed) is available against Florida State on Tuesday night, per [Mike Waters of The Syracuse Post-Standard](https://x.com/MikeWatersSYR/status/2138027130764275840).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Houston](https://assets.rotowire.com/images/teamlogo/cbasketball/Houston.png?v=16)
+[Arafan Diane](https://www.rotowire.com/cbasketball/player/arafan-diane-28109)
+Productive off bench
+**C** Houston
+December 29, 2026
+Diane ended Tuesday's 95-58 win over Texas A&M-Corpus Christi with 10 points (5-7 FG), nine rebounds and three blocks in 25 minutes.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Texas Tech](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-Tech.png?v=16)
+[Donovan Atwell](https://www.rotowire.com/cbasketball/player/donovan-atwell-25764)
+Drains six from long range
+**G** Texas Tech
+December 29, 2026
+Atwell finished with 19 points (6-14 FG, 6-13 3Pt, 1-1 FT), two rebounds and two assists in 31 minutes during Monday's 93-55 victory over Mississippi Valley State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Syracuse](https://assets.rotowire.com/images/teamlogo/cbasketball/Syracuse.png?v=16)
+[Sadiq White](https://www.rotowire.com/cbasketball/player/sadiq-white-26088)
+Will play Tuesday
+**F** Syracuse
+December 29, 2026
+White (leg) is no longer listed on the ACC injury report and will be available for Tuesday's game at Florida State, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2138017940608106901) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
+[Anthony Robinson](https://www.rotowire.com/cbasketball/player/anthony-robinson-22600)
+Ready to roll Tuesday night
+**G** Florida State
+December 29, 2026
+Robinson (shoulder) is available Tuesday night for Florida State against Syracuse, per [Warchant.com](https://x.com/Warchant/status/2138017916062728600?R5=wdaDxMBjt7SwePMxkxA&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida State](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida-State.png?v=16)
+[Sebastian Rancik](https://www.rotowire.com/cbasketball/player/sebastian-rancik-23507)
+Game-time call vs. Orange
+**F** Florida State
+Ankle
+December 29, 2026
+Rancik (ankle) is a game-time decision for Florida State's tilt with Syracuse on Tuesday, per [Warchant.com](https://x.com/Warchant/status/2138017916062728600?R5=wdaDxMBjt7SwePMxkxA&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Florida](https://assets.rotowire.com/images/teamlogo/cbasketball/Florida.png?v=16)
+[Boogie Fland](https://www.rotowire.com/cbasketball/player/boogie-fland-23411)
+Ready to roll vs. LIU-Brooklyn
+**G** Florida
+December 29, 2026
+Fland (shoulder) is available for Florida's final out-of-conference game against LIU-Brooklyn on Tuesday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2137985964903637123?wN=507E7X8djXBRbkiAfEQ&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Washington](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington.png?v=16)
+[Wesley Yates](https://www.rotowire.com/cbasketball/player/wesley-yates-22271)
+DNP against Cornell
+**G** Washington
+Undisclosed
+December 29, 2026
+Yates (undisclosed) did not play in Monday's 85-64 win over Cornell.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Wichita State](https://assets.rotowire.com/images/teamlogo/cbasketball/Wichita-State.png?v=16)
+[Emmanuel Okorafor](https://www.rotowire.com/cbasketball/player/emmanuel-okorafor-22185)
+Regains eligibility Tuesday
+**F** Wichita State
+December 29, 2026
+Okorafor has regained his eligibility, [Taylor Eldridge of The Wichita Eagle](https://x.com/tayloreldridge/status/2137979815252668912) reports. The fifth-year center for Wichita State is also expected to be protected for the rest of the season once the Protect College Sports Act is signed.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Wichita State](https://assets.rotowire.com/images/teamlogo/cbasketball/Wichita-State.png?v=16)
+[Will Berg](https://www.rotowire.com/cbasketball/player/will-berg-20446)
+Will be game-time call Thursday
+**C** Wichita State
+Foot
+December 29, 2026
+Berg is progressing in his recovery from an ankle injury but will be a game-time decision for Wichita State's conference opener Thursday, [Taylor Eldridge of The Wichita Eagle](https://x.com/tayloreldridge/status/2137975335857820007) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Arizona](https://assets.rotowire.com/images/teamlogo/cbasketball/Arizona.png?v=16)
+[Motiejus Krivas](https://www.rotowire.com/cbasketball/player/motiejus-krivas-22322)
+Strong close to non-conference slate
+**F** Arizona
+December 29, 2026
+Krivas amassed 17 points (6-11 FG, 1-2 3Pt, 4-4 FT), nine rebounds, two assists, three blocks and one steal in 22 minutes during Monday's 91-61 victory over UIW.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Baylor](https://assets.rotowire.com/images/teamlogo/cbasketball/Baylor.png?v=16)
+[Isaac Celiscar](https://www.rotowire.com/cbasketball/player/isaac-celiscar-24986)
+Good to go vs. MVSU
+**F** Baylor
+December 29, 2026
+Celiscar (undisclosed) is available against Mississippi Valley State on Tuesday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2137954976576253973?RO=RkH56yrn7yOcwvJSk1o&s=20).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![Texas A&M](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-A&M.png?v=16)
 [PJ Haggerty](https://www.rotowire.com/cbasketball/player/pj-haggerty-20436)
 Good to go Tuesday night
@@ -82,138 +213,6 @@ Will be game-time call for Tuesday
 Foot
 December 29, 2026
 Lewis (foot) will be a game-time decision for Texas' tilt with Texas A&M-Commerce on Tuesday, per [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2137905641436205521?5F=8oIU3llWAzMK9l_qeT8&s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
-[Derrion Reid](https://www.rotowire.com/cbasketball/player/derrion-reid-23318)
-Scores 13, grabs six boards
-**F** Oklahoma
-December 29, 2026
-Reid finished Monday's 69-60 victory over ULM with 13 points (5-6 FG, 0-1 3Pt, 3-5 FT), six rebounds and one block in 28 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
-[B.J. Edwards](https://www.rotowire.com/cbasketball/player/bj-edwards-20601)
-Moves back to the bench
-**G** Oklahoma
-December 29, 2026
-Edwards closed with six points (2-5 FG, 0-3 3Pt, 2-2 FT), three rebounds and two assists in 27 minutes during Monday's 69-60 win over ULM.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Oklahoma](https://assets.rotowire.com/images/teamlogo/cbasketball/Oklahoma.png?v=16)
-[Tae Davis](https://www.rotowire.com/cbasketball/player/tae-davis-20532)
-Starts, scores six
-**F** Oklahoma
-December 29, 2026
-Davis closed Monday's 69-60 win over ULM with six points (2-2 FG, 2-5 FT), three rebounds and one assist in 19 minutes.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
-[Brice Dessert](https://www.rotowire.com/cbasketball/player/brice-dessert-27978)
-Scores career-high 20
-**C** Louisiana State
-December 29, 2026
-Dessert amassed 20 points (8-11 FG, 4-7 FT), 10 rebounds, one assist and one block over 27 minutes during Monday's 86-63 victory over Washington State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
-[Saliou Niang](https://www.rotowire.com/cbasketball/player/saliou-niang-27968)
-Scores 15, grabs seven boards
-**F** Louisiana State
-December 29, 2026
-Niang registered 15 points (7-15 FG, 1-2 3Pt), seven rebounds, three assists, two blocks and three steals in 28 minutes during Monday's 86-63 win over Washington State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Louisiana State](https://assets.rotowire.com/images/teamlogo/cbasketball/Louisiana-State.png?v=16)
-[Mouhamed Dioubate](https://www.rotowire.com/cbasketball/player/mouhamed-dioubate-22409)
-Goes for 15 points, nine boards
-**F** Louisiana State
-December 29, 2026
-Dioubate posted 15 points (5-6 FG, 5-7 FT), nine rebounds, two assists, one block and two steals in 23 minutes during Monday's 86-63 win over Washington State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Washington State](https://assets.rotowire.com/images/teamlogo/cbasketball/Washington-State.png?v=16)
-[Tyler Kropp](https://www.rotowire.com/cbasketball/player/tyler-kropp-26246)
-Sinks three treys, scores 11
-**F** Washington State
-December 29, 2026
-Kropp supplied 11 points (4-7 FG, 3-5 3Pt, 0-2 FT), two rebounds, one assist and one steal in 21 minutes during Monday's 86-63 loss to LSU.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas Tech](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-Tech.png?v=16)
-[DaKari Spear](https://www.rotowire.com/cbasketball/player/dakari-spear-28208)
-Leads Red Raiders with 22 off bench
-**G** Texas Tech
-December 28, 2026
-Spear contributed 22 points (8-11 FG, 5-8 3Pt, 1-1 FT), seven rebounds, three assists, one block and one steal in 24 minutes during Monday's 93-55 victory over Mississippi Valley State.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Texas Tech](https://assets.rotowire.com/images/teamlogo/cbasketball/Texas-Tech.png?v=16)
-[Cruz Davis](https://www.rotowire.com/cbasketball/player/cruz-davis-21053)
-Sidelined with lower-leg injury
-**G** Texas Tech
-Lower Leg
-December 28, 2026
-Davis didn't play Monday against Mississippi Valley State due to a lower-leg injury, [Nathan Giese of Raider Sports](https://x.com/NathanGiese/status/2137744839848481221) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Michigan](https://assets.rotowire.com/images/teamlogo/cbasketball/Michigan.png?v=16)
-[J.P. Estrella](https://www.rotowire.com/cbasketball/player/jp-estrella-22605)
-Expected to be available Wednesday
-**F** Michigan
-Undisclosed
-December 28, 2026
-Estrella (undisclosed) is expected to be available Wednesday against Toledo, [Dylan Burkhardt of UMHoops.com](https://x.com/umhoops/status/2137733033814024375) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Tristan Reed](https://www.rotowire.com/cbasketball/player/tristan-reed-28272)
-Snags career-high 17 boards
-**F** Mississippi State
-December 28, 2026
-Reed produced 12 points (6-7 FG, 0-3 FT), 17 rebounds, two assists, one block and one steal in 29 minutes during Monday's 89-67 win over Campbell.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Michigan](https://assets.rotowire.com/images/teamlogo/cbasketball/Michigan.png?v=16)
-[Moustapha Thiam](https://www.rotowire.com/cbasketball/player/moustapha-thiam-23599)
-Practices ahead of return
-**F** Michigan
-Ankle
-December 28, 2026
-Thiam (ankle) was able to practice this week with almost no restrictions and is expected to move back into the fold against Toledo, according to [Dylan Burkhardt of UMHoops.com](https://x.com/umhoops/status/2137733033814024375).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Josh Hubbard](https://www.rotowire.com/cbasketball/player/josh-hubbard-22429)
-Scores efficient 23 points
-**G** Mississippi State
-December 28, 2026
-Hubbard logged 23 points (7-13 FG, 5-9 3Pt, 4-5 FT), three rebounds and two assists across 36 minutes during Monday's 89-67 victory over Campbell.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![James Madison](https://assets.rotowire.com/images/teamlogo/cbasketball/James-Madison.png?v=16)
-[K.J. Windham](https://www.rotowire.com/cbasketball/player/kj-windham-23541)
-Scores 15 points in return
-**G** James Madison
-December 28, 2026
-Windham (concussion) scored 15 points (5-7 FG, 4-5 3Pt, 1-2 FT) while adding six rebounds, four assists and a steal across 23 minutes in Monday's 111-47 win over Notre Dame (MD).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[Kimani Hamilton](https://www.rotowire.com/cbasketball/player/kimani-hamilton-20584)
-Scores season-high 20 points
-**F** Mississippi State
-December 28, 2026
-Hamilton amassed 20 points (8-11 FG, 4-6 3Pt, 0-2 FT), five rebounds, one assist and two steals across 22 minutes during Monday's 89-67 win over Campbell.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Mississippi State](https://assets.rotowire.com/images/teamlogo/cbasketball/Mississippi-State.png?v=16)
-[King Grace](https://www.rotowire.com/cbasketball/player/king-grace-26123)
-Sits out on Monday
-**G** Mississippi State
-Undisclosed
-December 28, 2026
-Grace did not dress for the Bulldogs on Monday against Campbell, [Sam Sklar of the Clarion Ledger](https://x.com/sklarsam_/status/2137705910869107041) reports.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
