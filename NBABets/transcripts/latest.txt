@@ -1,14 +1,13 @@
-# NBABets transcripts | 2026-12-29 | updated 2026-12-29 11:13 ET
+# NBABets transcripts | 2026-12-29 | updated 2026-12-29 16:15 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-12-29:
-
-# also filed this run under the slate their titles name: NBABets/transcripts/2026-12-28
+# 1 files in NBABets/transcripts/2026-12-29:
+NBABets/transcripts/2026-12-29/phkhFlONJ6k_SportsLine_NBA_Picks_College_Basketball_Bets_NHL_Early_Edge.txt
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney 6HQkgVhpf8s Tuesday NBA Talk With Jay Money & The Shark  (not aired yet - scheduled for 12/29/26 1:00PM)
-NEW     NBABets/transcripts/2026-12-28/uC2xVpLwu1g_ChrisBets_Dec_28th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (4,499 words)
+UPCOMING JayMoney 6xphVM6iXNU Late Night Members Show Wednesday Early NBA Picks  (not aired yet - scheduled for 12/30/26 12:30AM)
+NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 UPCOMING NBAGamblingPod Knu9Dg7FceU NBA Wednesday Picks - 12/30/26 | NBA Bets, Player Props and   (not aired yet - scheduled for 12/29/26 9:00PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
@@ -17,6 +16,6 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 UPCOMING ActionNetwork KRW7RlRiu9k Top NBA Picks, Player Props & Best Bets for Wednesday 12/30!  (not aired yet - scheduled for 12/29/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NOCAPS  SportsLine phkhFlONJ6k NBA Picks + College Basketball Bets + NHL | Early Edge  (no captions; Groq: live stream still processing - audio not final yet)
+UPCOMING SportsLine U71_CF7qEvE College Football Playoff Picks + NBA Bets + NHL | Early Edge  (not aired yet - scheduled for 12/30/26 10:00AM)
+NEW     NBABets/transcripts/2026-12-29/phkhFlONJ6k_SportsLine_NBA_Picks_College_Basketball_Bets_NHL_Early_Edge.txt  (7,477 words, via Groq)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
