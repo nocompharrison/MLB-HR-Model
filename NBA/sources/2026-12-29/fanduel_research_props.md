@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29 | fetched: 2026-12-29 18:35 ET -->
+<!-- source: https://www.fanduel.com/research/nba-prop-bets-today-player-props-tuesday-dec-29 | fetched: 2026-12-29 18:50 ET -->
 
 ![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
 [Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
@@ -50,7 +50,7 @@ Odds/lines subject to change
 Bucks at Thunder — 8:00 p.m. ET
 20+ Points
 [Jared McCain](https://sportsbook.fanduel.com/teams/nba/roster/jared-mccain-3303)
-+124
++126
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/milwaukee-bucks-@-oklahoma-city-thunder-36475671)
 Odds/lines subject to change
@@ -69,7 +69,7 @@ Rockets at Lakers — 10:30 p.m. ET
 Alperen Sengun - Assists
 Alperen Sengun Over
 O 6.5
--118
+-115
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
 [Alperen Sengun](https://sportsbook.fanduel.com/teams/nba/roster/alperen-engn-2977) is a focal point of the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) offense, posting a 26.8% usage rate while averaging 7.3 assists per game. The big man has dished out at least seven assists in eight of his last 10 games and 20 of 28 appearances this season. While the [Los Angeles Lakers](https://www.fanduel.com/research/lakers-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-29-2026) represent a challenging matchup for centers as passers, Sengun operates as an atypical offensive hub at the position, and the narrow 1.5-point spread should help keep his minutes intact.
@@ -124,7 +124,7 @@ Get today's best NBA picks and predictions for Tuesday, December 29, including s
 [](https://www.fanduel.com/research/nba-predictions-picks-tonight-tuesday-dec-29)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Heat vs. Mavericks Prediction, Picks and Prop Bets (Dec. 29)](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
-2h
+3h
 Heat vs. Mavs best bets and picks for today.
 [](https://www.fanduel.com/research/heat-mavericks-prediction-picks-prop-bets-dec-29)
 [NBA](https://www.fanduel.com/research/nba)

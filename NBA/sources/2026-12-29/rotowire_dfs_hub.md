@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-29 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-29 18:50 ET -->
 
 # NBA DFS Picks Today
 BR
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Tuesday, December 29 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (18) All NBA news Atlanta Hawks (CHI @ ATL) Brooklyn Nets (BKN @ POR) Charlotte Hornets (ORL @ CHA) Chicago Bulls (CHI @ ATL) Dallas Mavericks (MIA @ DAL) Houston Rockets (HOU @ LAL) Indiana Pacers (LAC @ IND) Los Angeles Clippers (LAC @ IND) Los Angeles Lakers (HOU @ LAL) Memphis Grizzlies (SAN @ MEM) Miami Heat (MIA @ DAL) Milwaukee Bucks (MIL @ OKC) Oklahoma City Thunder (MIL @ OKC) Orlando Magic (ORL @ CHA) Philadelphia 76ers (PHI @ SAC) Portland Trail Blazers (BKN @ POR) Sacramento Kings (PHI @ SAC) San Antonio Spurs (SAN @ MEM)
+Indiana PacersLAC @ IND - 7:00 PM ET
+**[Blake Wesley](https://www.rotowire.com/basketball/player/blake-wesley-5652)** _G_ 6:42 PM ET
+#### Reverting to bench Tuesday
+Wesley is not listed in the starting lineup for Tuesday's game against the Clippers.
+Analysis
+Wesley started Sunday's loss to Denver, but he'll head back to the second unit due to the return of Pascal Siakam (personal) and Aaron Nesmith (ankle). Across seven outings with the Pacers and Clippers this season, Wesley is averaging 3.0 points, 2.0 rebounds and 2.0 assists in 14.9 minutes.
+Indiana PacersLAC @ IND - 7:00 PM ET
+**[Obi Toppin](https://www.rotowire.com/basketball/player/obi-toppin-5109)** _F_ 6:40 PM ET
+#### Reverting to bench role
+Toppin won't start Tuesday's game against the Clippers.
+Analysis
+With Pascal Siakam (personal) back in action, Toppin will retreat to the second unit. The 28-year-old power forward has averaged 13.6 points and 4.0 rebounds over 19.6 minutes per showing in his last five appearances off the bench.
+Los Angeles ClippersLAC @ IND - 7:00 PM ET
+**[Max Strus](https://www.rotowire.com/basketball/player/max-strus-4947)** _F_ 6:39 PM ET
+#### Heading to bench
+Strus is not in the starting lineup for Tuesday's game against the Pacers, NBA writer Justin Russo reports.
+Analysis
+Brandon Ingram (heel) is back in the first unit following a one-game absence Sunday against the 76ers. With Darius Garland (ankle) sidelined, Strus could still push for minutes in the 30s.
 Charlotte HornetsORL @ CHA - 7:00 PM ET
-**[Naz Reid](https://www.rotowire.com/basketball/player/naz-reid-4806)** _C_ _Top_ 5:54 PM ET
-#### Good to go Tuesday
-Reid (knee) is available for Tuesday's game against the Magic.
+**[Ryan Kalkbrenner](https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567)** _C_ 6:35 PM ET
+#### Not starting Tuesday
+Kalkbrenner will come off the bench for Tuesday's game against the Magic.
 Analysis
-Reid sat out Sunday's win over Miami due to right patellar tendinopathy in his knee, but he'll make his return from the short stint on the sidelines. Over his last five games, Reid is averaging 22.6 points, 10.2 rebounds, 3.8 assists, 1.2 steals, 1.2 blocks and 3.2 threes in 37.2 minutes.
-Los Angeles ClippersLAC @ IND - 7:00 PM ET
-**[Baba Miller](https://www.rotowire.com/basketball/player/baba-miller-6995)** _F_ 5:53 PM ET
-#### Available Tuesday
-Miller (foot) is available for Tuesday's game at Indiana.
-Analysis
-Miller will return from a one-game absence due to right foot soreness. Through nine appearances in December (three starts), the rookie second-rounder has averaged 8.2 points, 5.2 rebounds, 1.9 assists and 1.0 blocks across 21.9 minutes per contest.
+Kalkbrenner started the last three games for Charlotte, but he'll head back to the bench due to the return of Naz Reid (knee) and Moussa Diabate (concussion-like symptoms).
 Charlotte HornetsORL @ CHA - 7:00 PM ET
-**[Moussa Diabate](https://www.rotowire.com/basketball/player/moussa-diabate-5708)** _C_ 5:51 PM ET
-#### Will play Tuesday
-Diabate (concussion-like symptoms) is available for Tuesday's game against the Magic.
+**[Grant Williams](https://www.rotowire.com/basketball/player/grant-williams-4814)** _F_ 6:33 PM ET
+#### Not starting Tuesday
+Williams won't start Tuesday's game against the Magic.
 Analysis
-Diabate missed Charlotte's last three games due to concussion-like symptoms, but he's ready to roll at home versus Orlando. Naz Reid (knee) is also available, which likely means less playing time for both Ryan Kalkbrenner and Hannes Steinbach.
-Los Angeles ClippersLAC @ IND - 7:00 PM ET
-**[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)** _C_ 5:50 PM ET
-#### Available Tuesday
-Jackson (illness) is available for Tuesday's game against the Pacers.
-Analysis
-Jackson is set to return Tuesday following a four-game absence with an illness. His presence complicates matters for Yanic Konan Niederhauser, who's been trying to carve out a permanent place in the Clippers' center rotation behind Brook Lopez.
-Los Angeles ClippersLAC @ IND - 7:00 PM ET
-**[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)** _G_ OUT _Top_ 5:50 PM ET
-#### Ruled out Tuesday
-Garland (ankle) has been ruled out for Tuesday's game at Indiana.
-Analysis
-Garland will remain on the inactive list for a third consecutive contest due to a left ankle sprain, and his next opportunity to play will come Thursday at Cleveland. With the veteran floor general sidelined, Keaton Wagler and Jalen Pickett will likely see increased playing time.
-Show 5 more (29 remaining)
+With Naz Reid (knee) back in the lineup following a one-game absence, Williams will slide back to the second unit. The veteran forward has averaged 7.8 points and 2.0 rebounds across 20.6 minutes per game in his last five appearances off the bench.
+Show 5 more (34 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -62,7 +62,7 @@ Main Slate - 9 games - 7:00 PM Dec 30 - Main Slate - 5 games - 7:00 PM (lineups 
 Implied total vs. the slate _Lowest_ _Highest_
 **CHI @ ATL**
 O/U 234.57:00 PM ET
-BullsExpectedAway
+BullsConfirmedAway
 _Implied_**114.5** _Spread_**+5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
@@ -71,7 +71,7 @@ _Implied_**114.5** _Spread_**+5.5**
 | PG  | Josh Giddey  | $7,500  | 35.2  |  
 | SF  | Isaac Okoro  | $4,000  | 17.3  |  
 | SG  | Norman Powell  | $6,600  | 28.5  |  
-HawksExpectedHome
+HawksConfirmedHome
 _Implied_**120.0** _Spread_**-5.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  

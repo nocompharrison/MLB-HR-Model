@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-29 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-29 18:50 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,41 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Blake Wesley](https://www.rotowire.com/basketball/player/blake-wesley-5652)[Reverting to bench Tuesday](https://www.rotowire.com/basketball/headlines/blake-wesley-news-reverting-to-bench-tuesday-546152)
+**G** Indiana Pacers
+December 29, 2026
+Wesley is [not listed](https://www.nba.com/players/todays-lineups) in the starting lineup for Tuesday's game against the Clippers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
+[Obi Toppin](https://www.rotowire.com/basketball/player/obi-toppin-5109)[Reverting to bench role](https://www.rotowire.com/basketball/headlines/obi-toppin-news-reverting-to-bench-role-546151)
+**F** Indiana Pacers
+December 29, 2026
+Toppin [won't start](https://www.nba.com/players/todays-lineups) Tuesday's game against the Clippers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
+[Max Strus](https://www.rotowire.com/basketball/player/max-strus-4947)[Heading to bench](https://www.rotowire.com/basketball/headlines/max-strus-news-heading-to-bench-546150)
+**F** Los Angeles Clippers
+December 29, 2026
+Strus is not in the starting lineup for Tuesday's game against the Pacers, [NBA writer Justin Russo](https://x.com/FlyByKnite/status/2138055904709026222?M5=q0RL1eGzfljCOiPTy2U&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Ryan Kalkbrenner](https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567)[Not starting Tuesday](https://www.rotowire.com/basketball/headlines/ryan-kalkbrenner-news-not-starting-tuesday-546149)
+**C** Charlotte Hornets
+December 29, 2026
+Kalkbrenner will [come off the bench](https://x.com/hornets/status/2138055163856175158?I9=pmCrcFsIxI_0mmU74x4&s=20) for Tuesday's game against the Magic.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
+[Grant Williams](https://www.rotowire.com/basketball/player/grant-williams-4814)[Not starting Tuesday](https://www.rotowire.com/basketball/headlines/grant-williams-news-not-starting-tuesday-546148)
+**F** Charlotte Hornets
+December 29, 2026
+Williams [won't start](https://x.com/hornets/status/2138055163856175158?I9=pmCrcFsIxI_0mmU74x4&s=20) Tuesday's game against the Magic.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
 [Anthony Davis](https://www.rotowire.com/basketball/player/anthony-davis-3297)[Ruled out for Wednesday](https://www.rotowire.com/basketball/headlines/anthony-davis-injury-ruled-out-for-wednesday-546147)
 **C** Golden State Warriors
@@ -159,46 +194,6 @@ Lillard (calf) is [available](https://x.com/TrailBlazersPR/status/21380183646144
 Hamstring
 December 29, 2026
 Brown (hamstring) is out for Tuesday's game against Sacramento, per [Kris Rhim of ESPN.com](https://x.com/krisrhim1/status/2138016213997584839).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Tolu Smith](https://www.rotowire.com/basketball/player/tolu-smith-6354)[Iffy for Wednesday](https://www.rotowire.com/basketball/headlines/tolu-smith-injury-iffy-for-wednesday-546125)
-**C** Detroit Pistons
-Knee
-December 29, 2026
-Smith (knee) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_03_45PM.pdf) for Wednesday's game against the Pelicans.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
-[Jalen Duren](https://www.rotowire.com/basketball/player/jalen-duren-5703)[Questionable for Wednesday](https://www.rotowire.com/basketball/headlines/jalen-duren-injury-questionable-for-wednesday-546124)
-**C** Detroit Pistons
-Hamstring
-December 29, 2026
-Duren (hamstring) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_03_45PM.pdf) for Wednesday's game against the Pelicans.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Tari Eason](https://www.rotowire.com/basketball/player/tari-eason-5704)[Listed as questionable](https://www.rotowire.com/basketball/headlines/tari-eason-injury-listed-as-questionable-546123)
-**F** Houston Rockets
-Thigh
-December 29, 2026
-Eason (thigh) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_03_30PM.pdf) for Tuesday's game against the Lakers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Kon Knueppel](https://www.rotowire.com/basketball/player/kon-knueppel-6540)[Returns to team practice](https://www.rotowire.com/basketball/headlines/kon-knueppel-injury-returns-to-team-practice-546122)
-**F** Charlotte Hornets
-Hamstring
-December 29, 2026
-Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per [Nick Carboni of WCNC Charlotte](https://x.com/NickCarboniWCNC/status/2137993173922095225).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHA](https://assets.rotowire.com/images/teamlogo/basketball/100CHA.png?v=10)
-[Coby White](https://www.rotowire.com/basketball/player/coby-white-4801)[Will be re-evaluated in two weeks](https://www.rotowire.com/basketball/headlines/coby-white-injury-will-be-re-evaluated-in-two-weeks-546121)
-**G** Charlotte Hornets
-Groin
-December 29, 2026
-White (groin strain) will be re-evaluated in two weeks, per [Nick Carboni of WCNC Charlotte](https://x.com/NickCarboniWCNC/status/2137993173922095225).
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
