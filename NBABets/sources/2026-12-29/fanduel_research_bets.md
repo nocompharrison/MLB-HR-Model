@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-29 18:39 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-29 18:55 ET -->
 
 
 ---
@@ -73,7 +73,7 @@ Rockets at Lakers — 10:30 p.m. ET
 Alperen Sengun - Assists
 Alperen Sengun Over
 O 6.5
--118
+-115
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
 [Alperen Sengun](https://sportsbook.fanduel.com/teams/nba/roster/alperen-engn-2977) is a focal point of the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) offense, posting a 26.8% usage rate while averaging 7.3 assists per game. The big man has dished out at least seven assists in eight of his last 10 games and 20 of 28 appearances this season. While the [Los Angeles Lakers](https://www.fanduel.com/research/lakers-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-29-2026) represent a challenging matchup for centers as passers, Sengun operates as an atypical offensive hub at the position, and the narrow 1.5-point spread should help keep his minutes intact.
@@ -201,7 +201,7 @@ Despite a 21-11 record, the [Philadelphia 76ers](https://sportsbook.fanduel.com/
 Rockets at Lakers — 10:30 p.m. ET
 Spread
 Houston Rockets
--2.5
+-3.5
 -106
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
@@ -284,7 +284,7 @@ _Please note lines are subject to change throughout the day after this article i
 Cooper Flagg - Points
 Cooper Flagg Over
 O 29.5
--128
+-122
 Dec 30 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-dallas-mavericks-36475668)
 Odds/lines subject to change
 [Cooper Flagg](https://www.nba.com/mavs/player/1642843/cooper_flagg.com) has taken on a massive offensive workload for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster), sporting a 31.7% usage rate and a 61.5% true shooting percentage this season. The second-year forward has averaged 33.7 points over his last 10 games, eclipsing 30.5 points six times. He has also attempted 39 free throws across his last two outings, giving him another avenue to pile up points against the [Miami Heat](https://www.fanduel.com/research/mavericks-vs-heat-prediction-nba-odds-spread-best-bets-for-12-29-2026). With Miami favored by just 1.5 points and a 230.5-point total, the game environment offers plenty of upside.
@@ -403,7 +403,7 @@ Despite a 21-11 record, the [Philadelphia 76ers](https://sportsbook.fanduel.com/
 Rockets at Lakers — 10:30 p.m. ET
 Spread
 Houston Rockets
--2.5
+-3.5
 -106
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
@@ -488,7 +488,7 @@ Heat at Mavericks — 8:00 p.m. ET
 Cooper Flagg - Points
 Cooper Flagg Over
 O 29.5
--128
+-122
 Dec 30 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-dallas-mavericks-36475668)
 Odds/lines subject to change
 [Cooper Flagg](https://www.nba.com/mavs/player/1642843/cooper_flagg.com) has taken on a massive offensive workload for the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/roster), sporting a 31.7% usage rate and a 61.5% true shooting percentage this season. The second-year forward has averaged 33.7 points over his last 10 games, eclipsing 30.5 points six times. He has also attempted 39 free throws across his last two outings, giving him another avenue to pile up points against the [Miami Heat](https://www.fanduel.com/research/mavericks-vs-heat-prediction-nba-odds-spread-best-bets-for-12-29-2026). With Miami favored by just 1.5 points and a 230.5-point total, the game environment offers plenty of upside.
@@ -497,7 +497,7 @@ Heat at Mavericks — 8:00 p.m. ET
 Davion Mitchell - Points
 Davion Mitchell Under
 U 12.5
--122
+-115
 Dec 30 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-dallas-mavericks-36475668)
 Odds/lines subject to change
 [Davion Mitchell](https://www.nba.com/player/1630558) has averaged 10.9 points over his last 10 games, staying below 13 points in seven of those contests. Despite averaging 34.7 minutes per game this season, Mitchell carries a relatively modest 18.2% usage rate and dishes out 8.6 assists per contest. His role as a facilitator makes the scoring under appealing, particularly if his touches continue to translate into opportunities for teammates rather than shots of his own.
@@ -505,7 +505,7 @@ Odds/lines subject to change
 Bucks at Thunder — 8:00 p.m. ET
 20+ Points
 [Jared McCain](https://sportsbook.fanduel.com/teams/nba/roster/jared-mccain-3303)
-+126
++124
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/milwaukee-bucks-@-oklahoma-city-thunder-36475671)
 Odds/lines subject to change
@@ -514,7 +514,7 @@ Odds/lines subject to change
 Nets at Trail Blazers — 10:00 p.m. ET
 25+ Points
 [Deni Avdija](https://sportsbook.fanduel.com/teams/nba/roster/deni-avdija-2873)
-+116
++114
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-portland-trail-blazers-36475665)
 Odds/lines subject to change
@@ -524,7 +524,7 @@ Rockets at Lakers — 10:30 p.m. ET
 Alperen Sengun - Assists
 Alperen Sengun Over
 O 6.5
--118
+-115
 Dec 30 3:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/houston-rockets-@-los-angeles-lakers-36475666)
 Odds/lines subject to change
 [Alperen Sengun](https://sportsbook.fanduel.com/teams/nba/roster/alperen-engn-2977) is a focal point of the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster) offense, posting a 26.8% usage rate while averaging 7.3 assists per game. The big man has dished out at least seven assists in eight of his last 10 games and 20 of 28 appearances this season. While the [Los Angeles Lakers](https://www.fanduel.com/research/lakers-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-29-2026) represent a challenging matchup for centers as passers, Sengun operates as an atypical offensive hub at the position, and the narrow 1.5-point spread should help keep his minutes intact.
