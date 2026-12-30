@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-30 | updated 2026-12-30 18:37 ET
+# NBA transcripts | 2026-12-30 | updated 2026-12-30 18:51 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 22 files in NBA/transcripts/2026-12-30:
 NBA/transcripts/2026-12-30/1VTGAhoviwA_WagerTalk_BEST_NBA_Picks_TODAY_76ers_vs_Suns_Rockets_vs_Warriors_Skee_Profit.txt
@@ -29,18 +29,14 @@ UPCOMING ActionNetwork 2R97ad4g-nE Top NBA Picks, Player Props & Best Bets for T
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-DEFER   WagerTalk LfBuaFC7C_M Best NBA Picks Tonight: 76ers vs Suns & Knicks vs Jazz | Ted  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   WagerTalk or_cETfNE6Y NBA Picks Today: 6 Wednesday Games & Best Bets | Profit Pick  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-DEFER   WagerTalk yFDqOiZWpuI NBA Picks Today: 6 Wednesday Games & Best Bets | Profit Pick  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
 UPCOMING WagerTalk NKj8e3XKZfw NBA Picks Today: 9 Thursday Games & Best Bets | Profit Picks  (not aired yet - scheduled for 12/31/26 1:30PM)
 UPCOMING WagerTalk szE7jGNsoz4 NBA Picks Today: 9 Thursday Games & Best Bets | Profit Picks  (not aired yet - scheduled for 12/31/26 1:30PM)
-NEW     NBA/transcripts/2026-12-30/5m8bkoe2ItQ_WagerTalk_BEST_NBA_Bets_TODAY_Celtics_vs_Bulls_Knicks_vs_Jazz_Nick_Parsons.txt  (1,679 words)
+NOCAPS  WagerTalk or_cETfNE6Y NBA Picks Today: 6 Wednesday Games & Best Bets | Profit Pick  (no captions; Groq: live stream still processing - audio not final yet)
 UPCOMING RotoGrinders Rv57qmWWzvQ NBA DFS Picks & Strategy for #DraftKings & #FanDuel (1/2/27)  (not aired yet - scheduled for 01/02/27 5:40PM)
 UPCOMING RotoGrinders kuSYgqZm9Fs NBA DFS Picks & Strategy for #DraftKings & #FanDuel (1/1/27)  (not aired yet - scheduled for 01/01/27 6:30PM)
 UPCOMING RotoGrinders bHMSwsBk8Lc NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/31/2  (not aired yet - scheduled for 12/31/26 2:00PM)
-NOCAPS  RotoGrinders w-kOMnCWPLU NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/30/2  (no captions; Groq: still live - audio not final yet)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NOCAPS  DFSArmy ejah4FnyyAE NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq: still live - audio not final yet)
+NOCAPS  DFSArmy ejah4FnyyAE NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (no captions; Groq audio prep failed: DownloadError: ERROR: unable to download video data: HTTP Error 403: Forbidden)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
@@ -59,5 +55,3 @@ NONE    channel FantasyAlarm: nothing new in the date window (or everything alre
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
