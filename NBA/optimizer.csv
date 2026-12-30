@@ -1,34 +1,34 @@
 0,PLAYER,SALARY,PROJ,POS,PG,SG,SF,PF,PG/SG,SG/SF,SF/PF,PF/C,C,Team,,,,,Total,,Max,Min,,All (Exclude?),Count,,Locks?,Skip Google,Today's Schedule
-0,Jayson Tatum,10300,45.7,PF/SF,,46165,,,,,0,,,BOS,,Salary,Score,Players,PG,3,2,2,,ATL,0,,,,New Orleans Pelicans vs Detroit Pistons 7:00p
-0,Karl-Anthony Towns,9400,43.2,C,,,,,,,,,0,NY,,60000,323.79999999999995,24442,SG,46165,2,2,,BKN,0,,,,Washington Wizards vs Toronto Raptors 7:30p
-0,Alperen Sengun,10000,42.2,C,,,,,,,,,0,HOU,,,,,SF,1,2,2,,BOS,1,3,,,Boston Celtics vs Chicago Bulls 8:00p
-0,Tyrese Maxey,8900,40.8,PG,0,,,,,,,,,PHI,,60000,,9,PF,0,2,2,,CHA,0,2,,,Philadelphia 76ers vs Phoenix Suns 9:00p
-1,Jalen Brunson,8300,41.7,PG,1,,,,,,,,,NY,,,,,C,0,1,1,,CHI,0,46170,,,New York Knicks vs Utah Jazz 9:00p
-0,Devin Booker,8600,39.4,PG,0,,,,,,,,,PHO,,,,,PG/SG,4,4,2,,CLE,0,46167,,,Houston Rockets vs Golden State Warriors 10:00p
+0,Jayson Tatum,10300,45.7,PF/SF,,46165,,,,,0,,,BOS,,Salary,Score,Players,PG,2,2,2,,ATL,0,,,,New Orleans Pelicans vs Detroit Pistons 7:00p
+0,Karl-Anthony Towns,9400,43.2,C,,,,,,,,,0,NY,,59900,327.3,24442,SG,46165,2,2,,BKN,0,,,,Washington Wizards vs Toronto Raptors 7:30p
+0,Alperen Sengun,10000,42.2,C,,,,,,,,,0,HOU,,,,,SF,1,2,2,,BOS,0,5,,,Boston Celtics vs Chicago Bulls 8:00p
+0,Tyrese Maxey,8900,40.8,PG,0,,,,,,,,,PHI,,60000,,9,PF,0,2,2,,CHA,0,4,,,Philadelphia 76ers vs Phoenix Suns 9:00p
+1,Jalen Brunson,8300,41.7,PG,1,,,,,,,,,NY,,,,,C,1,1,1,,CHI,0,46169,,,New York Knicks vs Utah Jazz 9:00p
+0,Devin Booker,8600,39.4,PG,0,,,,,,,,,PHO,,,,,PG/SG,3,4,2,,CLE,0,46167,,,Houston Rockets vs Golden State Warriors 10:00p
 1,RJ Barrett,7200,40.5,SG/SF,,,,,,1,,,,TOR,,,,,SG/SF,46166,4,1,,DAL,0,2,,,
-0,Miles Bridges,6400,27.1,PF,,,,0,,,,,,PHO,,,,,SF/PF,2,4,1,,DEN,0,2,,,
-0,Immanuel Quickley,7500,41,PG,0,,,,,,p,,,TOR,,,,,PF/C,2,3,1,,DET,0,46167,,,
-1,Paul George,7400,29.4,SF,,,1,,,,,,,BOS,,,,,Total,46174,46169,,,GSW,0,3,,,
-1,Keyonte George,7600,32.7,PG,1,,,,,,,,,UTA,Optimal Lineup - SportsLine,Pos,Salary,Projection,12/30/26 2:17 PM,,,,,HOU,1,,,,
-0,Zion Williamson,7700,34.8,PF,,,,0,,,,,,NO,Jalen Brunson,PG,8300,41.5,,,,,,IND,0,,,,
-0,Jaylen Brown,7000,33.7,SF,,,0,,,,,,,PHI,RJ Barrett,SG,7200,39.6,,,,,,LAC,0,,,,
-1,Trae Young,7400,36,PG,1,,,,,,,,,WAS,Kevin Durant,SF,6600,35.7,,,,,,LAL,0,,,,
-0,AJ Dybantsa,7100,38.2,SF/PF,,,,,,,0,,,WAS,Yaxel Lendeborg,PF,7300,45.1,,,,,,MEM,0,,,,
-0,VJ Edgecombe,6600,29.4,SG,,0,,,,,,,,PHI,Paul Reed,C,5700,29.6,,,,,,MIA,0,,,,
-0,Lauri Markkanen,6700,30.4,PF/SF,,,,,,,0,,,UTA,Immanuel Quickley,G/F,7500,40.2,,,,,,MIL,0,,,,
-0,Ausar Thompson,7900,36.7,SF/SG,,,,,,0,,,,DET,Gui Santos,F/C,4300,25,,,,,,MIN,0,,,,
-0,Yaxel Lendeborg,7300,45.1,PF/SF,,,,,,,0,,,GSW,Brandin Podziemski,UTIL,6700,34.7,,,,,,NO,0,,,,
-0,OG Anunoby,6100,31.9,PF/SF,,,,,,,0,,,NY,Amen Thompson,UTIL,6400,32.4,,,,,,NY,2,,,,
-0,Jeremiah Fears,6200,30.3,PG,0,,,,,,,,,NO,Total,,60000,323.79999999999995,,,,,,OKC,0,,,,
-0,Brandin Podziemski,6700,34.7,SG/PG,,,,,0,,,,,GSW,,,,,,,,,,ORL,0,,,,
+0,Miles Bridges,6400,27.1,PF,,,,0,,,,,,PHO,,,,,SF/PF,4,4,1,,DEN,0,1,,,
+1,Immanuel Quickley,7500,41,PG,1,,,,,,p,,,TOR,,,,,PF/C,1,3,1,,DET,1,46167,,,
+0,Paul George,7400,29.4,SF,,,0,,,,,,,BOS,,,,,Total,46174,46168,,,GSW,3,3,,,
+0,Keyonte George,7600,32.7,PG,0,,,,,,,,,UTA,Optimal Lineup - SportsLine,Pos,Salary,Projection,12/30/26 5:34 PM,,,,,HOU,0,,,,
+0,Zion Williamson,7700,34.8,PF,,,,0,,,,,,NO,Jalen Brunson,PG,8300,41.7,,,,,,IND,0,,,,
+0,Jaylen Brown,7000,33.7,SF,,,0,,,,,,,PHI,RJ Barrett,SG,7200,40.5,,,,,,LAC,0,,,,
+0,Trae Young,7400,36,PG,0,,,,,,,,,WAS,Yaxel Lendeborg,SF,7300,45.1,,,,,,LAL,0,,,,
+1,AJ Dybantsa,7100,38.2,SF/PF,,,,,,,1,,,WAS,AJ Dybantsa,PF,7100,38.2,,,,,,MEM,0,,,,
+0,VJ Edgecombe,6600,29.4,SG,,0,,,,,,,,PHI,Paul Reed,C,5700,30,,,,,,MIA,0,,,,
+0,Lauri Markkanen,6700,30.4,PF/SF,,,,,,,0,,,UTA,Immanuel Quickley,G/F,7500,41,,,,,,MIL,0,,,,
+0,Ausar Thompson,7900,36.7,SF/SG,,,,,,0,,,,DET,Josh Hart,F/C,5800,31.1,,,,,,MIN,0,,,,
+1,Yaxel Lendeborg,7300,45.1,PF/SF,,,,,,,1,,,GSW,Brandin Podziemski,UTIL,6700,34.7,,,,,,NO,0,,,,
+0,OG Anunoby,6100,31.9,PF/SF,,,,,,,0,,,NY,Gui Santos,UTIL,4300,25,,,,,,NY,2,,,,
+0,Jeremiah Fears,6200,30.3,PG,0,,,,,,,,,NO,Total,,59900,327.3,,,,,,OKC,0,,,,
+1,Brandin Podziemski,6700,34.7,SG/PG,,,,,1,,,,,GSW,,,,,,,,,,ORL,0,,,,
 0,Collin Murray-Boyles,7400,34.5,PF/C,,,,,,,,0,,TOR,,,,,,,,,,PHI,0,,,,
-1,Amen Thompson,6400,32.4,SG/PG,,,,,1,,,,,HOU,,,,,,,,,,PHO,0,,,,
-1,Alex Sarr,7000,35.1,C/PF,,,,,,,,1,,WAS,,,,,,,,,,POR,0,,,,
+0,Amen Thompson,6400,32.4,SG/PG,,,,,0,,,,,HOU,,,,,,,,,,PHO,0,,,,
+0,Alex Sarr,7000,35.1,C/PF,,,,,,,,0,,WAS,,,,,,,,,,POR,0,,,,
 0,Mikal Bridges,5700,26,SF/SG,,,,,,0,,,,NY,,,,,,,,,,SAC,0,,,,
 0,Daniss Jenkins,5700,30,PG/SG,,,,,0,,,,,DET,,,,,,,,,,SA,0,,,,
-1,Josh Hart,5800,31.1,SF/PF,,,,,,,1,,,NY,,,,,,,,,,TOR,1,,,,
-0,Derrick White,6300,30.7,PG/SG,,,,,0,,,,,BOS,,,,,,,,,,UTA,2,,,,
-0,Paul Reed,5700,30,C,,,,,,,,,0,DET,,,,,,,,,,WAS,2,,,,
+1,Josh Hart,5800,31.1,SF/PF,,,,,,,1,,,NY,,,,,,,,,,TOR,2,,,,
+0,Derrick White,6300,30.7,PG/SG,,,,,0,,,,,BOS,,,,,,,,,,UTA,0,,,,
+1,Paul Reed,5700,30,C,,,,,,,,,1,DET,,,,,,,,,,WAS,1,,,,
 0,Charles Bassey,5400,25.7,C,,,,,,,,,0,GSW,,,,,,,,,,,9,,,,
 0,Jakob Poeltl,5300,33.9,C,,,,,,,,,0,TOR,,,,,,,,,,,,,,,
 0,Isaiah Joe,5500,26.5,SG/SF,,,,,,0,,,,DET,,,,,,,,,,,,,,,
@@ -49,12 +49,12 @@
 0,Duncan Robinson,5000,22.7,SG/SF,,,,,,0,,,,DET,,,,,,,,,,,,,,,
 0,Kevin Huerter,4800,22.2,SG/SF,,,,,,0,,,,DET,,,,,,,,,,,,,,,
 0,Jalen Duren,6000,24.2,C,,,,,,,,,0,DET,,,,,,,,,,,,,,,
-0,Gui Santos,4300,25,SF,,,0,,,,,,,GSW,,,,,,,,,,,,,,,
+1,Gui Santos,4300,25,SF,,,1,,,,,,,GSW,,,,,,,,,,,,,,,
 0,Caleb Wilson,5500,28.9,PF,,,,0,,,,,,CHI,,,,,,,,,,,,,,,
 0,Jaxson Hayes,5100,13.6,C,,,,,,,,,0,UTA,,,,,,,,,,,,,,,
 0,Marcus Smart,4200,13.1,PG,0,,,,,,,,,HOU,,,,,,,,,,,,,,,
 0,Reed Sheppard,3800,16.3,SG/PG,,,,,0,,,,,HOU,,,,,,,,,,,,,,,
-1,Jaren Jackson,5400,28.3,PF/C,,,,,,,,1,,UTA,,,,,,,,,,,,,,,
+0,Jaren Jackson,5400,28.3,PF/C,,,,,,,,0,,UTA,,,,,,,,,,,,,,,
 0,Collin Gillespie,4500,25.9,PG,0,,,,,,,,,PHO,,,,,,,,,,,,,,,
 0,Ja'Kobe Walter,4400,24.2,SG/SF,,,,,,0,,,,TOR,,,,,,,,,,,,,,,
 0,Dominick Barlow,4100,21.07,PF/C,,,,,,,,0,,PHI,,,,,,,,,,,,,,,
