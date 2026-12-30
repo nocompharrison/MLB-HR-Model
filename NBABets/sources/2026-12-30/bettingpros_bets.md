@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-30 16:13 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-30 18:12 ET -->
 
 
 ---
@@ -53,6 +53,7 @@ Phil Wood's picks are Wizards vs. Raptors under 220.5 (-106), Celtics team total
 ### **Why bet the Wizards vs. Raptors under?**
 The first three meetings totaled 214 points or fewer, and Scottie Barnes is out for Toronto.
 _Phil Wood is a featured writer at BettingPros. For more from Phil, check out his[archive](https://www.bettingpros.com/articles/author/philip-wood/) and follow him [@Phil_Wood_Jr](https://twitter.com/phil_wood_jr)._
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001795108161-4LBAS5XA-X9W4)
 
 
 
@@ -1544,25 +1545,25 @@ Loading...
 
 [NHL Picks & Predictions: Wednesday (12/30)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-30/)
 
-[6 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
+[7 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
 
 [![Image 21: Article image](https://www.bettingpros.com/img/jakobe_Walter_raptors_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-30-2026/)
 
 [NBA Picks & Predictions: Wednesday (12/30)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-30-2026/)
 
-[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
+[11 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
 
 [![Image 22: Article image](https://www.bettingpros.com/img/malachi_toney_miami_4-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/utah-vs-miami-fl-fiesta-bowl-picks-predictions-wednesday-december-30-2026/)
 
 [Utah vs. Miami (FL): Fiesta Bowl Picks & Predictions (Wednesday)](https://www.bettingpros.com/articles/utah-vs-miami-fl-fiesta-bowl-picks-predictions-wednesday-december-30-2026/)
 
-[9 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
+[11 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
 
 [![Image 23: Article image](https://www.bettingpros.com/img/Alperen_Sengun_rockets_12-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-rockets-vs-warriors-nba-props-picks-predictions-wednesday-december-30-2026/)
 
 [Best Rockets vs. Warriors NBA Props, Picks & Predictions (Wednesday)](https://www.bettingpros.com/articles/best-rockets-vs-warriors-nba-props-picks-predictions-wednesday-december-30-2026/)
 
-[11 hours ago](https://www.bettingpros.com/articles/author/blaine/)
+[13 hours ago](https://www.bettingpros.com/articles/author/blaine/)
 
 [![Image 24: Article image](https://www.bettingpros.com/img/Zach_Werenski_Blue_Jackets_2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-29/)
 
@@ -1584,7 +1585,7 @@ Loading...
 *   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
 *   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
 *   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 When to Bet the Moneyline](https://www.bettingpros.com/articles/what-is-the-moneyline-in-sports-betting/)
+*   [Betting 101 How to Predict Line Movements](https://www.bettingpros.com/articles/how-to-predict-line-movements-in-sports-betting/)
 
 [View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
 
@@ -1642,5 +1643,5 @@ BettingPros App Betting Systems![Image 26: Line alert example image](https://www
  Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
 
-![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798665230-DZMWH2VJ-SOPO)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798665230-DZMWH2VJ-SOPO&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798665230-DZMWH2VJ-SOPO%26auid%3DAU1D-0100-001798665230-DZMWH2VJ-SOPO&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798665230-DZMWH2VJ-SOPO&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798665230-DZMWH2VJ-SOPO&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798665230-DZMWH2VJ-SOPO&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798665230-DZMWH2VJ-SOPO&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798665230-DZMWH2VJ-SOPO%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODY2NTIzMC1EWk1XSDJWSi1TT1BP&id=AU1D-0100-001798665230-DZMWH2VJ-SOPO&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798665230-DZMWH2VJ-SOPO)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798665230-DZMWH2VJ-SOPO&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798665230-DZMWH2VJ-SOPO%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798672339-LJ2J7EGY-5W4R)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798672339-LJ2J7EGY-5W4R&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798672339-LJ2J7EGY-5W4R%26auid%3DAU1D-0100-001798672339-LJ2J7EGY-5W4R&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798672339-LJ2J7EGY-5W4R&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798672339-LJ2J7EGY-5W4R&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798672339-LJ2J7EGY-5W4R&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798672339-LJ2J7EGY-5W4R&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798672339-LJ2J7EGY-5W4R%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODY3MjMzOS1MSjJKN0VHWS01VzRS&id=AU1D-0100-001798672339-LJ2J7EGY-5W4R&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798672339-LJ2J7EGY-5W4R)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798672339-LJ2J7EGY-5W4R&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798672339-LJ2J7EGY-5W4R%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
