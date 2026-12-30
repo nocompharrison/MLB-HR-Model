@@ -1,35 +1,46 @@
-# NFL transcripts | week 17 | updated 2026-12-29 06:46 ET
+# NFL transcripts | week 17 | updated 2026-12-29 20:17 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 4 files in NFL/transcripts/week-17:
+# 10 files in NFL/transcripts/week-17:
+NFL/transcripts/week-17/0r1Tm8WEPtM_ActionNetwork_Top_Week_17_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
+NFL/transcripts/week-17/8LMfbTvR-QY_Stokastic_NFL_DFS_First_Look_Week_17_Picks_NFL_DFS_Strategy.txt
+NFL/transcripts/week-17/F8iWTooPwYU_BettingPros_Top_NFL_Picks_for_TNF_and_Saturday_Slate_Best_Bets_Props_Predictions_W.txt
 NFL/transcripts/week-17/K3l_VqGAPic_BettingPros_NFL_Week_17_Early_Picks_Line_Movement_Predictions_2026.txt
 NFL/transcripts/week-17/S2iM1Jeddzk_PlayerProfiler_Top_10_Takeaways_Jeremiah_Smith_to_Dolphins_Mestemaker_to_Jets.txt
+NFL/transcripts/week-17/V3SJcQgeGyg_FootballersDFS_Week_17_NFL_Preview_Likely_for_Life_Fantasy_Football_DFS_Betting.txt
+NFL/transcripts/week-17/XkE_Ft_oT48_Footballers_Week_17_Waivers_Playoff_Miracles_David_vs_Goliath_Fantasy_Football_202.txt
+NFL/transcripts/week-17/YAdBZcaFP_s_SportsLine_NFL_Picks_Bets_for_Every_Week_17_Game.txt
 NFL/transcripts/week-17/eoUYy_SKuwc_SportsLine_NFL_Week_17_Picks_and_Player_Props_to_Take_Now.txt
 NFL/transcripts/week-17/mixxuE7RcT0_PlayerProfiler_Week_17_TOP_Kickers_Defenses_High_Upside_Streamers.txt
 
 # this run:
-NONE    channel Footballers: nothing new in the date window (or everything already saved)
-NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-17/XkE_Ft_oT48_Footballers_Week_17_Waivers_Playoff_Miracles_David_vs_Goliath_Fantasy_Football_202.txt  (10,798 words)
+NEW     NFL/transcripts/week-17/V3SJcQgeGyg_FootballersDFS_Week_17_NFL_Preview_Likely_for_Life_Fantasy_Football_DFS_Betting.txt  (11,527 words)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
 UPCOMING RotoGrinders boL1Eyj6RoU PICK SIX! The BEST 3 NFL Games to Target in DFS for Week 17!  (not aired yet - scheduled for 12/30/26 8:00PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
-NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+UPCOMING SGPNPropcast lOxPncQ6Xu4 NFL Week 17 Circa Million Spread Picks - 12/30/26  (not aired yet - scheduled for 12/30/26 11:05AM)
+NEW     NFL/transcripts/week-17/0r1Tm8WEPtM_ActionNetwork_Top_Week_17_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt  (8,015 words)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NONE    channel TheAudible: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-17/S2iM1Jeddzk_PlayerProfiler_Top_10_Takeaways_Jeremiah_Smith_to_Dolphins_Mestemaker_to_Jets.txt  (16,389 words)
-UPCOMING PlayerProfiler aKjpdqo6SlE Fantasy Football Championship Week: Can You Still Win It All  (not aired yet - scheduled for 12/29/26 11:00AM)
-NEW     NFL/transcripts/week-17/mixxuE7RcT0_PlayerProfiler_Week_17_TOP_Kickers_Defenses_High_Upside_Streamers.txt  (1,608 words)
-NONE    channel Stokastic: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-17/K3l_VqGAPic_BettingPros_NFL_Week_17_Early_Picks_Line_Movement_Predictions_2026.txt  (14,684 words)
+NOCAPS  TheAudible EKKOLQ0p5KE Fantasy Championship Waiver Wire: Audric Estime, Rattler & W  (captions not posted yet - often appear a few hours after upload; Groq fallback after 4h (posted 3.7h ago))
+NOCAPS  PlayerProfiler aKjpdqo6SlE Fantasy Football Championship Week: Can You Still Win It All  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  PlayerProfiler VTq4WZVQ2RU Week 17 Fantasy Football Waiver Wire: MUST-ADD Players to Wi  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NFL/transcripts/week-17/8LMfbTvR-QY_Stokastic_NFL_DFS_First_Look_Week_17_Picks_NFL_DFS_Strategy.txt  (14,194 words)
+UPCOMING Stokastic uIze5h_ox0w NFL DFS Live Before Lock | Saturday Week 17 NFL DFS Picks (C  (not aired yet - scheduled for 01/02/27 3:30PM)
+UPCOMING Stokastic RnxhW9GDLO4 NFL DFS Sims Tournament Strategy Week 17 | NFL DFS Strategy  (not aired yet - scheduled for 01/01/27 10:00AM)
+UPCOMING Stokastic NOvUEptqdlk Ravens-Bengals Showdown Strategy TNF Week 17 DFS Picks | NFL  (not aired yet - scheduled for 12/31/26 10:00AM)
+UPCOMING Stokastic nwDF_vD1qtY NFL DFS Live Before Lock | Week 17 NFL DFS Picks for DraftKi  (not aired yet - scheduled for 01/03/27 10:00AM)
+UPCOMING Stokastic uC8UUj_IYfk NFL DFS Showdown Live Before Lock | Broncos-Patriots SNF Wee  (not aired yet - scheduled for 01/03/27 7:20PM)
+NEW     NFL/transcripts/week-17/F8iWTooPwYU_BettingPros_Top_NFL_Picks_for_TNF_and_Saturday_Slate_Best_Bets_Props_Predictions_W.txt  (6,891 words)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NEW     NFL/transcripts/week-17/eoUYy_SKuwc_SportsLine_NFL_Week_17_Picks_and_Player_Props_to_Take_Now.txt  (1,979 words)
+NEW     NFL/transcripts/week-17/YAdBZcaFP_s_SportsLine_NFL_Picks_Bets_for_Every_Week_17_Game.txt  (12,209 words)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
+NOCAPS  FantasyAlarm TknKdItJJkI Week 17 Waiver Wire Adds For Fantasy Football CHAMPIONSHIPS!  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
 NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
