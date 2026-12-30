@@ -1,55 +1,59 @@
-# NBA transcripts | 2026-12-30 | updated 2026-12-30 11:11 ET
+# NBA transcripts | 2026-12-30 | updated 2026-12-30 16:11 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 6 files in NBA/transcripts/2026-12-30:
+# 17 files in NBA/transcripts/2026-12-30:
 NBA/transcripts/2026-12-30/4nWDoNcnqeo_PickDawgz_NBA_Picks_Today_12_30_26_Best_Wednesday_NBA_Bets_are_ON_DECK.txt
+NBA/transcripts/2026-12-30/6tX5wNolaI4_KrisFDHelp_NBA_FanDuel_Top_Plays_12_30_26.txt
+NBA/transcripts/2026-12-30/Ar12nmq_iWU_PickDawgz_NBA_Alternate_Line_Prediction_12_30_26_The_Extendo_Clip.txt
+NBA/transcripts/2026-12-30/KRW7RlRiu9k_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Wednesday_12_30_Buckets_Podca.txt
+NBA/transcripts/2026-12-30/Knu9Dg7FceU_NBAGamblingPod_NBA_Wednesday_Picks_12_30_26_NBA_Bets_Player_Props_and_Predictions.txt
+NBA/transcripts/2026-12-30/L320mtjOnk4_JayMoney_Wednesday_NBA_Talk_With_Jay_Shark_12_30_26_Free_NBA_Picks.txt
+NBA/transcripts/2026-12-30/LObBIQY-NDE_WagerTalk_BEST_NBA_Picks_Tonight_Pelicans_vs_Pistons_Rockets_vs_Warriors_Steve_M.txt
+NBA/transcripts/2026-12-30/RRTG_dVUnBA_Stokastic_NBA_DFS_Strategy_Wednesday_12_30_26_DraftKings_FanDuel_NBA_Lineup_Pick.txt
 NBA/transcripts/2026-12-30/U71_CF7qEvE_SportsLine_College_Football_Playoff_Picks_NBA_Bets_NHL_Early_Edge.txt
+NBA/transcripts/2026-12-30/WaBVaIivCek_LockedOnNBA_Why_the_Golden_State_Warriors_Are_Still_NOT_Contenders_After_Anthony_D.txt
+NBA/transcripts/2026-12-30/afW_HL9VO3A_LandYourBets_6_NBA_Player_Prop_Looks_For_Wednesday_Free_NBA_Best_Bets_December_30.txt
 NBA/transcripts/2026-12-30/d9BXUP7xY6Q_CallingOurShot_Wednesday_s_NBA_Best_Picks_and_Predictions_for_December_30th.txt
+NBA/transcripts/2026-12-30/fdLE9xgn07U_RotoGrinders_6_Great_Plays_for_NBA_DFS_on_DraftKings_and_FanDuel.txt
+NBA/transcripts/2026-12-30/p92Qb5SoiRk_PickDawgz_NBA_Picks_Wednesday_12_30_26_Jay_s_NBA_Jam_Session.txt
 NBA/transcripts/2026-12-30/pD-UMKOeowc_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_December_30th.txt
 NBA/transcripts/2026-12-30/pb577wpPyVg_LockedOnNBA_REACTION_Luka_Doncic_DOMINATES_In_His_Return_Crazy_Cooper_Flagg_Triple.txt
 NBA/transcripts/2026-12-30/vbfkCrvEGPU_FantasyAces_Best_NBA_Picks_Bets_for_Wednesday_12_30.txt
-# also filed this run under the slate their titles name: NBA/transcripts/2026-12-28, NBA/transcripts/2026-12-29
 
 # this run:
+NEW     NBA/transcripts/2026-12-30/KRW7RlRiu9k_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Wednesday_12_30_Buckets_Podca.txt  (9,268 words, via Groq)
 UPCOMING ActionNetwork 2R97ad4g-nE Top NBA Picks, Player Props & Best Bets for Thursday 12/31!   (not aired yet - scheduled for 12/30/26 11:00PM)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-DEFER   WagerTalk jZOzaZzogRk NBA BEST Bets TODAY! Heat vs Mavericks | Rockets vs Lakers |  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
-NEW     NBA/transcripts/2026-12-29/SjOCQUqNuwA_WagerTalk_NBA_Picks_Today_9_Tuesday_Games_Best_Bets_Profit_Picks_12_29.txt  (4,365 words)
-NEW     NBA/transcripts/2026-12-29/Ht8vcobkjTE_WagerTalk_NBA_Picks_Today_9_Tuesday_Games_Best_Bets_Profit_Picks_12_29.txt  (4,375 words)
-NEW     NBA/transcripts/2026-12-29/MySQzsJM4Uw_WagerTalk_NBA_BEST_Bets_ALL_Games_TODAY_Tuesday_NBA_Player_Props_and_Picks_Steve.txt  (2,633 words)
-NEW     NBA/transcripts/2026-12-29/ARPjJBvJTVk_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_12_29_26.txt  (19,208 words)
+DEFER   WagerTalk 1VTGAhoviwA BEST NBA Picks TODAY! 76ers vs Suns + Rockets vs Warriors |   (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+NOCAPS  WagerTalk or_cETfNE6Y NBA Picks Today: 6 Wednesday Games & Best Bets | Profit Pick  (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  WagerTalk yFDqOiZWpuI NBA Picks Today: 6 Wednesday Games & Best Bets | Profit Pick  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBA/transcripts/2026-12-30/LObBIQY-NDE_WagerTalk_BEST_NBA_Picks_Tonight_Pelicans_vs_Pistons_Rockets_vs_Warriors_Steve_M.txt  (2,672 words)
+UPCOMING RotoGrinders kuSYgqZm9Fs NBA DFS Picks & Strategy for #DraftKings & #FanDuel (1/1/27)  (not aired yet - scheduled for 01/01/27 6:30PM)
+UPCOMING RotoGrinders bHMSwsBk8Lc NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/31/2  (not aired yet - scheduled for 12/31/26 5:00PM)
+NEW     NBA/transcripts/2026-12-30/fdLE9xgn07U_RotoGrinders_6_Great_Plays_for_NBA_DFS_on_DraftKings_and_FanDuel.txt  (1,752 words)
 UPCOMING RotoGrinders w-kOMnCWPLU NBA DFS Picks & Strategy for #DraftKings & #FanDuel (12/30/2  (not aired yet - scheduled for 12/30/26 5:45PM)
-NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-29/Sv7rYGELluE_DFSArmy_NBA_Pre_Lock_Show_Top_DFS_Picks_and_Strategy_for_DraftKings_and_FanDue.txt  (9,342 words)
+NOCAPS  ShipItNation t7Vo44Ai3yM NBA DFS Picks Today Wednesday 12/30 | NBA DFS Process | Draf  (no captions; Groq: still live - audio not final yet)
+UPCOMING DFSArmy ejah4FnyyAE NBA Pre-Lock Show: Top DFS Picks and Strategy for DraftKings  (not aired yet - scheduled for 12/30/26 6:00PM)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-DEFER   Stokastic yGdmdlFAg28 NBA DFS Strategy Thursday 12/31/26 | DraftKings & FanDuel NB  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
-DEFER   Stokastic WPOhAQ7oat8 NBA DFS Live Before Lock (Saturday 1/2/27) | DraftKings & Fa  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
-DEFER   Stokastic RRTG_dVUnBA NBA DFS Strategy Wednesday 12/30/26 | DraftKings & FanDuel N  (per-channel cap of 4 reached - raise it in the channel list or it comes next run)
-NEW     NBA/transcripts/2026-12-29/jis8DN1ODUA_Stokastic_NBA_DFS_Live_Before_Lock_Tuesday_12_29_26_DraftKings_FanDuel_NBA_Lineu.txt  (8,920 words)
-NEW     NBA/transcripts/2026-12-28/umJYXC4g8m0_Stokastic_NBA_DFS_Live_Before_Lock_Monday_12_28_26_DraftKings_FanDuel_NBA_Lineup.txt  (9,309 words)
-UPCOMING Stokastic EIkt6sz0wnE NBA DFS Strategy Friday 1/1/27 | DraftKings & FanDuel NBA Li  (not aired yet - scheduled for 01/01/27 9:00AM)
-UPCOMING Stokastic ElwR61p5zzI NBA DFS Live Before Lock (Friday 1/1/27) | DraftKings & FanD  (not aired yet - scheduled for 01/01/27 6:30PM)
+NEW     NBA/transcripts/2026-12-30/RRTG_dVUnBA_Stokastic_NBA_DFS_Strategy_Wednesday_12_30_26_DraftKings_FanDuel_NBA_Lineup_Pick.txt  (5,058 words)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-30/pb577wpPyVg_LockedOnNBA_REACTION_Luka_Doncic_DOMINATES_In_His_Return_Crazy_Cooper_Flagg_Triple.txt  (6,911 words)
+NEW     NBA/transcripts/2026-12-30/WaBVaIivCek_LockedOnNBA_Why_the_Golden_State_Warriors_Are_Still_NOT_Contenders_After_Anthony_D.txt  (6,916 words)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-30/Knu9Dg7FceU_NBAGamblingPod_NBA_Wednesday_Picks_12_30_26_NBA_Bets_Player_Props_and_Predictions.txt  (7,103 words)
 UPCOMING NBAGamblingPod Pp_HOMqtPCo NBA Thursday Picks - 12/31/26 | NBA Bets, Player Props and P  (not aired yet - scheduled for 12/30/26 9:00PM)
-NEW     NBA/transcripts/2026-12-29/TA0veN98d64_NBAGamblingPod_NBA_Tuesday_Picks_12_29_26_NBA_Bets_Player_Props_and_Predictions.txt  (9,315 words)
-NOCAPS  NBAGamblingPod Knu9Dg7FceU NBA Wednesday Picks - 12/30/26 | NBA Bets, Player Props and   (no captions; Groq: live stream still processing - audio not final yet)
-NEW     NBA/transcripts/2026-12-30/d9BXUP7xY6Q_CallingOurShot_Wednesday_s_NBA_Best_Picks_and_Predictions_for_December_30th.txt  (3,272 words)
-NEW     NBA/transcripts/2026-12-29/JcKfLt7d4Qo_CallingOurShot_Miami_Hurricanes_vs_Utah_Utes_Best_Picks_Predictions.txt  (2,481 words)
-UPCOMING JayMoney L320mtjOnk4 Wednesday NBA Talk With Jay & Shark 12/30/26 Free NBA Picks  (not aired yet - scheduled for 12/30/26 1:00PM)
-NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
+NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-30/L320mtjOnk4_JayMoney_Wednesday_NBA_Talk_With_Jay_Shark_12_30_26_Free_NBA_Picks.txt  (3,531 words)
+NEW     NBA/transcripts/2026-12-30/afW_HL9VO3A_LandYourBets_6_NBA_Player_Prop_Looks_For_Wednesday_Free_NBA_Best_Bets_December_30.txt  (4,505 words)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 UPCOMING FantasyAlarm UDZmhk7wQkY NBA DFS Picks Today 12/30 DraftKings Lineup Strategy & Top V  (not aired yet - scheduled for 12/30/26 5:00PM)
-NEW     NBA/transcripts/2026-12-30/pD-UMKOeowc_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_December_30th.txt  (7,550 words)
-NEW     NBA/transcripts/2026-12-30/vbfkCrvEGPU_FantasyAces_Best_NBA_Picks_Bets_for_Wednesday_12_30.txt  (3,052 words)
-NEW     NBA/transcripts/2026-12-30/4nWDoNcnqeo_PickDawgz_NBA_Picks_Today_12_30_26_Best_Wednesday_NBA_Bets_are_ON_DECK.txt  (2,626 words)
-NEW     NBA/transcripts/2026-12-29/G2a251S_g7A_PickDawgz_HOUSTON_ROCKETS_VS_GOLDEN_STATE_WORRIORS_FREE_NBA_PICK_PREDICTION_The.txt  (467 words)
-NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-30/U71_CF7qEvE_SportsLine_College_Football_Playoff_Picks_NBA_Bets_NHL_Early_Edge.txt  (7,937 words, via Groq)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
+NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2026-12-30/p92Qb5SoiRk_PickDawgz_NBA_Picks_Wednesday_12_30_26_Jay_s_NBA_Jam_Session.txt  (1,709 words)
+NEW     NBA/transcripts/2026-12-30/Ar12nmq_iWU_PickDawgz_NBA_Alternate_Line_Prediction_12_30_26_The_Extendo_Clip.txt  (1,405 words)
+NEW     NBA/transcripts/2026-12-30/6tX5wNolaI4_KrisFDHelp_NBA_FanDuel_Top_Plays_12_30_26.txt  (3,075 words)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
