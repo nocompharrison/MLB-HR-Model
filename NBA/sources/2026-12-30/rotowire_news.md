@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-30 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-30 18:50 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,35 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124)[Moving to bench](https://www.rotowire.com/basketball/headlines/paul-reed-news-moving-to-bench-546371)
+**C** Detroit Pistons
+December 30, 2026
+Reed is not in the [starting lineup](https://www.nba.com/players/todays-lineups) for Wednesday's game against the Pelicans.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Bryce McGowens](https://www.rotowire.com/basketball/player/bryce-mcgowens-5719)[Rejoining starting lineup Wednesday](https://www.rotowire.com/basketball/headlines/bryce-mcgowens-news-rejoining-starting-lineup-wednesday-546370)
+**G** New Orleans Pelicans
+December 30, 2026
+McGowens [will start](https://x.com/PelicansNBA/status/2138417621515051342) and play a larger role during Wednesday's game in Detroit, [Jim Eichenhofer of the Pelicans' official site](https://x.com/Jim_Eichenhofer/status/2138409623099244863) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10)
+[Tolu Smith](https://www.rotowire.com/basketball/player/tolu-smith-6354)[Upgraded to available](https://www.rotowire.com/basketball/headlines/tolu-smith-news-upgraded-to-available-546369)
+**C** Detroit Pistons
+December 30, 2026
+Smith (knee) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_30PM.pdf) to play Wednesday against the Hawks.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Chet Holmgren](https://www.rotowire.com/basketball/player/chet-holmgren-5697)[Ruled out for Thursday](https://www.rotowire.com/basketball/headlines/chet-holmgren-injury-ruled-out-for-thursday-546368)
+**C** Oklahoma City Thunder
+Knee
+December 30, 2026
+Holmgren (knee) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf) for Thursday's game against the Heat.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
 [Jayden Quaintance](https://www.rotowire.com/basketball/player/jayden-quaintance-6985)[Still without timetable to return](https://www.rotowire.com/basketball/headlines/jayden-quaintance-injury-still-without-timetable-to-return-546367)
 **C** San Antonio Spurs
@@ -173,38 +202,6 @@ Rollins (lumbar spine spasm) is [out](https://ak-static.cms.nba.com/referee/inju
 Abdomen
 December 30, 2026
 Kuzma (right external oblique muscle strain) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_45PM.pdf) for Thursday's game against the Hawks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Tari Eason](https://www.rotowire.com/basketball/player/tari-eason-5704)[Dealing with thigh issue](https://www.rotowire.com/basketball/headlines/tari-eason-injury-dealing-with-thigh-issue-546345)
-**F** Houston Rockets
-Thigh
-December 30, 2026
-Eason (thigh) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf) to play Wednesday against the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Fred VanVleet](https://www.rotowire.com/basketball/player/fred-vanvleet-3935)[Ruled out Wednesday](https://www.rotowire.com/basketball/headlines/fred-vanvleet-injury-ruled-out-wednesday-546344)
-**G** Houston Rockets
-Knee
-December 30, 2026
-VanVleet (right knee injury management) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf) for Wednesday's game against the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Alperen Sengun](https://www.rotowire.com/basketball/player/alperen-sengun-5404)[Listed as questionable Wednesday](https://www.rotowire.com/basketball/headlines/alperen-sengun-injury-listed-as-questionable-wednesday-546343)
-**C** Houston Rockets
-Hand
-December 30, 2026
-Sengun (right hand sprain) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf) for Wednesday's game against the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![HOU](https://assets.rotowire.com/images/teamlogo/basketball/100HOU.png?v=10)
-[Kevin Durant](https://www.rotowire.com/basketball/player/kevin-durant-2811)[Ruled out Wednesday](https://www.rotowire.com/basketball/headlines/kevin-durant-injury-ruled-out-wednesday-546342)
-**F** Houston Rockets
-Rest
-December 30, 2026
-Durant (rest) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf) for Wednesday's game against the Warriors.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

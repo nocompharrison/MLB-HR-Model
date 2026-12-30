@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-30 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-30 18:50 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,24 @@ Stay on top of the most important news impacting today's slate with our live new
 Wednesday, December 30 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (12) All NBA news Boston Celtics (BOS @ CHI) Chicago Bulls (BOS @ CHI) Detroit Pistons (NOP @ DET) Golden State Warriors (HOU @ GSW) Houston Rockets (HOU @ GSW) New Orleans Pelicans (NOP @ DET) New York Knicks (NYK @ UTA) Philadelphia 76ers (PHI @ PHX) Phoenix Suns (PHI @ PHX) Toronto Raptors (WSH @ TOR) Utah Jazz (NYK @ UTA) Washington Wizards (WSH @ TOR)
+Detroit PistonsNOP @ DET - 7:00 PM ET
+**[Paul Reed](https://www.rotowire.com/basketball/player/paul-reed-5124)** _C_ 6:38 PM ET
+#### Moving to bench
+Reed is not in the starting lineup for Wednesday's game against the Pelicans.
+Analysis
+Jalen Duren (hamstring) is back to manning the middle for the Pistons on Wednesday, forcing Reed to the bench. John Collins (ankle) is on the shelf, so Reed should still push for minutes near the 30s.
+New Orleans PelicansNOP @ DET - 7:00 PM ET
+**[Bryce McGowens](https://www.rotowire.com/basketball/player/bryce-mcgowens-5719)** _G_ 6:38 PM ET
+#### Rejoining starting lineup Wednesday
+McGowens will start and play a larger role during Wednesday's game in Detroit, Jim Eichenhofer of the Pelicans' official site reports.
+Analysis
+McGowens will earn his fourth start of the season due to the absences of Michael Porter (illness) and Saddiq Bey (illness). After playing a total of 25 minutes over the last two games, McGowens appears to be headed towards heavy minutes versus the Pistons.
+Detroit PistonsNOP @ DET - 7:00 PM ET
+**[Tolu Smith](https://www.rotowire.com/basketball/player/tolu-smith-6354)** _C_ 6:32 PM ET
+#### Upgraded to available
+Smith (knee) is available to play Wednesday against the Hawks.
+Analysis
+Smith is available off the bench for the Pistons on Wednesday. With Jalen Duren (hamstring) ready to roll for Detroit, Smith should slot into the backup center spot.
 Phoenix SunsPHI @ PHX - 9:00 PM ET
 **[Koa Peat](https://www.rotowire.com/basketball/player/koa-peat-6988)** _F_ OUT6:25 PM ET
 #### Remains sidelined with ankle injury
@@ -33,25 +51,7 @@ Phoenix SunsPHI @ PHX - 9:00 PM ET
 Brooks (knee) is out for Wednesday's game against the 76ers.
 Analysis
 The Suns have not provided an update on where Brooks is in rehab, which suggests he's still not close. He should continue to be viewed on a week-to-week basis.
-New York KnicksNYK @ UTA - 9:00 PM ET
-**[Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)** _F_ OUT6:20 PM ET
-#### Remains out Wednesday
-Diawara (calf) has been ruled out for Wednesday's game against the Jazz.
-Analysis
-Diawara is set to miss a seventh straight game due to a left calf strain. It's also unlikely he'll return for the second leg of this back-to-back set versus Phoenix on Thursday, and he should be considered week-to-week until the Knicks provide an update.
-Toronto RaptorsWSH @ TOR - 7:30 PM ET
-**[Nate Bittle](https://www.rotowire.com/basketball/player/nate-bittle-6608)** _C_ 6:14 PM ET
-#### Available vs. Washington
-Bittle (shin) is available for Wednesday's game against the Wizards, Zulfi Sheikh of the Locked On Raptors Podcast reports.
-Analysis
-Bittle was iffy for Wednesday's matchup versus Washington due to right shin inflammation. He could see a slight bump in minutes off the bench due to the absences of Immanuel Quickley (finger) and Scottie Barnes (knee), though that's certainly not guaranteed.
-Chicago BullsBOS @ CHI - 8:00 PM ET
-**[Zach Collins](https://www.rotowire.com/basketball/player/zach-collins-4162)** _C_ 6:09 PM ET
-#### Available Wednesday
-Collins (illness) is available for Wednesday's game against the Celtics.
-Analysis
-Collins was probable to play due to an illness, and he'll provide depth at center behind starter Nic Claxton (foot), who's also available for Chicago.
-Show 5 more (33 remaining)
+Show 5 more (36 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -61,18 +61,18 @@ DraftKings FanDuel
 Dec 31 - Main Slate - 4 games - 3:00 PM (lineups pending) Main Slate - 5 games - 7:00 PM Main Slate - 3 games - 9:00 PM Dec 31 - Main Slate - 3 games - 8:00 PM (lineups pending) Main Slate - 2 games - 7:30 PM Showdown - HOU @ GSW - 11:00 PM Dec 31 - Showdown - NYK @ PHX - 10:00 PM (lineups pending) Dec 31 - Showdown - BKN @ SAC - 6:00 PM (lineups pending) Showdown - BOS @ CHI - 8:00 PM Dec 31 - Showdown - DEN @ MIN - 4:00 PM (lineups pending) Showdown - HOU @ GSW - 10:00 PM Showdown - NOP @ DET - 7:00 PM Dec 31 - Showdown - NYK @ PHX - 9:00 PM (lineups pending) Dec 31 - Showdown - ORL @ IND - 3:00 PM (lineups pending) Dec 31 - Showdown - SAS @ CHA - 1:00 PM (lineups pending) Dec 31 - Main Slate - 4 games - 3:00 PM (lineups pending) Main Slate - 5 games - 7:00 PM All games (5) NOP @ DET - 7:00 PM ET WSH @ TOR - 7:30 PM ET BOS @ CHI - 8:00 PM ET NYK @ UTA - 9:00 PM ET PHI @ PHX - 9:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **NOP @ DET**
-O/U 216.57:00 PM ET
-PelicansExpectedAway
-_Implied_**103.0** _Spread_**+10.5**  
+O/U 217.57:00 PM ET
+PelicansConfirmedAway
+_Implied_**103.5** _Spread_**+10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | DeAndre Jordan  | $3,400  | 13.7  |  
 | PF  | Zion Williamson  | $7,100  | 37.8  |  
 | PG  | Jeremiah Fears  | $6,600  | 33.7  |  
-| SF  | Herbert Jones  | $3,600  | 13.2  |  
+| SF  | Bryce McGowens  | $3,000  | 11.5  |  
 | SG  | Jalen Green  | $5,500  | 28.1  |  
-PistonsExpectedHome
-_Implied_**113.5** _Spread_**-10.5**  
+PistonsConfirmedHome
+_Implied_**114.0** _Spread_**-10.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Jalen Duren  | $5,600  | 31.7  |  
