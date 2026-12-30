@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-30 18:12 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-30 18:39 ET -->
 
 
 ---
@@ -112,17 +112,17 @@ Link
 [](https://www.fanduel.com/research/8-best-nba-bets-and-nba-player-prop-picks-for-tonight-with-odds-for-december-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Suns vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Warriors vs. Rockets predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-15h
+16h
 Find Bulls vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 Markkanen is Utah's leading scorer, and the +220 price pays well for a player who can reach 25 on a high-usage night at home. Utah is the underdog in this matchup, which usually means its top scorer takes the most shots. The price reflects a player who needs a big game for the Jazz to stay close.
@@ -865,7 +865,7 @@ START YOUR OWN WINNING STREAK
 # Bulls vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Bulls vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F341cb0fbc968610f1e55f81cf72569ab2dc9d6e0-5749x3833.jpg%3Frect%3D0%2C495%2C5749%2C2845%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bulls vs. Celtics Game Info
@@ -923,17 +923,17 @@ Link
 [](https://www.fanduel.com/research/8-best-nba-bets-and-nba-player-prop-picks-for-tonight-with-odds-for-december-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Suns vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Warriors vs. Rockets predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-15h
+16h
 Find Bulls vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 
@@ -953,7 +953,7 @@ START YOUR OWN WINNING STREAK
 # Jazz vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Jazz vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0245e9b1d315e7de4e0e520ea2242c6a8cd1d506-4694x2892.jpg%3Frect%3D0%2C285%2C4694%2C2323%26w%3D964%26h%3D477&w=1920&q=100)
 ## Jazz vs. Knicks Game Info
@@ -1011,17 +1011,17 @@ Link
 [](https://www.fanduel.com/research/8-best-nba-bets-and-nba-player-prop-picks-for-tonight-with-odds-for-december-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Suns vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Warriors vs. Rockets predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-15h
+16h
 Find Bulls vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 
@@ -1041,7 +1041,7 @@ START YOUR OWN WINNING STREAK
 # Suns vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-11h
+12h
 Link
 ![Suns vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe5adcbf259ffb76a7d6c6c5ce505827b00c6215a-3674x2449.jpg%3Frect%3D0%2C316%2C3674%2C1818%26w%3D964%26h%3D477&w=1920&q=100)
 ## Suns vs. 76ers Game Info
@@ -1099,17 +1099,17 @@ Link
 [](https://www.fanduel.com/research/8-best-nba-bets-and-nba-player-prop-picks-for-tonight-with-odds-for-december-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Suns vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Warriors vs. Rockets predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-15h
+16h
 Find Bulls vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 
@@ -1129,7 +1129,7 @@ START YOUR OWN WINNING STREAK
 # Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-11h
+12h
 Link
 ![Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F38cbd23d6fbb584f8e1260099231df1fc65b0960-6737x4491.jpg%3Frect%3D0%2C579%2C6737%2C3334%26w%3D964%26h%3D477&w=1920&q=100)
 ## Warriors vs. Rockets Game Info
@@ -1187,17 +1187,17 @@ Link
 [](https://www.fanduel.com/research/8-best-nba-bets-and-nba-player-prop-picks-for-tonight-with-odds-for-december-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Suns vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Warriors vs. Rockets predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-15h
+16h
 Find Bulls vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 
@@ -1217,7 +1217,7 @@ START YOUR OWN WINNING STREAK
 # Pistons vs. Pelicans Prediction, Odds, Picks, Best Bets for Dec. 30
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Pistons vs. Pelicans Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F13469d77def466663b8e3e7edfc004f5beb0d008-4063x2749.jpg%3Frect%3D0%2C370%2C4063%2C2010%26w%3D964%26h%3D477&w=1920&q=100)
 ## Pistons vs. Pelicans Game Info
@@ -1275,17 +1275,17 @@ Link
 [](https://www.fanduel.com/research/8-best-nba-bets-and-nba-player-prop-picks-for-tonight-with-odds-for-december-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. 76ers Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Suns vs. 76ers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-76ers-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-11h
+12h
 Find Warriors vs. Rockets predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Bulls vs. Celtics Prediction, Odds, Picks, Best Bets for Dec. 30](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
-15h
+16h
 Find Bulls vs. Celtics predictions, betting odds, moneyline, spread, over/under and more for the Dec. 30 NBA matchup.
 [](https://www.fanduel.com/research/bulls-vs-celtics-prediction-nba-odds-spread-best-bets-for-12-30-2026)
 

@@ -1,8 +1,8 @@
-# NBA betting sources | Wed 12/30/2026 | updated 2026-12-30 18:12 ET
+# NBA betting sources | Wed 12/30/2026 | updated 2026-12-30 18:39 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NBABets/sources/2026-12-30/covers_top_picks.md       UPDATED (changed since 2026-12-30 16:13) 25,630 chars https://www.covers.com/nba/top-picks-dec-30-2026
-OK      NBABets/sources/2026-12-30/covers_ats_picks.md       UPDATED (changed since 2026-12-30 16:13) 23,650 chars https://www.covers.com/nba/against-the-spread-predictions-picks-dec-30-2026
-OK      NBABets/sources/2026-12-30/rotowire_bets.md          9,482 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-wednesday-dec-30-154881
-OK      NBABets/sources/2026-12-30/fanduel_research_bets.md  UPDATED (changed since 2026-12-30 16:13) 109,695 chars [7 of 7 articles combined] https://www.fanduel.com/research/nba
-OK      NBABets/sources/2026-12-30/bettingpros_bets.md       UPDATED (changed since 2026-12-30 16:13) 117,432 chars [3 of 3 articles combined] https://www.bettingpros.com/articles/sports/nba/
+OK      NBABets/sources/2026-12-30/covers_top_picks.md       no changes since 2026-12-30 18:12  https://www.covers.com/nba/top-picks-dec-30-2026
+OK      NBABets/sources/2026-12-30/covers_ats_picks.md       no changes since 2026-12-30 18:12  https://www.covers.com/nba/against-the-spread-predictions-picks-dec-30-2026
+OK      NBABets/sources/2026-12-30/rotowire_bets.md          UPDATED (changed since 2026-12-30 18:12) 9,482 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-wednesday-dec-30-154881
+OK      NBABets/sources/2026-12-30/fanduel_research_bets.md  UPDATED (changed since 2026-12-30 18:12) 109,695 chars [7 of 7 articles combined] https://www.fanduel.com/research/nba
+OK      NBABets/sources/2026-12-30/bettingpros_bets.md       UPDATED (changed since 2026-12-30 18:12) 109,710 chars [3 of 3 articles combined] https://www.bettingpros.com/articles/sports/nba/

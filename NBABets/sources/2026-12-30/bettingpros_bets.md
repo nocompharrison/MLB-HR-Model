@@ -1,4 +1,4 @@
-<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-30 18:12 ET -->
+<!-- source: https://www.bettingpros.com/articles/sports/nba/ | fetched: 2026-12-30 18:39 ET -->
 
 
 ---
@@ -60,7 +60,7 @@ _Phil Wood is a featured writer at BettingPros. For more from Phil, check out hi
 ---
 ## SOURCE: https://www.bettingpros.com/articles/best-rockets-vs-warriors-nba-props-picks-predictions-wednesday-december-30-2026/
 
-Title: Best Rockets vs. Warriors NBA Props, Picks & Predictions (Wednesday)
+Title: Best Rockets vs. Warriors NBA Props, Picks &amp; Predictions (Wednesday) | BettingPros
 
 URL Source: https://www.bettingpros.com/articles/best-rockets-vs-warriors-nba-props-picks-predictions-wednesday-december-30-2026/
 
@@ -81,7 +81,7 @@ Markdown Content:
 *   [Home](https://www.bettingpros.com/)
 *   [Games](https://www.bettingpros.com/nfl/matchups/)
 *   [Picks](https://www.bettingpros.com/nfl/picks/prop-bets/)
-*   [P Premium Feature Free Trial](https://www.bettingpros.com/premium/?utm_source=global_nav)
+*   [Upgrade](https://www.bettingpros.com/premium/?utm_source=global_nav)
 *     Menu 
 
 *   Picks
@@ -651,13 +651,7 @@ Markdown Content:
     *   [Chat](https://discord.com/invite/YaVeB7J9hK)
     *   [Shop](https://shop.fantasypros.com/search?type=product&q=bettingpros)
 
-Click to Find a bet ...[](https://www.bettingpros.com/sharp/)
-
-[Free Trial](https://www.bettingpros.com/premium/?utm_source=global_nav)
-
- Get Started 
-
-Click to expand picks panel
+Click to Find a bet ...[](https://www.bettingpros.com/sharp/)Click to expand picks panel
 
 # Best Rockets vs. Warriors NBA Props, Picks & Predictions (Wednesday)
 
@@ -709,94 +703,7 @@ Over 2.5 made 3-pointers and 3+ made 3-pointers both require at least three make
 *   [NHL Picks & Predictions: Tuesday (12/29)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-29/)
 *   [NBA Picks & Predictions: Tuesday (12/29)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-29-2026/)
 
-[Bet Feed](https://www.bettingpros.com/articles/sports/bet-feed/)[Featured](https://www.bettingpros.com/articles/sports/featured/)[NBA](https://www.bettingpros.com/articles/sports/nba/)[Picks](https://www.bettingpros.com/articles/sports/picks-nba/)
-
- Rate This Article:  Tail  Fade [YouTube 83.3K](https://www.youtube.com/bettingpros)[Follow](https://twitter.com/BettingPros)
-
-Current Article|2 min read
-
-![Image 16: Player image for next featured article](https://www.bettingpros.com/img/Ilya_Sorokin_Islanders_4-1-65x65.jpg/65x65.webp)Next Up: NHL Picks & Predictions: Wednesday (12/30)[Next Article](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-30/)
-
-Start here!
-## New to BettingPros?
-
-Create a BettingPros account and sync your sportsbooks for free!
-
-[![Image 17: Google Logo](https://www.bettingpros.com/assets/images/logos/google-g.webp) Continue with Google](https://secure.bettingpros.com/accounts/google/login/?next=https%3A%2F%2Fwww.bettingpros.com%2Faccounts%2Fredirect%2F%3Fthen%3Dhttps%253A%252F%252Fwww.bettingpros.com%252Farticles%252Fbest-rockets-vs-warriors-nba-props-picks-predictions-wednesday-december-30-2026%252F&action=signed_in)[![Image 18: Apple Logo](https://www.bettingpros.com/assets/images/logos/apple-black.svg) Continue with Apple](https://secure.bettingpros.com/accounts/apple/login/?next=https%3A%2F%2Fwww.bettingpros.com%2Faccounts%2Fredirect%2F%3Fthen%3Dhttps%253A%252F%252Fwww.bettingpros.com%252Farticles%252Fbest-rockets-vs-warriors-nba-props-picks-predictions-wednesday-december-30-2026%252F&action=signed_in)
-
-[Create an Account](https://www.bettingpros.com/accounts/signup/?next=https%3A%2F%2Fwww.bettingpros.com%2Farticles%2Fbest-rockets-vs-warriors-nba-props-picks-predictions-wednesday-december-30-2026%2F) By registering or logging in, you agree to our [Terms of Use](https://www.bettingpros.com/terms/) and [Privacy Policy](https://www.bettingpros.com/privacy-policy/). 
-
-* * *
-
-* * *
-
-![Image 19: User groups icon](https://www.bettingpros.com/assets/icons/user-groups-icon.svg)
-
-Top Groups
-
-Loading...
-
-[View More Groups](https://www.bettingpros.com/groups/)
-
-* * *
-
-* * *
-
-## Recent Articles
-
-[![Image 20: Article image](https://www.bettingpros.com/img/Ilya_Sorokin_Islanders_4-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-30/)
-
-[NHL Picks & Predictions: Wednesday (12/30)](https://www.bettingpros.com/articles/nhl-picks-predictions-wednesday-12-30/)
-
-[6 hours ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
-
-[![Image 21: Article image](https://www.bettingpros.com/img/jakobe_Walter_raptors_1-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-30-2026/)
-
-[NBA Picks & Predictions: Wednesday (12/30)](https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-30-2026/)
-
-[9 hours ago](https://www.bettingpros.com/articles/author/philip-wood/)
-
-[![Image 22: Article image](https://www.bettingpros.com/img/malachi_toney_miami_4-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/utah-vs-miami-fl-fiesta-bowl-picks-predictions-wednesday-december-30-2026/)
-
-[Utah vs. Miami (FL): Fiesta Bowl Picks & Predictions (Wednesday)](https://www.bettingpros.com/articles/utah-vs-miami-fl-fiesta-bowl-picks-predictions-wednesday-december-30-2026/)
-
-[9 hours ago](https://www.bettingpros.com/articles/author/paul-edgington/)
-
-[![Image 23: Article image](https://www.bettingpros.com/img/jakob_poeltl_raptors_2-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/best-wizards-vs-raptors-nba-props-picks-predictions-wednesday-december-30-2026/)
-
-[Best Wizards vs. Raptors NBA Props, Picks & Predictions (Wednesday)](https://www.bettingpros.com/articles/best-wizards-vs-raptors-nba-props-picks-predictions-wednesday-december-30-2026/)
-
-[11 hours ago](https://www.bettingpros.com/articles/author/blaine/)
-
-[![Image 24: Article image](https://www.bettingpros.com/img/Zach_Werenski_Blue_Jackets_2-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-29/)
-
-[NHL Picks & Predictions: Tuesday (12/29)](https://www.bettingpros.com/articles/nhl-picks-predictions-tuesday-12-29/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/kelly-kirby/)
-
-[![Image 25: Article image](https://www.bettingpros.com/img/cooper_flagg_mavericks-1-120x120.jpg/120x120.webp)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-29-2026/)
-
-[NBA Picks & Predictions: Tuesday (12/29)](https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-29-2026/)
-
-[1 day ago](https://www.bettingpros.com/articles/author/philip-wood/)
-
-* * *
-
-## NFL Betting Tips
-
-*   [Betting 101 Top 5 Bet Types for Beginners](https://www.bettingpros.com/articles/the-top-5-bet-types-for-beginner-nfl-bettors/)
-*   [Betting 101 When to Place Your NFL Bets](https://www.bettingpros.com/articles/sports-betting-when-should-you-place-your-nfl-bets/)
-*   [Betting 101 10 Tips to Become a Sharp Bettor](https://www.bettingpros.com/articles/10-tips-to-become-a-sharper-sports-bettor/)
-*   [Betting 101 Win Totals Strategy](https://www.bettingpros.com/articles/win-totals-strategy-for-sports-betting/)
-*   [Betting 101 10 Mistakes to Avoid](https://www.bettingpros.com/articles/top-10-mistakes-that-sports-bettors-should-avoid/)
-
-[View More](https://www.bettingpros.com/sports-betting-strategy-advice-tips/)
-
-* * *
-
-BettingPros App Betting Systems![Image 26: Line alert example image](https://www.bettingpros.com/assets/images/betting-systems-promo.webp)Download the App and access 20,000+ systems across various sports at your fingertips![Get the App](https://www.bettingpros.com/sports-betting-apps/)
-
-[![Image 27: BettingPros Logo](https://www.bettingpros.com/assets/images/logos/bettingpros/full/secondary.svg)Click to go to homepage](https://www.bettingpros.com/)
+[![Image 16: BettingPros Logo](https://www.bettingpros.com/assets/images/logos/bettingpros/full/secondary.svg)Click to go to homepage](https://www.bettingpros.com/)
 *   [NFL Home](https://www.bettingpros.com/nfl/)
 *   [Odds](https://www.bettingpros.com/nfl/odds/spread/)
 *   [Picks](https://www.bettingpros.com/nfl/picks/prop-bets/)
@@ -845,8 +752,6 @@ BettingPros App Betting Systems![Image 26: Line alert example image](https://www
 
  Do Not Sell My Personal Information The content of this website is intended to be used for entertainment purposes only.   
 Please be aware of and respect the laws regarding sports betting for your jurisdiction.We are not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NFL, MLB, NBA, NHL, PGA, UFC, WNBA, or any other league or team. Any names, logos, or images are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.[Do you or someone you know have a gambling problem?](https://www.bettingpros.com/responsible-gaming/ "Responsible Gaming")
-
-![Image 28](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001798665212-TUFY341H-NH0U)![Image 29](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001798665212-TUFY341H-NH0U&adnxs_id=$UID&gdpr=0)![Image 30](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001798665212-TUFY341H-NH0U%26auid%3DAU1D-0100-001798665212-TUFY341H-NH0U&gdpr=0)![Image 31](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001798665212-TUFY341H-NH0U&gdpr=0)![Image 32](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001798665212-TUFY341H-NH0U&gdpr=0)![Image 33](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001798665212-TUFY341H-NH0U&gdpr=0)![Image 34](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001798665212-TUFY341H-NH0U&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001798665212-TUFY341H-NH0U%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![Image 35](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5ODY2NTIxMi1UVUZZMzQxSC1OSDBV&id=AU1D-0100-001798665212-TUFY341H-NH0U&gdpr=0)![Image 36](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!%7BTURN_UUID%7D%26id%3DAU1D-0100-001798665212-TUFY341H-NH0U)![Image 37](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001798665212-TUFY341H-NH0U&uid=[UID]&gdpr=0)![Image 38](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001798665212-TUFY341H-NH0U%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
 
 
 
