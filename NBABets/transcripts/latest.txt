@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-30 | updated 2026-12-30 11:15 ET
+# NBABets transcripts | 2026-12-30 | updated 2026-12-30 16:14 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2026-12-30:
 NBABets/transcripts/2026-12-30/LmjTPI-jjTw_ChrisBets_Dec_30th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
@@ -6,10 +6,9 @@ NBABets/transcripts/2026-12-30/LmjTPI-jjTw_ChrisBets_Dec_30th_NBA_Betting_Angles
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney L320mtjOnk4 Wednesday NBA Talk With Jay & Shark 12/30/26 Free NBA Picks  (not aired yet - scheduled for 12/30/26 1:00PM)
-NEW     NBABets/transcripts/2026-12-30/LmjTPI-jjTw_ChrisBets_Dec_30th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (4,386 words)
+NONE    channel JayMoney: nothing new in the date window (or everything already saved)
+NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 UPCOMING NBAGamblingPod Pp_HOMqtPCo NBA Thursday Picks - 12/31/26 | NBA Bets, Player Props and P  (not aired yet - scheduled for 12/30/26 9:00PM)
-NOCAPS  NBAGamblingPod Knu9Dg7FceU NBA Wednesday Picks - 12/30/26 | NBA Bets, Player Props and   (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
