@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-4-predictions-for-wednesday-december-30 | fetched: 2026-12-30 16:06 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-4-predictions-for-wednesday-december-30 | fetched: 2026-12-30 18:06 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -179,47 +179,47 @@ AJ Dybantsa Under 1.5 Three-Pointers Made (-198)
 NBA
 [NBA Best Bets for Wizards vs Raptors, Knicks vs Jazz, More (Dec. 30)](https://www.actionnetwork.com/nba/nba-best-bets-for-raptors-vs-wizards-jazz-vs-knicks-more-wednesday-december-30)
 Action Network Staff
-4 hours ago
+6 hours ago
 [![NBA Prop Ladders & Escalators for Nic Claxton \(+187\), Yaxel Lendeborg \(+278\) on December 30](https://images.actionnetwork.com/blog/2026/12/nba-prop-ladders-escalator-picks-for-wednesday-december-30.jpg)](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-nic-claxton-187-yaxel-lendeborg-278-on-december-30)
 NBA
 [NBA Prop Ladders & Escalators for Nic Claxton (+187), Yaxel Lendeborg (+278) on December 30](https://www.actionnetwork.com/nba/nba-prop-ladders-escalators-for-nic-claxton-187-yaxel-lendeborg-278-on-december-30)
 Ameer Tyree
-4 hours ago
-[![Wizards vs Raptors Prediction, Pick, NBA Odds for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/Wizards-vs-Raptors-12_30_26.jpg)](https://www.actionnetwork.com/nba/washington-wizards-vs-toronto-raptors-prediction-pick-odds-nba-wednesday-december-30)
-NBA
-[Wizards vs Raptors Prediction, Pick, NBA Odds for Wednesday, December 30](https://www.actionnetwork.com/nba/washington-wizards-vs-toronto-raptors-prediction-pick-odds-nba-wednesday-december-30)
-Matt Moore
 6 hours ago
-[![Pelicans vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/Pelicans-vs-Pistons-12_30_26.jpg)](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-detroit-pistons-prediction-pick-odds-nba-wednesday-december-30)
+[![Wizards vs Raptors Predictions, Odds, NBA Picks: Buy Low On Washington Following AD Trade](https://images.actionnetwork.com/blog/2026/12/Wizards-vs-Raptors-12_30_26.jpg)](https://www.actionnetwork.com/nba/washington-wizards-vs-toronto-raptors-prediction-pick-odds-nba-wednesday-december-30)
 NBA
-[Pelicans vs Pistons Prediction, Pick, NBA Odds for Wednesday, December 30](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-detroit-pistons-prediction-pick-odds-nba-wednesday-december-30)
+[Wizards vs Raptors Predictions, Odds, NBA Picks: Buy Low On Washington Following AD Trade](https://www.actionnetwork.com/nba/washington-wizards-vs-toronto-raptors-prediction-pick-odds-nba-wednesday-december-30)
+Matt Moore
+23 mins ago
+[![Pelicans vs Pistons Predictions, Odds, NBA Picks: Expect Zion’s Signature Brand of Bully Ball](https://images.actionnetwork.com/blog/2026/12/Pelicans-vs-Pistons-12_30_26.jpg)](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-detroit-pistons-prediction-pick-odds-nba-wednesday-december-30)
+NBA
+[Pelicans vs Pistons Predictions, Odds, NBA Picks: Expect Zion’s Signature Brand of Bully Ball](https://www.actionnetwork.com/nba/new-orleans-pelicans-vs-detroit-pistons-prediction-pick-odds-nba-wednesday-december-30)
 Joe Dellera
-7 hours ago
-[![Celtics vs Bulls Prediction, Pick, NBA Odds for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/Celtics-vs-Bulls-12.30.26.jpg)](https://www.actionnetwork.com/nba/boston-celtics-vs-chicago-bulls-prediction-pick-nba-odds-wednesday-december-30)
+12 mins ago
+[![Celtics vs Bulls Predictions, Odds, NBA Picks: Fading Boston is a Dangerous Game](https://images.actionnetwork.com/blog/2026/12/Celtics-vs-Bulls-12.30.26.jpg)](https://www.actionnetwork.com/nba/boston-celtics-vs-chicago-bulls-prediction-pick-nba-odds-wednesday-december-30)
 NBA
-[Celtics vs Bulls Prediction, Pick, NBA Odds for Wednesday, December 30](https://www.actionnetwork.com/nba/boston-celtics-vs-chicago-bulls-prediction-pick-nba-odds-wednesday-december-30)
+[Celtics vs Bulls Predictions, Odds, NBA Picks: Fading Boston is a Dangerous Game](https://www.actionnetwork.com/nba/boston-celtics-vs-chicago-bulls-prediction-pick-nba-odds-wednesday-december-30)
 Matt Moore
-6 hours ago
+48 mins ago
 [![Knicks vs Jazz Prediction, Pick, NBA Odds for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/Knicks-vs-Jazz-12_30_26.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-utah-jazz-prediction-pick-odds-nba-wednesday-december-30)
 NBA
 [Knicks vs Jazz Prediction, Pick, NBA Odds for Wednesday, December 30](https://www.actionnetwork.com/nba/new-york-knicks-vs-utah-jazz-prediction-pick-odds-nba-wednesday-december-30)
 Joe Dellera
-6 hours ago
-[![Rockets vs Warriors Prediction, Pick, NBA Odds for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/Rockets-vs-Warriors-12_30_26.jpg)](https://www.actionnetwork.com/nba/houston-rockets-vs-golden-state-warriors-prediction-pick-odds-nba-wednesday-december-30)
+8 hours ago
+[![Warriors vs Rockets Predictions, Odds, NBA Picks: ‘Clean The House, We’re Having Company’](https://images.actionnetwork.com/blog/2026/12/Rockets-vs-Warriors-12_30_26.jpg)](https://www.actionnetwork.com/nba/houston-rockets-vs-golden-state-warriors-prediction-pick-odds-nba-wednesday-december-30)
 NBA
-[Rockets vs Warriors Prediction, Pick, NBA Odds for Wednesday, December 30](https://www.actionnetwork.com/nba/houston-rockets-vs-golden-state-warriors-prediction-pick-odds-nba-wednesday-december-30)
+[Warriors vs Rockets Predictions, Odds, NBA Picks: ‘Clean The House, We’re Having Company’](https://www.actionnetwork.com/nba/houston-rockets-vs-golden-state-warriors-prediction-pick-odds-nba-wednesday-december-30)
 Brandon Kravitz
-5 hours ago
+36 mins ago
 [![NBA Prop Bet for Neemias Queta on Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/PropBomb1230.jpg)](https://www.actionnetwork.com/nba/nba-prop-bet-for-neemias-queta-on-wednesday-december-30)
 NBA
 [NBA Prop Bet for Neemias Queta on Wednesday, December 30](https://www.actionnetwork.com/nba/nba-prop-bet-for-neemias-queta-on-wednesday-december-30)
 Prop Bomb
-3 hours ago
+5 hours ago
 [![76ers vs Suns Prediction, Pick, NBA Odds for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/philadelphia-76ers-vs-phoenix-suns-prediction-pick-nba-odds-wednesday-december-30.jpg)](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-phoenix-suns-prediction-pick-nba-odds-wednesday-december-30)
 NBA
 [76ers vs Suns Prediction, Pick, NBA Odds for Wednesday, December 30](https://www.actionnetwork.com/nba/philadelphia-76ers-vs-phoenix-suns-prediction-pick-nba-odds-wednesday-december-30)
 Action Network Staff
-6 hours ago
+8 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
@@ -232,5 +232,5 @@ Doug Kezirian
 Dec 15, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=06100306-09dd-48d0-a572-fbd80c01d55c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d575f90-55d6-46b6-b9b1-cef123d4d4ea&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=272&tw_session_id=1798664575551-708102599&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=06100306-09dd-48d0-a572-fbd80c01d55c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d575f90-55d6-46b6-b9b1-cef123d4d4ea&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=272&tw_session_id=1798664575551-708102599&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5c016eca-2f45-4af7-8c91-da597ce50423&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d575f90-55d6-46b6-b9b1-cef123d4d4ea&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-wednesday-december-30&tw_engaged_ms=7397&tw_iframe_status=0&tw_pid_src=2&tw_session_count=272&tw_session_id=1798664575551-708102599&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5c016eca-2f45-4af7-8c91-da597ce50423&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=5d575f90-55d6-46b6-b9b1-cef123d4d4ea&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-wednesday-december-30&tw_engaged_ms=7397&tw_iframe_status=0&tw_pid_src=2&tw_session_count=272&tw_session_id=1798664575551-708102599&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fdc241fe-2e1b-4f5e-b250-f2924476ce6e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=71308cd5-8679-4c3a-9024-3d4137b7484f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-wednesday-december-30&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=274&tw_session_id=1798671785578-89975941&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=fdc241fe-2e1b-4f5e-b250-f2924476ce6e&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=71308cd5-8679-4c3a-9024-3d4137b7484f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-wednesday-december-30&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=274&tw_session_id=1798671785578-89975941&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8dced0ef-d3ad-44d6-970e-81a2e2c3472b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=71308cd5-8679-4c3a-9024-3d4137b7484f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-wednesday-december-30&tw_engaged_ms=7446&tw_iframe_status=0&tw_pid_src=2&tw_session_count=274&tw_session_id=1798671785578-89975941&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8dced0ef-d3ad-44d6-970e-81a2e2c3472b&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=71308cd5-8679-4c3a-9024-3d4137b7484f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-4-predictions-for-wednesday-december-30&tw_engaged_ms=7446&tw_iframe_status=0&tw_pid_src=2&tw_session_count=274&tw_session_id=1798671785578-89975941&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 

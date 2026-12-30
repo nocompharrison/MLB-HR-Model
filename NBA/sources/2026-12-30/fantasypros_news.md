@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-30 16:06 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-30 18:06 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,62 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Jalen Duren](https://images.fantasypros.com/images/players/nba/5487/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-duren.php)
+C - DET
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-duren.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-duren.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-duren.php)
+[Jalen Duren (hamstring) back in lineup Wednesday](https://www.fantasypros.com/nba/news/630249/jalen-duren-hamstring-back-lineup-wednesday.php)  
+
+Wed, Dec 30th 5:37pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jalen Duren (hamstring) is back in the lineup for Wednesday’s matchup between the Detroit Pistons and New Orleans Pelicans according to Coty Davis. (Source: [Coty Davis on Twitter ](https://x.com/cotydavis_24/status/2138399489153028430?P7=yNEFqcvnJqOlv3sI1XM&s=46))
+**_Fantasy Impact:_** Duren returns after missing the last six games due to hamstring soreness, as the center boosts a Detroit starting five missing Cade Cunningham (knee) and John Collins (ankle) against the Pelicans Wednesday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kevin Durant](https://images.fantasypros.com/images/players/nba/2331/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-durant.php)
+F - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/kevin-durant.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kevin-durant.php)  
+[» More News](https://www.fantasypros.com/nba/news/kevin-durant.php)
+[Kevin Durant (rest) ruled out Wednesday ](https://www.fantasypros.com/nba/news/630229/kevin-durant-rest-ruled-out-wednesday.php)  
+
+Wed, Dec 30th 4:28pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Kevin Durant (rest) has been ruled out for Wednesday’s matchup between the Houston Rockets and Golden State Warriors. (Source: [NBA Injury Report on Twitter](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf))
+**_Fantasy Impact:_** Durant will receive the second leg of a back-to-back off for rest purposes, with Tari Eason and Bogdan Bogdanovic in line for increased minutes against the Warriors Wednesday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jaylen Brown](https://images.fantasypros.com/images/players/nba/3170/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jaylen-brown.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/jaylen-brown.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jaylen-brown.php)  
+[» More News](https://www.fantasypros.com/nba/news/jaylen-brown.php)
+[Jaylen Brown (hamstring) off injury report Wednesday](https://www.fantasypros.com/nba/news/630223/jaylen-brown-hamstring-off-injury-report-wednesday.php)  
+
+Wed, Dec 30th 4:03pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jaylen Brown (hamstring) is off of the injury report for Wednesday’s contest between the Philadelphia 76ers and Phoenix Suns according to Adam Aaronson. (Source: [Adam Aaronson on Twitter ](https://x.com/sixersadam/status/2138364591474405430?9W=LT6v62qlcUuf_FVQ_TY&s=46))
+**_Fantasy Impact:_** Brown is back in the lineup after receiving the first leg of a back-to-back off for hamstring injury management for head coach Nick Nurse, boosting a Philadelphia starting five that will be without Joel Embiid (ankle) and LeBron James (back) against the Suns Wednesday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![LeBron James](https://images.fantasypros.com/images/players/nba/2239/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lebron-james.php)
+F - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/lebron-james.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/lebron-james.php)  
+[» More News](https://www.fantasypros.com/nba/news/lebron-james.php)
+[LeBron James (back) ruled out Wednesday](https://www.fantasypros.com/nba/news/630222/lebron-james-back-ruled-out-wednesday.php)  
+
+Wed, Dec 30th 4:00pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+LeBron James (back) has been ruled out for Wednesday’s matchup between the Philadelphia 76ers and Phoenix Suns according to Adam Aaronson. (Source: [Adam Aaronson on Twitter](https://x.com/sixersadam/status/2138364591474405430?9W=LT6v62qlcUuf_FVQ_TY&s=46))
+**_Fantasy Impact:_** James will sit out the second leg of a back-to-back off for back injury management, with Kentavious Caldwell-Pope and Dean Wade in line for increased minutes against the Suns Wednesday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Joel Embiid](https://images.fantasypros.com/images/players/nba/2905/headshot/100x100.png)](https://www.fantasypros.com/nba/players/joel-embiid.php)
 C - PHI
 [» Rankings](https://www.fantasypros.com/nba/players/joel-embiid.php)  
@@ -17,7 +73,7 @@ C - PHI
 Wed, Dec 30th 3:57pm EST  
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Joel Embiid (ankle) has been ruled out for Wednesday’s matchup between the Philadelphia 76ers and Phoenix Suns according to Adam Aaronson. (Source: [Adam Aaronson on Twitter](https://x.com/sixersadam/status/2138364591474405430?9W=LT6v62qlcUuf_FVQ_TY&s=46))
-**_Fantasy Impact:_** Embiid will receive the second leg of a back-to-back off for back injury management, with Adem Bona likely to slide in to the starting five for head coach Nick Nurse against the Suns Wednesday night.
+**_Fantasy Impact:_** Embiid will receive the second leg of a back-to-back off for ankle injury management, with Adem Bona likely to slide in to the starting five for head coach Nick Nurse against the Suns Wednesday night.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
@@ -228,62 +284,6 @@ Wed, Dec 30th 9:40am EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Amen Thompson posted a near triple-double for the Rockets Tuesday night, dishing out eight assists, grabbing eight rebounds, and scoring 15 points (7-13 FG, 0-1 3PT, 1-2 FT) while also recording one steal in a 131-113 loss to the Lakers.
 **_Fantasy Impact:_** Thompson continues a solid stretch on both ends of the floor, finishing with two or more assists, four or more rebounds, and 11 or more points in four of his last five games. The 23-year-old remains another versatile option in the Houston starting five for head coach Ime Udoka, averaging 16.5 points, 3.3 assists, and 7.0 rebounds per game to go along with a usage rate of 19.1% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kingston Flemings](https://images.fantasypros.com/images/players/nba/6507/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kingston-flemings.php)
-G - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/kingston-flemings.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kingston-flemings.php)  
-[» More News](https://www.fantasypros.com/nba/news/kingston-flemings.php)
-[Kingston Flemings turns in terrific effort Tuesday night](https://www.fantasypros.com/nba/news/630200/kingston-flemings-turns-terrific-effort-tuesday-night.php)  
-
-Wed, Dec 30th 9:39am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Kingston Flemings finished with 16 points (7-13 FG, 2-3 3PT), five assists, four steals, and three rebounds in Tuesday's 112-111 win over the Bulls. 
-**_Fantasy Impact:_** Flemings was all over the court for the Hawks on Tuesday night, scoring in double figures for the ninth straight game while tying a career high with four steals. In that nine-game stretch, the rookie out of Houston has averaged 14.6 points, 7.0 assists, 3.0 rebounds, and 1.6 steals. Flemings is playing great for the Hawks and has a bright future ahead of him. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Alperen Sengun](https://images.fantasypros.com/images/players/nba/5384/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)
-C - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/alperen-sengun-c.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/alperen-sengun-c.php)  
-[» More News](https://www.fantasypros.com/nba/news/alperen-sengun-c.php)
-[Alperen Sengun flirts with triple-double in Tuesday's loss to Lakers](https://www.fantasypros.com/nba/news/630199/alperen-sengun-flirts-with-triple-double-tuesdays-loss-to-lakers.php)  
-
-Wed, Dec 30th 9:35am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Alperen Sengun flirted with a triple-double for the Rockets Tuesday night, dishing out six assists, grabbing eight rebounds, and scoring 28 points (8-13 FG, 1-2 3PT, 11-12 FT) while also recording one steal in a 131-113 loss to the Lakers.
-**_Fantasy Impact:_** Sengun continues a productive stretch on both ends of the floor, dishing out four or more assists, grabbing five or more rebounds, and scoring 25 or more points in each of his last five games. The 24-year-old remains one of the more dynamic options in the Houston starting five to this point, averaging 23.2 points, 7.2 assists, and 9.2 rebounds per game while carrying a 26.9% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Cooper Flagg](https://images.fantasypros.com/images/players/nba/6306/headshot/100x100.png)](https://www.fantasypros.com/nba/players/cooper-flagg.php)
-F - DAL
-[» Rankings](https://www.fantasypros.com/nba/players/cooper-flagg.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/cooper-flagg.php)  
-[» More News](https://www.fantasypros.com/nba/news/cooper-flagg.php)
-[Cooper Flagg stuffs stat sheet in Tuesday's win over Heat](https://www.fantasypros.com/nba/news/630198/cooper-flagg-stuffs-stat-sheet-tuesdays-win-over-heat.php)  
-
-Wed, Dec 30th 9:31am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Cooper Flagg stuffed the stat sheet for the Mavericks Tuesday night, dishing out 10 assists, recording three steals, grabbing 11 rebounds, blocking three shots, and scoring 39 points (13-29 FG, 5-8 3PT, 8-8 FT) in a 115-99 win over the Heat.
-**_Fantasy Impact:_** Flagg continues a dynamic stretch on both ends of the floor, blocking one or more shots, recording one or more steals, dishing out seven or more assists, grabbing seven or more rebounds, and scoring 29 or more points in each of his last five games. The 20-year-old has rewarded head coach Dusty May with explosive minutes while leading the Dallas starting five on a nightly basis, averaging 28.0 points, 1.1 blocks, 2.1 steals, 7.0 rebounds, and 8.2 assists per game while carrying a usage rate of 30.6% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dyson Daniels](https://images.fantasypros.com/images/players/nba/5444/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dyson-daniels.php)
-G - ATL
-[» Rankings](https://www.fantasypros.com/nba/players/dyson-daniels.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dyson-daniels.php)  
-[» More News](https://www.fantasypros.com/nba/news/dyson-daniels.php)
-[Dyson Daniels stuffs the stat sheet in Tuesday's win](https://www.fantasypros.com/nba/news/630197/dyson-daniels-stuffs-stat-sheet-tuesdays-win.php)  
-
-Wed, Dec 30th 9:30am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Dyson Daniels finished with 18 points (9-14 FG), 15 rebounds, seven assists, five steals, and one block in Tuesday's 112-111 win over the Bulls. 
-**_Fantasy Impact:_** Do-it-all Daniels has been a rebounding machine of late, as he's reached double digits in six of his last 11 games. He's also been scoring a little more for the beaten-up Hawks recently, contributing 53 combined points over the last three contests. In that same three-game span, Daniels has supplied fantasy managers with 37 rebounds, 14 assists, and 10 steals while shooting 56.8% from the field. 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
