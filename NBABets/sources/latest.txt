@@ -1,8 +1,8 @@
-# NBA betting sources | Wed 12/30/2026 | updated 2026-12-30 11:14 ET
+# NBA betting sources | Wed 12/30/2026 | updated 2026-12-30 16:13 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-FAILED  NBABets/sources/2026-12-30/covers_top_picks.md       HTTP 404                           https://www.covers.com/nba/top-picks-dec-30-2026
-FAILED  NBABets/sources/2026-12-30/covers_ats_picks.md       HTTP 404                           https://www.covers.com/nba/against-the-spread-predictions-picks-dec-30-2026
+OK      NBABets/sources/2026-12-30/covers_top_picks.md       25,673 chars                       https://www.covers.com/nba/top-picks-dec-30-2026
+OK      NBABets/sources/2026-12-30/covers_ats_picks.md       23,629 chars                       https://www.covers.com/nba/against-the-spread-predictions-picks-dec-30-2026
 FAILED  NBABets/sources/2026-12-30/rotowire_bets.md          no article dated today yet (browser saw 138 links; Jina failed: HTTPError) https://www.rotowire.com/betting/nba/picks/
-OK      NBABets/sources/2026-12-30/fanduel_research_bets.md  101,076 chars [7 of 7 articles combined] https://www.fanduel.com/research/nba
-OK      NBABets/sources/2026-12-30/bettingpros_bets.md       114,592 chars [3 of 3 articles combined] https://www.bettingpros.com/articles/sports/nba/
+OK      NBABets/sources/2026-12-30/fanduel_research_bets.md  UPDATED (changed since 2026-12-30 11:14) 66,015 chars [7 of 7 articles combined] https://www.fanduel.com/research/nba
+OK      NBABets/sources/2026-12-30/bettingpros_bets.md       UPDATED (changed since 2026-12-30 11:14) 117,184 chars [3 of 3 articles combined] https://www.bettingpros.com/articles/sports/nba/
