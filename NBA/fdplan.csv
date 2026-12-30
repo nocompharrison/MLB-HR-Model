@@ -1,5 +1,5 @@
-TITLE	FanDuel lineup plan - 12/30/2026  (built 2:20 PM)			
-READY	10 of 10 entries ready.   |   STACKS: none fired   |   SWITCH HEDGE: Sims Optimal: FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3795240562); AI: League left out; SportsLine moved to entry 3795240417   |   AI BUILDS AGREE: already in $7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) (entry 3795241539)   |   PLAYING AI: Tournament in Bro Code (6 games). WHY: the 4-6 game switch fired - the sim projects Sims Optimal 38.3 points higher than the sources do (338.6 vs 300.2), and 32+ means play AI: Tournament instead. Without it: Sims Optimal. Sim run: 12/30 14:13.			
+TITLE	FanDuel lineup plan - 12/30/2026  (built 3:55 PM)			
+READY	10 of 10 entries ready.   |   STACKS: none fired   |   SWITCH HEDGE: Sims Optimal: FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3795240921); AI: League left out; Market moved to entry 3795240417   |   AI BUILDS AGREE: already in $7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) (entry 3795241539)   |   PLAYING AI: Tournament in Bro Code (6 games). WHY: the 4-6 game switch fired - the sim projects Sims Optimal 38.3 points higher than the sources do (338.6 vs 300.2), and 32+ means play AI: Tournament instead. Without it: Sims Optimal. Sim run: 12/30 14:13.			
 ENTRY	WHY THESE LINEUPS ARE PLAYING			your entries start below this box
 HEAD	BRO CODE PLAYS: AI: Tournament			
 WHY	Reason: the 4-6 game switch fired - the sim projects Sims Optimal 38.3 points higher than the sources do (338.6 vs 300.2), and 32+ means play AI: Tournament instead.			
@@ -24,21 +24,20 @@ WHY	   getting pricier does not move them much; the whole market does.
 HEAD	EVERYTHING ELSE			
 WHY	AI: League and AI: Tournament are the same nine, so that lineup always gets a tournament entry: already in $7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) (entry			
 WHY	   3795241539).			
-WHY	SWITCH HEDGE: Sims Optimal: FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3795240562); AI: League left out; SportsLine moved to entry 3795240417. Reason:			
-WHY	   the AI: Tournament switch fired on the sim gap, so Sims Optimal is kept in a league as a hedge.			
+WHY	SWITCH HEDGE: Sims Optimal: FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3795240921); AI: League left out; Market moved to entry 3795240417. Reason: the			
+WHY	   AI: Tournament switch fired on the sim gap, so Sims Optimal is kept in a league as a hedge.			
 WHY	Leagues: ranked by sheet support (how many sheet lineups share the players). Tournaments: FantasyLabs (7+ games) and Max (4+ games) first, then highest projection			
 WHY	   (average of DFF, FantasyLabs, Best 4).			
 HEAD	WHY EACH ENTRY HAS ITS LINEUP			
 WHY	   - Bro 🏀 Code 26-27 (NBA Contest 55) (entry 3795240296): AI: Tournament. See above.			
 WHY	   - 100-Player Contest (entry 3795240556): Weighted = AVG. Leagues pool #1: Weighted = AVG (sheet support 52%)			
 WHY	   - 100-Player Contest (entry 3795240559): Best 4 Avg. Leagues pool #2: Best 4 Avg (sheet support 49%)			
-WHY	   - 100-Player Contest (entry 3795240562): Sims Optimal. SWITCH HEDGE: 32+ switch played AI: Tournament, Sims Optimal kept in a league -> forced in; AI: League left out;			
-WHY	     SportsLine moved to entry 3795240417			
+WHY	   - 100-Player Contest (entry 3795240562): SportsLine. Leagues pool #3: SportsLine (sheet support 41%)			
 WHY	   - 100-Player Contest (entry 3795240915): FantasyLabs. Leagues pool #4: FantasyLabs (sheet support 46%)			
 WHY	   - 100-Player Contest (entry 3795240918): DailyFantasyFuel. Leagues pool #5: DailyFantasyFuel (sheet support 42%)			
-WHY	   - 100-Player Contest (entry 3795240921): Market. Leagues pool #6: Market (sheet support 42%)			
-WHY	   - 100-Player Contest (entry 3795240417): SportsLine. Leagues pool #3: SportsLine (sheet support 41%) - moved here from entry 3795240562 to make room for the Sims			
-WHY	     Optimal hedge			
+WHY	   - 100-Player Contest (entry 3795240921): Sims Optimal. SWITCH HEDGE: 32+ switch played AI: Tournament, Sims Optimal kept in a league -> forced in; AI: League left out;			
+WHY	     Market moved to entry 3795240417			
+WHY	   - 100-Player Contest (entry 3795240417): Market. Leagues pool #6: Market (sheet support 42%) - moved here from entry 3795240921 to make room for the Sims Optimal hedge			
 WHY	   - $150K Wed NBA Shot (entry 3795242388): Max. Tournaments pool #1: Max (projection 314.9)			
 WHY	   - $7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) (entry 3795241539): AI: Tournament = AI: League. Tournaments pool #2: AI: Tournament = AI: League (projection			
 WHY	     320.4)			
@@ -49,7 +48,7 @@ ENTRY
 END				
 ENTRY				
 END				
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 55) ($5, 3/20 entered, LEAGUE)			entry 3795240296
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 55) ($5, 5/20 entered, LEAGUE)			entry 3795240296
 HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
 WHY	PLAYING AI: Tournament in Bro Code (6 games). WHY: the 4-6 game switch fired - the sim projects Sims Optimal 38.3 points higher than the sources do (338.6 vs 300.2), and 32+ means play AI: Tournament instead. Without it: Sims Optimal. Sim run: 12/30 14:13.			
 ROW	Trae Young	PG	7400	38.55
@@ -92,20 +91,20 @@ ROW	Daniss Jenkins	UTIL	5700	30.09
 TOTAL	Total		60000	323.73
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240562
-HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
-WHY	SWITCH HEDGE: 32+ switch played AI: Tournament, Sims Optimal kept in a league -> forced in; AI: League left out; SportsLine moved to entry 3795240417			
-ROW	Trae Young	PG	7400	38.55
-ROW	Ausar Thompson	SG	7900	38.49
-ROW	Yaxel Lendeborg	SF	7300	40.09
-ROW	Zion Williamson	PF	7700	36.51
-ROW	Karl-Anthony Towns	C	9400	46.67
-ROW	Brandon Williams	G/F	5000	23.96
-ROW	Charles Bassey	F/C	5400	30.97
-ROW	Jaxson Hayes	UTIL	5100	23.24
-ROW	Nic Claxton	UTIL	4800	25.04
-TOTAL	Total		60000	303.53
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #3: SportsLine (sheet support 41%)			
+ROW	Jalen Brunson	PG	8300	42.37
+ROW	RJ Barrett	SG	7200	40.06
+ROW	Kevin Durant	SF	6600	36.05
+ROW	Yaxel Lendeborg	PF	7300	40.09
+ROW	Paul Reed	C	5700	31.25
+ROW	Immanuel Quickley	G/F	7500	38.55
+ROW	Gui Santos	F/C	4300	24.09
+ROW	Brandin Podziemski	UTIL	6700	33.48
+ROW	Amen Thompson	UTIL	6400	34.30
+TOTAL	Total		60000	320.24
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 93/100 entered, LEAGUE)			entry 3795240915
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240915
 HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
 WHY	Leagues pool #4: FantasyLabs (sheet support 46%)			
 ROW	Keyonte George	PG	7600	38.31
@@ -119,7 +118,7 @@ ROW	Trae Young	UTIL	7400	38.55
 ROW	Gui Santos	UTIL	4300	24.09
 TOTAL	Total		60000	322.08
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 93/100 entered, LEAGUE)			entry 3795240918
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240918
 HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
 WHY	Leagues pool #5: DailyFantasyFuel (sheet support 42%)			
 ROW	Devin Booker	PG	8600	43.54
@@ -133,9 +132,23 @@ ROW	Khaman Maluach	UTIL	4200	23.45
 ROW	Amen Thompson	UTIL	6400	34.30
 TOTAL	Total		60000	322.17
 END				
-ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 93/100 entered, LEAGUE)			entry 3795240921
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240921
+HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
+WHY	SWITCH HEDGE: 32+ switch played AI: Tournament, Sims Optimal kept in a league -> forced in; AI: League left out; Market moved to entry 3795240417			
+ROW	Trae Young	PG	7400	38.55
+ROW	Ausar Thompson	SG	7900	38.49
+ROW	Yaxel Lendeborg	SF	7300	40.09
+ROW	Zion Williamson	PF	7700	36.51
+ROW	Karl-Anthony Towns	C	9400	46.67
+ROW	Brandon Williams	G/F	5000	23.96
+ROW	Charles Bassey	F/C	5400	30.97
+ROW	Jaxson Hayes	UTIL	5100	23.24
+ROW	Nic Claxton	UTIL	4800	25.04
+TOTAL	Total		60000	303.53
+END				
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 52/100 entered, LEAGUE)			entry 3795240417
 HEAD	Optimal Lineup - Market	Pos	Salary	Projection
-WHY	Leagues pool #6: Market (sheet support 42%)			
+WHY	Leagues pool #6: Market (sheet support 42%) - moved here from entry 3795240921 to make room for the Sims Optimal hedge			
 ROW	Jalen Brunson	PG	8300	42.37
 ROW	RJ Barrett	SG	7200	40.06
 ROW	AJ Dybantsa	SF	7100	35.46
@@ -147,21 +160,7 @@ ROW	Charles Bassey	UTIL	5400	30.97
 ROW	Amen Thompson	UTIL	6400	34.30
 TOTAL	Total		60000	320.28
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 46/100 entered, LEAGUE)			entry 3795240417
-HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Leagues pool #3: SportsLine (sheet support 41%) - moved here from entry 3795240562 to make room for the Sims Optimal hedge			
-ROW	Jalen Brunson	PG	8300	42.37
-ROW	RJ Barrett	SG	7200	40.06
-ROW	Kevin Durant	SF	6600	36.05
-ROW	Yaxel Lendeborg	PF	7300	40.09
-ROW	Paul Reed	C	5700	31.25
-ROW	Immanuel Quickley	G/F	7500	38.55
-ROW	Gui Santos	F/C	4300	24.09
-ROW	Brandin Podziemski	UTIL	6700	33.48
-ROW	Amen Thompson	UTIL	6400	34.30
-TOTAL	Total		60000	320.24
-END				
-ENTRY	$150K Wed NBA Shot ($30K to 1st) ($6, 16291/29761 entered, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3795242388
+ENTRY	$150K Wed NBA Shot ($30K to 1st) ($6, 19860/29761 entered, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3795242388
 HEAD	Optimal Lineup - Max	Pos	Salary	Projection
 WHY	Tournaments pool #1: Max (projection 314.9)			
 ROW	Devin Booker	PG	8600	43.54
@@ -175,7 +174,7 @@ ROW	VJ Edgecombe	UTIL	6600	34.42
 ROW	Jeremiah Fears	UTIL	6200	31.48
 TOTAL	Total		59900	319.53
 END				
-ENTRY	$7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) ($0.05, 67369/120170 entered, guaranteed, $7,000 prizes, TOURNAMENT)			entry 3795241539
+ENTRY	$7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) ($0.05, 80567/120170 entered, guaranteed, $7,000 prizes, TOURNAMENT)			entry 3795241539
 HEAD	Optimal Lineup - AI: Tournament = AI: League	Pos	Salary	Projection
 WHY	Tournaments pool #2: AI: Tournament = AI: League (projection 320.4)			
 ROW	Trae Young	PG	7400	38.55
