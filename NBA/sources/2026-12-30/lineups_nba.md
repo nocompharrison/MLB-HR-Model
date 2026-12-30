@@ -1,4 +1,619 @@
-<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-30 11:06 ET -->
+<!-- source: https://www.lineups.com/nba-articles/ | fetched: 2026-12-30 16:06 ET -->
+
+
+---
+## SOURCE: https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/
+
+Title: NBA Player Props Today: Jenkins, Murray-Boyles and George Bets
+
+URL Source: https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/
+
+Published Time: 2026-12-30T08:51:24-05:00
+
+Markdown Content:
+[Skip to content](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/#main-site-content)
+
+[To Top](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/#top)
+
+- [x] 
+
+[![Image 1: Lineups Logo](https://www.lineups.com/wp-content/uploads/2026/09/Logo.svg)Lineups](https://www.lineups.com/) Toggle Menu  
+
+*   [NFL Week 16](https://www.lineups.com/nfl/)Submenu opener 
+
+        *   [NFL Schedule TODAY](https://www.lineups.com/nfl/schedule/)
+    *   [NFL Betting Sites TOP](https://www.lineups.com/sports-betting/nfl/)Submenu opener 
+
+                *   [NFL Betting Promos](https://www.lineups.com/sports-betting/nfl/promos/)
+        *   [NFL Betting Trends](https://www.lineups.com/nfl/odds/betting-trends/)
+
+    *   [NFL Articles](https://www.lineups.com/nfl-articles/)
+
+        *   [NFL Betting Odds](https://www.lineups.com/nfl/odds/)Submenu opener 
+
+                *   [Sunday Night Football Odds](https://www.lineups.com/nfl/odds/snf/)
+        *   [Monday Night Football Odds](https://www.lineups.com/nfl/odds/mnf/)
+        *   [Thursday Night Football Odds](https://www.lineups.com/nfl/odds/tnf/)
+        *   [NFL Player Props Odds](https://www.lineups.com/nfl/odds/player-props/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NFL Depth Charts](https://www.lineups.com/nfl/depth-charts/)
+        *   [NFL Teams](https://www.lineups.com/nfl/teams/)
+        *   [NFL Rosters](https://www.lineups.com/nfl/roster/)
+        *   [NFL Players](https://www.lineups.com/nfl/players/)
+        *   [NFL Standings](https://www.lineups.com/nfl/standings/)
+        *   [NFL Injuries](https://www.lineups.com/nfl/player-injuries/)
+        *   [NFL Matchups](https://www.lineups.com/nfl/matchups/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [NFL Team Stats](https://www.lineups.com/nfl/team-stats/)
+        *   [NFL Redzone Stats](https://www.lineups.com/nfl/redzone/)
+        *   [NFL Snap Counts](https://www.lineups.com/nfl/snap-counts/)
+        *   [NFL Time of Possession](https://www.lineups.com/nfl/time-of-possession/)
+        *   [NFL Team Rankings](https://www.lineups.com/nfl/team-rankings/)
+        *   [NFL Projections](https://www.lineups.com/nfl/dfs-projections/)
+
+*   [NBA](https://www.lineups.com/nba/)Submenu opener 
+
+        *   [NBA Schedule TODAY](https://www.lineups.com/nba/schedule/)
+    *   BETTING & ODDS GET READY Submenu opener 
+
+                *   [NBA Betting Sites](https://www.lineups.com/sports-betting/nba/)
+        *   [NBA Odds](https://www.lineups.com/nba/odds/)
+        *   [NBA Betting Trends](https://www.lineups.com/nba/odds/betting-trends/)
+
+    *   [NBA Articles](https://www.lineups.com/nba-articles/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NBA Starting Lineups](https://www.lineups.com/nba/lineups/)
+        *   [NBA Rosters](https://www.lineups.com/nba/roster/)
+        *   [NBA Teams](https://www.lineups.com/nba/teams/)
+        *   [NBA Players](https://www.lineups.com/nba/players/)
+        *   [NBA Matchups](https://www.lineups.com/nba/matchups/)
+        *   [NBA Depth Charts](https://www.lineups.com/nba/depth-charts/)
+        *   [NBA Injuries](https://www.lineups.com/nba/player-injuries/)
+        *   [NBA Standings](https://www.lineups.com/nba/standings/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [NBA Team Stats](https://www.lineups.com/nba/team-stats/)
+        *   [NBA Team Rankings](https://www.lineups.com/nba/team-rankings/)
+        *   [NBA Projected Minutes](https://www.lineups.com/nba/nba-player-minutes-per-game/)
+        *   [NBA Fantasy Projections](https://www.lineups.com/nba/nba-fantasy-basketball-projections/)
+
+*   [MLB](https://www.lineups.com/mlb/)Submenu opener 
+
+        *   [MLB Schedule TODAY](https://www.lineups.com/mlb/schedule/)
+    *   BETTING & ODDS GET READY Submenu opener 
+
+                *   [Best MLB Betting Sites](https://www.lineups.com/sports-betting/mlb/)
+        *   [MLB Odds](https://www.lineups.com/mlb/odds/)
+        *   [MLB Betting Trends](https://www.lineups.com/mlb/odds/betting-trends/)
+
+    *   [MLB Articles](https://www.lineups.com/mlb-articles/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [MLB Starting Lineups](https://www.lineups.com/mlb/lineups/)
+        *   [MLB Probable Pitchers](https://www.lineups.com/mlb/probable-pitchers/)
+        *   [MLB Rosters](https://www.lineups.com/mlb/roster/)
+        *   [MLB Teams](https://www.lineups.com/mlb/teams/)
+        *   [MLB Players](https://www.lineups.com/mlb/players/)
+        *   [MLB Matchups](https://www.lineups.com/mlb/matchups/)
+        *   [MLB Depth Charts](https://www.lineups.com/mlb/depth-charts/)
+        *   [MLB Injuries](https://www.lineups.com/mlb/player-injuries/)
+        *   [MLB Standings](https://www.lineups.com/mlb/standings/)
+
+        *   STATS & ANALYSIS Submenu opener 
+
+                *   [MLB Team Stats](https://www.lineups.com/mlb/team-stats/)
+        *   [MLB Team Rankings](https://www.lineups.com/mlb/team-rankings/)
+        *   [MLB Fantasy Projections](https://www.lineups.com/mlb/fantasy-baseball-dfs-projections/)
+
+*   [NHL](https://www.lineups.com/nhl/)Submenu opener 
+
+        *   [NHL Schedule TODAY](https://www.lineups.com/nhl/schedule/)
+    *   [NHL Betting Sites](https://www.lineups.com/sports-betting/nhl/)Submenu opener 
+
+                *   [NHL Betting Trends](https://www.lineups.com/nhl/odds/betting-trends/)
+
+    *   [NHL Articles](https://www.lineups.com/nhl-articles/)
+
+        *   [NHL Betting Lines](https://www.lineups.com/nhl/odds/)Submenu opener 
+
+                *   [NHL Stanley Cup](https://www.lineups.com/nhl/odds/stanley-cup/)
+        *   [NHL Norris Trophy Odds](https://www.lineups.com/nhl/odds/norris/)
+        *   [NHL Calder Trophy Odds](https://www.lineups.com/nhl/odds/calder/)
+
+        *   TEAMS & PLAYERS Submenu opener 
+
+                *   [NHL Line Combinations](https://www.lineups.com/nhl/line-combinations/)
+        *   [NHL Starting Goalies](https://www.lineups.com/nhl/starting-goalies/)
+        *   [NHL Standings](https://www.lineups.com/nhl/standings/)
+
+    *   STATS & ANALYSIS Submenu opener 
+
+                *   [NHL Team Rankings](https://www.lineups.com/nhl/team-rankings/)
+        *   [NHL Fantasy Projections](https://www.lineups.com/nhl/dfs-projections/)
+
+*   [Sports Betting](https://www.lineups.com/sports-betting/)Submenu opener 
+
+        *   [Sportsbook Promos HOT](https://www.lineups.com/sports-betting/promos/)Submenu opener 
+
+                *   [bet365 Bonus Code](https://www.lineups.com/sports-betting/bet365-bonus-code/)Submenu opener 
+        *   [BetRivers Bonus Code](https://www.lineups.com/sports-betting/betrivers-bonus-code/)
+        *   [BetMGM Bonus Code](https://www.lineups.com/sports-betting/betmgm-promo-code/)
+        *   [DraftKings Promo Code](https://www.lineups.com/sports-betting/draftkings-promo-code/)
+        *   [FanDuel Promo Code](https://www.lineups.com/sports-betting/fanduel-promo-code/)
+        *   [Fanatics Sportsbook Promo](https://www.lineups.com/sports-betting/fanatics-sportsbook-promo/)
+        *   [Hard Rock Bet Promo Code](https://www.lineups.com/sports-betting/hard-rock-bet-promo/)
+
+        *   [Best Sportsbooks & Sports Betting Sites](https://www.lineups.com/sports-betting/)
+    *   [Where is Sports Betting Legal in the US?](https://www.lineups.com/sports-betting/states/)
+    *   [Top Sports Betting Apps](https://www.lineups.com/sports-betting/)
+    *   [New Betting Sites](https://www.lineups.com/sports-betting/)
+    *   [Fastest Payout Betting Sites](https://www.lineups.com/sports-betting/fast-withdrawal/)Submenu opener 
+
+                *   [![Image 2: Venmo Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/venmo-logo-40x40-1.webp)Venmo Betting Sites](https://www.lineups.com/sports-betting/venmo/)
+        *   [![Image 3: PayPal Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/paypal-logo-40x40-1.webp)PayPal Betting Sites](https://www.lineups.com/sports-betting/paypal/)
+
+    *   [List of Online Sportsbooks](https://www.lineups.com/sports-betting/)
+    *   [Live Betting Sites](https://www.lineups.com/sports-betting/)
+
+        *   🍁 CANADA 🍁
+    *   [Canada Sports Betting](https://www.lineups.com/sports-betting/canada/)Submenu opener 
+
+                *   [Alberta Sports Betting NEW](https://www.lineups.com/sports-betting/canada/alberta/)
+        *   [Ontario Sports Betting](https://www.lineups.com/sports-betting/canada/ontario/)
+
+*   [Prediction Markets](https://www.lineups.com/prediction-markets/)Submenu opener 
+
+        *   TOP PREDICTION MARKETS
+    *   [![Image 4: Fanduel Predicts](https://www.lineups.com/wp-content/uploads/2026/08/fanduel-logo-40x40-2.webp)Fanduel Predicts TOP CHOICE](https://www.lineups.com/prediction-markets/fanduel-predicts-promo-code/)
+    *   [![Image 5: OG.com](https://www.lineups.com/wp-content/uploads/2026/08/og-com-logo-40x40-1.webp)OG.com](https://www.lineups.com/prediction-markets/og-com-promo-code/)
+    *   [![Image 6: Polymarket](https://www.lineups.com/wp-content/uploads/2026/08/polymarket-logo-40x40-1.webp)Polymarket](https://www.lineups.com/prediction-markets/polymarket-promo-code/)
+    *   [![Image 7: ProphetX](https://www.lineups.com/wp-content/uploads/2026/08/prophetx-logo-40x40-1.webp)ProphetX](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
+    *   [![Image 8: DraftKings Predictions](https://www.lineups.com/wp-content/uploads/2026/08/draftkings-logo-40x40-1.webp)DraftKings Predictions](https://www.lineups.com/prediction-markets/draftkings-predictions-promo-code/)
+    *   [![Image 9: Crypto.com](https://www.lineups.com/wp-content/uploads/2026/08/crypto-com-logo-40x40-1.webp)Crypto.com](https://www.lineups.com/prediction-markets/crypto-com-promo-code/)
+    *   [![Image 10: MooMoo](https://www.lineups.com/wp-content/uploads/2026/08/moomoo-5-1-110x110.png)MooMoo](https://www.lineups.com/prediction-markets/moomoo/)
+    *   [![Image 11: Gemini](https://www.lineups.com/wp-content/uploads/2026/10/gemini.svg)Gemini](https://www.lineups.com/prediction-markets/gemini-promo-code/)
+
+        *   Other Prediction Markets Platforms Submenu opener 
+
+                *   [Fanatics Market](https://www.lineups.com/prediction-markets/fanatics-markets-promo-code/)
+        *   [Forecastex](https://www.lineups.com/prediction-markets/forecastex-promo-code/)
+        *   [Kalshi](https://www.lineups.com/prediction-markets/kalshi-promo-code/)
+
+                *   [Novig](https://www.lineups.com/prediction-markets/novig-promo-code/)
+        *   [PredictIt](https://www.lineups.com/prediction-markets/predictit-promo-code/)
+        *   [Underdog Prediction](https://www.lineups.com/prediction-markets/underdog-prediction-market-promo-code/)
+
+    *   [Prediction Markets Tools](https://www.lineups.com/prediction-markets/tools/)Submenu opener 
+
+                *   [ArbBets Explained](https://www.lineups.com/prediction-markets/tools/arbbets/)
+        *   [Stand.trade Review](https://www.lineups.com/prediction-markets/tools/stand-trade/)
+        *   [Mention Metrix Review](https://www.lineups.com/prediction-markets/tools/mention-metrix/)
+
+                *   [Rainmaker AI Guide](https://www.lineups.com/prediction-markets/tools/rainmaker-ai/)
+        *   [Hashdive Review](https://www.lineups.com/prediction-markets/tools/hashdive/)
+
+*   [Online Casinos](https://www.lineups.com/online-casinos/)Submenu opener 
+
+        *   [Online Casino Bonuses](https://www.lineups.com/online-casinos/bonus/)
+    *   [Online Casino No Deposit Bonuses](https://www.lineups.com/online-casinos/no-deposit-bonus/)
+    *   [Casino Apps](https://www.lineups.com/online-casinos/apps/)
+    *   [Online Casino Games](https://www.lineups.com/online-casinos/games/)
+    *   [Online Poker Sites](https://www.lineups.com/online-poker/)
+
+        *   Online Casino Reviews & Promo Codes Submenu opener 
+
+                *   [BetMGM Casino](https://www.lineups.com/online-casinos/betmgm-casino-bonus-code/)
+        *   [DraftKings Casino](https://www.lineups.com/online-casinos/draftkings-casino-promo-code/)
+        *   [FanDuel Casino](https://www.lineups.com/online-casinos/fanduel-casino-promo-code/)
+        *   [Golden Nugget Casino](https://www.lineups.com/online-casinos/golden-nugget-casino-bonus-code/)
+        *   [BetRivers Casino](https://www.lineups.com/online-casinos/betrivers-casino-bonus-code/)
+        *   [Hard Rock Bet Casino](https://www.lineups.com/online-casinos/hard-rock-casino-promo-code/)
+        *   [PlayStar Casino](https://www.lineups.com/online-casinos/playstar-casino-promo-code/)
+        *   [Fanatics Casino](https://www.lineups.com/online-casinos/fanatics-casino-promo-code/)
+        *   [bet365 Casino](https://www.lineups.com/online-casinos/bet365-casino-bonus/)
+        *   [Bally Casino](https://www.lineups.com/online-casinos/bally-casino-promo-code/)
+
+        *   WHERE TO PLAY ONLINE CASINO Submenu opener 
+
+                *   [Connecticut Online Casinos](https://www.lineups.com/online-casinos/connecticut/)
+        *   [Michigan Online Casinos](https://www.lineups.com/online-casinos/michigan/)
+        *   [New Jersey Online Casinos](https://www.lineups.com/online-casinos/new-jersey/)
+        *   [Pennsylvania Online Casinos](https://www.lineups.com/online-casinos/pennsylvania/)
+        *   [West Virginia Online Casinos](https://www.lineups.com/online-casinos/west-virginia/)
+
+    *   🍁 CANADA 🍁
+    *   [Canada Online Casinos](https://www.lineups.com/online-casinos/canada/)Submenu opener 
+
+                *   [Alberta Online Casinos NEW](https://www.lineups.com/online-casinos/canada/alberta/)
+        *   [Ontario Online Casinos](https://www.lineups.com/online-casinos/canada/ontario/)
+
+*   [Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/)Submenu opener 
+
+        *   [New Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/new/)
+    *   [Top Sweepstakes Casino Apps](https://www.lineups.com/sweepstakes-casinos/apps/)
+    *   [Fast Payout Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/fastest-payout/)
+    *   [Sweepstakes Casino No Deposit Bonuses](https://www.lineups.com/sweepstakes-casinos/no-deposit-bonus/)
+    *   [Sweepstakes Casino Daily Bonus](https://www.lineups.com/sweepstakes-casinos/daily-bonus/)
+
+        *   BEST BONUSES FOR YOU HOT Submenu opener 
+
+                *   [Crown Coins Promo Code](https://www.lineups.com/sweepstakes-casinos/crown-coins-casino/promo-code/)
+        *   [LoneStar Promo Code](https://www.lineups.com/sweepstakes-casinos/lonestar/promo-code/)
+        *   [Megabonanza Casino Promo Code](https://www.lineups.com/sweepstakes-casinos/megabonanza/promo-code/)
+        *   [Pulsz Promo Code](https://www.lineups.com/sweepstakes-casinos/pulsz/promo-code/)
+        *   [WOW Vegas Promo Codes](https://www.lineups.com/sweepstakes-casinos/wow-vegas/promo-code/)
+
+        *   [Sweepstakes Casino Games](https://www.lineups.com/sweepstakes-casinos/games/)Submenu opener 
+
+                *   [Top 10 Chumba Slots](https://www.lineups.com/sweepstakes-casinos/chumba-casino/slots/)
+        *   [Best Slots on MegaBonanza](https://www.lineups.com/sweepstakes-casinos/megabonanza/slots/)
+        *   [Highest RTP Slots at Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/games/slots/rtp/)
+
+    *   [Social Casinos PLAY FREE](https://www.lineups.com/social-casinos/)
+
+*   [Articles](https://www.lineups.com/articles/)
+
+![Image 12: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
+
+![Image 13: Coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000![Image 14: dropdown toggle](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/arrow-next.svg)Toggle gamification menu
+
+![Image 15: Reward coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)
+
++0 coins
+
+![Image 16: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
+
+[--](https://www.lineups.com/profile/)[![Image 17](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)--](https://www.lineups.com/profile/?section=tab-history)
+
+![Image 18](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000 coins[Go to Rewards](https://www.lineups.com/profile/?section=tab-shop)
+
+[Don't break the chain. Log in tomorrow for more coins. You have completed your 7 day streak! 00 HRS 00 MIN 00 SEC](https://www.lineups.com/profile/?section=tab-earn)
+
+🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
+
+🎉 Check out the Bonus+ Shop to see what your Coins can get you.
+
+[Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/#refer)
+
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
+
+Your free Bonus+ account
+
+🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
+
+[Sign up with email +500 ![Image 19](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/#register)
+
+Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are, how to earn them, and what you can redeem them for.
+
+[Earn Coins Guidelines](https://www.lineups.com/bonus-plus/earning-coins/)
+
+Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/#login)
+
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+
+Notifications Your inbox All Notifications
+
+![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+Your command centre for offers
+
+ Loading notifications... 
+
+![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+# NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets
+
+ Our best NBA player prop picks for today’s games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
+
+![Image 24: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-760x400.jpg)
+
+![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
+
+3 mins read Published: Dec. 30, 2026 Updated: Dec. 30, 2026
+
+![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+
+[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/&title=NBA%20Player%20Props%20Today:%20Daniss%20Jenkins,%20Collin%20Murray-Boyles%20and%20Paul%20George%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Daniss%20Jenkins,%20Collin%20Murray-Boyles%20and%20Paul%20George%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+
+[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+
+On the penultimate night of the calendar year, we’re treated to a modest-for-a-Wednesday six-game slate that’s highlighted by a matchup between the Rockets and the new-look Warriors.
+
+[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
+
+4.5/5 Rating
+
+**$100** In Predicts Bonus 
+
+**$100** In Predicts Bonus 
+
+[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
+
+4.5/5 Rating
+
+T&CS Apply. View Here.
+
+- [x] 
+
+ Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
+
+ 
+
+*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
+
+*   Make Predictions on Real World Events Right in Your Phone
+
+*   Trade on Sports to Culture, Financials, Crypto and More
+
+[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
+
+Without further ado, let’s dive into a trio of player props for Wednesday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
+
+## **Best NBA Wednesday Props**
+
+*   Daniss Jenkins Over 23.5 Points + Rebounds + Assists
+*   Collin Murray-Boyles Over 23.5 Points + Rebounds
+*   Paul George Over 23.5 Points + Rebounds
+
+### **Daniss Jenkins (Pistons vs. Pelicans) Over Points + Rebounds + Assists**
+
+Jenkins has been impressive for the most part during Cade Cunningham’s extended absence due to a knee injury, averaging 15.8 points, 5.1 assists and 2.8 rebounds across 32.4 minutes per contest while shooting 39.6% from three-point range. The ascending point guard is averaging 14.7 field-goal + free-throw attempts per game in that span as well, and Jenkins is now teed up for one of the most favorable matchups for point guards in either conference.
+
+The Pelicans are allowing a Western Conference-high 31.9 offensive efficiency rating to point guards, along with 47.8% shooting, including 39.3% from downtown. New Orleans is surrendering the fourth-most points + rebounds + assists per road game as well (201.8), and the Pels are giving up the sixth-most made threes per game (14.6) on the road. Jenkins went 8-1 to the Over on the 23.5 to start December, and although he’s just 1-2 in the subsequent three contests, Wednesday shapes up as a great bounce-back spot.
+
+**Original Line Publish:** 23.5
+
+### **Collin Murray-Boyles (Raptors vs. Wizards) Over Points + Rebounds**
+
+Murray-Boyles has been reaping the benefits of a key injury on his squad as well, as Scottie Barnes’ knee issues have afforded the former an ongoing five-game starting stint. Murray-Boyles has delivered an extremely well-rounded 16.4 points, 9.4 rebounds, 3.6 assists, 3.2 steals and 1.8 blocks over 29.6 minutes per contest in that span while draining 54.8% of his attempts, including 42.9% of those from three-point range. Murray-Boyles is putting up a solid 15.8 field-goal + free-throw attempts per contest in the sample, and he’s in a prime spot to continue his strong run in Wednesday’s matchup.
+
+The Wizards just traded Anthony Davis to the Warriors, and Washington was already allowing the third-most rebounds per game to power forwards over the previous 15 games (11.2). The Wizards are also yielding the fifth-most points per contest to the position (22.8) in that span, and they’re giving up the second-most points + rebounds per contest in the last three games (178.3).
+
+**Original Line Publish:** 23.5
+
+### **Paul George (Celtics vs. Bulls) Over Points + Rebounds**
+
+George’s first season in Boston continues in fine form, as the veteran forward is averaging 18.5 points, 4.9 rebounds, 3.7 assists and 2.0 steals per contest while shooting 39.5% from behind the arc. PG 13 is putting up 17.7 field-goal + free-throw attempts per game as well, and he’s been at his most productive on the road. George is averaging 25.3 points + rebounds across 30.1 minutes per game outside TD Garden, allong with 19.4 field-goal + free-throw attempts in that split.
+
+George already has tallies of 21 and 24 points + rebounds in his first two meetings with the Bulls this season, and Chicago continues to be very generous to power forwards. The Bulls are giving up an NBA-high 29.9 offensive efficiency rating to PFs, along with 38.0 points + rebounds per contest to the position. Then, they’re yielding the fourth-most boards per game to the position in the last seven (11.9), and Chicago has also been more generous than usual with regards to the perimeter defense in the last three games by allowing 14.7 made threes per contest (12.4 per contest allowed for season coming in).
+
+**Original Line Publish:** 23.5
+
+_Photo Credit: REUTERS_
+
+ 🔥 Get $4,000+ in Bonuses 
+
+ Our top sportsbook offers right now 
+
+ BetMGM 
+
+ Up to $1,500 in Bonus Bets if First Wager Loses 
+
+[Claim Now](https://www.lineups.com/claim/betmgm-sportsbook/)
+
+ Fanatics 
+
+ Up to $1,000 In FanCash Matched Bets 
+
+[Claim Now](https://www.lineups.com/claim/fanatics-sportsbook/)
+
+ bet365 
+
+ Bet $10, Get $200 In Bonus Bets Win or Lose 
+
+[Claim Now](https://www.lineups.com/claim/bet365-sportsbook/)
+
+[See All Sportsbook Promos →](https://www.lineups.com/sports-betting/promos/)
+
+## Latest Betting News
+
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+
+[![Image 39: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-150x150.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
+
+[](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
+#### [](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
+
+About the Author
+
+[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
+
+[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+
+Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
+
+*   Expert on:
+*   [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+*   [NBA Articles](https://www.lineups.com/nba-articles/)
+*   [NFL Articles](https://www.lineups.com/nfl-articles/)
+*   [WNBA Articles](https://www.lineups.com/wnba-articles/)
+*   [NBA Odds Articles](https://www.lineups.com/nba-odds-articles/)
+
+[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
+
+ Related Stories 
+
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
+
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+
+[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
+
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
+
+[![Image 45: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
+
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
+
+[![Image 46: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
+
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
+
+[![Image 47: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+
+ Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+
+lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
+
+For U.S. problem gambling help: call 1-800-GAMBLER or visit ncpgambling.org 21+ only. Please play responsibly.
+
+For Alberta: 18+ only. Only play with operators authorised in your province. Gambling problem? Call the Addiction Helpline at 1-866-332-2322 (24/7). Please gamble responsibly.
+
+For Ontario: 19+ only. Only play with operators authorised in your province. Gambling problem? Call ConnexOntario at 1-866-531-2600 (24/7). Please gamble responsibly.
+
+Affiliate disclosure: Some links may earn us compensation. This doesn’t influence our editorial content. Offers and terms can change—always check the operator’s official terms.
+
+Sports
+
+[NFL](https://www.lineups.com/nfl/)
+
+[NBA](https://www.lineups.com/nba/)
+
+[MLB](https://www.lineups.com/mlb/)
+
+[NHL](https://www.lineups.com/nhl/)
+
+[College Football](https://www.lineups.com/college-football/)
+
+[College Basketball](https://www.lineups.com/college-basketball/)
+
+[WNBA](https://www.lineups.com/wnba/)
+
+[Soccer](https://www.lineups.com/soccer/)
+
+[Golf](https://www.lineups.com/golf/)
+
+[Tennis](https://www.lineups.com/tennis/)
+
+[UFC](https://www.lineups.com/ufc/)
+
+Betting & Predictions
+
+[Sports Betting](https://www.lineups.com/sports-betting/)
+
+[Prediction Markets](https://www.lineups.com/prediction-markets/)
+
+[DFS Sites](https://www.lineups.com/dfs-sites/)
+
+[Fantasy Football](https://www.lineups.com/fantasy-football/)
+
+Casino & Lottery
+
+[Online Casinos](https://www.lineups.com/online-casinos/)
+
+[List of Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/#list)
+
+[Social Casinos](https://www.lineups.com/social-casinos/)
+
+[Online Lottery](https://www.lineups.com/online-lottery/)
+
+Company
+
+[About Us](https://www.lineups.com/about/)
+
+[Contact](https://www.lineups.com/about/contact/)
+
+[Sitemap](https://www.lineups.com/sitemap/)
+
+[Our Experts](https://www.lineups.com/authors/)
+
+Terms
+
+[Terms Of Use](https://www.lineups.com/about/terms/)
+
+[Privacy Policy](https://www.lineups.com/about/privacy-policy/)
+
+[Responsible Gaming](https://www.lineups.com/responsible-gambling/)
+
+[License](https://www.lineups.com/about/license/)
+
+Lineups brings you sports odds, stats, schedules and expert guides to sports betting, online casinos and prediction markets.
+
+[Sports Calendar 2026](https://www.lineups.com/sports-events-calendar/)
+
+Search..
+
+You must be 21+ years old to wager. Bet within your means. If you have a gambling problem, call 1-800-GAMBLER. Copyright © 2026 Catena Operations Ltd. 
+
+[Visit our Facebook](https://www.facebook.com/lineups)
+
+[Visit our X](https://x.com/Lineups_US)
+
+[Visit our YouTube](https://www.youtube.com/@Lineups)
+
+×
+
 
 
 ---
@@ -283,7 +898,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -418,30 +1033,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+
+[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 36: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 37: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 38: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-150x150.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-#### [](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[![Image 39: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-150x150.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-#### [](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -464,65 +1079,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 44: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
 
-[![Image 45: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+
+[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
+
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
+
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+
+[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
+
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
+
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 46: Elzie Harrington](https://www.lineups.com/wp-content/uploads/2026/12/Elzie-Harrington-390x230.jpg)](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[San Diego State-UCLA Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/san-diego-state-ucla-picks-predictions-odds-college-basketball/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the college basketball game preview for San Diego State vs. UCLA with picks, predictions and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: Shelton Henderson](https://www.lineups.com/wp-content/uploads/2026/12/Shelton-Henderson-1-390x230.jpg)](https://www.lineups.com/articles/nc-state-miami-florida-picks-predictions-odds-college-basketball/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NC State-Miami-Florida Picks, Predictions & Odds: College Basketball](https://www.lineups.com/articles/nc-state-miami-florida-picks-predictions-odds-college-basketball/)
-
- Check out the NC State vs. Miami-Florida college basketball ACC game preview with picks, predictions and odds from Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -898,7 +1513,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-immanuel-quickley-derrick-white-and-charles-bassey-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -1033,30 +1648,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -1079,65 +1694,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -1513,7 +2128,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-jarrett-allen-dennis-schroder-and-keyonte-george-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -1648,30 +2263,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -1694,65 +2309,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -2128,7 +2743,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-zion-williamson-jalen-suggs-and-daniel-gafford-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -2263,30 +2878,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -2309,65 +2924,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -2743,7 +3358,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-dylan-harper-derrick-white-and-shai-gilgeous-alexander-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -2882,30 +3497,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -2928,65 +3543,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -3362,7 +3977,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-desmond-bane-josh-giddey-and-shai-gilgeous-alexander-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -3497,30 +4112,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -3543,65 +4158,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -3977,7 +4592,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-immanuel-quickley-and-cooper-flagg-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -4105,30 +4720,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -4151,65 +4766,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -4585,7 +5200,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-josh-giddey-and-wendell-carter-jr-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -4720,30 +5335,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -4766,65 +5381,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -5200,7 +5815,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -5214,16 +5829,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
- Loading notifications... 
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)28 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -5231,23 +5846,23 @@ Your command centre for offers
 
  Our best NBA player prop picks for today’s action with plays on Day’Ron Sharpe, Bam Adebayo and Isaiah Hartenstein. 
 
-![Image 24: Bam Adebayo](https://www.lineups.com/wp-content/uploads/2026/12/Bam-Adebayo-760x400.jpg)
+![Image 26: Bam Adebayo](https://www.lineups.com/wp-content/uploads/2026/12/Bam-Adebayo-760x400.jpg)
 
-![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+![Image 27: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
 4 mins read Published: Dec. 20, 2026 Updated: Dec. 20, 2026
 
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/&title=NBA%20Player%20Props%20Today:%20Day%27Ron%20Sharpe,%20Bam%20Adebayo%20and%20Isaiah%20Hartenstein%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Day'Ron%20Sharpe,%20Bam%20Adebayo%20and%20Isaiah%20Hartenstein%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)
+[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/&title=NBA%20Player%20Props%20Today:%20Day%27Ron%20Sharpe,%20Bam%20Adebayo%20and%20Isaiah%20Hartenstein%20Best%20Bets)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Day'Ron%20Sharpe,%20Bam%20Adebayo%20and%20Isaiah%20Hartenstein%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-dayron-sharpe-bam-adebayo-and-isaiah-hartenstein-best-bets/)
 
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 35: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
 
 We have a full day of hardwood action Sunday with 10 games on tap, much more than usual for that day of the week. There are several big men in particularly advantageous spots, which helps inform our selections for today.
 
-[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
+[![Image 36: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -5335,30 +5950,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 37: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 38: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 39: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 40: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 41: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -5366,7 +5981,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 42: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 43: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -5381,65 +5996,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 44: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 45: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 46: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 47: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 48: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 49: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -5815,7 +6430,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-jalen-suggs-cooper-flagg-and-jamal-murray-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -5950,30 +6565,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 35: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 37: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 38: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 39: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -5996,65 +6611,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 42: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 43: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 44: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 45: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 46: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 47: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 
@@ -6430,7 +7045,7 @@ Markdown Content:
 
 [Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/#refer)
 
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
+[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=a7088d792f)[Go to profile](https://www.lineups.com/profile/)
 
 Your free Bonus+ account
 
@@ -6444,16 +7059,16 @@ Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are
 
 Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/#login)
 
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
+![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)1
 
 Notifications Your inbox All Notifications
 
 ![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
 Your command centre for offers
 
- Loading notifications... 
+[![Image 23: ProphetX Featured Image](https://www.lineups.com/wp-content/uploads/2026/10/ProphetX_Featured_Image-150x150.jpg)28 days ago Lowest Fees In The Industry! ProphetX now has the lowest fees in the prediction market industry. Join now to get $40 in Trading Bonuses![Image 24: arrow_icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/long-arrow-right.svg)](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
 
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
+![Image 25](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
@@ -6461,23 +7076,23 @@ Your command centre for offers
 
  Our best NBA player prop picks for games today with plays on Karl-Anthony Towns, Kevin Porter Jr. and Darisu Acuff Jr. 
 
-![Image 24: KAT](https://www.lineups.com/wp-content/uploads/2026/12/KAT-760x400.jpg)
+![Image 26: KAT](https://www.lineups.com/wp-content/uploads/2026/12/KAT-760x400.jpg)
 
-![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
+![Image 27: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
 4 mins read Published: Dec. 18, 2026 Updated: Dec. 18, 2026
 
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
+![Image 28: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
 
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/&title=NBA%20Player%20Props%20Today:%20Karl-Anthony%20Towns,%20Kevin%20Porter%20Jr.%20and%20Darius%20Acuff%20Jr.%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Karl-Anthony%20Towns,%20Kevin%20Porter%20Jr.%20and%20Darius%20Acuff%20Jr.%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/)
+[![Image 29: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/)[![Image 30: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/)[![Image 31: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/)[![Image 32: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/&title=NBA%20Player%20Props%20Today:%20Karl-Anthony%20Towns,%20Kevin%20Porter%20Jr.%20and%20Darius%20Acuff%20Jr.%20Best%20Bets)[![Image 33: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Karl-Anthony%20Towns,%20Kevin%20Porter%20Jr.%20and%20Darius%20Acuff%20Jr.%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-karl-anthony-towns-kevin-porter-jr-and-darius-acuff-jr-best-bets/)
 
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 34: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 35: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
 
 We’re set for a typically robust Friday night slate, as there are 12 games on tap. There are a couple of marquee matchups among the dozen games, those being Rockets-Grizzlies and Lakers-Timberwolves conference clashes.
 
-[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
+[![Image 36: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
 
 4.5/5 Rating
 
@@ -6565,30 +7180,30 @@ _Photo Credit: REUTERS_
 
 ## Latest Betting News
 
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 37: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
+#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
+[![Image 38: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
 [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 #### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
 
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 39: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-150x150.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+#### [](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
 
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 40: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
+#### [](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)[College Basketball ATS Picks: Duke, USC & St. John’s Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[![Image 41: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
+[](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
+#### [](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 About the Author
 
@@ -6596,7 +7211,7 @@ About the Author
 
 [Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
 
-[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
+[![Image 42: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 43: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
 
 Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
 
@@ -6611,680 +7226,65 @@ Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports
 
  Related Stories 
 
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[![Image 44: Ace Bailey](https://www.lineups.com/wp-content/uploads/2026/12/2026-12-24T011501Z_1457431554_MT1USATODAY30657244_RTRMADP_3_NBA-UTAH-JAZZ-AT-NEW-YORK-KNICKS-2-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
 [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
+[NBA First Basket Picks Today (12/30/26): Ace Bailey +950](https://www.lineups.com/articles/nba-first-basket-picks-today-12-30-26-ace-bailey-950/)
 
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
+ Our NBA first basket pick for Knicks vs. Jazz on 12/30 is Ace Bailey. See the opening tip strategy, his first basket stats and the latest odds. 
 
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
+[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 30, 2026
 
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[![Image 45: Mensah](https://www.lineups.com/wp-content/uploads/2026/12/Mensah-1-390x230.jpg)](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
+
+[Miami Florida-Utah Picks, Predictions & Odds: College Football Playoff Quarterfinal Fiesta Bowl](https://www.lineups.com/articles/miami-florida-utah-picks-predictions-odds-college-football-playoff-quarterfinal-fiesta-bowl/)
+
+ Check out the CFP Quarterfinal Fiesta Bowl game preview for Miami-Florida vs. Utah with picks and odds provided by Lineups.com. 
+
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 30, 2026
+
+[![Image 46: cayden boozer](https://www.lineups.com/wp-content/uploads/2026/12/boozer-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
 [College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
+[College Basketball ATS Picks: Duke, USC & St. John's Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-duke-usc-st-johns-best-bets/)
 
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
+ Our best against-the-spread picks for the Duke, USC and St. John's heading into college basketball matchups today. 
 
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
+[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 30, 2026
 
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[![Image 47: paul george](https://www.lineups.com/wp-content/uploads/2026/12/PG13-1-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
 [NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
+[NBA Player Props Today: Daniss Jenkins, Collin Murray-Boyles and Paul George Best Bets](https://www.lineups.com/articles/nba-player-props-today-daniss-jenkins-collin-murray-boyles-and-paul-george-best-bets/)
 
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
+ Our best NBA player prop picks for today's games with action on Daniss Jenkins, Collin Murray-Boyles and Paul George. 
 
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
+[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 30, 2026
 
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[![Image 48: Rocco Becht](https://www.lineups.com/wp-content/uploads/2026/12/Rocco-Becht-390x230.jpg)](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
+[Penn State-Kentucky Picks, Predictions & Odds: College Football Music City Bowl](https://www.lineups.com/articles/penn-state-kentucky-picks-predictions-odds-college-football-music-city-bowl/)
 
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
+ Check out the college football Music City Bowl game preview for Penn State vs. Kentucky with picks and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[![Image 49: Byrum Brown](https://www.lineups.com/wp-content/uploads/2026/12/Byrum-Brown-390x230.jpg)](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
 [College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
 
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
+[Louisville-Auburn Picks, Predictions & Odds: College Football Gator Bowl](https://www.lineups.com/articles/louisville-auburn-picks-predictions-odds-college-football-gator-bowl/)
 
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
+ Check out the Louisville vs. Auburn college football Gator Bowl game preview with picks, predictions and odds from Lineups.com. 
 
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
-
-For U.S. problem gambling help: call 1-800-GAMBLER or visit ncpgambling.org 21+ only. Please play responsibly.
-
-For Alberta: 18+ only. Only play with operators authorised in your province. Gambling problem? Call the Addiction Helpline at 1-866-332-2322 (24/7). Please gamble responsibly.
-
-For Ontario: 19+ only. Only play with operators authorised in your province. Gambling problem? Call ConnexOntario at 1-866-531-2600 (24/7). Please gamble responsibly.
-
-Affiliate disclosure: Some links may earn us compensation. This doesn’t influence our editorial content. Offers and terms can change—always check the operator’s official terms.
-
-Sports
-
-[NFL](https://www.lineups.com/nfl/)
-
-[NBA](https://www.lineups.com/nba/)
-
-[MLB](https://www.lineups.com/mlb/)
-
-[NHL](https://www.lineups.com/nhl/)
-
-[College Football](https://www.lineups.com/college-football/)
-
-[College Basketball](https://www.lineups.com/college-basketball/)
-
-[WNBA](https://www.lineups.com/wnba/)
-
-[Soccer](https://www.lineups.com/soccer/)
-
-[Golf](https://www.lineups.com/golf/)
-
-[Tennis](https://www.lineups.com/tennis/)
-
-[UFC](https://www.lineups.com/ufc/)
-
-Betting & Predictions
-
-[Sports Betting](https://www.lineups.com/sports-betting/)
-
-[Prediction Markets](https://www.lineups.com/prediction-markets/)
-
-[DFS Sites](https://www.lineups.com/dfs-sites/)
-
-[Fantasy Football](https://www.lineups.com/fantasy-football/)
-
-Casino & Lottery
-
-[Online Casinos](https://www.lineups.com/online-casinos/)
-
-[List of Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/#list)
-
-[Social Casinos](https://www.lineups.com/social-casinos/)
-
-[Online Lottery](https://www.lineups.com/online-lottery/)
-
-Company
-
-[About Us](https://www.lineups.com/about/)
-
-[Contact](https://www.lineups.com/about/contact/)
-
-[Sitemap](https://www.lineups.com/sitemap/)
-
-[Our Experts](https://www.lineups.com/authors/)
-
-Terms
-
-[Terms Of Use](https://www.lineups.com/about/terms/)
-
-[Privacy Policy](https://www.lineups.com/about/privacy-policy/)
-
-[Responsible Gaming](https://www.lineups.com/responsible-gambling/)
-
-[License](https://www.lineups.com/about/license/)
-
-Lineups brings you sports odds, stats, schedules and expert guides to sports betting, online casinos and prediction markets.
-
-[Sports Calendar 2026](https://www.lineups.com/sports-events-calendar/)
-
-Search..
-
-You must be 21+ years old to wager. Bet within your means. If you have a gambling problem, call 1-800-GAMBLER. Copyright © 2026 Catena Operations Ltd. 
-
-[Visit our Facebook](https://www.facebook.com/lineups)
-
-[Visit our X](https://x.com/Lineups_US)
-
-[Visit our YouTube](https://www.youtube.com/@Lineups)
-
-×
-
-
-
----
-## SOURCE: https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/
-
-Title: NBA Player Props Today: Zubac, Jokic and Flemings Best Bets
-
-URL Source: https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/
-
-Published Time: 2026-12-17T06:21:40-05:00
-
-Markdown Content:
-[Skip to content](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/#main-site-content)
-
-[To Top](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/#top)
-
-- [x] 
-
-[![Image 1: Lineups Logo](https://www.lineups.com/wp-content/uploads/2026/09/Logo.svg)Lineups](https://www.lineups.com/) Toggle Menu  
-
-*   [NFL Week 16](https://www.lineups.com/nfl/)Submenu opener 
-
-        *   [NFL Schedule TODAY](https://www.lineups.com/nfl/schedule/)
-    *   [NFL Betting Sites TOP](https://www.lineups.com/sports-betting/nfl/)Submenu opener 
-
-                *   [NFL Betting Promos](https://www.lineups.com/sports-betting/nfl/promos/)
-        *   [NFL Betting Trends](https://www.lineups.com/nfl/odds/betting-trends/)
-
-    *   [NFL Articles](https://www.lineups.com/nfl-articles/)
-
-        *   [NFL Betting Odds](https://www.lineups.com/nfl/odds/)Submenu opener 
-
-                *   [Sunday Night Football Odds](https://www.lineups.com/nfl/odds/snf/)
-        *   [Monday Night Football Odds](https://www.lineups.com/nfl/odds/mnf/)
-        *   [Thursday Night Football Odds](https://www.lineups.com/nfl/odds/tnf/)
-        *   [NFL Player Props Odds](https://www.lineups.com/nfl/odds/player-props/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NFL Depth Charts](https://www.lineups.com/nfl/depth-charts/)
-        *   [NFL Teams](https://www.lineups.com/nfl/teams/)
-        *   [NFL Rosters](https://www.lineups.com/nfl/roster/)
-        *   [NFL Players](https://www.lineups.com/nfl/players/)
-        *   [NFL Standings](https://www.lineups.com/nfl/standings/)
-        *   [NFL Injuries](https://www.lineups.com/nfl/player-injuries/)
-        *   [NFL Matchups](https://www.lineups.com/nfl/matchups/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [NFL Team Stats](https://www.lineups.com/nfl/team-stats/)
-        *   [NFL Redzone Stats](https://www.lineups.com/nfl/redzone/)
-        *   [NFL Snap Counts](https://www.lineups.com/nfl/snap-counts/)
-        *   [NFL Time of Possession](https://www.lineups.com/nfl/time-of-possession/)
-        *   [NFL Team Rankings](https://www.lineups.com/nfl/team-rankings/)
-        *   [NFL Projections](https://www.lineups.com/nfl/dfs-projections/)
-
-*   [NBA](https://www.lineups.com/nba/)Submenu opener 
-
-        *   [NBA Schedule TODAY](https://www.lineups.com/nba/schedule/)
-    *   BETTING & ODDS GET READY Submenu opener 
-
-                *   [NBA Betting Sites](https://www.lineups.com/sports-betting/nba/)
-        *   [NBA Odds](https://www.lineups.com/nba/odds/)
-        *   [NBA Betting Trends](https://www.lineups.com/nba/odds/betting-trends/)
-
-    *   [NBA Articles](https://www.lineups.com/nba-articles/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NBA Starting Lineups](https://www.lineups.com/nba/lineups/)
-        *   [NBA Rosters](https://www.lineups.com/nba/roster/)
-        *   [NBA Teams](https://www.lineups.com/nba/teams/)
-        *   [NBA Players](https://www.lineups.com/nba/players/)
-        *   [NBA Matchups](https://www.lineups.com/nba/matchups/)
-        *   [NBA Depth Charts](https://www.lineups.com/nba/depth-charts/)
-        *   [NBA Injuries](https://www.lineups.com/nba/player-injuries/)
-        *   [NBA Standings](https://www.lineups.com/nba/standings/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [NBA Team Stats](https://www.lineups.com/nba/team-stats/)
-        *   [NBA Team Rankings](https://www.lineups.com/nba/team-rankings/)
-        *   [NBA Projected Minutes](https://www.lineups.com/nba/nba-player-minutes-per-game/)
-        *   [NBA Fantasy Projections](https://www.lineups.com/nba/nba-fantasy-basketball-projections/)
-
-*   [MLB](https://www.lineups.com/mlb/)Submenu opener 
-
-        *   [MLB Schedule TODAY](https://www.lineups.com/mlb/schedule/)
-    *   BETTING & ODDS GET READY Submenu opener 
-
-                *   [Best MLB Betting Sites](https://www.lineups.com/sports-betting/mlb/)
-        *   [MLB Odds](https://www.lineups.com/mlb/odds/)
-        *   [MLB Betting Trends](https://www.lineups.com/mlb/odds/betting-trends/)
-
-    *   [MLB Articles](https://www.lineups.com/mlb-articles/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [MLB Starting Lineups](https://www.lineups.com/mlb/lineups/)
-        *   [MLB Probable Pitchers](https://www.lineups.com/mlb/probable-pitchers/)
-        *   [MLB Rosters](https://www.lineups.com/mlb/roster/)
-        *   [MLB Teams](https://www.lineups.com/mlb/teams/)
-        *   [MLB Players](https://www.lineups.com/mlb/players/)
-        *   [MLB Matchups](https://www.lineups.com/mlb/matchups/)
-        *   [MLB Depth Charts](https://www.lineups.com/mlb/depth-charts/)
-        *   [MLB Injuries](https://www.lineups.com/mlb/player-injuries/)
-        *   [MLB Standings](https://www.lineups.com/mlb/standings/)
-
-        *   STATS & ANALYSIS Submenu opener 
-
-                *   [MLB Team Stats](https://www.lineups.com/mlb/team-stats/)
-        *   [MLB Team Rankings](https://www.lineups.com/mlb/team-rankings/)
-        *   [MLB Fantasy Projections](https://www.lineups.com/mlb/fantasy-baseball-dfs-projections/)
-
-*   [NHL](https://www.lineups.com/nhl/)Submenu opener 
-
-        *   [NHL Schedule TODAY](https://www.lineups.com/nhl/schedule/)
-    *   [NHL Betting Sites](https://www.lineups.com/sports-betting/nhl/)Submenu opener 
-
-                *   [NHL Betting Trends](https://www.lineups.com/nhl/odds/betting-trends/)
-
-    *   [NHL Articles](https://www.lineups.com/nhl-articles/)
-
-        *   [NHL Betting Lines](https://www.lineups.com/nhl/odds/)Submenu opener 
-
-                *   [NHL Stanley Cup](https://www.lineups.com/nhl/odds/stanley-cup/)
-        *   [NHL Norris Trophy Odds](https://www.lineups.com/nhl/odds/norris/)
-        *   [NHL Calder Trophy Odds](https://www.lineups.com/nhl/odds/calder/)
-
-        *   TEAMS & PLAYERS Submenu opener 
-
-                *   [NHL Line Combinations](https://www.lineups.com/nhl/line-combinations/)
-        *   [NHL Starting Goalies](https://www.lineups.com/nhl/starting-goalies/)
-        *   [NHL Standings](https://www.lineups.com/nhl/standings/)
-
-    *   STATS & ANALYSIS Submenu opener 
-
-                *   [NHL Team Rankings](https://www.lineups.com/nhl/team-rankings/)
-        *   [NHL Fantasy Projections](https://www.lineups.com/nhl/dfs-projections/)
-
-*   [Sports Betting](https://www.lineups.com/sports-betting/)Submenu opener 
-
-        *   [Sportsbook Promos HOT](https://www.lineups.com/sports-betting/promos/)Submenu opener 
-
-                *   [bet365 Bonus Code](https://www.lineups.com/sports-betting/bet365-bonus-code/)Submenu opener 
-        *   [BetRivers Bonus Code](https://www.lineups.com/sports-betting/betrivers-bonus-code/)
-        *   [BetMGM Bonus Code](https://www.lineups.com/sports-betting/betmgm-promo-code/)
-        *   [DraftKings Promo Code](https://www.lineups.com/sports-betting/draftkings-promo-code/)
-        *   [FanDuel Promo Code](https://www.lineups.com/sports-betting/fanduel-promo-code/)
-        *   [Fanatics Sportsbook Promo](https://www.lineups.com/sports-betting/fanatics-sportsbook-promo/)
-        *   [Hard Rock Bet Promo Code](https://www.lineups.com/sports-betting/hard-rock-bet-promo/)
-
-        *   [Best Sportsbooks & Sports Betting Sites](https://www.lineups.com/sports-betting/)
-    *   [Where is Sports Betting Legal in the US?](https://www.lineups.com/sports-betting/states/)
-    *   [Top Sports Betting Apps](https://www.lineups.com/sports-betting/)
-    *   [New Betting Sites](https://www.lineups.com/sports-betting/)
-    *   [Fastest Payout Betting Sites](https://www.lineups.com/sports-betting/fast-withdrawal/)Submenu opener 
-
-                *   [![Image 2: Venmo Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/venmo-logo-40x40-1.webp)Venmo Betting Sites](https://www.lineups.com/sports-betting/venmo/)
-        *   [![Image 3: PayPal Betting Sites](https://www.lineups.com/wp-content/uploads/2026/08/paypal-logo-40x40-1.webp)PayPal Betting Sites](https://www.lineups.com/sports-betting/paypal/)
-
-    *   [List of Online Sportsbooks](https://www.lineups.com/sports-betting/)
-    *   [Live Betting Sites](https://www.lineups.com/sports-betting/)
-
-        *   🍁 CANADA 🍁
-    *   [Canada Sports Betting](https://www.lineups.com/sports-betting/canada/)Submenu opener 
-
-                *   [Alberta Sports Betting NEW](https://www.lineups.com/sports-betting/canada/alberta/)
-        *   [Ontario Sports Betting](https://www.lineups.com/sports-betting/canada/ontario/)
-
-*   [Prediction Markets](https://www.lineups.com/prediction-markets/)Submenu opener 
-
-        *   TOP PREDICTION MARKETS
-    *   [![Image 4: Fanduel Predicts](https://www.lineups.com/wp-content/uploads/2026/08/fanduel-logo-40x40-2.webp)Fanduel Predicts TOP CHOICE](https://www.lineups.com/prediction-markets/fanduel-predicts-promo-code/)
-    *   [![Image 5: OG.com](https://www.lineups.com/wp-content/uploads/2026/08/og-com-logo-40x40-1.webp)OG.com](https://www.lineups.com/prediction-markets/og-com-promo-code/)
-    *   [![Image 6: Polymarket](https://www.lineups.com/wp-content/uploads/2026/08/polymarket-logo-40x40-1.webp)Polymarket](https://www.lineups.com/prediction-markets/polymarket-promo-code/)
-    *   [![Image 7: ProphetX](https://www.lineups.com/wp-content/uploads/2026/08/prophetx-logo-40x40-1.webp)ProphetX](https://www.lineups.com/prediction-markets/prophetx-promo-code/)
-    *   [![Image 8: DraftKings Predictions](https://www.lineups.com/wp-content/uploads/2026/08/draftkings-logo-40x40-1.webp)DraftKings Predictions](https://www.lineups.com/prediction-markets/draftkings-predictions-promo-code/)
-    *   [![Image 9: Crypto.com](https://www.lineups.com/wp-content/uploads/2026/08/crypto-com-logo-40x40-1.webp)Crypto.com](https://www.lineups.com/prediction-markets/crypto-com-promo-code/)
-    *   [![Image 10: MooMoo](https://www.lineups.com/wp-content/uploads/2026/08/moomoo-5-1-110x110.png)MooMoo](https://www.lineups.com/prediction-markets/moomoo/)
-    *   [![Image 11: Gemini](https://www.lineups.com/wp-content/uploads/2026/10/gemini.svg)Gemini](https://www.lineups.com/prediction-markets/gemini-promo-code/)
-
-        *   Other Prediction Markets Platforms Submenu opener 
-
-                *   [Fanatics Market](https://www.lineups.com/prediction-markets/fanatics-markets-promo-code/)
-        *   [Forecastex](https://www.lineups.com/prediction-markets/forecastex-promo-code/)
-        *   [Kalshi](https://www.lineups.com/prediction-markets/kalshi-promo-code/)
-
-                *   [Novig](https://www.lineups.com/prediction-markets/novig-promo-code/)
-        *   [PredictIt](https://www.lineups.com/prediction-markets/predictit-promo-code/)
-        *   [Underdog Prediction](https://www.lineups.com/prediction-markets/underdog-prediction-market-promo-code/)
-
-    *   [Prediction Markets Tools](https://www.lineups.com/prediction-markets/tools/)Submenu opener 
-
-                *   [ArbBets Explained](https://www.lineups.com/prediction-markets/tools/arbbets/)
-        *   [Stand.trade Review](https://www.lineups.com/prediction-markets/tools/stand-trade/)
-        *   [Mention Metrix Review](https://www.lineups.com/prediction-markets/tools/mention-metrix/)
-
-                *   [Rainmaker AI Guide](https://www.lineups.com/prediction-markets/tools/rainmaker-ai/)
-        *   [Hashdive Review](https://www.lineups.com/prediction-markets/tools/hashdive/)
-
-*   [Online Casinos](https://www.lineups.com/online-casinos/)Submenu opener 
-
-        *   [Online Casino Bonuses](https://www.lineups.com/online-casinos/bonus/)
-    *   [Online Casino No Deposit Bonuses](https://www.lineups.com/online-casinos/no-deposit-bonus/)
-    *   [Casino Apps](https://www.lineups.com/online-casinos/apps/)
-    *   [Online Casino Games](https://www.lineups.com/online-casinos/games/)
-    *   [Online Poker Sites](https://www.lineups.com/online-poker/)
-
-        *   Online Casino Reviews & Promo Codes Submenu opener 
-
-                *   [BetMGM Casino](https://www.lineups.com/online-casinos/betmgm-casino-bonus-code/)
-        *   [DraftKings Casino](https://www.lineups.com/online-casinos/draftkings-casino-promo-code/)
-        *   [FanDuel Casino](https://www.lineups.com/online-casinos/fanduel-casino-promo-code/)
-        *   [Golden Nugget Casino](https://www.lineups.com/online-casinos/golden-nugget-casino-bonus-code/)
-        *   [BetRivers Casino](https://www.lineups.com/online-casinos/betrivers-casino-bonus-code/)
-        *   [Hard Rock Bet Casino](https://www.lineups.com/online-casinos/hard-rock-casino-promo-code/)
-        *   [PlayStar Casino](https://www.lineups.com/online-casinos/playstar-casino-promo-code/)
-        *   [Fanatics Casino](https://www.lineups.com/online-casinos/fanatics-casino-promo-code/)
-        *   [bet365 Casino](https://www.lineups.com/online-casinos/bet365-casino-bonus/)
-        *   [Bally Casino](https://www.lineups.com/online-casinos/bally-casino-promo-code/)
-
-        *   WHERE TO PLAY ONLINE CASINO Submenu opener 
-
-                *   [Connecticut Online Casinos](https://www.lineups.com/online-casinos/connecticut/)
-        *   [Michigan Online Casinos](https://www.lineups.com/online-casinos/michigan/)
-        *   [New Jersey Online Casinos](https://www.lineups.com/online-casinos/new-jersey/)
-        *   [Pennsylvania Online Casinos](https://www.lineups.com/online-casinos/pennsylvania/)
-        *   [West Virginia Online Casinos](https://www.lineups.com/online-casinos/west-virginia/)
-
-    *   🍁 CANADA 🍁
-    *   [Canada Online Casinos](https://www.lineups.com/online-casinos/canada/)Submenu opener 
-
-                *   [Alberta Online Casinos NEW](https://www.lineups.com/online-casinos/canada/alberta/)
-        *   [Ontario Online Casinos](https://www.lineups.com/online-casinos/canada/ontario/)
-
-*   [Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/)Submenu opener 
-
-        *   [New Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/new/)
-    *   [Top Sweepstakes Casino Apps](https://www.lineups.com/sweepstakes-casinos/apps/)
-    *   [Fast Payout Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/fastest-payout/)
-    *   [Sweepstakes Casino No Deposit Bonuses](https://www.lineups.com/sweepstakes-casinos/no-deposit-bonus/)
-    *   [Sweepstakes Casino Daily Bonus](https://www.lineups.com/sweepstakes-casinos/daily-bonus/)
-
-        *   BEST BONUSES FOR YOU HOT Submenu opener 
-
-                *   [Crown Coins Promo Code](https://www.lineups.com/sweepstakes-casinos/crown-coins-casino/promo-code/)
-        *   [LoneStar Promo Code](https://www.lineups.com/sweepstakes-casinos/lonestar/promo-code/)
-        *   [Megabonanza Casino Promo Code](https://www.lineups.com/sweepstakes-casinos/megabonanza/promo-code/)
-        *   [Pulsz Promo Code](https://www.lineups.com/sweepstakes-casinos/pulsz/promo-code/)
-        *   [WOW Vegas Promo Codes](https://www.lineups.com/sweepstakes-casinos/wow-vegas/promo-code/)
-
-        *   [Sweepstakes Casino Games](https://www.lineups.com/sweepstakes-casinos/games/)Submenu opener 
-
-                *   [Top 10 Chumba Slots](https://www.lineups.com/sweepstakes-casinos/chumba-casino/slots/)
-        *   [Best Slots on MegaBonanza](https://www.lineups.com/sweepstakes-casinos/megabonanza/slots/)
-        *   [Highest RTP Slots at Sweepstakes Casinos](https://www.lineups.com/sweepstakes-casinos/games/slots/rtp/)
-
-    *   [Social Casinos PLAY FREE](https://www.lineups.com/social-casinos/)
-
-*   [Articles](https://www.lineups.com/articles/)
-
-![Image 12: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
-
-![Image 13: Coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000![Image 14: dropdown toggle](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/arrow-next.svg)Toggle gamification menu
-
-![Image 15: Reward coin icon](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)
-
-+0 coins
-
-![Image 16: Profile avatar](https://www.lineups.com/wp-content/themes/catena-unicorn/bonusplus/assets/icons/profile.svg)
-
-[--](https://www.lineups.com/profile/)[![Image 17](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)--](https://www.lineups.com/profile/?section=tab-history)
-
-![Image 18](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)000 coins[Go to Rewards](https://www.lineups.com/profile/?section=tab-shop)
-
-[Don't break the chain. Log in tomorrow for more coins. You have completed your 7 day streak! 00 HRS 00 MIN 00 SEC](https://www.lineups.com/profile/?section=tab-earn)
-
-🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
-
-🎉 Check out the Bonus+ Shop to see what your Coins can get you.
-
-[Refer a Friend for 500 Coins](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/#refer)
-
-[Logout](https://www.lineups.com/?action=catena_gamification_logout&_wpnonce=c5d0634330)[Go to profile](https://www.lineups.com/profile/)
-
-Your free Bonus+ account
-
-🌟 Earn Coins by visiting daily, rating casinos, and referring friends.
-
-[Sign up with email +500 ![Image 19](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/#register)
-
-Read [our guide](https://www.lineups.com/bonus-plus/) to find out what Coins are, how to earn them, and what you can redeem them for.
-
-[Earn Coins Guidelines](https://www.lineups.com/bonus-plus/earning-coins/)
-
-Already a member?[Login](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/#login)
-
-![Image 20](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/bell.svg)![Image 21: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
-
-Notifications Your inbox All Notifications
-
-![Image 22: close](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/close-notifications.svg)
-Your command centre for offers
-
- Loading notifications... 
-
-![Image 23](https://www.lineups.com/wp-content/uploads/2026/12/bonus-plus-coin-1.svg) Load More 
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-# NBA Player Props Today: Ivica Zubac, Nikola Jokic and Kingston Flemings Best Bets
-
- Our best NBA player prop picks for today’s games with plays on Ivica Zubac, Nikola Jokic and Kingston Flemings from Lineups.com. 
-
-![Image 24: Nikola Jokic](https://www.lineups.com/wp-content/uploads/2026/12/Nikola-Jokic-760x400.jpg)
-
-![Image 25: Juan Carlos Blanco Avatar](https://www.lineups.com/wp-content/uploads/2025/04/juan.jpg)
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
-
-4 mins read Published: Dec. 17, 2026 Updated: Dec. 17, 2026
-
-![Image 26: Share](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/share-icon.svg) Share 
-
-[![Image 27: Copy link](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/link.svg)](https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)[![Image 28: Share on X](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/x-icon.svg)](https://x.com/share?url=https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)[![Image 29: Share on Facebook](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/fb-icon.svg)](https://www.facebook.com/sharer.php?u=https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)[![Image 30: Share on Reddit](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/reddit-icon.svg)](https://reddit.com/submit?url=https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/&title=NBA%20Player%20Props%20Today:%20Ivica%20Zubac,%20Nikola%20Jokic%20and%20Kingston%20Flemings%20Best%20Bets)[![Image 31: Share via Email](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/share-icons/email-icon.svg)](mailto:?subject=NBA%20Player%20Props%20Today:%20Ivica%20Zubac,%20Nikola%20Jokic%20and%20Kingston%20Flemings%20Best%20Bets&body=https://www.lineups.com/articles/nba-player-props-today-ivica-zubac-nikola-jokic-and-kingston-flemings-best-bets/)
-
-[![Image 32: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/twitter.svg)](https://twitter.com/jcblanco22)[![Image 33: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/email.svg)](mailto:jcblanco1071@gmail.com)
-
-The NBA’s rollercoaster week continues with a three-game night Thursday that includes Mavericks-76ers and Hawks-Nuggets clashes.
-
-[![Image 34: FanDuel Predicts Logo](https://imagedelivery.net/BhONMcWBO8JQKrSzhcxW2A/71a4c1d3-e88c-4da2-5f0a-ddb2e4061f00/public)](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=operator-column-logo&aid=fanduel-predicts&geo=US-SC)
-
-4.5/5 Rating
-
-**$100** In Predicts Bonus 
-
-**$100** In Predicts Bonus 
-
-[FanDuel Predicts Review](https://www.lineups.com/prediction-markets/fanduel-predicts/)
-
-4.5/5 Rating
-
-T&CS Apply. View Here.
-
-- [x] 
-
- Offered by FanDuel Prediction Markets LLC, a registered futures commission merchant. 18+ and present in select states. First real money trade only. First-time deposit required. Min. $1 trade required for 5 consecutive days for max bonus. Bonus issued as non-withdrawable Predicts Bonus that expires 24 hours after receipt. Restrictions apply. Trading derivatives involves significant risk and may not be suitable for all investors. Manage your activity with our Consumer Protection tools. See terms, including eligible states, at: http://fanduel.com/predicts/new-customer-offer. 
-
- 
-
-*   Get $100 in Predicts Bonus When You Trade $1 for 5 Days
-
-*   Make Predictions on Real World Events Right in Your Phone
-
-*   Trade on Sports to Culture, Financials, Crypto and More
-
-[Trade Now](https://www.lineups.com/claim/fanduelpredicts-predict/?cid=fanduel-predicts&tag=action-column-link&aid=fanduel-predicts&geo=US-SC)
-
-Without further ado, let’s dive into a trio of player props for Thursday’s action. Be sure to[check out the NBA betting trends page](https://www.lineups.com/nba/odds/betting-trends/)for odds, data and insights on every game.
-
-## **Best NBA Thursday Props**
-
-*   Ivica Zubac Over 24.5 Points + Rebounds
-*   Nikola Jokic Over 44.5 Points + Rebounds + Assists
-*   Kingston Flemings Over 22.5 Points + Rebounds + Assists
-
-### **Ivica Zubac (Pacers vs. Trail Blazers) Over Points + Rebounds**
-
-Zubac has fully hit his stride after some injury issues early in the season, and the big man checks into Thursday’s favorable matchup trending in the right direction. Zubac has averaged 26.6 points + rebounds per contest over the last 10 games, a stretch where he’s shot 57.9% overall and 80.6% from the free-throw line. Zubac came just a point or rebound short of going 7-3 to the Over on the 24.5 in that sample, and Thursday’s opponent could help him get there again.
-
-The Trail Blazers are ranked No. 23 in offensive efficiency rating allowed to centers (33.8), also allowing 54.4% shooting to the position. Portland is also surrendering an NBA-high 24.0 points per game to fives, including 28.3 per contest in the last seven. Meanwhile, the Blazers have also seen a notable uptick in points in the paint allowed per game over the last three (48.0), and Zubac is scoring 77.9% of his points in that part of the floor.
-
-**Original Line Publish:** 24.5
-
-### **Nikola Jokic (Nuggets vs. Hawks) Over Points + Rebounds + Assists**
-
-Jokic is naturally always in play for an Over, but with frontcourt Aaron Gordon now having been traded to the Clippers on Wednesday, the former is an even slightly more appealing play than usual. Jokic provided 41 points + rebounds + assists on Tuesday against the Trail Blazers before getting the hook for a fight with Ja Morant late, and prior to that performance, he averaged 41.7 PRA over the previous six games. Jokic has been outstanding at home this season as well, supplying 46.1 points + rebounds + assists across 36.3 minutes per contest.
-
-Jokic has a team-high 31.6% usage rate with Gordon off the floor as well, along with an average of 42.9 points + rebounds + assists per 36 minutes in that split. The opposing Hawks make for an excellent target for the versatile big man as well, considering Atlanta is ranked No. 28 in offensive efficiency rating allowed to centers and has given up the second-most rebounds per game to the position in the last 15 games (16.8). Denver also has a slate-high 120-point implied team total for tonight’s game, furthering Joker’s case.
-
-**Original Line Publish:** 44.5
-
-### **Kingston Flemings (Hawks vs. Nuggets) Over Points + Rebounds + Assists**
-
-Jalen Johnson (ankle) has joined a long list of sidelined teammates, opening up even more opportunity for the remaining healthy members of the Hawks. The combination of Johnson’s absence with the ongoing one of CJ McCollum’s truly opens up opportunity for Flemings, who’s slotting in as the starting point guard in McCollum’s stead. Flemings provided 26 points + rebounds + assists over 34 minutes in Johnson’s first absence Monday, and the game prior, he generated a 16-point, 17-assist double-double that also included four rebounds against the Blazers.
-
-Flemings is averaging 28.3 points + rebounds + assists per 36 minutes when not sharing the floor with Johnson and McCollum this season, and he’s encouragingly put up a combined 31 field-goal + free-throw attempts over the aforementioned last pair of games after averaging just 7.6 FGAs + FTAs in the first 19 games of his career. The Nuggets are also a good on-paper matchup, as they’ve surrendered the eighth-highest offensive efficiency rating to point guards (28.4) and have allowed 40.9 PRA per contest to ones in the last seven games.
-
-**Original Line Publish:** 22.5
-
-_Photo Credit: REUTERS_
-
- 🔥 Get $4,000+ in Bonuses 
-
- Our top sportsbook offers right now 
-
- BetMGM 
-
- Up to $1,500 in Bonus Bets if First Wager Loses 
-
-[Claim Now](https://www.lineups.com/claim/betmgm-sportsbook/)
-
- Fanatics 
-
- Up to $1,000 In FanCash Matched Bets 
-
-[Claim Now](https://www.lineups.com/claim/fanatics-sportsbook/)
-
- bet365 
-
- Bet $10, Get $200 In Bonus Bets Win or Lose 
-
-[Claim Now](https://www.lineups.com/claim/bet365-sportsbook/)
-
-[See All Sportsbook Promos →](https://www.lineups.com/sports-betting/promos/)
-
-## Latest Betting News
-
-[![Image 35: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-150x150.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-
-[](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-#### [](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-
-[![Image 36: Maple Leafs](https://www.lineups.com/wp-content/uploads/2026/10/MapleLeafs-150x150.jpg)](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
-
-[](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
-#### [](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)[Maple Leafs ML Tracker: Betting to Win $100 Every Game](https://www.lineups.com/articles/maple-leafs-ml-tracker-betting-to-win-100-every-game/)
-
-[![Image 37: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-150x150.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-
-[](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-#### [](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-
-[![Image 38: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-150x150.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-
-[](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-#### [](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-
-[![Image 39: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-150x150.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-#### [](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-About the Author
-
-[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)
-
-[![Image 40: twitter icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/twitter.svg)](https://twitter.com/jcblanco22)[![Image 41: email icon](https://www.lineups.com/wp-content/themes/catena-unicorn/assets/img/social-icons/author-bio/email.svg)](mailto:jcblanco1071@gmail.com)
-
-Juan Carlos Blanco has spent **more than a decade** writing about fantasy sports and sports betting. His work includes picks, industry news, analysis and profiles of people in both spaces. His articles have appeared on leading sports, fantasy sports and [sports betting sites](https://www.lineups.com/sports-betting/), including RotoWire, RotoBaller, The Game Day, TheLines, Legal Sports Report, CBS Sports, Yahoo Sports, NBA.com, Pro Football and Sports Network and Forbes. Juan Carlos has covered the NFL, NBA, MLB, CFL, USFL, XFL, UFL and BIG3 Basketball.
-
-*   Expert on:
-*   [Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-*   [NBA Articles](https://www.lineups.com/nba-articles/)
-*   [NFL Articles](https://www.lineups.com/nfl-articles/)
-*   [WNBA Articles](https://www.lineups.com/wnba-articles/)
-*   [NBA Odds Articles](https://www.lineups.com/nba-odds-articles/)
-
-[VIEW ALL POSTS](https://www.lineups.com/author/juan-carlos-blanco/)
-
- Related Stories 
-
-[![Image 42: Dylan Harper](https://www.lineups.com/wp-content/uploads/2026/12/Dylan-Harper-390x230.jpg)](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-
-[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA First Basket Picks Today (12/29/26): Dylan Harper +750](https://www.lineups.com/articles/nba-first-basket-picks-today-12-29-26-dylan-harper-750/)
-
- Our NBA first basket pick for Spurs vs. Grizzlies on 12/29 is Dylan Harper. See the opening tip strategy, his first basket stats and the latest odds. 
-
-[Patrick Monnin](https://www.lineups.com/author/patrickmonnin/)December 29, 2026
-
-[![Image 43: UCLA Bruins](https://www.lineups.com/wp-content/uploads/2026/12/UCLA-Bruins-390x230.jpg)](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-
-[College Basketball Articles](https://www.lineups.com/college-basketball-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[College Basketball ATS Picks: Virginia, NC State & UCLA Best Bets](https://www.lineups.com/articles/college-basketball-ats-picks-virginia-nc-state-ucla-best-bets/)
-
- Our best against-the-spread picks for the Virginia, NC State and UCLA heading into college basketball matchups tonight. 
-
-[Kody Malstrom](https://www.lineups.com/author/kodymalstrom/)December 29, 2026
-
-[![Image 44: Tyrese Maxey](https://www.lineups.com/wp-content/uploads/2026/12/Tyrese-Maxey-390x230.jpg)](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-
-[NBA Articles](https://www.lineups.com/nba-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[NBA Player Props Today: Kingston Flemings, Desmond Bane and Tyrese Maxey Best Bets](https://www.lineups.com/articles/nba-player-props-today-kingston-flemings-desmond-bane-and-tyrese-maxey-best-bets/)
-
- Our best NBA player prop picks for today's slate of games with plays on Kingston Flemings, Desmond Bane and Tyrese Maxey. 
-
-[Juan Carlos Blanco](https://www.lineups.com/author/juan-carlos-blanco/)December 29, 2026
-
-[![Image 45: dakorien moore](https://www.lineups.com/wp-content/uploads/2026/12/dakorienmoore-390x230.jpg)](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Houston-Oregon Picks, Predictions & Odds: College Football Alamo Bowl](https://www.lineups.com/articles/houston-oregon-picks-predictions-odds-college-football-alamo-bowl/)
-
- Check out the college football Alamo Bowl game preview for Houston vs. Oregon with picks, predictions and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 46: Jarvis Green](https://www.lineups.com/wp-content/uploads/2026/12/Jarvis-Green-390x230.jpg)](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[Oklahoma State-Clemson Picks, Predictions & Odds: College Football Pop-Tarts Bowl](https://www.lineups.com/articles/oklahoma-state-clemson-picks-predictions-odds-college-football-pop-tarts-bowl/)
-
- Check out the Oklahoma State vs. Clemson college football Pop-Tarts Bowl game preview with picks and odds from Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
-
-[![Image 47: LaNorris Sellers](https://www.lineups.com/wp-content/uploads/2026/12/LaNorris-Sellers-390x230.jpg)](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
-[College Football Articles](https://www.lineups.com/college-football-articles/)[Sports Betting News, Odds Analysis, Picks & Predictions](https://www.lineups.com/articles/)
-
-[ECU-South Carolina Picks, Predictions & Odds: College Football Birmingham Bowl](https://www.lineups.com/articles/ecu-south-carolina-picks-predictions-odds-college-football-birmingham-bowl/)
-
- Check out the ECU vs. South Carolina college football Birmingham Bowl game preview with picks and odds provided by Lineups.com. 
-
-[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 28, 2026
+[Thom Cunningham](https://www.lineups.com/author/thom-cunningham/)December 29, 2026
 
 lineups.com publishes promotions, independent reviews, expert guides, and news about legal sports betting and gambling to help readers make informed decisions. We support responsible gambling and, where available, focus coverage on licensed and regulated operators.
 

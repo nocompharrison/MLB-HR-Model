@@ -1,85 +1,85 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-30 11:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-30 16:06 ET -->
 
 # NBA DFS Picks Today
-BR
-[Bryan Randles](https://www.rotowire.com/writer/bryan-randles-1184)
-[ X logo @PandaDFS](https://twitter.com/PandaDFS)
-December 29, 2026
-**NBA DraftKings Picks for Tuesday, Dec. 29**
+![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
+[Joe Mayo](https://www.rotowire.com/writer/joe-mayo-1366)
+[ X logo @WiscoMayo](https://twitter.com/WiscoMayo)
+December 30, 2026
+**NBA DraftKings Picks for Wednesday, Dec. 30**
 All the tools you need for building winning NBA DFS lineups, starting with the top plays of the day.
 **Top NBA DFS Plays Today**
-Nine games, with a 7:00 PM lock. The top end is crowded: Flagg, Giannis, and SGA are all priced near or above $10K. Wemby and Luka are game-time decisions, so keep an eye on news right up to lock. Embiid and LeBron also carry GTD tags. The pricing in the middle is tight, with a lot of $6K–$8K players in a narrow band. Because of that, a few well-chosen $4K plays can free up the salary you need to fit multiple studs, if you wish. 
-[**Cooper Flagg**](https://www.rotowire.com/basketball/player.php?id=6548)**, DAL, $11.7K**
-Flagg is the most complete player on the slate. He scores, rebounds, passes, and gets steals and blocks, so he picks up fantasy points in every category. Dallas is in a game with Giannis on the other bench, and that matchup should keep the pace and possessions high. He'll be popular because he's earned it, so the real question is whether you can afford to fade him. If you pay up for a studs-and-scrubs build, he's the easiest top-end anchor tonight.
-[**Caleb Wilson**](https://www.rotowire.com/basketball/player.php?id=6926)**, CHI, $5.8K**
-Wilson is just back from a long layoff, and this is the kind of spot where being early on a player pays off. His salary has fallen to $5.8K, well below the 7.7K it was before the injury. He played 22 minutes in his first game back, and that number should rise here. The risk is we're not sure yet how quickly they'll be ramping him up, and he may not get his full role here. However, at this price, you can end up on the lower end and still get satisfactory results, with all the upside for much more. 
-[**Kasparas Jakucionis**](https://www.rotowire.com/basketball/player.php?id=6557)**, MIL, $3.7K**
-Jakucionis is the swing play at the bottom of the salary scale. He's a young guard with real scoring and playmaking skill, and at $3.7K he doesn't need much to pay off. When his role grows, he can fill the stat sheet with points, assists, and the occasional steal, and a big game from him is worth more than anyone else at his price. He's volatile, so treat him as a tournament swing and don't count on a safe floor. But that volatility is the point at this price: the upside is large, and the field may miss it. 
+DraftKings is rolling out a five-game slate Wednesday night, tipping off at 7:00 p.m. ET. [Jayson Tatum](https://www.rotowire.com/basketball/player.php?id=4108) sits atop the board at a salary of $10,400, though he's the only player at the five-figure mark. Finding value will be key to cashing in, and below, I'll highlight three players who could deliver strong returns. 
+[**Karl-Anthony Towns**](https://www.rotowire.com/basketball/player.php?id=3741)**, Knicks![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10) ($9,600) at Jazz **
+Towns continues to rack up double-doubles and has posted at least 46.8 DK points in four of his last five contests, including a 53.8 DK-point performance in last Wednesday's loss to Utah. The star big man has averaged 21.2 points, 14.6 rebounds, 3.8 assists and 1.4 combined steals-plus-blocks in 35.4 minutes per tilt during that five-game stretch. 
+[**Duncan Robinson**](https://www.rotowire.com/basketball/player.php?id=4470)**, Pistons![DET](https://assets.rotowire.com/images/teamlogo/basketball/100DET.png?v=10) ($4,500) vs. Pelicans **
+Robinson continues to be a steady source of three-pointers and has scored in double figures in 11 of his last 12 appearances. The sharpshooter has supplied between 23.5 and 34.3 DK points in four of the past five games, during which he's averaged 14.6 points, 3.4 rebounds, 3.0 rebounds and 0.8 steals while shooting 50.0 percent from downtown in 30.2 minutes per showing. 
+[**Cam Thomas**](https://www.rotowire.com/basketball/player.php?id=5360)**, Jazz![UTA](https://assets.rotowire.com/images/teamlogo/basketball/100UTA.png?v=10) ($3,700) vs. Knicks **
+Thomas offers significant upside at this price point, as he's produced 23.5 or more DK points in four of his last five appearances. During that span, the 25-year-old guard has averaged 15.2 points, 3.0 assists and 2.6 rebounds across 19.2 minutes per contest. He posted 16 points in 13 minutes during his first outing against New York this season. 
 ## **Latest NBA News**
 Stay on top of the most important news impacting today's slate with our live news feed. For the full set of NBA player news, including all teams, news types & G-League players, visit our [NBA breaking news](https://www.rotowire.com/basketball/news.php) home.
 ### NBA News: Teams Playing Today
 Wednesday, December 30 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (12) All NBA news Boston Celtics (BOS @ CHI) Chicago Bulls (BOS @ CHI) Detroit Pistons (NOP @ DET) Golden State Warriors (HOU @ GSW) Houston Rockets (HOU @ GSW) New Orleans Pelicans (NOP @ DET) New York Knicks (NYK @ UTA) Philadelphia 76ers (PHI @ PHX) Phoenix Suns (PHI @ PHX) Toronto Raptors (WSH @ TOR) Utah Jazz (NYK @ UTA) Washington Wizards (WSH @ TOR)
-Houston RocketsHOU @ GSW - 10:00 PM ET
-**[Amen Thompson](https://www.rotowire.com/basketball/player/amen-thompson-5931)** _G_ _Top_ 10:58 AM ET
-#### Approaches triple-double
-Thompson amassed 15 points (7-13 FG, 0-1 3Pt, 1-2 FT), eight rebounds, eight assists and one steal across 37 minutes during Tuesday's 131-113 loss to the Lakers.
+Golden State WarriorsHOU @ GSW - 10:00 PM ET
+**[Gary Payton](https://www.rotowire.com/basketball/player/gary-payton-3919)** _G_ Q3:34 PM ET
+#### Questionable Wednesday
+Payton (knee) is questionable for Wednesday's game against Houston.
 Analysis
-Thompson responded to Sunday's foul-plagued performance with a well-rounded effort, distributing eight assists against just one turnover. He has collected at least eight rebounds in three of his last four appearances despite inconsistent offensive production.
+Payton is popping up on Golden State's gameday injury report due to left knee swelling, which bodes poorly for his chances of playing. The Warriors are shorthanded as it is, so each of Georges Niang and Brandon Williams could be forced into much bigger roles Wednesday.
 Philadelphia 76ersPHI @ PHX - 9:00 PM ET
-**[Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572)** _C_ 10:22 AM ET
-#### Records second straight double-double
-Embiid contributed 18 points (5-12 FG, 0-1 3Pt, 8-8 FT), 11 rebounds, one assist and one block over 28 minutes during Tuesday's 128-85 victory over the Kings.
+**[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)** _F_ _Top_ 3:08 PM ET
+#### Absent from injury report
+Brown (hamstring) is not on the injury report for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.
 Analysis
-Embiid has recorded consecutive double-doubles since returning from a three-game absence due to a left ankle injury. The veteran center has yet to play both legs of a back-to-back this season, putting his availability Wednesday against Phoenix in doubt.
+After sitting out Tuesday in Sacramento, the star forward is set to return to action for the 76ers on Wednesday. With Joel Embiid (ankle) and LeBron James (back) sitting out, Brown should absorb more usage than usual alongside Tyrese Maxey.
 Philadelphia 76ersPHI @ PHX - 9:00 PM ET
-**[Adem Bona](https://www.rotowire.com/basketball/player/adem-bona-6287)** _C_ 10:16 AM ET
-#### Grabs 13 boards off bench
-Bona closed with five points (2-4 FG, 1-2 FT), 13 rebounds, two blocks and one steal in 18 minutes during Tuesday's 128-85 win over Sacramento.
+**[Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572)** _C_ OUT3:06 PM ET
+#### Won't play Wednesday
+Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.
 Analysis
-Bona reached double-digit rebounds for the second time this season while recording multiple blocks for the third time in five appearances. He could see increased playing time Wednesday against Phoenix if Joel Embiid (ankle) sits out.
+The star big man is joining LeBron James (back) as a spectator for the second half of this back-to-back set. Dominick Barlow stands out as a strong streaming option Wednesday, with Adem Bona also being on hand for the 76ers to help shore up the center position.
 Philadelphia 76ersPHI @ PHX - 9:00 PM ET
-**[VJ Edgecombe](https://www.rotowire.com/basketball/player/vj-edgecombe-6550)** _G_ _Top_ 10:15 AM ET
-#### Strong two-way performance
-Edgecombe accumulated 16 points (6-12 FG, 2-6 3Pt, 2-2 FT), four rebounds, four assists, two blocks and three steals in 30 minutes during Tuesday's 128-85 victory over the Kings.
+**[LeBron James](https://www.rotowire.com/basketball/player/lebron-james-2344)** _F_ OUT _Top_ 3:04 PM ET
+#### Won't play Wednesday
+James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.
 Analysis
-Edgecombe continues to showcase his category-league value, recording 10 steals and four blocks over his last five appearances. The second-year guard has also shot 57.1 percent from the field during Philadelphia's three-game winning streak.
-Philadelphia 76ersPHI @ PHX - 9:00 PM ET
-**[Tyrese Maxey](https://www.rotowire.com/basketball/player/tyrese-maxey-5158)** _G_ _Top_ 10:13 AM ET
-#### Flirts with double-double
-Maxey provided 18 points (6-11 FG, 3-7 3Pt, 3-3 FT), two rebounds, nine assists, one block and two steals in 23 minutes during Tuesday's 128-85 victory over Sacramento.
+The future Hall of Famer is getting Wednesday night off for the second leg of this back-to-back set. Tyrese Maxey and Jaylen Brown should do the heavy lifting offensively for the 76ers, while Dean Wade and Kentavious Caldwell-Pope are candidates for added run.
+Chicago BullsBOS @ CHI - 8:00 PM ET
+**[Caleb Wilson](https://www.rotowire.com/basketball/player/caleb-wilson-6926)** _F_ _Top_ 2:27 PM ET
+#### Remains limited off bench
+Wilson ended with eight points (3-11 FG, 2-4 3Pt), four rebounds, two assists, one block and one steal in 19 minutes during Tuesday's 112-111 loss to the Hawks.
 Analysis
-Maxey followed up Sunday's season-high 39-point performance with another efficient outing despite limited minutes due to the lopsided score. The 26-year-old guard has dished out 17 assists while committing just three turnovers over his last two appearances.
-Show 1 more (1 remaining)
+Wilson has shot 6-for-19 from the field in two appearances since returning from a fractured right hand. Head coach Tiago Splitter expects the rookie forward to eventually reclaim his starting role, though his minutes will remain closely monitored for now.
+Show 5 more (20 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
 ### NBA DFS Starting Lineups
 Wednesday, December 30: confirmed and expected starters with each site's salary and projected fantasy points.
 DraftKings FanDuel
-Main Slate - 5 games - 7:00 PM Main Slate - 3 games - 9:00 PM Main Slate - 2 games - 7:30 PM Showdown - HOU @ GSW - 11:00 PM Showdown - BOS @ CHI - 8:00 PM Showdown - HOU @ GSW - 10:00 PM Showdown - NOP @ DET - 7:00 PM Main Slate - 5 games - 7:00 PM All games (5) NOP @ DET - 7:00 PM ET WSH @ TOR - 7:30 PM ET BOS @ CHI - 8:00 PM ET NYK @ UTA - 9:00 PM ET PHI @ PHX - 9:00 PM ET
+Dec 31 - Main Slate - 4 games - 3:00 PM (lineups pending) Main Slate - 5 games - 7:00 PM Main Slate - 3 games - 9:00 PM Dec 31 - Main Slate - 3 games - 8:00 PM (lineups pending) Main Slate - 2 games - 7:30 PM Showdown - HOU @ GSW - 11:00 PM Dec 31 - Showdown - NYK @ PHX - 10:00 PM (lineups pending) Dec 31 - Showdown - BKN @ SAC - 6:00 PM (lineups pending) Showdown - BOS @ CHI - 8:00 PM Dec 31 - Showdown - DEN @ MIN - 4:00 PM (lineups pending) Showdown - HOU @ GSW - 10:00 PM Showdown - NOP @ DET - 7:00 PM Dec 31 - Showdown - NYK @ PHX - 9:00 PM (lineups pending) Dec 31 - Showdown - ORL @ IND - 3:00 PM (lineups pending) Dec 31 - Showdown - SAS @ CHA - 1:00 PM (lineups pending) Dec 31 - Main Slate - 4 games - 3:00 PM (lineups pending) Main Slate - 5 games - 7:00 PM All games (5) NOP @ DET - 7:00 PM ET WSH @ TOR - 7:30 PM ET BOS @ CHI - 8:00 PM ET NYK @ UTA - 9:00 PM ET PHI @ PHX - 9:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **NOP @ DET**
-O/U 219.57:00 PM ET
+O/U 217.57:00 PM ET
 PelicansExpectedAway
-_Implied_**105.0** _Spread_**+9.5**  
+_Implied_**104.0** _Spread_**+9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | DeAndre Jordan  | $3,400  | 8.6  |  
-| PF  | Zion Williamson  | $7,500  | 35.6  |  
-| PG  | Jeremiah Fears  | $6,500  | 31.9  |  
-| SF  | Michael Porter  | $6,700  | 30.1  |  
-| SG  | Jalen Green  | $5,500  | 20.6  |  
+| C  | DeAndre Jordan  | $3,400  | 8.7  |  
+| PF  | Zion Williamson  | $7,100  | 36.2  |  
+| PG  | Jeremiah Fears  | $6,600  | 32.4  |  
+| SF  | Michael PorterQ  | $6,700  | 30.6  |  
+| SG  | Jalen Green  | $5,500  | 22.9  |  
 PistonsExpectedHome
-_Implied_**114.5** _Spread_**-9.5**  
+_Implied_**113.5** _Spread_**-9.5**  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
-| C  | Jalen DurenQ  | $5,600  | 31.8  |  
-| PF  | Ausar Thompson  | $7,400  | 37.8  |  
-| PG  | Daniss Jenkins  | $6,000  | 31.0  |  
-| SF  | Duncan Robinson  | $4,500  | 26.6  |  
-| SG  | Isaiah Joe  | $5,500  | 29.9  |  
+| C  | Jalen DurenQ  | $5,600  | 31.7  |  
+| PF  | Ausar Thompson  | $7,400  | 37.7  |  
+| PG  | Daniss Jenkins  | $6,000  | 30.9  |  
+| SF  | Duncan Robinson  | $4,500  | 26.5  |  
+| SG  | Isaiah Joe  | $5,500  | 29.8  |  
 Starters from RotoWire. A green Confirmed tag means the team's lineup has been announced; Expected means it is RotoWire's projected lineup and can still change before tip-off. Proj = projected fantasy points under each site's NBA scoring. A dash means the player is not on that site's slate. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Implied = team scoring total from the sportsbook line (DraftKings or FanDuel, matching the tab); O/U = game total. Implied and O/U are color coded against the rest of the slate, from red (lowest) through orange and yellow to green (highest).Projections: RotoWire
 ## **NBA DFS Top Value Plays**
 Explore the top value play options by salary tier, plus use the data to build value stacks. Don't forget to take what you learn here to our [DraftKings NBA Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php) and put your top plays to the test. Data is powered by the RotoWire [NBA daily projections](https://www.rotowire.com/basketball/projections.php?type=today). 
@@ -91,16 +91,16 @@ Main slatesMain - 5 games - 7:00 PMMain - 3 games - 9:00 PMMain - 2 games - 7:30
 AllGuardsForwardsCenters  
 | #  | Player  | Opp  | Salary  | Min  | Proj  | Pts / $1K  |  
 | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Duncan RobinsonDET - SG  | vs NOP  | $4,500  | 31  | 26.6  | **5.91**  |  
-| 2  |  Jalen DurenQDET - C  | vs NOP  | $5,600  | 24  | 31.8  | **5.68**  |  
-| 3  |  Paul ReedDET - C  | vs NOP  | $5,100  | 24  | 28.8  | **5.65**  |  
-| 4  |  Neemias QuetaBOS - C  | @ CHI  | $5,500  | 26  | 30.0  | **5.45**  |  
-| 5  |  Isaiah JoeDET - SG  | vs NOP  | $5,500  | 32  | 29.9  | **5.43**  |  
-| 6  |  Will RileyQWSH - SF  | @ TOR  | $3,300  | 25  | 17.8  | **5.40**  |  
-| 7  |  Dominick BarlowPHI - PF  | @ PHX  | $4,000  | 25  | 21.3  | **5.32**  |  
-| 8  |  Miles BridgesPHX - PF  | vs PHI  | $6,500  | 34  | 34.5  | **5.31**  |  
-| 9  |  Ryan DunnPHX - SF  | vs PHI  | $3,700  | 24  | 19.6  | **5.29**  |  
-| 10  |  Ronald HollandDET - PF  | vs NOP  | $3,500  | 18  | 18.3  | **5.24**  |  
+| 1  |  Duncan RobinsonDET - SG  | vs NOP  | $4,500  | 31  | 26.5  | **5.89**  |  
+| 2  |  Jalen DurenQDET - C  | vs NOP  | $5,600  | 24  | 31.7  | **5.66**  |  
+| 3  |  Paul ReedDET - C  | vs NOP  | $5,100  | 24  | 28.7  | **5.63**  |  
+| 4  |  Neemias QuetaBOS - C  | @ CHI  | $5,500  | 26  | 30.0  | **5.46**  |  
+| 5  |  Isaiah JoeDET - SG  | vs NOP  | $5,500  | 32  | 29.8  | **5.41**  |  
+| 6  |  Paul GeorgeBOS - SF  | @ CHI  | $7,000  | 31  | 37.4  | **5.34**  |  
+| 7  |  Miles BridgesPHX - PF  | vs PHI  | $6,500  | 34  | 34.6  | **5.33**  |  
+| 8  |  Ronald HollandDET - PF  | vs NOP  | $3,500  | 18  | 18.3  | **5.23**  |  
+| 9  |  Ace BaileyUTA - SF  | vs NYK  | $5,500  | 33  | 28.6  | **5.19**  |  
+| 10  |  Ryan DunnPHX - SF  | vs PHI  | $3,800  | 24  | 19.6  | **5.17**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -109,7 +109,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 7:00 PM ET · 5 games — 106 players projected Turbo · Today · 7:30 PM ET · 2 games — 44 players projected Night · Today · 9:00 PM ET · 3 games — 68 players projected Today · 7:00 PM ET · NOP@DET single game — 21 players projected Today · 8:00 PM ET · BOS@CHI single game — 22 players projected Today · 10:00 PM ET · HOU@GSW single game — 27 players projected
+Slate Main · Today · 7:00 PM ET · 5 games — 106 players projected Turbo · Today · 7:30 PM ET · 2 games — 43 players projected Night · Today · 9:00 PM ET · 3 games — 62 players projected Main · Thu 12/31 · 3:00 PM ET · 4 games — projections not yet available Night · Thu 12/31 · 8:00 PM ET · 3 games — 33 players projected Today · 7:00 PM ET · NOP@DET single game — 21 players projected Today · 8:00 PM ET · BOS@CHI single game — 22 players projected Today · 10:00 PM ET · HOU@GSW single game — 20 players projected Thu 12/31 · 1:00 PM ET · SAS@CHA single game — projections not yet available Thu 12/31 · 3:00 PM ET · ORL@IND single game — projections not yet available Thu 12/31 · 4:00 PM ET · DEN@MIN single game — projections not yet available Thu 12/31 · 6:00 PM ET · BKN@SAC single game — projections not yet available Thu 12/31 · 9:00 PM ET · NYK@PHX single game — 22 players projected
 TeamAll BOS CHI DET NOP NYK PHI PHX TOR UTA WAS
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -118,27 +118,27 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K−10−50+5+10CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)DunnBaileySarrThomasWadeReedWhiteHuerter
+$3K$4K$5K$6K$7K$8K$9K$10K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)MurrayThomasMissiSarrDunnQuetaAnunoby
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** BOS@CHI, NOP@DET, NYK@UTA, PHI@PHX, WAS@TOR  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Ryan DunnPHX · SF/PF · PHI@PHX  | $3,700  | 4.1  | 19.6  | **34.6**  |   | +10.1  | +26  | 99  |  
-| 2  |  Ace BaileyUTA · SF · NYK@UTA  | $5,500  | 7.9  | 28.6  | **43.1**  |   | +7.1  | +13  | 89  |  
-| 3  |  Alex SarrWAS · C · WAS@TOR  | $5,500  | 4.9  | 26.2  | **40.9**  |   | +4.9  | +23  | 88  |  
-| 4  |  Cam ThomasUTA · PG/SG · NYK@UTA  | $3,700  | 6.8  | 23.3  | **36.3**  |   | +11.8  | +6  | 86  |  
-| 5  |  Dean WadePHI · SF/PF · PHI@PHX  | $3,900  | 2.0  | 16.5  | **29.3**  |   | +3.5  | +25  | 85  |  
-| 6  |  Dejounte MurrayPHX · PG · PHI@PHX  | $5,600  | 8.7  | 29.0  | **43.4**  |   | +6.8  | +11  | 85  |  
-| 7  |  Paul ReedDET · C · NOP@DET  | $5,100  | 10.8  | 28.8  | **43.8**  |   | +10.4  | +5  | 84  |  
-| 8  |  Derrick WhiteBOS · PG · BOS@CHI  | $6,300  | 13.5  | 31.8  | **49.2**  |   | +8.0  | +8  | 84  |  
-| 9  |  Kevin HuerterDET · SG · NOP@DET  | $4,400  | 3.8  | 21.8  | **33.8**  |   | +4.8  | +13  | 81  |  
-| 10  |  Jamal SheadTOR · PG/SG · WAS@TOR  | $4,500  | 6.6  | 22.3  | **35.4**  |   | +5.8  | +6  | 78  |  
-| 11  |  Jordan WalshBOS · SG · BOS@CHI  | $3,600  | 0.8  | 14.5  | **25.0**  |   | +1.2  | +20  | 76  |  
-| 12  |  Will RileyWAS · SF/PF · WAS@TOR  | $3,300  | 3.3  | 17.8  | **28.0**  |   | +6.1  | +3  | 76  |  
-| 13  |  OG AnunobyNYK · PF · NYK@UTA  | $6,000  | 8.1  | 29.5  | **42.9**  |   | +3.6  | +10  | 74  |  
-| 14  |  Tre JohnsonWAS · PG/SG · WAS@TOR  | $3,400  | 0.0  | 13.2  | **22.8**  |   | +0.2  | +21  | 74  |  
-| 15  |  Jeremiah FearsNOP · PG · NOP@DET  | $6,500  | 8.7  | 31.9  | **45.2**  |   | +2.7  | +11  | 73  |  
+| 1  |  Dejounte MurrayPHX · PG · PHI@PHX  | $5,700  | 8.7  | 29.2  | **45.0**  |   | +7.8  | +16  | 93  |  
+| 2  |  Cam ThomasUTA · PG/SG · NYK@UTA  | $3,600  | 6.8  | 23.2  | **37.0**  |   | +12.8  | +10  | 91  |  
+| 3  |  Derrick WhiteBOS · PG · BOS@CHI  | $6,300  | 13.5  | 31.8  | **49.2**  |   | +8.3  | +9  | 87  |  
+| 4  |  Yves MissiNOP · C · NOP@DET  | $3,700  | 2.1  | 16.7  | **28.6**  |   | +3.8  | +20  | 85  |  
+| 5  |  Alex SarrWAS · C · WAS@TOR  | $5,800  | 10.0  | 28.8  | **44.0**  |   | +6.2  | +9  | 85  |  
+| 6  |  Ryan DunnPHX · SF/PF · PHI@PHX  | $3,800  | 4.1  | 19.6  | **31.1**  |   | +5.7  | +7  | 82  |  
+| 7  |  Neemias QuetaBOS · C · BOS@CHI  | $5,500  | 12.5  | 30.0  | **45.5**  |   | +9.5  | +3  | 81  |  
+| 8  |  OG AnunobyNYK · PF · NYK@UTA  | $6,000  | 8.1  | 29.4  | **42.9**  |   | +3.8  | +10  | 80  |  
+| 9  |  Ace BaileyUTA · SF · NYK@UTA  | $5,500  | 7.9  | 28.6  | **41.1**  |   | +5.2  | +7  | 78  |  
+| 10  |  Jordan WalshBOS · SG · BOS@CHI  | $3,600  | 0.8  | 14.5  | **25.0**  |   | +0.8  | +20  | 77  |  
+| 11  |  Josh GiddeyCHI · PG · BOS@CHI  | $7,400  | 11.4  | 32.5  | **48.9**  |   | +1.2  | +13  | 77  |  
+| 12  |  Isaiah JoeDET · SG/SF · NOP@DET  | $5,500  | 13.3  | 29.8  | **45.3**  |   | +9.4  | 0  | 74  |  
+| 13  |  Jalen GreenNOP · PG/SG · NOP@DET  | $5,500  | 6.3  | 22.9  | **36.8**  |   | +0.8  | +12  | 73  |  
+| 14  |  Miles BridgesPHX · PF · PHI@PHX  | $6,500  | 13.0  | 34.6  | **48.0**  |   | +5.9  | +2  | 73  |  
+| 15  |  Kevin HuerterDET · SG · NOP@DET  | $4,400  | 3.8  | 21.7  | **32.3**  |   | +3.1  | +7  | 71  |  
 Show all 89 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:00 PM ET · 5 games slate · 2026-12-30.
 ## **NBA Injury Report**
