@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-wednesday-dec-30-154881 | fetched: 2026-12-30 18:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-wednesday-dec-30-154881 | fetched: 2026-12-30 18:35 ET -->
 
 # Best NBA Bets Today: Player Props and Picks for Wednesday, Dec. 30
 Get the best NBA bets today, with expert player prop picks on rebounds and points, plus odds from top sportsbooks and betting apps for Wednesday's Dec. 30 NBA slate.
@@ -26,21 +26,21 @@ _DraftKings Sportsbook, 3pm ET_
 **Nick Whalen:** With [LeBron James](https://www.rotowire.com/basketball/player/lebron-james-2344) and [Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572) sidelined tonight, I don't mind looking at Maxey's points prop, but I'm more intrigued by the rebounds at 3.5. He's gone over this number in three of his last four games, and without Embiid/LeBron on the court, Maxey averages 1.5 _more_ rebounds per 36 (5.0 per 36). In that same game, I'd also be willing to take a shot on [Anfernee Simons](https://www.rotowire.com/basketball/player/anfernee-simons-4373) O2.5 threes at +149. In terms of usage, Simons sees the biggest boost of any Sixers player without LeBron and Embiid (+7.6%), and he makes 1.4 _more_ threes per 36.
 ![DraftKings](https://objects.kaxmedia.com/auto/o/110477/251023ed06.png)
 NBA Player Prop | PHI @ PHX
-Tyrese Maxey Over 3.5 Rebounds-126
+Tyrese Maxey Over 3.5 Rebounds-106
 **New user offer** Spend $5+ Get $200 in Bonus Bets (Paid Over 21 Days) + 3 Months NBA League Pass On Us!
-[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $3.97](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
+[Claim Offer](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)[Bet $5 to win $4.72](https://dkdfs.sng.link/Avkw3/aea2?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D759119888%26wpcid%3D215072%26wpcn%3DBet5Get200%26wpsrc%3DKax%2520Media%2520%26wpcrid%3D%26wpscn%3D&pcid=215072&pcn=Rotowire)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:01 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:31 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Log in and claim credits on days 7 and 14. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ###  [Jalen Brunson](https://www.rotowire.com/basketball/player/jalen-brunson-4405) over 27.5 points (-104) at Utah Jazz
 _FanDuel, 4:34 PM ET_
 **Alex Barutha** : The Jazz are healthier but still struggling defensively, giving up 122.7 points per 48 minutes across the past 10 games -- the most in the NBA. Brunson hasn't played up to last year's heights but is still averaging 25.7 PPG on the season and 28.2 PPG across his past five. 
 ![FanDuel](https://objects.kaxmedia.com/auto/o/148014/a68085dd6d.png)
 NBA Player Prop | NYK @ UTA
-Jalen Brunson Over 27.5 Points-108
+Jalen Brunson Over 27.5 Points-104
 **New user offer** Get $350 in Bonus Bets when you wager $5 for 7 days ($50 Bonus Bets per day).
-[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $4.63](https://bet.rotowire.com/fanduel/offer/12454)
+[Claim Offer](https://bet.rotowire.com/fanduel/offer/12454)[Bet $5 to win $4.81](https://bet.rotowire.com/fanduel/offer/12454)
 Estimate only. Odds can change and excludes fees.
-Odds as of 6:01 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
+Odds as of 6:31 PM EST. $5 deposit minimum. Bonus bets expire after 7 days. Place a $5 wager daily for seven days to unlock $50 per day. 21+ (18+ in DC, KY, NH and WY) and present in a state where this sportsbook is licensed. New customers only. Terms and conditions apply. Lines and odds subject to change. Gambling problem? Call 1-800-GAMBLER.
 ABOUT THE AUTHORS
 ![Author Image](https://assets.rotowire.com/images/photos/Barutha-Alex.png)
 [ Alex Barutha ](https://www.rotowire.com/writer/alex-barutha-961)

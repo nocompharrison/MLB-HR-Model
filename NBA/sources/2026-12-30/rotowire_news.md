@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-30 18:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-30 18:35 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,90 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Jayden Quaintance](https://www.rotowire.com/basketball/player/jayden-quaintance-6985)[Still without timetable to return](https://www.rotowire.com/basketball/headlines/jayden-quaintance-injury-still-without-timetable-to-return-546367)
+**C** San Antonio Spurs
+Knee
+December 30, 2026
+Quaintance (knee) remains on the [inactive list](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf) for Thursday's game against the Hornets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
+[Koa Peat](https://www.rotowire.com/basketball/player/koa-peat-6988)[Remains sidelined with ankle injury](https://www.rotowire.com/basketball/headlines/koa-peat-injury-remains-sidelined-with-ankle-injury-546366)
+**F** Phoenix Suns
+Ankle
+December 30, 2026
+Peat (ankle) remains on the [inactive list](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf) for Wednesday's game against the 76ers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![SAS](https://assets.rotowire.com/images/teamlogo/basketball/100SAS.png?v=10)
+[Keldon Johnson](https://www.rotowire.com/basketball/player/keldon-johnson-4782)[Still out Thursday](https://www.rotowire.com/basketball/headlines/keldon-johnson-injury-still-out-thursday-546365)
+**F** San Antonio Spurs
+Hamstring
+December 30, 2026
+Johnson (hamstring) [won't play](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf) Thursday against the Hornets.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
+[Dillon Brooks](https://www.rotowire.com/basketball/player/dillon-brooks-4125)[Won't play Wednesday](https://www.rotowire.com/basketball/headlines/dillon-brooks-injury-wont-play-wednesday-546364)
+**F** Phoenix Suns
+Knee
+December 30, 2026
+Brooks (knee) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf) for Wednesday's game against the 76ers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NYK](https://assets.rotowire.com/images/teamlogo/basketball/100NYK.png?v=10)
+[Mohamed Diawara](https://www.rotowire.com/basketball/player/mohamed-diawara-6634)[Remains out Wednesday](https://www.rotowire.com/basketball/headlines/mohamed-diawara-injury-remains-out-wednesday-546363)
+**F** New York Knicks
+Calf
+December 30, 2026
+Diawara (calf) has been [ruled out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf) for Wednesday's game against the Jazz.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
+[Jaylin Williams](https://www.rotowire.com/basketball/player/jaylin-williams-5690)[Set to return Thursday](https://www.rotowire.com/basketball/headlines/jaylin-williams-news-set-to-return-thursday-546362)
+**C** Oklahoma City Thunder
+December 30, 2026
+Williams (illness) is not listed on the injury report for Thursday's game against the Heat, per [Clemente Almanza of USA Today](https://x.com/CAlmanza1007/status/2138413706753278289).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
+[Jaylon Tyson](https://www.rotowire.com/basketball/player/jaylon-tyson-6277)[Still out Thursday](https://www.rotowire.com/basketball/headlines/jaylon-tyson-injury-still-out-thursday-546361)
+**F** Cleveland Cavaliers
+Ankle
+December 30, 2026
+Tyson (ankle) will remain on the [inactive list](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf) for Thursday's game against the Clippers.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Nate Bittle](https://www.rotowire.com/basketball/player/nate-bittle-6608)[Available vs. Washington](https://www.rotowire.com/basketball/headlines/nate-bittle-news-available-vs-washington-546360)
+**C** Toronto Raptors
+December 30, 2026
+Bittle (shin) is available for Wednesday's game against the Wizards, [Zulfi Sheikh of the Locked On Raptors Podcast](https://x.com/zulfi_sheikh/status/2138407088162517479) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Zach Collins](https://www.rotowire.com/basketball/player/zach-collins-4162)[Available Wednesday](https://www.rotowire.com/basketball/headlines/zach-collins-news-available-wednesday-546359)
+**C** Chicago Bulls
+December 30, 2026
+Collins (illness) is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf) for Wednesday's game against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
+[Nic Claxton](https://www.rotowire.com/basketball/player/nic-claxton-4827)[Good to go Wednesday](https://www.rotowire.com/basketball/headlines/nic-claxton-news-good-to-go-wednesday-546358)
+**C** Chicago Bulls
+December 30, 2026
+Claxton is [available](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf) for Wednesday's game against the Celtics.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
+[Immanuel Quickley](https://www.rotowire.com/basketball/player/immanuel-quickley-5201)[Won't play Wednesday](https://www.rotowire.com/basketball/headlines/immanuel-quickley-injury-wont-play-wednesday-546357)
+**G** Toronto Raptors
+Finger
+December 30, 2026
+Quickley (finger) is out for Wednesday's game against the Wizards, [Josh Lewenberg of TSN.ca](https://x.com/JLew1050/status/2138407226989777294) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
 [Franz Wagner](https://www.rotowire.com/basketball/player/franz-wagner-5370)[Remains sidelined](https://www.rotowire.com/basketball/headlines/franz-wagner-injury-remains-sidelined-546355)
 **F** Orlando Magic
@@ -121,88 +205,6 @@ Sengun (right hand sprain) is [questionable](https://ak-static.cms.nba.com/refer
 Rest
 December 30, 2026
 Durant (rest) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf) for Wednesday's game against the Warriors.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![GSW](https://assets.rotowire.com/images/teamlogo/basketball/100GSW.png?v=10)
-[Gary Payton](https://www.rotowire.com/basketball/player/gary-payton-3919)[Questionable Wednesday](https://www.rotowire.com/basketball/headlines/gary-payton-injury-questionable-wednesday-546341)
-**G** Golden State Warriors
-Knee
-December 30, 2026
-Payton (knee) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_30PM.pdf) for Wednesday's game against Houston.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Rui Hachimura](https://www.rotowire.com/basketball/player/rui-hachimura-4778)[Won't play Thursday](https://www.rotowire.com/basketball/headlines/rui-hachimura-injury-wont-play-thursday-546339)
-**F** Denver Nuggets
-Illness
-December 30, 2026
-Hachimura (illness) is out for Thursday's game against Minnesota, per [Harrison Wind of TheDNVR.com](https://x.com/HarrisonWind/status/2138370970444574892).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Jaylen Brown](https://www.rotowire.com/basketball/player/jaylen-brown-3894)[Absent from injury report](https://www.rotowire.com/basketball/headlines/jaylen-brown-news-absent-from-injury-report-546336)
-**F** Philadelphia 76ers
-December 30, 2026
-Brown (hamstring) is not on the injury report for Wednesday's game against Phoenix, [Kris Rhim of ESPN.com](https://x.com/krisrhim1/status/2138365368033034489) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[Joel Embiid](https://www.rotowire.com/basketball/player/joel-embiid-3572)[Won't play Wednesday](https://www.rotowire.com/basketball/headlines/joel-embiid-injury-wont-play-wednesday-546335)
-**C** Philadelphia 76ers
-Ankle
-December 30, 2026
-Embiid (ankle) is out for Wednesday's game against Phoenix, [Kris Rhim of ESPN.com](https://x.com/krisrhim1/status/2138365368033034489) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
-[LeBron James](https://www.rotowire.com/basketball/player/lebron-james-2344)[Won't play Wednesday](https://www.rotowire.com/basketball/headlines/lebron-james-injury-wont-play-wednesday-546334)
-**F** Philadelphia 76ers
-Back
-December 30, 2026
-James (back) is out for Wednesday's game against the Suns, [Noah Levick of NBC Sports Philadelphia](https://x.com/NoahLevick/status/2138364894739304821) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![DEN](https://assets.rotowire.com/images/teamlogo/basketball/100DEN.png?v=10)
-[Derrick Jones](https://www.rotowire.com/basketball/player/derrick-jones-4083)[Won't play Thursday](https://www.rotowire.com/basketball/headlines/derrick-jones-injury-wont-play-thursday-546331)
-**F** Denver Nuggets
-Groin
-December 30, 2026
-Jones (adductor) is out for Thursday's game against Minnesota, per [Brendan Vogt of TheDNVR.com](https://x.com/BrendanVogt/status/2138359435143926004).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![IND](https://assets.rotowire.com/images/teamlogo/basketball/100IND.png?v=10)
-[Blake Wesley](https://www.rotowire.com/basketball/player/blake-wesley-5652)[Scores season-high 12 points](https://www.rotowire.com/basketball/headlines/blake-wesley-news-scores-season-high-12-points-546328)
-**G** Indiana Pacers
-December 30, 2026
-Wesley logged 12 points (4-6 FG, 2-3 3Pt, 2-2 FT), three rebounds and two assists over 14 minutes during Tuesday's 120-118 win over the Clippers.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CHI](https://assets.rotowire.com/images/teamlogo/basketball/100CHI.png?v=10)
-[Caleb Wilson](https://www.rotowire.com/basketball/player/caleb-wilson-6926)[Remains limited off bench](https://www.rotowire.com/basketball/headlines/caleb-wilson-news-remains-limited-off-bench-546327)
-**F** Chicago Bulls
-December 30, 2026
-Wilson ended with eight points (3-11 FG, 2-4 3Pt), four rebounds, two assists, one block and one steal in 19 minutes during Tuesday's 112-111 loss to the Hawks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![MEM](https://assets.rotowire.com/images/teamlogo/basketball/100MEM.png?v=10)
-[Cameron Boozer](https://www.rotowire.com/basketball/player/cameron-boozer-6923)[Held to two points in loss](https://www.rotowire.com/basketball/headlines/cameron-boozer-news-held-to-two-points-in-loss-546326)
-**F** Memphis Grizzlies
-December 30, 2026
-Boozer finished with two points (0-4 FG, 2-2 FT), three rebounds and five assists over 25 minutes during Tuesday's 123-104 loss to the Spurs.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![POR](https://assets.rotowire.com/images/teamlogo/basketball/100POR.png?v=10)
-[Scoot Henderson](https://www.rotowire.com/basketball/player/scoot-henderson-5377)[Role diminishes in victory](https://www.rotowire.com/basketball/headlines/scoot-henderson-news-role-diminishes-in-victory-546325)
-**G** Portland Trail Blazers
-December 30, 2026
-Henderson logged zero points (0-2 FG, 0-1 3Pt), one rebound and one assist in 14 minutes during Tuesday's 132-118 victory over the Nets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![ORL](https://assets.rotowire.com/images/teamlogo/basketball/100ORL.png?v=10)
-[Anthony Black](https://www.rotowire.com/basketball/player/anthony-black-5910)[Struggles with shot in loss](https://www.rotowire.com/basketball/headlines/anthony-black-news-struggles-with-shot-in-loss-546323)
-**G** Orlando Magic
-December 30, 2026
-Black finished with five points (1-7 FG, 0-2 3Pt, 3-4 FT), five rebounds and six assists over 30 minutes during Tuesday's 102-79 loss to Charlotte.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
