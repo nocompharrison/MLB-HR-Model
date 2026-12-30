@@ -1,4 +1,4 @@
-# CBB transcripts | 2026-12-30 | updated 2026-12-30 11:22 ET
+# CBB transcripts | 2026-12-30 | updated 2026-12-30 17:03 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 9 files in CBB/transcripts/2026-12-30:
 CBB/transcripts/2026-12-30/0M01jklQodM_WagerTalk_Big_Ten_SHOWDOWN_in_West_Lafayette_USC_vs_Purdue_Prediction_Picks_Wedn.txt
@@ -13,30 +13,21 @@ CBB/transcripts/2026-12-30/y8ft3yshohw_PickDawgz_College_Basketball_Picks_Predic
 # also filed this run under the slate their titles name: CBB/transcripts/2026-12-29
 
 # this run:
-NEW     CBB/transcripts/2026-12-30/pwfEtEJwI2A_LockedOnCBB_UCLA_SURVIVES_San_Diego_State_in_wild_finish_Louisville_on_upset_alert.txt  (6,368 words)
-DEFER   CBSCollegeBB 7JGLfV7tNzE Why St. John's is the TEAM TO BEAT in the Big East  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
 NOCAPS  CBSCollegeBB DyZRWALkpHY Top College Basketball Stories of 2026  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     CBB/transcripts/2026-12-29/N3lx5pv7vR0_CBSCollegeBB_New_Hampshire_vs_Iowa_State_Full_Game_Highlights.txt  (2,947 words)
-NEW     CBB/transcripts/2026-12-29/s-DoBVeuXco_CBSCollegeBB_How_Darian_DeVries_Has_Indiana_Off_to_a_14_0_Start.txt  (3,659 words)
-NOCAPS  FieldOf68 bYxDle0QSSE REACTION TO TUESDAY'S ACTION! Plus, a deep dive into the ACC  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     CBB/transcripts/2026-12-29/oAvpxCf-I6A_FieldOf68_Who_can_build_the_BEST_group_of_CBB_teams_with_20_to_spend_AUCTION_DRA.txt  (4,337 words)
-NEW     CBB/transcripts/2026-12-29/YaZmFigGUCM_FieldOf68_Miami_is_the_BEST_team_in_the_ACC_OVER_Duke_Canes_start_off_ACC_play.txt  (1,922 words)
-NEW     CBB/transcripts/2026-12-29/vSywcC1r6N4_FieldOf68_Virginia_SURVIVES_at_Clemson_Mallory_and_Lewis_are_the_MOST_underrated.txt  (2,211 words)
+NEW     CBB/transcripts/2026-12-29/7JGLfV7tNzE_CBSCollegeBB_Why_St_John_s_is_the_TEAM_TO_BEAT_in_the_Big_East.txt  (1,047 words)
+NOCAPS  FieldOf68 EUqwmPoJDq0 ACC INSIDER: Florida State's Luke Loucks on the ACC-opening   (no captions; Groq: live stream still processing - audio not final yet)
+NOCAPS  FieldOf68 LFTJD755xfg TOP DOGS: Resetting Expectations, and the change Braylon Mul  (no captions; Groq: live stream still processing - audio not final yet)
+UPCOMING FieldOf68 9BYGf-Bn3zA REACTION TO WEDNESDAY'S ACTION! USC, North Carolina, Louisvi  (not aired yet - scheduled for 12/30/26 10:00PM)
+NEW     CBB/transcripts/2026-12-29/bYxDle0QSSE_FieldOf68_REACTION_TO_TUESDAY_S_ACTION_Plus_a_deep_dive_into_the_ACC_and_much_MO.txt  (18,095 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-30/V6yH2xPTHNo_TCE_College_Basketball_PICKS_ONLY_Wednesday_December_30th_TCE_Trims.txt  (15,778 words)
-NEW     CBB/transcripts/2026-12-30/M5FN8LgWfOY_TCE_College_Basketball_Best_Bets_For_December_30th_Spread_Moneyline_Bettin.txt  (1,019 words)
-NEW     CBB/transcripts/2026-12-30/7h6aPumUuw4_TCE_College_Basketball_Picks_For_December_30th_NCAA_Basketball_Banter_Best.txt  (23,069 words)
+NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-30/0M01jklQodM_WagerTalk_Big_Ten_SHOWDOWN_in_West_Lafayette_USC_vs_Purdue_Prediction_Picks_Wedn.txt  (1,595 words)
-NEW     CBB/transcripts/2026-12-30/KSQjQG6J9uo_WagerTalk_College_Basketball_Picks_Today_Wednesday_Best_Bets_Full_Court_Press_12.txt  (11,054 words, via Groq)
-NEW     CBB/transcripts/2026-12-30/RGfNKLJMBgc_WagerTalk_College_Basketball_Picks_Best_Bets_TODAY_St_John_s_vs_Providence_USC_v.txt  (1,960 words)
-NEW     CBB/transcripts/2026-12-29/XuZKqYRjJ80_WagerTalk_College_Basketball_Picks_Today_Tuesday_Best_Bets_Full_Court_Press_12_2.txt  (11,379 words)
-NOCAPS  WagerTalk yu49VPyzyAU College Basketball Picks Today: Wednesday Best Bets | Full C  (no captions; Groq: live stream still processing - audio not final yet)
+NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-30/mSpnIJ9mnqU_PickDawgz_College_Basketball_Picks_for_Today_12_30_26_Wednesday_Best_College_Bas.txt  (5,434 words)
-NEW     CBB/transcripts/2026-12-30/y8ft3yshohw_PickDawgz_College_Basketball_Picks_Predictions_Today_12_30_26_Ron_s_Bank_Shot_Br.txt  (1,976 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -45,4 +36,3 @@ NONE    channel SlopRules: nothing new in the date window (or everything already
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
-NOTE    deferred videos are picked up automatically on the next scheduled run
