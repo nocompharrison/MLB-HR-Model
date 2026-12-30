@@ -1,27 +1,33 @@
-TITLE	FanDuel lineup plan - 12/30/2026  (built 5:36 PM)			
-READY	10 of 10 entries ready.   |   STACKS FIRED: FantasyLabs (Low-owned consensus build) - details below   |   PLAYING FantasyLabs in Bro Code (6 games). WHY: STACK FIRED - Low-owned consensus build; it is the only stack that fired. Without it: Sims Optimal.			
+TITLE	FanDuel lineup plan - 12/30/2026  (built 6:51 PM)			
+READY	10 of 10 entries ready.   |   STACKS FIRED: AI: League (One star, even build), DraftEdge (6-7 games, stars and cheap) - details below   |   PLAYING AI: Tournament in Bro Code (6 games). WHY: the 4-6 game switch fired - the sources project AI: Tournament 25.1 points higher than Sims Optimal, and 25+ means play AI: Tournament. Without it: Sims Optimal. Sim run: 12/30 18:49.			
 ENTRY	WHY THESE LINEUPS ARE PLAYING			your entries start below this box
-HEAD	BRO CODE PLAYS: FantasyLabs			
-WHY	Reason: a stack fired and no switch did, so the stack lineup replaces the default. Without the stack it would have been Sims Optimal.			
+HEAD	BRO CODE PLAYS: AI: Tournament			
+WHY	Reason: the 4-6 game switch fired - the sources project AI: Tournament 25.1 points higher than Sims Optimal, and 25+ means play AI: Tournament. Without it: Sims			
+WHY	   Optimal. Sim run: 12/30 18:49.			
 HEAD	HOW THE STACK PICK WAS MADE			
-WHY	1. Did a Bro Code switch fire? NO, so a stack can play.			
-WHY	2. How many stacks fired? One: FantasyLabs. Nothing to choose between.			
-WHY	Result: FantasyLabs plays in Bro Code.			
-WHY	How far to trust it: on past nights with no switch, this pick went 5-3 against the default, +8 a night. The highest-price step went 6-2 on 8 nights. Small samples.			
+WHY	1. Did a Bro Code switch fire? YES, it plays AI: Tournament. A switch comes before a stack, so the stack was not used in Bro Code.			
+WHY	   - Why: on past nights when a switch fired, the stack lineup went 2-10 against it, about 29 points worse (11/16-12/27).			
 HEAD	WHAT FIRED, AND WHERE IT PLAYS			
-WHY	FantasyLabs - "Low-owned consensus build" (stack #2 on the list). Was the top lineup on the 5 nights it fired before 12/28.			
-WHY	   - Fired because: games on the slate 6 (needs 6 or more); most expensive player $9,400 (needs $12,300 or less); players at $5,000-7,500 7 (needs 3 or more); total			
-WHY	     ownership 223% (needs 229% or less); players shared with the average other lineup 4.08 (needs 3.70 or more); projection rank 1 (needs 3 or better); players on 7+			
-WHY	     point favorites 2 (needs 2 or less).			
-WHY	   - Plays in: league - already in Bro 🏀 Code 26-27 (NBA Contest 55) (entry 3795240296); tournament - FORCED INTO $150K Wed NBA Shot ($30K to 1st) (entry 3795242388); Max			
-WHY	     moved to entry 3795241539.			
+WHY	AI: League - "One star, even build" (stack #4 on the list). Was the top lineup on the 5 nights it fired before 12/28.			
+WHY	   - Fired because: games on the slate 6 (needs 8 or less); most expensive player $10,300 (needs $9,600 or more); total ownership 269% (needs 156% to 282%); players			
+WHY	     shared with the average other lineup 4.79 (needs 4.30 to 5.50); salary spread $2,003 (needs $2,035 or less).			
+WHY	   - Plays in: league - already in 100-Player Contest ($2 - Top 12 Win) (entry 3795240921); tournament - FORCED INTO $150K Wed NBA Shot ($30K to 1st) (entry 3795242388);			
+WHY	     AI: Tournament left out; Max moved to entry 3795241539.			
+WHY	DraftEdge - "6-7 games, stars and cheap" (stack #15 on the list). Was the top lineup on the 3 nights it fired before 12/28.			
+WHY	   - Fired because: games on the slate 6 (needs 6 to 7); most expensive player $10,300 (needs $11,900 or less); salary spread $1,997 (needs $1,830 or more).			
+WHY	   - Plays in: league - FORCED INTO 100-Player Contest ($1 - Top 12 Win) (entry 3795240417); Market left out; tournament - FORCED INTO $7K Wed NBA Piggy Bank Shot			
+WHY	     (Guaranteed Overlay!) (entry 3795241539); Max left out.			
 WHY	A stack is a checklist for one source. Every fired lineup gets a league and a tournament; only one can play in Bro Code.			
 HEAD	SALARY WATCH (tracking only)			
-WHY	   - FantasyLabs needs a top salary of $12,300 or less (originally $11,700 or less); tonight it is Karl-Anthony Towns at $9,400. Past wins: Domantas Sabonis $9,200			
-WHY	     (10/25), Giannis Antetokounmpo $11,700 (11/08), Deni Avdija $9,400 (12/10), Giannis Antetokounmpo $11,700 (12/18), Stephon Castle $7,500 (12/27).			
-WHY	   - AVG needs a top salary of $9,700 or more (originally $9,400 or more); tonight it is Karl-Anthony Towns at $9,400. PRICED OUT: it won with him at $9,400 (11/25).			
-WHY	     Salary is the ONLY rule it missed. Past wins: Nikola Jokic $11,900 (10/24), Jalen Johnson $9,600 (11/20), Victor Wembanyama $12,700 (11/21), Karl-Anthony Towns			
-WHY	     $9,400 (11/25).			
+WHY	   - AI: League needs a top salary of $9,600 or more (originally $9,300 or more); tonight it is Jayson Tatum at $10,300. Past wins: Cade Cunningham $9,900 (11/12),			
+WHY	     Alperen Sengun $9,400 (11/13), Alperen Sengun $9,800 (11/15), Scottie Barnes $9,300 (11/23), Cooper Flagg $11,500 (12/22).			
+WHY	   - AVG needs a top salary of $9,700 or more (originally $9,400 or more); tonight it is Karl-Anthony Towns at $9,400. PRICED OUT: it won with him at $9,400 (11/25). It			
+WHY	     also missed: total ownership 254% (needs 237% or less); projection rank 2 (needs 5 or more). Past wins: Nikola Jokic $11,900 (10/24), Jalen Johnson $9,600 (11/20),			
+WHY	     Victor Wembanyama $12,700 (11/21), Karl-Anthony Towns $9,400 (11/25).			
+WHY	   - My Projection needs a top salary of $8,900 to $9,300 (originally $8,500 to $9,000); tonight it is Alperen Sengun at $10,000. Salary is the ONLY rule it missed. Past			
+WHY	     wins: Donovan Mitchell $8,600 (10/28), Franz Wagner $8,900 (11/10), Jamal Murray $8,500 (11/11), Donovan Mitchell $9,000 (12/03).			
+WHY	   - DraftEdge needs a top salary of $11,900 or less (originally $11,600 or less); tonight it is Jayson Tatum at $10,300. Past wins: Alperen Sengun $9,800 (11/15),			
+WHY	     Giannis Antetokounmpo $11,600 (11/27), Jalen Johnson $9,500 (12/01).			
 HEAD	TOP-SALARY LIMITS TONIGHT			
 WHY	market-adjusted. The 10 priciest players average $11,300 now (19 nights of prices). Top-salary limits tonight: FantasyLabs $12,300 or less (was $11,700 or less);			
 WHY	   Best 4 Avg $9,600 or more (was $9,300 or more); AI: League $9,600 or more (was $9,300 or more); SportsLine $10,300 or more (was $10,000 or more); AVG $9,700 or more			
@@ -30,21 +36,20 @@ WHY	   $9,000); Max $12,900 or more (was $12,500 or more); Weighted $9,700 or mo
 WHY	How they move: each limit comes from the past wins, converted to tonight's prices with the average price of the 10 most expensive players in the league. One player			
 WHY	   getting pricier does not move them much; the whole market does.			
 HEAD	EVERYTHING ELSE			
-WHY	Leagues: ranked by sheet support (how many sheet lineups share the players). Tournaments: FantasyLabs (7+ games) and Max (4+ games) first, then highest projection			
-WHY	   (average of DFF, FantasyLabs, Best 4).			
+WHY	Leagues: ranked by sheet support (how many sheet lineups share the players). Tournaments: FantasyLabs (7+ games) and Max (4+ games) first, then sheet support.			
 HEAD	WHY EACH ENTRY HAS ITS LINEUP			
-WHY	   - Bro 🏀 Code 26-27 (NBA Contest 55) (entry 3795240296): FantasyLabs. See above.			
-WHY	   - 100-Player Contest (entry 3795240556): Weighted = Best 4 Avg. Leagues pool #1: Weighted = Best 4 Avg (sheet support 52%)			
-WHY	   - 100-Player Contest (entry 3795240559): AVG. Leagues pool #2: AVG (sheet support 50%)			
-WHY	   - 100-Player Contest (entry 3795240562): SportsLine. Leagues pool #3: SportsLine (sheet support 31%)			
-WHY	   - 100-Player Contest (entry 3795240915): DailyFantasyFuel. Leagues pool #4: DailyFantasyFuel (sheet support 46%)			
-WHY	   - 100-Player Contest (entry 3795240918): AI: League. Leagues pool #5: AI: League (sheet support 41%)			
-WHY	   - 100-Player Contest (entry 3795240921): Market. Leagues pool #6: Market (sheet support 39%)			
-WHY	   - 100-Player Contest (entry 3795240417): Sims Optimal. Leagues pool #7: Sims Optimal (sheet support 39%)			
-WHY	   - $150K Wed NBA Shot (entry 3795242388): FantasyLabs. STACK FIRED: FantasyLabs (Low-owned consensus build) -> forced into the highest-paying tournament; Max moved to			
-WHY	     entry 3795241539			
-WHY	   - $7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) (entry 3795241539): Max. Tournaments pool #1: Max (projection 320.1) - moved here from entry 3795242388 to make			
-WHY	     room for the FantasyLabs stack			
+WHY	   - Bro 🏀 Code 26-27 (NBA Contest 55) (entry 3795240296): AI: Tournament. See above.			
+WHY	   - 100-Player Contest (entry 3795240556): AVG = FantasyLabs. Leagues pool #1: AVG = FantasyLabs (sheet support 58%)			
+WHY	   - 100-Player Contest (entry 3795240559): Weighted. Leagues pool #2: Weighted (sheet support 55%)			
+WHY	   - 100-Player Contest (entry 3795240562): SportsLine. Leagues pool #3: SportsLine (sheet support 43%)			
+WHY	   - 100-Player Contest (entry 3795240915): Best 4 Avg. Leagues pool #4: Best 4 Avg (sheet support 52%)			
+WHY	   - 100-Player Contest (entry 3795240918): DailyFantasyFuel. Leagues pool #5: DailyFantasyFuel (sheet support 51%)			
+WHY	   - 100-Player Contest (entry 3795240921): AI: League. STACK FIRED: AI: League (One star, even build) | Leagues pool #6: AI: League (sheet support 50%)			
+WHY	   - 100-Player Contest (entry 3795240417): DraftEdge. STACK FIRED: DraftEdge (6-7 games, stars and cheap) -> forced in; Market left out			
+WHY	   - $150K Wed NBA Shot (entry 3795242388): AI: League. STACK FIRED: AI: League (One star, even build) -> forced into the highest-paying tournament; AI: Tournament left			
+WHY	     out; Max moved to entry 3795241539			
+WHY	   - $7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) (entry 3795241539): DraftEdge. STACK FIRED: DraftEdge (6-7 games, stars and cheap) -> forced into the highest-			
+WHY	     paying tournament; Max left out			
 END				
 ENTRY				
 END				
@@ -52,143 +57,143 @@ ENTRY
 END				
 ENTRY				
 END				
-ENTRY	Bro 🏀 Code 26-27 (NBA Contest 55) ($5, 5/20 entered, LEAGUE)			entry 3795240296
-HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	PLAYING FantasyLabs in Bro Code (6 games). WHY: STACK FIRED - Low-owned consensus build; it is the only stack that fired. Without it: Sims Optimal.			
-ROW	Immanuel Quickley	PG	7500	39.66
-ROW	RJ Barrett	SG	7200	40.10
-ROW	Yaxel Lendeborg	SF	7300	40.27
-ROW	Jabari Smith	PF	5200	30.37
-ROW	Karl-Anthony Towns	C	9400	47.19
-ROW	Trae Young	G/F	7400	38.15
-ROW	Charles Bassey	F/C	5400	31.35
-ROW	Marcus Smart	UTIL	4200	23.48
-ROW	Amen Thompson	UTIL	6400	36.16
-TOTAL	Total		60000	326.72
+ENTRY	Bro 🏀 Code 26-27 (NBA Contest 55) ($5, 6/20 entered, LEAGUE)			entry 3795240296
+HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
+WHY	PLAYING AI: Tournament in Bro Code (6 games). WHY: the 4-6 game switch fired - the sources project AI: Tournament 25.1 points higher than Sims Optimal, and 25+ means play AI: Tournament. Without it: Sims Optimal. Sim run: 12/30 18:49.			
+ROW	Trae Young	PG	7400	37.99
+ROW	Jamal Shead	SG	4200	31.26
+ROW	RJ Barrett	SF	7200	43.47
+ROW	Collin Murray-Boyles	PF	7400	38.69
+ROW	Jakob Poeltl	C	5300	33.48
+ROW	Yaxel Lendeborg	G/F	7300	40.55
+ROW	Karl-Anthony Towns	F/C	9400	47.17
+ROW	Charles Bassey	UTIL	5400	31.15
+ROW	Amen Thompson	UTIL	6400	36.62
+TOTAL	Total		60000	340.37
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240556
-HEAD	Optimal Lineup - Weighted = Best 4 Avg	Pos	Salary	Projection
-WHY	Leagues pool #1: Weighted = Best 4 Avg (sheet support 52%)			
-ROW	Jalen Brunson	PG	8300	42.34
-ROW	Amen Thompson	SG	6400	36.16
-ROW	Yaxel Lendeborg	SF	7300	40.27
-ROW	Lauri Markkanen	PF	6700	35.73
-ROW	Charles Bassey	C	5400	31.35
-ROW	Immanuel Quickley	G/F	7500	39.66
-ROW	RJ Barrett	F/C	7200	40.10
-ROW	Trae Young	UTIL	7400	38.15
-ROW	Reed Sheppard	UTIL	3800	23.51
-TOTAL	Total		60000	327.27
+HEAD	Optimal Lineup - AVG = FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #1: AVG = FantasyLabs (sheet support 58%)			
+ROW	Tyrese Maxey	PG	8900	44.15
+ROW	Amen Thompson	SG	6400	36.62
+ROW	RJ Barrett	SF	7200	43.47
+ROW	Yaxel Lendeborg	PF	7300	40.55
+ROW	Karl-Anthony Towns	C	9400	47.17
+ROW	Trae Young	G/F	7400	37.99
+ROW	Charles Bassey	F/C	5400	31.15
+ROW	Jamal Shead	UTIL	4200	31.26
+ROW	Reed Sheppard	UTIL	3800	24.28
+TOTAL	Total		60000	336.64
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240559
-HEAD	Optimal Lineup - AVG	Pos	Salary	Projection
-WHY	Leagues pool #2: AVG (sheet support 50%)			
-ROW	Jalen Brunson	PG	8300	42.34
-ROW	RJ Barrett	SG	7200	40.10
-ROW	Yaxel Lendeborg	SF	7300	40.27
-ROW	Lauri Markkanen	PF	6700	35.73
-ROW	Karl-Anthony Towns	C	9400	47.19
-ROW	Amen Thompson	G/F	6400	36.16
-ROW	Isaiah Joe	F/C	5500	29.46
-ROW	Charles Bassey	UTIL	5400	31.35
-ROW	Reed Sheppard	UTIL	3800	23.51
-TOTAL	Total		60000	326.11
+HEAD	Optimal Lineup - Weighted	Pos	Salary	Projection
+WHY	Leagues pool #2: Weighted (sheet support 55%)			
+ROW	Jalen Brunson	PG	8300	42.33
+ROW	Amen Thompson	SG	6400	36.62
+ROW	RJ Barrett	SF	7200	43.47
+ROW	Yaxel Lendeborg	PF	7300	40.55
+ROW	Alperen Sengun	C	10000	48.55
+ROW	Trae Young	G/F	7400	37.99
+ROW	Charles Bassey	F/C	5400	31.15
+ROW	Jamal Shead	UTIL	4200	31.26
+ROW	Reed Sheppard	UTIL	3800	24.28
+TOTAL	Total		60000	336.20
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240562
 HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Leagues pool #3: SportsLine (sheet support 31%)			
-ROW	Jalen Brunson	PG	8300	42.34
-ROW	RJ Barrett	SG	7200	40.10
-ROW	Yaxel Lendeborg	SF	7300	40.27
-ROW	AJ Dybantsa	PF	7100	36.26
-ROW	Paul Reed	C	5700	30.97
-ROW	Immanuel Quickley	G/F	7500	39.66
-ROW	Josh Hart	F/C	5800	30.24
-ROW	Brandin Podziemski	UTIL	6700	33.58
-ROW	Gui Santos	UTIL	4300	24.58
-TOTAL	Total		59900	318.00
+WHY	Leagues pool #3: SportsLine (sheet support 43%)			
+ROW	Tyrese Maxey	PG	8900	44.15
+ROW	RJ Barrett	SG	7200	43.47
+ROW	Yaxel Lendeborg	SF	7300	40.55
+ROW	AJ Dybantsa	PF	7100	36.11
+ROW	Alperen Sengun	C	10000	48.55
+ROW	Amen Thompson	G/F	6400	36.62
+ROW	Ja'Kobe Walter	F/C	4400	25.29
+ROW	Gui Santos	UTIL	4300	24.52
+ROW	Jamal Shead	UTIL	4200	31.26
+TOTAL	Total		59800	330.52
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240915
-HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
-WHY	Leagues pool #4: DailyFantasyFuel (sheet support 46%)			
-ROW	Immanuel Quickley	PG	7500	39.66
-ROW	RJ Barrett	SG	7200	40.10
-ROW	Yaxel Lendeborg	SF	7300	40.27
-ROW	Lauri Markkanen	PF	6700	35.73
-ROW	Karl-Anthony Towns	C	9400	47.19
-ROW	Trae Young	G/F	7400	38.15
-ROW	Gui Santos	F/C	4300	24.58
-ROW	Amen Thompson	UTIL	6400	36.16
-ROW	Reed Sheppard	UTIL	3800	23.51
-TOTAL	Total		60000	325.35
+HEAD	Optimal Lineup - Best 4 Avg	Pos	Salary	Projection
+WHY	Leagues pool #4: Best 4 Avg (sheet support 52%)			
+ROW	Devin Booker	PG	8600	43.16
+ROW	RJ Barrett	SG	7200	43.47
+ROW	Jayson Tatum	SF	10300	51.38
+ROW	Yaxel Lendeborg	PF	7300	40.55
+ROW	Charles Bassey	C	5400	31.15
+ROW	Amen Thompson	G/F	6400	36.62
+ROW	Lauri Markkanen	F/C	6700	35.56
+ROW	Jamal Shead	UTIL	4200	31.26
+ROW	Reed Sheppard	UTIL	3800	24.28
+TOTAL	Total		59900	337.43
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240918
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #5: AI: League (sheet support 41%)			
-ROW	Immanuel Quickley	PG	7500	39.66
-ROW	Amen Thompson	SG	6400	36.16
-ROW	RJ Barrett	SF	7200	40.10
-ROW	Yaxel Lendeborg	PF	7300	40.27
-ROW	Jakob Poeltl	C	5300	31.50
-ROW	Keyonte George	G/F	7600	39.03
-ROW	Charles Bassey	F/C	5400	31.35
-ROW	Marcus Smart	UTIL	4200	23.48
-ROW	Tyrese Maxey	UTIL	8900	45.19
-TOTAL	Total		59800	326.73
+HEAD	Optimal Lineup - DailyFantasyFuel	Pos	Salary	Projection
+WHY	Leagues pool #5: DailyFantasyFuel (sheet support 51%)			
+ROW	Keyonte George	PG	7600	38.27
+ROW	Amen Thompson	SG	6400	36.62
+ROW	Yaxel Lendeborg	SF	7300	40.55
+ROW	Lauri Markkanen	PF	6700	35.56
+ROW	Karl-Anthony Towns	C	9400	47.17
+ROW	Trae Young	G/F	7400	37.99
+ROW	RJ Barrett	F/C	7200	43.47
+ROW	Jamal Shead	UTIL	4200	31.26
+ROW	Reed Sheppard	UTIL	3800	24.28
+TOTAL	Total		60000	335.17
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3795240921
-HEAD	Optimal Lineup - Market	Pos	Salary	Projection
-WHY	Leagues pool #6: Market (sheet support 39%)			
-ROW	Tyrese Maxey	PG	8900	45.19
-ROW	VJ Edgecombe	SG	6600	34.34
-ROW	RJ Barrett	SF	7200	40.10
-ROW	Zion Williamson	PF	7700	37.41
-ROW	Paul Reed	C	5700	30.97
-ROW	Jalen Brunson	G/F	8300	42.34
-ROW	Charles Bassey	F/C	5400	31.35
-ROW	Amen Thompson	UTIL	6400	36.16
-ROW	Reed Sheppard	UTIL	3800	23.51
-TOTAL	Total		60000	321.37
+HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
+WHY	STACK FIRED: AI: League (One star, even build) | Leagues pool #6: AI: League (sheet support 50%)			
+ROW	Jamal Shead	PG	4200	31.26
+ROW	RJ Barrett	SG	7200	43.47
+ROW	Ja'Kobe Walter	SF	4400	25.29
+ROW	Jayson Tatum	PF	10300	51.38
+ROW	Jakob Poeltl	C	5300	33.48
+ROW	Yaxel Lendeborg	G/F	7300	40.55
+ROW	Karl-Anthony Towns	F/C	9400	47.17
+ROW	Charles Bassey	UTIL	5400	31.15
+ROW	Amen Thompson	UTIL	6400	36.62
+TOTAL	Total		59900	340.35
 END				
-ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 75/100 entered, LEAGUE)			entry 3795240417
-HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
-WHY	Leagues pool #7: Sims Optimal (sheet support 39%)			
-ROW	Jeremiah Fears	PG	6200	32.18
-ROW	Amen Thompson	SG	6400	36.16
-ROW	Yaxel Lendeborg	SF	7300	40.27
-ROW	Miles Bridges	PF	6400	32.84
-ROW	Alperen Sengun	C	10000	47.51
-ROW	Brandon Williams	G/F	5000	24.57
-ROW	Karl-Anthony Towns	F/C	9400	47.19
-ROW	Charles Bassey	UTIL	5400	31.35
-ROW	Adem Bona	UTIL	3900	19.77
-TOTAL	Total		60000	311.83
+ENTRY	100-Player Contest ($1 - Top 12 Win) ($1, 100/100 entered - full, LEAGUE)			entry 3795240417
+HEAD	Optimal Lineup - DraftEdge	Pos	Salary	Projection
+WHY	STACK FIRED: DraftEdge (6-7 games, stars and cheap) -> forced in; Market left out			
+ROW	Tyrese Maxey	PG	8900	44.15
+ROW	RJ Barrett	SG	7200	43.47
+ROW	Jayson Tatum	SF	10300	51.38
+ROW	Yaxel Lendeborg	PF	7300	40.55
+ROW	Paul Reed	C	5700	31.25
+ROW	Jamal Shead	G/F	4200	31.26
+ROW	AJ Dybantsa	F/C	7100	36.11
+ROW	Charles Bassey	UTIL	5400	31.15
+ROW	Reed Sheppard	UTIL	3800	24.28
+TOTAL	Total		59900	333.59
 END				
-ENTRY	$150K Wed NBA Shot ($30K to 1st) ($6, 24831/29761 entered, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3795242388
-HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
-WHY	STACK FIRED: FantasyLabs (Low-owned consensus build) -> forced into the highest-paying tournament; Max moved to entry 3795241539			
-ROW	Immanuel Quickley	PG	7500	39.66
-ROW	RJ Barrett	SG	7200	40.10
-ROW	Yaxel Lendeborg	SF	7300	40.27
-ROW	Jabari Smith	PF	5200	30.37
-ROW	Karl-Anthony Towns	C	9400	47.19
-ROW	Trae Young	G/F	7400	38.15
-ROW	Charles Bassey	F/C	5400	31.35
-ROW	Marcus Smart	UTIL	4200	23.48
-ROW	Amen Thompson	UTIL	6400	36.16
-TOTAL	Total		60000	326.72
+ENTRY	$150K Wed NBA Shot ($30K to 1st) ($6, 29761/29761 entered - full, guaranteed, $150,000 prizes, TOURNAMENT)			entry 3795242388
+HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
+WHY	STACK FIRED: AI: League (One star, even build) -> forced into the highest-paying tournament; AI: Tournament left out; Max moved to entry 3795241539			
+ROW	Jamal Shead	PG	4200	31.26
+ROW	RJ Barrett	SG	7200	43.47
+ROW	Ja'Kobe Walter	SF	4400	25.29
+ROW	Jayson Tatum	PF	10300	51.38
+ROW	Jakob Poeltl	C	5300	33.48
+ROW	Yaxel Lendeborg	G/F	7300	40.55
+ROW	Karl-Anthony Towns	F/C	9400	47.17
+ROW	Charles Bassey	UTIL	5400	31.15
+ROW	Amen Thompson	UTIL	6400	36.62
+TOTAL	Total		59900	340.35
 END				
-ENTRY	$7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) ($0.05, 97339/120170 entered, guaranteed, $7,000 prizes, TOURNAMENT)			entry 3795241539
-HEAD	Optimal Lineup - Max	Pos	Salary	Projection
-WHY	Tournaments pool #1: Max (projection 320.1) - moved here from entry 3795242388 to make room for the FantasyLabs stack			
-ROW	Tyrese Maxey	PG	8900	45.19
-ROW	RJ Barrett	SG	7200	40.10
-ROW	Bilal Coulibaly	SF	3900	21.80
-ROW	Yaxel Lendeborg	PF	7300	40.27
-ROW	Paul Reed	C	5700	30.97
-ROW	Keyonte George	G/F	7600	39.03
-ROW	Charles Bassey	F/C	5400	31.35
-ROW	Immanuel Quickley	UTIL	7500	39.66
-ROW	Amen Thompson	UTIL	6400	36.16
-TOTAL	Total		59900	324.52
+ENTRY	$7K Wed NBA Piggy Bank Shot (Guaranteed Overlay!) ($0.05, 120170/120170 entered - full, guaranteed, $7,000 prizes, TOURNAMENT)			entry 3795241539
+HEAD	Optimal Lineup - DraftEdge	Pos	Salary	Projection
+WHY	STACK FIRED: DraftEdge (6-7 games, stars and cheap) -> forced into the highest-paying tournament; Max left out			
+ROW	Tyrese Maxey	PG	8900	44.15
+ROW	RJ Barrett	SG	7200	43.47
+ROW	Jayson Tatum	SF	10300	51.38
+ROW	Yaxel Lendeborg	PF	7300	40.55
+ROW	Paul Reed	C	5700	31.25
+ROW	Jamal Shead	G/F	4200	31.26
+ROW	AJ Dybantsa	F/C	7100	36.11
+ROW	Charles Bassey	UTIL	5400	31.15
+ROW	Reed Sheppard	UTIL	3800	24.28
+TOTAL	Total		59900	333.59
 END				
