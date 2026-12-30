@@ -1,20 +1,21 @@
-# NBABets transcripts | 2026-12-29 | updated 2026-12-29 18:56 ET
+# NBABets transcripts | 2026-12-30 | updated 2026-12-30 11:15 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 1 files in NBABets/transcripts/2026-12-29:
-NBABets/transcripts/2026-12-29/phkhFlONJ6k_SportsLine_NBA_Picks_College_Basketball_Bets_NHL_Early_Edge.txt
+# 1 files in NBABets/transcripts/2026-12-30:
+NBABets/transcripts/2026-12-30/LmjTPI-jjTw_ChrisBets_Dec_30th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
-UPCOMING JayMoney 6xphVM6iXNU Late Night Members Show Wednesday Early NBA Picks  (not aired yet - scheduled for 12/30/26 12:30AM)
-NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod Knu9Dg7FceU NBA Wednesday Picks - 12/30/26 | NBA Bets, Player Props and   (not aired yet - scheduled for 12/29/26 9:00PM)
+UPCOMING JayMoney L320mtjOnk4 Wednesday NBA Talk With Jay & Shark 12/30/26 Free NBA Picks  (not aired yet - scheduled for 12/30/26 1:00PM)
+NEW     NBABets/transcripts/2026-12-30/LmjTPI-jjTw_ChrisBets_Dec_30th_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (4,386 words)
+UPCOMING NBAGamblingPod Pp_HOMqtPCo NBA Thursday Picks - 12/31/26 | NBA Bets, Player Props and P  (not aired yet - scheduled for 12/30/26 9:00PM)
+NOCAPS  NBAGamblingPod Knu9Dg7FceU NBA Wednesday Picks - 12/30/26 | NBA Bets, Player Props and   (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-UPCOMING ActionNetwork KRW7RlRiu9k Top NBA Picks, Player Props & Best Bets for Wednesday 12/30!  (not aired yet - scheduled for 12/29/26 11:00PM)
+UPCOMING ActionNetwork 2R97ad4g-nE Top NBA Picks, Player Props & Best Bets for Thursday 12/31!   (not aired yet - scheduled for 12/30/26 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine U71_CF7qEvE College Football Playoff Picks + NBA Bets + NHL | Early Edge  (not aired yet - scheduled for 12/30/26 10:00AM)
+NONE    channel SportsLine: nothing new in the date window (or everything already saved)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
