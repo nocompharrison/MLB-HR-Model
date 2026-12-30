@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-30 11:18 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-30 17:02 ET -->
 
 
 ---
@@ -117,327 +117,708 @@ Fordham vs. Saint Louis
 Right Arrow
 Duke vs. Georgia Tech
 ### Top Stories
-[![Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Toledo-Michigan-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
+[![St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
+[St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
 Colby Marchio
-19 mins ago
-[![Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/BS-ND.png)](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
+2 hours ago
+[![USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/USC-vs-Purdue-12.30.26.jpg)](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
-Sean Paul
-16 mins ago
-[![Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+[USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
+Greg Waddell
+10 hours ago
+[![Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+[Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
+Ryan Minion
+9 hours ago
+[![Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+Carter Elliott
+9 hours ago
+[![Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
 Action Network Staff
-15 mins ago
-[![Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Cal-UNC-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
+2 hours ago
+[![3 College Basketball Picks for Wednesday’s Small-School Games](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-30T154316.962.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
 NCAAB
-[Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
-Charlie Disturco
-6 hours ago
-[![Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/SHOLLO.png)](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-Action Network Staff
-6 hours ago
-[![St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-Colby Marchio
-5 hours ago
+[3 College Basketball Picks for Wednesday’s Small-School Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
+Ian Undery
+2 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a3dce3c5-a61a-4213-9f3b-6581bffb8cdb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f6bd9137-d8bb-4d39-99eb-c28f3205299f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a3dce3c5-a61a-4213-9f3b-6581bffb8cdb&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f6bd9137-d8bb-4d39-99eb-c28f3205299f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=48d6d15b-15f8-4227-adbf-aa9c376f3c47&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f6bd9137-d8bb-4d39-99eb-c28f3205299f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-30&tw_engaged_ms=7403&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=48d6d15b-15f8-4227-adbf-aa9c376f3c47&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f6bd9137-d8bb-4d39-99eb-c28f3205299f&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-30&tw_engaged_ms=7403&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=80168b1b-be3e-4b3b-9ca3-bbbc1e821699&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c4824a88-5a70-4de2-bd3c-c82eadfdd442&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=80168b1b-be3e-4b3b-9ca3-bbbc1e821699&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c4824a88-5a70-4de2-bd3c-c82eadfdd442&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6e70f3ae-2f58-4161-8db5-a2eeea0b6c4d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c4824a88-5a70-4de2-bd3c-c82eadfdd442&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-30&tw_engaged_ms=7609&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6e70f3ae-2f58-4161-8db5-a2eeea0b6c4d&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c4824a88-5a70-4de2-bd3c-c82eadfdd442&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-4-ncaab-picks-wednesday-december-30&tw_engaged_ms=7609&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
 ---
-## SOURCE: https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30
+## SOURCE: https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday
+# St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 [Colby Marchio](https://www.actionnetwork.com/article/author/cmaricho)
 Betting Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 30, 2026, 11:01 AM EST
+Dec 30, 2026, 02:43 PM EST
 Updated:
-Dec 30, 2026, 11:01 AM EST
+Dec 30, 2026, 02:43 PM EST
 Credit:
-Rick Osentoski-Imagn Images. Pictured: Trey McKenney and Elliot Cadeau
+Brad Penner-Imagn Images. Pictured: St. John’s Red Storm mascot.
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Toledo Rockets take on the Michigan Wolverines in Ann Arbor, Michigan. Tip-off is set for 12 p.m. ET on BTN.
-Michigan is favored by 24.5 points on the spread with a moneyline of -5200. The total is set at 167.5 points.
-Here’s my **Toledo vs. Michigan prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
+The St. John's Red Storm take on the Providence Friars in Providence, RI. Tip-off is set for 6 p.m. ET on Fox Sports 1.
+St. John's is favored by 3.5 points on the spread with a moneyline of -167. The total is set at 155.5 points.
+Here’s my **St. John's vs. Providence prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
 * * *
-## Toledo vs Michigan Prediction
-**Pick: Michigan Team Total Over 94.5 (Play to 96.5)**
-My**Toledo vs Michigan best bet** is on the Wolverines to clear their team total. Find the best lines on our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+## St. John's vs Providence Prediction
+**Pick:[St. John's -4.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId\[0\]=ML3374980638&context=action-articles) (Play to -6.5)**
+My**St. John's vs Providence best bet** is on the Red Storm to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Toledo vs Michigan Odds, Spread
-[![Toledo Logo](https://static.sprtactn.co/teamlogos/ncaab/100/told.png)](https://www.actionnetwork.com/ncaab/odds/toledo-rockets)
+## St. John's vs Providence Odds, Spread
+[![St. John's Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sju.png)](https://www.actionnetwork.com/ncaab/odds/st-johns-red-storm)
 Wednesday, Dec 30
-12 p.m. ET
-BTN
-[![Michigan Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines)  
-| Toledo Odds |  
+6 p.m. ET
+Fox Sports 1
+[![Providence Logo](https://static.sprtactn.co/teamlogos/ncaab/100/prov.png)](https://www.actionnetwork.com/ncaab/odds/providence-friars)  
+| St. John's Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +24.5 -110  |  167.5 -109o / -111u  | +2200  |  
-| Michigan Odds |  
+|  -3.5 -106  |  155.5 -107o / -113u  | -167  |  
+| Providence Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -24.5 -110  |  167.5 -109o / -111u  | -5200  |  
+|  +3.5 -114  |  155.5 -107o / -113u  | +138  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Toledo vs Michigan spread:** Toledo +24.5 (-110), Michigan -24.5 (-110)
-  * **Toledo vs Michigan over/under:** 167.5 (-109o / -111u)
-  * **Toledo vs Michigan moneyline:** Toledo +2200, Michigan -5200
+  * **St. John's vs Providence spread:** St. John's -3.5 (-106), Providence +3.5 (-114)
+  * **St. John's vs Providence over/under:** 155.5 (-107o / -113u)
+  * **St. John's vs Providence moneyline:** St. John's -167, Providence +138
 
 
 * * *
-## Toledo vs Michigan College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/told.png)
-### Toledo Basketball
-What happened to the game that I loved? Why was most of the conference action for the [Toledo Rockets](https://www.actionnetwork.com/ncaab/odds/toledo-rockets) in December? _Massive sigh._ I digress.
-The Rockets have had a fairly tame schedule up to this point, mostly playing teams outside the top 115.
-Currently sitting at 6-6, can this Toledo team — which ranks in the bottom 100 in rebounding, offensive free-throw rate, free-throw percentage and 3-point rate — make some noise against a [Michigan](https://www.actionnetwork.com/ncaab/odds/michigan-wolverines) team that has completely owned opponents outside the top 100?
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)
-### Michigan Basketball
-It has been a bumpy first season under Mike Boynton, with the Wolverines going 2-5 against top-100 opponents.
-Their only two wins came against [Louisville](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals) after Thanksgiving and [Marquette](https://www.actionnetwork.com/ncaab/odds/marquette-golden-eagles) earlier in the season.
-The five losses came against [UConn](https://www.actionnetwork.com/ncaab/odds/connecticut-huskies), [Villanova](https://www.actionnetwork.com/ncaab/odds/villanova-wildcats), [Creighton](https://www.actionnetwork.com/ncaab/odds/creighton-bluejays), [Miami](https://www.actionnetwork.com/ncaab/odds/miami-fl-hurricanes) and [Rutgers](https://www.actionnetwork.com/ncaab/odds/rutgers-scarlet-knights).
-Michigan has [Washington](https://www.actionnetwork.com/ncaab/odds/washington-huskies), [Nebraska](https://www.actionnetwork.com/ncaab/odds/nebraska-cornhuskers) and [Purdue](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers) on deck after this game.
-Will the Wolverines take the Rockets seriously and use this matchup to knock the cobwebs off following the holiday break, or will they already have their eyes on Saturday?
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/told.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/mich.png)
-## Toledo vs. Michigan Pick, Betting Analysis
-The Rockets' toughest test before this matchup came against [Michigan State](https://www.actionnetwork.com/ncaab/odds/michigan-state-spartans) on Nov. 5. We're pushing 2027, folks!
-Sure, teams might come back from the holiday break a tad sluggish, but both squads like to run, and Michigan is the most notable, as the Wolverines are the second-fastest team in the country inside their home gym.
-On top of that, the Wolverines rank 51st in adjusted offensive efficiency, excelling at scoring inside while ranking second in 2-point percentage inside their home gym.
-Toledo may have an honest defense, but again, who have the Rockets played? Over the last month, they've mostly dueled other MAC teams. Haslametrics ranks the Rockets 195th in strength of schedule, while Michigan sits 27th.
-With Michigan having to host Washington on Saturday, I don't want to trust the Wolverines to cover the spread in this one.
-However, with how fast both teams will want to play, there should be plenty of scoring opportunities for Michigan.
-**Pick: Michigan Team Total Over 94.5 (Play to 96.5)**
+## St. John's vs Providence College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sju.png)
+### St. John's Basketball
+Rick Pitino's boys never disappoint, and the unit he's created this season has been a joy to watch. The [Red Storm](https://www.actionnetwork.com/ncaab/odds/st-john's-red-storm) are currently 12-2 on the campaign, with wins over [Syracuse](https://www.actionnetwork.com/ncaab/odds/syracuse-orange), [Oregon](https://www.actionnetwork.com/ncaab/odds/oregon-ducks), [Iowa State](https://www.actionnetwork.com/ncaab/odds/iowa-hawkeyes), [Arizona](https://www.actionnetwork.com/ncaab/odds/arizona-wildcats), [DePaul](https://www.actionnetwork.com/ncaab/odds/depaul-blue-demons) and Seton Hall.
+St. John's two losses came against Pitino's former program — [Louisville](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals) — and [Alabama](https://www.actionnetwork.com/ncaab/odds/alabama-crimson-tide).
+Sitting undefeated in conference play and already showing it can hang with some of the best teams in the conference, will St. John's roll through the Friars on the road?
+This will mark the team's second true road game of the season, but the Red Storm have had plenty of neutral-site matchups to prepare for the hostile environment.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/prov.png)
+### Providence Basketball
+Already 1-1 in Big East play this season, beating [Butler](https://www.actionnetwork.com/ncaab/odds/butler-bulldogs) and losing to [Villanova](https://www.actionnetwork.com/ncaab/odds/villanova-wildcats), the [Friars](https://www.actionnetwork.com/ncaab/odds/providence-friars) will be aiming to rise above .500 after Wednesday night's duel with St. John's.
+Despite its winning record, this Providence team is pretty underwhelming. Aside from its elite-rated defense, the offense has a plethora of flaws that a team like St. John's will happily exploit.
+If the Friars are unable to protect the basketball, get to the free-throw line or knock down shots from deep — they attempt 3-pointers at the 36th-highest rate in the country — how will Bryan Hodgson's boys stay alive in this one?
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sju.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/prov.png)
+## St. John's vs. Providence Pick, Betting Analysis
+Fine! I will take the bait, if that is what this line is, because it stinks.
+Sure, Providence is inside the top 75 on Bart Torvik, has endured a pretty tough schedule and is 7-0 at home. Plus, playing at The AMP is never an easy task, but it's still winter break, so how rowdy will the die-hards really be?
+One major concern with the Friars this season is their inability to cover, as they are currently 4-10 against the spread. That's a major sign of playing below expectations.
+Could this be a spot for Hodgson's teams to get off to a hot start in conference play? Sure, but I'm trusting what I'm seeing through the first half of the season.
+That brings me to Providence's major issues with turning the ball over, getting to the line, keeping opponents off the line and scoring from deep and inside the paint. They rank in the bottom 105 nationally in all of those categories.
+St. John's defensive numbers have nosedived away from home. The Red Storm are still inside the top 100 in defensive efficiency, but defending the interior has been a struggle. However, their offense has been immaculate, ranking in the top 100 in nearly every category.
+I'm sure this line will only climb, but the Red Storm have already shown they can play on the road in the Big East after beating Seton Hall last week.
+I think they can get through the Friars.
+**Pick:[St. John's -4.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId\[0\]=ML3374980638&context=action-articles) (Play to -6.5)**
 * * *
-### How To Watch Toledo vs Michigan
+### How To Watch St. John's vs Providence
 Location:
-Crisler Center in Ann Arbor, MI
+Amica Mutual Pavilion in Providence, RI
 Date:
 Wed, Dec 30
 Tipoff Time:
-12:00 PM EST
+6:00 PM EST
 TV/Streaming:
-BTN
-Toledo vs Michigan is scheduled for 12:00 PM EST live from Crisler Center on Wednesday. The game will be broadcast on BTN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftoledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=Toledo%20vs%20Michigan%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftoledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftoledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
+Fox Sports 1
+St. John's vs Providence is scheduled for 6:00 PM EST live from Amica Mutual Pavilion on Wednesday. The game will be broadcast on Fox Sports 1.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fst-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=St.%20John%E2%80%99s%20vs%20Providence%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fst-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fst-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
 ![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
 About the Author
 Colby Marchio • Betting Analyst
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Toledo vs Michigan Prediction
+St. John's vs Providence Prediction
 Right Arrow
-Toledo vs Michigan Odds, Spread
+St. John's vs Providence Odds, Spread
 Right Arrow
-Toledo vs Michigan College Basketball Preview
+St. John's vs Providence College Basketball Preview
 Right Arrow
-Toledo Basketball
+St. John's Basketball
 Right Arrow
-Michigan Basketball
+Providence Basketball
 Right Arrow
-Toledo vs. Michigan Pick, Betting Analysis
+St. John's vs. Providence Pick, Betting Analysis
 Right Arrow
-How To Watch Toledo vs Michigan
+How To Watch St. John's vs Providence
 ### Top Stories
 [![College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/scott-cross.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
 Greg Waddell
-11 hours ago
-[![Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/BS-ND.png)](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
+Dec 29, 2026 EST
+[![USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/USC-vs-Purdue-12.30.26.jpg)](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
-Sean Paul
-16 mins ago
-[![Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+[USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
+Greg Waddell
+10 hours ago
+[![Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+[Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
+Ryan Minion
+9 hours ago
+[![Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+Carter Elliott
+9 hours ago
+[![Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
 Action Network Staff
-15 mins ago
-[![Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Cal-UNC-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
+2 hours ago
+[![3 College Basketball Picks for Wednesday’s Small-School Games](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-30T154316.962.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
 NCAAB
-[Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
-Charlie Disturco
-6 hours ago
-[![Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/SHOLLO.png)](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-Action Network Staff
-6 hours ago
-[![St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-Colby Marchio
-5 hours ago
+[3 College Basketball Picks for Wednesday’s Small-School Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
+Ian Undery
+2 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=201f4ab2-bef2-4759-9ef0-3564e56ff605&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4d993c46-5f8c-4d62-9490-9c0b8269bbe5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftoledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=201f4ab2-bef2-4759-9ef0-3564e56ff605&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4d993c46-5f8c-4d62-9490-9c0b8269bbe5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftoledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f3b87d5e-cf02-4ad8-99c3-d6a028c12c71&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4d993c46-5f8c-4d62-9490-9c0b8269bbe5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftoledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7494&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f3b87d5e-cf02-4ad8-99c3-d6a028c12c71&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4d993c46-5f8c-4d62-9490-9c0b8269bbe5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Ftoledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7494&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=7d3e15b8-1bb7-4e84-9e93-92b00ed32cae&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c5d01b3a-214a-4b7b-96bc-de31f6180caa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fst-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=7d3e15b8-1bb7-4e84-9e93-92b00ed32cae&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c5d01b3a-214a-4b7b-96bc-de31f6180caa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fst-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f6111b19-26e7-47b5-9bfd-399f07173fc8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c5d01b3a-214a-4b7b-96bc-de31f6180caa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fst-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7631&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f6111b19-26e7-47b5-9bfd-399f07173fc8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=c5d01b3a-214a-4b7b-96bc-de31f6180caa&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fst-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7631&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
 ---
-## SOURCE: https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30
+## SOURCE: https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
-[Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
-Staff Writer
+# USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30
+![Author Profile](https://images.actionnetwork.com/blog/2024/08/gwaddell-150x150.jpg)
+[Greg Waddell](https://www.actionnetwork.com/article/author/greg-waddell)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 30, 2026, 11:03 AM EST
+Dec 30, 2026, 06:11 AM EST
 Updated:
-Dec 30, 2026, 11:03 AM EST
+Dec 30, 2026, 06:11 AM EST
 Credit:
-USA TODAY Network via Reuters Connect. Pictured: Braeden Shrewsberry (Notre Dame)
+Photo Credit: Kayla Wolf-Imagn Images  
+Pictured: Caden Pierce reacts to scoring a three-point basket
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Stanford Cardinal take on the Notre Dame Fighting Irish in South Bend, IN. Tip-off is set for 2 p.m. ET on ACC Network.
-Notre Dame is favored by -5.5 points on the spread with a moneyline of -239. The total is set at 141.5 points.
-Here’s my **Stanford vs. Notre Dame prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
+The USC Trojans take on the Purdue Boilermakers in West Lafayette, IN. Tip-off is set for 6 p.m. ET on BTN.
+Purdue is favored by -1.5 points on the spread with a moneyline of -132. The total is set at 144.5 points.
+Here’s my **USC vs. Purdue prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
 * * *
-## Stanford vs Notre Dame Prediction
-**Pick:[ Notre Dame -5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId\[0\]=ML3374980555&context=action-articles)**
-My**Stanford vs Notre Dame best bet** is on the Fighting Irish to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+## USC vs Purdue Prediction
+**Pick:[Purdue ML -132](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3374980610&context=action-articles)**
+My**USC vs Purdue best bet** is on the Boilermakers to win outright. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Stanford vs Notre Dame Odds, Spread
-[![Stanford Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sta.png)](https://www.actionnetwork.com/ncaab/odds/stanford-cardinal)
+## USC vs Purdue Odds
+[![USC Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usc.png)](https://www.actionnetwork.com/ncaab/odds/usc-trojans)
 Wednesday, Dec 30
-2 p.m. ET
-ACC Network
-[![Notre Dame Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nd.png)](https://www.actionnetwork.com/ncaab/odds/notre-dame-fighting-irish)  
-| Stanford Odds |  
+6 p.m. ET
+BTN
+[![Purdue Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers)  
+| USC Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  +5.5 -110  |  141.5 -107o / -113u  | +195  |  
-| Notre Dame Odds |  
+|  +1.5 -102  |  144.5 -110o / -110u  | +110  |  
+| Purdue Odds |  
 | --- |  
 | Spread  | Total  | Moneyline  |  
-|  -5.5 -110  |  141.5 -107o / -113u  | -239  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Stanford vs Notre Dame spread:** Stanford +5.5 (-110), Notre Dame -5.5 (-110)
-  * **Stanford vs Notre Dame over/under:** 141.5 (-107o / -113u)
-  * **Stanford vs Notre Dame moneyline:** Stanford +195, Notre Dame -239
+|  -1.5 -120  |  144.5 -110o / -110u  | -132  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **USC vs Purdue spread:** USC +1.5 (-102), Purdue -1.5 (-120)
+  * **USC vs Purdue over/under:** 144.5 (-110o / -110u)
+  * **USC vs Purdue moneyline:** USC +110, Purdue -132
 
 
 * * *
-## Stanford vs Notre Dame College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sta.png)
-### Stanford Basketball
-Kyle Smith is one of the more underrated coaches in the country. He has an incredible eye for talent and just finds a way to field competitive teams year in and year out.
-The [Cardinal](https://www.actionnetwork.com/ncaab/odds/stanford-cardinal) enter this contest with a 10-4 record, but they lack quality wins, as their best came against [UC Irvine](https://www.actionnetwork.com/ncaab/odds/uc-irvine-anteaters) (No. 101 in KenPom).
-Defense is Stanford’s strength, ranking 39th in defensive efficiency. It has exceptional length (46th in average height), which helps it hold teams to 46% shooting on 2-pointers.
-Smith’s defensive DNA has translated into tougher matchups, holding Texas A&M and [Saint Louis](https://www.actionnetwork.com/ncaab/odds/saint-louis-billikens) to fewer than 1.00 points per possession. The only top-100 team to score more was [Colorado](https://www.actionnetwork.com/ncaab/odds/colorado-buffaloes) with 1.11 points per possession.
-The other end of the floor has been an issue for the Cardinal. They rank 155th in offensive efficiency and shoot just 29% from deep. You’d expect a team with their length to do well on the offensive glass, but they grab offensive boards just 30.4% of the time.
-Another issue is their lack of free throws, ranking 279th in free-throw rate.
-Two Stanford players average double-digit points. Julius Price leads Stanford with 16.1 points on 47% shooting.
-The other is Nick Townsend, a skilled forward who averages 13.9 points with seven rebounds and 4.4 assists per game. They could use a third player to help those two out.
-![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
-[Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
-Last 30d: 23-12-1 (+10.9u)
+## USC vs Purdue College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usc.png)
+### USC Basketball
+[USC](https://www.actionnetwork.com/ncaab/odds/usc-trojans) is off to an impressive 13-1 start in 2026-27, and Eric Musselman appears to be headed toward some redemption following his most disappointing season yet.
+The 2025-26 Trojans lost eight consecutive games to close the season, limping to an 18-14 finish after once appearing to be an NCAA Tournament lock.
+This season's team took a significant step forward — on paper. Don't forget that the 2025-26 Trojans also began the season 12-1 at the end of December.
+While this season's version has a [Texas Tech](https://www.actionnetwork.com/ncaab/odds/texas-tech-red-raiders) win to bolster its resume, it still carries just an 0-1 record vs. KenPom top-25 opponents, with only a four-point loss to [Utah State](https://www.actionnetwork.com/ncaab/odds/utah-state-aggies) to hang its hat on.
+A trip to Mackey Arena will test any team's togetherness and focus — just ask [Tennessee](https://www.actionnetwork.com/ncaab/odds/tennessee-volunteers), another team deep on highly-paid talent but low on fit. The Boilermakers ran the Vols out of the gym by 27 points in front of their home fans.
+The USC offense relies on two extremely high-volume tough shot-makers. [Alijah Arenas](https://www.actionnetwork.com/ncaab/players/alijah-arenas-319891-g) and [Rodney Rice](https://www.actionnetwork.com/ncaab/players/rodney-rice-219731-g) combine to average 38.4 points per game, and both can take over a game whenever they want to.
+Like any Musselman team in recent years, you should come to expect the unexpected. Rice has missed three of the last four games, and Arenas was scratched alongside him in their most recent win over [Western Michigan](https://www.actionnetwork.com/ncaab/odds/western-michigan-broncos).
+If either, or both, are unavailable for this game, that's a huge advantage for [Purdue](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers). But even if both return, as expected, Purdue deserves a longer look.
+We simply don't have enough data points yet on whether or not this USC team is for real.
+And while Purdue is not a great team in its own right, it has taken some serious steps forward in recent weeks.
+![Greg Waddell](https://s3.amazonaws.com/tan-user-assets/profile_images/260262/1755956453634-b3efbd7290eb4375a500d0e50e260e2b.jpg)
+[Greg Waddell](https://www.actionnetwork.com/picks/profile/gwizzy12)
+Last 30d: 8-8-0 (-0.8u)
 Follow
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nd.png)
-### Notre Dame Basketball
-[Notre Dame](https://www.actionnetwork.com/ncaab/odds/notre-dame-fighting-irish) is one of the best pleasant surprises in the country. The Fighting Irish jumped from No. 84 in KenPom to No. 53 right now.
-The Fighting Irish have a prolific offense, ranking 27th in offensive efficiency. Their DNA is shooting, as they attempt 3s at a 45% rate and hit 40% of them (6th).
-Three of the five starters shoot better than 43% from deep. Braeden Shrewsberry, the team’s leading scorer with 17 points per game, drills 43% from deep.
-Their best overall player is Brady Koehler, a matchup nightmare with his 6-foot-10 athletic frame, and he shoots 44% from deep. Ethan Roberts is the third in that group with his 43.5% shooting from downtown.
-The one who sets them up is Braeden Smith, a floor general who loves to get into the lane. He’s not a shooter himself, but he knows how to find his teammates and control the game.
-With how good Notre Dame’s offense is, it doesn’t have to be elite on the defensive end. But if the Irish can improve from 105th in defensive efficiency, it would put less pressure on their offense.
-Although Notre Dame is 133rd in 2-point defense and 161st in 3-point defense, it helps itself by giving up offensive boards just 26% of the time.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/sta.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nd.png)
-## Stanford vs. Notre Dame Pick, Betting Analysis
-I really like this Notre Dame team, and I don’t think Stanford has the offensive weapons to hang with the Irish.
-Neither team plays fast, as the Cardinal rank 326th in adjusted tempo while Notre Dame is 232nd.
-To me, that favors Notre Dame more due to Micah Shrewsberry’s sharp play calling in the half-court.
-When he can draw up a play or let Smith do his thing, Notre Dame is very difficult to stop.
-The Cardinal were able to limit Saint Louis and Texas A&M from deep earlier this season, leading to them covering the spread. I just think Notre Dame is in a different category shooting-wise.
-Plus, it’s the first road game of ACC play, which is always a challenge.
-**Pick:[ Notre Dame -5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId\[0\]=ML3374980555&context=action-articles)**
+![USC](https://static.sprtactn.co/teamlogos/ncaab/100/usc.png)
+![PUR](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
+USC @ Purdue Picks
+Today
+/
+6:00 PM on BTN
+•
+7.5k bets
+PUR -2.5
+-109 (1u)
+Copy Bet
+USC’s two high-volume superstars Alijah Arenas and Rodney Rice were both held out of the Trojans' most recent win over Western Michigan, and it has been a full 11 days since either has suited up. Their status is unknown — Rice has a bone bruise in his knee and Arenas has a shoulder injury. If either (or both) miss this game, this is a misprice in favor of Purdue, but even if both are full-go, I like the matchup for the Boilermakers. A season ago, USC ended December with a 12-1 record before imploding in conference play and losing eight straight games to close the season. This season’s Trojans squad is 13-1, but they have just one win over a top-60 opponent to date. Against Purdue, USC’s already heavy-midrange shot diet will be pushed to the extreme. Purdue has the fifth-best average 2-point distance defense in the sport, largely thanks to Daniel Jacobsen anchoring the paint. Matt Painter will gladly exchange mid-range 2-pointers for open triples at home, and with Luke Ertel and Antione West Jr. now with the keys to the offense, that formula favors the Boilermakers. We have seen Purdue blitz one highly-paid, top-heavy talented roster with fit questions once already (Tennessee). Time for another.
+More
+![ORE](https://static.sprtactn.co/teamlogos/ncaab/100/ore.png)
+![OSU](https://static.sprtactn.co/teamlogos/ncaab/100/osu.png)
+Oregon @ Ohio State Picks
+Today
+/
+4:00 PM on BTN
+•
+6.2k bets
+OSU -9.5
+-106 (1u)
+Copy Bet
+I always like to fade the West Coast Big Ten teams coming east whenever there is a matchup that seems conducive to it, and this one qualifies. Oregon lost six straight eastbound conference road games last season, and this will be its first game of 2026-27 outside of the Pacific Time Zone. Waiting for the Ducks in Columbus is a desperate Ohio State team with a better collection of talent than its record indicates — like every Jake Diebler team before them. Ohio State has lost four games by eight or less points, including games against Vanderbilt and Kansas that have aged well. The Ohio State scout starts and ends with John Mobley Jr., who is sensational, and should be licking his chops at the Oregon guards. Oregon ranks 115th in adjusted defensive efficiency, and the Ducks don’t put much pressure on star guards like Mobley. They rarely force turnovers, and have gotten killed from 3-point range all season long. Expect that to continue, and the Buckeyes to steal some much-needed analytical style points in the process.
+More
+See All
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
+### Purdue Basketball
+You would never be able to tell from the eye test alone, but this Purdue team has been pretty stellar in two categories on the defensive end this season, and both map directly to frustrating USC.
+For starters, Purdue comes into this contest ranked first nationally in defensive rebounding percentage. The Boilers task their guards with crashing the boards aggressively, and [Caden Pierce](https://www.actionnetwork.com/ncaab/players/caden-pierce-223322-f), in particular, has been shining as of late on the glass.
+It's a formula that works, especially when paired with Purdue's deliberate pace and lack of interest in transition offense.
+On top of preventing second chances, Purdue also forces teams into plenty of difficult 2-point attempts, a shot diet that USC will gladly take too many of by default.
+Purdue ranks fifth nationally in average 2-point distance allowed, and [Daniel Jacobsen](https://www.actionnetwork.com/ncaab/players/daniel-jacobsen-283018-c)'s presence in the paint deters plenty of teams from even trying to finish at the rim.
+USC is a great 3-point shooting team, but it doesn't take enough of them. It settles for far too many difficult mid-range attempts, and it ranks outside the top 300 nationally in average 2-point distance when it comes to its own shot selection.
+The formula for Purdue here is simple — force tough shots, clean up the boards, walk the ball up court and frustrate a Musselman team that thrives on chaos. Repeat.
+Offensively, Purdue has availability questions of its own. Star freshman point guard [Luke Ertel](https://www.actionnetwork.com/ncaab/players/luke-ertel-348355-g) missed its most recent win over [Cal Baptist](https://www.actionnetwork.com/ncaab/odds/california-baptist-lancers). But the team hit 22 triples, and [C.J. Cox](https://www.actionnetwork.com/ncaab/players/c-j--cox-282956-g) finally broke out of his slump.
+Matt Painter has changed the rotation, leaning heavily into Ertel and [Antione West](https://www.actionnetwork.com/ncaab/players/antione-west-320127-g) and abandoning the original plan of [Omer Mayer](https://www.actionnetwork.com/ncaab/players/omer-mayer-320026-g) as point guard No. 1.
+It seems to have paid off, and it bodes well for Purdue's chances at home in this contest.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/usc.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/pur.png)
+## USC vs. Purdue Pick, Betting Analysis
+Small sample size alert, but I am buying that Purdue's turnaround as of late is real.
+Combined with the changes to the rotation, Painter's team ranks 17th nationally in Bart Torvik if you filter by just the last four games.
+If that form holds, the Boilers should frustrate a USC team that has beaten up on cupcakes to this point in the season.
+**Pick:[Purdue ML -132](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3374980610&context=action-articles)**
 * * *
-### How To Watch Stanford vs Notre Dame
+### How To Watch USC vs Purdue
 Location:
-Purcell Pavilion in South Bend, IN
+Mackey Arena in West Lafayette, IN
 Date:
 Wed, Dec 30
 Tipoff Time:
-2:00 PM EST
+6:00 PM EST
 TV/Streaming:
-ACC Network
-Stanford vs Notre Dame is scheduled for 2:00 PM EST live from Purcell Pavilion on Wednesday. The game will be broadcast on ACC Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fstanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=Stanford%20vs%20Notre%20Dame%20Predictions%2C%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fstanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fstanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
+BTN
+USC vs Purdue is scheduled for 6:00 PM EST live from Mackey Arena on Wednesday. The game will be broadcast on BTN.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=USC%20vs%20Purdue%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%2030&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
+![Author Profile](https://images.actionnetwork.com/blog/2024/08/gwaddell-150x150.jpg)
 About the Author
-Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
-[Follow @seanpaulcbb on X](https://x.com/seanpaulcbb)
+Greg Waddell writes college basketball previews for The Action Network and is a featured guest on the BBOC podcast. He has been betting on sports for 10 years and has worked in sports betting since 2022.
+[Follow @gwizzy12 on X](https://x.com/gwizzy12)
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Stanford vs Notre Dame Prediction
+USC vs Purdue Prediction
 Right Arrow
-Stanford vs Notre Dame Odds, Spread
+USC vs Purdue Odds
 Right Arrow
-Stanford vs Notre Dame College Basketball Preview
+USC vs Purdue College Basketball Preview
 Right Arrow
-Stanford Basketball
+USC Basketball
 Right Arrow
-Notre Dame Basketball
+Purdue Basketball
 Right Arrow
-Stanford vs. Notre Dame Pick, Betting Analysis
+USC vs. Purdue Pick, Betting Analysis
 Right Arrow
-How To Watch Stanford vs Notre Dame
+How To Watch USC vs Purdue
 ### Top Stories
 [![College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/scott-cross.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
 Greg Waddell
-11 hours ago
-[![Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Toledo-Michigan-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
+Dec 29, 2026 EST
+[![St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
+[St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
 Colby Marchio
-19 mins ago
-[![Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+2 hours ago
+[![Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+[Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
+Ryan Minion
+9 hours ago
+[![Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+Carter Elliott
+9 hours ago
+[![Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
 Action Network Staff
-15 mins ago
-[![Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Cal-UNC-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
+2 hours ago
+[![3 College Basketball Picks for Wednesday’s Small-School Games](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-30T154316.962.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
 NCAAB
-[Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
-Charlie Disturco
-6 hours ago
-[![Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/SHOLLO.png)](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-Action Network Staff
-6 hours ago
-[![St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-Colby Marchio
-5 hours ago
+[3 College Basketball Picks for Wednesday’s Small-School Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
+Ian Undery
+2 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=95464b30-86cd-480b-8788-2bc1565b078c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=592fe85d-b820-44d2-83d8-3757e6c4d582&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fstanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=95464b30-86cd-480b-8788-2bc1565b078c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=592fe85d-b820-44d2-83d8-3757e6c4d582&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fstanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8ba772d6-f615-4729-9b56-287abb93faef&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=592fe85d-b820-44d2-83d8-3757e6c4d582&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fstanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7550&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=8ba772d6-f615-4729-9b56-287abb93faef&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=592fe85d-b820-44d2-83d8-3757e6c4d582&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fstanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7550&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=7b9abba2-75af-4caf-87b5-0a1839db323c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=93e04801-e528-43c7-95b3-2a99c8df2d74&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=7b9abba2-75af-4caf-87b5-0a1839db323c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=93e04801-e528-43c7-95b3-2a99c8df2d74&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6accddf2-e9c0-416c-a3b9-a3b96e89e3fc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=93e04801-e528-43c7-95b3-2a99c8df2d74&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7616&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6accddf2-e9c0-416c-a3b9-a3b96e89e3fc&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=93e04801-e528-43c7-95b3-2a99c8df2d74&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fusc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7616&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30
+![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
+[Ryan Minion](https://www.actionnetwork.com/article/author/rminion)
+Contributing Writer 
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 30, 2026, 07:36 AM EST
+Updated:
+Dec 30, 2026, 07:36 AM EST
+Credit:
+Pictured: Duke Blue Devils forward Cameron Williams. (Credit: Vincent Carchietta-Imagn Images)
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The Duke Blue Devils take on the Georgia Tech Yellow Jackets in Atlanta, GA. Tip-off is set for 7:30 p.m. ET on ESPN.
+Duke is favored by 20.5 points on the spread with a moneyline of -4000. The total is set at 155.5 points.
+Here’s my **Duke vs. Georgia Tech prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
+* * *
+## Duke vs Georgia Tech Prediction
+**Pick: Georgia Tech Team Total Under**
+My**Duke vs Georgia Tech best bet** is on the Yellow Jackets' team total under. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Duke vs Georgia Tech Odds
+[![Duke Logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png)](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils)
+Wednesday, Dec 30
+7:30 p.m. ET
+ESPN
+[![G Tech Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gt.png)](https://www.actionnetwork.com/ncaab/odds/georgia-tech-yellow-jackets)  
+| Duke Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -20.5 -102  |  155.5 -115o / -105u  | -4000  |  
+| G Tech Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +20.5 -120  |  155.5 -115o / -105u  | +1400  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **Duke vs Georgia Tech spread:** Duke -20.5 (-102), Georgia Tech +20.5 (-120)
+  * **Duke vs Georgia Tech over/under:** 155.5 (-115o / -105u)
+  * **Duke vs Georgia Tech moneyline:** Duke -4000, Georgia Tech +1400
+
+
+* * *
+## Duke vs Georgia Tech College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png)
+### Duke Basketball
+It has been a volatile first two months of play for Jon Scheyer’s [Blue Devils](https://www.actionnetwork.com/ncaab/odds/duke-blue-devils), who have now prevailed in eight consecutive games after dropping two of their first five of the season.
+After blowing a near 20-point lead to Dan Hurley’s Huskies in last season's Elite Eight, Scheyer was tasked with replacing the two-way production of former National Player of the Year Cam Boozer.
+Duke landed 7-foot-2 freshman center Joaquim Boumtje Boumtje, who reclassified from the 2027 class so that he could suit up for the Blue Devils this season.
+Alongside 6-foot-11 junior forward Patrick Ngongba II, who leads the team in scoring with 13.7 points per game, Duke boasts one of the most dominant frontcourts in the sport.
+While Scheyer also landed 7-foot forward Cameron Williams, one of the top-ranked players in the 2026 freshman class, the Blue Devil youngster is averaging just 12 minutes per game.
+[Wisconsin](https://www.actionnetwork.com/ncaab/odds/wisconsin-badgers) transfer guard John Blackwell was another great addition in the offseason, scoring a solid 12.6 points per game in his first season in Durham.
+In acquiring Blackwell, Scheyer significantly bolstered Duke’s firepower at the guard position, alongside returning sophomores Dame Sarr and Cayden Boozer.
+The former Badger has stepped into Isaiah Evans’ role in the offense quite nicely, boasting impressive length on the perimeter.
+Duke has just three double-figure scorers on its entire roster, scoring 82.0 points per game on average, which is quite surprising for an offense many expected to rank among the best in the nation.
+While the Blue Devils rank outside the top 40 nationally in offensive efficiency rating, per Haslametrics, Scheyer boasts the 13th-most efficient defense in the country.
+Duke has allowed its opponents just 62.8 points per game despite facing a gauntlet of a schedule featuring the likes of [Illinois](https://www.actionnetwork.com/ncaab/odds/illinois-fighting-illini), [Michigan State](https://www.actionnetwork.com/ncaab/odds/michigan-state-spartans), UConn, [Florida](https://www.actionnetwork.com/ncaab/odds/florida-gators) and [Texas Tech](https://www.actionnetwork.com/ncaab/odds/texas-tech-red-raiders).
+Though Scheyer’s bunch remains inconsistent offensively, the Blue Devils’ overwhelming size and physicality make Duke a definitive contender to cut down the nets come March.
+![Ryan Minion](https://s3.amazonaws.com/tan-user-assets/profile_images/284665/1771025276588-9c63cf533c824c8b9df3401b5b4eb21b.jpg)
+[Ryan Minion](https://www.actionnetwork.com/picks/profile/VegasMinion)
+Last 30d: 235-248-5 (-23.7u)
+Follow
+![MIA](https://static.sprtactn.co/teamlogos/ncaaf/100/mfl.png)
+![UTAH](https://static.sprtactn.co/teamlogos/ncaaf/100/uth.png)
+Miami (FL) @ Utah Picks
+Today
+/
+7:30 PM on TNT/truTV/HBO Max
+•
+60.8k bets
+MIA -118
+-118 (2.36u)
+![Caesars WV](https://assets.actionnetwork.com/463646_Caesars.png)
+Bet Now
+Copy Bet
+#ACTION ✍️✍️ https://discord.gg/9aU8tnFmZ #3u 💣🙌🏾
+MIA -118
+-118 (1.18u)
+Copy Bet
+https://discord.gg/fXxrxzuQk
+![BOS](https://static.sprtactn.co/teamlogos/nba/100/bos.png)
+![ATL](https://static.sprtactn.co/teamlogos/nba/100/atl.png)
+Celtics @ Hawks Picks
+Dec 8th
+/
+7:00 PM on Amazon Prime Video
+•
+38.1k bets
+K.Flemings Pts+Rebs+Ast
+-110 (1.1u)
+![bet365 IL](https://assets.actionnetwork.com/240081_Bet365ALT.png)
+Bet Now
+Copy Bet
+https://discord.gg/wA7wc4GA3
+See All
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gt.png)
+### Georgia Tech Basketball
+[Georgia Tech](https://www.actionnetwork.com/ncaab/odds/georgia-tech-yellow-jackets) looks to earn a statement win on its home floor Wednesday night after dropping six of its last nine contests following an impressive 5-0 start.
+The Yellow Jackets enter ACC play with an 8-6 overall record under first-year head coach Scott Cross, who overhauled nearly his entire roster with 13 new players.
+The former [Troy](https://www.actionnetwork.com/ncaab/odds/troy-trojans) head coach plays an extremely deep rotation that has seen a whopping 11 players average upwards of 10 minutes per game.
+6-foot-10 sophomore forward Tylis Jordan has excelled in his first season under Cross, leading the Yellow Jackets in scoring with 14.1 points per game after redshirting during his freshman campaign at [Ole Miss](https://www.actionnetwork.com/ncaab/odds/ole-miss-rebels).
+Georgia Tech senior guard Colby Garland is off to a scorching start as well, racking up 14.1 points per game after playing for three different programs prior to his arrival in Atlanta.
+Garland has emerged as one of two primary facilitators on the offensive end of the floor, dishing a team-leading 3.4 assists per contest.
+6-foot-7 senior Victor Valdes has given the Yellow Jackets another capable ball handler, often running half-court sets in a point-forward capacity.
+Senior guards Kam Craft and Nasir Whitlock round out a very experienced Yellow Jackets backcourt.
+Despite ranking 18th in tempo, Georgia Tech’s 81.4 points-per-game scoring average ranks 111th nationally and outside the top 190 in offensive efficiency rating, per Haslametrics.
+The Yellow Jackets have been slightly better on the defensive end of the floor, allowing their opponents to score 78.6 points per game.
+According to Bart Torvik, Georgia Tech’s 108.4 points allowed per 100 possessions ranks 175th in the country in adjusted defensive efficiency rating.
+While Cross’ bunch has an opportunity to pick up a massive victory for its NCAA Tournament resume on Wednesday night, Duke will be Georgia Tech’s toughest challenge to date by a considerable margin.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/dukd.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/gt.png)
+## Duke vs. Georgia Tech Pick, Betting Analysis
+Georgia Tech and Duke will duke it out on Wednesday night in an ACC showdown featuring two teams seemingly headed in completely opposite directions over the last couple of weeks.
+I expect the Blue Devils’ size, switchability and rim protection to be a major obstacle for Georgia Tech’s ability to operate effectively in the half-court.
+Duke also thrives with its ability to shut off the perimeter, allowing opponents just a 23.6% shooting clip from deep.
+This presents another problem for Tech given how heavily the Yellow Jackets' offense relies on 3-point shooting volume through perimeter-scoring wings like Craft and Valdes.
+However, I expect Georgia Tech’s greatest disadvantage to be its vast ineffectiveness on the glass. Duke is relentless on the boards, ranking 14th nationally with nearly 50 rebounds per game.
+This should completely stifle second-chance scoring opportunities for the Yellow Jackets and force Cross’ bunch to capitalize through ball pressure that results in inefficient, highly-contested shots on the perimeter.
+I feel confident backing Georgia Tech to go underf its team total on Wednesday night in a matchup in which Duke’s overwhelming interior size should dictate play at both ends of the floor.
+**Pick: Georgia Tech Team Total Under**
+* * *
+### How To Watch Duke vs G Tech
+Location:
+Hank McCamish Pavilion in Atlanta, GA
+Date:
+Wed, Dec 30
+Tipoff Time:
+7:30 PM EST
+TV/Streaming:
+ESPN
+Duke vs G Tech is scheduled for 7:30 PM EST live from Hank McCamish Pavilion on Wednesday. The game will be broadcast on ESPN.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fduke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=Duke%20vs%20Georgia%20Tech%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%2030&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fduke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fduke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
+![Author Profile](https://images.actionnetwork.com/blog/2026/01/3C9951D0-FA52-47B9-ACCF-70401B29AFA0-150x150.jpeg)
+About the Author
+Ryan graduated from Providence College in 2016 with Bachelor Degrees in Business Economics &amp; Mathematics. It was at Providence where Ryan really first found his passion for sports betting. For a lifelong sports fan with a knack for statistical analysis, he was instantly drawn to the fundamentals of the industry, specifically how sports betting markets functioned and fluctuated. In what primarily started as a recreational hobby, Ryan began studying the ins-and-outs of sports betting markets on a daily basis. He took to Twitter (now X), where he amassed a following for writing a sports betting blog that provided statistical analysis behind his wagers. In spite of seeking employment opportunities elsewhere post graduation, Ryan continued to follow his passion for the statistical analysis of sports betting wagers, eventually deciding to pursue a career in the sports betting industry.
+[Follow @vegasminion on X](https://x.com/vegasminion)
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Duke vs Georgia Tech Prediction
+Right Arrow
+Duke vs Georgia Tech Odds
+Right Arrow
+Duke vs Georgia Tech College Basketball Preview
+Right Arrow
+Duke Basketball
+Right Arrow
+Georgia Tech Basketball
+Right Arrow
+Duke vs. Georgia Tech Pick, Betting Analysis
+Right Arrow
+How To Watch Duke vs G Tech
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/scott-cross.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
+Greg Waddell
+Dec 29, 2026 EST
+[![St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
+Colby Marchio
+2 hours ago
+[![USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/USC-vs-Purdue-12.30.26.jpg)](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
+Greg Waddell
+10 hours ago
+[![Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+Carter Elliott
+9 hours ago
+[![Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+Action Network Staff
+2 hours ago
+[![3 College Basketball Picks for Wednesday’s Small-School Games](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-30T154316.962.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
+NCAAB
+[3 College Basketball Picks for Wednesday’s Small-School Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
+Ian Undery
+2 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8f0a4a13-c2ef-44f5-bced-a03aeacec7e8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3b4c70d9-9ba1-428b-8f75-d6a0cf2ce7db&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fduke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=8f0a4a13-c2ef-44f5-bced-a03aeacec7e8&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3b4c70d9-9ba1-428b-8f75-d6a0cf2ce7db&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fduke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=0&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=02ee32fc-760d-4c24-a52b-f87d125c6a98&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3b4c70d9-9ba1-428b-8f75-d6a0cf2ce7db&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fduke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7596&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=02ee32fc-760d-4c24-a52b-f87d125c6a98&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3b4c70d9-9ba1-428b-8f75-d6a0cf2ce7db&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fduke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7596&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+[Carter Elliott](https://www.actionnetwork.com/article/author/celliott)
+Betting Analyst
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Dec 30, 2026, 08:06 AM EST
+Updated:
+Dec 30, 2026, 08:06 AM EST
+Credit:
+Brian Bishop-Imagn Images. Pictured: Miles Heide, Butta Johnson
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The Louisville Cardinals take on the Virginia Tech Hokies in Blacksburg, VA. Tip-off is set for 8 p.m. ET on The CW.
+Louisville is favored by 1.5 points on the spread with a moneyline of -118. The total is set at 147.5 points.
+Here’s my **Louisville vs. Virginia Tech prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
+* * *
+## Louisville vs Virginia Tech Prediction
+**Pick:[Virginia Tech ML -102](https://playbookbot.com/books/fanduel/passthrough?deeplinkId\[0\]=ML3374980701&context=action-articles)**
+My**Louisville vs Virginia Tech best bet** is on the Hokies to win outright. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
+* * *
+## Louisville vs Virginia Tech Odds
+[![Louisville Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals)
+Wednesday, Dec 30
+8 p.m. ET
+The CW
+[![VA Tech Logo](https://static.sprtactn.co/teamlogos/ncaab/100/vt.png)](https://www.actionnetwork.com/ncaab/odds/virginia-tech-hokies)  
+| Louisville Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  -1.5 -108  |  147.5 -115o / -105u  | -118  |  
+| VA Tech Odds |  
+| --- |  
+| Spread  | Total  | Moneyline  |  
+|  +1.5 -112  |  147.5 -115o / -105u  | -102  |  
+Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
+[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
+  * **Louisville vs Virginia Tech spread:** Louisville -1.5 (-108), Virginia Tech +1.5 (-112)
+  * **Louisville vs Virginia Tech over/under:** 147.5 (-115o / -105u)
+  * **Louisville vs Virginia Tech moneyline:** Louisville -118, Virginia Tech -102
+
+
+* * *
+## Louisville vs Virginia Tech College Basketball Preview
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)
+### Louisville Basketball
+Since their Players Era 16 run, the [Louisville Cardinals](https://www.actionnetwork.com/ncaab/odds/louisville-cardinals) have been a team on the decline. They are 2-3 in their last five, with two of those victories being a 16-point win versus [LIU](https://www.actionnetwork.com/ncaab/odds/long-island-university-sharks) and a six-point victory vs. Eastern Michigan.
+The Cardinals have fallen out of the AP Top 25 and now find themselves 31st on KenPom, down almost 22 spots from where they peaked at ninth after winning the Players Era 16.
+The Cardinals are outside the top 30 in both offensive and defensive efficiency, and now begin conference play trending in the wrong direction.
+The biggest question mark for this game is the availability of guard Seth Trimble. The former UNC guard has missed the last three games since rolling his ankle vs. Michigan.
+Pat Kelsey has stated that Trimble will be a game-time decision, and he will certainly be needed in this road ACC matchup.
+On the season, Trimble is averaging almost 16 points a game to go along with four rebounds and three assists.
+The talent is certainly not a question with this Louisville roster (it's widely considered to be one of the more expensive rosters in the sport). The issue is this Cardinals team looks somewhat lost due to a combination of inconsistent play and a questionable coaching vision from Kelsey.
+![Carter Elliott](https://s3.amazonaws.com/tan-user-assets/profile_images/283091/1667833672810-f3a0aca05ead11ed9b2e8ff20452d41a.jpg)
+[Carter Elliott](https://www.actionnetwork.com/picks/profile/CarterElliott)
+Last 30d: 16-17-0 (-2.0u)
+Follow
+![LOU](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)
+![VT](https://static.sprtactn.co/teamlogos/ncaab/100/vt.png)
+Louisville @ VA Tech Picks
+Today
+/
+8:00 PM on The CW
+•
+3.3k bets
+VT +102
++102 (1u)
+Copy Bet
+I don't currently trust this Louisville team in general, and I certainly don't on the road and with Trimble's status up in the air. At home, I expect the Hokies to be able to get what they want offensively. On the defensive end, they will force the Cardinals into a ton of turnovers. Louisville's positive shooting progression is definitely in play, but even with that, I don't think they will be able to take care of the basketball enough to pull this one out on the road.
+More
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/vt.png)
+### Virginia Tech Basketball
+The [Virginia Tech Hokies](https://www.actionnetwork.com/ncaab/odds/virginia-tech-hokies) will look to begin conference play on a good note as they welcome in the Louisville Cardinals. The Hokies have played better this season when up against better competition, though their record might not show as much.
+Outside of a neutral blowout loss to [Oklahoma State](https://www.actionnetwork.com/ncaab/odds/oklahoma-state-cowboys) in November, the Hokies lost by seven at home to [Ole Miss](https://www.actionnetwork.com/ncaab/odds/ole-miss-rebels) and by five on the road at [West Virginia](https://www.actionnetwork.com/ncaab/odds/west-virginia-mountaineers).
+The Hokies are led by one of the more underrated point guards in the country, Ben Hammond, who is scoring over 17 points per game while hauling in three rebounds and dishing out four assists.
+The Hokies make their money from the 3-point line, where they shoot almost 39% as a team, which is good for 23rd nationally.
+They are also one of the best turnover-forcing teams in the country, ranking 11th nationally in that category.
+That will be a major factor against a team in Louisville that ranks 220th in not turning the ball over.
+![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/lou.png)
+![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/vt.png)
+## Louisville vs. Virginia Tech Pick, Betting Analysis
+I don't currently trust this Louisville team in general, and I certainly don't on the road and with Trimble's status up in the air.
+At home, I expect the Hokies to be able to get what they want offensively. On the defensive end, they will force the Cardinals into a ton of turnovers.
+Louisville's positive shooting progression is definitely in play, but even with that, I don't think they will be able to take care of the basketball enough to pull this one out on the road.
+I like the Hokies to win this matchup.
+**Pick:[Virginia Tech ML -102](https://playbookbot.com/books/fanduel/passthrough?deeplinkId\[0\]=ML3374980701&context=action-articles)**
+* * *
+### How To Watch Louisville vs VA Tech
+Location:
+Cassell Coliseum in Blacksburg, VA
+Date:
+Wed, Dec 30
+Tipoff Time:
+8:00 PM EST
+TV/Streaming:
+The CW
+Louisville vs VA Tech is scheduled for 8:00 PM EST live from Cassell Coliseum on Wednesday. The game will be broadcast on The CW.
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=Louisville%20vs%20Virginia%20Tech%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%2030&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+![Author Profile](https://images.actionnetwork.com/blog/2026/03/855290_logo-2-150x150.png)
+About the Author
+Carter Elliott • Betting Analyst
+This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
+### On This Page
+Right Arrow
+Louisville vs Virginia Tech Prediction
+Right Arrow
+Louisville vs Virginia Tech Odds
+Right Arrow
+Louisville vs Virginia Tech College Basketball Preview
+Right Arrow
+Louisville Basketball
+Right Arrow
+Virginia Tech Basketball
+Right Arrow
+Louisville vs. Virginia Tech Pick, Betting Analysis
+Right Arrow
+How To Watch Louisville vs VA Tech
+### Top Stories
+[![College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/scott-cross.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
+NCAAB
+[College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
+Greg Waddell
+Dec 29, 2026 EST
+[![St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
+Colby Marchio
+2 hours ago
+[![USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/USC-vs-Purdue-12.30.26.jpg)](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
+Greg Waddell
+10 hours ago
+[![Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
+Ryan Minion
+9 hours ago
+[![Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+NCAAB
+[Oregon vs Ohio State Predictions, Picks, Odds — 12/30](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+Action Network Staff
+2 hours ago
+[![3 College Basketball Picks for Wednesday’s Small-School Games](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-30T154316.962.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
+NCAAB
+[3 College Basketball Picks for Wednesday’s Small-School Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
+Ian Undery
+2 hours ago
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=d54caaf0-12d4-4c6e-83da-a0a5d7638f36&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e6a21a3d-487c-42eb-8aed-683c43b5f836&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=d54caaf0-12d4-4c6e-83da-a0a5d7638f36&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e6a21a3d-487c-42eb-8aed-683c43b5f836&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cffbe783-a45d-4c31-9a92-0ea021a5bbb5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e6a21a3d-487c-42eb-8aed-683c43b5f836&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7612&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=cffbe783-a45d-4c31-9a92-0ea021a5bbb5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e6a21a3d-487c-42eb-8aed-683c43b5f836&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Flouisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7612&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -446,14 +827,14 @@ Colby Marchio
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday
+# Oregon vs Ohio State Predictions, Picks, Odds — 12/30
 ![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 [Action Network Staff](https://www.actionnetwork.com/article/author/action-network)
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 30, 2026, 11:05 AM EST
+Dec 30, 2026, 02:40 PM EST
 Updated:
-Dec 30, 2026, 11:05 AM EST
+Dec 30, 2026, 02:40 PM EST
 Credit:
 USA TODAY Network via Reuters Connect. Pictured: Tony Stubblefield (Oregon)
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
@@ -461,11 +842,7 @@ The [Oregon](https://www.actionnetwork.com/ncaab/odds/oregon-ducks) Ducks take o
 [Ohio State](https://www.actionnetwork.com/ncaab/odds/ohio-state-buckeyes) is favored by -9.5 points on the spread with a moneyline of -462. The total is set at 161.5 points.
 Here’s my **Oregon vs. Ohio State prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
 * * *
-## Oregon vs Ohio State Prediction
-**Pick:[ Oregon +9.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3374980584&context=playbook-slack-quickslip&sport=basketball)**
-My**Oregon vs Ohio State best bet** is on the Ducks to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Oregon vs Ohio State Odds, Spread
+## Oregon vs Ohio State Odds, Spread, Pick
 [![Oregon Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ore.png)](https://www.actionnetwork.com/ncaab/odds/oregon-ducks)
 Wednesday, Dec 30
 4 p.m. ET
@@ -481,26 +858,23 @@ BTN
 |  -9.5 -106  |  161.5 -105o / -115u  | -462  |  
 Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
 [![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Oregon vs Ohio State spread:** Oregon +9.5 (-114), Ohio State -9.5 (-106)
-  * **Oregon vs Ohio State over/under:** 161.5 (-105o / -115u)
-  * **Oregon vs Ohio State moneyline:** Oregon +360, Ohio State -462
+  * **Pick:[ Oregon +9.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3374980584&context=playbook-slack-quickslip&sport=basketball)**
 
 
+My**Oregon vs Ohio State best bet** is on the Ducks to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
 * * *
-## Oregon vs Ohio State College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ore.png)
-### Oregon Basketball
+## Oregon vs Ohio State NCAAB Preview
+**Oregon Basketball**
 In the first season without Dana Altman since 2010, Oregon (8-5) has earned a single victory against a team inside Bart Torvik's top 150, [Maryland](https://www.actionnetwork.com/ncaab/odds/maryland-terrapins).
 Interim coach Tony Stubblefield has his team shooting just 34% from beyond the 3-point line while dealing with a multitude of injuries, including Jasper Johnson, Tyrone Riley IV and Taylor Bol Bowen.
 In two Big Ten games, Oregon is allowing 84.5 points, meaning that the Buckeyes could have a field day in this one.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/osu.png)
-### Ohio State Basketball
+**Ohio State Basketball**
 Like Oregon, Ohio State has struggled in two areas: playing a higher level of competition and on defense.
 The Buckeyes have been competitive in almost every loss they've suffered this season, but a 1-6 record against power-conference opponents doesn't exactly inspire confidence heading into Big Ten play.
 And to make matters worse, Jake Diebler's unit is allowing 81.2 points per game across those seven outings.
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/ore.png)
 ![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/osu.png)
-## Oregon vs. Ohio State Pick, Betting Analysis
+## Oregon vs. Ohio State Pick, Best Bet
 Typically two bad defenses could lend itself to a potential over.
 However, [Evan Abrams](https://www.actionnetwork.com/article/author/evan-abrams) has a [Bet Labs Sports Insights](https://www.sportsinsights.com/get-bet-labs/) system called "Dog in Bad ATS Conf Games" that says the Ducks +9.5 is the play.
 The theory behind this system is that the market often overvalues the favorite and overlooks the underdog's familiarity and motivation in conference games.
@@ -533,7 +907,7 @@ Tipoff Time:
 TV/Streaming:
 BTN
 Oregon vs Ohio State is scheduled for 4:00 PM EST live from Value City Arena on Wednesday. The game will be broadcast on BTN.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=Oregon%20vs%20Ohio%20State%20Predictions%2C%20Start%20Time%2C%20Odds%3A%20NCAAB%20Picks%20for%20Wednesday&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=Oregon%20vs%20Ohio%20State%20Predictions%2C%20Picks%2C%20Odds%20%E2%80%94%2012%2F30&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
 ![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
 About the Author
 Action Network is a team of seasoned sports betting experts specializing in a broad range of sports, from the NFL and NBA to less mainstream options like cricket and darts. Their staff includes well-known analysts like Sean Koerner and Stuckey, recognized for their accurate predictions and deep sports knowledge. The team is dedicated to delivering expert analysis and daily best bets, ensuring bettors are well-informed across all major sports.
@@ -541,17 +915,11 @@ Action Network is a team of seasoned sports betting experts specializing in a br
 This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
 ### On This Page
 Right Arrow
-Oregon vs Ohio State Prediction
+Oregon vs Ohio State Odds, Spread, Pick
 Right Arrow
-Oregon vs Ohio State Odds, Spread
+Oregon vs Ohio State NCAAB Preview
 Right Arrow
-Oregon vs Ohio State College Basketball Preview
-Right Arrow
-Oregon Basketball
-Right Arrow
-Ohio State Basketball
-Right Arrow
-Oregon vs. Ohio State Pick, Betting Analysis
+Oregon vs. Ohio State Pick, Best Bet
 Right Arrow
 How To Watch Oregon vs Ohio State
 ### Top Stories
@@ -559,343 +927,33 @@ How To Watch Oregon vs Ohio State
 NCAAB
 [College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
 Greg Waddell
-11 hours ago
-[![Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Toledo-Michigan-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
+Dec 29, 2026 EST
+[![St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
+[St. John’s vs Providence Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
 Colby Marchio
-19 mins ago
-[![Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/BS-ND.png)](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
+2 hours ago
+[![USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/USC-vs-Purdue-12.30.26.jpg)](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
-Sean Paul
-16 mins ago
-[![Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Cal-UNC-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
-Charlie Disturco
-6 hours ago
-[![Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/SHOLLO.png)](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-Action Network Staff
-6 hours ago
-[![St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-Colby Marchio
-5 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b69d56c2-2d84-435e-9ed6-a00f5bf0336c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cb44609b-813a-474a-925c-9eb782161749&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b69d56c2-2d84-435e-9ed6-a00f5bf0336c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cb44609b-813a-474a-925c-9eb782161749&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4be1486e-c807-49f8-828c-42ce7e568386&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cb44609b-813a-474a-925c-9eb782161749&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7561&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=4be1486e-c807-49f8-828c-42ce7e568386&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cb44609b-813a-474a-925c-9eb782161749&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7561&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30
-![Author Profile](https://images.actionnetwork.com/blog/2021/11/T7M9A9GT0-U024JC89U87-06ee385641d6-512-100x100.jpeg)
-[Charlie Disturco](https://www.actionnetwork.com/article/author/charlie-disturco)
-Analyst
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 30, 2026, 06:40 AM EST
-Updated:
-Dec 30, 2026, 06:40 AM EST
-Credit:
-Zachary Taft-Imagn Images. Pictured: Michael Malone.
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Cal Bears take on the UNC Tar Heels in Chapel Hill, NC. Tip-off is set for 4 p.m. ET on ACC Network.
-UNC is favored by 5.5 points on the spread with a moneyline of -223. The total is set at 153.5 points.
-Here’s my **Cal vs. UNC prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
-* * *
-## Cal vs UNC Prediction
-**Pick:[UNC -5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3374980604&context=playbook-slack-quickslip&sport=basketball) (Play to -6.5)**
-My**Cal vs UNC best bet** is on the Tar Heels to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Cal vs UNC Odds
-[![Cal Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cald.png)](https://www.actionnetwork.com/ncaab/odds/california-bears)
-Wednesday, Dec 30
-4 p.m. ET
-ACC Network
-[![UNC Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nc.png)](https://www.actionnetwork.com/ncaab/odds/north-carolina-tar-heels)  
-| Cal Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +5.5 -115  |  153.5 -110o / -110u  | +176  |  
-| UNC Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -5.5 -105  |  153.5 -110o / -110u  | -215  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Cal vs UNC spread:** Cal +5.5 (-115), UNC -5.5 (-105)
-  * **Cal vs UNC over/under:** 153.5 (-110/-110)
-  * **Cal vs UNC moneyline:** Cal +176, UNC -215
-
-
-* * *
-## Cal vs UNC College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cald.png)
-### Cal Basketball
-It’s hard to get an accurate read on [Cal](https://www.actionnetwork.com/ncaab/odds/california-bears) this season — against teams ranked inside the KenPom top 25, the Golden Bears are 0-3 with an average loss margin of 15.6 points. 
-Their lone win against a team inside the top 75 came against [Minnesota](https://www.actionnetwork.com/ncaab/odds/minnesota-golden-gophers) (No. 39), and otherwise, they’ve faced a relatively soft non-conference schedule. As a whole, Cal ranks 262nd in strength of schedule.
-This is a new-look roster from a season ago; aside from Lee Dort and Semetri Carr, no returning player averaged more than seven minutes per game. The Bears returned just 14.5% of their scoring from last season.
-Head coach Mark Madsen leaned heavily on the transfer portal, bringing in a couple of talented scorers to help elevate this team.
-Chief among them is Nojus Indrusaitis ([Pittsburgh](https://www.actionnetwork.com/ncaab/odds/pittsburgh-panthers)), who leads the Golden Bears with 17.1 points per game while shooting 39.3% from 3. 
-Sixth man Michael Cooper ([Wright State](https://www.actionnetwork.com/ncaab/odds/wright-state-raiders)) is also in the mix, as he's a high-volume shooter, accounting for 30.9% of Cal's shots while on the floor. He's second on the team in scoring at 15.6 points per game.
-As a whole, this offense is about average. The Golden Bears rank outside the top 130 in both 3-point and 2-point offense. They take care of the basketball, look to attack downhill and crash the offensive glass.
-Dort has been the biggest positive on the interior. He's averaged four offensive rebounds across Cal's last five games, providing a consistent second-chance threat.
-On the defensive end, the Achilles' heel for Madsen's squad has been the defensive glass. Despite their success creating second chances on offense, Cal ranks 248th in defensive rebounding (33.8%).
-This is a defense that does a good job forcing opponents into late shot-clock situations without sending them to the free-throw line. That's a huge plus for a team that isn't particularly deep.
-Cal ranks inside the top 40 in perimeter defense, but it allows opponents to convert nearly half of their 2-point attempts.
-![Charlie DiSturco](https://s3.amazonaws.com/tan-user-assets/profile_images/4377546/1780604139713-9e34c5fa7246460db4f347132cdc7462.jpg)
-[Charlie DiSturco](https://www.actionnetwork.com/picks/profile/charliedisturco)
-Last 30d: 88-152-2 (+10.4u)
-Follow
-![CAL](https://static.sprtactn.co/teamlogos/ncaab/100/cald.png)
-![UNC](https://static.sprtactn.co/teamlogos/ncaab/100/nc.png)
-California @ UNC Picks
-Today
-/
-4:00 PM on ACC Network
-•
-2.2k bets
-UNC -5.5
--106 (0.53u)
-![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
-Bet Now
-Copy Bet
-✍️ https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30?utm_source=action_app&utm_medium=app&utm_campaign=article_share
-More
-![CHE](https://assets.actionnetwork.com/100x100/20077-36.png)
-![IPS](https://assets.actionnetwork.com/100x100/189646-13.png)
-Chelsea @ Ipswich Town Picks
-Today
-/
-3:15 PM
-•
-1.2k bets
-CHE -1.5
-+172 (0.25u)
-![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
-Bet Now
-Copy Bet
-See All
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nc.png)
-### UNC Basketball
-Year 1 of the Michael Malone era in [North Carolina](https://www.actionnetwork.com/ncaab/odds/north-carolina-tar-heels) has certainly been a rollercoaster. The Tar Heels are 9-4 entering ACC play, with just one win against a team ranked inside the KenPom Top 75. 
-Still, they're more battle-tested than California, ranking 66th nationally in strength of schedule. Protecting their home floor, especially in conference play, will be critical if UNC hopes to make a postseason push.
-As with the Golden Bears, few players returned from last season's team. Only Jarin Stevenson and Jaydon Young are playing meaningful minutes from the 2025-26 roster, with transfers and freshmen taking hold of the majority of the rotation.
-The offense runs through Terrence Brown ([Utah](https://www.actionnetwork.com/ncaab/odds/utah-utes)), who leads the team in scoring (19.4 points), assists (3.2) and steals (2.0). He's struggled from the perimeter but draws nearly seven fouls per game and is a physical downhill attacker. Brown accounts for 31.1% of the team's shots while on the floor.
-Despite pushing the tempo, the Tar Heels do a good job taking care of the basketball. They've largely struggled to create second-chance opportunities and generate efficient looks inside the arc, with their biggest success coming from the perimeter.
-[NC State](https://www.actionnetwork.com/ncaab/odds/north-carolina-state-wolfpack) transfer Matt Able and freshman Maximo Adams have provided a huge boost from 3, shooting 38.7% and 42.9%, respectively. Adams is the highest-rated freshman in this class for UNC and has provided a much-needed boost, averaging 10.7 points and 6.8 rebounds per game.
-You'd expect this North Carolina team to rebound the ball better given that it ranks inside the top 15 in average height. Yet the Tar Heels sit outside the top 235 in both offensive and defensive rebounding. 
-Their length has made a significant impact inside the paint, where opponents are shooting just 44% on 2-point attempts (14th nationally), with most teams finding their success from the perimeter.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/cald.png)
-![Header Second Logo](https://static.sprtactn.co/teamlogos/ncaab/100/nc.png)
-## Cal vs. UNC Pick, Betting Analysis
-It’s put up or shut up time for North Carolina.
-Now 1-2 in both Quadrant I and Quadrant II opportunities, the Tar Heels have little room for error, especially on their home floor.
-Ultimately, I think North Carolina’s length and physicality will prove to be the difference in this one. Cal’s defense has been relatively soft this season, ranking just inside the top 100 in adjusted efficiency. 
-More importantly, its biggest weakness is on the interior.
-Brown’s downhill attack should create plenty of catch-and-shoot opportunities for Able and Adams. Even the likes of Stevenson and Keita should find success against a Cal frontcourt that has struggled to defend the paint.
-On the flip side, a lot hinges on California’s perimeter attack. While Indrusaitis and Cooper have no problem letting it fly from deep, the former has struggled mightily against top competition. In Cal’s losses, Indrusaitis is a combined 20% from 3 on 20 attempts. Even against Minnesota, he was 0-for-3. 
-I give Malone the edge in this head-coaching matchup against Madsen. 
-With the Tar Heels opening conference play at home, expect a raucous atmosphere in Chapel Hill.
-**Pick:[UNC -5.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3374980604&context=playbook-slack-quickslip&sport=basketball) (Play to -6.5)**
-* * *
-### How To Watch California vs UNC
-Location:
-Dean E. Smith Center in Chapel Hill, NC
-Date:
-Wed, Dec 30
-Tipoff Time:
-4:00 PM EST
-TV/Streaming:
-ACC Network
-California vs UNC is scheduled for 4:00 PM EST live from Dean E. Smith Center on Wednesday. The game will be broadcast on ACC Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=Cal%20vs%20UNC%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%2030&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
-![Author Profile](https://images.actionnetwork.com/blog/2021/11/T7M9A9GT0-U024JC89U87-06ee385641d6-512-100x100.jpeg)
-About the Author
-Charlie Disturco • Analyst
-[Follow @charliedisturco on X](https://x.com/charliedisturco)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Cal vs UNC Prediction
-Right Arrow
-Cal vs UNC Odds
-Right Arrow
-Cal vs UNC College Basketball Preview
-Right Arrow
-Cal Basketball
-Right Arrow
-UNC Basketball
-Right Arrow
-Cal vs. UNC Pick, Betting Analysis
-Right Arrow
-How To Watch California vs UNC
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/scott-cross.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
-NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
+[USC vs Purdue Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/usc-trojans-vs-purdue-boilermakers-prediction-pick-odds-college-basketball-wednesday-december-30)
 Greg Waddell
-11 hours ago
-[![Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Toledo-Michigan-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
+10 hours ago
+[![Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
-Colby Marchio
-19 mins ago
-[![Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/BS-ND.png)](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
+[Duke vs Georgia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
+Ryan Minion
+9 hours ago
+[![Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
 NCAAB
-[Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
-Sean Paul
-16 mins ago
-[![Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
+[Louisville vs Virginia Tech Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+Carter Elliott
+9 hours ago
+[![3 College Basketball Picks for Wednesday’s Small-School Games](https://images.actionnetwork.com/blog/2026/12/FeatureImage_Starter-2-2026-12-30T154316.962.png)](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
 NCAAB
-[Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
-Action Network Staff
-15 mins ago
-[![Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/SHOLLO.png)](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-Action Network Staff
-6 hours ago
-[![St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-Colby Marchio
-5 hours ago
+[3 College Basketball Picks for Wednesday’s Small-School Games](https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-wednesday-december-30)
+Ian Undery
+2 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1d918178-516a-48f5-a74f-ea09f0508c43&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=62381d16-9e20-4294-af5a-bbdafe576210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=1d918178-516a-48f5-a74f-ea09f0508c43&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=62381d16-9e20-4294-af5a-bbdafe576210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=da4fdfe7-5d30-4d9a-a1f0-b1e10d41f6c5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=62381d16-9e20-4294-af5a-bbdafe576210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7540&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=da4fdfe7-5d30-4d9a-a1f0-b1e10d41f6c5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=62381d16-9e20-4294-af5a-bbdafe576210&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7540&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/seton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Seton Hall vs DePaul Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30
-![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
-[Action Network Staff](https://www.actionnetwork.com/article/author/action-network)
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 30, 2026, 05:21 AM EST
-Updated:
-Dec 30, 2026, 05:21 AM EST
-Credit:
-IMAGN IMAGES via Reuters Connect. Pictured: Shaheen Holloway (Seton Hall)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Seton Hall Pirates take on the [DePaul](https://www.actionnetwork.com/ncaab/odds/depaul-blue-demons) Blue Demons in Chicago, IL. Tip-off is set for 4 p.m. ET on truTV.
-DePaul is favored by -4.5 points on the spread with a moneyline of -188. The total is set at 130.5 points.
-Here’s my **Seton Hall vs. DePaul prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 30, 2026.
-* * *
-## Seton Hall vs DePaul Prediction
-**Pick:[ Under 130.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3374980591&context=playbook-slack-quickslip&sport=basketball)**
-My**Seton Hall vs DePaul best bet** is on the under. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Seton Hall vs DePaul Odds
-[![Seton Hall Logo](https://static.sprtactn.co/teamlogos/ncaab/100/hall.png)](https://www.actionnetwork.com/ncaab/odds/seton-hall-pirates)
-Wednesday, Dec 30
-4 p.m. ET
-truTV
-[![DePaul Logo](https://assets.actionnetwork.com/233628_depaul.png)](https://www.actionnetwork.com/ncaab/odds/depaul-blue-demons)  
-| Seton Hall Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +4.5 -110  |  130.5 -110o / -110u  | +155  |  
-| DePaul Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -4.5 -110  |  130.5 -110o / -110u  | -188  |  
-Odds via [FanDuel](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![FanDuel Logo](https://assets.actionnetwork.com/392973_FanDuel.png)](https://www.actionnetwork.com/online-sports-betting/reviews/fanduel)
-  * **Seton Hall vs DePaul spread:** Seton Hall +4.5 (-110), DePaul -4.5 (-110)
-  * **Seton Hall vs DePaul over/under:** 130.5 (-110o / -110u)
-  * **Seton Hall vs DePaul moneyline:** Seton Hall +155, DePaul -188
-
-
-* * *
-## Seton Hall vs DePaul College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/hall.png)
-### Seton Hall Basketball
-Shaheen Holloway continues to do wonders in Newark. Despite turning over basically its entire roster, Seton Hall is 12-2 this season, with its lone losses coming against [St. John's](https://www.actionnetwork.com/ncaab/odds/st-john's-red-storm) and [Alabama](https://www.actionnetwork.com/ncaab/odds/alabama-crimson-tide).
-The Pirates are once again doing their damage on the defensive end of the floor, as they allowed just one opponent (St. John's) to score more than 66 points in December.
-Add in balance on offense, and the Pirates are in the running for a finish in the top half of the Big East.
-![Header First Logo](https://assets.actionnetwork.com/233628_depaul.png)
-### DePaul Basketball
-DePaul might not have as much hope as the Pirates, but Chris Holtmann has the Blue Demons in much better positioning than they've been in previous seasons.
-They've lost to [SMU](https://www.actionnetwork.com/ncaab/odds/southern-methodist-mustangs) and [Saint Louis](https://www.actionnetwork.com/ncaab/odds/saint-louis-billikens) by a combined six points, and their other two defeats have come against a likely NCAA Tournament team — Pitt — and St. John's.
-While DePaul isn't ready for the top half of the Big East or the Big Dance, a win against [Purdue](https://www.actionnetwork.com/ncaab/odds/purdue-boilermakers) will age well, and it may not finish at the bottom of the standings this season.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/hall.png)
-![Header Second Logo](https://assets.actionnetwork.com/233628_depaul.png)
-## Seton Hall vs. DePaul Pick, Betting Analysis
-DePaul is favored by -4.5!
-But we're going to stay away from the spread and point our pick in the direction of the total.
-[Tanner McGrath](https://www.actionnetwork.com/article/author/tanner-mcgrath)'s college basketball model — better known as the [Action Network PRO projections](https://www.actionnetwork.com/ncaab/sharp-report) — has been preforming admirably on totals this season.
-This one has a monster edge, too, as our NCAAB power ratings make this total 123.59 compared to the number currently being offered on the market (at the time of writing).
-That's a near seven-point edge, giving us a lot of room with this number if it moves.
-Put trust in these defenses, especially the Pirates.
-**Pick:[ Under 130.5](https://playbookbot.com/books/fanduel/passthrough?deeplinkId%5B0%5D=ML3374980591&context=playbook-slack-quickslip&sport=basketball)**
-* * *
-[howtowatch gameid="301333" date="20261230">
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fseton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://twitter.com/intent/tweet?text=Seton%20Hall%20vs%20DePaul%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Wednesday%2C%20Dec.%2030&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fseton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fseton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30)
-![Author Profile](https://images.actionnetwork.com/blog/2019/11/check-100x100.png)
-About the Author
-Action Network is a team of seasoned sports betting experts specializing in a broad range of sports, from the NFL and NBA to less mainstream options like cricket and darts. Their staff includes well-known analysts like Sean Koerner and Stuckey, recognized for their accurate predictions and deep sports knowledge. The team is dedicated to delivering expert analysis and daily best bets, ensuring bettors are well-informed across all major sports.
-[Follow @ActionNetworkHQ on X](https://x.com/ActionNetworkHQ)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Seton Hall vs DePaul Prediction
-Right Arrow
-Seton Hall vs DePaul Odds
-Right Arrow
-Seton Hall vs DePaul College Basketball Preview
-Right Arrow
-Seton Hall Basketball
-Right Arrow
-DePaul Basketball
-Right Arrow
-Seton Hall vs. DePaul Pick, Betting Analysis
-### Top Stories
-[![College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://images.actionnetwork.com/blog/2026/12/scott-cross.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
-NCAAB
-[College Basketball Best Bets: 4 NCAAB Picks for Wednesday, December 30](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-30)
-Greg Waddell
-11 hours ago
-[![Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Toledo-Michigan-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/toledo-rockets-vs-michigan-wolverines-prediction-pick-odds-college-basketball-wednesday-december-30)
-Colby Marchio
-20 mins ago
-[![Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/BS-ND.png)](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Stanford vs Notre Dame Predictions, Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/stanford-cardinal-vs-notre-dame-fighting-irish-prediction-pick-odds-college-basketball-wednesday-december-30)
-Sean Paul
-16 mins ago
-[![Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Tony-S.png)](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Oregon vs Ohio State Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/oregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30)
-Action Network Staff
-15 mins ago
-[![Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/Cal-UNC-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Cal vs UNC Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/cal-bears-vs-unc-tar-heels-prediction-pick-odds-college-basketball-wednesday-december-30)
-Charlie Disturco
-6 hours ago
-[![St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://images.actionnetwork.com/blog/2026/12/StJohns-Providence-NCAAB-12_30.jpg)](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[St. John’s vs Providence Prediction, Pick, College Basketball Odds for Wednesday, Dec. 30](https://www.actionnetwork.com/ncaab/st-johns-red-storm-vs-providence-friars-prediction-pick-odds-college-basketball-wednesday-december-30)
-Colby Marchio
-5 hours ago
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5d0c1094-8525-47ce-b356-d1c4137bcf19&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dd900f4b-95b5-410d-87b9-482b6fe5eb46&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fseton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=5d0c1094-8525-47ce-b356-d1c4137bcf19&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dd900f4b-95b5-410d-87b9-482b6fe5eb46&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fseton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=fd3b0613-06b4-4a04-afee-4409be992406&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dd900f4b-95b5-410d-87b9-482b6fe5eb46&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fseton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7513&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=fd3b0613-06b4-4a04-afee-4409be992406&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=dd900f4b-95b5-410d-87b9-482b6fe5eb46&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fseton-hall-pirates-vs-depaul-blue-demons-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7513&tw_iframe_status=0&tw_pid_src=2&tw_session_count=271&tw_session_id=1798646571985-293368062&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6c909d00-b251-4e32-b256-7a0145c16b6c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e0fe2ec4-86d5-4261-aad4-457ab858733b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6c909d00-b251-4e32-b256-7a0145c16b6c&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e0fe2ec4-86d5-4261-aad4-457ab858733b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d57e0a25-aee1-4eef-8e59-3e26ef454890&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e0fe2ec4-86d5-4261-aad4-457ab858733b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7644&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d57e0a25-aee1-4eef-8e59-3e26ef454890&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e0fe2ec4-86d5-4261-aad4-457ab858733b&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Foregon-ducks-vs-ohio-state-buckeyes-prediction-pick-odds-college-basketball-wednesday-december-30&tw_engaged_ms=7644&tw_iframe_status=0&tw_pid_src=2&tw_session_count=273&tw_session_id=1798668053428-633400321&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
