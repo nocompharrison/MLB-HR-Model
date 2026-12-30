@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-30 18:39 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-30 18:54 ET -->
 
 
 ---
@@ -875,7 +875,7 @@ Link
   * **Coverage:** CHSN, CHSN App, NBCS-BOS, and PCK-BOS
 
 
-The Boston Celtics (24-8) are heavily favored (-11.5) to extend a 13-game winning streak when they visit the Chicago Bulls (13-19) at 8 p.m. ET on Wednesday, December 30, 2026 at United Center. The game airs on CHSN, CHSN App, NBCS-BOS, and PCK-BOS. The point total in the matchup is set at 226.5.
+The Boston Celtics (24-8) are heavily favored (by 12.5 points) to continue a four-game road win streak when they visit the Chicago Bulls (13-19) on Wednesday, December 30, 2026 at 8 p.m. ET. The matchup's point total is set at 226.5.
 ## Bulls vs. Celtics Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -885,30 +885,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Celtics win (79%)
 ## Bulls vs. Celtics Betting Trends
-  * The Celtics have covered the spread 16 times over 32 games with a set spread.
-  * In the Bulls' 32 games this year, they have 21 wins against the spread.
-  * Celtics games have finished with a final combined score above the over/under 16 times this season.
-  * Bulls games this season have eclipsed the over/under 40.6% of the time (13 out of 32 games with a set point total).
-  * Against the spread, Boston has performed worse at home, covering seven times in 16 home games, and nine times in 16 road games.
-  * The Celtics have hit the over on the total in a higher percentage of home games (56.2%) than away games (43.8%).
+  * The Celtics have compiled a 16-16-0 record against the spread this season.
+  * The Bulls have 21 wins against the spread in 32 games this year.
+  * This season, Celtics games have hit the over 16 times.
+  * Bulls games this season have gone over the point total 40.6% of the time (13 out of 32 games with a set point total).
+  * Boston has covered the spread in a lower percentage of its home games than away games. It has covered seven times in 16 games when playing at home, and it has covered nine times in 16 games on the road.
+  * The Celtics have hit the over on the over/under in a higher percentage of games at home (56.2%) than games on the road (43.8%).
   * This year, Chicago is 11-5-0 at home against the spread (.688 winning percentage). Away, it is 10-6-0 ATS (.625).
-  * In terms of the over/under, Bulls games have finished over less often at home (six of 16, 37.5%) than on the road (seven of 16, 43.8%).
+  * Bulls games have finished above the over/under 37.5% of the time at home (six of 16), and 43.8% of the time on the road (seven of 16).
 
 
 ## Celtics Leaders
-  * Jayson Tatum is averaging 27.6 points, 6.9 assists and 6.9 rebounds.
-  * Derrick White is averaging 13.8 points, 3.5 rebounds and 5.2 assists. At the other end, he averages 1.2 steals and 0.6 blocked shots.
-  * Paul George averages 18.5 points, 4.9 boards and 3.7 assists.
-  * Neemias Queta is averaging 11.3 points, 7.7 rebounds and 2.2 assists. Defensively, he averages 0.4 steals and 1.1 blocked shots.
-  * Payton Pritchard is averaging 14.3 points, 2.8 boards and 4.3 assists.
+  * Jayson Tatum's numbers on the season are 27.6 points, 6.9 boards and 6.9 assists per game, shooting 43.1% from the field and 35.4% from beyond the arc, with an average of 3.1 made treys (eighth in NBA).
+  * Derrick White averages 13.8 points, 3.5 rebounds and 5.2 assists, shooting 42.2% from the floor and 34.1% from downtown, with 2.0 made 3-pointers per contest.
+  * Paul George is averaging 18.5 points, 4.9 boards and 3.7 assists. Defensively, he averages 2.0 steals (fourth in NBA) and 0.3 blocked shots.
+  * Neemias Queta is averaging 11.3 points, 2.2 assists and 7.7 boards.
+  * Payton Pritchard is averaging 14.3 points, 2.8 boards and 4.3 assists. At the other end, he averages 0.7 steals and 0.1 blocked shots.
 
 
 ## Bulls Leaders
-  * Josh Giddey is averaging 10.5 points, 6.8 boards and 9 assists for the Bulls.
-  * Matas Buzelis averages 15.6 points, 5 boards and 2.1 assists. He is also making 46% of his shots from the floor and 35.9% from 3-point range, with 2 treys per game.
-  * Per game, Tre Jones gets the Bulls 12.6 points, 2.4 boards and 4.5 assists, plus 1 steal and 0.2 blocks.
-  * Per game, Norman Powell gives the Bulls 21 points, 2.5 boards and 2 assists, plus 1.1 steals and 0.2 blocks.
-  * Buddy Hield's numbers on the season are 10.6 points, 3.1 boards and 2.1 assists per game. He is sinking 48.9% of his shots from the floor and 46.1% from beyond the arc (third in league), with an average of 2.6 treys.
+  * Josh Giddey averages 10.5 points, 6.8 rebounds and 9.0 assists. He is also draining 42.0% of his shots from the floor and 28.6% from 3-point range, with 1.1 triples per game.
+  * The Bulls receive 15.6 points per game from Matas Buzelis, plus 5.0 boards and 2.1 assists.
+  * Tre Jones' numbers on the season are 12.6 points, 2.4 rebounds and 4.5 assists per game. He is draining 50.9% of his shots from the floor.
+  * Norman Powell's numbers on the season are 21.0 points, 2.5 boards and 2.0 assists per game. He is making 44.1% of his shots from the floor and 37.3% from 3-point range, with an average of 2.4 treys.
+  * Buddy Hield's numbers on the season are 10.6 points, 3.1 boards and 2.1 assists per game. He is making 48.9% of his shots from the floor and 46.1% from 3-point range (third in league), with an average of 2.6 triples.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -963,7 +963,7 @@ Link
   * **Coverage:** KJZZ, Jazz+, MSG, and DAZN-MSG
 
 
-The Utah Jazz (9-24) host the New York Knicks (16-16) after losing three home games in a row. The Knicks are favored by 4.5 points in the contest, which begins at 9 p.m. ET on Wednesday, December 30, 2026. The matchup's over/under is 225.5.
+The Utah Jazz (9-24) are 5.5-point underdogs as they look to stop a three-game home losing streak when they take on the New York Knicks (16-16) on Wednesday, December 30, 2026 at Delta Center. The contest airs at 9 p.m. ET on KJZZ, Jazz+, MSG, and DAZN-MSG. The matchup has an over/under of 224.5.
 ## Jazz vs. Knicks Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -973,30 +973,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Knicks win (73.3%)
 ## Jazz vs. Knicks Betting Trends
-  * The Knicks are 12-20-0 against the spread this season.
-  * The Jazz have 16 wins against the spread in 33 games this year.
+  * The Knicks have put together a 12-20-0 record against the spread this season.
+  * The Jazz are 16-17-0 against the spread this year.
   * Knicks games have gone over the total 14 times out of 33 chances this season.
-  * Jazz games this season have gone over the point total 15 times in 33 opportunities (45.5%).
-  * New York owns the same winning percentage against the spread in home games (.375) as it does in away games.
-  * The Knicks have gone over the total in a higher percentage of games at home (50%) than road tilts (37.5%).
-  * Utah's winning percentage against the spread at home is .438 (7-9-0). On the road, it is .529 (9-8-0).
-  * In 2026-27 a lower percentage of the Jazz's games have finished above the over/under at home (37.5%, six of 16) than away (52.9%, nine of 17).
+  * Jazz games this season have gone over the point total 45.5% of the time (15 out of 33 games with a set point total).
+  * New York has covered the spread in the same percentage of games at home as road games (37.5%). It has covered six times in 16 games when playing at home and six times in 16 games on the road.
+  * The Knicks have hit the over on the over/under in a higher percentage of games at home (50%) than road tilts (37.5%).
+  * Against the spread, Utah has had better results on the road (9-8-0) than at home (7-9-0).
+  * In terms of the over/under, Jazz games have gone over six of 16 times at home (37.5%), and nine of 17 away (52.9%).
 
 
 ## Knicks Leaders
-  * Karl-Anthony Towns averages 21.2 points, 13.4 boards and 4 assists.
-  * Jalen Brunson's numbers on the season are 25.7 points, 3 rebounds and 6.1 assists per game, shooting 42.9% from the field and 34.6% from downtown, with an average of 2.3 made treys.
-  * Mikal Bridges is averaging 11.9 points, 3.6 rebounds and 3 assists. At the other end, he averages 1.1 steals and 0.6 blocked shots.
-  * OG Anunoby is averaging 15.7 points, 5.4 rebounds and 2.2 assists.
-  * Josh Hart is averaging 8.3 points, 6.8 boards and 4.8 assists.
+  * Karl-Anthony Towns is averaging 21.2 points, 4.0 assists and 13.4 boards.
+  * Jalen Brunson averages 25.7 points, 3.0 boards and 6.1 assists, shooting 42.9% from the floor and 34.6% from beyond the arc, with 2.3 made 3-pointers per game.
+  * Mikal Bridges averages 11.9 points, 3.6 boards and 3.0 assists, shooting 44.2% from the floor and 32.6% from downtown, with 1.8 made 3-pointers per game.
+  * OG Anunoby's numbers on the season are 15.7 points, 5.4 rebounds and 2.2 assists per contest, shooting 41.0% from the field and 33.1% from beyond the arc, with an average of 2.1 made treys.
+  * Josh Hart is averaging 8.3 points, 4.8 assists and 6.8 rebounds.
 
 
 ## Jazz Leaders
-  * Keyonte George's numbers on the season are 20.3 points, 3.7 rebounds and 7.3 assists per game. He is also sinking 43.9% of his shots from the field and 32.4% from 3-point range, with an average of 2.2 triples.
-  * The Jazz are getting 14.8 points, 5.4 rebounds and 1.8 assists per game from Ace Bailey.
-  * The Jazz get 9.9 points per game from Jaxson Hayes, plus 6.2 rebounds and 1.7 assists.
-  * Brice Sensabaugh's numbers on the season are 11.6 points, 3.7 boards and 1.6 assists per contest. He is sinking 48% of his shots from the field and 41.4% from beyond the arc, with an average of 2 triples.
-  * Per game, Lauri Markkanen gets the Jazz 18.5 points, 6.1 boards and 1.8 assists, plus 0.7 steals and 0.6 blocks.
+  * Keyonte George's numbers on the season are 20.3 points, 3.7 rebounds and 7.3 assists per game. He is also draining 43.9% of his shots from the floor and 32.4% from beyond the arc, with an average of 2.2 triples.
+  * Ace Bailey averages 14.8 points, 5.4 boards and 1.8 assists. He is also draining 49.0% of his shots from the field and 32.8% from beyond the arc, with 1.8 treys per contest.
+  * The Jazz are receiving 9.9 points, 6.2 rebounds and 1.7 assists per game from Jaxson Hayes.
+  * The Jazz are receiving 11.6 points, 3.7 rebounds and 1.6 assists per game from Brice Sensabaugh.
+  * The Jazz get 18.5 points per game from Lauri Markkanen, plus 6.1 boards and 1.8 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1051,7 +1051,7 @@ Link
   * **Coverage:** AZFamily, Suns+, NBCS-PH, and PCK-PHI
 
 
-The Philadelphia 76ers (22-11) are underdogs (+3.5) as they try to extend a three-game winning streak when they visit the Phoenix Suns (16-16) at 9 p.m. ET on Wednesday, December 30, 2026 at Mortgage Matchup Center. The matchup airs on AZFamily, Suns+, NBCS-PH, and PCK-PHI. The matchup's point total is set at 221.5.
+The Philadelphia 76ers (22-11) will attempt to extend a three-game winning streak when they hit the road to play the Phoenix Suns (16-16) on Wednesday, December 30, 2026 at Mortgage Matchup Center as 4.5-point underdogs. The matchup airs at 9 p.m. ET on AZFamily, Suns+, NBCS-PH, and PCK-PHI. The over/under is set at 220.5 in the matchup.
 ## Suns vs. 76ers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1061,30 +1061,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Suns win (65.3%)
 ## Suns vs. 76ers Betting Trends
-  * The Suns have gone 12-20-0 against the spread this season.
-  * The 76ers have played 33 games, with 15 wins against the spread.
+  * The Suns have compiled a 12-20-0 record against the spread this season.
+  * The 76ers have 15 wins against the spread in 33 games this year.
   * This season, 17 of the Suns' games have gone over the point total out of 33 chances.
-  * 76ers games this season have hit the over on 15 of 33 set point totals (45.5%).
-  * Phoenix has done a better job covering the spread in away games (7-8-0) than it has at home (5-12-0).
-  * The Suns have exceeded the over/under in eight of 17 home games (47.1%). They've done better in road games, topping the total in nine of 15 matchups (60%).
-  * In 2026-27 against the spread, Philadelphia has a lower winning percentage at home (.412, 7-10-0 record) than on the road (.500, 8-8-0).
-  * Looking at the over/under, 76ers games have gone over seven of 17 times at home (41.2%), and eight of 16 away (50%).
+  * 76ers games this season have gone over the total in 15 of 33 opportunities (45.5%).
+  * Phoenix has done a better job covering the spread in road games (7-8-0) than it has in home games (5-12-0).
+  * The Suns have exceeded the over/under in eight of 17 home games (47.1%). They've done better in road games, eclipsing the total in nine of 15 matchups (60%).
+  * This season, Philadelphia is 7-10-0 at home against the spread (.412 winning percentage). Away, it is 8-8-0 ATS (.500).
+  * 76ers games have gone above the over/under 41.2% of the time at home (seven of 17), and 50% of the time on the road (eight of 16).
 
 
 ## Suns Leaders
-  * Devin Booker averages 26.8 points, 3 rebounds and 4.9 assists, shooting 45.9% from the floor and 35.7% from downtown, with 2.3 made 3-pointers per contest.
-  * Miles Bridges averages 15.3 points, 6.5 boards and 2.7 assists.
-  * Khaman Maluach averages 7.5 points, 6.5 boards and 0.8 assists, shooting 60.6% from the floor.
-  * Collin Gillespie's numbers on the season are 10.6 points, 3.1 boards and 3.9 assists per contest, shooting 42.4% from the field and 37.4% from beyond the arc, with an average of 2.4 made treys.
-  * Jordan Goodwin is averaging 7.8 points, 2.6 assists and 4.4 rebounds.
+  * Devin Booker averages 26.8 points, 3.0 rebounds and 4.9 assists, shooting 45.9% from the field and 35.7% from beyond the arc, with 2.3 made treys per contest.
+  * Miles Bridges averages 15.3 points, 6.5 boards and 2.7 assists, shooting 48.8% from the floor and 34.6% from beyond the arc, with 1.7 made 3-pointers per contest.
+  * Khaman Maluach is averaging 7.5 points, 0.8 assists and 6.5 boards.
+  * Collin Gillespie is averaging 10.6 points, 3.1 boards and 3.9 assists. At the other end, he averages 1.4 steals and 0.1 blocked shots.
+  * Jordan Goodwin averages 7.8 points, 4.4 rebounds and 2.6 assists, shooting 40.4% from the floor and 36.7% from beyond the arc, with 1.7 made 3-pointers per contest.
 
 
 ## 76ers Leaders
-  * Tyrese Maxey averages 24.5 points, 3.3 rebounds and 5.3 assists. He is also draining 46.7% of his shots from the floor and 32.4% from beyond the arc, with 2.2 triples per contest.
-  * VJ Edgecombe's numbers on the season are 13.5 points, 5.5 boards and 4.5 assists per contest. He is making 44.9% of his shots from the field and 34.7% from beyond the arc, with an average of 1.6 treys.
-  * Per game, LeBron James gets the 76ers 18 points, 6.8 rebounds and 6.7 assists, plus 1.1 steals and 0.5 blocks.
-  * Joel Embiid's numbers on the season are 19.8 points, 9 rebounds and 4.2 assists per game. He is sinking 40.9% of his shots from the floor.
-  * Jaylen Brown's numbers on the season are 19.9 points, 5.6 boards and 3.3 assists per game. He is draining 46.4% of his shots from the field and 33.7% from beyond the arc, with an average of 1.5 treys.
+  * Per game, Tyrese Maxey gets the 76ers 24.5 points, 3.3 rebounds and 5.3 assists. He also averages 1.2 steals and 0.6 blocks.
+  * The 76ers are receiving 13.5 points, 5.5 rebounds and 4.5 assists per game from VJ Edgecombe.
+  * Per game, Jaylen Brown gives the 76ers 19.9 points, 5.6 boards and 3.3 assists, plus 1.2 steals and 0.4 blocks.
+  * Anfernee Simons' numbers on the season are 9.5 points, 1.6 boards and 1.2 assists per contest. He is sinking 40.7% of his shots from the field and 37.8% from 3-point range, with an average of 2.2 triples.
+  * Kentavious Caldwell-Pope averages 5.7 points, 2.4 rebounds and 1.4 assists. He is sinking 42.6% of his shots from the field and 42.6% from beyond the arc, with 1.3 triples per game.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1139,7 +1139,7 @@ Link
   * **Coverage:**
 
 
-The Houston Rockets (22-10) take on the Golden State Warriors (16-17) as 8.5-point favorites on Wednesday, December 30, 2026 at 10 p.m. ET on Golden State Warriors. The point total is set at 221.5 for the matchup.
+The Golden State Warriors (16-17) are 4.5-point underdogs against the Houston Rockets (22-10) at Chase Center on Wednesday, December 30, 2026. The game tips at 10 p.m. ET on Houston Rockets. The matchup has an over/under of 218.5.
 ## Warriors vs. Rockets Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1149,30 +1149,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Warriors win (50.5%)
 ## Warriors vs. Rockets Betting Trends
-  * The Rockets have gone 17-15-0 against the spread this season.
-  * The Warriors have played 33 games, with 14 wins against the spread.
-  * This season, 20 of the Rockets' games have gone over the point total out of 33 chances.
-  * Warriors games this year have hit the over 15 times in 33 opportunities (45.5%).
-  * Against the spread, Houston has fared worse when playing at home, covering nine times in 17 home games, and eight times in 15 road games.
+  * The Rockets are 17-15-0 against the spread this season.
+  * Against the spread, the Warriors are 14-19-0 this year.
+  * This season, Rockets games have hit the over 20 times out of 33 chances.
+  * Warriors games this year have gone over the total in 15 of 33 opportunities (45.5%).
+  * Houston has covered the spread in a lower percentage of its home games than road games. It has covered nine times in 17 games when playing at home, and it has covered eight times in 15 games on the road.
   * The Rockets have hit the over on the over/under in 11 of 17 home games (64.7%), compared to nine of 15 road games (60%).
-  * Golden State's winning percentage against the spread at home is .533 (8-7-0). Away, it is .333 (6-12-0).
-  * Warriors games have gone above the over/under 46.7% of the time at home (seven of 15), and 44.4% of the time away (eight of 18).
+  * Against the spread, Golden State has been better at home (8-7-0) than away (6-12-0).
+  * In terms of the over/under, Warriors games have gone over more often at home (seven of 15, 46.7%) than on the road (eight of 18, 44.4%).
 
 
 ## Rockets Leaders
-  * Alperen Sengun is averaging 23.2 points, 7.2 assists and 9.2 rebounds.
-  * Kevin Durant's numbers on the season are 21.3 points, 4.7 boards and 3.8 assists per game, shooting 50.5% from the field and 37.4% from downtown, with an average of 1.5 made treys.
-  * Amen Thompson's numbers on the season are 16.5 points, 7 boards and 3.3 assists per game, shooting 57.6% from the floor (10th in league).
-  * Jabari Smith Jr. is averaging 14.9 points, 6.2 boards and 1.8 assists. Defensively, he averages 0.6 steals and 0.8 blocked shots.
-  * Tari Eason is averaging 10.8 points, 5.8 rebounds and 1.6 assists. At the other end, he averages 1.1 steals and 1 block.
+  * Alperen Sengun is averaging 23.2 points, 7.2 assists and 9.2 boards.
+  * Amen Thompson's numbers on the season are 16.5 points, 7.0 rebounds and 3.3 assists per game, shooting 57.6% from the floor (10th in league).
+  * Jabari Smith Jr. is averaging 14.9 points, 1.8 assists and 6.2 boards.
+  * Tari Eason is averaging 10.8 points, 1.6 assists and 5.8 boards.
+  * Reed Sheppard's numbers on the season are 9.2 points, 1.7 boards and 2.3 assists per contest, shooting 40.3% from the field and 37.2% from downtown, with an average of 2.1 made treys.
 
 
 ## Warriors Leaders
-  * Yaxel Lendeborg's numbers on the season are 18.4 points, 7.2 boards and 4.3 assists per game. He is also sinking 45.5% of his shots from the floor and 33.3% from beyond the arc, with an average of 1.7 triples.
-  * The Warriors receive 17 points per game from Brandin Podziemski, plus 4.6 rebounds and 3.9 assists.
-  * Charles Bassey's numbers on the season are 9.1 points, 6.7 boards and 1.2 assists per contest. He is making 64.2% of his shots from the field.
-  * Per game, Gui Santos gives the Warriors 8.7 points, 3.9 rebounds and 2.3 assists, plus 0.5 steals and 0.4 blocks.
-  * The Warriors are receiving 11.6 points, 2.2 boards and 2.3 assists per game from Brandon Williams.
+  * Yaxel Lendeborg is averaging 18.4 points, 7.2 boards and 4.3 assists for the Warriors.
+  * The Warriors are receiving 17.0 points, 4.6 rebounds and 3.9 assists per game from Brandin Podziemski.
+  * Charles Bassey averages 9.1 points, 6.7 rebounds and 1.2 assists. He is draining 64.2% of his shots from the floor.
+  * The Warriors receive 8.7 points per game from Gui Santos, plus 3.9 rebounds and 2.3 assists.
+  * The Warriors are getting 11.6 points, 2.2 boards and 2.3 assists per game from Brandon Williams.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1227,7 +1227,7 @@ Link
   * **Coverage:**
 
 
-The New Orleans Pelicans (8-26) are heavy underdogs (by 10.5 points) to break a three-game road losing streak when they visit the Detroit Pistons (19-13) on Wednesday, December 30, 2026 at 7 p.m. ET. The matchup's point total is 218.5.
+The New Orleans Pelicans (8-26) are heavy underdogs (by 10.5 points) to stop a three-game road losing streak when they visit the Detroit Pistons (19-13) on Wednesday, December 30, 2026 at 7 p.m. ET. The matchup has a point total of 216.5.
 ## Pistons vs. Pelicans Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1238,29 +1238,29 @@ _All NBA win probability predictions and picks are according to numberFire._
 **Prediction:** Pistons win (86.7%)
 ## Pistons vs. Pelicans Betting Trends
   * The Pistons have covered the spread 19 times over 32 games with a set spread.
-  * In the Pelicans' 34 games this year, they have 17 wins against the spread.
-  * This season, 17 of the Pistons' games have gone over the point total out of 34 chances.
-  * The Pelicans have hit the over 50% of the time this season (17 of 34 games with a set point total).
-  * Against the spread, Detroit has fared worse when playing at home, covering eight times in 15 home games, and 11 times in 17 road games.
-  * The Pistons have eclipsed the total more often when playing at home, hitting the over in eight of 15 home matchups (53.3%). On the road, they have hit the over in nine of 17 games (52.9%).
-  * New Orleans' winning percentage against the spread at home is .474 (9-10-0). On the road, it is .533 (8-7-0).
-  * In 2026-27, a higher percentage of the Pelicans' games have finished above the over/under at home (57.9%, 11 of 19) compared to on the road (40%, six of 15).
+  * The Pelicans have played 34 games, with 17 wins against the spread.
+  * Pistons games have finished with a final combined score above the over/under 17 times out of 34 chances this season.
+  * Pelicans games this year have hit the over on 17 of 34 set point totals (50%).
+  * Detroit has covered the spread in a lower percentage of its home games than away games. It has covered eight times in 15 games when playing at home, and it has covered 11 times in 17 games on the road.
+  * When playing at home, the Pistons eclipse the total 53.3% of the time (eight of 15 games). They've hit the over in 52.9% of away games (nine of 17 contests).
+  * In 2026-27 against the spread, New Orleans has a lower winning percentage at home (.474, 9-10-0 record) than away (.533, 8-7-0).
+  * Looking at the over/under, Pelicans games have gone over 11 of 19 times at home (57.9%), and six of 15 on the road (40%).
 
 
 ## Pistons Leaders
-  * Ausar Thompson averages 11.3 points, 8.5 rebounds and 5.8 assists, shooting 52.7% from the field.
-  * Daniss Jenkins averages 14.9 points, 3.3 boards and 4.7 assists.
-  * Paul Reed is averaging 11 points, 6.9 boards and 2 assists. Defensively, he averages 1.3 steals and 0.9 blocked shots.
-  * Kevin Huerter is averaging 10.4 points, 3.3 assists and 3.1 boards.
-  * Duncan Robinson is averaging 15.2 points, 2.4 assists and 2.1 boards.
+  * Ausar Thompson is averaging 11.3 points, 5.8 assists and 8.5 rebounds.
+  * Daniss Jenkins averages 14.9 points, 3.3 rebounds and 4.7 assists, shooting 44.1% from the field and 40.6% from beyond the arc, with 2.4 made treys per contest.
+  * Paul Reed is averaging 11.0 points, 2.0 assists and 6.9 rebounds.
+  * Kevin Huerter is averaging 10.4 points, 3.3 assists and 3.1 rebounds.
+  * Duncan Robinson is averaging 15.2 points, 2.1 rebounds and 2.4 assists. Defensively, he averages 1.0 steal and 0.2 blocked shots.
 
 
 ## Pelicans Leaders
-  * Zion Williamson's numbers on the season are 22.3 points, 5.4 rebounds and 3 assists per game. He is also draining 57.4% of his shots from the field.
-  * Jeremiah Fears' numbers on the season are 15.1 points, 4.5 rebounds and 5.3 assists per contest. He is making 40.7% of his shots from the floor and 27.1% from 3-point range, with an average of 1 triples.
-  * Michael Porter Jr.'s numbers on the season are 19 points, 6.9 rebounds and 1.9 assists per game. He is making 44.7% of his shots from the field and 37.2% from beyond the arc, with an average of 3 triples.
-  * Per game, Derik Queen provides the Pelicans 10.9 points, 7 rebounds and 2.2 assists, plus 0.9 steals and 1 block.
-  * The Pelicans get 14 points per game from Jalen Green, plus 3.4 rebounds and 3 assists.
+  * Zion Williamson averages 22.3 points for the Pelicans, plus 5.4 boards and 3.0 assists.
+  * Per game, Jeremiah Fears gets the Pelicans 15.1 points, 4.5 boards and 5.3 assists. He also averages 1.2 steals and 0.5 blocks.
+  * The Pelicans are getting 10.9 points, 7.0 rebounds and 2.2 assists per game from Derik Queen.
+  * Per game, Jalen Green gives the Pelicans 14.0 points, 3.4 boards and 3.0 assists, plus 0.9 steals and 0.4 blocks.
+  * The Pelicans receive 5.5 points per game from Herbert Jones, plus 2.6 boards and 1.4 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
