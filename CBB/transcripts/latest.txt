@@ -1,46 +1,40 @@
-# CBB transcripts | 2026-12-31 | updated 2026-12-31 11:24 ET
+# CBB transcripts | 2026-12-31 | updated 2026-12-31 17:04 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 9 files in CBB/transcripts/2026-12-31:
+# 15 files in CBB/transcripts/2026-12-31:
 CBB/transcripts/2026-12-31/1aQKuGLZFSw_TCE_College_Basketball_Best_Bets_For_December_31st_Spread_Moneyline_Bettin.txt
+CBB/transcripts/2026-12-31/5DFLsqCKIWc_CBSCollegeBB_William_Mary_vs_Drexel_Full_Game_Highlights.txt
+CBB/transcripts/2026-12-31/5K5xN5buExM_FieldOf68_Bill_Self_has_ONE_resolution_for_this_Kansas_team_this_New_Year_s_FIE.txt
 CBB/transcripts/2026-12-31/6aZphgJdpLg_TCE_College_Basketball_PICKS_ONLY_Thursday_December_31st_TCE_Trims.txt
+CBB/transcripts/2026-12-31/8Kr8VCRO-sA_WagerTalk_College_Basketball_Picks_Today_Thursday_Best_Bets_Full_Court_Press_12.txt
 CBB/transcripts/2026-12-31/9L6UtLNTclY_FieldOf68_North_Carolina_has_a_LOT_of_resolutions_to_make_this_New_Year_s_FIELD.txt
 CBB/transcripts/2026-12-31/EUqwmPoJDq0_FieldOf68_ACC_INSIDER_Florida_State_s_Luke_Loucks_on_the_ACC_opening_win_over_Sy.txt
 CBB/transcripts/2026-12-31/LFTJD755xfg_FieldOf68_TOP_DOGS_Resetting_Expectations_and_the_change_Braylon_Mullins_must_ma.txt
 CBB/transcripts/2026-12-31/Pjgn9bvLQ_8_PickDawgz_College_Basketball_Picks_for_Today_12_31_26_Thursday_Best_College_Bask.txt
+CBB/transcripts/2026-12-31/RTtZI2i11fs_CBSCollegeBB_Purdue_Bounces_Back_St_John_s_Gets_Crushed_Florida_Texas_Headlines_Wee.txt
 CBB/transcripts/2026-12-31/Ue-bRbNijbM_WagerTalk_BEST_College_Basketball_Picks_TODAY_Marquette_vs_Creighton_UConn_vs_Bu.txt
 CBB/transcripts/2026-12-31/XUkvLLEtWoU_TCE_College_Basketball_Picks_For_December_31st_NCAA_Basketball_Banter_Best.txt
 CBB/transcripts/2026-12-31/_El4I6XkEBM_FieldOf68_The_ONE_thing_Kentucky_and_Mark_Pope_need_this_New_Year_s_to_win_the_S.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-30
+CBB/transcripts/2026-12-31/uE3AAPzwCCU_FieldOf68_The_ONE_New_Year_s_resolution_that_Kelvin_Sampson_has_for_this_Housto.txt
+CBB/transcripts/2026-12-31/wou_3BsqwE0_CBSCollegeBB_Purdue_is_SURGING.txt
 
 # this run:
-UPCOMING LockedOnCBB pVCl98keAWo PURDUE IS BACK? Boilermakers Beat No. 15 USC | Providence TH  (not aired yet - scheduled for 12/31/26 11:30AM)
-NEW     CBB/transcripts/2026-12-30/DyZRWALkpHY_CBSCollegeBB_Top_College_Basketball_Stories_of_2026.txt  (17,207 words)
-NEW     CBB/transcripts/2026-12-30/b3Bg1L4_fVA_CBSCollegeBB_VCU_vs_St_Bonaventure_Full_Game_Highlights.txt  (1,942 words)
-NEW     CBB/transcripts/2026-12-31/9L6UtLNTclY_FieldOf68_North_Carolina_has_a_LOT_of_resolutions_to_make_this_New_Year_s_FIELD.txt  (956 words)
-NEW     CBB/transcripts/2026-12-31/_El4I6XkEBM_FieldOf68_The_ONE_thing_Kentucky_and_Mark_Pope_need_this_New_Year_s_to_win_the_S.txt  (1,104 words)
-NEW     CBB/transcripts/2026-12-31/EUqwmPoJDq0_FieldOf68_ACC_INSIDER_Florida_State_s_Luke_Loucks_on_the_ACC_opening_win_over_Sy.txt  (6,438 words)
-NEW     CBB/transcripts/2026-12-31/LFTJD755xfg_FieldOf68_TOP_DOGS_Resetting_Expectations_and_the_change_Braylon_Mullins_must_ma.txt  (5,015 words)
-NEW     CBB/transcripts/2026-12-30/So2cqbr7LuY_FieldOf68_Hansbrough_North_Carolina_is_starting_to_click_Tar_Heels_ready_to_PEAK.txt  (1,996 words)
-NEW     CBB/transcripts/2026-12-30/TIWp0MIuhgc_FieldOf68_We_gave_up_on_Purdue_WAY_too_early_Boilermakers_knock_off_USC_for_a_B.txt  (1,574 words)
-NEW     CBB/transcripts/2026-12-30/a25Qxl9b57k_FieldOf68_Providence_makes_a_STATEMENT_over_St_John_s_This_team_has_a_HIGH_ceili.txt  (1,900 words)
-NEW     CBB/transcripts/2026-12-30/NrflP8ifjdI_FieldOf68_There_is_a_TON_of_pressure_on_Pat_Kelsey_to_DELIVER_with_this_Louisvi.txt  (2,008 words)
-NEW     CBB/transcripts/2026-12-30/Au1j2XsGmio_FieldOf68_The_Joaquim_Boumtje_Boumtje_breakout_is_HERE_Duke_ROLLS_over_Georgia.txt  (2,061 words)
-NEW     CBB/transcripts/2026-12-30/9BYGf-Bn3zA_FieldOf68_REACTION_TO_WEDNESDAY_S_ACTION_USC_North_Carolina_Louisville_Duke_MORE.txt  (18,045 words)
-NEW     CBB/transcripts/2026-12-30/yrZRdFg0VGo_FieldOf68_EXCLUSIVE_Derek_Simpson_on_Providence_s_HUGE_win_over_St_John_s_and_hi.txt  (1,686 words)
+UPCOMING LockedOnCBB qlAebjkII_k UPSET ALERT: Can Florida END Texas' Undefeated Run? | LOADED  (not aired yet - scheduled for 01/01/27 9:00AM)
+NOCAPS  LockedOnCBB pVCl98keAWo PURDUE IS BACK? Boilermakers Beat No. 15 USC | Providence TH  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2026-12-31/5DFLsqCKIWc_CBSCollegeBB_William_Mary_vs_Drexel_Full_Game_Highlights.txt  (1,948 words)
+NEW     CBB/transcripts/2026-12-31/wou_3BsqwE0_CBSCollegeBB_Purdue_is_SURGING.txt  (1,275 words)
+NEW     CBB/transcripts/2026-12-31/RTtZI2i11fs_CBSCollegeBB_Purdue_Bounces_Back_St_John_s_Gets_Crushed_Florida_Texas_Headlines_Wee.txt  (7,351 words)
+NEW     CBB/transcripts/2026-12-31/5K5xN5buExM_FieldOf68_Bill_Self_has_ONE_resolution_for_this_Kansas_team_this_New_Year_s_FIE.txt  (764 words)
+NEW     CBB/transcripts/2026-12-31/uE3AAPzwCCU_FieldOf68_The_ONE_New_Year_s_resolution_that_Kelvin_Sampson_has_for_this_Housto.txt  (1,084 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-31/6aZphgJdpLg_TCE_College_Basketball_PICKS_ONLY_Thursday_December_31st_TCE_Trims.txt  (11,982 words)
-NEW     CBB/transcripts/2026-12-31/1aQKuGLZFSw_TCE_College_Basketball_Best_Bets_For_December_31st_Spread_Moneyline_Bettin.txt  (1,251 words)
-NEW     CBB/transcripts/2026-12-31/XUkvLLEtWoU_TCE_College_Basketball_Picks_For_December_31st_NCAA_Basketball_Banter_Best.txt  (19,812 words)
+NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-31/Ue-bRbNijbM_WagerTalk_BEST_College_Basketball_Picks_TODAY_Marquette_vs_Creighton_UConn_vs_Bu.txt  (1,804 words)
-NEW     CBB/transcripts/2026-12-30/yu49VPyzyAU_WagerTalk_College_Basketball_Picks_Today_Wednesday_Best_Bets_Full_Court_Press_12.txt  (11,933 words)
-NOCAPS  WagerTalk 8Kr8VCRO-sA College Basketball Picks Today: Thursday Best Bets | Full Co  (no captions; Groq: live stream still processing - audio not final yet)
-NOCAPS  WagerTalk NE3esRS4ln8 College Basketball Picks Today: Thursday Best Bets | Full Co  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     CBB/transcripts/2026-12-30/S00emyftopQ_WagerTalk_WEDNESDAY_College_Basketball_Picks_Duke_vs_Georgia_Tech_East_Carolina.txt  (1,598 words)
+NEW     CBB/transcripts/2026-12-31/8Kr8VCRO-sA_WagerTalk_College_Basketball_Picks_Today_Thursday_Best_Bets_Full_Court_Press_12.txt  (11,420 words)
+UPCOMING WagerTalk 0e5sOHH5tmA College Basketball Picks Today: Friday Best Bets | Full Cour  (not aired yet - scheduled for 01/01/27 10:00AM)
+UPCOMING WagerTalk lwJ6o15KqRo College Basketball Picks Today: Friday Best Bets | Full Cour  (not aired yet - scheduled for 01/01/27 10:00AM)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-31/Pjgn9bvLQ_8_PickDawgz_College_Basketball_Picks_for_Today_12_31_26_Thursday_Best_College_Bask.txt  (2,049 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -48,4 +42,4 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
