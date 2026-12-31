@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-31 11:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-31 16:11 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,36 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 31 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (18) All NBA news Atlanta Hawks (MIL @ ATL) Brooklyn Nets (BKN @ SAC) Charlotte Hornets (SAN @ CHA) Cleveland Cavaliers (LAC @ CLE) Denver Nuggets (DEN @ MIN) Indiana Pacers (ORL @ IND) Los Angeles Clippers (LAC @ CLE) Los Angeles Lakers (LAL @ NOP) Miami Heat (MIA @ OKC) Milwaukee Bucks (MIL @ ATL) Minnesota Timberwolves (DEN @ MIN) New Orleans Pelicans (LAL @ NOP) New York Knicks (NYK @ PHX) Oklahoma City Thunder (MIA @ OKC) Orlando Magic (ORL @ IND) Phoenix Suns (NYK @ PHX) Sacramento Kings (BKN @ SAC) San Antonio Spurs (SAN @ CHA)
-Phoenix SunsNYK @ PHX - 9:00 PM ET
-**[Collin Gillespie](https://www.rotowire.com/basketball/player/collin-gillespie-5732)** _G_ 10:50 AM ET
-#### Delivers clutch 19-point effort
-Gillespie amassed 19 points (6-14 FG, 3-8 3Pt, 4-4 FT), two rebounds, four assists and one steal over 27 minutes during Wednesday's 123-117 victory over the 76ers.
+Denver NuggetsDEN @ MIN - 4:00 PM ET
+**[Kris Dunn](https://www.rotowire.com/basketball/player/kris-dunn-3854)** _G_ 3:41 PM ET
+#### Jumping into starting lineup
+Dunn is in the starting lineup for Thursday's game versus the Timberwolves.
 Analysis
-Gillespie buried the go-ahead three-pointer with 51 seconds remaining and has scored in double figures in all three appearances since returning from an ankle injury. He continues to challenge Dejounte Murray for playing time in Phoenix's backcourt.
-Phoenix SunsNYK @ PHX - 9:00 PM ET
-**[Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711)** _G_ _Top_ 10:47 AM ET
-#### Drops 36 in clutch performance
-Booker logged 36 points (11-20 FG, 5-9 3Pt, 9-11 FT), one rebound, six assists and one steal across 38 minutes during Wednesday's 123-117 victory over the 76ers.
-Analysis
-Booker drained a pivotal three-pointer with 18 seconds remaining to help Phoenix secure its seventh win in nine games. The star guard has surpassed 30 points in three consecutive contests, shooting a blistering 58.6 percent from the field.
-Cleveland CavaliersLAC @ CLE - 3:00 PM ET
-**[Khalifa Diop](https://www.rotowire.com/basketball/player/khalifa-diop-5681)** _C_ 10:14 AM ET
-#### Returns to NBA team
-Cleveland recalled Diop from the G League's Cleveland Charge on Wednesday.
-Analysis
-Diop is back with the parent club after recording just two points and five rebounds during the Charge's win over the Grand Rapids Gold on Tuesday. The center is once again available for the Cavaliers, although his involvement could remain minimal, considering he has yet to play more than three minutes in an NBA game this season.
-Indiana PacersORL @ IND - 3:00 PM ET
-**[T.J. McConnell](https://www.rotowire.com/basketball/player/tj-mcconnell-3760)** _G_ Q10:09 AM ET
-#### Questionable Thursday
-McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.
-Analysis
-McConnell may be held out of Thursday's contest after suiting up in each of Indiana's last four games. If the veteran point guard is ruled out, Blake Wesley would likely see increased burn.
+Derrick Jones (adductor) is out of action, allowing Dunn to make his first start since Nov. 17 with the Clippers and also as a member of the Nuggets. The defensive-minded guard got off to a hot start earlier this year as part of the first unit with Los Angeles, having averaged 7.4 points, 4.2 assists, 3.8 rebounds and 2.1 steals in 26.9 minutes per contest across 13 games as a starter in 2026-27.
 Charlotte HornetsSAN @ CHA - 1:00 PM ET
-**[Grant Williams](https://www.rotowire.com/basketball/player/grant-williams-4814)** _F_ OUT10:06 AM ET
-#### Ruled out Thursday
-Williams (personal) has been ruled out for Thursday's game against the Spurs.
+**[Naz Reid](https://www.rotowire.com/basketball/player/naz-reid-4806)** _C_ _Top_ 3:38 PM ET
+#### Scores 15 points in blowout loss
+Reid registered 15 points (5-15 FG, 1-5 3Pt, 4-6 FT), eight rebounds, four assists and one block across 40 minutes during Thursday's 115-93 loss to San Antonio.
 Analysis
-Williams will miss his first game since Nov. 23 while attending to a personal matter. The veteran forward's absence leaves additional minutes available for guys like Sion James and Tidjane Salaun, and Williams' next chance to play will come Saturday against Cleveland.
+Reid and the Hornets struggled to get much going in the second half, as they were outscored 60-35 over the final 24 minutes of play. Reid was still able to post an all-around effort despite an underwhelming shooting performance. Thursday also marked his first outing with fewer than two made triples since Dec. 16.
+San Antonio SpursSAN @ CHA - 1:00 PM ET
+**[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)** _C_ _Top_ 3:36 PM ET
+#### Drops 31 points in victory
+Wembanyama finished Thursday's 115-93 win over the Hornets with 31 points (12-23 FG, 3-7 3Pt, 4-5 FT), 13 rebounds, four blocks, three assists and one steal across 28 minutes.
+Analysis
+Wembanyama stuffed the stat sheet in the front end of this back-to-back set, pacing all players in points, rebounds and blocks. The superstar big man continues to rack up blocks, as he's swatted multiple shots in seven straight games while averaging 4.6 blocks per game during that span. He's also scored at least 25 points in each of his last 19 appearances, knocking down three or more triples in nine of those outings.
+New York KnicksNYK @ PHX - 9:00 PM ET
+**[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)** _G_ OUT3:07 PM ET
+#### Ruled out Thursday
+Shamet (calf) has been ruled out for Thursday's game at Phoenix.
+Analysis
+Shamet will miss the second leg of this back-to-back set, and his next opportunity to play will come Saturday at Denver. With OG Anunoby (toe), Miles McBride (groin), Mohamed Diawara (calf) and Shamet all sidelined, there will be more minutes available for guys like Pacome Dadiet, Jordan Clarkson and Tyler Kolek.
+New York KnicksNYK @ PHX - 9:00 PM ET
+**[Jalen Brunson](https://www.rotowire.com/basketball/player/jalen-brunson-4405)** _G_ Q _Top_ 3:04 PM ET
+#### Questionable Thursday
+Brunson (neck) is listed as questionable for Thursday's game against the Suns.
+Analysis
+Brunson is dealing with a cervical compression in the right side of his neck, leaving his status for Thursday's road tilt in Phoenix up in the air. If he's unable to suit up, Jose Alvarado and Tyler Kolek would step in to handle playmaking duties for the Knicks.
+Show 5 more (24 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -60,18 +61,16 @@ DraftKings FanDuel
 Main Slate - 4 games - 3:00 PM Jan 1 - Main Slate - 5 games - 7:30 PM (lineups pending) Jan 1 - Main Slate - 2 games - 8:30 PM (lineups pending) Main Slate - 3 games - 8:00 PM Jan 1 - Showdown - BOS @ UTA - 10:30 PM (lineups pending) Showdown - NYK @ PHX - 10:00 PM Showdown - BKN @ SAC - 6:00 PM Jan 1 - Showdown - BOS @ UTA - 9:30 PM (lineups pending) Showdown - DEN @ MIN - 4:00 PM Showdown - NYK @ PHX - 9:00 PM Jan 1 - Showdown - ORL @ DET - 7:30 PM (lineups pending) Showdown - ORL @ IND - 3:00 PM Jan 1 - Showdown - PHI @ MIL - 8:00 PM (lineups pending) Showdown - SAS @ CHA - 1:00 PM Jan 1 - Showdown - SAS @ WSH - 5:00 PM (lineups pending) Main Slate - 4 games - 3:00 PM Jan 1 - Main Slate - 5 games - 7:30 PM (lineups pending) All games (4) MIL @ ATL - 3:00 PM ET LAC @ CLE - 3:00 PM ET ORL @ IND - 3:00 PM ET DEN @ MIN - 4:00 PM ET
 Implied total vs. the slate _Lowest_ _Highest_
 **MIL @ ATL**
-O/U 229.53:00 PM ET
-BucksExpectedAway
-_Implied_**109.5** _Spread_**+10.5**  
+3:00 PM ET
+BucksConfirmedAway  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Kel'el Ware  | $7,500  | 40.8  |  
-| PF  | Nate Ament  | $3,800  | 20.6  |  
+| PF  | Pete Nance  | $3,400  | 14.9  |  
 | PG  | Brayden Burries  | $6,500  | 36.3  |  
 | SF  | AJ Green  | $4,000  | 19.2  |  
 | SG  | Tyler Herro  | $7,200  | 36.1  |  
-HawksExpectedHome
-_Implied_**120.0** _Spread_**-10.5**  
+HawksConfirmedHome  
 | Pos  | Player  | Salary  | Proj  |  
 | --- | --- | --- | --- |  
 | C  | Onyeka Okongwu  | $7,000  | 34.4  |  
@@ -108,7 +107,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 3:00 PM ET · 4 games — 86 players projected Night · Today · 8:00 PM ET · 3 games — 66 players projected Main · Fri 1/1 · 7:30 PM ET · 5 games — 34 players projected Night · Fri 1/1 · 8:30 PM ET · 2 games — projections not yet available Today · 1:00 PM ET · SAS@CHA single game — 21 players projected Today · 3:00 PM ET · ORL@IND single game — 23 players projected Today · 4:00 PM ET · DEN@MIN single game — 20 players projected Today · 6:00 PM ET · BKN@SAC single game — 23 players projected Today · 9:00 PM ET · NYK@PHX single game — 22 players projected Fri 1/1 · 5:00 PM ET · SAS@WAS single game — 12 players projected Fri 1/1 · 7:30 PM ET · ORL@DET single game — 12 players projected Fri 1/1 · 8:00 PM ET · PHI@MIL single game — 9 players projected Fri 1/1 · 9:30 PM ET · BOS@UTA single game — projections not yet available
+Slate Main · Today · 3:00 PM ET · 4 games — 85 players projected Night · Today · 8:00 PM ET · 3 games — 64 players projected Main · Fri 1/1 · 7:30 PM ET · 5 games — 33 players projected Night · Fri 1/1 · 8:30 PM ET · 2 games — projections not yet available Today · 1:00 PM ET · SAS@CHA single game — 21 players projected Today · 3:00 PM ET · ORL@IND single game — 23 players projected Today · 4:00 PM ET · DEN@MIN single game — 20 players projected Today · 6:00 PM ET · BKN@SAC single game — 23 players projected Today · 9:00 PM ET · NYK@PHX single game — 20 players projected Fri 1/1 · 5:00 PM ET · SAS@WAS single game — 12 players projected Fri 1/1 · 7:30 PM ET · ORL@DET single game — 12 players projected Fri 1/1 · 8:00 PM ET · PHI@MIL single game — 9 players projected Fri 1/1 · 9:30 PM ET · BOS@UTA single game — projections not yet available
 TeamAll ATL CLE DEN IND LAC MIL MIN ORL
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -117,28 +116,28 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K$11K−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)DiVincenzoDiengBurriesWareBraunPorter
+$3K$4K$5K$6K$7K$8K$9K$10K$11K−10−50+5CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)DiVincenzoThomasDiengHardenBraunSuggsPorter
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** MIL@ATL, LAC@CLE, DEN@MIN, ORL@IND  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Donte DiVincenzoMIN · PG/SG · DEN@MIN  | $4,400  | 6.8  | 22.4  | **38.8**  |   | +7.7  | +17  | 99  |  
-| 2  |  Sam MerrillCLE · SG/SF · LAC@CLE  | $4,100  | 5.8  | 22.3  | **36.5**  |   | +7.3  | +12  | 96  |  
-| 3  |  Ousmane DiengMIL · SF/PF · MIL@ATL  | $4,100  | 4.8  | 21.3  | **35.1**  |   | +5.8  | +13  | 95  |  
-| 4  |  Nate AmentMIL · SF/PF · MIL@ATL  | $3,800  | 4.6  | 20.6  | **32.8**  |   | +5.3  | +6  | 85  |  
-| 5  |  Brayden BurriesMIL · PG/SG · MIL@ATL  | $6,500  | 10.1  | 36.2  | **48.9**  |   | +5.2  | +7  | 84  |  
-| 6  |  Jalen SuggsORL · PG · ORL@IND  | $7,300  | 15.3  | 33.8  | **53.1**  |   | +4.6  | +8  | 84  |  
-| 7  |  Kel'el WareMIL · C · MIL@ATL  | $7,500  | 12.5  | 40.8  | **54.0**  |   | +4.4  | +8  | 82  |  
-| 8  |  Christian BraunDEN · SG/SF · DEN@MIN  | $4,900  | 7.1  | 23.8  | **38.3**  |   | +4.2  | +8  | 82  |  
-| 9  |  Craig PorterCLE · PG · LAC@CLE  | $3,400  | 1.8  | 16.9  | **27.6**  |   | +2.5  | +11  | 79  |  
-| 10  |  James HardenCLE · PG · LAC@CLE  | $7,600  | 15.5  | 40.9  | **55.2**  |   | +5.0  | +4  | 77  |  
-| 11  |  Donovan MitchellCLE · SG · LAC@CLE  | $8,300  | 18.7  | 45.1  | **59.7**  |   | +5.3  | +3  | 77  |  
-| 12  |  Trey LylesMIN · PF/C · DEN@MIN  | $4,600  | 3.1  | 20.5  | **32.9**  |   | +0.6  | +14  | 77  |  
-| 13  |  Peyton WatsonCLE · SF/PF · LAC@CLE  | $4,300  | 5.8  | 22.8  | **35.1**  |   | +4.6  | +3  | 74  |  
-| 14  |  CJ McCollumATL · PG · MIL@ATL  | $4,700  | 2.5  | 22.0  | **33.0**  |   | +0.2  | +11  | 72  |  
-| 15  |  Pete NanceMIL · PF/C · MIL@ATL  | $3,400  | 0.3  | 14.9  | **24.8**  |   | −0.3  | +16  | 72  |  
-Show all 68 players
+| 1  |  Donte DiVincenzoMIN · PG/SG · DEN@MIN  | $4,400  | 5.3  | 22.4  | **38.8**  |   | +6.3  | +23  | 98  |  
+| 2  |  Meleek ThomasCLE · SG/SF · LAC@CLE  | $3,100  | 1.5  | 16.9  | **30.0**  |   | +5.0  | +27  | 96  |  
+| 3  |  Sam MerrillCLE · SG/SF · LAC@CLE  | $4,100  | 5.8  | 22.3  | **36.5**  |   | +5.8  | +11  | 94  |  
+| 4  |  Ousmane DiengMIL · SF/PF · MIL@ATL  | $4,100  | 4.8  | 21.3  | **35.6**  |   | +4.8  | +15  | 92  |  
+| 5  |  James HardenCLE · PG · LAC@CLE  | $7,600  | 15.5  | 40.9  | **56.0**  |   | +4.8  | +5  | 83  |  
+| 6  |  Christian BraunDEN · SG/SF · DEN@MIN  | $4,900  | 5.8  | 23.8  | **38.3**  |   | +2.9  | +13  | 83  |  
+| 7  |  Nate AmentMIL · SF/PF · MIL@ATL  | $3,800  | 4.6  | 20.6  | **32.8**  |   | +3.8  | +6  | 81  |  
+| 8  |  Jalen SuggsORL · PG · ORL@IND  | $7,300  | 15.8  | 33.8  | **53.1**  |   | +3.7  | +6  | 81  |  
+| 9  |  Craig PorterCLE · PG · LAC@CLE  | $3,400  | 1.8  | 16.9  | **27.5**  |   | +0.8  | +10  | 76  |  
+| 10  |  Jarrett AllenCLE · C · LAC@CLE  | $5,800  | 14.4  | 31.9  | **48.6**  |   | +8.0  | 0  | 75  |  
+| 11  |  Evan MobleyCLE · PF/C · LAC@CLE  | $7,000  | 14.6  | 38.8  | **52.8**  |   | +5.2  | +2  | 75  |  
+| 12  |  Tyler HerroMIL · SG · MIL@ATL  | $7,200  | 16.2  | 36.1  | **53.5**  |   | +4.6  | +3  | 73  |  
+| 13  |  Kel'el WareMIL · C · MIL@ATL  | $7,500  | 12.5  | 40.8  | **52.5**  |   | +2.0  | +4  | 72  |  
+| 14  |  Thomas BryantCLE · C · LAC@CLE  | $3,300  | 0.8  | 13.7  | **25.3**  |   | −0.8  | +25  | 72  |  
+| 15  |  Donovan MitchellCLE · SG · LAC@CLE  | $8,300  | 18.7  | 45.1  | **59.7**  |   | +4.5  | +2  | 72  |  
+Show all 67 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 3:00 PM ET · 4 games slate · 2026-12-31.
 ## **NBA Injury Report**
 Stay on top of who may be out on today's NBA slate, and who could be the next man up to earn extra minutes in a player's absence. For the full list of injured players and their estimated return dates, visit our [NBA injury report](https://www.rotowire.com/basketball/injury-report.php).

@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-31 11:06 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-31 16:11 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,62 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![OG Anunoby](https://images.fantasypros.com/images/players/nba/3325/headshot/100x100.png)](https://www.fantasypros.com/nba/players/og-anunoby.php)
+F - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/og-anunoby.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/og-anunoby.php)  
+[» More News](https://www.fantasypros.com/nba/news/og-anunoby.php)
+[OG Anunoby (toe) ruled out Thursday](https://www.fantasypros.com/nba/news/630314/og-anunoby-toe-ruled-out-thursday.php)  
+
+Thu, Dec 31st 3:18pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+OG Anunoby (toe) has been ruled out for Thursday’s contest between the New York Knicks and Phoenix Suns according to Duane Rankin. (Source: [Duane Rankin on Twitter ](https://x.com/duanerankin/status/2138729935653277933?Yg=8JbBTCohiflDQYJGgQ0&s=46))
+**_Fantasy Impact:_** Anunoby will sit out the second leg of a back-to-back for head coach Mike Brown, with Jose Alvarado and Tyler Kolek in line for increased minutes in his absence against the Suns.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
+G - NYK
+[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
+[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
+[Jalen Brunson (neck) questionable Thursday](https://www.fantasypros.com/nba/news/630313/jalen-brunson-neck-questionable-thursday.php)  
+
+Thu, Dec 31st 3:17pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jalen Brunson (neck) is questionable for Thursday’s matchup between the New York Knicks and Phoenix Suns according to Duane Rankin. (Source: [Duane Rankin on Twitter ](https://x.com/duanerankin/status/2138729935653277933?Yg=8JbBTCohiflDQYJGgQ0&s=46))
+**_Fantasy Impact:_** Brunson will test the neck issue during pregame activities for head coach Mike Brown, with Jose Alvarado in line for increased minutes if the guard cannot suit up.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Darius Garland](https://images.fantasypros.com/images/players/nba/4478/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darius-garland.php)
+G - LAC
+[» Rankings](https://www.fantasypros.com/nba/players/darius-garland.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/darius-garland.php)  
+[» More News](https://www.fantasypros.com/nba/news/darius-garland.php)
+[Darius Garland (ankle) back in lineup Thursday ](https://www.fantasypros.com/nba/news/630307/darius-garland-ankle-back-lineup-thursday.php)  
+
+Thu, Dec 31st 2:52pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Darius Garland (ankle) is back in the lineup for Thursday’s matchup between the Los Angeles Clippers and Cleveland Cavaliers according to Danny Cunningham. (Source: [Danny Cunningham on Twitter](https://x.com/realdcunningham/status/2138722579242180792?9W=jLPWYuyXwwOP322DmYs&s=46))
+**_Fantasy Impact:_** Garland returns after be sidelined since December 23 with an ankle sprain, starting at point and boosting an underperforming Los Angeles starting five against the Cavaliers Thursday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Zion Williamson](https://images.fantasypros.com/images/players/nba/4468/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zion-williamson.php)
+F - NOR
+[» Rankings](https://www.fantasypros.com/nba/players/zion-williamson.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/zion-williamson.php)  
+[» More News](https://www.fantasypros.com/nba/news/zion-williamson.php)
+[Zion Williamson (back) ruled out Thursday](https://www.fantasypros.com/nba/news/630305/zion-williamson-back-ruled-out-thursday.php)  
+
+Thu, Dec 31st 2:32pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Zion Williamson (back) has been ruled out for Thursday’s matchup between the New Orleans Pelicans and Los Angeles Lakers according to Trevor Lane. (Source: [Trevor Lane on Twitter](https://x.com/trevorlane/status/2138718904784654614?RO=nbjg8rWhM4b1UPJq13o&s=46))
+**_Fantasy Impact:_** Williamson will receive the second leg of a back-to-back off for back injury management, with Bennedict Mathurin in line for increased minutes against the Lakers Thursday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Collin Gillespie](https://images.fantasypros.com/images/players/nba/5466/headshot/100x100.png)](https://www.fantasypros.com/nba/players/collin-gillespie.php)
 G - PHO
 [» Rankings](https://www.fantasypros.com/nba/players/collin-gillespie.php)  
@@ -203,34 +259,6 @@ Karl-Anthony Towns flirted with a triple-double for the Knicks Wednesday night, 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
-G - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
-[Jalen Brunson posts near double-double Wednesday against Jazz](https://www.fantasypros.com/nba/news/630286/jalen-brunson-posts-near-double-double-wednesday-against-jazz.php)  
-
-Thu, Dec 31st 7:35am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jalen Brunson posted a near double-double for the Knicks Wednesday night, dishing out six assists and scoring 23 points (8-24 FG, 1-7 3PT, 6-10 FT) while also grabbing four rebounds in a 115-111 win over the Jazz.
-**_Fantasy Impact:_** Brunson continues a dynamic stretch on the offensive end of the floor, dishing out four or more assists and scoring 23 or more points in each of his last five games. The guard remains a dynamic offensive catalyst while leading an inconsistent New York starting five most nights, averaging 25.7 points and 6.1 assists per game while posting a 31.5% usage rate so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![OG Anunoby](https://images.fantasypros.com/images/players/nba/3325/headshot/100x100.png)](https://www.fantasypros.com/nba/players/og-anunoby.php)
-F - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/og-anunoby.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/og-anunoby.php)  
-[» More News](https://www.fantasypros.com/nba/news/og-anunoby.php)
-[OG Anunoby fills stat sheet Wednesday against Jazz](https://www.fantasypros.com/nba/news/630285/og-anunoby-fills-stat-sheet-wednesday-against-jazz.php)  
-
-Thu, Dec 31st 7:31am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-OG Anunoby filled the stat sheet for the Knicks Wednesday night, dishing out two assists, recording one steal, grabbing eight rebounds, blocking two shots, and scoring 25 points (10-17 FG, 3-8 3PT, 2-2 FT) in a 115-111 win over the Jazz.
-**_Fantasy Impact:_** Anunoby continues a modest stretch on both ends of the floor, finishing with one or more assists, two or more rebounds, and eight or more points in each of his last five contests. The 29-year-old has battled inconsistent stretches at times as part of an underperforming New York starting five, averaging 16.0 points and 5.5 rebounds per game to go along with a usage rate of 20.1% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
 [![Payton Pritchard](https://images.fantasypros.com/images/players/nba/5097/headshot/100x100.png)](https://www.fantasypros.com/nba/players/payton-pritchard.php)
 G - BOS
 [» Rankings](https://www.fantasypros.com/nba/players/payton-pritchard.php)  
@@ -256,34 +284,6 @@ Thu, Dec 31st 7:22am EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Paul George filled the stat sheet for the Celtics Wednesday night, dishing out three assists, recording two steals, grabbing five rebounds, and scoring 25 points (9-15 FG, 4-7 3PT, 3-3 FT) in a 115-100 win over the Bulls.
 **_Fantasy Impact:_** George continues a solid stretch on the offensive end of the floor, scoring 20 or more points in four of his last five contests. The veteran offers head coach Joe Mazzulla another reliable option as part of a talented Boston lineup, averaging 18.8 points, 2.0 steals, 3.7 assists, and 4.9 rebounds per game while posting a usage rate of 25.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jayson Tatum](https://images.fantasypros.com/images/players/nba/3316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jayson-tatum.php)
-F - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/jayson-tatum.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jayson-tatum.php)  
-[» More News](https://www.fantasypros.com/nba/news/jayson-tatum.php)
-[Jayson Tatum flirts with triple-double in Wednesday's win over Bulls](https://www.fantasypros.com/nba/news/630282/jayson-tatum-flirts-with-triple-double-wednesdays-win-over-bulls.php)  
-
-Thu, Dec 31st 7:18am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jayson Tatum flirted with a triple-double for the Celtics Wednesday night, dishing out 10 assists, grabbing six rebounds, and scoring 24 points (6-14 FG, 2-8 3PT, 10-13 FT) while also recording one steal and blocking one shot in a 115-100 win over the Bulls.
-**_Fantasy Impact:_** Tatum continues a dynamic stretch on both ends of the floor, dishing out four or more assists, grabbing four or more rebounds, and scoring 22 or more points in each of his last five games. The wing remains one of the more impactful options as part of a talented Boston lineup for head coach Joe Mazzulla, averaging 27.4 points, 6.9 rebounds, and 7.0 assists per game while carrying a usage rate of 32.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Isaiah Joe](https://images.fantasypros.com/images/players/nba/5210/headshot/100x100.png)](https://www.fantasypros.com/nba/players/isaiah-joe.php)
-G - DET
-[» Rankings](https://www.fantasypros.com/nba/players/isaiah-joe.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/isaiah-joe.php)  
-[» More News](https://www.fantasypros.com/nba/news/isaiah-joe.php)
-[Isaiah Joe scores team-high 20 points Wednesday](https://www.fantasypros.com/nba/news/630281/isaiah-joe-scores-team-high-20-points-wednesday.php)  
-
-Thu, Dec 31st 5:38am EST  
-By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
-Isaiah Joe scored 20 points (5-11 FG, 1-5 3PT, 9-9 FT) with four rebounds, four assists and four steals in Wednesday's 115-97 win over the New Orleans Pelicans.
-**_Fantasy Impact:_** Joe continues to contribute offensively for the Detroit Pistons with Cade Cunningham (knee) sidelined. He's scored at least 15 points in four of his last five games, averaging a team-high 18.4 points during that span to go with two rebounds, four assists and 1.8 steals. He should continue to provide value for fantasy managers while Cunningham is out, but his production will likely take a hit once Cunningham returns.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
