@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-31 18:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-31 18:35 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 31 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (18) All NBA news Atlanta Hawks (MIL @ ATL) Brooklyn Nets (BKN @ SAC) Charlotte Hornets (SAN @ CHA) Cleveland Cavaliers (LAC @ CLE) Denver Nuggets (DEN @ MIN) Indiana Pacers (ORL @ IND) Los Angeles Clippers (LAC @ CLE) Los Angeles Lakers (LAL @ NOP) Miami Heat (MIA @ OKC) Milwaukee Bucks (MIL @ ATL) Minnesota Timberwolves (DEN @ MIN) New Orleans Pelicans (LAL @ NOP) New York Knicks (NYK @ PHX) Oklahoma City Thunder (MIA @ OKC) Orlando Magic (ORL @ IND) Phoenix Suns (NYK @ PHX) Sacramento Kings (BKN @ SAC) San Antonio Spurs (SAN @ CHA)
+Los Angeles LakersLAL @ NOP - 8:00 PM ET
+**[Walker Kessler](https://www.rotowire.com/basketball/player/walker-kessler-5644)** _C_ OUT _Top_ 6:10 PM ET
+#### Won't play Thursday
+Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.
+Analysis
+After popping up on the injury report earlier in the day due to an illness, Kessler has been downgraded to out, marking his second absence of the 2026-27 campaign. Without him, Sandro Mamukelashvili is the favorite to start at the five, with Carson Cooper and Kevon Looney in line for extra playing time off the bench.
 Cleveland CavaliersLAC @ CLE - 3:00 PM ET
 **[Donovan Mitchell](https://www.rotowire.com/basketball/player/donovan-mitchell-4166)** _G_ _Top_ 5:43 PM ET
 #### Erupts for season-high 42 points Thursday
@@ -45,13 +51,7 @@ Milwaukee BucksMIL @ ATL - 3:00 PM ET
 Ware finished Thursday's 128-111 loss to the Hawks with 29 points (12-18 FG, 5-6 3Pt), 13 rebounds, four assists, two blocks and one steal across 36 minutes.
 Analysis
 Ware turned in an efficient all-around shooting performance and torched the nets from beyond the arc en route to a team-high scoring total. The third-year center also paced all players in rebounds, securing his fifth straight double-double. During that span, he's averaged 18.6 points, 12.6 rebounds, 2.8 assists, 1.0 steals and 1.0 blocks per contest.
-Denver NuggetsDEN @ MIN - 4:00 PM ET
-**[Kris Dunn](https://www.rotowire.com/basketball/player/kris-dunn-3854)** _G_ 3:41 PM ET
-#### Jumping into starting lineup
-Dunn is in the starting lineup for Thursday's game versus the Timberwolves.
-Analysis
-Derrick Jones (adductor) is out of action, allowing Dunn to make his first start since Nov. 17 with the Clippers and also as a member of the Nuggets. The defensive-minded guard got off to a hot start earlier this year as part of the first unit with Los Angeles, having averaged 7.4 points, 4.2 assists, 3.8 rebounds and 2.1 steals in 26.9 minutes per contest across 13 games as a starter in 2026-27.
-Show 5 more (28 remaining)
+Show 5 more (29 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -107,7 +107,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 3:00 PM ET · 4 games — 85 players projected Night · Today · 8:00 PM ET · 3 games — 64 players projected Main · Fri 1/1 · 7:30 PM ET · 5 games — 33 players projected Night · Fri 1/1 · 8:30 PM ET · 2 games — projections not yet available Today · 1:00 PM ET · SAS@CHA single game — 21 players projected Today · 3:00 PM ET · ORL@IND single game — 23 players projected Today · 4:00 PM ET · DEN@MIN single game — 20 players projected Today · 6:00 PM ET · BKN@SAC single game — 23 players projected Today · 9:00 PM ET · NYK@PHX single game — 20 players projected Fri 1/1 · 5:00 PM ET · SAS@WAS single game — 12 players projected Fri 1/1 · 7:30 PM ET · ORL@DET single game — 12 players projected Fri 1/1 · 8:00 PM ET · PHI@MIL single game — 9 players projected Fri 1/1 · 9:30 PM ET · BOS@UTA single game — projections not yet available
+Slate Main · Today · 3:00 PM ET · 4 games — 85 players projected Night · Today · 8:00 PM ET · 3 games — 62 players projected Main · Fri 1/1 · 7:30 PM ET · 5 games — 33 players projected Night · Fri 1/1 · 8:30 PM ET · 2 games — projections not yet available Today · 1:00 PM ET · SAS@CHA single game — 21 players projected Today · 3:00 PM ET · ORL@IND single game — 23 players projected Today · 4:00 PM ET · DEN@MIN single game — 20 players projected Today · 6:00 PM ET · BKN@SAC single game — 23 players projected Today · 9:00 PM ET · NYK@PHX single game — 20 players projected Fri 1/1 · 5:00 PM ET · SAS@WAS single game — 12 players projected Fri 1/1 · 7:30 PM ET · ORL@DET single game — 12 players projected Fri 1/1 · 8:00 PM ET · PHI@MIL single game — 9 players projected Fri 1/1 · 9:30 PM ET · BOS@UTA single game — projections not yet available
 TeamAll ATL CLE DEN IND LAC MIL MIN ORL
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C

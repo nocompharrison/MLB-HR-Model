@@ -1,7 +1,7 @@
-<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-31 18:06 ET -->
+<!-- source: https://www.dailyfantasyfuel.com/nba/projections/fanduel | fetched: 2026-12-31 18:35 ET -->
 
 #  FANDUEL  NBA PROJECTIONS
-_Updated At:_ Thu, Dec 31, 2026, 6:01 PM ET
+_Updated At:_ Thu, Dec 31, 2026, 6:25 PM ET
 [DraftKings](https://www.dailyfantasyfuel.com/nba/projections/draftkings) [FanDuel](https://www.dailyfantasyfuel.com/nba/projections/fanduel)
 3 GAME SLATE:
 THU 8:00PM ET · After Hours
@@ -17,7 +17,7 @@ After Hours · 3 Game Slate · 8:00PM ET
 | --- | --- | --- | --- | --- |  
  |  
 |  Projections  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Luka Doncic  PG · $12300 FPTS 56.7 VALUE 4.6x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Luka Doncic   |  $12.3k  | E  | LAL  | NO  | 23  |  56.7  | 4.61  |   | 54.5  | 56.6  | 57.6  | 226.5  | 119.5  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Luka Doncic  PG · $12300 FPTS 57.7 VALUE 4.7x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Luka Doncic   |  $12.3k  | E  | LAL  | NO  | 23  |  57.7  | 4.69  |   | 54.5  | 56.6  | 57.6  | 226.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) G. Antetokounmpo  PF · $11500 FPTS 51.9 VALUE 4.5x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Giannis Antetokounmpo   |  $11.5k  | E  | MIA  | OKC  | 3  |  51.9  | 4.51  |   | 40.3  | 50.1  | 52.8  | 226.5  | 112.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Shai Gilgeous-Alexander  PG · $10900 FPTS 48.1 VALUE 4.4x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Shai Gilgeous-Alexander   |  $10.9k  | E  | OKC  | MIA  | 25  |  48.1  | 4.41  |   | 55.3  | 49.1  | 48.0  | 226.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) K. Towns  C · $9500 FPTS 45.4 VALUE 4.8x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Karl-Anthony Towns   |  $9.5k  | E  | NY  | PHO  | 14  |  45.4  | 4.78  |   | 47.3  | 45.4  | 45.6  | 213.5  | 108.5  |  
@@ -25,7 +25,6 @@ After Hours · 3 Game Slate · 8:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo  C · $8200 FPTS 38.2 VALUE 4.7x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Bam Adebayo   |  $8.2k  | E  | MIA  | OKC  | 9  |  38.2  | 4.65  |   | 33.1  | 37.7  | 39.8  | 226.5  | 112.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) J. Brunson  PG · $8500 FPTS 38.2 VALUE 4.5x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NY.svg) Jalen Brunson   |  $8.5k  | E  | NY  | PHO  | 28  |  38.2  | 4.50  |   | 39.4  | 39.3  | 39.2  | 213.5  | 108.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) A. Reaves  PG · $8800 FPTS 37.2 VALUE 4.2x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Austin Reaves   |  $8.8k  | E  | LAL  | NO  | 23  |  37.2  | 4.23  |   | 34.3  | 43.0  | 38.5  | 226.5  | 119.5  |  
-|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) W. Kessler  C · $7700 FPTS 34.5 VALUE 4.5x  | C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Walker Kessler   |  $7.7k  | E  | LAL  | NO  | 30  |  34.5  | 4.49  |   | 35.4  | 37.0  | 36.8  | 226.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) I. Hartenstein  C/PF · $6700 FPTS 32.6 VALUE 4.9x  | C/PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Isaiah Hartenstein   |  $6.7k  | E  | OKC  | MIA  | 7  |  32.6  | 4.86  |   | 35.7  | 31.0  | 30.0  | 226.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHO.svg) M. Bridges  PF · $6600 FPTS 31.2 VALUE 4.7x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHO.svg) Miles Bridges   |  $6.6k  | E  | PHO  | NY  | 13  |  31.2  | 4.73  |   | 33.4  | 32.9  | 31.1  | 213.5  | 105  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Aday Mara  PF · $6800 FPTS 30.9 VALUE 4.5x  | PF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Aday Mara   |  $6.8k  |   | OKC  | MIA  | 18  |  30.9  | 4.54  |   | 37.6  | 36.0  | 29.4  | 226.5  | 114  |  
@@ -38,6 +37,7 @@ After Hours · 3 Game Slate · 8:00PM ET
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) J. McCain  PG/SF · $6100 FPTS 26.1 VALUE 4.3x  | PG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Jared McCain   |  $6.1k  | E  | OKC  | MIA  | 25  |  26.1  | 4.28  |   | 31.3  | 28.6  | 24.3  | 226.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) D. Queen  PF/C · $5400 FPTS 25.5 VALUE 4.7x  | PF/C  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Derik Queen   |  $5.4k  |   | NO  | LAL  | 23  |  25.5  | 4.73  |   | 26.5  | 26.3  | 26.7  | 226.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHO.svg) D. Murray  PG · $5800 FPTS 25.1 VALUE 4.3x  | PG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/PHO.svg) Dejounte Murray   |  $5.8k  | E  | PHO  | NY  | 3  |  25.1  | 4.34  |   | 21.6  | 19.7  | 24.3  | 213.5  | 105  |  
+|  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Q. Grimes  SG/SF · $5600 FPTS 24.3 VALUE 4.3x  | SG/SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/LAL.svg) Quentin Grimes   |  $5.6k  |   | LAL  | NO  | 13  |  24.3  | 4.34  |   | 21.2  | 25.4  | 22.4  | 226.5  | 119.5  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Saddiq Bey  SG · $5200 FPTS 24.2 VALUE 4.7x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/NO.svg) Saddiq Bey   |  $5.2k  | E  | NO  | LAL  | 14  |  24.2  | 4.66  |   | 26.4  | 24.7  | 26.1  | 226.5  | 107  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Alex Caruso  SF · $4700 FPTS 24.1 VALUE 5.1x  | SF  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/OKC.svg) Alex Caruso   |  $4.7k  | E  | OKC  | MIA  | 23  |  24.1  | 5.12  |   | 21.4  | 24.2  | 21.9  | 226.5  | 114  |  
 |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Klay Thompson  SG · $4300 FPTS 21.1 VALUE 4.9x  | SG  |  ![](https://dff-images.s3.amazonaws.com/logos/nba/MIA.svg) Klay Thompson   |  $4.3k  | E  | MIA  | OKC  | 21  |  21.1  | 4.91  |   | 23.1  | 22.1  | 22.3  | 226.5  | 112.5  |  

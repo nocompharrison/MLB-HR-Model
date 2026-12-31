@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-31 18:06 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-31 18:35 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,61 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Joel Embiid](https://images.fantasypros.com/images/players/nba/2905/headshot/100x100.png)](https://www.fantasypros.com/nba/players/joel-embiid.php)
+C - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/joel-embiid.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/joel-embiid.php)  
+[» More News](https://www.fantasypros.com/nba/news/joel-embiid.php)
+[Joel Embiid (ankle) available Friday](https://www.fantasypros.com/nba/news/630341/joel-embiid-ankle-available-friday.php)  
+
+Thu, Dec 31st 6:22pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Joel Embiid (ankle) is off of the injury report for Friday’s contest between the Philadelphia 76ers and Milwaukee Bucks according to Adam Aaronson. (Source: [Adam Aaronson on Twitter ](https://x.com/sixersadam/status/2138772335146496257?Ow=jaQOYvD0VRUod8LGzNs&s=46))
+**_Fantasy Impact:_** Embiid is back after sitting out the second leg of a back-to-back for head coach Nick Nurse Wednesday night, boosting the Philadelphia frontcourt while relegating Adem Bona back to a reserve role against the Bucks Friday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![LeBron James](https://images.fantasypros.com/images/players/nba/2239/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lebron-james.php)
+F - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/lebron-james.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/lebron-james.php)  
+[» More News](https://www.fantasypros.com/nba/news/lebron-james.php)
+[LeBron James (back) off injury report Friday](https://www.fantasypros.com/nba/news/630340/lebron-james-back-off-injury-report-friday.php)  
+
+Thu, Dec 31st 6:20pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+LeBron James (back) is off of the injury report for Friday’s matchup between the Philadelphia 76ers and Milwaukee Bucks according to Adam Aaronson. (Source: [Adam Aaronson on Twitter](https://x.com/sixersadam/status/2138772335146496257?Ow=jaQOYvD0VRUod8LGzNs&s=46))
+**_Fantasy Impact:_** James is good to go after receiving the second leg of a back-to-back off Wednesday night, boosting a Philadelphia starting five against the Bucks Friday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Walker Kessler](https://images.fantasypros.com/images/players/nba/5537/headshot/100x100.png)](https://www.fantasypros.com/nba/players/walker-kessler.php)
+C - LAL
+[» Rankings](https://www.fantasypros.com/nba/players/walker-kessler.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/walker-kessler.php)  
+[» More News](https://www.fantasypros.com/nba/news/walker-kessler.php)
+[Walker Kessler (illness) ruled out Thursday](https://www.fantasypros.com/nba/news/630339/walker-kessler-illness-ruled-out-thursday.php)  
+
+Thu, Dec 31st 6:15pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Walker Kessler (illness) has been ruled out for Thursday’s contest between the Los Angeles Lakers and New Orleans Pelicans according to Trevor Lane. (Source: [Trevor Lane on Twitter ](https://x.com/trevorlane/status/2138773172325630358?P7=Z1kQI1knmcZdc8QrF98&s=46))
+**_Fantasy Impact:_** Kessler will receive the night off after being added to the injury report with the illness, with Sandro Mamukelashvili in line to start at center against the Pelicans Thursday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Kevin Durant](https://images.fantasypros.com/images/players/nba/2331/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-durant.php)
+F - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/kevin-durant.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/kevin-durant.php)  
+[» More News](https://www.fantasypros.com/nba/news/kevin-durant.php)
+[Kevin Durant (rest) off injury report Friday](https://www.fantasypros.com/nba/news/630338/kevin-durant-rest-off-injury-report-friday.php)  
+
+Thu, Dec 31st 6:12pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Kevin Durant (rest) is off of the injury report for Friday’s matchup between the Houston Rockets and Dallas Mavericks. (Source: [NBA Injury Report on Twitter ](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_06_00PM.pdf))
+**_Fantasy Impact:_** Durant is good to go after sitting out Wednesday night for rest reasons, boosting a Houston starting five against the Mavericks Friday.
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Anfernee Simons](https://images.fantasypros.com/images/players/nba/3536/headshot/100x100.png)](https://www.fantasypros.com/nba/players/anfernee-simons.php)
 G - PHI
 [» Rankings](https://www.fantasypros.com/nba/players/anfernee-simons.php)  
@@ -228,62 +283,6 @@ Thu, Dec 31st 9:08am EST
 By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
 Jakob Poeltl scored 19 points (9-14 FG, 1-3 FT) and grabbed nine rebounds in Wednesday's 113-100 win over the Wizards. 
 **_Fantasy Impact:_** Poeltl has now pulled down exactly nine rebounds in three straight games. He's also contributed 20 and 19 points, respectively, over his last two games, making 19-of-25 shots from the field in the process. Poeltl is healthy and producing right now. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Lauri Markkanen](https://images.fantasypros.com/images/players/nba/3322/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lauri-markkanen.php)
-F - UTH
-[» Rankings](https://www.fantasypros.com/nba/players/lauri-markkanen.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/lauri-markkanen.php)  
-[» More News](https://www.fantasypros.com/nba/news/lauri-markkanen.php)
-[Lauri Markkanen leads offense in Wednesday's loss to Knicks](https://www.fantasypros.com/nba/news/630289/lauri-markkanen-leads-offense-wednesdays-loss-to-knicks.php)  
-
-Thu, Dec 31st 7:47am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Lauri Markkanen led the Jazz offense Wednesday night, scoring 24 points (7-16 FG, 5-11 3PT, 5-5 FT) while also grabbing eight rebounds, recording two steals, and dishing out one assist in a 115-111 loss to the Knicks.
-**_Fantasy Impact:_** Markkanen continues a solid stretch on both ends of the floor, grabbing four or more rebounds and scoring 19 or more points in each of his last five games. The forward offers head coach Will Hardy a mostly stable frontcourt option in an underperforming Utah starting five to this point, averaging 18.8 points and 6.2 rebounds per game while carrying a usage rate of 21.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Keyonte George](https://images.fantasypros.com/images/players/nba/5986/headshot/100x100.png)](https://www.fantasypros.com/nba/players/keyonte-george.php)
-G - UTH
-[» Rankings](https://www.fantasypros.com/nba/players/keyonte-george.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/keyonte-george.php)  
-[» More News](https://www.fantasypros.com/nba/news/keyonte-george.php)
-[Keyonte George posts double-double Wednesday against Knicks](https://www.fantasypros.com/nba/news/630288/keyonte-george-posts-double-double-wednesday-against-knicks.php)  
-
-Thu, Dec 31st 7:43am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Keyonte George posted a double-double for the Jazz Wednesday night, dishing out 11 assists and scoring 19 points (3-12 FG, 2-8 3PT, 11-11 FT) while also recording one steal and grabbing four rebounds in a 115-111 loss to the Knicks.
-**_Fantasy Impact:_** George continues a solid stretch on the offensive end of the floor, finishing with eight or more assists and 17 or more points in each of his last five contests. The guard has offered head coach Will Hardy one of the few stable options in an inconsistent Utah starting five, averaging 20.2 points and 7.4 assists per game while posting a usage rate of 26.0% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Karl-Anthony Towns](https://images.fantasypros.com/images/players/nba/3012/headshot/100x100.png)](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)
-C - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/karl-anthony-towns.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/karl-anthony-towns.php)  
-[» More News](https://www.fantasypros.com/nba/news/karl-anthony-towns.php)
-[Karl-Anthony Towns flirts with triple-double in Wednesday's win over Jazz](https://www.fantasypros.com/nba/news/630287/karl-anthony-towns-flirts-with-triple-double-wednesdays-win-over-jazz.php)  
-
-Thu, Dec 31st 7:39am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Karl-Anthony Towns flirted with a triple-double for the Knicks Wednesday night, grabbing 13 rebounds, dishing out eight assists, and scoring 20 points (6-8 FG, 1-1 3PT, 7-7 FT) while also recording one steal and blocking one shot in a 115-111 win over the Jazz.
-**_Fantasy Impact:_** Towns continues a productive stretch on both ends of the floor, grabbing 11 or more rebounds and scoring 15 or more points in each of his last five games. The center remains one of the more impactful options in an inconsistent New York starting five to this point, averaging 21.2 points and 13.4 rebounds per game while carrying a usage rate of 23.8% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Payton Pritchard](https://images.fantasypros.com/images/players/nba/5097/headshot/100x100.png)](https://www.fantasypros.com/nba/players/payton-pritchard.php)
-G - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/payton-pritchard.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/payton-pritchard.php)  
-[» More News](https://www.fantasypros.com/nba/news/payton-pritchard.php)
-[Payton Pritchard leads bench attack Wednesday against Bulls](https://www.fantasypros.com/nba/news/630284/payton-pritchard-leads-bench-attack-wednesday-against-bulls.php)  
-
-Thu, Dec 31st 7:26am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Payton Pritchard led the Celtics bench attack Wednesday night, scoring a team-high 27 points (10-19 FG, 5-12 3PT, 2-2 FT) while also dishing out two assists, recording one steal, and grabbing five rebounds in a 115-100 win over the Bulls.
-**_Fantasy Impact:_** Pritchard continues a steady stretch on both ends of the floor, finishing with two or more rebounds, two or more assists, and 11 or more points in each of his last five contests. The guard has rewarded head coach Joe Mazzulla with another dynamic options in a deep Boston lineup while leading the second unit most nights, averaging 14.7 points and 4.2 assists per game to go along with a usage rate of 21.0% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

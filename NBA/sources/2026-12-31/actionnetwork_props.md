@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-3-predictions-for-new-years-eve-december-31 | fetched: 2026-12-31 18:06 ET -->
+<!-- source: https://www.actionnetwork.com/nba/nba-player-prop-picks-3-predictions-for-new-years-eve-december-31 | fetched: 2026-12-31 18:35 ET -->
 
 Table of Contents
 [Home](https://www.actionnetwork.com/)Right Arrow[NBA](https://www.actionnetwork.com/nba)
@@ -48,6 +48,19 @@ _**If you want more picks for this game, read our full[Spurs vs Hornets betting 
 [Joe Dellera](https://www.actionnetwork.com/picks/profile/JoeDellera)
 Last 30d: 47-54-1 (-11.9u)
 Follow
+![MIA](https://static.sprtactn.co/teamlogos/nba/100/mia.png)
+![OKC](https://static.sprtactn.co/teamlogos/nba/100/okc.png)
+Heat @ Thunder Picks
+Today
+/
+8:00 PM on KSBI
+•
+12.0k bets
+A.Caruso o12.5 Pts+Ast
+-120 (1u)
+![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
+Bet Now
+Copy Bet
 ![SAS](https://static.sprtactn.co/teamlogos/nba/100/sas.png)
 ![CHA](https://static.sprtactn.co/teamlogos/nba/100/cha.png)
 Spurs @ Hornets Picks
@@ -58,19 +71,6 @@ Today
 11.9k bets
 D.Harper o18.5 Pts
 -118 (1u)
-Copy Bet
-![MIA](https://static.sprtactn.co/teamlogos/nba/100/mia.png)
-![OKC](https://static.sprtactn.co/teamlogos/nba/100/okc.png)
-Heat @ Thunder Picks
-Today
-/
-8:00 PM on KSBI
-•
-11.2k bets
-A.Caruso o12.5 Pts+Ast
--120 (1u)
-![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
-Bet Now
 Copy Bet
 See All
 ## Clippers vs. Cavaliers
@@ -142,22 +142,17 @@ Alex Caruso Over 13.5 Points & Assists (-115)
 NBA
 [NBA Predictions for Knicks vs Suns, Lakers vs Pelicans, More (New Year’s Eve)](https://www.actionnetwork.com/nba/nba-predictions-for-kings-vs-lakers-suns-vs-knicks-more-thursday-dec-31)
 Matt Moore
-1 hour ago
+2 hours ago
 [![Heat vs Thunder Prediction, Pick, NBA Odds for Thursday, December 31](https://images.actionnetwork.com/blog/2026/12/Heat-vs-Thunder-12_31_26.jpg)](https://www.actionnetwork.com/nba/miami-heat-vs-oklahoma-city-thunder-prediction-pick-odds-nba-thursday-december-31)
 NBA
 [Heat vs Thunder Prediction, Pick, NBA Odds for Thursday, December 31](https://www.actionnetwork.com/nba/miami-heat-vs-oklahoma-city-thunder-prediction-pick-odds-nba-thursday-december-31)
 Andrew O'Connor-Watts
-8 hours ago
-[![Nets vs Kings Prediction, Pick, NBA Odds for Thursday, December 31](https://images.actionnetwork.com/blog/2026/12/Nets-Kings-NBA-12_31.jpg)](https://www.actionnetwork.com/nba/brooklyn-nets-vs-sacramento-kings-prediction-pick-nba-odds-thursday-december-31)
-NBA
-[Nets vs Kings Prediction, Pick, NBA Odds for Thursday, December 31](https://www.actionnetwork.com/nba/brooklyn-nets-vs-sacramento-kings-prediction-pick-nba-odds-thursday-december-31)
-Matt Moore
-8 hours ago
+9 hours ago
 [![Lakers vs Pelicans Prediction, Pick, NBA Odds for Thursday, December 31](https://images.actionnetwork.com/blog/2026/12/Lakers-Pelicans-NBA-12_31.jpg)](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-new-orleans-pelicans-prediction-pick-nba-odds-thursday-december-31)
 NBA
 [Lakers vs Pelicans Prediction, Pick, NBA Odds for Thursday, December 31](https://www.actionnetwork.com/nba/los-angeles-lakers-vs-new-orleans-pelicans-prediction-pick-nba-odds-thursday-december-31)
 Matt Moore
-8 hours ago
+9 hours ago
 [![Knicks vs Suns Prediction, Pick, NBA Odds for Thursday, December 31](https://images.actionnetwork.com/blog/2026/12/KnicksSuns1231.jpg)](https://www.actionnetwork.com/nba/new-york-knicks-vs-phoenix-suns-prediction-pick-nba-odds-thursday-december-31)
 NBA
 [Knicks vs Suns Prediction, Pick, NBA Odds for Thursday, December 31](https://www.actionnetwork.com/nba/new-york-knicks-vs-phoenix-suns-prediction-pick-nba-odds-thursday-december-31)
@@ -167,22 +162,27 @@ Matt Moore
 NBA
 [NBA Best Bets for Heat vs Thunder on New Year’s Eve](https://www.actionnetwork.com/nba/nba-best-bets-for-cavaliers-vs-clippers-thunder-vs-heat-more-thursday-december-31)
 Action Network Staff
-1 hour ago
+2 hours ago
 [![NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://images.actionnetwork.com/blog/2026/10/NBA_Spot_Tracker_Hero_-_Radar_Grid.png)](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 NBA
 [NBA Spot Tracker: Daily Betting Trends, Prop Angles, Public Action & More](https://www.actionnetwork.com/nba/nba-spot-tracker-daily-betting-trends-prop-angles-public-action-more)
 Evan Abrams
 TODAY / 12:25 AM EST
+[![Nets vs Kings Prediction, Pick, NBA Odds for Thursday, December 31](https://images.actionnetwork.com/blog/2026/12/Nets-Kings-NBA-12_31.jpg)](https://www.actionnetwork.com/nba/brooklyn-nets-vs-sacramento-kings-prediction-pick-nba-odds-thursday-december-31)
+NBA
+[Nets vs Kings Prediction, Pick, NBA Odds for Thursday, December 31](https://www.actionnetwork.com/nba/brooklyn-nets-vs-sacramento-kings-prediction-pick-nba-odds-thursday-december-31)
+Matt Moore
+9 hours ago
 [![Nuggets vs Timberwolves Predictions, Odds, NBA Picks for New Year’s Eve](https://images.actionnetwork.com/blog/2026/12/Nuggets-vs-Timberwolves-12_31_26.jpg)](https://www.actionnetwork.com/nba/denver-nuggets-vs-minnesota-timberwolves-prediction-pick-odds-nba-thursday-december-31)
 NBA
 [Nuggets vs Timberwolves Predictions, Odds, NBA Picks for New Year’s Eve](https://www.actionnetwork.com/nba/denver-nuggets-vs-minnesota-timberwolves-prediction-pick-odds-nba-thursday-december-31)
 Brandon Kravitz
-2 hours ago
+3 hours ago
 [![Magic vs Pacers Prediction, Pick, NBA Odds for Thursday, December 31](https://images.actionnetwork.com/blog/2026/12/MagicPacers123126.jpg)](https://www.actionnetwork.com/nba/orlando-magic-vs-indiana-pacers-prediction-pick-nba-odds-thursday-december-31)
 NBA
 [Magic vs Pacers Prediction, Pick, NBA Odds for Thursday, December 31](https://www.actionnetwork.com/nba/orlando-magic-vs-indiana-pacers-prediction-pick-nba-odds-thursday-december-31)
 Brandon Kravitz
-9 hours ago
+10 hours ago
 [![Bucks vs Hawks Prediction, Pick, NBA Odds for Thursday, December 31](https://images.actionnetwork.com/blog/2026/12/NAW1231.jpg)](https://www.actionnetwork.com/nba/milwaukee-bucks-vs-atlanta-hawks-prediction-pick-nba-odds-thursday-december-31)
 NBA
 [Bucks vs Hawks Prediction, Pick, NBA Odds for Thursday, December 31](https://www.actionnetwork.com/nba/milwaukee-bucks-vs-atlanta-hawks-prediction-pick-nba-odds-thursday-december-31)
@@ -195,5 +195,5 @@ Andrew O'Connor-Watts
 10 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6df8a8aa-d971-4f6f-8b53-5879ac69eb67&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=57436123-052b-4a06-aecd-edc3670e3446&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-new-years-eve-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=278&tw_session_id=1798758168214-575413623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6df8a8aa-d971-4f6f-8b53-5879ac69eb67&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=57436123-052b-4a06-aecd-edc3670e3446&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-new-years-eve-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=278&tw_session_id=1798758168214-575413623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6d645735-ed3c-4828-94df-9000b65cc66e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=57436123-052b-4a06-aecd-edc3670e3446&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-new-years-eve-december-31&tw_engaged_ms=7455&tw_iframe_status=0&tw_pid_src=2&tw_session_count=278&tw_session_id=1798758168214-575413623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6d645735-ed3c-4828-94df-9000b65cc66e&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=57436123-052b-4a06-aecd-edc3670e3446&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-new-years-eve-december-31&tw_engaged_ms=7455&tw_iframe_status=0&tw_pid_src=2&tw_session_count=278&tw_session_id=1798758168214-575413623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=21a574ce-8dfc-4da3-b1fa-444daec158a0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2e57153c-eb96-484b-9523-3a1968413796&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-new-years-eve-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=278&tw_session_id=1798758168214-575413623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=21a574ce-8dfc-4da3-b1fa-444daec158a0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2e57153c-eb96-484b-9523-3a1968413796&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-new-years-eve-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=278&tw_session_id=1798758168214-575413623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=59b1036f-057e-4e20-89de-99042bda09df&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2e57153c-eb96-484b-9523-3a1968413796&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-new-years-eve-december-31&tw_engaged_ms=7531&tw_iframe_status=0&tw_pid_src=2&tw_session_count=278&tw_session_id=1798758168214-575413623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=59b1036f-057e-4e20-89de-99042bda09df&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=2e57153c-eb96-484b-9523-3a1968413796&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fnba%2Fnba-player-prop-picks-3-predictions-for-new-years-eve-december-31&tw_engaged_ms=7531&tw_iframe_status=0&tw_pid_src=2&tw_session_count=278&tw_session_id=1798758168214-575413623&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
