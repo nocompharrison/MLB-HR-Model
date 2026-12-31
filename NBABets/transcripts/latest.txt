@@ -1,4 +1,4 @@
-# NBABets transcripts | 2026-12-31 | updated 2026-12-31 16:18 ET
+# NBABets transcripts | 2026-12-31 | updated 2026-12-31 18:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2026-12-31:
 NBABets/transcripts/2026-12-31/tD3LE0vmiuQ_ChrisBets_Dec_31st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
@@ -7,7 +7,7 @@ NBABets/transcripts/2026-12-31/tD3LE0vmiuQ_ChrisBets_Dec_31st_NBA_Betting_Angles
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NEW     NBABets/transcripts/2026-12-31/tD3LE0vmiuQ_ChrisBets_Dec_31st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (5,974 words)
+NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 UPCOMING NBAGamblingPod IcM3dKZnSs4 NBA Friday Picks - 1/1/27 | NBA Bets, Player Props and Predi  (not aired yet - scheduled for 12/31/26 9:00PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
@@ -18,4 +18,3 @@ NONE    channel ActionNetwork: nothing new in the date window (or everything alr
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 UPCOMING SportsLine y_avCTOePJA CFP Quarterfinal Picks + NBA Bets + EPL | Early Edge  (not aired yet - scheduled for 01/01/27 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
