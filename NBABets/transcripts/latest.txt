@@ -1,13 +1,13 @@
-# NBABets transcripts | 2026-12-31 | updated 2026-12-31 11:15 ET
+# NBABets transcripts | 2026-12-31 | updated 2026-12-31 16:18 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 0 files in NBABets/transcripts/2026-12-31:
-
+# 1 files in NBABets/transcripts/2026-12-31:
+NBABets/transcripts/2026-12-31/tD3LE0vmiuQ_ChrisBets_Dec_31st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NOCAPS  ChrisBets tD3LE0vmiuQ Dec 31st  NBA Betting Angles | ChrisBeCappinn Show  (no captions; Groq: Groq 413: upload too large for the free tier ({"error":{"message":"Request too large for model `whisper-large-v3-turbo` in organization `org_01m4nnq2v4e198fs3ptk26d4v6` service tier `on_demand` on seconds of audio per hour (ASPH): Limit 1800, Req))
+NEW     NBABets/transcripts/2026-12-31/tD3LE0vmiuQ_ChrisBets_Dec_31st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (5,974 words)
 UPCOMING NBAGamblingPod IcM3dKZnSs4 NBA Friday Picks - 1/1/27 | NBA Bets, Player Props and Predi  (not aired yet - scheduled for 12/31/26 9:00PM)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
@@ -16,5 +16,6 @@ NONE    channel CemirGamble: nothing new in the date window (or everything alrea
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NOCAPS  SportsLine JimhN0pAaM0 Thursday Night Football Picks + College Football Picks + NBA  (no captions; Groq: live stream still processing - audio not final yet)
+UPCOMING SportsLine y_avCTOePJA CFP Quarterfinal Picks + NBA Bets + EPL | Early Edge  (not aired yet - scheduled for 01/01/27 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
