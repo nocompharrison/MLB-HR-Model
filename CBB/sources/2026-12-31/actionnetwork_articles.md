@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-31 11:18 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2026-12-31 17:02 ET -->
 
 
 ---
@@ -107,154 +107,40 @@ Right Arrow
 Marquette vs. Creighton
 Right Arrow
 Tennessee State vs. Southern Indiana
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b1fc5ba7-6f5a-49e4-a476-47d8c05d1379&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b433014a-b82d-4e86-9bb3-3b5134225191&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b1fc5ba7-6f5a-49e4-a476-47d8c05d1379&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b433014a-b82d-4e86-9bb3-3b5134225191&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=102e472b-e339-41e7-bb80-8d38baabd343&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b433014a-b82d-4e86-9bb3-3b5134225191&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31&tw_engaged_ms=7401&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=102e472b-e339-41e7-bb80-8d38baabd343&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=b433014a-b82d-4e86-9bb3-3b5134225191&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31&tw_engaged_ms=7401&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/drexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# Drexel vs William & Mary Prediction, Pick, College Basketball Odds for Thursday, Dec. 31
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
-[Sean Paul](https://www.actionnetwork.com/article/author/sean-paul-smock-ii)
-Staff Writer
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Dec 31, 2026, 02:06 AM EST
-Updated:
-Dec 31, 2026, 02:06 AM EST
-Credit:
-IMAGN IMAGES via Reuters Connect. Pictured: Zach Spiker (Drexel)
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The Drexel Dragons take on the William & Mary Tribe in Williamsburg, VA. Tip-off is set for 2 p.m. ET on CBS Sports Network.
-William & Mary is favored by -9.5 points on the spread with a moneyline of -387. The total is set at 154.5 points.
-Here’s my **Drexel vs. William & Mary prediction** and [college basketball picks](https://www.actionnetwork.com/ncaab) for December 31, 2026.
-* * *
-## Drexel vs William & Mary Prediction
-**Pick:[Drexel +9.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3378397818&context=playbook-slack-quickslip&sport=basketball) (Play to +7)**
-My**Drexel vs William & Mary best bet** is on the Dragons to cover the spread. Be sure to find the best lines by using our live [NCAAB odds page](https://www.actionnetwork.com/ncaab/odds) and [**download the Action Network app**](https://www.actionnetwork.com/app?af_esp=true&af_xp=custom&source_caller=ui&af_dp=actionnetwork%3A%2F%2F&shortlink=z6p41qid&pid=website&deep_link_value=actionnetwork%3A%2F%2F&af_adset=Web&c=Website%20Downloads) for the latest picks and analysis.
-* * *
-## Drexel vs William & Mary Odds
-[![Drexel Logo](https://static.sprtactn.co/teamlogos/ncaab/100/drex.png)](https://www.actionnetwork.com/ncaab/odds/drexel-dragons)
-Thursday, Dec 31
-2 p.m. ET
-CBS Sports Network
-[![William & Mary Logo](https://assets.actionnetwork.com/323217_wm2.png)](https://www.actionnetwork.com/ncaab/odds/william-mary-tribe)  
-| Drexel Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  +9.5 -109  |  154.5 -111o / -109u  | +306  |  
-| William & Mary Odds |  
-| --- |  
-| Spread  | Total  | Moneyline  |  
-|  -9.5 -111  |  154.5 -111o / -109u  | -387  |  
-Odds via [DraftKings](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings). Get up-to-the-minute [NCAAB odds here](https://www.actionnetwork.com/ncaab/odds).
-[![DraftKings Logo](https://assets.actionnetwork.com/603379_Primary.png)](https://www.actionnetwork.com/online-sports-betting/reviews/draftkings)
-  * **Drexel vs William & Mary spread:** Drexel +9.5 (-109), William & Mary -9.5 (-111)
-  * **Drexel vs William & Mary over/under:** 154.5 (-111 / -109)
-  * **Drexel vs William & Mary moneyline:** Drexel +306, William & Mary -387
-
-
-* * *
-## Drexel vs William & Mary College Basketball Preview
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/drex.png)
-### Drexel Basketball
-[Drexel](https://www.actionnetwork.com/ncaab/odds/drexel-dragons) enters this game having won four of its last five games, but three were against teams outside the top 300 in KenPom, and one was against a non-Division I school.
-We can talk about the recent weaker wins, but the Dragons also beat [Saint Joseph's](https://www.actionnetwork.com/ncaab/odds/saint-josephs-pa-hawks) and [Colgate](https://www.actionnetwork.com/ncaab/odds/colgate-raiders), two top-175 teams.
-The Dragons have superb guard play and want to set the tone from beyond the arc. They rank 279th in offensive efficiency, but they attempt 3s at a 49% rate and make 33% of them.
-A lot hinges on the availability of LaDricus Pittman. The 5-foot-10 guard missed Drexel's last two games and averages 10.1 points per game while shooting over 40% from deep.
-Even if he's out, Drexel has other weapons. The go-to guy is Amaree Abram, who leads the team with 11.5 points per game while shooting 37% from deep.
-The second leading scorer is [Latief Lorenzano-White](https://www.actionnetwork.com/ncaab/players/latief-lorenzano-white-348629-g-f), a freshman from Philly who shoots 47% from the field and 41% from deep.
-Drexel’s offense is hindered by turnovers, as the Dragons give the ball away on 21% of their possessions. They also struggle to generate easy scoring opportunities, reaching the free-throw line on just 31% of their possessions.
-Against a bigger team in William & Mary, the interior duo of [Panagiotis Pagonis](https://www.actionnetwork.com/ncaab/players/panagiotis-pagonis-320360-f) and [Clem Edomwonyin](https://www.actionnetwork.com/ncaab/players/clem-edomwonyin-282974-f) have to play well.
-![Sean Paul](https://s3.amazonaws.com/tan-user-assets/profile_images/3576691/1755813884511-65cc9019119c44288a4db4db48ce3ef0.jpg)
-[Sean Paul](https://www.actionnetwork.com/picks/profile/SeanPaulCBB)
-Last 30d: 23-12-1 (+10.9u)
-Follow
-![Header First Logo](https://assets.actionnetwork.com/323217_wm2.png)
-### William & Mary Basketball
-After many shaky seasons, [William & Mary](https://www.actionnetwork.com/ncaab/odds/william-mary-tribe) has found a strong level of consistency under Brian Earl, winning 17 games in year one, 20 in year two and nine already in his third season.
-The Tribe play at one of the fastest paces in the country, ranking 17th in adjusted tempo. Earl often pairs the fast-paced offense with full-court pressure to get the game played on their terms.
-Offense will always be the strength for Earl, as the Tribe rank 129th in offensive efficiency. They'll look to get easy scoring chances, as they reach the foul line at a 43% rate and finish inside at a 55% clip. This is one of Earl's worst shooting teams, as they are connecting on 32% of their looks.
-Earl only has three trustworthy shooters — [Gavin Ward](https://www.actionnetwork.com/ncaab/players/gavin-ward-348832-g), [Will Feagles](https://www.actionnetwork.com/ncaab/players/will-feagles-348766-g) and ZZ Clark. Ward is one of the Tribe's most important players on William & Mary's roster due to his shooting.
-The "star" for William & Mary is Brian Carter Jr., a 6-foot-6 guard who leads the team with 15.3 points per game. But he's far more than just a scorer, pitching in four rebounds and four assists per game. Carter ranks top-75 in three categories: Assist rate, fouls drawn per 40 minutes and free-throw rate.
-The pressure hasn't been useful for the Tribe this season, as they rank 223rd in defensive efficiency with a 17% turnover rate. Where the disorganized defense hurts most is on the glass (307th in defensive rebound rate) and defending the arc, as teams shoot 37% from deep against them.
-![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/drex.png)
-![Header Second Logo](https://assets.actionnetwork.com/323217_wm2.png)
-## Drexel vs. William & Mary Pick, Betting Analysis
-I'll take the points with Drexel because I'm not super sold on William & Mary.
-There are aspects to like about this team, but it's the worst guard play that Earl has had in his three seasons, and the defensive issues could haunt the Tribe against a hot-shooting Drexel team.
-**Pick:[Drexel +9.5](https://playbookbot.com/books/draftkings/passthrough?deeplinkId%5B0%5D=ML3378397818&context=playbook-slack-quickslip&sport=basketball) (Play to +7)**
-* * *
-### How To Watch Drexel vs William & Mary
-Location:
-Kaplan Arena in Williamsburg, VA
-Date:
-Thu, Dec 31
-Tipoff Time:
-2:00 PM EST
-TV/Streaming:
-CBS Sports Network
-Drexel vs William & Mary is scheduled for 2:00 PM EST live from Kaplan Arena on Thursday. The game will be broadcast on CBS Sports Network.
-[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)[](https://twitter.com/intent/tweet?text=Drexel%20vs%20William%20%26%20Mary%20Prediction%2C%20Pick%2C%20College%20Basketball%20Odds%20for%20Thursday%2C%20Dec.%2031&url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)[](https://news.google.com/publications/CAAqBwgKMKqPhgsw7eGDAw?hl=en-US&gl=US&ceid=US%3Aen)[](https://www.reddit.com/submit?url=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/sean-paul-150x150.png)
-About the Author
-Sean is a contributor for the Action Network college basketball and baseball verticals, focusing on bringing insightful, in-depth betting analysis. Sean started his writing career talking about college hoops, with a strong focus on mid-major hoops, which he still covers.
-[Follow @seanpaulcbb on X](https://x.com/seanpaulcbb)
-This site [contains commercial content](https://www.actionnetwork.com/legal-online-sports-betting/affiliate-marketing-disclosure). We may be compensated for the links provided on this page. The content on this page is for informational purposes only. Action Network makes no representation or warranty as to the accuracy of the information given or the outcome of any game or event.
-### On This Page
-Right Arrow
-Drexel vs William & Mary Prediction
-Right Arrow
-Drexel vs William & Mary Odds
-Right Arrow
-Drexel vs William & Mary College Basketball Preview
-Right Arrow
-Drexel Basketball
-Right Arrow
-William & Mary Basketball
-Right Arrow
-Drexel vs. William & Mary Pick, Betting Analysis
-Right Arrow
-How To Watch Drexel vs William & Mary
 ### Top Stories
-[![College Basketball Best Bets: 3 NCAAB Picks for New Year’s Eve](https://images.actionnetwork.com/blog/2026/12/davis-enis.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31)
-NCAAB
-[College Basketball Best Bets: 3 NCAAB Picks for New Year’s Eve](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31)
-Action Network Staff
-Dec 30, 2026 EST
 [![Marquette vs Creighton Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31.jpg)](https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31)
 NCAAB
 [Marquette vs Creighton Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31)
 Charlie Disturco
-6 hours ago
+TODAY / 5:00 AM EST
 [![UConn vs Butler Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/UConn-Butler-NCAAB-12_31.jpg)](https://www.actionnetwork.com/ncaab/uconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31)
 NCAAB
 [UConn vs Butler Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/uconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31)
 Colby Marchio
+10 hours ago
+[![Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://images.actionnetwork.com/blog/2026/12/San-Jose-Sharks-center-Macklin-Celebrini.jpg)](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+NHL
+[Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+Pablo Planovsky
+3 hours ago
+[![2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://images.actionnetwork.com/blog/2026/12/Most-profitable-team.png)](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+NFL
+[2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+Evan Abrams
 4 hours ago
+[ PRO ![New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://images.actionnetwork.com/blog/2026/12/zaga.jpg) ](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+NCAAB
+[New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+Alex Kolodziej
+5 hours ago
 [ PRO ![College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate \(Dec. 31\)](https://images.actionnetwork.com/blog/2026/12/PRO-College-Basketball-Early-Slate-12_31_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
 NCAAB
 [College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate (Dec. 31)](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
 Carlos Avilan
-3 hours ago
-[![Louisville vs Virginia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Louisville vs Virginia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
-Carter Elliott
-Dec 30, 2026 EST
-[![Duke vs Georgia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Duke vs Georgia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
-Ryan Minion
-Dec 30, 2026 EST
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f693f1b9-ce3e-44d3-a0c1-79b5f740c44f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4185f4a5-2b59-493d-b57c-d7f0f88acabb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f693f1b9-ce3e-44d3-a0c1-79b5f740c44f&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4185f4a5-2b59-493d-b57c-d7f0f88acabb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5d4eda8a-d2e8-4e1a-826b-981f89fe5055&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4185f4a5-2b59-493d-b57c-d7f0f88acabb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7528&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=5d4eda8a-d2e8-4e1a-826b-981f89fe5055&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=4185f4a5-2b59-493d-b57c-d7f0f88acabb&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7528&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6bf13366-6e44-4d3d-a2f2-2c5ef3220738&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e1e8a131-d086-461c-819c-7c4c1262700c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6bf13366-6e44-4d3d-a2f2-2c5ef3220738&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e1e8a131-d086-461c-819c-7c4c1262700c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e277884f-9612-4f88-b937-df6e953e07d5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e1e8a131-d086-461c-819c-7c4c1262700c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31&tw_engaged_ms=7394&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=e277884f-9612-4f88-b937-df6e953e07d5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e1e8a131-d086-461c-819c-7c4c1262700c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31&tw_engaged_ms=7394&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -325,6 +211,56 @@ It's also important to note that lead ball-handler Nigel James Jr. is out indefi
 [Charlie DiSturco](https://www.actionnetwork.com/picks/profile/charliedisturco)
 Last 30d: 93-156-2 (+11.6u)
 Follow
+![BAL](https://static.sprtactn.co/teamlogos/nfl/100/bal.png)
+![CIN](https://static.sprtactn.co/teamlogos/nfl/100/cin.png)
+Ravens @ Bengals Picks
+Today
+/
+8:15 PM on Amazon Prime Video
+•
+68.5k bets
+J.Chase 125+ Receiving Yards Yes
++350 (0.35u)
+![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
+Bet Now
+Copy Bet
+J.Burrow o279.5 Pass Yds
+-113 (0.56u)
+![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
+Bet Now
+Copy Bet
+Baltimore secondary banged up. If the Bengals decide to pass and not run it 66% of the time, Burrow should go for 350+ 
+More
+D.Sample Anytime TD Scorer Yes
++710 (0.15u)
+Copy Bet
+M.Hibner Anytime TD Scorer Yes
++825 (0.15u)
+![BetMGM MI](https://assets.actionnetwork.com/607000_Primary.png)
+Bet Now
+Copy Bet
+J.Cuevas Anytime TD Scorer Yes
++1000 (0.1u)
+![DK NJ](https://assets.actionnetwork.com/603379_Primary.png)
+Bet Now
+Copy Bet
+DK New Years no sweat 
+J.Endries Anytime TD Scorer Yes
++600 (0.15u)
+![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
+Bet Now
+Copy Bet
+Is it really new years if I don’t bet every single backup TE to end 2026?
+J.Chase o85.5 Rec Yds
+-113 (0.56u)
+![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
+Bet Now
+Copy Bet
+J.Chase 150+ Receiving Yards Yes
++750 (0.15u)
+![FanDuel NJ](https://assets.actionnetwork.com/392973_FanDuel.png)
+Bet Now
+Copy Bet
 ![USC](https://static.sprtactn.co/teamlogos/ncaaf/100/usc.png)
 ![MISS](https://static.sprtactn.co/teamlogos/ncaaf/100/mis.png)
 USC @ Ole Miss Picks
@@ -332,7 +268,7 @@ Today
 /
 3:45 PM on ESPN
 •
-22.5k bets
+41.9k bets
 T.Chambliss o257.5 Pass Yds
 -114 (0.57u)
 ![Caesars WV](https://assets.actionnetwork.com/463646_Caesars.png)
@@ -343,21 +279,7 @@ More
 T.Chambliss o299.5 Pass Yds
 +182 (0.25u)
 Copy Bet
-![MARQ](https://static.sprtactn.co/teamlogos/ncaab/100/marq.png)
-![CREI](https://static.sprtactn.co/teamlogos/ncaab/100/crei.png)
-Marquette @ Creighton Picks
-Today
-/
-5:00 PM on Peacock
-•
-2.6k bets
-CREI PK
--110 (0.55u)
-![Caesars WV](https://assets.actionnetwork.com/463646_Caesars.png)
-Bet Now
-Copy Bet
-✍️ https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31
-More
+See All
 ![Header First Logo](https://static.sprtactn.co/teamlogos/ncaab/100/crei.png)
 ### Creighton Basketball
 It's been an impressive start to the season for [Creighton](https://www.actionnetwork.com/ncaab/odds/creighton-bluejays) in Alan Huss' first year at the helm, already picking up five Quadrant I wins during non-conference play.
@@ -417,34 +339,34 @@ NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for New Year’s Eve](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31)
 Action Network Staff
 Dec 30, 2026 EST
-[![Drexel vs William & Mary Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/ZP.png)](https://www.actionnetwork.com/ncaab/drexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)
-NCAAB
-[Drexel vs William & Mary Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/drexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)
-Sean Paul
-9 hours ago
 [![UConn vs Butler Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/UConn-Butler-NCAAB-12_31.jpg)](https://www.actionnetwork.com/ncaab/uconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31)
 NCAAB
 [UConn vs Butler Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/uconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31)
 Colby Marchio
+10 hours ago
+[![Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://images.actionnetwork.com/blog/2026/12/San-Jose-Sharks-center-Macklin-Celebrini.jpg)](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+NHL
+[Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+Pablo Planovsky
+3 hours ago
+[![2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://images.actionnetwork.com/blog/2026/12/Most-profitable-team.png)](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+NFL
+[2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+Evan Abrams
 4 hours ago
+[ PRO ![New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://images.actionnetwork.com/blog/2026/12/zaga.jpg) ](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+NCAAB
+[New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+Alex Kolodziej
+5 hours ago
 [ PRO ![College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate \(Dec. 31\)](https://images.actionnetwork.com/blog/2026/12/PRO-College-Basketball-Early-Slate-12_31_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
 NCAAB
 [College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate (Dec. 31)](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
 Carlos Avilan
-3 hours ago
-[![Louisville vs Virginia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Louisville vs Virginia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
-Carter Elliott
-Dec 30, 2026 EST
-[![Duke vs Georgia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Duke vs Georgia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
-Ryan Minion
-Dec 30, 2026 EST
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9a03cc64-3b13-412a-9be1-a6171ff30916&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1cb60102-8fe9-4717-8c71-35e8b1d02109&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmarquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=9a03cc64-3b13-412a-9be1-a6171ff30916&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1cb60102-8fe9-4717-8c71-35e8b1d02109&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmarquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9c157209-d2a4-4c8d-9afe-dfbfefa37504&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1cb60102-8fe9-4717-8c71-35e8b1d02109&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmarquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7497&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9c157209-d2a4-4c8d-9afe-dfbfefa37504&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=1cb60102-8fe9-4717-8c71-35e8b1d02109&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmarquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7497&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b8ec6f0d-3a9c-4488-8374-3722637ac6c9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e83ffee3-fd70-4af0-bc78-ebfc3bfbc6b9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmarquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=b8ec6f0d-3a9c-4488-8374-3722637ac6c9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e83ffee3-fd70-4af0-bc78-ebfc3bfbc6b9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmarquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d4752cb3-4f44-4fb1-bef9-5166f3549bc7&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e83ffee3-fd70-4af0-bc78-ebfc3bfbc6b9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmarquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7409&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=d4752cb3-4f44-4fb1-bef9-5166f3549bc7&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e83ffee3-fd70-4af0-bc78-ebfc3bfbc6b9&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fmarquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7409&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -556,34 +478,34 @@ NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for New Year’s Eve](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31)
 Action Network Staff
 Dec 30, 2026 EST
-[![Drexel vs William & Mary Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/ZP.png)](https://www.actionnetwork.com/ncaab/drexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)
-NCAAB
-[Drexel vs William & Mary Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/drexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)
-Sean Paul
-9 hours ago
 [![Marquette vs Creighton Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31.jpg)](https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31)
 NCAAB
 [Marquette vs Creighton Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31)
 Charlie Disturco
-6 hours ago
+TODAY / 5:00 AM EST
+[![Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://images.actionnetwork.com/blog/2026/12/San-Jose-Sharks-center-Macklin-Celebrini.jpg)](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+NHL
+[Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+Pablo Planovsky
+3 hours ago
+[![2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://images.actionnetwork.com/blog/2026/12/Most-profitable-team.png)](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+NFL
+[2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+Evan Abrams
+4 hours ago
+[ PRO ![New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://images.actionnetwork.com/blog/2026/12/zaga.jpg) ](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+NCAAB
+[New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+Alex Kolodziej
+5 hours ago
 [ PRO ![College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate \(Dec. 31\)](https://images.actionnetwork.com/blog/2026/12/PRO-College-Basketball-Early-Slate-12_31_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
 NCAAB
 [College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate (Dec. 31)](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
 Carlos Avilan
-3 hours ago
-[![Louisville vs Virginia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Louisville vs Virginia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
-Carter Elliott
-Dec 30, 2026 EST
-[![Duke vs Georgia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Duke vs Georgia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
-Ryan Minion
-Dec 30, 2026 EST
+9 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=04279ae2-cb53-4d63-965b-02cdd10086f0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=26020656-dc64-4673-bc08-d1abdace6684&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=04279ae2-cb53-4d63-965b-02cdd10086f0&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=26020656-dc64-4673-bc08-d1abdace6684&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=313bdbe2-c7cd-43e5-b928-185b7568b310&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=26020656-dc64-4673-bc08-d1abdace6684&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7505&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=313bdbe2-c7cd-43e5-b928-185b7568b310&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=26020656-dc64-4673-bc08-d1abdace6684&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7505&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f1540f53-6aa6-451e-b8b0-033a319fcad4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f6da36a6-bbfd-4b07-a549-ba341b45f884&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=f1540f53-6aa6-451e-b8b0-033a319fcad4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f6da36a6-bbfd-4b07-a549-ba341b45f884&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0f48c5c3-c612-4e34-9fbd-b8fc697ebdb5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f6da36a6-bbfd-4b07-a549-ba341b45f884&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7552&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=0f48c5c3-c612-4e34-9fbd-b8fc697ebdb5&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f6da36a6-bbfd-4b07-a549-ba341b45f884&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fuconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31&tw_engaged_ms=7552&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -598,13 +520,13 @@ Table of Contents
 Analyst
 [Download App](https://action.onelink.me/qhpb/f46fa531)
 Updated:
-Dec 31, 2026, 08:00 AM EST
+Dec 31, 2026, 02:17 PM EST
 Updated:
-Dec 31, 2026, 08:00 AM EST
+Dec 31, 2026, 02:17 PM EST
 Credit:
 Rick Osentoski-Imagn Images. Pictured: Marquette Golden Eagles mascot Iggy
 _If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-For the last day of 2026, we have three smart picks via our college hoops [Sharp Report](https://www.actionnetwork.com/ncaab/sharp-report) and [Game Projections](https://www.actionnetwork.com/ncaab/projections), and we'll form a +623 parlay.
+For the last day of 2026, we have three smart picks via our college hoops [Sharp Report](https://www.actionnetwork.com/ncaab/sharp-report) and [Game Projections](https://www.actionnetwork.com/ncaab/projections), and we'll form a +581 parlay.
 The Action PRO dashboard uses [Tanner McGrath](https://www.actionnetwork.com/article/author/tanner-mcgrath)’s projections to rank today’s college basketball picks. The model factors in efficiency, pace, shot quality, and market context to better identify value. Each pick receives a grade based on edge strength and appears in order from strongest to weakest.
 These are the featured matchups for today's early slate:
   * Southern Miss vs. Georgia State (1:00 p.m. ET)
@@ -634,32 +556,32 @@ NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for New Year’s Eve](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-new-years-eve-thursday-december-31)
 Action Network Staff
 Dec 30, 2026 EST
-[![Drexel vs William & Mary Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/ZP.png)](https://www.actionnetwork.com/ncaab/drexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)
-NCAAB
-[Drexel vs William & Mary Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/drexel-dragons-vs-william-mary-tribe-prediction-pick-odds-college-basketball-thursday-december-31)
-Sean Paul
-9 hours ago
 [![Marquette vs Creighton Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31.jpg)](https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31)
 NCAAB
 [Marquette vs Creighton Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/marquette-golden-eagles-vs-creighton-bluejays-prediction-pick-odds-college-basketball-thursday-december-31)
 Charlie Disturco
-6 hours ago
+TODAY / 5:00 AM EST
 [![UConn vs Butler Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://images.actionnetwork.com/blog/2026/12/UConn-Butler-NCAAB-12_31.jpg)](https://www.actionnetwork.com/ncaab/uconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31)
 NCAAB
 [UConn vs Butler Prediction, Pick, College Basketball Odds for Thursday, Dec. 31](https://www.actionnetwork.com/ncaab/uconn-huskies-vs-butler-bulldogs-prediction-pick-odds-college-basketball-thursday-december-31)
 Colby Marchio
+10 hours ago
+[![Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://images.actionnetwork.com/blog/2026/12/San-Jose-Sharks-center-Macklin-Celebrini.jpg)](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+NHL
+[Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+Pablo Planovsky
+3 hours ago
+[![2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://images.actionnetwork.com/blog/2026/12/Most-profitable-team.png)](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+NFL
+[2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+Evan Abrams
 4 hours ago
-[![Louisville vs Virginia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/Louisville-ViginiaTech-12_30.jpg)](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
+[ PRO ![New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://images.actionnetwork.com/blog/2026/12/zaga.jpg) ](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
 NCAAB
-[Louisville vs Virginia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/louisville-cardinals-vs-virginia-tech-hokies-prediction-pick-odds-college-basketball-wednesday-december-30)
-Carter Elliott
-Dec 30, 2026 EST
-[![Duke vs Georgia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://images.actionnetwork.com/blog/2026/12/CameronWilliams-12302026.jpg)](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
-NCAAB
-[Duke vs Georgia Tech Predictions, Start Time, Odds: NCAAB Picks for Wednesday](https://www.actionnetwork.com/ncaab/duke-blue-devils-vs-georgia-tech-yellow-jackets-prediction-pick-odds-college-basketball-wednesday-december-30)
-Ryan Minion
-Dec 30, 2026 EST
+[New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+Alex Kolodziej
+5 hours ago
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=612bfaeb-e80e-47e9-be5b-bfb188c67394&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=029fe9e4-c389-4ce9-b661-eb5229ab980a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-sharp-picks-and-betting-data-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=612bfaeb-e80e-47e9-be5b-bfb188c67394&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=029fe9e4-c389-4ce9-b661-eb5229ab980a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-sharp-picks-and-betting-data-thursday-december-31&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f7e4df46-c8ee-44d9-91ad-1438beda57f9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=029fe9e4-c389-4ce9-b661-eb5229ab980a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-sharp-picks-and-betting-data-thursday-december-31&tw_engaged_ms=7571&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=f7e4df46-c8ee-44d9-91ad-1438beda57f9&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=029fe9e4-c389-4ce9-b661-eb5229ab980a&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-sharp-picks-and-betting-data-thursday-december-31&tw_engaged_ms=7571&tw_iframe_status=0&tw_pid_src=2&tw_session_count=275&tw_session_id=1798732969488-611579147&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6d5c213f-a0b8-4650-bf9c-7824b79763d9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=16cbcb8d-1ca9-4eb0-aa2d-820a677a7c1c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-sharp-picks-and-betting-data-thursday-december-31&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=6d5c213f-a0b8-4650-bf9c-7824b79763d9&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=16cbcb8d-1ca9-4eb0-aa2d-820a677a7c1c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-sharp-picks-and-betting-data-thursday-december-31&tw_engaged_ms=2&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c9cb0389-d05d-47d9-bdcc-1fb006e83194&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=16cbcb8d-1ca9-4eb0-aa2d-820a677a7c1c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-sharp-picks-and-betting-data-thursday-december-31&tw_engaged_ms=7544&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=c9cb0389-d05d-47d9-bdcc-1fb006e83194&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=16cbcb8d-1ca9-4eb0-aa2d-820a677a7c1c&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-sharp-picks-and-betting-data-thursday-december-31&tw_engaged_ms=7544&tw_iframe_status=0&tw_pid_src=2&tw_session_count=277&tw_session_id=1798754453328-251554122&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
