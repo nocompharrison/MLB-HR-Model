@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-31 | updated 2026-12-31 16:14 ET
+# NBA transcripts | 2026-12-31 | updated 2026-12-31 18:06 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 18 files in NBA/transcripts/2026-12-31:
 NBA/transcripts/2026-12-31/2R97ad4g-nE_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Thursday_12_31_Buckets_Podcas.txt
@@ -21,13 +21,11 @@ NBA/transcripts/2026-12-31/yGdmdlFAg28_Stokastic_NBA_DFS_Strategy_Thursday_12_31
 NBA/transcripts/2026-12-31/z2PAMTSbc_c_FantasyAces_Best_NBA_New_Year_Picks_Bets_for_Thursday_12_31.txt
 
 # this run:
-NEW     NBA/transcripts/2026-12-31/2R97ad4g-nE_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Thursday_12_31_Buckets_Podcas.txt  (6,955 words)
+NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-31/szE7jGNsoz4_WagerTalk_NBA_Picks_Today_9_Thursday_Games_Best_Bets_Profit_Picks_12_31.txt  (811 words)
-NEW     NBA/transcripts/2026-12-31/NKj8e3XKZfw_WagerTalk_NBA_Picks_Today_9_Thursday_Games_Best_Bets_Profit_Picks_12_31.txt  (819 words)
-NEW     NBA/transcripts/2026-12-31/bHMSwsBk8Lc_RotoGrinders_NBA_DFS_Picks_Strategy_for_DraftKings_FanDuel_12_31_26.txt  (9,984 words)
+NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
 UPCOMING RotoGrinders Rv57qmWWzvQ NBA DFS Picks & Strategy for #DraftKings & #FanDuel (1/2/27)  (not aired yet - scheduled for 01/02/27 5:40PM)
 UPCOMING RotoGrinders kuSYgqZm9Fs NBA DFS Picks & Strategy for #DraftKings & #FanDuel (1/1/27)  (not aired yet - scheduled for 01/01/27 6:30PM)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
@@ -36,21 +34,17 @@ NONE    channel DFSArmyLive: nothing new in the date window (or everything alrea
 NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
 UPCOMING LockedOnNBA p6wSLKJ2AnE BOLD PREDICTIONS: Lakers Win the West, More Warriors and Thu  (not aired yet - scheduled for 01/01/27 12:00PM)
-NEW     NBA/transcripts/2026-12-31/aVK1JItjRIk_LockedOnNBA_Counting_Down_the_Most_Important_NBA_Moments_of_2026.txt  (7,436 words)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
 UPCOMING NBAGamblingPod IcM3dKZnSs4 NBA Friday Picks - 1/1/27 | NBA Bets, Player Props and Predi  (not aired yet - scheduled for 12/31/26 9:00PM)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-31/JTnEfZSooFo_JayMoney_Win_More_Bets_Jay_Shark_s_Thursday_NBA_Picks.txt  (5,020 words)
-NEW     NBA/transcripts/2026-12-31/oRgHP3bQNR4_LandYourBets_7_NBA_Player_Prop_Looks_For_Thursday_Free_NBA_Best_Bets_December_31.txt  (4,520 words)
+NONE    channel JayMoney: nothing new in the date window (or everything already saved)
+NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-31/JimhN0pAaM0_SportsLine_Thursday_Night_Football_Picks_College_Football_Picks_NBA_Bets_Early_Ed.txt  (9,659 words)
 UPCOMING SportsLine y_avCTOePJA CFP Quarterfinal Picks + NBA Bets + EPL | Early Edge  (not aired yet - scheduled for 01/01/27 10:00AM)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-31/qIhtZ3lCrhU_PickDawgz_NBA_Picks_Thursday_12_31_26_Jay_s_NBA_Jam_Session.txt  (2,307 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2026-12-31/Pp_HOMqtPCo_NBAGamblingPod_NBA_Thursday_Picks_12_31_26_NBA_Bets_Player_Props_and_Predictions.txt  (7,849 words, via Groq)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
