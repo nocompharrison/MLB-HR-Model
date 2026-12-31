@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/nba/top-picks-dec-31-2026 | fetched: 2026-12-31 18:10 ET -->
+<!-- source: https://www.covers.com/nba/top-picks-dec-31-2026 | fetched: 2026-12-31 18:40 ET -->
 
 [ ![Polymarket Logo](https://img.covers.com/betting/sportsbooks/403/polymarket_wt.svg) ](https://www.covers.com/betting/sportsbookredirect?slug=polymarket&sportsbookId=403&lang=en&vertical=dfs&location=sponsored-banner)
 Deposit $10, Get $25 Bonus 
@@ -120,7 +120,6 @@ Read More
 ![Rangers vs Stars Predictions, Gabe Perreault, Roope Hintz, NHL](https://img.covers.com/cms/covers/696887fe-f275-4e8f-9b81-2df7dc877d48.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Rangers vs Stars Prediction, Picks & Odds for Tonight's NHL Game ](https://www.covers.com/nhl/rangers-vs-stars-prediction-picks-dec-31-2026)
 ![Ravens vs. Bengals prediction. Jacoby Brissett, Joe Burrow, Baltimore Ravens, Cincinnati Bengals, Thursday Night Football, Week 17](https://img.covers.com/cms/covers/4caf82c2-7149-4121-87bd-e39cf1e7396d.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Ravens vs Bengals Prediction, Picks & TD Scorer Tonight: Thursday Night Football Week 17 ](https://www.covers.com/nfl/ravens-vs-bengals-prediction-picks-odds-best-bets-tonight-dec-31-2026)
 ![Jets vs. Flames prediction NHL](https://img.covers.com/cms/covers/f720b040-f2e0-46f5-a657-8c71d74ffa79.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Jets vs Flames Prediction, Picks & Odds for Tonight's NHL Game ](https://www.covers.com/nhl/jets-vs-flames-prediction-picks-dec-31-2026)
-![Baylor vs Missouri Prediction](https://img.covers.com/cms/covers/c042b69a-6b7d-4a6a-a660-d37dd8c6c2cc.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Baylor vs Missouri Prediction, Top Picks & Odds Tonight: College Football Texas Bowl ](https://www.covers.com/ncaaf/baylor-vs-missouri-prediction-picks-odds-best-bets-tonight-dec-31-2026)
 ###  Popular Content
 ![Best NBA Parlays & Combos](https://img.covers.com/cms/covers/75563855-5e63-499d-8619-22142820390b.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Parlays Today: Top Same-Game Parlays & Combos for Thursday, Dec. 31 ](https://www.covers.com/nba/top-parlays-combos-dec-31-2026)
 ![Best NBA Player Props Today](https://img.covers.com/cms/covers/3d010c04-6536-439b-b92f-abc628a8a2fb.webp?w=58&ar=58:58&?fp-x=0.5&fp-y=0.5&fp-z=2&fit=crop&auto=compress) [ Best NBA Player Props Today: Picks & Predictions for Thursday, Dec. 31 ](https://www.covers.com/nba/player-props-thursday-dec-31-2026)

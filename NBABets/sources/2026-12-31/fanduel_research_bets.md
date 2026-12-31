@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-31 18:10 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-31 18:40 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 31
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-9h
+10h
 Link
 ![NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 31](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F995d2a901866ec4cd85a19caa8b854744d2a02b6-7210x4807.jpg%3Frect%3D390%2C0%2C6431%2C3182%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -32,17 +32,20 @@ _Please note: lines and projections are subject to change throughout the day aft
 ## NBA Prop Bets for Today: Best NBA Props
 ### [Nikola Jokic 10+ Assists (+126)](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-minnesota-timberwolves-36480686)
 Nuggets at Timberwolves — 4:00 p.m. ET
-10+ Assists
+SPREADMONEYLINETOTAL
+@
 * * *
-[View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/denver-nuggets-@-minnesota-timberwolves-36480686)
+[More odds in Sportsbook](https://sportsbook.fanduel.com)
 Odds/lines subject to change
+Odds not available at this time.
+Please check back later.
 [Nikola Jokic](https://sportsbook.fanduel.com/teams/nba/roster/nikola-jokic-2388) recorded just two assists against the [Minnesota Timberwolves](https://sportsbook.fanduel.com/teams/nba/minnesota-timberwolves/odds) on Monday, but the [Denver Nuggets](https://sportsbook.fanduel.com/teams/nba/denver-nuggets/odds) center had reached double-digit dimes in four consecutive games prior to that outing. Jokic has tallied at least 10 assists in 16 of 31 games this season, including 10 of 18 road appearances. He attempted a season-high 26 shots in Monday’s loss, and a greater emphasis on facilitating in the rematch could help him get back on track. With Denver a narrow 1.5-point favorite, a competitive game should give Jokic ample fourth-quarter opportunities to rack up assists.
 ### [Shai Gilgeous-Alexander Under 29.5 Points (-102)](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-oklahoma-city-thunder-36480688)
 Heat at Thunder — 8:00 p.m. ET
 Shai Gilgeous-Alexander - Points
 Shai Gilgeous-Alexander Under
 U 31.5
--113
++100
 Jan 1 1:10am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-oklahoma-city-thunder-36480688)
 Odds/lines subject to change
 [Shai Gilgeous-Alexander](https://sportsbook.fanduel.com/teams/nba/roster/shai-gilgeousalexander-2656/player-props) has averaged 29.0 points on 46.6% shooting over his last 10 games for the [Oklahoma City Thunder](https://sportsbook.fanduel.com/teams/nba/oklahoma-city-thunder/odds), finishing with fewer than 30 points in five of those outings. The [Miami Heat](https://sportsbook.fanduel.com/teams/nba/miami-heat/odds) have struggled defensively, particularly on the perimeter, but their frontcourt size gives them the personnel to show help against drives and force the ball out of his hands. Gilgeous-Alexander has shouldered a huge workload for the short-handed Thunder, so this bet certainly comes with some risk. But a game in which he leans more heavily on his playmaking versus Miami’s length could keep him below 30 points.
@@ -92,22 +95,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 31](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
-9h
+10h
 What are the best NBA player prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-11h
+12h
 Find Suns vs. Knicks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pelicans vs. Lakers Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-15h
+16h
 Find Pelicans vs. Lakers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hornets vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-19h
+20h
 Find Hornets vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 
@@ -835,7 +838,7 @@ START YOUR OWN WINNING STREAK
 # Pelicans vs. Lakers Prediction, Odds, Picks, Best Bets for Dec. 31
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Pelicans vs. Lakers Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdcd13b8282d7cdcb63730ac9900b5d08a68a6c04-3118x2079.jpg%3Frect%3D0%2C269%2C3118%2C1543%26w%3D964%26h%3D477&w=1920&q=100)
 ## Pelicans vs. Lakers Game Info
@@ -888,22 +891,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 31](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
-9h
+10h
 What are the best NBA player prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-11h
+12h
 Find Suns vs. Knicks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pelicans vs. Lakers Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-15h
+16h
 Find Pelicans vs. Lakers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hornets vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-19h
+20h
 Find Hornets vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 
@@ -923,7 +926,7 @@ START YOUR OWN WINNING STREAK
 # Pacers vs. Magic Prediction, Odds, Picks, Best Bets for Dec. 31
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Pacers vs. Magic Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd899906be056fa9b3be3c4e9d80f4a32929978f4-3557x2371.jpg%3Frect%3D0%2C306%2C3557%2C1760%26w%3D964%26h%3D477&w=1920&q=100)
 ## Pacers vs. Magic Game Info
@@ -976,22 +979,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 31](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
-9h
+10h
 What are the best NBA player prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-11h
+12h
 Find Suns vs. Knicks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pelicans vs. Lakers Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-15h
+16h
 Find Pelicans vs. Lakers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hornets vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-19h
+20h
 Find Hornets vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 
@@ -1011,7 +1014,7 @@ START YOUR OWN WINNING STREAK
 # Kings vs. Nets Prediction, Odds, Picks, Best Bets for Dec. 31
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Kings vs. Nets Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7e05a5656b4d4926b3834087f913ab03346af42d-4306x3193.jpg%3Frect%3D0%2C532%2C4306%2C2131%26w%3D964%26h%3D477&w=1920&q=100)
 ## Kings vs. Nets Game Info
@@ -1064,22 +1067,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 31](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
-9h
+10h
 What are the best NBA player prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-11h
+12h
 Find Suns vs. Knicks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pelicans vs. Lakers Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-15h
+16h
 Find Pelicans vs. Lakers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hornets vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-19h
+20h
 Find Hornets vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 
@@ -1099,7 +1102,7 @@ START YOUR OWN WINNING STREAK
 # Cavaliers vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 31
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Cavaliers vs. Clippers Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbe0bee72ae6bac93595e3dffbbe788dc205229ca-2837x2025.jpg%3Frect%3D0%2C311%2C2837%2C1404%26w%3D964%26h%3D477&w=1920&q=100)
 ## Cavaliers vs. Clippers Game Info
@@ -1152,22 +1155,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 31](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
-9h
+10h
 What are the best NBA player prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-11h
+12h
 Find Suns vs. Knicks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pelicans vs. Lakers Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-15h
+16h
 Find Pelicans vs. Lakers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hornets vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-19h
+20h
 Find Hornets vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 
@@ -1187,7 +1190,7 @@ START YOUR OWN WINNING STREAK
 # Timberwolves vs. Nuggets Prediction, Odds, Picks, Best Bets for Dec. 31
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Timberwolves vs. Nuggets Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fcceb9ec8c7697c557e3523345d045e000013ac58-3936x2632.jpg%3Frect%3D0%2C342%2C3936%2C1948%26w%3D964%26h%3D477&w=1920&q=100)
 ## Timberwolves vs. Nuggets Game Info
@@ -1240,22 +1243,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 31](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
-9h
+10h
 What are the best NBA player prop bets for today?
 [](https://www.fanduel.com/research/nba-props-today-thursday-dec-31)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Suns vs. Knicks Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-11h
+12h
 Find Suns vs. Knicks predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/suns-vs-knicks-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pelicans vs. Lakers Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-15h
+16h
 Find Pelicans vs. Lakers predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/pelicans-vs-lakers-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Hornets vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 31](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
-19h
+20h
 Find Hornets vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 31 NBA matchup.
 [](https://www.fanduel.com/research/hornets-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-31-2026)
 
